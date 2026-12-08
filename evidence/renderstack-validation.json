@@ -1,18 +1,27 @@
 {
-  "schemaVersion": 6,
+  "schemaVersion": 7,
   "assembly": "RenderStack",
   "status": "passed",
   "validatedOn": "2026-12-08",
-  "recoveredConcreteBodies": 2171,
-  "newlyRecoveredConcreteBodies": 115,
-  "remainingUnknownBodies": 4425,
+  "baselineCommit": "84cd87b20beaacee5e440340e9e254ff0a460eda",
+  "recoveredConcreteBodies": 2306,
+  "newlyRecoveredConcreteBodies": 135,
+  "remainingUnknownBodies": 4290,
   "preservedDeclarations": 303,
-  "fullyReviewedTypes": 45,
+  "fullyReviewedTypes": 67,
+  "affectedTypes": 416,
+  "protectedSourceFiles": 382,
+  "sourceMethodPartition": {
+    "reviewed": 10386,
+    "explicitUnknown": 99322,
+    "preservedUnreviewedDeclarations": 5892,
+    "total": 115600
+  },
   "slices": [
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-leaf-accessors-recovery.json",
-      "bytes": 2414264,
-      "sha256": "d5d0564ad681f6a82ff7d469bdee95f267e21bcd708f4903599bd4d99e404847"
+      "bytes": 2426946,
+      "sha256": "8f14b02b720bb244ca61a0ee6640bc0e31e2fe5264661e743d7bfd65cc298f8a"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-utils-recovery.json",
@@ -72,7 +81,7 @@
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-spatial-data-recovery.json",
       "bytes": 46345,
-      "sha256": "b9d06db02aa4dcd72adb0b374f9d2e60f929700130656e13fbc020aa5ddc30d6"
+      "sha256": "563cadd00c8a0227218ef1317c1de3a1a7898a61f3b490ae7a9c3a66f271f0dd"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-bounding-search-recovery.json",
@@ -92,7 +101,7 @@
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-volume-system-recovery.json",
       "bytes": 73021,
-      "sha256": "f52483aa35a4b61b61d57e172dca9dc9a61f627ad98104021750bd4225060628"
+      "sha256": "2ddd24991f7547f5446cb3c85602ff39da1cd366e92e84ae878ca993fc06dd9d"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-search-storage-recovery.json",
@@ -107,35 +116,104 @@
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-constant-buffer-recovery.json",
       "bytes": 74549,
-      "sha256": "b0e1ce8a7063f99410a0504a1e95c10a2f4e3ee16508443cd770c71d90e03ab0"
+      "sha256": "124eea013bec03a9626ab040fa91b7a1d9db7532fd536bcdde0c18c6746c673c"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-graphics-list-recovery.json",
       "bytes": 102433,
-      "sha256": "8867b4b42c7e09739ffc1185c8ed690a810f02e31a7c9f9b3eb5b7b6d213d582"
+      "sha256": "7b9b093f71a9b80c799ce53d3e1409e94ebe3caaaada70b4f99009dbcee0cbb2"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-texture-lists-recovery.json",
       "bytes": 87467,
       "sha256": "71ade46de1dc8052048d0f354c7dbc9d17d8e7183a645e81266d7ad36d1dced0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-render-order-recovery.json",
+      "bytes": 56658,
+      "sha256": "e342b8b0a19ed38bf308d356dc38dd20b468f339ea68b0d33d2dc2dbd2339b98"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-texture-atlas-recovery.json",
+      "bytes": 63239,
+      "sha256": "954325357bef9ade3a96674bf398f743f6dd3b293bfb2ab752e27b152d8d0432"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-presenters-recovery.json",
+      "bytes": 82365,
+      "sha256": "7e2faaed684f0bd31b8df8052fe1f46a5a7c0269598906c52b7210fb8176a240"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-camera-resources-recovery.json",
+      "bytes": 76554,
+      "sha256": "518ec1bbc766c17bec9f507bd3721e69d7e07456a6878b3b7e9875521f78a0bf"
+    }
+  ],
+  "newRecoveryBatch": [
+    {
+      "slice": "render-order",
+      "newBodies": 28,
+      "completeTypes": 9,
+      "checksPerConfiguration": 90,
+      "proof": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-render-order-recovery.json",
+        "bytes": 56658,
+        "sha256": "e342b8b0a19ed38bf308d356dc38dd20b468f339ea68b0d33d2dc2dbd2339b98"
+      }
+    },
+    {
+      "slice": "texture-atlas",
+      "newBodies": 27,
+      "completeTypes": 2,
+      "checksPerConfiguration": 67673,
+      "proof": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-texture-atlas-recovery.json",
+        "bytes": 63239,
+        "sha256": "954325357bef9ade3a96674bf398f743f6dd3b293bfb2ab752e27b152d8d0432"
+      }
+    },
+    {
+      "slice": "presenters",
+      "newBodies": 54,
+      "completeTypes": 7,
+      "checksPerConfiguration": 1435,
+      "proof": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-presenters-recovery.json",
+        "bytes": 82365,
+        "sha256": "7e2faaed684f0bd31b8df8052fe1f46a5a7c0269598906c52b7210fb8176a240"
+      }
+    },
+    {
+      "slice": "camera-resources",
+      "newBodies": 26,
+      "completeTypes": 4,
+      "checksPerConfiguration": 627,
+      "proof": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-camera-resources-recovery.json",
+        "bytes": 76554,
+        "sha256": "518ec1bbc766c17bec9f507bd3721e69d7e07456a6878b3b7e9875521f78a0bf"
+      }
     }
   ],
   "workspaceAudit": {
     "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\source-workspace.json",
-    "bytes": 1038838,
-    "sha256": "161f33ce3e57e421c6b5fc4c1661f4fcd457660dbec85be22949d5858b4cf057"
+    "bytes": 1045040,
+    "sha256": "8b0bd146442e38c7e409879cc74a12644398009e040c2330ee5133b5f7e82253"
+  },
+  "workspaceAuditLog": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-rendering-validation\\workspace-audit.log",
+    "bytes": 1096,
+    "sha256": "02e9c2a635fbed2589bab93c99019053ffa01b4fe597a50d00a83019bc01bb97"
   },
   "managedSuites": [
     {
       "configuration": "Release",
       "status": "passed",
-      "managedVerifierProjects": 37,
+      "managedVerifierProjects": 41,
       "buildWarnings": 0,
       "buildErrors": 0,
-      "renderStackBehavioralChecks": 885757,
-      "newRenderStackBehavioralChecks": 19718,
-      "newCollectionBehavioralChecks": 19692,
-      "earlierDefaultRepairAdditionalChecks": 26,
+      "renderStackBehavioralChecks": 955582,
+      "newRenderStackBehavioralChecks": 69825,
       "markers": [
         "LEAF_ACCESSORS_OK methods=1699 cases=9728 checks=40204",
         "RENDERSTACK_UTILS_MANAGED_OK checks=2442",
@@ -160,24 +238,26 @@
         "RENDERSTACK_STORAGE_OK checks=13722",
         "RENDERSTACK_CONSTANT_BUFFER_OK checks=246",
         "RENDERSTACK_GRAPHICS_LIST_OK checks=976",
-        "RENDERSTACK_TEXTURE_LISTS_MANAGED_OK checks=4748"
+        "RENDERSTACK_TEXTURE_LISTS_MANAGED_OK checks=4748",
+        "RENDERSTACK_RENDER_ORDER_OK checks=90",
+        "RENDERSTACK_TEXTURE_ATLAS_MANAGED_OK checks=67673",
+        "RENDERSTACK_PRESENTERS_OK checks=1435",
+        "RENDERSTACK_CAMERA_RESOURCES_OK checks=627"
       ],
       "log": {
-        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-resource-validation\\Release.log",
-        "bytes": 1898,
-        "sha256": "6679c5cdbd57826fd9d7e59798c5cd63a36d17236ee9a10c0667fb793b25c51e"
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-rendering-validation\\Release.log",
+        "bytes": 2071,
+        "sha256": "692b84eb1d657b44106b01e4bd32383d3f273933e0e0bcbd91e5c6b0497bbd80"
       }
     },
     {
       "configuration": "Debug",
       "status": "passed",
-      "managedVerifierProjects": 37,
+      "managedVerifierProjects": 41,
       "buildWarnings": 0,
       "buildErrors": 0,
-      "renderStackBehavioralChecks": 885757,
-      "newRenderStackBehavioralChecks": 19718,
-      "newCollectionBehavioralChecks": 19692,
-      "earlierDefaultRepairAdditionalChecks": 26,
+      "renderStackBehavioralChecks": 955582,
+      "newRenderStackBehavioralChecks": 69825,
       "markers": [
         "LEAF_ACCESSORS_OK methods=1699 cases=9728 checks=40204",
         "RENDERSTACK_UTILS_MANAGED_OK checks=2442",
@@ -202,12 +282,16 @@
         "RENDERSTACK_STORAGE_OK checks=13722",
         "RENDERSTACK_CONSTANT_BUFFER_OK checks=246",
         "RENDERSTACK_GRAPHICS_LIST_OK checks=976",
-        "RENDERSTACK_TEXTURE_LISTS_MANAGED_OK checks=4748"
+        "RENDERSTACK_TEXTURE_LISTS_MANAGED_OK checks=4748",
+        "RENDERSTACK_RENDER_ORDER_OK checks=90",
+        "RENDERSTACK_TEXTURE_ATLAS_MANAGED_OK checks=67673",
+        "RENDERSTACK_PRESENTERS_OK checks=1435",
+        "RENDERSTACK_CAMERA_RESOURCES_OK checks=627"
       ],
       "log": {
-        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-resource-validation\\Debug.log",
-        "bytes": 1898,
-        "sha256": "62bb4225ed07ac2c43ed6da8ca12e3b2b69d798d312e16bb12a1a81dc6a4ce4e"
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-rendering-validation\\Debug.log",
+        "bytes": 2071,
+        "sha256": "9fee9358bf800b4d1e0d17b23d529eb74313dfc8c138a88a00d412eee41e5fd9"
       }
     }
   ],
@@ -217,461 +301,126 @@
     "skipped": 1,
     "errors": 0,
     "failures": 0,
-    "runner": "unittest.defaultTestLoader.discover(tools, pattern=test_*.py), probe metadata fixture and real-artifact graph checks enabled",
     "log": {
-      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-resource-validation\\python-guards.log",
-      "bytes": 22194,
-      "sha256": "519b810f4558f4cb65a43cc58f1907bf3704af4b45b31e36b45d0b30b15e2c4b"
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-rendering-validation\\python-guards.log",
+      "bytes": 22039,
+      "sha256": "c126d13d5f4caaad515a7ef5227c3d125e9cde20d9538b9367936515308ad3e0"
     }
   },
   "formatCheck": {
-    "command": "dotnet csharpier check . --include-generated",
     "status": "passed",
-    "files": 11471,
+    "filesChecked": 11484,
     "log": {
-      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-resource-validation\\format.log",
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-rendering-validation\\format.log",
       "bytes": 32,
-      "sha256": "39b1df03e5b298223122f23eb4d77f86513a78364566800e9fac60db0689f9c0"
+      "sha256": "c45475affa09fe3ec6f3f184d6429745bfc60a35dadbff1349fad8a9c5164736"
     }
   },
   "sourceNativeRebind": {
-    "command": "python tools/refresh_renderstack_leaf_sources.py",
     "status": "passed",
     "methods": 1699,
-    "sourceFilesChangedSinceBaseline": 7,
-    "sourceFingerprintsReboundDuringMilestone": 9,
-    "replayRounds": 2,
-    "logs": [
+    "sourceFilesChangedSinceBaseline": 5,
+    "nativeRebindLog": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-leaf-accessors\\source-revisions\\d5d0564ad681f6a82ff7d469bdee95f267e21bcd708f4903599bd4d99e404847\\native-source-rebind.log",
+      "bytes": 188,
+      "sha256": "8ffc4f65221773878eda8d9a55c35e7c678b9e64b68ec0b539507d1059485b5b"
+    },
+    "managedVerification": [
       {
-        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-leaf-accessors\\source-revisions\\177fa7c313871eba8011b97cad207ef85f977d2bf9327dff753d24d5f8825bf2\\native-source-rebind.log",
-        "bytes": 188,
-        "sha256": "8ffc4f65221773878eda8d9a55c35e7c678b9e64b68ec0b539507d1059485b5b"
+        "configuration": "Release",
+        "methods": 1699,
+        "cases": 9728,
+        "checks": 40204,
+        "status": "passed",
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-leaf-accessors\\source-revisions\\d5d0564ad681f6a82ff7d469bdee95f267e21bcd708f4903599bd4d99e404847\\Release.log",
+          "bytes": 56,
+          "sha256": "563ac531f4d404abb08cabde07298547493001ee3f9b683683b22f1ec274da00"
+        }
       },
       {
-        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-leaf-accessors\\source-revisions\\9e07f4005548d96c5444c9160863843d077d4220cc663f9203b9d139c35091a7\\native-source-rebind.log",
-        "bytes": 188,
-        "sha256": "8ffc4f65221773878eda8d9a55c35e7c678b9e64b68ec0b539507d1059485b5b"
+        "configuration": "Debug",
+        "methods": 1699,
+        "cases": 9728,
+        "checks": 40204,
+        "status": "passed",
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-leaf-accessors\\source-revisions\\d5d0564ad681f6a82ff7d469bdee95f267e21bcd708f4903599bd4d99e404847\\Debug.log",
+          "bytes": 56,
+          "sha256": "563ac531f4d404abb08cabde07298547493001ee3f9b683683b22f1ec274da00"
+        }
       }
     ],
-    "currentInputClosureRecorded": true
-  },
-  "valueStaticClosure": {
-    "methods": 14,
-    "nativeEntryBodies": 321,
-    "reachableFragments": 380,
-    "relocatedSetCurrentTargets": 21,
-    "registeredTailAssociations": 55,
-    "unknownDirectTails": 0,
-    "readonlyMetadataEvidence": {
-      "scope": "Original metadata readonly attributes on the Current return parameter and property; no native execution.",
-      "metadataSha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0",
-      "typeDefinitionIndex": 19994,
-      "propertyIndex": 20813,
-      "propertyToken": "0x1700094E",
-      "getterMethodIndex": 124426,
-      "getterMethodToken": "0x060019C9",
-      "returnTypeContract": {
-        "index": 32559,
-        "kind": "VAR",
-        "attrs": "0x0000",
-        "byref": true,
-        "valuetype": false,
-        "genericParameterIndex": 2502
-      },
-      "getterMethodHasAttributeRange": false,
-      "returnParameter": {
-        "ownerToken": "0x08001116",
-        "rangeIndex": 53464,
-        "rangeTableFileOffset": 25501640,
-        "dataStart": 719164,
-        "dataEndExclusive": 719172,
-        "metadataFileOffset": 13610888,
-        "sizeBytes": 8,
-        "rawBytes": "0101730360000000",
-        "sha256": "0eebd2f0e55a4902d76885a754335765f04aa2e2d924697d990497545db0bf4b",
-        "encodedConstructorIndex": "0x60037301",
-        "constructorMethodIndex": 113024,
-        "constructorDeclaringTypeDefinitionIndex": 18390,
-        "constructor": "System.Runtime.CompilerServices.IsReadOnlyAttribute::.ctor",
-        "constructorArgumentCount": 0,
-        "namedFieldCount": 0,
-        "namedPropertyCount": 0
-      },
-      "property": {
-        "ownerToken": "0x1700094E",
-        "rangeIndex": 53522,
-        "rangeTableFileOffset": 25502104,
-        "dataStart": 719652,
-        "dataEndExclusive": 719660,
-        "metadataFileOffset": 13611376,
-        "sizeBytes": 8,
-        "rawBytes": "0101730360000000",
-        "sha256": "0eebd2f0e55a4902d76885a754335765f04aa2e2d924697d990497545db0bf4b",
-        "encodedConstructorIndex": "0x60037301",
-        "constructorMethodIndex": 113024,
-        "constructorDeclaringTypeDefinitionIndex": 18390,
-        "constructor": "System.Runtime.CompilerServices.IsReadOnlyAttribute::.ctor",
-        "constructorArgumentCount": 0,
-        "namedFieldCount": 0,
-        "namedPropertyCount": 0
-      },
-      "conclusion": "Both the original return parameter and property explicitly carry IsReadOnlyAttribute. An extracted DLL signature lacking its readonly return modifier is incomplete metadata evidence."
-    }
-  },
-  "selectedMathReferenceContracts": {
-    "status": "passed",
-    "proof": {
-      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-math-reference-contracts.json",
-      "bytes": 59092,
-      "sha256": "0f08d48fda313fd1ca857e03b0e274cb36dab97ee9a7207110f111a509730aa2"
+    "currentSourceFingerprintsRechecked": 342,
+    "tool": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\refresh_renderstack_leaf_sources.py",
+      "bytes": 6634,
+      "sha256": "432163da551d488a25f632e0369e53834ea29d641504ba2e31a88999ad87c7d3"
     },
-    "counts": {
-      "assemblies": 2,
-      "types": 7,
-      "methods": 25,
-      "fields": 28
-    },
-    "recompiledForReplay": true,
-    "apiDerivedFromCompiledVerifier": true,
-    "externalBehaviorEquivalenceVerified": false,
-    "sourceProjectTransitiveBoundaryChecked": true,
-    "refreshLog": {
-      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-resource-validation\\math-reference-refresh.log",
-      "bytes": 211,
-      "sha256": "67f6b559c2cac11d995d484fc58f1d7d3fb190802d2f47d997919037b6e25f75"
+    "log": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-rendering-validation\\leaf-refresh.log",
+      "bytes": 112,
+      "sha256": "f7765179cefac02630269837d70d21cd62401a5093ba7724e8335a7f8bdb2fd8"
     }
   },
   "coveragePublication": {
     "status": "passed",
-    "byteForByteIdempotent": true,
-    "proofs": 22,
+    "proofs": 26,
     "sharedFiles": 5,
+    "byteForByteIdempotent": true,
     "tool": {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\update_renderstack_coverage.py",
       "bytes": 18749,
       "sha256": "78a642d5072be3dfd6e6343bb592cdf7cd586a8f84315eab3ce662b8de94ddd8"
     },
     "log": {
-      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-resource-validation\\coverage-publication.json",
-      "bytes": 1681,
-      "sha256": "2139c3b121b4001d94997dd26e1fb0256783286d513f5a8bc2267a8e5abf93db"
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-rendering-validation\\coverage-publication.json",
+      "bytes": 1863,
+      "sha256": "da79b5cb15cf8cbbcb49bbac5f7c5c6a3e29532ff23b19e8138e2a0e605d3f14"
+    }
+  },
+  "currentProofInputAudit": {
+    "status": "passed",
+    "proofs": 27,
+    "recordedFileIdentitiesRechecked": 1073,
+    "uniqueFiles": 403,
+    "tool": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-rendering-validation\\audit-proof-inputs.py",
+      "bytes": 2262,
+      "sha256": "e709f3674757c04ed1a066e87a4c6de4d57482c66896450efae029bf6e755d1d"
+    },
+    "log": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-rendering-validation\\proof-input-audit.json",
+      "bytes": 1618,
+      "sha256": "3c5a21e353f9eb3da649409ed563f6c17d9b1bfe538c150f012293360cf9c394"
+    },
+    "scope": "Every current nonhistorical method proof and both integration proofs are checked recursively. Historical leaf snapshots remain historical; every current leaf source/native/member binding is independently replayed."
+  },
+  "selectedMathReferenceContracts": {
+    "status": "passed",
+    "assemblies": 2,
+    "types": 7,
+    "methods": 25,
+    "fields": 28,
+    "externalBehaviorEquivalenceVerified": false,
+    "proof": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-math-reference-contracts.json",
+      "bytes": 59092,
+      "sha256": "a08a6d5b258e3d1440209151896bf87fae308388f4fc2bd3d41dc8c313e371ad"
+    },
+    "log": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-rendering-validation\\math-reference-refresh.log",
+      "bytes": 211,
+      "sha256": "67f6b559c2cac11d995d484fc58f1d7d3fb190802d2f47d997919037b6e25f75"
     }
   },
   "limitations": [
-    "Original native game code was inspected as bytes and never executed. Complete RenderStack compilation/rendering remains unresolved.",
-    "Actual recovered collection source executes with explicit Unity/GPU/native-container dependency fixtures. Full engine, driver, resource-handle, ABI, allocator and external BCL implementation equivalence are not established.",
-    "GPU resource failures and callback/comparer reentrancy tests retain caller-visible partial effects; they do not claim additional real engine callbacks, device behavior or safe arbitrary concurrent mutation.",
-    "Generic zero FieldOffset annotations remain navigation placeholders. Concrete native generic variants, metadata size records and fullyshared dynamic SizeOf contexts are retained separately; one universal native layout is not invented.",
-    "Native zero-capacity/overflow doubling loops are retained with static closed-loop witnesses; those nonterminating cases are not executed or replaced by new guards.",
-    "Seven search intrinsic/Burst dispatch helpers remain explicit unknowns. Renderer orchestration, texture atlases, GPU resource implementations and effect-specific bodies remain unresolved."
-  ],
-  "affectedTypes": 399,
-  "protectedSourceFiles": 368,
-  "sourceMethodPartition": {
-    "reviewed": 10251,
-    "explicitUnknown": 99457,
-    "preservedUnreviewedDeclarations": 5892,
-    "total": 115600
-  },
-  "newRecoveryBatch": [
-    {
-      "proof": {
-        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-storage-recovery.json",
-        "bytes": 58452,
-        "sha256": "3f20f5f88bce07b5c3f8039325491c45e613b28fdaeacf8f6e1771c5e91aef05"
-      },
-      "newlyRecoveredConcreteBodies": 26,
-      "checksPerConfiguration": 13722,
-      "newFullyReviewedTypes": 2
-    },
-    {
-      "proof": {
-        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-constant-buffer-recovery.json",
-        "bytes": 74549,
-        "sha256": "b0e1ce8a7063f99410a0504a1e95c10a2f4e3ee16508443cd770c71d90e03ab0"
-      },
-      "newlyRecoveredConcreteBodies": 19,
-      "checksPerConfiguration": 246,
-      "newFullyReviewedTypes": 1
-    },
-    {
-      "proof": {
-        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-graphics-list-recovery.json",
-        "bytes": 102433,
-        "sha256": "8867b4b42c7e09739ffc1185c8ed690a810f02e31a7c9f9b3eb5b7b6d213d582"
-      },
-      "newlyRecoveredConcreteBodies": 32,
-      "checksPerConfiguration": 976,
-      "newFullyReviewedTypes": 2
-    },
-    {
-      "proof": {
-        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-texture-lists-recovery.json",
-        "bytes": 87467,
-        "sha256": "71ade46de1dc8052048d0f354c7dbc9d17d8e7183a645e81266d7ad36d1dced0"
-      },
-      "newlyRecoveredConcreteBodies": 38,
-      "checksPerConfiguration": 4748,
-      "newFullyReviewedTypes": 4
-    }
-  ],
-  "workspaceAuditLog": {
-    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-resource-validation\\workspace-audit.log",
-    "bytes": 1096,
-    "sha256": "b7a3ea1413cc43b23e903b8118850e4acd2916367c2b01e168f5c40df33f7b12"
-  },
-  "spatialSearchIntegration": {
-    "status": "passed",
-    "proof": {
-      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-spatial-data-integration.json",
-      "bytes": 8302,
-      "sha256": "82b0dbaef63f6e4e93265da9b511303f9b0e119ba5c000d59256df1c38762947"
-    },
-    "checksPerConfiguration": 913,
-    "promotedOriginalMethods": 0,
-    "scope": "Actual recovered VolumeSpatialData calls actual recovered FastBoundingSearch managed fallback. Geometry, jobs, native storage and engine values remain explicit fixtures. Enabled Burst still reaches an explicit unrecovered resolver."
-  },
-  "originalPredicateEnumeration": {
-    "status": "passed",
-    "nativeProof": {
-      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-volume-property-native.json",
-      "bytes": 471396,
-      "sha256": "63274d323ef0904c1e58cca3b4c67c866115e37956c71cbc4d2162962e19bf0b"
-    },
-    "retainedAnyDependencyBodies": 4,
-    "scope": "Original Any<ImageEffectProfileBase> registration, metadata identity, enumerator dispatch, disposal and FH4 cleanup are retained. Explicit source enumeration preserves original List version checks and short-circuit behavior; modern .NET span optimization is not used."
-  },
-  "typedDependencyFailure": {
-    "status": "passed",
-    "nativeProof": {
-      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-property-set-native.json",
-      "bytes": 2234601,
-      "sha256": "949ff9b38cd9bb330caa7b8ce8a639a9090842c8a7c8613b2689f0ea9593d845"
-    },
-    "scope": "Original MSVC FH4 try/catch records, RTTI, filter instructions and continuation establish the MissingDependencyException-only recovery path; unrelated exceptions propagate."
-  },
-  "boundingSearchFallback": {
-    "status": "passed",
-    "proof": {
-      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-bounding-search-recovery.json",
-      "bytes": 70247,
-      "sha256": "24fa56ea74292163ddef249515acace26a59a50e80e92f154698e2350f2df36f"
-    },
-    "remainingUnknownBodies": 6,
-    "scope": "Scalar/SSE fallback, updates, jobs and lifecycle are checked against retained native bodies. Two erased intrinsic bodies and four Burst function-pointer initialization helpers remain explicit unknowns."
-  },
-  "volumeComponentsIntegration": {
-    "status": "passed",
-    "proof": {
-      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-volume-components-integration.json",
-      "bytes": 7786,
-      "sha256": "42dfa3c40e39114491697dc9a85b3719c9e7b5f8bf134855adbf6f5fcb6f6613"
-    },
-    "checksPerConfiguration": 23,
-    "promotedOriginalMethods": 0,
-    "scope": "Actual RenderStackVolume, Zone, PlayerVolume and GlobalVolume execute unchanged together. Lifecycle, hierarchy binding and base Add/Remove retain callback/failure order. Engine geometry/property/registry/system calls remain explicit boundaries."
-  },
-  "searchStorageIntegration": {
-    "status": "passed",
-    "proof": {
-      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-search-storage-recovery.json",
-      "bytes": 54705,
-      "sha256": "29702b6bbaee4d01a7f2bfdfbfeabc014393453847ef54985d96a7a2e42496ef"
-    },
-    "checksPerConfiguration": 725003,
-    "includedInStorageVerifierChecks": 778976,
-    "promotedAdditionalOriginalMethods": 0,
-    "scope": "Actual recovered FastBoundingSearch executes with actual recovered AabbStreams and SearchHits for scalar/SSE and chunked fallback, including reverse completion and up to100003 records. Unity allocation, containers, math, Burst state and scheduling remain fixtures. Store8 and the six FastBounding intrinsic/dispatch helpers remain unknown."
-  },
-  "volumeSystemCleanupAndInitialization": {
-    "status": "passed",
-    "proof": {
-      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-volume-system-recovery.json",
-      "bytes": 73021,
-      "sha256": "f52483aa35a4b61b61d57e172dca9dc9a61f627ad98104021750bd4225060628"
-    },
-    "nativeProof": {
-      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-volume-system-native.json",
-      "bytes": 904507,
-      "sha256": "93726395352b0bbacf203ed45f8cbfd5959f9be63078a42113d2d556bc1738b1"
-    },
-    "newBodies": 34,
-    "completeMethods": 37,
-    "completeFields": 31,
-    "contractMutationGuards": [
-      {
-        "mutation": "type flags",
-        "status": "rejected"
-      },
-      {
-        "mutation": "type attributes",
-        "status": "rejected"
-      },
-      {
-        "mutation": "method flags",
-        "status": "rejected"
-      },
-      {
-        "mutation": "method attributes",
-        "status": "rejected"
-      },
-      {
-        "mutation": "field flags",
-        "status": "rejected"
-      },
-      {
-        "mutation": "constructor default",
-        "status": "rejected"
-      }
-    ],
-    "scope": "Native FH4 metadata and cleanup actions retain profiler and previous-property-set disposal on failure. Guarded static field initializers preserve the original BeforeFieldInit flag and generated static constructor identity."
-  },
-  "fieldDeclarationRegressionGuard": {
-    "status": "passed",
-    "tests": 4,
-    "testSource": {
-      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\test_renderstack_leaf_source_fields.py",
-      "bytes": 1735,
-      "sha256": "46f9ba1141e27524cf6f019defe1708b6dfa0c9cb6724a394827d191583a3771"
-    },
-    "reader": {
-      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_leaf_accessors.py",
-      "bytes": 17622,
-      "sha256": "0aacfeca7d6ebd8496a9574cbbdd803136ce620331756b5922b67f985a8dbb93"
-    },
-    "scope": "Initialized field declarations retain leaf field ownership; expression-bodied properties and methods are rejected. All1699 existing native leaf bindings are independently replayed afterward."
-  },
-  "newProofInputAudit": {
-    "status": "passed",
-    "proofs": 23,
-    "recordedFileIdentitiesRechecked": 817,
-    "log": {
-      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-resource-validation\\proof-input-audit.json",
-      "bytes": 804,
-      "sha256": "67bea2f45421ef12fb1248459b1b9096181216a35d2fdce8f18d8b9dac4fa8c6"
-    },
-    "scope": "All path/hash records in every current nonhistorical method proof and both integration proofs match retained bytes after final replay; leaf historical fingerprints remain historical and current leaf inputs/source are separately rebound."
-  },
-  "baselineCommit": "105bb7c1d3f0c4a4825c3986dec207b236b30e3d",
-  "restoredEarlierNativeDefaults": {
-    "parameters": 8,
-    "newBodyPromotions": 0,
-    "methods": [
-      {
-        "method": "RenderStackVolume.BindZones",
-        "parameters": [
-          "excluded"
-        ],
-        "proof": {
-          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-volume-base-recovery.json",
-          "bytes": 52657,
-          "sha256": "1e4bed7304ec1663fbc45fecea277df9b691cdd7d2e1ff129a14588adf6428d6"
-        }
-      },
-      {
-        "method": "RenderStackVolumeSystem..ctor",
-        "parameters": [
-          "source"
-        ],
-        "proof": {
-          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-volume-system-recovery.json",
-          "bytes": 73021,
-          "sha256": "f52483aa35a4b61b61d57e172dca9dc9a61f627ad98104021750bd4225060628"
-        }
-      },
-      {
-        "method": "RenderStackVolumeZone.Bind",
-        "parameters": [
-          "excluded"
-        ],
-        "proof": {
-          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-volume-components-recovery.json",
-          "bytes": 51085,
-          "sha256": "9ddc1cbac65b8b17e7157b8a98047f1ed75445ac0e33377eaa263045da0df9cb"
-        }
-      },
-      {
-        "method": "RenderStackVolumeZone.FindVolume",
-        "parameters": [
-          "excluded"
-        ],
-        "proof": {
-          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-volume-components-recovery.json",
-          "bytes": 51085,
-          "sha256": "9ddc1cbac65b8b17e7157b8a98047f1ed75445ac0e33377eaa263045da0df9cb"
-        }
-      },
-      {
-        "method": "VolumePropertyState.Binding<T>..ctor",
-        "parameters": [
-          "collect",
-          "select"
-        ],
-        "proof": {
-          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-bindings-recovery.json",
-          "bytes": 177868,
-          "sha256": "4caf091fd0761f10ac98d4e67698a9609b116e16af2bdfcb7da48b8fe78cf8a2"
-        }
-      },
-      {
-        "method": "FastBoundingSearch..ctor",
-        "parameters": [
-          "allocator"
-        ],
-        "proof": {
-          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-bounding-search-recovery.json",
-          "bytes": 70247,
-          "sha256": "24fa56ea74292163ddef249515acace26a59a50e80e92f154698e2350f2df36f"
-        }
-      },
-      {
-        "method": "FastBoundingSearch.ScheduleFind",
-        "parameters": [
-          "dep"
-        ],
-        "proof": {
-          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-bounding-search-recovery.json",
-          "bytes": 70247,
-          "sha256": "24fa56ea74292163ddef249515acace26a59a50e80e92f154698e2350f2df36f"
-        }
-      }
-    ],
-    "scope": "Matching original parameterDefaultValues rows restore eight missing source defaults. Explicit null/default-struct sentinels and Allocator.Persistent4 are preserved with exact Optional|HasDefault flags; only missing extracted-DLL Constant rows are repaired for declaration comparison."
-  },
-  "resourceCollectionBoundary": {
-    "status": "passed",
-    "scope": "Actual recovered generic storage, constant buffers, graphics lists/native-array helpers and four texture-list types execute in their maintained verifier projects. Engine/GPU/native-array/texture/sizeof calls remain explicitly recording dependency fixtures. No GPU/client/native code executes.",
-    "checksPerConfiguration": 19692,
-    "nativeGenericEntries": {
-      "storage": 26,
-      "constantBuffer": 105,
-      "graphicsListAndNativeArrayUtils": 166
-    },
-    "proofs": [
-      {
-        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-storage-recovery.json",
-        "bytes": 58452,
-        "sha256": "3f20f5f88bce07b5c3f8039325491c45e613b28fdaeacf8f6e1771c5e91aef05"
-      },
-      {
-        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-constant-buffer-recovery.json",
-        "bytes": 74549,
-        "sha256": "b0e1ce8a7063f99410a0504a1e95c10a2f4e3ee16508443cd770c71d90e03ab0"
-      },
-      {
-        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-graphics-list-recovery.json",
-        "bytes": 102433,
-        "sha256": "8867b4b42c7e09739ffc1185c8ed690a810f02e31a7c9f9b3eb5b7b6d213d582"
-      },
-      {
-        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-texture-lists-recovery.json",
-        "bytes": 87467,
-        "sha256": "71ade46de1dc8052048d0f354c7dbc9d17d8e7183a645e81266d7ad36d1dced0"
-      }
-    ]
-  },
-  "formattingRepair": {
-    "status": "passed",
-    "scope": "The component publisher now writes UTF-8/LF explicitly. Two earlier component files were normalized without C# semantic changes, then component/base/integration checks and the complete leaf/native rebind were replayed against final source."
-  }
+    "Original native/client/GPU code is inspected offline and never executed. Complete RenderStack compilation/rendering remains unresolved.",
+    "Actual recovered ordering, atlas, presenter and camera-resource sources execute in maintained verifiers. Unity/GPU/native-array/profiler/resource operations use explicit recording boundaries. Full engine, driver, ABI, allocator and rendering equivalence are not established.",
+    "Presenter tests execute the actual CameraTarget dependency; DynamicRenderTarget and SafeDestroy remain explicitly recorded boundaries in that verifier. The camera-resource verifier executes actual DynamicRenderTarget, ConstantBuffer and the three recovered Utils bodies; the remaining Utils methods stay explicit unknowns.",
+    "Camera floating-point matrix/tangent helper algorithms, native tables, constants and field layouts are retained as static evidence. Host math implementations and exceptional/NaN payload rounding are not claimed to be original CRT implementation equivalents.",
+    "Original declaration contracts bind logical type/member tokens, fields, signatures, flags, defaults and narrow compiler-generated representations. These identities do not promise original physical source paths or compiled machine-code identity.",
+    "Ordinary host List/Dictionary/HashSet/LINQ behavior supplies collection semantics. Original AOT sort stability, inconsistent comparers, native-wrapper aliasing and arbitrary concurrent mutation are not established.",
+    "Seven intrinsic/Burst search helpers, broader renderer orchestration and effect-specific implementation remain unresolved. Native zero-capacity/overflow capacity-loop witnesses remain static rather than executed."
+  ]
 }

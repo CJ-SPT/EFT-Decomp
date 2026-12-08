@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// REIMPLEMENTED GAME SOURCE. Original render-order bodies and declarations reviewed.
+// Evidence: evidence/renderstack-render-order-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -16,6 +16,7 @@ public class InjectionPoint : ScriptableObject
     [Address(RVA = "0x9624C0", Offset = "0x960EC0", VA = "0x1809624C0")]
     public InjectionPoint()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018D4 token=0x60018D4 RVA=0x9624C0");
+        // Reimplemented token=0x060018D4 nativeRVA=0x9624C0.
+        // Evidence: evidence/renderstack-render-order-native.json.
     }
 }

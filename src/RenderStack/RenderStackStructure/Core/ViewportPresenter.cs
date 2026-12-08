@@ -1,8 +1,7 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// REIMPLEMENTED GAME SOURCE. Native-backed presenter and direct-helper behavior.
+// Evidence: evidence/renderstack-presenters-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
-using System;
 using Il2CppDummyDll;
 using UnityEngine;
 using UnityEngine.Rendering;
@@ -14,11 +13,13 @@ internal sealed class ViewportPresenter : IPresenter
 {
     [Token(Token = "0x40018C2")]
     [MetadataOffset(Offset = "0x1C3745")]
-    private const CameraEvent PresentEvent = default(CameraEvent);
+    private const CameraEvent PresentEvent = CameraEvent.AfterImageEffects;
 
     [Token(Token = "0x40018C3")]
     [FieldOffset(Offset = "0x0")]
-    private static readonly Rect FullViewport;
+    // Reimplemented token=0x06001920 nativeRVA=0x4A7E550; implicit static initializer preserves BeforeFieldInit.
+    // Evidence: evidence/renderstack-presenters-recovery.json.
+    private static readonly Rect FullViewport = new Rect(0f, 0f, 1f, 1f);
 
     [Token(Token = "0x40018C4")]
     [FieldOffset(Offset = "0x10")]
@@ -49,83 +50,143 @@ internal sealed class ViewportPresenter : IPresenter
     {
         [Token(Token = "0x6001915")]
         [Address(RVA = "0x4A7D930", Offset = "0x4A7C330", VA = "0x184A7D930", Slot = "4")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001915 token=0x6001915 RVA=0x4A7D930"); }
+        get
+        {
+            // Reimplemented token=0x06001915; native variants in evidence/renderstack-presenters-native.json.
+            // Evidence: evidence/renderstack-presenters-recovery.json.
+            if (_isUpscaling)
+            {
+                return IsRenderingToDisplay() ? GetDisplaySize() : _screenSize;
+            }
+            return new Vector2Int(_camera.pixelWidth, _camera.pixelHeight);
+        }
     }
 
     [Token(Token = "0x6001916")]
     [Address(RVA = "0x4A7D9E0", Offset = "0x4A7C3E0", VA = "0x184A7D9E0")]
     public ViewportPresenter(Camera camera)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001916 token=0x6001916 RVA=0x4A7D9E0");
+        // Reimplemented token=0x06001916; native variants in evidence/renderstack-presenters-native.json.
+        // Evidence: evidence/renderstack-presenters-recovery.json.
+        _camera = camera;
+        _presentBuffer = new CommandBuffer { name = "[rs] Present" };
     }
 
     [Token(Token = "0x6001917")]
     [Address(RVA = "0x4A7DB40", Offset = "0x4A7C540", VA = "0x184A7DB40", Slot = "5")]
     public void Dispose()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001917 token=0x6001917 RVA=0x4A7DB40");
+        // Reimplemented token=0x06001917; native variants in evidence/renderstack-presenters-native.json.
+        // Evidence: evidence/renderstack-presenters-recovery.json.
+        Detach();
+        _presentBuffer.Dispose();
     }
 
     [Token(Token = "0x6001918")]
     [Address(RVA = "0x4A7DB70", Offset = "0x4A7C570", VA = "0x184A7DB70", Slot = "6")]
     public void SetUpscaler(IUpscaler upscaler)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001918 token=0x6001918 RVA=0x4A7DB70");
+        // Reimplemented token=0x06001918; native variants in evidence/renderstack-presenters-native.json.
+        // Evidence: evidence/renderstack-presenters-recovery.json.
+        _screenSize = ScreenSize;
+        Detach();
+        _upscaler = upscaler;
+        _isUpscaling = !upscaler.IsEmpty();
+        if (_isUpscaling)
+        {
+            _camera.AddCommandBuffer(PresentEvent, _presentBuffer);
+            ApplyViewport();
+        }
     }
 
     [Token(Token = "0x6001919")]
     [Address(RVA = "0x4A7DCF0", Offset = "0x4A7C6F0", VA = "0x184A7DCF0", Slot = "7")]
     public void Render()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001919 token=0x6001919 RVA=0x4A7DCF0");
+        // Reimplemented token=0x06001919; native variants in evidence/renderstack-presenters-native.json.
+        // Evidence: evidence/renderstack-presenters-recovery.json.
+        if (_isUpscaling)
+        {
+            _presentBuffer.Clear();
+            _isPresenting = _camera.targetTexture == null;
+            if (_isPresenting)
+            {
+                Present();
+            }
+        }
     }
 
     [Token(Token = "0x600191A")]
     [Address(RVA = "0x4A7DE60", Offset = "0x4A7C860", VA = "0x184A7DE60", Slot = "8")]
     public void PostRender()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600191A token=0x600191A RVA=0x4A7DE60");
+        // Reimplemented token=0x0600191A; native variants in evidence/renderstack-presenters-native.json.
+        // Evidence: evidence/renderstack-presenters-recovery.json.
+        if (_isPresenting)
+        {
+            ApplyViewport();
+        }
     }
 
     [Token(Token = "0x600191B")]
     [Address(RVA = "0x26CA8E0", Offset = "0x26C92E0", VA = "0x1826CA8E0")]
     private static Vector2Int GetDisplaySize()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600191B token=0x600191B RVA=0x26CA8E0");
+        // Reimplemented token=0x0600191B; native variants in evidence/renderstack-presenters-native.json.
+        // Evidence: evidence/renderstack-presenters-recovery.json.
+        return new Vector2Int(Screen.width, Screen.height);
     }
 
     [Token(Token = "0x600191C")]
     [Address(RVA = "0x4A7DE70", Offset = "0x4A7C870", VA = "0x184A7DE70")]
     private bool IsRenderingToDisplay()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600191C token=0x600191C RVA=0x4A7DE70");
+        // Reimplemented token=0x0600191C; native variants in evidence/renderstack-presenters-native.json.
+        // Evidence: evidence/renderstack-presenters-recovery.json.
+        return _isPresenting && ReferenceEquals(Camera.current, _camera);
     }
 
     [Token(Token = "0x600191D")]
     [Address(RVA = "0x4A7DEA0", Offset = "0x4A7C8A0", VA = "0x184A7DEA0")]
     private void Present()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600191D token=0x600191D RVA=0x4A7DEA0");
+        // Reimplemented token=0x0600191D; native variants in evidence/renderstack-presenters-native.json.
+        // Evidence: evidence/renderstack-presenters-recovery.json.
+        _screenSize = GetDisplaySize();
+        _presentBuffer.SetRenderTarget(BuiltinRenderTextureType.CameraTarget);
+        _presentBuffer.SetViewport(new Rect(0f, 0f, _screenSize.x, _screenSize.y));
+        _presentBuffer.Blit((RenderTexture)_upscaler.HighResTarget, BuiltinRenderTextureType.CurrentActive);
     }
 
     [Token(Token = "0x600191E")]
     [Address(RVA = "0x4A7E090", Offset = "0x4A7CA90", VA = "0x184A7E090")]
     private void ApplyViewport()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600191E token=0x600191E RVA=0x4A7E090");
+        // Reimplemented token=0x0600191E; native variants in evidence/renderstack-presenters-native.json.
+        // Evidence: evidence/renderstack-presenters-recovery.json.
+        Vector2Int size = _upscaler.LowResTarget.Size;
+        float width = (float)size.x / _screenSize.x;
+        float height = (float)size.y / _screenSize.y;
+        Rect viewport = new Rect(0f, 0f, width, height);
+        Rect current = _camera.rect;
+        if (current.x != 0f || current.y != 0f || current.width != width || current.height != height)
+        {
+            _camera.rect = viewport;
+        }
     }
 
     [Token(Token = "0x600191F")]
     [Address(RVA = "0x4A7E370", Offset = "0x4A7CD70", VA = "0x184A7E370")]
     private void Detach()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600191F token=0x600191F RVA=0x4A7E370");
-    }
-
-    [Token(Token = "0x6001920")]
-    [Address(RVA = "0x4A7E550", Offset = "0x4A7CF50", VA = "0x184A7E550")]
-    static ViewportPresenter()
-    {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001920 token=0x6001920 RVA=0x4A7E550");
+        // Reimplemented token=0x0600191F; native variants in evidence/renderstack-presenters-native.json.
+        // Evidence: evidence/renderstack-presenters-recovery.json.
+        if (_isUpscaling && _camera)
+        {
+            _camera.RemoveCommandBuffer(PresentEvent, _presentBuffer);
+            _camera.rect = FullViewport;
+        }
+        _isUpscaling = false;
+        _isPresenting = false;
     }
 }

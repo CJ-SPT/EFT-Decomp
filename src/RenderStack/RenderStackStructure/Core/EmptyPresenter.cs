@@ -1,8 +1,7 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// REIMPLEMENTED GAME SOURCE. Native-backed presenter and direct-helper behavior.
+// Evidence: evidence/renderstack-presenters-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
-using System;
 using Il2CppDummyDll;
 using UnityEngine;
 
@@ -20,41 +19,52 @@ public class EmptyPresenter : IPresenter
     {
         [Token(Token = "0x60018FA")]
         [Address(RVA = "0x49F7DF0", Offset = "0x49F67F0", VA = "0x1849F7DF0", Slot = "4")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018FA token=0x60018FA RVA=0x49F7DF0"); }
+        get
+        {
+            // Reimplemented token=0x060018FA; native variants in evidence/renderstack-presenters-native.json.
+            // Evidence: evidence/renderstack-presenters-recovery.json.
+            return new Vector2Int(_camera.pixelWidth, _camera.pixelHeight);
+        }
     }
 
     [Token(Token = "0x60018FB")]
     [Address(RVA = "0x700780", Offset = "0x6FF180", VA = "0x180700780")]
     public EmptyPresenter(Camera camera)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018FB token=0x60018FB RVA=0x700780");
+        // Reimplemented token=0x060018FB; native variants in evidence/renderstack-presenters-native.json.
+        // Evidence: evidence/renderstack-presenters-recovery.json.
+        _camera = camera;
     }
 
     [Token(Token = "0x60018FC")]
     [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000", Slot = "5")]
     public void Dispose()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018FC token=0x60018FC RVA=0x6C2000");
+        // Reimplemented token=0x060018FC; native variants in evidence/renderstack-presenters-native.json.
+        // Evidence: evidence/renderstack-presenters-recovery.json.
     }
 
     [Token(Token = "0x60018FD")]
     [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000", Slot = "6")]
     public void SetUpscaler(IUpscaler upscaler)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018FD token=0x60018FD RVA=0x6C2000");
+        // Reimplemented token=0x060018FD; native variants in evidence/renderstack-presenters-native.json.
+        // Evidence: evidence/renderstack-presenters-recovery.json.
     }
 
     [Token(Token = "0x60018FE")]
     [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000", Slot = "7")]
     public void Render()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018FE token=0x60018FE RVA=0x6C2000");
+        // Reimplemented token=0x060018FE; native variants in evidence/renderstack-presenters-native.json.
+        // Evidence: evidence/renderstack-presenters-recovery.json.
     }
 
     [Token(Token = "0x60018FF")]
     [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000", Slot = "8")]
     public void PostRender()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018FF token=0x60018FF RVA=0x6C2000");
+        // Reimplemented token=0x060018FF; native variants in evidence/renderstack-presenters-native.json.
+        // Evidence: evidence/renderstack-presenters-recovery.json.
     }
 }

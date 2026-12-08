@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// REIMPLEMENTED GAME SOURCE. Original render-order bodies and declarations reviewed.
+// Evidence: evidence/renderstack-render-order-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -20,20 +20,32 @@ public class UnityCameraHandle : ICameraHandle
     [Address(RVA = "0x700780", Offset = "0x6FF180", VA = "0x180700780")]
     public UnityCameraHandle(Camera camera)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019C4 token=0x60019C4 RVA=0x700780");
+        // Reimplemented token=0x060019C4 nativeRVA=0x700780.
+        // Evidence: evidence/renderstack-render-order-native.json.
+        _camera = camera;
     }
 
     [Token(Token = "0x60019C5")]
     [Address(RVA = "0x4A88EC0", Offset = "0x4A878C0", VA = "0x184A88EC0", Slot = "4")]
     public void RemoveCommandBuffer(CameraEvent cameraEvent, CommandBuffer buffer)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019C5 token=0x60019C5 RVA=0x4A88EC0");
+        // Reimplemented token=0x060019C5 nativeRVA=0x4A88EC0.
+        // Evidence: evidence/renderstack-render-order-native.json.
+        if (_camera != null)
+        {
+            _camera.RemoveCommandBuffer(cameraEvent, buffer);
+        }
     }
 
     [Token(Token = "0x60019C6")]
     [Address(RVA = "0x4A88FC0", Offset = "0x4A879C0", VA = "0x184A88FC0", Slot = "5")]
     public void AddCommandBuffer(CameraEvent cameraEvent, CommandBuffer buffer)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019C6 token=0x60019C6 RVA=0x4A88FC0");
+        // Reimplemented token=0x060019C6 nativeRVA=0x4A88FC0.
+        // Evidence: evidence/renderstack-render-order-native.json.
+        if (_camera != null)
+        {
+            _camera.AddCommandBuffer(cameraEvent, buffer);
+        }
     }
 }

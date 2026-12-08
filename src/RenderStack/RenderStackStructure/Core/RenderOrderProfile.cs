@@ -1,9 +1,10 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// REIMPLEMENTED GAME SOURCE. Original render-order bodies and declarations reviewed.
+// Evidence: evidence/renderstack-render-order-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using Il2CppDummyDll;
 using UnityEngine;
 
@@ -23,20 +24,30 @@ public class RenderOrderProfile : ScriptableObject
     {
         [Token(Token = "0x60018EB")]
         [Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018EB token=0x60018EB RVA=0x765DD0"); }
+        get
+        {
+            // Reimplemented token=0x060018EB nativeRVA=0x765DD0.
+            // Evidence: evidence/renderstack-render-order-native.json.
+            return _collections;
+        }
     }
 
     [Token(Token = "0x60018EC")]
     public static T Create<T>(IEnumerable<InjectionEventData> collections)
         where T : RenderOrderProfile
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018EC token=0x60018EC RVA=unavailable");
+        // Reimplemented token=0x060018EC nativeRVA=0x2C75460.
+        // Evidence: evidence/renderstack-render-order-native.json.
+        T profile = CreateInstance<T>();
+        profile._collections = collections.ToArray();
+        return profile;
     }
 
     [Token(Token = "0x60018ED")]
     [Address(RVA = "0x9624C0", Offset = "0x960EC0", VA = "0x1809624C0")]
     public RenderOrderProfile()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018ED token=0x60018ED RVA=0x9624C0");
+        // Reimplemented token=0x060018ED nativeRVA=0x9624C0.
+        // Evidence: evidence/renderstack-render-order-native.json.
     }
 }

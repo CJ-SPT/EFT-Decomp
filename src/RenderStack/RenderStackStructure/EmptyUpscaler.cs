@@ -1,8 +1,7 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+// REIMPLEMENTED GAME SOURCE. Native-backed presenter helper with retained reviewed leaves.
+// Evidence: evidence/renderstack-presenters-recovery.json; evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
-using System;
 using Il2CppDummyDll;
 using RenderStackStructure.Core;
 using UnityEngine;
@@ -43,7 +42,12 @@ public class EmptyUpscaler : IUpscaler
     {
         [Token(Token = "0x600007E")]
         [Address(RVA = "0x6C36F0", Offset = "0x6C20F0", VA = "0x1806C36F0", Slot = "6")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600007E token=0x600007E RVA=0x6C36F0"); }
+        get
+        {
+            // Reimplemented token=0x0600007E; native variants in evidence/renderstack-presenters-native.json.
+            // Evidence: evidence/renderstack-presenters-recovery.json.
+            return DepthTextureMode.None;
+        }
     }
 
     [Token(Token = "0x17000029")]
@@ -72,34 +76,39 @@ public class EmptyUpscaler : IUpscaler
     [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000", Slot = "9")]
     public void PrepareRender(FeatureContext featureContext)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000081 token=0x6000081 RVA=0x6C2000");
+        // Reimplemented token=0x06000081; native variants in evidence/renderstack-presenters-native.json.
+        // Evidence: evidence/renderstack-presenters-recovery.json.
     }
 
     [Token(Token = "0x6000082")]
     [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000", Slot = "10")]
     public void Render(FeatureContext featureContext)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000082 token=0x6000082 RVA=0x6C2000");
+        // Reimplemented token=0x06000082; native variants in evidence/renderstack-presenters-native.json.
+        // Evidence: evidence/renderstack-presenters-recovery.json.
     }
 
     [Token(Token = "0x6000083")]
     [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000", Slot = "11")]
     public void Dispose()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000083 token=0x6000083 RVA=0x6C2000");
+        // Reimplemented token=0x06000083; native variants in evidence/renderstack-presenters-native.json.
+        // Evidence: evidence/renderstack-presenters-recovery.json.
     }
 
     [Token(Token = "0x6000084")]
     [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000", Slot = "12")]
     public void NotifySizeChanged(Vector2Int newSize)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000084 token=0x6000084 RVA=0x6C2000");
+        // Reimplemented token=0x06000084; native variants in evidence/renderstack-presenters-native.json.
+        // Evidence: evidence/renderstack-presenters-recovery.json.
     }
 
     [Token(Token = "0x6000085")]
     [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
     public EmptyUpscaler()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000085 token=0x6000085 RVA=0x6C2000");
+        // Reimplemented token=0x06000085; native variants in evidence/renderstack-presenters-native.json.
+        // Evidence: evidence/renderstack-presenters-recovery.json.
     }
 }

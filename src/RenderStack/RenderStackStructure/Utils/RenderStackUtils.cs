@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed camera-resource lifetime helpers; other members remain unresolved.
+// Evidence: evidence/renderstack-camera-resources-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -30,7 +30,7 @@ public static class RenderStackUtils
 
     [Token(Token = "0x4001268")]
     [Il2CppDummyDll.FieldOffset(Offset = "0x0")]
-    private static readonly int MainTexId;
+    private static readonly int MainTexId = Shader.PropertyToID("_MainTex");
 
     [Token(Token = "0x4001269")]
     [Il2CppDummyDll.FieldOffset(Offset = "0x8")]
@@ -38,7 +38,7 @@ public static class RenderStackUtils
 
     [Token(Token = "0x400126A")]
     [Il2CppDummyDll.FieldOffset(Offset = "0x10")]
-    public static USE_PROJ UseProj;
+    public static USE_PROJ UseProj = USE_PROJ.OFFSETED;
 
     [Token(Token = "0x17000743")]
     public static float CurrentTime
@@ -207,14 +207,33 @@ public static class RenderStackUtils
     [Address(RVA = "0x4B79770", Offset = "0x4B78170", VA = "0x184B79770")]
     public static void ReleaseAndDestroyRt(ref RenderTexture texture)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060012A4 token=0x60012A4 RVA=0x4B79770");
+        // Reimplemented token=0x060012A4 nativeRVA=0x4B79770.
+        // Evidence: evidence/renderstack-camera-resources-recovery.json.
+        if (texture)
+        {
+            texture.Release();
+            SafeDestroy(texture);
+            texture = null;
+        }
     }
 
     [Token(Token = "0x60012A5")]
     [Address(RVA = "0x4B798E0", Offset = "0x4B782E0", VA = "0x184B798E0")]
     public static void SafeDestroy(UnityEngine.Object obj)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060012A5 token=0x60012A5 RVA=0x4B798E0");
+        // Reimplemented token=0x060012A5 nativeRVA=0x4B798E0.
+        // Evidence: evidence/renderstack-camera-resources-recovery.json.
+        if (obj)
+        {
+            if (Application.isPlaying)
+            {
+                UnityEngine.Object.Destroy(obj);
+            }
+            else
+            {
+                UnityEngine.Object.DestroyImmediate(obj);
+            }
+        }
     }
 
     [Token(Token = "0x60012A6")]
@@ -238,10 +257,7 @@ public static class RenderStackUtils
         throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060012A8 token=0x60012A8 RVA=0xFE1490");
     }
 
-    [Token(Token = "0x60012A9")]
-    [Address(RVA = "0x4B79AD0", Offset = "0x4B784D0", VA = "0x184B79AD0")]
-    static RenderStackUtils()
-    {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060012A9 token=0x60012A9 RVA=0x4B79AD0");
-    }
+    // Original generated static initializer: token=0x060012A9, nativeRVA=0x4B79AD0.
+    // Field initializers preserve its two assignments and original BeforeFieldInit declaration.
+    // Evidence: evidence/renderstack-camera-resources-recovery.json.
 }

@@ -1,5 +1,5 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+// RECONSTRUCTED GAME SOURCE. Original declarations and native-backed camera resource methods.
+// Evidence: evidence/renderstack-camera-resources-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -43,7 +43,12 @@ public sealed class CameraConstantBuffer
     {
         [Token(Token = "0x600197A")]
         [Address(RVA = "0x747140", Offset = "0x745B40", VA = "0x180747140")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600197A token=0x600197A RVA=0x747140"); }
+        get
+        {
+            // Reimplemented token=0x0600197A nativeRVA=0x747140.
+            // Evidence: evidence/renderstack-camera-resources-recovery.json.
+            return _buffer;
+        }
     }
 
     [Token(Token = "0x17000939")]
@@ -65,38 +70,68 @@ public sealed class CameraConstantBuffer
         [Token(Token = "0x600197C")]
         [Address(RVA = "0x12EF890", Offset = "0x12EE290", VA = "0x1812EF890")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600197C token=0x600197C RVA=0x12EF890"); }
+        get
+        {
+            // Reimplemented token=0x0600197C nativeRVA=0x12EF890.
+            // Evidence: evidence/renderstack-camera-resources-recovery.json.
+            return Position__BackingField;
+        }
         [Token(Token = "0x600197D")]
         [Address(RVA = "0x1B8CF80", Offset = "0x1B8B980", VA = "0x181B8CF80")]
         [CompilerGenerated]
-        private set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600197D token=0x600197D RVA=0x1B8CF80"); }
+        private set
+        {
+            // Reimplemented token=0x0600197D nativeRVA=0x1B8CF80.
+            // Evidence: evidence/renderstack-camera-resources-recovery.json.
+            Position__BackingField = value;
+        }
     }
 
     [Token(Token = "0x6001979")]
     [Address(RVA = "0x4A83AD0", Offset = "0x4A824D0", VA = "0x184A83AD0")]
     internal CameraConstantBuffer()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001979 token=0x6001979 RVA=0x4A83AD0");
+        // Reimplemented token=0x06001979 nativeRVA=0x4A83AD0.
+        // Evidence: evidence/renderstack-camera-resources-recovery.json.
+        _buffer = new ConstantBuffer<CameraConstant>(default, CameraConstant.Name);
+        _planes = new Plane[6];
+        _frame = -1;
     }
 
     [Token(Token = "0x600197E")]
     [Address(RVA = "0x4A83CF0", Offset = "0x4A826F0", VA = "0x184A83CF0")]
     internal void Update(Camera camera, Vector2Int inputSize)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600197E token=0x600197E RVA=0x4A83CF0");
+        // Reimplemented token=0x0600197E nativeRVA=0x4A83CF0.
+        // Evidence: evidence/renderstack-camera-resources-recovery.json.
+        CameraConstant.CalculateFrustumPlanes(camera, _planes);
+        CameraConstant data = CameraConstant.Create(camera, inputSize, _planes);
+        if (HasHistory(inputSize))
+        {
+            data.PreviousNonJitteredViewProjection = _previous;
+        }
+        _previous = data.NonJitteredViewProjection;
+        _inputSize = inputSize;
+        _frame = Time.frameCount;
+        Position = data.Position;
+        _buffer.Data = data;
     }
 
     [Token(Token = "0x600197F")]
     [Address(RVA = "0x4A83FF0", Offset = "0x4A829F0", VA = "0x184A83FF0")]
     internal void Dispose()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600197F token=0x600197F RVA=0x4A83FF0");
+        // Reimplemented token=0x0600197F nativeRVA=0x4A83FF0.
+        // Evidence: evidence/renderstack-camera-resources-recovery.json.
+        _buffer.Dispose();
     }
 
     [Token(Token = "0x6001980")]
     [Address(RVA = "0x4A840C0", Offset = "0x4A82AC0", VA = "0x184A840C0")]
     private bool HasHistory(Vector2Int inputSize)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001980 token=0x6001980 RVA=0x4A840C0");
+        // Reimplemented token=0x06001980 nativeRVA=0x4A840C0.
+        // Evidence: evidence/renderstack-camera-resources-recovery.json.
+        return _frame >= 0 && unchecked(Time.frameCount - _frame) <= 1 && inputSize == _inputSize;
     }
 }
