@@ -1,5 +1,5 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+// REIMPLEMENTED GAME SOURCE. Native-backed TAA settings with retained reviewed leaves.
+// Evidence: evidence/renderstack-taa-recovery.json; evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -20,21 +20,21 @@ public class TemporalAntialiasingSettings : AntialiasingSettings
         "The diameter (in texels) inside which jitter samples are spread. Smaller values result in crisper but more aliased output, while larger values result in more stable, but blurrier, output."
     )]
     [Range(0f, 10f)]
-    private float _jitterSpread;
+    private float _jitterSpread = 0.75f;
 
     [Token(Token = "0x400184F")]
     [FieldOffset(Offset = "0x24")]
     [SerializeField]
     [Tooltip("Controls the amount of sharpening applied to the color buffer. High values may introduce dark-border artifacts.")]
     [Range(0f, 3f)]
-    private float _sharpness;
+    private float _sharpness = 0.25f;
 
     [Token(Token = "0x4001850")]
     [FieldOffset(Offset = "0x28")]
     [SerializeField]
     [Tooltip("The blend coefficient for a stationary fragment. Controls the percentage of history sample blended into the final color.")]
     [Range(0f, 0.99f)]
-    private float _stationaryBlending;
+    private float _stationaryBlending = 0.95f;
 
     [Token(Token = "0x4001851")]
     [FieldOffset(Offset = "0x2C")]
@@ -43,7 +43,7 @@ public class TemporalAntialiasingSettings : AntialiasingSettings
         "The blend coefficient for a fragment with significant motion. Controls the percentage of history sample blended into the final color."
     )]
     [Range(0f, 0.99f)]
-    private float _motionBlending;
+    private float _motionBlending = 0.85f;
 
     [Token(Token = "0x4001852")]
     [FieldOffset(Offset = "0x30")]
@@ -155,13 +155,16 @@ public class TemporalAntialiasingSettings : AntialiasingSettings
     [Address(RVA = "0x4A74C00", Offset = "0x4A73600", VA = "0x184A74C00", Slot = "4")]
     public override IAntialiasing Create(FeatureContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600183E token=0x600183E RVA=0x4A74C00");
+        // Reimplemented token=0x0600183E; native variants in evidence/renderstack-taa-native.json.
+        // Evidence: evidence/renderstack-taa-recovery.json.
+        return new TemporalAntialiasing(this, context);
     }
 
     [Token(Token = "0x600183F")]
     [Address(RVA = "0x4A74C70", Offset = "0x4A73670", VA = "0x184A74C70")]
     public TemporalAntialiasingSettings()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600183F token=0x600183F RVA=0x4A74C70");
+        // Reimplemented token=0x0600183F; native variants in evidence/renderstack-taa-native.json.
+        // Evidence: evidence/renderstack-taa-recovery.json.
     }
 }

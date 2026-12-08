@@ -1,5 +1,5 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+// RECOVERED GAME SOURCE. Native-backed resampling command/resource behavior with retained reviewed leaves.
+// Evidence: evidence/renderstack-resampling-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -111,13 +111,16 @@ public class FastApproximateAntialiasingSettings : AntialiasingSettings
     [Address(RVA = "0x4A75AA0", Offset = "0x4A744A0", VA = "0x184A75AA0", Slot = "4")]
     public override IAntialiasing Create(FeatureContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600184C token=0x600184C RVA=0x4A75AA0");
+        // Reimplemented token=0x0600184C; native variants in evidence/renderstack-resampling-native.json.
+        // Evidence: evidence/renderstack-resampling-recovery.json.
+        return new FastApproximateAntialiasing(this, context);
     }
 
     [Token(Token = "0x600184D")]
     [Address(RVA = "0x9624C0", Offset = "0x960EC0", VA = "0x1809624C0")]
     public FastApproximateAntialiasingSettings()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600184D token=0x600184D RVA=0x9624C0");
+        // Reimplemented token=0x0600184D; native variants in evidence/renderstack-resampling-native.json.
+        // Evidence: evidence/renderstack-resampling-recovery.json.
     }
 }

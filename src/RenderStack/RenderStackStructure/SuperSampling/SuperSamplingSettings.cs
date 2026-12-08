@@ -1,5 +1,5 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+// RECOVERED GAME SOURCE. Native-backed resampling command/resource behavior with retained reviewed leaves.
+// Evidence: evidence/renderstack-resampling-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -80,13 +80,16 @@ public class SuperSamplingSettings : UpscalerSettings
     [Address(RVA = "0x4A5FBC0", Offset = "0x4A5E5C0", VA = "0x184A5FBC0", Slot = "5")]
     public override IUpscaler Create(FeatureContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600177E token=0x600177E RVA=0x4A5FBC0");
+        // Reimplemented token=0x0600177E; native variants in evidence/renderstack-resampling-native.json.
+        // Evidence: evidence/renderstack-resampling-recovery.json.
+        return new SuperSamplingUpscaler(this, context);
     }
 
     [Token(Token = "0x600177F")]
     [Address(RVA = "0x9624C0", Offset = "0x960EC0", VA = "0x1809624C0")]
     public SuperSamplingSettings()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600177F token=0x600177F RVA=0x9624C0");
+        // Reimplemented token=0x0600177F; native variants in evidence/renderstack-resampling-native.json.
+        // Evidence: evidence/renderstack-resampling-recovery.json.
     }
 }

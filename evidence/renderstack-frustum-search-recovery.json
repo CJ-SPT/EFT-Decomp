@@ -1,0 +1,3830 @@
+{
+  "schemaVersion": 1,
+  "assembly": "RenderStack",
+  "status": "managed-verified",
+  "binary": {
+    "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+    "bytes": 129803232,
+    "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+  },
+  "metadata": {
+    "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+    "bytes": 26858220,
+    "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+  },
+  "nativeEvidence": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-frustum-search-native.json",
+    "bytes": 922837,
+    "sha256": "a635aa62864362ab6480edf8a08d42b58af47689912d07c652af21f3321a59a2"
+  },
+  "proofTool": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_frustum_search_recovery.py",
+    "bytes": 42965,
+    "sha256": "70ec9cce4cb3cfe6e8f2abb042c788a0b1361713a8fff11ed17e913e64101063"
+  },
+  "scope": "35 newly recovered frustum/storage/job/direct-call bodies with actual AabbStreams and SearchHits. Two prior leaf getters retained without duplicate promotion. Three erased AVX/intrinsic bodies and four runtime delegate declarations remain unpromoted; six selected types complete. No native/client/Unity/Burst/GPU execution.",
+  "methods": [
+    {
+      "originalToken": "0x06001A51",
+      "dummyToken": "0x06001A51",
+      "methodIndex": 124562,
+      "typeDefinitionIndex": 20010,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/FrustumPlane",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/FrustumPlane",
+      "signature": "Unity.Mathematics.float4 RenderStackStructure.Core.Collections.FastFrustumSearch/FrustumPlane::Distance(System.Int32)",
+      "canonicalNativeSignature": "Unity.Mathematics.float4 RenderStackStructure.Core.Collections.FastFrustumSearch/FrustumPlane::Distance(System.Int32)",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": "Distance",
+      "nativeRvas": [
+        "0x4A8DD20"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8DD20",
+          "ownerEntryVA": "0x184A8DD20",
+          "rva": "0x4A8DD20",
+          "fileOffset": 78169888,
+          "endExclusive": "0x184A8DEB1",
+          "sha256": "40035b7730e2b08bf3be383a810e3448bedfda891fb30a534337725a854d2f58"
+        }
+      ],
+      "body": "unsafe\n{\n    float4 normal = Normal;\n    float4 x = ((float4*)X)[block];\n    float4 y = ((float4*)Y)[block];\n    float4 z = ((float4*)Z)[block];\n    return ((normal.y * y + normal.x * x) + normal.z * z) + normal.w;\n}",
+      "sourceBodyNormalizedSha256": "0c7b21acc6e27bb8aee70f5d782bbe20d3d0079b112ab4a451e39074005c3e63",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A52",
+      "dummyToken": "0x06001A52",
+      "methodIndex": 124563,
+      "typeDefinitionIndex": 20012,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit",
+      "signature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit::Inside(System.Int32)",
+      "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit::Inside(System.Int32)",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": "Inside",
+      "nativeRvas": [
+        "0x4A8DEC0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8DEC0",
+          "ownerEntryVA": "0x184A8DEC0",
+          "rva": "0x4A8DEC0",
+          "fileOffset": 78170304,
+          "endExclusive": "0x184A8E1E4",
+          "sha256": "b9b07ed85e0698891a14e41495f8e131bc228797bb1da7f7c9ea191fb74351eb"
+        }
+      ],
+      "body": "unsafe\n{\n    if (MaxDistanceSq == null)\n    {\n        return 15;\n    }\n    float4 x = (((float4*)MaxX)[block] + ((float4*)MinX)[block]) * 0.5f - Position.x;\n    float4 y = (((float4*)MaxY)[block] + ((float4*)MinY)[block]) * 0.5f - Position.y;\n    float4 z = (((float4*)MaxZ)[block] + ((float4*)MinZ)[block]) * 0.5f - Position.z;\n    float4 square = (y * y + x * x) + z * z;\n    float4 maximum = ((float4*)MaxDistanceSq)[block];\n    int mask = 0;\n    for (int lane = 0; lane < 4; lane++)\n    {\n        if (((float*)&maximum)[lane] >= ((float*)&square)[lane])\n        {\n            mask |= 1 << lane;\n        }\n    }\n    return mask;\n}",
+      "sourceBodyNormalizedSha256": "c106ab0194dcf56bf840006da1a49a40209b672c01e42c2ea1ea59b19f71d782",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A53",
+      "dummyToken": "0x06001A53",
+      "methodIndex": 124564,
+      "typeDefinitionIndex": 20013,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/WidePlane",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/WidePlane",
+      "signature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch/WidePlane::.ctor(RenderStackStructure.Core.Collections.FastFrustumSearch/FrustumPlane&)",
+      "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch/WidePlane::.ctor(RenderStackStructure.Core.Collections.FastFrustumSearch/FrustumPlane&)",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": ".ctor",
+      "nativeRvas": [
+        "0x4A8E1F0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8E1F0",
+          "ownerEntryVA": "0x184A8E1F0",
+          "rva": "0x4A8E1F0",
+          "fileOffset": 78171120,
+          "endExclusive": "0x184A8E285",
+          "sha256": "2cbf700a6290f2ddcaff8fb8211665360e87cc375df317fba43596a1c30e20df"
+        }
+      ],
+      "body": "unsafe\n{\n    _x = plane.X;\n    _y = plane.Y;\n    _z = plane.Z;\n    _nx = new v256(plane.Normal.x);\n    _ny = new v256(plane.Normal.y);\n    _nz = new v256(plane.Normal.z);\n    _d = new v256(plane.Normal.w);\n}",
+      "sourceBodyNormalizedSha256": "70673fec6b7ddd046ab931f61a406548c4f2dd346e6894d792eabe6e20077806",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A55",
+      "dummyToken": "0x06001A55",
+      "methodIndex": 124566,
+      "typeDefinitionIndex": 20014,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/WideLimit",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/WideLimit",
+      "signature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch/WideLimit::.ctor(RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit&)",
+      "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch/WideLimit::.ctor(RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit&)",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": ".ctor",
+      "nativeRvas": [
+        "0x4A8E290"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8E290",
+          "ownerEntryVA": "0x184A8E290",
+          "rva": "0x4A8E290",
+          "fileOffset": 78171280,
+          "endExclusive": "0x184A8E37A",
+          "sha256": "754579bb784a5fca6db4fa150a75f36b582e85fe3a1b73046cf65026eb50c6fc"
+        }
+      ],
+      "body": "unsafe\n{\n    _minX = limit.MinX;\n    _minY = limit.MinY;\n    _minZ = limit.MinZ;\n    _maxX = limit.MaxX;\n    _maxY = limit.MaxY;\n    _maxZ = limit.MaxZ;\n    _maxDistanceSq = limit.MaxDistanceSq;\n    _x = new v256(limit.Position.x);\n    _y = new v256(limit.Position.y);\n    _z = new v256(limit.Position.z);\n    _half = new v256(0.5f);\n}",
+      "sourceBodyNormalizedSha256": "c95f997dc87c71ab86708fcdaa4d79740f56b1c256683444e5677229bc3c6dd1",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A57",
+      "dummyToken": "0x06001A57",
+      "methodIndex": 124568,
+      "typeDefinitionIndex": 20015,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/QueryJob",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/QueryJob",
+      "signature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch/QueryJob::Execute()",
+      "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch/QueryJob::Execute()",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": "Execute",
+      "nativeRvas": [
+        "0x4A8E390"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8E390",
+          "ownerEntryVA": "0x184A8E390",
+          "rva": "0x4A8E390",
+          "fileOffset": 78171536,
+          "endExclusive": "0x184A8E3DC",
+          "sha256": "2cf215ccec14c608ce9c6b98eb50ecbc9adf20587c08a69a2f518b0226e3c767"
+        }
+      ],
+      "body": "unsafe\n{\n    *Hits.Count = Query(in Frustum, in Limit, 0, GroupCount, Hits.Lanes, Hits.Indices);\n}",
+      "sourceBodyNormalizedSha256": "9ed8d8aecd3e69ee8ea49b16f96fb8be4d74cac033b24a7073437f042a918ad5",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A58",
+      "dummyToken": "0x06001A58",
+      "methodIndex": 124569,
+      "typeDefinitionIndex": 20016,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/ChunkJob",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/ChunkJob",
+      "signature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch/ChunkJob::Execute(System.Int32)",
+      "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch/ChunkJob::Execute(System.Int32)",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": "Execute",
+      "nativeRvas": [
+        "0x4A8E3E0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8E3E0",
+          "ownerEntryVA": "0x184A8E3E0",
+          "rva": "0x4A8E3E0",
+          "fileOffset": 78171616,
+          "endExclusive": "0x184A8E480",
+          "sha256": "902182599bb769756b632c87a3b5583e7ab13b826155f2fa8422aa796080c6da"
+        }
+      ],
+      "body": "unsafe\n{\n    int start = unchecked(chunk * (PARALLEL_CHUNK_SIZE / 8));\n    int end = math.min(unchecked(start + PARALLEL_CHUNK_SIZE / 8), GroupCount);\n    int chunkCount = ChunkCount;\n    int count = Query(in Frustum, in Limit, start, end, Hits.Lanes, Hits.Indices + unchecked(start * 8));\n    Hits.FinishChunk(chunk, chunkCount, count);\n}",
+      "sourceBodyNormalizedSha256": "04d4c0030ba137bc212057458e52ca2403ea2f727a74865f1c5cbafcc638f252",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A5D",
+      "dummyToken": "0x06001A5D",
+      "methodIndex": 124574,
+      "typeDefinitionIndex": 20018,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/RenderStackStructure.Core.Collections.Query_00001A2D$BurstDirectCall",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D$BurstDirectCall",
+      "signature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch/RenderStackStructure.Core.Collections.Query_00001A2D$BurstDirectCall::GetFunctionPointerDiscard(System.IntPtr&)",
+      "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D$BurstDirectCall::GetFunctionPointerDiscard(System.IntPtr&)",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": "GetFunctionPointerDiscard",
+      "nativeRvas": [
+        "0x4A8E670"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8E670",
+          "ownerEntryVA": "0x184A8E670",
+          "rva": "0x4A8E670",
+          "fileOffset": 78172272,
+          "endExclusive": "0x184A8E835",
+          "sha256": "8dac670b807974801a123fc493763e967008dbfd3234242b0658e70720e5b373"
+        }
+      ],
+      "body": "unsafe\n{\n    if (Pointer == IntPtr.Zero)\n    {\n        Pointer = BurstCompiler.CompileFunctionPointer<Query_00001A2D_0024PostfixBurstDelegate>(new Query_00001A2D_0024PostfixBurstDelegate(Query)).Value;\n    }\n    P_0 = Pointer;\n}",
+      "sourceBodyNormalizedSha256": "834c93e7d4cf59d72a5ab53e15a6b3e8ed832d967f11a34bcb362c54270f04a4",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A5E",
+      "dummyToken": "0x06001A5E",
+      "methodIndex": 124575,
+      "typeDefinitionIndex": 20018,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/RenderStackStructure.Core.Collections.Query_00001A2D$BurstDirectCall",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D$BurstDirectCall",
+      "signature": "System.IntPtr RenderStackStructure.Core.Collections.FastFrustumSearch/RenderStackStructure.Core.Collections.Query_00001A2D$BurstDirectCall::GetFunctionPointer()",
+      "canonicalNativeSignature": "System.IntPtr RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D$BurstDirectCall::GetFunctionPointer()",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": "GetFunctionPointer",
+      "nativeRvas": [
+        "0x4A8E840"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8E840",
+          "ownerEntryVA": "0x184A8E840",
+          "rva": "0x4A8E840",
+          "fileOffset": 78172736,
+          "endExclusive": "0x184A8E863",
+          "sha256": "94f58cd579d66afb8458a4c086a73b07554f7cd4c61c33889e6cb44a45ae37ea"
+        }
+      ],
+      "body": "IntPtr pointer = IntPtr.Zero;\nGetFunctionPointerDiscard(ref pointer);\nreturn pointer;",
+      "sourceBodyNormalizedSha256": "27ee3a98d3ceffeff1a6ca3463a8b68da0113c9879e384c6d7053b710e6ee0bd",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A5F",
+      "dummyToken": "0x06001A5F",
+      "methodIndex": 124576,
+      "typeDefinitionIndex": 20018,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/RenderStackStructure.Core.Collections.Query_00001A2D$BurstDirectCall",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D$BurstDirectCall",
+      "signature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch/RenderStackStructure.Core.Collections.Query_00001A2D$BurstDirectCall::Invoke(RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum&,RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit&,System.Int32,System.Int32,System.UInt64*,System.Int32*)",
+      "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D$BurstDirectCall::Invoke(RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum&,RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit&,System.Int32,System.Int32,System.UInt64*,System.Int32*)",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": "Invoke",
+      "nativeRvas": [
+        "0x4A8E870"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8E870",
+          "ownerEntryVA": "0x184A8E870",
+          "rva": "0x4A8E870",
+          "fileOffset": 78172784,
+          "endExclusive": "0x184A8E945",
+          "sha256": "ee713e1e8f773fbbe4056ebad7b5997b9584239882f8fe18accb4179e01160d2"
+        }
+      ],
+      "body": "if (BurstCompiler.IsEnabled)\n{\n    IntPtr pointer = GetFunctionPointer();\n    if (pointer != IntPtr.Zero)\n    {\n        return ((delegate* unmanaged[Cdecl]<in Frustum, in DistanceLimit, int, int, ulong*, int*, int>)pointer)(\n            in frustum, in limit, start, end, lanes, hits);\n    }\n}\nreturn QuerySse2(in frustum, in limit, start, end, hits);",
+      "sourceBodyNormalizedSha256": "6f730707fa8c7602c198b5238dda9689b556f2ead7160c5cd9556bf52ec9b57b",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A36",
+      "dummyToken": "0x06001A36",
+      "methodIndex": 124535,
+      "typeDefinitionIndex": 20019,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "signature": "Unity.Collections.NativeArray`1<System.Int32> RenderStackStructure.Core.Collections.FastFrustumSearch::get_Hits()",
+      "canonicalNativeSignature": "Unity.Collections.NativeArray`1<System.Int32> RenderStackStructure.Core.Collections.FastFrustumSearch::get_Hits()",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": "get_Hits",
+      "nativeRvas": [
+        "0x8E9D10"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1808E9D10",
+          "ownerEntryVA": "0x1808E9D10",
+          "rva": "0x8E9D10",
+          "fileOffset": 9340688,
+          "endExclusive": "0x1808E9D1B",
+          "sha256": "7c719c593bcec6a60d902dd4f239722dc47d8d4010ca2e45667ae387d5abcd04"
+        }
+      ],
+      "body": "return _hits.Indices;",
+      "sourceBodyNormalizedSha256": "b1f62047a8504517dfea3ef4d3cf70a1a9cd9f6ceaaf83932307758e6bc447f9",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A37",
+      "dummyToken": "0x06001A37",
+      "methodIndex": 124536,
+      "typeDefinitionIndex": 20019,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "signature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch::get_HitsCount()",
+      "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch::get_HitsCount()",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": "get_HitsCount",
+      "nativeRvas": [
+        "0x4A8BAE0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8BAE0",
+          "ownerEntryVA": "0x184A8BAE0",
+          "rva": "0x4A8BAE0",
+          "fileOffset": 78161120,
+          "endExclusive": "0x184A8BAE7",
+          "sha256": "20760897ba8c137efb13af2d8ef41c696b04376dbec67000f1dc8f17d2d3796b"
+        }
+      ],
+      "body": "return _hits.Count;",
+      "sourceBodyNormalizedSha256": "7a79b3962f65e07fee79db8bbfcbbe2ca56e48ffe2802675edc5be53d367e51d",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A38",
+      "dummyToken": "0x06001A38",
+      "methodIndex": 124537,
+      "typeDefinitionIndex": 20019,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "signature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch::.ctor(System.Int32,Unity.Collections.Allocator)",
+      "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch::.ctor(System.Int32,Unity.Collections.Allocator)",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": ".ctor",
+      "nativeRvas": [
+        "0x4A8BAF0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8BAF0",
+          "ownerEntryVA": "0x184A8BAF0",
+          "rva": "0x4A8BAF0",
+          "fileOffset": 78161136,
+          "endExclusive": "0x184A8BC03",
+          "sha256": "ed7403a333921f5a1f2d48ccffc07970317cc305e1e294e0e244653d503b69c2"
+        }
+      ],
+      "body": "_allocator = allocator;\n_capacity = math.max(capacity, 64);\n_bounds = new AabbStreams(_capacity, allocator, 1);\n_hits = new SearchHits(_bounds.Stride, PARALLEL_CHUNK_SIZE, allocator);\nPad(0, _bounds.Stride);\n_count = 0;",
+      "sourceBodyNormalizedSha256": "0a320b9d4a40cbe0ce30e6855c0f56a4a0c8fa1165fdba42d98cc667b9003010",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A39",
+      "dummyToken": "0x06001A39",
+      "methodIndex": 124538,
+      "typeDefinitionIndex": 20019,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "signature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch::Dispose()",
+      "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch::Dispose()",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": "Dispose",
+      "nativeRvas": [
+        "0x4A8BC10"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8BC10",
+          "ownerEntryVA": "0x184A8BC10",
+          "rva": "0x4A8BC10",
+          "fileOffset": 78161424,
+          "endExclusive": "0x184A8BC34",
+          "sha256": "0e00e26966c104f141aab009cbb07bfe2d772b528cde8d3229dde418f28fdbdb"
+        }
+      ],
+      "body": "_bounds.Dispose();\n_hits.Dispose();",
+      "sourceBodyNormalizedSha256": "f8cc236d6829ae98ae0ecc613c949884a458ac1a96599728450e5577f098d62d",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A3A",
+      "dummyToken": "0x06001A3A",
+      "methodIndex": 124539,
+      "typeDefinitionIndex": 20019,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "signature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch::CopyTo(RenderStackStructure.Core.Collections.FastFrustumSearch)",
+      "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch::CopyTo(RenderStackStructure.Core.Collections.FastFrustumSearch)",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": "CopyTo",
+      "nativeRvas": [
+        "0x4A8BC40"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8BC40",
+          "ownerEntryVA": "0x184A8BC40",
+          "rva": "0x4A8BC40",
+          "fileOffset": 78161472,
+          "endExclusive": "0x184A8BCFE",
+          "sha256": "f025e02b0738a11dd8b15829ad60919f40acd6d787c57174fb55bd9d63d45b72"
+        },
+        {
+          "va": "0x184A8BCFF",
+          "ownerEntryVA": "0x184A8BC40",
+          "rva": "0x4A8BCFF",
+          "fileOffset": 78161663,
+          "endExclusive": "0x184A8BD47",
+          "sha256": "83e5d64c30aeabd3bd20ae17b502cf51f2fa1e33fa7c89cfcf475db86074c661"
+        }
+      ],
+      "body": "if (dst == null)\n{\n    throw new ArgumentNullException(nameof(dst));\n}\nif (dst._capacity < _count)\n{\n    throw new ArgumentException(\"Dest capacity too small\");\n}\n_bounds.CopyTo(dst._bounds, _count);\ndst.Pad(_count, dst._count);\ndst._count = _count;\ndst._hits.Count = 0;",
+      "sourceBodyNormalizedSha256": "965c95073bddf490cdd7578839767442f4e84888f520d028e402e23bc2f761b2",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A3B",
+      "dummyToken": "0x06001A3B",
+      "methodIndex": 124540,
+      "typeDefinitionIndex": 20019,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "signature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch::Add(Unity.Mathematics.float3&,Unity.Mathematics.float3&,System.Single)",
+      "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch::Add(Unity.Mathematics.float3&,Unity.Mathematics.float3&,System.Single)",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": "Add",
+      "nativeRvas": [
+        "0x49A1470"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849A1470",
+          "ownerEntryVA": "0x1849A1470",
+          "rva": "0x49A1470",
+          "fileOffset": 77201008,
+          "endExclusive": "0x1849A14E0",
+          "sha256": "d32e530538e2d1cf3158d4723ca03cc8a5f533de6fb0705cbf7c1e6c0a414dc4"
+        }
+      ],
+      "body": "if (_count >= _capacity)\n{\n    return -1;\n}\nWrite(_count, min, max, maxDistance);\nreturn _count++;",
+      "sourceBodyNormalizedSha256": "86da6a298bfc2a5d77fd3f2596cc6ece6e618c4d6b91861bd82002ae13cc9dbf",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A3C",
+      "dummyToken": "0x06001A3C",
+      "methodIndex": 124541,
+      "typeDefinitionIndex": 20019,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "signature": "System.Boolean RenderStackStructure.Core.Collections.FastFrustumSearch::Set(System.Int32,Unity.Mathematics.float3&,Unity.Mathematics.float3&,System.Single)",
+      "canonicalNativeSignature": "System.Boolean RenderStackStructure.Core.Collections.FastFrustumSearch::Set(System.Int32,Unity.Mathematics.float3&,Unity.Mathematics.float3&,System.Single)",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": "Set",
+      "nativeRvas": [
+        "0x4A8BD50"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8BD50",
+          "ownerEntryVA": "0x184A8BD50",
+          "rva": "0x4A8BD50",
+          "fileOffset": 78161744,
+          "endExclusive": "0x184A8BDB4",
+          "sha256": "cebc1910992cd5fbd14205241e53ff5b5e8db88962ed8cf3b16df0b9a40f5e64"
+        }
+      ],
+      "body": "if ((uint)index >= (uint)_count)\n{\n    return false;\n}\nWrite(index, min, max, maxDistance);\nreturn true;",
+      "sourceBodyNormalizedSha256": "d2affe294b0c9ab1cedc2d3aa6bdd24b236e91b79ee162cb32c108622849c3c7",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A3D",
+      "dummyToken": "0x06001A3D",
+      "methodIndex": 124542,
+      "typeDefinitionIndex": 20019,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "signature": "System.Boolean RenderStackStructure.Core.Collections.FastFrustumSearch::RemoveAt(System.Int32)",
+      "canonicalNativeSignature": "System.Boolean RenderStackStructure.Core.Collections.FastFrustumSearch::RemoveAt(System.Int32)",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": "RemoveAt",
+      "nativeRvas": [
+        "0x4A8BDC0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8BDC0",
+          "ownerEntryVA": "0x184A8BDC0",
+          "rva": "0x4A8BDC0",
+          "fileOffset": 78161856,
+          "endExclusive": "0x184A8BE4B",
+          "sha256": "eb4233d327a32cc3d9d39a883b4317192b84f0a4a5457d7db9bb24dc604cc039"
+        }
+      ],
+      "body": "if ((uint)index >= (uint)_count)\n{\n    return false;\n}\nint last = unchecked(_count - 1);\n_bounds.Move(index, last);\nPad(last, _count);\n_count = last;\nreturn true;",
+      "sourceBodyNormalizedSha256": "8781e94f7594415dd97bcd54142350d6812a92617b253f5a3f83440c20f3961f",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A3E",
+      "dummyToken": "0x06001A3E",
+      "methodIndex": 124543,
+      "typeDefinitionIndex": 20019,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "signature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch::Clear()",
+      "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch::Clear()",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": "Clear",
+      "nativeRvas": [
+        "0x4A8BE50"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8BE50",
+          "ownerEntryVA": "0x184A8BE50",
+          "rva": "0x4A8BE50",
+          "fileOffset": 78162000,
+          "endExclusive": "0x184A8BE74",
+          "sha256": "9ef89476d2127a2667c2a70ce6d9270d3a366dfcc0dbf9bbff588cc6f4daf299"
+        }
+      ],
+      "body": "Pad(0, _bounds.Stride);\n_count = 0;",
+      "sourceBodyNormalizedSha256": "5cfdb25c6acda505a5889a5c7489a14480a533b45cec8807f854f2e0f5b548e6",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A3F",
+      "dummyToken": "0x06001A3F",
+      "methodIndex": 124544,
+      "typeDefinitionIndex": 20019,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "signature": "Unity.Collections.NativeSlice`1<System.Int32> RenderStackStructure.Core.Collections.FastFrustumSearch::GetResults()",
+      "canonicalNativeSignature": "Unity.Collections.NativeSlice`1<System.Int32> RenderStackStructure.Core.Collections.FastFrustumSearch::GetResults()",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": "GetResults",
+      "nativeRvas": [
+        "0x4A8BE80"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8BE80",
+          "ownerEntryVA": "0x184A8BE80",
+          "rva": "0x4A8BE80",
+          "fileOffset": 78162048,
+          "endExclusive": "0x184A8BF10",
+          "sha256": "6ab13933f4e193bafc71caf3b310597de20525e9cc387df20b07af5cd047bf0e"
+        }
+      ],
+      "body": "return _hits.Results;",
+      "sourceBodyNormalizedSha256": "2c6576d91242bf90bdf7a51e706730dac126df58862f43600cf96e860964c48e",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A40",
+      "dummyToken": "0x06001A40",
+      "methodIndex": 124545,
+      "typeDefinitionIndex": 20019,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "signature": "Unity.Collections.NativeSlice`1<System.Int32> RenderStackStructure.Core.Collections.FastFrustumSearch::Find(UnityEngine.Plane[])",
+      "canonicalNativeSignature": "Unity.Collections.NativeSlice`1<System.Int32> RenderStackStructure.Core.Collections.FastFrustumSearch::Find(UnityEngine.Plane[])",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": "Find",
+      "nativeRvas": [
+        "0x4A8BF10"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8BF10",
+          "ownerEntryVA": "0x184A8BF10",
+          "rva": "0x4A8BF10",
+          "fileOffset": 78162192,
+          "endExclusive": "0x184A8C058",
+          "sha256": "78065b7a852e13cece175338ad35256100c0b13e80835271bfcd256934777708"
+        }
+      ],
+      "body": "unsafe\n{\n    return Find(planes, CreateLimit(default, null));\n}",
+      "sourceBodyNormalizedSha256": "e8dc55f1e38505448c5be68583399d26611a6c85730810e95274f46e13572f7d",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A41",
+      "dummyToken": "0x06001A41",
+      "methodIndex": 124546,
+      "typeDefinitionIndex": 20019,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "signature": "Unity.Collections.NativeSlice`1<System.Int32> RenderStackStructure.Core.Collections.FastFrustumSearch::Find(UnityEngine.Plane[],Unity.Mathematics.float3)",
+      "canonicalNativeSignature": "Unity.Collections.NativeSlice`1<System.Int32> RenderStackStructure.Core.Collections.FastFrustumSearch::Find(UnityEngine.Plane[],Unity.Mathematics.float3)",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": "Find",
+      "nativeRvas": [
+        "0x4A8C060"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8C060",
+          "ownerEntryVA": "0x184A8C060",
+          "rva": "0x4A8C060",
+          "fileOffset": 78162528,
+          "endExclusive": "0x184A8C181",
+          "sha256": "58aaf5ca76acb6ca6f8023edfeef8404a002adaa8062fc3c8065a80de825a596"
+        }
+      ],
+      "body": "unsafe\n{\n    return Find(planes, CreateLimit(position, _bounds.Stream(MaxDistanceSq)));\n}",
+      "sourceBodyNormalizedSha256": "0997576f895cdb881868597b7769bbef66680d72db019145014f367949a8946b",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A42",
+      "dummyToken": "0x06001A42",
+      "methodIndex": 124547,
+      "typeDefinitionIndex": 20019,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "signature": "Unity.Jobs.JobHandle RenderStackStructure.Core.Collections.FastFrustumSearch::ScheduleFind(UnityEngine.Plane[],Unity.Jobs.JobHandle)",
+      "canonicalNativeSignature": "Unity.Jobs.JobHandle RenderStackStructure.Core.Collections.FastFrustumSearch::ScheduleFind(UnityEngine.Plane[],Unity.Jobs.JobHandle)",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": "ScheduleFind",
+      "nativeRvas": [
+        "0x4A8C190"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8C190",
+          "ownerEntryVA": "0x184A8C190",
+          "rva": "0x4A8C190",
+          "fileOffset": 78162832,
+          "endExclusive": "0x184A8C2D8",
+          "sha256": "d7470a9313593835c9773ce4ff2645615853885f8bac882418eedb895d765841"
+        }
+      ],
+      "body": "unsafe\n{\n    return ScheduleFind(planes, CreateLimit(default, null), dep);\n}",
+      "sourceBodyNormalizedSha256": "50f0ab3bcbc858299e18ec7154e0bb5d1d33a2810443707b0f94e448d97eb259",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A43",
+      "dummyToken": "0x06001A43",
+      "methodIndex": 124548,
+      "typeDefinitionIndex": 20019,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "signature": "Unity.Jobs.JobHandle RenderStackStructure.Core.Collections.FastFrustumSearch::ScheduleFind(UnityEngine.Plane[],Unity.Mathematics.float3,Unity.Jobs.JobHandle)",
+      "canonicalNativeSignature": "Unity.Jobs.JobHandle RenderStackStructure.Core.Collections.FastFrustumSearch::ScheduleFind(UnityEngine.Plane[],Unity.Mathematics.float3,Unity.Jobs.JobHandle)",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": "ScheduleFind",
+      "nativeRvas": [
+        "0x4A8C2E0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8C2E0",
+          "ownerEntryVA": "0x184A8C2E0",
+          "rva": "0x4A8C2E0",
+          "fileOffset": 78163168,
+          "endExclusive": "0x184A8C3ED",
+          "sha256": "9009a8e6a54527e192b656580fefc6aaa8903f96e11e51c434fff24d7495cb3d"
+        }
+      ],
+      "body": "unsafe\n{\n    return ScheduleFind(planes, CreateLimit(position, _bounds.Stream(MaxDistanceSq)), dep);\n}",
+      "sourceBodyNormalizedSha256": "bc1d7bc57f837175af1536e8f4d4d6ad41cec79095c269b1913d21ccbca363d9",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A44",
+      "dummyToken": "0x06001A44",
+      "methodIndex": 124549,
+      "typeDefinitionIndex": 20019,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "signature": "System.Boolean RenderStackStructure.Core.Collections.FastFrustumSearch::ResizeIfNeeded(RenderStackStructure.Core.Collections.FastFrustumSearch,System.Int32,RenderStackStructure.Core.Collections.FastFrustumSearch&)",
+      "canonicalNativeSignature": "System.Boolean RenderStackStructure.Core.Collections.FastFrustumSearch::ResizeIfNeeded(RenderStackStructure.Core.Collections.FastFrustumSearch,System.Int32,RenderStackStructure.Core.Collections.FastFrustumSearch&)",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": "ResizeIfNeeded",
+      "nativeRvas": [
+        "0x4A8C3F0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8C3F0",
+          "ownerEntryVA": "0x184A8C3F0",
+          "rva": "0x4A8C3F0",
+          "fileOffset": 78163440,
+          "endExclusive": "0x184A8C601",
+          "sha256": "5cfa1fd5e5d11a07a84cd1a714af6814e358ff2efe4ea14bff823f9ac73b3bd0"
+        },
+        {
+          "va": "0x184A8C602",
+          "ownerEntryVA": "0x184A8C3F0",
+          "rva": "0x4A8C602",
+          "fileOffset": 78163970,
+          "endExclusive": "0x184A8C64A",
+          "sha256": "b0e2eafd2309c29d7cd90c6c68144a514e154ad17dd5762288ce5e8366aad4c1"
+        }
+      ],
+      "body": "outSearch = null;\nif (search._capacity >= requiredCapacity)\n{\n    return false;\n}\nint capacity = math.max(unchecked(search._capacity * 2), requiredCapacity);\noutSearch = new FastFrustumSearch(capacity, search._allocator);\nsearch.CopyTo(outSearch);\nsearch.Dispose();\nreturn true;",
+      "sourceBodyNormalizedSha256": "29625e8084f3105fad4b24eaacf35fa6e966b6a70bbb0eaffac30398a6955a1c",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A45",
+      "dummyToken": "0x06001A45",
+      "methodIndex": 124550,
+      "typeDefinitionIndex": 20019,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "signature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch::get_GroupCount()",
+      "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch::get_GroupCount()",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": "get_GroupCount",
+      "nativeRvas": [
+        "0x4A8C650"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8C650",
+          "ownerEntryVA": "0x184A8C650",
+          "rva": "0x4A8C650",
+          "fileOffset": 78164048,
+          "endExclusive": "0x184A8C65A",
+          "sha256": "6e5885984af5104500a4d3003134f2493bb037a72d2ec68e8249781e9d202a58"
+        }
+      ],
+      "body": "return unchecked(_count + 7) >> 3;",
+      "sourceBodyNormalizedSha256": "6a94673d4911a5ce292e46060acc4708a7c63eef888194d5872f4b1beef165a9",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A46",
+      "dummyToken": "0x06001A46",
+      "methodIndex": 124551,
+      "typeDefinitionIndex": 20019,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "signature": "Unity.Collections.NativeSlice`1<System.Int32> RenderStackStructure.Core.Collections.FastFrustumSearch::Find(UnityEngine.Plane[],RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit)",
+      "canonicalNativeSignature": "Unity.Collections.NativeSlice`1<System.Int32> RenderStackStructure.Core.Collections.FastFrustumSearch::Find(UnityEngine.Plane[],RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit)",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": "Find",
+      "nativeRvas": [
+        "0x4A8C660"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8C660",
+          "ownerEntryVA": "0x184A8C660",
+          "rva": "0x4A8C660",
+          "fileOffset": 78164064,
+          "endExclusive": "0x184A8C866",
+          "sha256": "3dd94c118f760e7bbb3babf816cdbecd97355a381db63b5fdb2a0a6826a91e21"
+        }
+      ],
+      "body": "unsafe\n{\n    if (_count == 0)\n    {\n        _hits.Count = 0;\n    }\n    else\n    {\n        SearchHits.Writer writer = _hits.GetWriter();\n        Frustum frustum = CreateFrustum(planes);\n        *writer.Count = Query(in frustum, in limit, 0, GroupCount, writer.Lanes, writer.Indices);\n    }\n    return GetResults();\n}",
+      "sourceBodyNormalizedSha256": "b669b75e7a63e155769c8f2c1b62497dc5d51f4211be71a32463eb52c2c648c2",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A47",
+      "dummyToken": "0x06001A47",
+      "methodIndex": 124552,
+      "typeDefinitionIndex": 20019,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "signature": "Unity.Jobs.JobHandle RenderStackStructure.Core.Collections.FastFrustumSearch::ScheduleFind(UnityEngine.Plane[],RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit,Unity.Jobs.JobHandle)",
+      "canonicalNativeSignature": "Unity.Jobs.JobHandle RenderStackStructure.Core.Collections.FastFrustumSearch::ScheduleFind(UnityEngine.Plane[],RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit,Unity.Jobs.JobHandle)",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": "ScheduleFind",
+      "nativeRvas": [
+        "0x4A8C870"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8C870",
+          "ownerEntryVA": "0x184A8C870",
+          "rva": "0x4A8C870",
+          "fileOffset": 78164592,
+          "endExclusive": "0x184A8CFDB",
+          "sha256": "a313c79faa556c86ebc439d5c2bab3edc1801005cc5f2e53235792936732549e"
+        }
+      ],
+      "body": "if (_count == 0)\n{\n    _hits.Count = 0;\n    return dep;\n}\nFrustum frustum = CreateFrustum(planes);\nSearchHits.Writer writer = _hits.GetWriter();\nif (_count < PARALLEL_MIN)\n{\n    QueryJob job = new QueryJob { Frustum = frustum, Limit = limit, GroupCount = GroupCount, Hits = writer, };\n    return job.Schedule(dep);\n}\nint chunks = unchecked(_count + PARALLEL_CHUNK_SIZE - 1) / PARALLEL_CHUNK_SIZE;\nChunkJob chunkJob = new ChunkJob { Frustum = frustum, Limit = limit, GroupCount = GroupCount, ChunkCount = chunks, Hits = writer, };\nreturn chunkJob.Schedule(chunks, 1, dep);",
+      "sourceBodyNormalizedSha256": "dcd1033b9b24087face2d65ac4a3e07b7fb13ecfbf5118713e6479370b87b25b",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A48",
+      "dummyToken": "0x06001A48",
+      "methodIndex": 124553,
+      "typeDefinitionIndex": 20019,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "signature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch::Write(System.Int32,Unity.Mathematics.float3,Unity.Mathematics.float3,System.Single)",
+      "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch::Write(System.Int32,Unity.Mathematics.float3,Unity.Mathematics.float3,System.Single)",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": "Write",
+      "nativeRvas": [
+        "0x4A8CFE0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8CFE0",
+          "ownerEntryVA": "0x184A8CFE0",
+          "rva": "0x4A8CFE0",
+          "fileOffset": 78166496,
+          "endExclusive": "0x184A8D106",
+          "sha256": "74965bc076c2c444f2a1b3fdab88eee2c74778fc9b3bd3b734544302afa1b805"
+        }
+      ],
+      "body": "unsafe\n{\n    _bounds.Write(index, min, max);\n    float square = maxDistance * maxDistance;\n    _bounds.Stream(MaxDistanceSq)[index] = square < float.MaxValue ? square : float.MaxValue;\n}",
+      "sourceBodyNormalizedSha256": "0888d13b00985aac363c90783910d8857ac4e5247177cd95d95869ff62de7929",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A49",
+      "dummyToken": "0x06001A49",
+      "methodIndex": 124554,
+      "typeDefinitionIndex": 20019,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "signature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch::Pad(System.Int32,System.Int32)",
+      "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch::Pad(System.Int32,System.Int32)",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": "Pad",
+      "nativeRvas": [
+        "0x4A8D110"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8D110",
+          "ownerEntryVA": "0x184A8D110",
+          "rva": "0x4A8D110",
+          "fileOffset": 78166800,
+          "endExclusive": "0x184A8D1A0",
+          "sha256": "b783ca22f377ce8cf0d52cc22675349de775afe7f44c3dc55ddb21f802b2af35"
+        }
+      ],
+      "body": "unsafe\n{\n    _bounds.Fill(start, end, PadValue, -PadValue);\n    if (end > start)\n    {\n        float zero = 0f;\n        UnsafeUtility.MemCpyReplicate(_bounds.Stream(MaxDistanceSq) + start, &zero, sizeof(float), unchecked(end - start));\n    }\n}",
+      "sourceBodyNormalizedSha256": "4cdb625dccd5ca73b7c0aecd5b552e1b4eecd55538668d2d353da99bca9a8bec",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A4A",
+      "dummyToken": "0x06001A4A",
+      "methodIndex": 124555,
+      "typeDefinitionIndex": 20019,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "signature": "RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum RenderStackStructure.Core.Collections.FastFrustumSearch::CreateFrustum(UnityEngine.Plane[])",
+      "canonicalNativeSignature": "RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum RenderStackStructure.Core.Collections.FastFrustumSearch::CreateFrustum(UnityEngine.Plane[])",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": "CreateFrustum",
+      "nativeRvas": [
+        "0x4A8D1A0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8D1A0",
+          "ownerEntryVA": "0x184A8D1A0",
+          "rva": "0x4A8D1A0",
+          "fileOffset": 78166944,
+          "endExclusive": "0x184A8D60F",
+          "sha256": "0057f3cf9d66f65a57f9fce9c7b4bd0a82f13627f5c0dde2502279bf9e61b5f0"
+        }
+      ],
+      "body": "return new Frustum\n{\n    Left = CreatePlane(planes[0]),\n    Right = CreatePlane(planes[1]),\n    Bottom = CreatePlane(planes[2]),\n    Top = CreatePlane(planes[3]),\n    Near = CreatePlane(planes[4]),\n    Far = CreatePlane(planes[5]),\n};",
+      "sourceBodyNormalizedSha256": "be3de8b2d9ff1d4dc9e633853633e6d414ea4edb0ea62643f277b097b9774477",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A4B",
+      "dummyToken": "0x06001A4B",
+      "methodIndex": 124556,
+      "typeDefinitionIndex": 20019,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "signature": "RenderStackStructure.Core.Collections.FastFrustumSearch/FrustumPlane RenderStackStructure.Core.Collections.FastFrustumSearch::CreatePlane(UnityEngine.Plane)",
+      "canonicalNativeSignature": "RenderStackStructure.Core.Collections.FastFrustumSearch/FrustumPlane RenderStackStructure.Core.Collections.FastFrustumSearch::CreatePlane(UnityEngine.Plane)",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": "CreatePlane",
+      "nativeRvas": [
+        "0x4A8D610"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8D610",
+          "ownerEntryVA": "0x184A8D610",
+          "rva": "0x4A8D610",
+          "fileOffset": 78168080,
+          "endExclusive": "0x184A8D6C9",
+          "sha256": "dd25516cacb9a449bc77a07d6ccdc9e7197d97cd6b78755474bef15c6e1bfece"
+        }
+      ],
+      "body": "unsafe\n{\n    Vector3 normal = plane.normal;\n    return new FrustumPlane\n    {\n        X = _bounds.Stream(normal.x >= 0f ? AabbStreams.MaxX : AabbStreams.MinX),\n        Y = _bounds.Stream(normal.y >= 0f ? AabbStreams.MaxY : AabbStreams.MinY),\n        Z = _bounds.Stream(normal.z >= 0f ? AabbStreams.MaxZ : AabbStreams.MinZ),\n        Normal = new float4(normal.x, normal.y, normal.z, plane.distance),\n    };\n}",
+      "sourceBodyNormalizedSha256": "dc72e642464c1a628279cca9c9c6013c80a73ebeeb5f39a31a83c5f4779d5dec",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A4C",
+      "dummyToken": "0x06001A4C",
+      "methodIndex": 124557,
+      "typeDefinitionIndex": 20019,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "signature": "RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit RenderStackStructure.Core.Collections.FastFrustumSearch::CreateLimit(Unity.Mathematics.float3,System.Single*)",
+      "canonicalNativeSignature": "RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit RenderStackStructure.Core.Collections.FastFrustumSearch::CreateLimit(Unity.Mathematics.float3,System.Single*)",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": "CreateLimit",
+      "nativeRvas": [
+        "0x4A8D6D0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8D6D0",
+          "ownerEntryVA": "0x184A8D6D0",
+          "rva": "0x4A8D6D0",
+          "fileOffset": 78168272,
+          "endExclusive": "0x184A8D757",
+          "sha256": "16fa5a69a56d85380e86c982dcf630d8aed508b8fc4b2b5a14b10d0b0d129b45"
+        }
+      ],
+      "body": "return new DistanceLimit\n{\n    MinX = _bounds.Stream(AabbStreams.MinX),\n    MinY = _bounds.Stream(AabbStreams.MinY),\n    MinZ = _bounds.Stream(AabbStreams.MinZ),\n    MaxX = _bounds.Stream(AabbStreams.MaxX),\n    MaxY = _bounds.Stream(AabbStreams.MaxY),\n    MaxZ = _bounds.Stream(AabbStreams.MaxZ),\n    MaxDistanceSq = maxDistanceSq,\n    Position = position,\n};",
+      "sourceBodyNormalizedSha256": "34b5589fd1942b9932537c4c4aca035fd359de4882c4e7321b2feff483eaa279",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A4D",
+      "dummyToken": "0x06001A4D",
+      "methodIndex": 124558,
+      "typeDefinitionIndex": 20019,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "signature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch::Query(RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum&,RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit&,System.Int32,System.Int32,System.UInt64*,System.Int32*)",
+      "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch::Query(RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum&,RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit&,System.Int32,System.Int32,System.UInt64*,System.Int32*)",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": "Query",
+      "nativeRvas": [
+        "0x4A8D760"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8D760",
+          "ownerEntryVA": "0x184A8D760",
+          "rva": "0x4A8D760",
+          "fileOffset": 78168416,
+          "endExclusive": "0x184A8D835",
+          "sha256": "c83f51ffa9d62d27deecff5c70d343fe327dcbf21af5d4da35bbdffa81a1011a"
+        }
+      ],
+      "body": "return Query_00001A2D_0024BurstDirectCall.Invoke(in frustum, in limit, start, end, lanes, hits);",
+      "sourceBodyNormalizedSha256": "65bd83893233060daa9ccf8ac4ee681dc80c6721d7e45e7b504ce6d2a93cdc5e",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A4F",
+      "dummyToken": "0x06001A4F",
+      "methodIndex": 124560,
+      "typeDefinitionIndex": 20019,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "signature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch::QuerySse2(RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum&,RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit&,System.Int32,System.Int32,System.Int32*)",
+      "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch::QuerySse2(RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum&,RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit&,System.Int32,System.Int32,System.Int32*)",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": "QuerySse2",
+      "nativeRvas": [
+        "0x4A8D840"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8D840",
+          "ownerEntryVA": "0x184A8D840",
+          "rva": "0x4A8D840",
+          "fileOffset": 78168640,
+          "endExclusive": "0x184A8DD07",
+          "sha256": "8ce28267b18a5140698ce122de27234edcb8c033d290e7e78bc1672a2c7c8870"
+        }
+      ],
+      "body": "Frustum snapshot = frustum;\nDistanceLimit distance = limit;\nint count = 0;\nint first = unchecked(start * 2);\nint last = unchecked(end * 2);\nfor (int block = first; block < last; block++)\n{\n    int limitMask = distance.Inside(block);\n    if (limitMask == 0)\n    {\n        continue;\n    }\n    float4 left = snapshot.Left.Distance(block);\n    float4 right = snapshot.Right.Distance(block);\n    int outside = 0;\n    for (int lane = 0; lane < 4; lane++)\n    {\n        if ((((int*)&left)[lane] | ((int*)&right)[lane]) < 0)\n        {\n            outside |= 1 << lane;\n        }\n    }\n    if (outside == 15)\n    {\n        continue;\n    }\n    float4 bottom = snapshot.Bottom.Distance(block);\n    float4 top = snapshot.Top.Distance(block);\n    float4 near = snapshot.Near.Distance(block);\n    float4 far = snapshot.Far.Distance(block);\n    int mask = 0;\n    for (int lane = 0; lane < 4; lane++)\n    {\n        int signs = ((int*)&left)[lane] | ((int*)&right)[lane]\n            | ((int*)&bottom)[lane] | ((int*)&top)[lane]\n            | ((int*)&near)[lane] | ((int*)&far)[lane];\n        if (signs >= 0)\n        {\n            mask |= 1 << lane;\n        }\n    }\n    count = SearchHits.Store4(hits, count, mask & limitMask, unchecked(block * 4));\n}\nreturn count;",
+      "sourceBodyNormalizedSha256": "fbd043db6fafdc1d935a1e6bf9911acdf2dc76bcf09b393697745f2b36789a0a",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A50",
+      "dummyToken": "0x06001A50",
+      "methodIndex": 124561,
+      "typeDefinitionIndex": 20019,
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+      "signature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch::Query$BurstManaged(RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum&,RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit&,System.Int32,System.Int32,System.UInt64*,System.Int32*)",
+      "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch::Query$BurstManaged(RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum&,RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit&,System.Int32,System.Int32,System.UInt64*,System.Int32*)",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "method": "Query$BurstManaged",
+      "nativeRvas": [
+        "0x4A8DD10"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8D840",
+          "ownerEntryVA": "0x184A8DD10",
+          "rva": "0x4A8D840",
+          "fileOffset": 78168640,
+          "endExclusive": "0x184A8DD07",
+          "sha256": "8ce28267b18a5140698ce122de27234edcb8c033d290e7e78bc1672a2c7c8870"
+        },
+        {
+          "va": "0x184A8DD10",
+          "ownerEntryVA": "0x184A8DD10",
+          "rva": "0x4A8DD10",
+          "fileOffset": 78169872,
+          "endExclusive": "0x184A8DD1F",
+          "sha256": "114925c46325a0ae84f9898f965fbbb3306559d71714d8edd5c28be012541506"
+        }
+      ],
+      "body": "return QuerySse2(in frustum, in limit, start, end, hits);",
+      "sourceBodyNormalizedSha256": "9d988afb672333cb96e9eccc012c73c4a07430794fb5604b5c806b0ac3b3be05",
+      "status": "managed-verified"
+    }
+  ],
+  "reviewedTypes": [
+    {
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/FrustumPlane",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/FrustumPlane",
+      "typeDefinitionIndex": 20010,
+      "originalTypeToken": "0x020003E3",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "fieldCount": 4,
+      "methodCount": 1,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum",
+      "typeDefinitionIndex": 20011,
+      "originalTypeToken": "0x020003E4",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "fieldCount": 6,
+      "methodCount": 0,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit",
+      "typeDefinitionIndex": 20012,
+      "originalTypeToken": "0x020003E5",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "fieldCount": 8,
+      "methodCount": 1,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/QueryJob",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/QueryJob",
+      "typeDefinitionIndex": 20015,
+      "originalTypeToken": "0x020003E8",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "fieldCount": 4,
+      "methodCount": 1,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/ChunkJob",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/ChunkJob",
+      "typeDefinitionIndex": 20016,
+      "originalTypeToken": "0x020003E9",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "fieldCount": 5,
+      "methodCount": 1,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/RenderStackStructure.Core.Collections.Query_00001A2D$BurstDirectCall",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D$BurstDirectCall",
+      "typeDefinitionIndex": 20018,
+      "originalTypeToken": "0x020003EB",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "fieldCount": 1,
+      "methodCount": 3,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    }
+  ],
+  "sourceFiles": [
+    {
+      "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+      "sha256": "d252b6447521e1707909f8299487fe21301483c1404d3255f48d761f08fb6ba9"
+    }
+  ],
+  "counts": {
+    "newMethods": 35,
+    "originalMethods": 44,
+    "types": 10,
+    "fields": 55,
+    "completeTypes": 6,
+    "priorLeaves": 2,
+    "unresolvedErasedBodies": 3,
+    "runtimeDelegateDeclarations": 4
+  },
+  "contractComparison": {
+    "status": "passed",
+    "scope": "Exact original native\u2194Cecil\u2194executed source declarations except the separately retained compiler-owned delegate readonly/APM representation; no blanket flag/attribute normalization.",
+    "types": 10,
+    "methods": 44,
+    "fields": 55,
+    "properties": 5,
+    "runtimeDelegateMethodsUnpromoted": 4,
+    "exactGeneratedOwnerAliases": [
+      {
+        "originalTypeToken": "0x020003EA",
+        "originalRawOwner": "RenderStackStructure.Core.Collections.FastFrustumSearch/RenderStackStructure.Core.Collections.Query_00001A2D$PostfixBurstDelegate",
+        "nativeCanonicalOwner": "RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D$PostfixBurstDelegate",
+        "sourceOwner": "RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D_0024PostfixBurstDelegate"
+      },
+      {
+        "originalTypeToken": "0x020003EB",
+        "originalRawOwner": "RenderStackStructure.Core.Collections.FastFrustumSearch/RenderStackStructure.Core.Collections.Query_00001A2D$BurstDirectCall",
+        "nativeCanonicalOwner": "RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D$BurstDirectCall",
+        "sourceOwner": "RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D_0024BurstDirectCall"
+      }
+    ],
+    "runtimeParameterNameAliases": [
+      {
+        "originalMethodToken": "0x06001A59",
+        "parameterIndex": 0,
+        "originalName": "",
+        "compilerName": "object"
+      },
+      {
+        "originalMethodToken": "0x06001A59",
+        "parameterIndex": 1,
+        "originalName": "",
+        "compilerName": "method"
+      },
+      {
+        "originalMethodToken": "0x06001A5B",
+        "parameterIndex": 6,
+        "originalName": "",
+        "compilerName": "callback"
+      },
+      {
+        "originalMethodToken": "0x06001A5B",
+        "parameterIndex": 7,
+        "originalName": "",
+        "compilerName": "object"
+      },
+      {
+        "originalMethodToken": "0x06001A5C",
+        "parameterIndex": 0,
+        "originalName": "",
+        "compilerName": "result"
+      }
+    ],
+    "unnamedRefParameterAlias": {
+      "originalMethodToken": "0x06001A5D",
+      "parameterIndex": 0,
+      "originalName": "",
+      "sourceName": "P_0"
+    },
+    "runtimeDeclarationRepresentation": [
+      {
+        "rawCompilerMethod": {
+          "signature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D_0024PostfixBurstDelegate::Invoke(RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum& modreq(System.Runtime.InteropServices.InAttribute),RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit& modreq(System.Runtime.InteropServices.InAttribute),System.Int32,System.Int32,System.UInt64*,System.Int32*)",
+          "originalToken": null,
+          "token": "0x060000B9",
+          "flags": 454,
+          "implementationFlags": 3,
+          "returnAttributes": [],
+          "returnFlags": 0,
+          "overrides": [],
+          "parameters": [
+            {
+              "name": "frustum",
+              "type": "RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum& modreq(System.Runtime.InteropServices.InAttribute)",
+              "flags": 1,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": [
+                "System.Void System.Runtime.CompilerServices.IsReadOnlyAttribute::.ctor():AQAAAA=="
+              ]
+            },
+            {
+              "name": "limit",
+              "type": "RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit& modreq(System.Runtime.InteropServices.InAttribute)",
+              "flags": 1,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": [
+                "System.Void System.Runtime.CompilerServices.IsReadOnlyAttribute::.ctor():AQAAAA=="
+              ]
+            },
+            {
+              "name": "start",
+              "type": "System.Int32",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            },
+            {
+              "name": "end",
+              "type": "System.Int32",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            },
+            {
+              "name": "lanes",
+              "type": "System.UInt64*",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            },
+            {
+              "name": "hits",
+              "type": "System.Int32*",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            }
+          ],
+          "genericParameters": [],
+          "attributes": [],
+          "callSites": [],
+          "body": [
+            null
+          ]
+        },
+        "canonicalCompilerMethod": {
+          "signature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D$PostfixBurstDelegate::Invoke(RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum& modreq(System.Runtime.InteropServices.InAttribute),RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit& modreq(System.Runtime.InteropServices.InAttribute),System.Int32,System.Int32,System.UInt64*,System.Int32*)",
+          "originalToken": null,
+          "token": "0x060000B9",
+          "flags": 454,
+          "implementationFlags": 3,
+          "returnAttributes": [],
+          "returnFlags": 0,
+          "overrides": [],
+          "parameters": [
+            {
+              "name": "frustum",
+              "type": "RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum& modreq(System.Runtime.InteropServices.InAttribute)",
+              "flags": 1,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": [
+                "System.Void System.Runtime.CompilerServices.IsReadOnlyAttribute::.ctor():AQAAAA=="
+              ]
+            },
+            {
+              "name": "limit",
+              "type": "RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit& modreq(System.Runtime.InteropServices.InAttribute)",
+              "flags": 1,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": [
+                "System.Void System.Runtime.CompilerServices.IsReadOnlyAttribute::.ctor():AQAAAA=="
+              ]
+            },
+            {
+              "name": "start",
+              "type": "System.Int32",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            },
+            {
+              "name": "end",
+              "type": "System.Int32",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            },
+            {
+              "name": "lanes",
+              "type": "System.UInt64*",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            },
+            {
+              "name": "hits",
+              "type": "System.Int32*",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            }
+          ],
+          "genericParameters": [],
+          "attributes": [],
+          "callSites": [],
+          "body": [
+            null
+          ]
+        },
+        "logicalComparisonSignature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D$PostfixBurstDelegate::Invoke(RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum&,RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit&,System.Int32,System.Int32,System.UInt64*,System.Int32*)",
+        "scope": "Runtime declaration only, unpromoted: exactly2 original flags1/IsReadOnly inputs gain compiler modreq; current compiler repeats those2 inputs in EndInvoke, while original native/Cecil APM EndInvoke has only IAsyncResult. No APM behavior or exact APM source API equivalence is claimed."
+      },
+      {
+        "rawCompilerMethod": {
+          "signature": "System.IAsyncResult RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D_0024PostfixBurstDelegate::BeginInvoke(RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum& modreq(System.Runtime.InteropServices.InAttribute),RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit& modreq(System.Runtime.InteropServices.InAttribute),System.Int32,System.Int32,System.UInt64*,System.Int32*,System.AsyncCallback,System.Object)",
+          "originalToken": null,
+          "token": "0x060000BA",
+          "flags": 454,
+          "implementationFlags": 3,
+          "returnAttributes": [],
+          "returnFlags": 0,
+          "overrides": [],
+          "parameters": [
+            {
+              "name": "frustum",
+              "type": "RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum& modreq(System.Runtime.InteropServices.InAttribute)",
+              "flags": 1,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": [
+                "System.Void System.Runtime.CompilerServices.IsReadOnlyAttribute::.ctor():AQAAAA=="
+              ]
+            },
+            {
+              "name": "limit",
+              "type": "RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit& modreq(System.Runtime.InteropServices.InAttribute)",
+              "flags": 1,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": [
+                "System.Void System.Runtime.CompilerServices.IsReadOnlyAttribute::.ctor():AQAAAA=="
+              ]
+            },
+            {
+              "name": "start",
+              "type": "System.Int32",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            },
+            {
+              "name": "end",
+              "type": "System.Int32",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            },
+            {
+              "name": "lanes",
+              "type": "System.UInt64*",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            },
+            {
+              "name": "hits",
+              "type": "System.Int32*",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            },
+            {
+              "name": "callback",
+              "type": "System.AsyncCallback",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            },
+            {
+              "name": "object",
+              "type": "System.Object",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            }
+          ],
+          "genericParameters": [],
+          "attributes": [],
+          "callSites": [],
+          "body": [
+            null
+          ]
+        },
+        "canonicalCompilerMethod": {
+          "signature": "System.IAsyncResult RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D$PostfixBurstDelegate::BeginInvoke(RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum& modreq(System.Runtime.InteropServices.InAttribute),RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit& modreq(System.Runtime.InteropServices.InAttribute),System.Int32,System.Int32,System.UInt64*,System.Int32*,System.AsyncCallback,System.Object)",
+          "originalToken": null,
+          "token": "0x060000BA",
+          "flags": 454,
+          "implementationFlags": 3,
+          "returnAttributes": [],
+          "returnFlags": 0,
+          "overrides": [],
+          "parameters": [
+            {
+              "name": "frustum",
+              "type": "RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum& modreq(System.Runtime.InteropServices.InAttribute)",
+              "flags": 1,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": [
+                "System.Void System.Runtime.CompilerServices.IsReadOnlyAttribute::.ctor():AQAAAA=="
+              ]
+            },
+            {
+              "name": "limit",
+              "type": "RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit& modreq(System.Runtime.InteropServices.InAttribute)",
+              "flags": 1,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": [
+                "System.Void System.Runtime.CompilerServices.IsReadOnlyAttribute::.ctor():AQAAAA=="
+              ]
+            },
+            {
+              "name": "start",
+              "type": "System.Int32",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            },
+            {
+              "name": "end",
+              "type": "System.Int32",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            },
+            {
+              "name": "lanes",
+              "type": "System.UInt64*",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            },
+            {
+              "name": "hits",
+              "type": "System.Int32*",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            },
+            {
+              "name": "callback",
+              "type": "System.AsyncCallback",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            },
+            {
+              "name": "object",
+              "type": "System.Object",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            }
+          ],
+          "genericParameters": [],
+          "attributes": [],
+          "callSites": [],
+          "body": [
+            null
+          ]
+        },
+        "logicalComparisonSignature": "System.IAsyncResult RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D$PostfixBurstDelegate::BeginInvoke(RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum&,RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit&,System.Int32,System.Int32,System.UInt64*,System.Int32*,System.AsyncCallback,System.Object)",
+        "scope": "Runtime declaration only, unpromoted: exactly2 original flags1/IsReadOnly inputs gain compiler modreq; current compiler repeats those2 inputs in EndInvoke, while original native/Cecil APM EndInvoke has only IAsyncResult. No APM behavior or exact APM source API equivalence is claimed."
+      },
+      {
+        "rawCompilerMethod": {
+          "signature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D_0024PostfixBurstDelegate::EndInvoke(RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum& modreq(System.Runtime.InteropServices.InAttribute),RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit& modreq(System.Runtime.InteropServices.InAttribute),System.IAsyncResult)",
+          "originalToken": null,
+          "token": "0x060000BB",
+          "flags": 454,
+          "implementationFlags": 3,
+          "returnAttributes": [],
+          "returnFlags": 0,
+          "overrides": [],
+          "parameters": [
+            {
+              "name": "frustum",
+              "type": "RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum& modreq(System.Runtime.InteropServices.InAttribute)",
+              "flags": 1,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": [
+                "System.Void System.Runtime.CompilerServices.IsReadOnlyAttribute::.ctor():AQAAAA=="
+              ]
+            },
+            {
+              "name": "limit",
+              "type": "RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit& modreq(System.Runtime.InteropServices.InAttribute)",
+              "flags": 1,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": [
+                "System.Void System.Runtime.CompilerServices.IsReadOnlyAttribute::.ctor():AQAAAA=="
+              ]
+            },
+            {
+              "name": "result",
+              "type": "System.IAsyncResult",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            }
+          ],
+          "genericParameters": [],
+          "attributes": [],
+          "callSites": [],
+          "body": [
+            null
+          ]
+        },
+        "canonicalCompilerMethod": {
+          "signature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D$PostfixBurstDelegate::EndInvoke(RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum& modreq(System.Runtime.InteropServices.InAttribute),RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit& modreq(System.Runtime.InteropServices.InAttribute),System.IAsyncResult)",
+          "originalToken": null,
+          "token": "0x060000BB",
+          "flags": 454,
+          "implementationFlags": 3,
+          "returnAttributes": [],
+          "returnFlags": 0,
+          "overrides": [],
+          "parameters": [
+            {
+              "name": "frustum",
+              "type": "RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum& modreq(System.Runtime.InteropServices.InAttribute)",
+              "flags": 1,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": [
+                "System.Void System.Runtime.CompilerServices.IsReadOnlyAttribute::.ctor():AQAAAA=="
+              ]
+            },
+            {
+              "name": "limit",
+              "type": "RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit& modreq(System.Runtime.InteropServices.InAttribute)",
+              "flags": 1,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": [
+                "System.Void System.Runtime.CompilerServices.IsReadOnlyAttribute::.ctor():AQAAAA=="
+              ]
+            },
+            {
+              "name": "result",
+              "type": "System.IAsyncResult",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            }
+          ],
+          "genericParameters": [],
+          "attributes": [],
+          "callSites": [],
+          "body": [
+            null
+          ]
+        },
+        "logicalComparisonSignature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D$PostfixBurstDelegate::EndInvoke(System.IAsyncResult)",
+        "scope": "Runtime declaration only, unpromoted: exactly2 original flags1/IsReadOnly inputs gain compiler modreq; current compiler repeats those2 inputs in EndInvoke, while original native/Cecil APM EndInvoke has only IAsyncResult. No APM behavior or exact APM source API equivalence is claimed."
+      }
+    ],
+    "missingConstantRowsRepaired": [
+      {
+        "parameterIndex": 101360,
+        "typeIndex": 56092,
+        "dataIndex": 786237,
+        "originalMethodToken": "0x06001A38",
+        "parameter": "allocator",
+        "originalParameterToken": "0x080011AB",
+        "parameterType": {
+          "index": 39118,
+          "kind": "VALUETYPE",
+          "attrs": "0x1010",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 23318,
+          "name": "Allocator",
+          "namespace": "Unity.Collections",
+          "image": "UnityEngine.CoreModule.dll"
+        },
+        "constantType": {
+          "index": 56092,
+          "kind": "I4",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 17452,
+          "name": "Int32",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        },
+        "value": 4,
+        "metadataFileOffset": 1849205,
+        "rawBytes": "08"
+      },
+      {
+        "parameterIndex": 101374,
+        "typeIndex": 56781,
+        "dataIndex": -1,
+        "originalMethodToken": "0x06001A42",
+        "parameter": "dep",
+        "originalParameterToken": "0x080011B9",
+        "parameterType": {
+          "index": 56785,
+          "kind": "VALUETYPE",
+          "attrs": "0x1010",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 23261,
+          "name": "JobHandle",
+          "namespace": "Unity.Jobs",
+          "image": "UnityEngine.CoreModule.dll"
+        },
+        "constantType": {
+          "index": 56781,
+          "kind": "VALUETYPE",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 23261,
+          "name": "JobHandle",
+          "namespace": "Unity.Jobs",
+          "image": "UnityEngine.CoreModule.dll"
+        },
+        "value": null,
+        "metadataFileOffset": null,
+        "rawBytes": ""
+      },
+      {
+        "parameterIndex": 101377,
+        "typeIndex": 56781,
+        "dataIndex": -1,
+        "originalMethodToken": "0x06001A43",
+        "parameter": "dep",
+        "originalParameterToken": "0x080011BC",
+        "parameterType": {
+          "index": 56785,
+          "kind": "VALUETYPE",
+          "attrs": "0x1010",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 23261,
+          "name": "JobHandle",
+          "namespace": "Unity.Jobs",
+          "image": "UnityEngine.CoreModule.dll"
+        },
+        "constantType": {
+          "index": 56781,
+          "kind": "VALUETYPE",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 23261,
+          "name": "JobHandle",
+          "namespace": "Unity.Jobs",
+          "image": "UnityEngine.CoreModule.dll"
+        },
+        "value": null,
+        "metadataFileOffset": null,
+        "rawBytes": ""
+      }
+    ],
+    "cdeclCallSites": [
+      {
+        "convention": 1,
+        "hasThis": false,
+        "result": "System.Int32",
+        "parameters": [
+          "RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum& modreq(System.Runtime.InteropServices.InAttribute)",
+          "RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit& modreq(System.Runtime.InteropServices.InAttribute)",
+          "System.Int32",
+          "System.Int32",
+          "System.UInt64*",
+          "System.Int32*"
+        ]
+      }
+    ],
+    "bindings": [
+      {
+        "originalToken": "0x06001A51",
+        "dummyToken": "0x06001A51",
+        "methodIndex": 124562,
+        "typeDefinitionIndex": 20010,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/FrustumPlane",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/FrustumPlane",
+        "signature": "Unity.Mathematics.float4 RenderStackStructure.Core.Collections.FastFrustumSearch/FrustumPlane::Distance(System.Int32)",
+        "canonicalNativeSignature": "Unity.Mathematics.float4 RenderStackStructure.Core.Collections.FastFrustumSearch/FrustumPlane::Distance(System.Int32)"
+      },
+      {
+        "originalToken": "0x06001A52",
+        "dummyToken": "0x06001A52",
+        "methodIndex": 124563,
+        "typeDefinitionIndex": 20012,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit",
+        "signature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit::Inside(System.Int32)",
+        "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit::Inside(System.Int32)"
+      },
+      {
+        "originalToken": "0x06001A53",
+        "dummyToken": "0x06001A53",
+        "methodIndex": 124564,
+        "typeDefinitionIndex": 20013,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/WidePlane",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/WidePlane",
+        "signature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch/WidePlane::.ctor(RenderStackStructure.Core.Collections.FastFrustumSearch/FrustumPlane&)",
+        "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch/WidePlane::.ctor(RenderStackStructure.Core.Collections.FastFrustumSearch/FrustumPlane&)"
+      },
+      {
+        "originalToken": "0x06001A54",
+        "dummyToken": "0x06001A54",
+        "methodIndex": 124565,
+        "typeDefinitionIndex": 20013,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/WidePlane",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/WidePlane",
+        "signature": "Unity.Burst.Intrinsics.v256 RenderStackStructure.Core.Collections.FastFrustumSearch/WidePlane::Distance(System.Int32)",
+        "canonicalNativeSignature": "Unity.Burst.Intrinsics.v256 RenderStackStructure.Core.Collections.FastFrustumSearch/WidePlane::Distance(System.Int32)"
+      },
+      {
+        "originalToken": "0x06001A55",
+        "dummyToken": "0x06001A55",
+        "methodIndex": 124566,
+        "typeDefinitionIndex": 20014,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/WideLimit",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/WideLimit",
+        "signature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch/WideLimit::.ctor(RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit&)",
+        "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch/WideLimit::.ctor(RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit&)"
+      },
+      {
+        "originalToken": "0x06001A56",
+        "dummyToken": "0x06001A56",
+        "methodIndex": 124567,
+        "typeDefinitionIndex": 20014,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/WideLimit",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/WideLimit",
+        "signature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch/WideLimit::Inside(System.Int32)",
+        "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch/WideLimit::Inside(System.Int32)"
+      },
+      {
+        "originalToken": "0x06001A57",
+        "dummyToken": "0x06001A57",
+        "methodIndex": 124568,
+        "typeDefinitionIndex": 20015,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/QueryJob",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/QueryJob",
+        "signature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch/QueryJob::Execute()",
+        "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch/QueryJob::Execute()"
+      },
+      {
+        "originalToken": "0x06001A58",
+        "dummyToken": "0x06001A58",
+        "methodIndex": 124569,
+        "typeDefinitionIndex": 20016,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/ChunkJob",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/ChunkJob",
+        "signature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch/ChunkJob::Execute(System.Int32)",
+        "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch/ChunkJob::Execute(System.Int32)"
+      },
+      {
+        "originalToken": "0x06001A59",
+        "dummyToken": "0x06001A59",
+        "methodIndex": 124570,
+        "typeDefinitionIndex": 20017,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/RenderStackStructure.Core.Collections.Query_00001A2D$PostfixBurstDelegate",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D$PostfixBurstDelegate",
+        "signature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch/RenderStackStructure.Core.Collections.Query_00001A2D$PostfixBurstDelegate::.ctor(System.Object,System.IntPtr)",
+        "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D$PostfixBurstDelegate::.ctor(System.Object,System.IntPtr)"
+      },
+      {
+        "originalToken": "0x06001A5A",
+        "dummyToken": "0x06001A5A",
+        "methodIndex": 124571,
+        "typeDefinitionIndex": 20017,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/RenderStackStructure.Core.Collections.Query_00001A2D$PostfixBurstDelegate",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D$PostfixBurstDelegate",
+        "signature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch/RenderStackStructure.Core.Collections.Query_00001A2D$PostfixBurstDelegate::Invoke(RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum&,RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit&,System.Int32,System.Int32,System.UInt64*,System.Int32*)",
+        "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D$PostfixBurstDelegate::Invoke(RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum&,RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit&,System.Int32,System.Int32,System.UInt64*,System.Int32*)"
+      },
+      {
+        "originalToken": "0x06001A5B",
+        "dummyToken": "0x06001A5B",
+        "methodIndex": 124572,
+        "typeDefinitionIndex": 20017,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/RenderStackStructure.Core.Collections.Query_00001A2D$PostfixBurstDelegate",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D$PostfixBurstDelegate",
+        "signature": "System.IAsyncResult RenderStackStructure.Core.Collections.FastFrustumSearch/RenderStackStructure.Core.Collections.Query_00001A2D$PostfixBurstDelegate::BeginInvoke(RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum&,RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit&,System.Int32,System.Int32,System.UInt64*,System.Int32*,System.AsyncCallback,System.Object)",
+        "canonicalNativeSignature": "System.IAsyncResult RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D$PostfixBurstDelegate::BeginInvoke(RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum&,RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit&,System.Int32,System.Int32,System.UInt64*,System.Int32*,System.AsyncCallback,System.Object)"
+      },
+      {
+        "originalToken": "0x06001A5C",
+        "dummyToken": "0x06001A5C",
+        "methodIndex": 124573,
+        "typeDefinitionIndex": 20017,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/RenderStackStructure.Core.Collections.Query_00001A2D$PostfixBurstDelegate",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D$PostfixBurstDelegate",
+        "signature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch/RenderStackStructure.Core.Collections.Query_00001A2D$PostfixBurstDelegate::EndInvoke(System.IAsyncResult)",
+        "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D$PostfixBurstDelegate::EndInvoke(System.IAsyncResult)"
+      },
+      {
+        "originalToken": "0x06001A5D",
+        "dummyToken": "0x06001A5D",
+        "methodIndex": 124574,
+        "typeDefinitionIndex": 20018,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/RenderStackStructure.Core.Collections.Query_00001A2D$BurstDirectCall",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D$BurstDirectCall",
+        "signature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch/RenderStackStructure.Core.Collections.Query_00001A2D$BurstDirectCall::GetFunctionPointerDiscard(System.IntPtr&)",
+        "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D$BurstDirectCall::GetFunctionPointerDiscard(System.IntPtr&)"
+      },
+      {
+        "originalToken": "0x06001A5E",
+        "dummyToken": "0x06001A5E",
+        "methodIndex": 124575,
+        "typeDefinitionIndex": 20018,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/RenderStackStructure.Core.Collections.Query_00001A2D$BurstDirectCall",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D$BurstDirectCall",
+        "signature": "System.IntPtr RenderStackStructure.Core.Collections.FastFrustumSearch/RenderStackStructure.Core.Collections.Query_00001A2D$BurstDirectCall::GetFunctionPointer()",
+        "canonicalNativeSignature": "System.IntPtr RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D$BurstDirectCall::GetFunctionPointer()"
+      },
+      {
+        "originalToken": "0x06001A5F",
+        "dummyToken": "0x06001A5F",
+        "methodIndex": 124576,
+        "typeDefinitionIndex": 20018,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/RenderStackStructure.Core.Collections.Query_00001A2D$BurstDirectCall",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D$BurstDirectCall",
+        "signature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch/RenderStackStructure.Core.Collections.Query_00001A2D$BurstDirectCall::Invoke(RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum&,RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit&,System.Int32,System.Int32,System.UInt64*,System.Int32*)",
+        "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch/Query_00001A2D$BurstDirectCall::Invoke(RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum&,RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit&,System.Int32,System.Int32,System.UInt64*,System.Int32*)"
+      },
+      {
+        "originalToken": "0x06001A34",
+        "dummyToken": "0x06001A34",
+        "methodIndex": 124533,
+        "typeDefinitionIndex": 20019,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "signature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch::get_Count()",
+        "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch::get_Count()"
+      },
+      {
+        "originalToken": "0x06001A35",
+        "dummyToken": "0x06001A35",
+        "methodIndex": 124534,
+        "typeDefinitionIndex": 20019,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "signature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch::get_Capacity()",
+        "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch::get_Capacity()"
+      },
+      {
+        "originalToken": "0x06001A36",
+        "dummyToken": "0x06001A36",
+        "methodIndex": 124535,
+        "typeDefinitionIndex": 20019,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "signature": "Unity.Collections.NativeArray`1<System.Int32> RenderStackStructure.Core.Collections.FastFrustumSearch::get_Hits()",
+        "canonicalNativeSignature": "Unity.Collections.NativeArray`1<System.Int32> RenderStackStructure.Core.Collections.FastFrustumSearch::get_Hits()"
+      },
+      {
+        "originalToken": "0x06001A37",
+        "dummyToken": "0x06001A37",
+        "methodIndex": 124536,
+        "typeDefinitionIndex": 20019,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "signature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch::get_HitsCount()",
+        "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch::get_HitsCount()"
+      },
+      {
+        "originalToken": "0x06001A38",
+        "dummyToken": "0x06001A38",
+        "methodIndex": 124537,
+        "typeDefinitionIndex": 20019,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "signature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch::.ctor(System.Int32,Unity.Collections.Allocator)",
+        "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch::.ctor(System.Int32,Unity.Collections.Allocator)"
+      },
+      {
+        "originalToken": "0x06001A39",
+        "dummyToken": "0x06001A39",
+        "methodIndex": 124538,
+        "typeDefinitionIndex": 20019,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "signature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch::Dispose()",
+        "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch::Dispose()"
+      },
+      {
+        "originalToken": "0x06001A3A",
+        "dummyToken": "0x06001A3A",
+        "methodIndex": 124539,
+        "typeDefinitionIndex": 20019,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "signature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch::CopyTo(RenderStackStructure.Core.Collections.FastFrustumSearch)",
+        "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch::CopyTo(RenderStackStructure.Core.Collections.FastFrustumSearch)"
+      },
+      {
+        "originalToken": "0x06001A3B",
+        "dummyToken": "0x06001A3B",
+        "methodIndex": 124540,
+        "typeDefinitionIndex": 20019,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "signature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch::Add(Unity.Mathematics.float3&,Unity.Mathematics.float3&,System.Single)",
+        "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch::Add(Unity.Mathematics.float3&,Unity.Mathematics.float3&,System.Single)"
+      },
+      {
+        "originalToken": "0x06001A3C",
+        "dummyToken": "0x06001A3C",
+        "methodIndex": 124541,
+        "typeDefinitionIndex": 20019,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "signature": "System.Boolean RenderStackStructure.Core.Collections.FastFrustumSearch::Set(System.Int32,Unity.Mathematics.float3&,Unity.Mathematics.float3&,System.Single)",
+        "canonicalNativeSignature": "System.Boolean RenderStackStructure.Core.Collections.FastFrustumSearch::Set(System.Int32,Unity.Mathematics.float3&,Unity.Mathematics.float3&,System.Single)"
+      },
+      {
+        "originalToken": "0x06001A3D",
+        "dummyToken": "0x06001A3D",
+        "methodIndex": 124542,
+        "typeDefinitionIndex": 20019,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "signature": "System.Boolean RenderStackStructure.Core.Collections.FastFrustumSearch::RemoveAt(System.Int32)",
+        "canonicalNativeSignature": "System.Boolean RenderStackStructure.Core.Collections.FastFrustumSearch::RemoveAt(System.Int32)"
+      },
+      {
+        "originalToken": "0x06001A3E",
+        "dummyToken": "0x06001A3E",
+        "methodIndex": 124543,
+        "typeDefinitionIndex": 20019,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "signature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch::Clear()",
+        "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch::Clear()"
+      },
+      {
+        "originalToken": "0x06001A3F",
+        "dummyToken": "0x06001A3F",
+        "methodIndex": 124544,
+        "typeDefinitionIndex": 20019,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "signature": "Unity.Collections.NativeSlice`1<System.Int32> RenderStackStructure.Core.Collections.FastFrustumSearch::GetResults()",
+        "canonicalNativeSignature": "Unity.Collections.NativeSlice`1<System.Int32> RenderStackStructure.Core.Collections.FastFrustumSearch::GetResults()"
+      },
+      {
+        "originalToken": "0x06001A40",
+        "dummyToken": "0x06001A40",
+        "methodIndex": 124545,
+        "typeDefinitionIndex": 20019,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "signature": "Unity.Collections.NativeSlice`1<System.Int32> RenderStackStructure.Core.Collections.FastFrustumSearch::Find(UnityEngine.Plane[])",
+        "canonicalNativeSignature": "Unity.Collections.NativeSlice`1<System.Int32> RenderStackStructure.Core.Collections.FastFrustumSearch::Find(UnityEngine.Plane[])"
+      },
+      {
+        "originalToken": "0x06001A41",
+        "dummyToken": "0x06001A41",
+        "methodIndex": 124546,
+        "typeDefinitionIndex": 20019,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "signature": "Unity.Collections.NativeSlice`1<System.Int32> RenderStackStructure.Core.Collections.FastFrustumSearch::Find(UnityEngine.Plane[],Unity.Mathematics.float3)",
+        "canonicalNativeSignature": "Unity.Collections.NativeSlice`1<System.Int32> RenderStackStructure.Core.Collections.FastFrustumSearch::Find(UnityEngine.Plane[],Unity.Mathematics.float3)"
+      },
+      {
+        "originalToken": "0x06001A42",
+        "dummyToken": "0x06001A42",
+        "methodIndex": 124547,
+        "typeDefinitionIndex": 20019,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "signature": "Unity.Jobs.JobHandle RenderStackStructure.Core.Collections.FastFrustumSearch::ScheduleFind(UnityEngine.Plane[],Unity.Jobs.JobHandle)",
+        "canonicalNativeSignature": "Unity.Jobs.JobHandle RenderStackStructure.Core.Collections.FastFrustumSearch::ScheduleFind(UnityEngine.Plane[],Unity.Jobs.JobHandle)"
+      },
+      {
+        "originalToken": "0x06001A43",
+        "dummyToken": "0x06001A43",
+        "methodIndex": 124548,
+        "typeDefinitionIndex": 20019,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "signature": "Unity.Jobs.JobHandle RenderStackStructure.Core.Collections.FastFrustumSearch::ScheduleFind(UnityEngine.Plane[],Unity.Mathematics.float3,Unity.Jobs.JobHandle)",
+        "canonicalNativeSignature": "Unity.Jobs.JobHandle RenderStackStructure.Core.Collections.FastFrustumSearch::ScheduleFind(UnityEngine.Plane[],Unity.Mathematics.float3,Unity.Jobs.JobHandle)"
+      },
+      {
+        "originalToken": "0x06001A44",
+        "dummyToken": "0x06001A44",
+        "methodIndex": 124549,
+        "typeDefinitionIndex": 20019,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "signature": "System.Boolean RenderStackStructure.Core.Collections.FastFrustumSearch::ResizeIfNeeded(RenderStackStructure.Core.Collections.FastFrustumSearch,System.Int32,RenderStackStructure.Core.Collections.FastFrustumSearch&)",
+        "canonicalNativeSignature": "System.Boolean RenderStackStructure.Core.Collections.FastFrustumSearch::ResizeIfNeeded(RenderStackStructure.Core.Collections.FastFrustumSearch,System.Int32,RenderStackStructure.Core.Collections.FastFrustumSearch&)"
+      },
+      {
+        "originalToken": "0x06001A45",
+        "dummyToken": "0x06001A45",
+        "methodIndex": 124550,
+        "typeDefinitionIndex": 20019,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "signature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch::get_GroupCount()",
+        "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch::get_GroupCount()"
+      },
+      {
+        "originalToken": "0x06001A46",
+        "dummyToken": "0x06001A46",
+        "methodIndex": 124551,
+        "typeDefinitionIndex": 20019,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "signature": "Unity.Collections.NativeSlice`1<System.Int32> RenderStackStructure.Core.Collections.FastFrustumSearch::Find(UnityEngine.Plane[],RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit)",
+        "canonicalNativeSignature": "Unity.Collections.NativeSlice`1<System.Int32> RenderStackStructure.Core.Collections.FastFrustumSearch::Find(UnityEngine.Plane[],RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit)"
+      },
+      {
+        "originalToken": "0x06001A47",
+        "dummyToken": "0x06001A47",
+        "methodIndex": 124552,
+        "typeDefinitionIndex": 20019,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "signature": "Unity.Jobs.JobHandle RenderStackStructure.Core.Collections.FastFrustumSearch::ScheduleFind(UnityEngine.Plane[],RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit,Unity.Jobs.JobHandle)",
+        "canonicalNativeSignature": "Unity.Jobs.JobHandle RenderStackStructure.Core.Collections.FastFrustumSearch::ScheduleFind(UnityEngine.Plane[],RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit,Unity.Jobs.JobHandle)"
+      },
+      {
+        "originalToken": "0x06001A48",
+        "dummyToken": "0x06001A48",
+        "methodIndex": 124553,
+        "typeDefinitionIndex": 20019,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "signature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch::Write(System.Int32,Unity.Mathematics.float3,Unity.Mathematics.float3,System.Single)",
+        "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch::Write(System.Int32,Unity.Mathematics.float3,Unity.Mathematics.float3,System.Single)"
+      },
+      {
+        "originalToken": "0x06001A49",
+        "dummyToken": "0x06001A49",
+        "methodIndex": 124554,
+        "typeDefinitionIndex": 20019,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "signature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch::Pad(System.Int32,System.Int32)",
+        "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastFrustumSearch::Pad(System.Int32,System.Int32)"
+      },
+      {
+        "originalToken": "0x06001A4A",
+        "dummyToken": "0x06001A4A",
+        "methodIndex": 124555,
+        "typeDefinitionIndex": 20019,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "signature": "RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum RenderStackStructure.Core.Collections.FastFrustumSearch::CreateFrustum(UnityEngine.Plane[])",
+        "canonicalNativeSignature": "RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum RenderStackStructure.Core.Collections.FastFrustumSearch::CreateFrustum(UnityEngine.Plane[])"
+      },
+      {
+        "originalToken": "0x06001A4B",
+        "dummyToken": "0x06001A4B",
+        "methodIndex": 124556,
+        "typeDefinitionIndex": 20019,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "signature": "RenderStackStructure.Core.Collections.FastFrustumSearch/FrustumPlane RenderStackStructure.Core.Collections.FastFrustumSearch::CreatePlane(UnityEngine.Plane)",
+        "canonicalNativeSignature": "RenderStackStructure.Core.Collections.FastFrustumSearch/FrustumPlane RenderStackStructure.Core.Collections.FastFrustumSearch::CreatePlane(UnityEngine.Plane)"
+      },
+      {
+        "originalToken": "0x06001A4C",
+        "dummyToken": "0x06001A4C",
+        "methodIndex": 124557,
+        "typeDefinitionIndex": 20019,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "signature": "RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit RenderStackStructure.Core.Collections.FastFrustumSearch::CreateLimit(Unity.Mathematics.float3,System.Single*)",
+        "canonicalNativeSignature": "RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit RenderStackStructure.Core.Collections.FastFrustumSearch::CreateLimit(Unity.Mathematics.float3,System.Single*)"
+      },
+      {
+        "originalToken": "0x06001A4D",
+        "dummyToken": "0x06001A4D",
+        "methodIndex": 124558,
+        "typeDefinitionIndex": 20019,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "signature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch::Query(RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum&,RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit&,System.Int32,System.Int32,System.UInt64*,System.Int32*)",
+        "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch::Query(RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum&,RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit&,System.Int32,System.Int32,System.UInt64*,System.Int32*)"
+      },
+      {
+        "originalToken": "0x06001A4E",
+        "dummyToken": "0x06001A4E",
+        "methodIndex": 124559,
+        "typeDefinitionIndex": 20019,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "signature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch::QueryAvx2(RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum&,RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit&,System.Int32,System.Int32,System.UInt64*,System.Int32*)",
+        "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch::QueryAvx2(RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum&,RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit&,System.Int32,System.Int32,System.UInt64*,System.Int32*)"
+      },
+      {
+        "originalToken": "0x06001A4F",
+        "dummyToken": "0x06001A4F",
+        "methodIndex": 124560,
+        "typeDefinitionIndex": 20019,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "signature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch::QuerySse2(RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum&,RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit&,System.Int32,System.Int32,System.Int32*)",
+        "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch::QuerySse2(RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum&,RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit&,System.Int32,System.Int32,System.Int32*)"
+      },
+      {
+        "originalToken": "0x06001A50",
+        "dummyToken": "0x06001A50",
+        "methodIndex": 124561,
+        "typeDefinitionIndex": 20019,
+        "declaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastFrustumSearch",
+        "signature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch::Query$BurstManaged(RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum&,RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit&,System.Int32,System.Int32,System.UInt64*,System.Int32*)",
+        "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastFrustumSearch::Query$BurstManaged(RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum&,RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit&,System.Int32,System.Int32,System.UInt64*,System.Int32*)"
+      }
+    ],
+    "sourceAddressBindings": [
+      {
+        "originalToken": "0x06001A36",
+        "sourceAddressRva": "0x8E9D10",
+        "registeredEntryRvas": [
+          "0x8E9D10"
+        ]
+      },
+      {
+        "originalToken": "0x06001A37",
+        "sourceAddressRva": "0x4A8BAE0",
+        "registeredEntryRvas": [
+          "0x4A8BAE0"
+        ]
+      },
+      {
+        "originalToken": "0x06001A38",
+        "sourceAddressRva": "0x4A8BAF0",
+        "registeredEntryRvas": [
+          "0x4A8BAF0"
+        ]
+      },
+      {
+        "originalToken": "0x06001A39",
+        "sourceAddressRva": "0x4A8BC10",
+        "registeredEntryRvas": [
+          "0x4A8BC10"
+        ]
+      },
+      {
+        "originalToken": "0x06001A3A",
+        "sourceAddressRva": "0x4A8BC40",
+        "registeredEntryRvas": [
+          "0x4A8BC40"
+        ]
+      },
+      {
+        "originalToken": "0x06001A3B",
+        "sourceAddressRva": "0x49A1470",
+        "registeredEntryRvas": [
+          "0x49A1470"
+        ]
+      },
+      {
+        "originalToken": "0x06001A3C",
+        "sourceAddressRva": "0x4A8BD50",
+        "registeredEntryRvas": [
+          "0x4A8BD50"
+        ]
+      },
+      {
+        "originalToken": "0x06001A3D",
+        "sourceAddressRva": "0x4A8BDC0",
+        "registeredEntryRvas": [
+          "0x4A8BDC0"
+        ]
+      },
+      {
+        "originalToken": "0x06001A3E",
+        "sourceAddressRva": "0x4A8BE50",
+        "registeredEntryRvas": [
+          "0x4A8BE50"
+        ]
+      },
+      {
+        "originalToken": "0x06001A3F",
+        "sourceAddressRva": "0x4A8BE80",
+        "registeredEntryRvas": [
+          "0x4A8BE80"
+        ]
+      },
+      {
+        "originalToken": "0x06001A40",
+        "sourceAddressRva": "0x4A8BF10",
+        "registeredEntryRvas": [
+          "0x4A8BF10"
+        ]
+      },
+      {
+        "originalToken": "0x06001A41",
+        "sourceAddressRva": "0x4A8C060",
+        "registeredEntryRvas": [
+          "0x4A8C060"
+        ]
+      },
+      {
+        "originalToken": "0x06001A42",
+        "sourceAddressRva": "0x4A8C190",
+        "registeredEntryRvas": [
+          "0x4A8C190"
+        ]
+      },
+      {
+        "originalToken": "0x06001A43",
+        "sourceAddressRva": "0x4A8C2E0",
+        "registeredEntryRvas": [
+          "0x4A8C2E0"
+        ]
+      },
+      {
+        "originalToken": "0x06001A44",
+        "sourceAddressRva": "0x4A8C3F0",
+        "registeredEntryRvas": [
+          "0x4A8C3F0"
+        ]
+      },
+      {
+        "originalToken": "0x06001A45",
+        "sourceAddressRva": "0x4A8C650",
+        "registeredEntryRvas": [
+          "0x4A8C650"
+        ]
+      },
+      {
+        "originalToken": "0x06001A46",
+        "sourceAddressRva": "0x4A8C660",
+        "registeredEntryRvas": [
+          "0x4A8C660"
+        ]
+      },
+      {
+        "originalToken": "0x06001A47",
+        "sourceAddressRva": "0x4A8C870",
+        "registeredEntryRvas": [
+          "0x4A8C870"
+        ]
+      },
+      {
+        "originalToken": "0x06001A48",
+        "sourceAddressRva": "0x4A8CFE0",
+        "registeredEntryRvas": [
+          "0x4A8CFE0"
+        ]
+      },
+      {
+        "originalToken": "0x06001A49",
+        "sourceAddressRva": "0x4A8D110",
+        "registeredEntryRvas": [
+          "0x4A8D110"
+        ]
+      },
+      {
+        "originalToken": "0x06001A4A",
+        "sourceAddressRva": "0x4A8D1A0",
+        "registeredEntryRvas": [
+          "0x4A8D1A0"
+        ]
+      },
+      {
+        "originalToken": "0x06001A4B",
+        "sourceAddressRva": "0x4A8D610",
+        "registeredEntryRvas": [
+          "0x4A8D610"
+        ]
+      },
+      {
+        "originalToken": "0x06001A4C",
+        "sourceAddressRva": "0x4A8D6D0",
+        "registeredEntryRvas": [
+          "0x4A8D6D0"
+        ]
+      },
+      {
+        "originalToken": "0x06001A4D",
+        "sourceAddressRva": "0x4A8D760",
+        "registeredEntryRvas": [
+          "0x4A8D760"
+        ]
+      },
+      {
+        "originalToken": "0x06001A4F",
+        "sourceAddressRva": "0x4A8D840",
+        "registeredEntryRvas": [
+          "0x4A8D840"
+        ]
+      },
+      {
+        "originalToken": "0x06001A50",
+        "sourceAddressRva": "0x4A8DD10",
+        "registeredEntryRvas": [
+          "0x4A8DD10"
+        ]
+      },
+      {
+        "originalToken": "0x06001A51",
+        "sourceAddressRva": "0x4A8DD20",
+        "registeredEntryRvas": [
+          "0x4A8DD20"
+        ]
+      },
+      {
+        "originalToken": "0x06001A52",
+        "sourceAddressRva": "0x4A8DEC0",
+        "registeredEntryRvas": [
+          "0x4A8DEC0"
+        ]
+      },
+      {
+        "originalToken": "0x06001A53",
+        "sourceAddressRva": "0x4A8E1F0",
+        "registeredEntryRvas": [
+          "0x4A8E1F0"
+        ]
+      },
+      {
+        "originalToken": "0x06001A55",
+        "sourceAddressRva": "0x4A8E290",
+        "registeredEntryRvas": [
+          "0x4A8E290"
+        ]
+      },
+      {
+        "originalToken": "0x06001A57",
+        "sourceAddressRva": "0x4A8E390",
+        "registeredEntryRvas": [
+          "0x4A8E390"
+        ]
+      },
+      {
+        "originalToken": "0x06001A58",
+        "sourceAddressRva": "0x4A8E3E0",
+        "registeredEntryRvas": [
+          "0x4A8E3E0"
+        ]
+      },
+      {
+        "originalToken": "0x06001A5D",
+        "sourceAddressRva": "0x4A8E670",
+        "registeredEntryRvas": [
+          "0x4A8E670"
+        ]
+      },
+      {
+        "originalToken": "0x06001A5E",
+        "sourceAddressRva": "0x4A8E840",
+        "registeredEntryRvas": [
+          "0x4A8E840"
+        ]
+      },
+      {
+        "originalToken": "0x06001A5F",
+        "sourceAddressRva": "0x4A8E870",
+        "registeredEntryRvas": [
+          "0x4A8E870"
+        ]
+      }
+    ],
+    "sourceFieldOffsetBindings": {
+      "status": "passed",
+      "source": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\FastFrustumSearch.cs",
+        "sha256": "d252b6447521e1707909f8299487fe21301483c1404d3255f48d761f08fb6ba9"
+      },
+      "fields": 55,
+      "annotatedOffsets": 51,
+      "literalFieldsWithoutOffsets": [
+        "0x04001950",
+        "0x04001951",
+        "0x04001952",
+        "0x04001953"
+      ],
+      "bindings": [
+        {
+          "originalToken": "0x04001959",
+          "field": "X",
+          "nativeBoxedOffset": 16,
+          "sourceOffset": 0,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x0400195A",
+          "field": "Y",
+          "nativeBoxedOffset": 24,
+          "sourceOffset": 8,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x0400195B",
+          "field": "Z",
+          "nativeBoxedOffset": 32,
+          "sourceOffset": 16,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x0400195C",
+          "field": "Normal",
+          "nativeBoxedOffset": 40,
+          "sourceOffset": 24,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x0400195D",
+          "field": "Left",
+          "nativeBoxedOffset": 16,
+          "sourceOffset": 0,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x0400195E",
+          "field": "Right",
+          "nativeBoxedOffset": 56,
+          "sourceOffset": 40,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x0400195F",
+          "field": "Bottom",
+          "nativeBoxedOffset": 96,
+          "sourceOffset": 80,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001960",
+          "field": "Top",
+          "nativeBoxedOffset": 136,
+          "sourceOffset": 120,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001961",
+          "field": "Near",
+          "nativeBoxedOffset": 176,
+          "sourceOffset": 160,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001962",
+          "field": "Far",
+          "nativeBoxedOffset": 216,
+          "sourceOffset": 200,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001963",
+          "field": "MinX",
+          "nativeBoxedOffset": 16,
+          "sourceOffset": 0,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001964",
+          "field": "MinY",
+          "nativeBoxedOffset": 24,
+          "sourceOffset": 8,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001965",
+          "field": "MinZ",
+          "nativeBoxedOffset": 32,
+          "sourceOffset": 16,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001966",
+          "field": "MaxX",
+          "nativeBoxedOffset": 40,
+          "sourceOffset": 24,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001967",
+          "field": "MaxY",
+          "nativeBoxedOffset": 48,
+          "sourceOffset": 32,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001968",
+          "field": "MaxZ",
+          "nativeBoxedOffset": 56,
+          "sourceOffset": 40,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001969",
+          "field": "MaxDistanceSq",
+          "nativeBoxedOffset": 64,
+          "sourceOffset": 48,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x0400196A",
+          "field": "Position",
+          "nativeBoxedOffset": 72,
+          "sourceOffset": 56,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x0400196B",
+          "field": "_x",
+          "nativeBoxedOffset": 16,
+          "sourceOffset": 0,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x0400196C",
+          "field": "_y",
+          "nativeBoxedOffset": 24,
+          "sourceOffset": 8,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x0400196D",
+          "field": "_z",
+          "nativeBoxedOffset": 32,
+          "sourceOffset": 16,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x0400196E",
+          "field": "_nx",
+          "nativeBoxedOffset": 40,
+          "sourceOffset": 24,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x0400196F",
+          "field": "_ny",
+          "nativeBoxedOffset": 72,
+          "sourceOffset": 56,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001970",
+          "field": "_nz",
+          "nativeBoxedOffset": 104,
+          "sourceOffset": 88,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001971",
+          "field": "_d",
+          "nativeBoxedOffset": 136,
+          "sourceOffset": 120,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001972",
+          "field": "_minX",
+          "nativeBoxedOffset": 16,
+          "sourceOffset": 0,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001973",
+          "field": "_minY",
+          "nativeBoxedOffset": 24,
+          "sourceOffset": 8,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001974",
+          "field": "_minZ",
+          "nativeBoxedOffset": 32,
+          "sourceOffset": 16,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001975",
+          "field": "_maxX",
+          "nativeBoxedOffset": 40,
+          "sourceOffset": 24,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001976",
+          "field": "_maxY",
+          "nativeBoxedOffset": 48,
+          "sourceOffset": 32,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001977",
+          "field": "_maxZ",
+          "nativeBoxedOffset": 56,
+          "sourceOffset": 40,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001978",
+          "field": "_maxDistanceSq",
+          "nativeBoxedOffset": 64,
+          "sourceOffset": 48,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001979",
+          "field": "_x",
+          "nativeBoxedOffset": 72,
+          "sourceOffset": 56,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x0400197A",
+          "field": "_y",
+          "nativeBoxedOffset": 104,
+          "sourceOffset": 88,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x0400197B",
+          "field": "_z",
+          "nativeBoxedOffset": 136,
+          "sourceOffset": 120,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x0400197C",
+          "field": "_half",
+          "nativeBoxedOffset": 168,
+          "sourceOffset": 152,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x0400197D",
+          "field": "Frustum",
+          "nativeBoxedOffset": 16,
+          "sourceOffset": 0,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x0400197E",
+          "field": "Limit",
+          "nativeBoxedOffset": 256,
+          "sourceOffset": 240,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x0400197F",
+          "field": "GroupCount",
+          "nativeBoxedOffset": 328,
+          "sourceOffset": 312,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001980",
+          "field": "Hits",
+          "nativeBoxedOffset": 336,
+          "sourceOffset": 320,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001981",
+          "field": "Frustum",
+          "nativeBoxedOffset": 16,
+          "sourceOffset": 0,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001982",
+          "field": "Limit",
+          "nativeBoxedOffset": 256,
+          "sourceOffset": 240,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001983",
+          "field": "GroupCount",
+          "nativeBoxedOffset": 328,
+          "sourceOffset": 312,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001984",
+          "field": "ChunkCount",
+          "nativeBoxedOffset": 332,
+          "sourceOffset": 316,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001985",
+          "field": "Hits",
+          "nativeBoxedOffset": 336,
+          "sourceOffset": 320,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001986",
+          "field": "Pointer",
+          "nativeBoxedOffset": 0,
+          "sourceOffset": 0,
+          "boxedHeaderAdjustment": 0
+        },
+        {
+          "originalToken": "0x04001954",
+          "field": "_allocator",
+          "nativeBoxedOffset": 16,
+          "sourceOffset": 16,
+          "boxedHeaderAdjustment": 0
+        },
+        {
+          "originalToken": "0x04001955",
+          "field": "_capacity",
+          "nativeBoxedOffset": 20,
+          "sourceOffset": 20,
+          "boxedHeaderAdjustment": 0
+        },
+        {
+          "originalToken": "0x04001956",
+          "field": "_count",
+          "nativeBoxedOffset": 24,
+          "sourceOffset": 24,
+          "boxedHeaderAdjustment": 0
+        },
+        {
+          "originalToken": "0x04001957",
+          "field": "_bounds",
+          "nativeBoxedOffset": 32,
+          "sourceOffset": 32,
+          "boxedHeaderAdjustment": 0
+        },
+        {
+          "originalToken": "0x04001958",
+          "field": "_hits",
+          "nativeBoxedOffset": 56,
+          "sourceOffset": 56,
+          "boxedHeaderAdjustment": 0
+        }
+      ],
+      "scope": "Original Token-to-field identity and exact native offset annotations. Seven value-type owners use native boxed offsets minus the 16-byte object header; outer class and static offsets remain exact."
+    },
+    "requiredExternalApis": {
+      "status": "passed",
+      "requiredApis": 18,
+      "requiredApiEvidence": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-frustum-search\\final\\required-apis.json",
+        "bytes": 14465,
+        "sha256": "a391b5b7d550d69c48f0f88fd0638c28c728fb0fa0901ffc6a141fbac3a4a1f7"
+      },
+      "bindings": [
+        {
+          "image": "Unity.Burst.dll",
+          "originalToken": "0x06000024",
+          "methodIndex": 176296,
+          "signature": "Unity.Burst.FunctionPointer`1<T> Unity.Burst.BurstCompiler::CompileFunctionPointer(T)",
+          "genericParameters": [
+            {
+              "name": "T",
+              "flags": 4,
+              "constraints": []
+            }
+          ]
+        },
+        {
+          "image": "Unity.Burst.dll",
+          "originalToken": "0x06000019",
+          "methodIndex": 176285,
+          "signature": "System.Boolean Unity.Burst.BurstCompiler::get_IsEnabled()",
+          "genericParameters": []
+        },
+        {
+          "image": "Unity.Burst.dll",
+          "originalToken": "0x060000DC",
+          "methodIndex": 176480,
+          "signature": "System.IntPtr Unity.Burst.FunctionPointer`1::get_Value()",
+          "genericParameters": []
+        },
+        {
+          "image": "Unity.Burst.dll",
+          "originalToken": "0x06000A9F",
+          "methodIndex": 178979,
+          "signature": "System.Void Unity.Burst.Intrinsics.v256::.ctor(System.Single)",
+          "genericParameters": []
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x0600014B",
+          "methodIndex": 149268,
+          "signature": "System.Void Unity.Collections.LowLevel.Unsafe.UnsafeUtility::MemCpyReplicate(System.Void*,System.Void*,System.Int32,System.Int32)",
+          "genericParameters": []
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x0600000F",
+          "methodIndex": 148952,
+          "signature": "Unity.Jobs.JobHandle Unity.Jobs.IJobExtensions::Schedule(T,Unity.Jobs.JobHandle)",
+          "genericParameters": [
+            {
+              "name": "T",
+              "flags": 24,
+              "constraints": [
+                "Unity.Jobs.IJob",
+                "System.ValueType"
+              ]
+            }
+          ]
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x06000021",
+          "methodIndex": 148970,
+          "signature": "Unity.Jobs.JobHandle Unity.Jobs.IJobParallelForExtensions::Schedule(T,System.Int32,System.Int32,Unity.Jobs.JobHandle)",
+          "genericParameters": [
+            {
+              "name": "T",
+              "flags": 24,
+              "constraints": [
+                "Unity.Jobs.IJobParallelFor",
+                "System.ValueType"
+              ]
+            }
+          ]
+        },
+        {
+          "image": "UnityEngine.MathematicsModule.dll",
+          "originalToken": "0x060000D1",
+          "methodIndex": 208846,
+          "signature": "System.Void Unity.Mathematics.float4::.ctor(System.Single,System.Single,System.Single,System.Single)",
+          "genericParameters": []
+        },
+        {
+          "image": "UnityEngine.MathematicsModule.dll",
+          "originalToken": "0x060000DA",
+          "methodIndex": 208855,
+          "signature": "Unity.Mathematics.float4 Unity.Mathematics.float4::op_Addition(Unity.Mathematics.float4,System.Single)",
+          "genericParameters": []
+        },
+        {
+          "image": "UnityEngine.MathematicsModule.dll",
+          "originalToken": "0x060000D9",
+          "methodIndex": 208854,
+          "signature": "Unity.Mathematics.float4 Unity.Mathematics.float4::op_Addition(Unity.Mathematics.float4,Unity.Mathematics.float4)",
+          "genericParameters": []
+        },
+        {
+          "image": "UnityEngine.MathematicsModule.dll",
+          "originalToken": "0x060000D8",
+          "methodIndex": 208853,
+          "signature": "Unity.Mathematics.float4 Unity.Mathematics.float4::op_Multiply(System.Single,Unity.Mathematics.float4)",
+          "genericParameters": []
+        },
+        {
+          "image": "UnityEngine.MathematicsModule.dll",
+          "originalToken": "0x060000D7",
+          "methodIndex": 208852,
+          "signature": "Unity.Mathematics.float4 Unity.Mathematics.float4::op_Multiply(Unity.Mathematics.float4,System.Single)",
+          "genericParameters": []
+        },
+        {
+          "image": "UnityEngine.MathematicsModule.dll",
+          "originalToken": "0x060000D6",
+          "methodIndex": 208851,
+          "signature": "Unity.Mathematics.float4 Unity.Mathematics.float4::op_Multiply(Unity.Mathematics.float4,Unity.Mathematics.float4)",
+          "genericParameters": []
+        },
+        {
+          "image": "UnityEngine.MathematicsModule.dll",
+          "originalToken": "0x060000DC",
+          "methodIndex": 208857,
+          "signature": "Unity.Mathematics.float4 Unity.Mathematics.float4::op_Subtraction(Unity.Mathematics.float4,System.Single)",
+          "genericParameters": []
+        },
+        {
+          "image": "UnityEngine.MathematicsModule.dll",
+          "originalToken": "0x0600002D",
+          "methodIndex": 208682,
+          "signature": "System.Int32 Unity.Mathematics.math::max(System.Int32,System.Int32)",
+          "genericParameters": []
+        },
+        {
+          "image": "UnityEngine.MathematicsModule.dll",
+          "originalToken": "0x06000028",
+          "methodIndex": 208677,
+          "signature": "System.Int32 Unity.Mathematics.math::min(System.Int32,System.Int32)",
+          "genericParameters": []
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x060003F2",
+          "methodIndex": 149947,
+          "signature": "System.Single UnityEngine.Plane::get_distance()",
+          "genericParameters": []
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x060003F0",
+          "methodIndex": 149945,
+          "signature": "UnityEngine.Vector3 UnityEngine.Plane::get_normal()",
+          "genericParameters": []
+        }
+      ],
+      "scope": "Exact image/token/owner/return/parameters/static shape/flags/generic constraints bind independently inspected original Cecil APIs to original native metadata. External implementations and fixture equivalence are not claimed."
+    },
+    "negativeGuardChecks": [
+      {
+        "name": "source type flags",
+        "status": "passed"
+      },
+      {
+        "name": "source field token swap",
+        "status": "passed"
+      },
+      {
+        "name": "source property token swap",
+        "status": "passed"
+      },
+      {
+        "name": "source method token swap",
+        "status": "passed"
+      },
+      {
+        "name": "source method flags",
+        "status": "passed"
+      },
+      {
+        "name": "source method implementation flags",
+        "status": "passed"
+      },
+      {
+        "name": "source method return attributes",
+        "status": "passed"
+      },
+      {
+        "name": "source Burst attribute",
+        "status": "passed"
+      },
+      {
+        "name": "source default parameter flags",
+        "status": "passed"
+      },
+      {
+        "name": "source default value",
+        "status": "passed"
+      },
+      {
+        "name": "native method return name",
+        "status": "passed"
+      },
+      {
+        "name": "native original field offset owner token",
+        "status": "passed"
+      },
+      {
+        "name": "original readonly attr required",
+        "status": "passed"
+      },
+      {
+        "name": "original empty default row",
+        "status": "passed"
+      },
+      {
+        "name": "source cdecl convention",
+        "status": "passed"
+      },
+      {
+        "name": "source cdecl argument type",
+        "status": "passed"
+      },
+      {
+        "name": "source cdecl argument order",
+        "status": "passed"
+      },
+      {
+        "name": "source cdecl arity",
+        "status": "passed"
+      },
+      {
+        "name": "source delegate required modifier",
+        "status": "passed"
+      },
+      {
+        "name": "source APM extra parameter",
+        "status": "passed"
+      },
+      {
+        "name": "raw sign test",
+        "status": "passed"
+      },
+      {
+        "name": "distance cap",
+        "status": "passed"
+      },
+      {
+        "name": "fresh delegate",
+        "status": "passed"
+      },
+      {
+        "name": "group wrap",
+        "status": "passed"
+      },
+      {
+        "name": "registered source RVA",
+        "status": "passed"
+      }
+    ],
+    "retainedContracts": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-frustum-search\\final\\selected-contracts.json",
+      "bytes": 246142,
+      "sha256": "f687d4775e30423fc95f7c6b3e6b650f2ebfa9d32a38f5c6db977c52b70cddd0"
+    }
+  },
+  "managedVerification": {
+    "project": "tools/verify-renderstack-frustum-search/VerifyRenderStackFrustumSearch.csproj",
+    "runs": [
+      {
+        "configuration": "Release",
+        "status": "passed",
+        "checks": 59328,
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-frustum-search\\final\\Release.log",
+          "bytes": 43,
+          "sha256": "ebb1f6900282e5cc1bab327c8a1c859bc60461f6571de3acd00e9211daf8ed03"
+        }
+      },
+      {
+        "configuration": "Debug",
+        "status": "passed",
+        "checks": 59328,
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-frustum-search\\final\\Debug.log",
+          "bytes": 43,
+          "sha256": "ebb1f6900282e5cc1bab327c8a1c859bc60461f6571de3acd00e9211daf8ed03"
+        }
+      }
+    ],
+    "scope": "Actual FastFrustumSearch, AabbStreams and SearchHits compile unchanged except documented three legal C# type visibility representations restored to exact original flags in verifier metadata. Explicit engine allocation/native-array/math/Burst-compiler/job fixtures; no original native or GPU execution.",
+    "scopedWarningSuppressions": [
+      {
+        "code": "CS8981",
+        "reason": "Original Unity math fixture type name math is lowercase."
+      },
+      {
+        "code": "CS0169",
+        "reason": "Original private WidePlane/WideLimit fields whose erased intrinsic consumers remain unknown are preserved without invented uses."
+      }
+    ]
+  },
+  "verificationInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_frustum_search_recovery.py",
+      "bytes": 42965,
+      "sha256": "70ec9cce4cb3cfe6e8f2abb042c788a0b1361713a8fff11ed17e913e64101063"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-frustum-search\\VerifyRenderStackFrustumSearch.csproj",
+      "bytes": 2045,
+      "sha256": "18dc86ac6b30df2288c4d5ce974bcc93fa8d2b87790747f46511d1048a5f537e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+      "bytes": 543,
+      "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\.type-reference-map.json",
+      "bytes": 331719,
+      "sha256": "bd7ff6a4c3551bcfdb809dd562a0cca578c1b635b63d8f81b0ead4c398133a2c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\registration-feasibility.json",
+      "bytes": 63458,
+      "sha256": "57d34abe93209b6654abae2fbfd5c4804dadf968c9c3191e3953dd099ffd11cc"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
+      "bytes": 3111,
+      "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\Prepare-AnimationReferences.ps1",
+      "bytes": 5202,
+      "sha256": "be1a3f95d7cca47f821c9dca3e433b22bdca7cb02de914d44e63895fa944f242"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_frustum_search.py",
+      "bytes": 50083,
+      "sha256": "2410fc5ddc36d811f2a590a63cdb23a878920668327e8b18b22152b39f28c54a"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_frustum_search_source.py",
+      "bytes": 10157,
+      "sha256": "c13111dcff0536c7f37751f4ea304334851c2b42cad3625d78bf8c1d804c1b37"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_frustum_search_api.ps1",
+      "bytes": 4717,
+      "sha256": "b094c56e211f9a1c1591e5b4ecf0927e3416abe629afa1b05533e5a19454afef"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_frustum_search_visibility.ps1",
+      "bytes": 9648,
+      "sha256": "446546037022a69dc1c8a9b8eac854366c3f7e452a3cd789f71181bbba180ad6"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_frustum_search_guards.py",
+      "bytes": 27295,
+      "sha256": "e389797fb0b38d8b25890dbb41df5e86df4ad478e0e2d4c32424287e589dda4f"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\FastFrustumSearch.cs",
+      "bytes": 36808,
+      "sha256": "d252b6447521e1707909f8299487fe21301483c1404d3255f48d761f08fb6ba9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\AabbStreams.cs",
+      "bytes": 6348,
+      "sha256": "db9b3efa888e928b720040868b4b9907f6af8888d7b6e4d3c2c10bad57a4548b"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\SearchHits.cs",
+      "bytes": 9629,
+      "sha256": "aefed70e98a0c61fbe54080baa2725374a0c0a124721b8d3db50f8e6efe2a207"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-search-storage\\Fixtures.cs",
+      "bytes": 8741,
+      "sha256": "1b037db34cc8cb77670c7a6f8ad547da132b272dcc5ef1536dcd870dc97a3894"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-frustum-search\\SearchBoundaryFixtures.cs",
+      "bytes": 4355,
+      "sha256": "41834cb51d7be360b2156f0dafbc2bec5420a02d75fad50b3d4ccd944bbd89f8"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-frustum-search\\FrustumFixtures.cs",
+      "bytes": 1806,
+      "sha256": "f066e26e1f8b695554fcdfd2ad0e42117bbba229b8604fac32a4c93d2e8065ba"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-frustum-search\\Program.cs",
+      "bytes": 19999,
+      "sha256": "113f61d4d1534f7c88d38a9a08f4fb6afabcd0e683023d2f7b61df20507ecfe8"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_registration.py",
+      "bytes": 18592,
+      "sha256": "51764729135a1c3a272e3adbee81d0c9243bee5fc9015e0d1a9da842e0b6fd6c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_runtime_startup.py",
+      "bytes": 22186,
+      "sha256": "b43b645c2ff40f529ff0d3248c02236fa17fc43d31aff6a694b714fc305f1e93"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_metadata107.py",
+      "bytes": 23121,
+      "sha256": "e78f11bfc91f0953bf21d9eef02ee29e75f1415884fee910b35a2dbcc964249d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_type_contracts.py",
+      "bytes": 37495,
+      "sha256": "e86caec0a280c492feab04ecee6153c995bc03673e0d7118d7f79d13c6eb7235"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_buffers_recovery.py",
+      "bytes": 16306,
+      "sha256": "4a5718837982f0d682179c2302fb8893469b3656b24752b642e440992cc7ffb0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_pool_tools_behavior.py",
+      "bytes": 16926,
+      "sha256": "58ecc063ba8f206bd326da380c2cbfe3b00037fab67738aa17bfd139d3e0e23d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_constant_buffer_dependencies.py",
+      "bytes": 7178,
+      "sha256": "176a99277e6b22da56b757e64ab2ff81aa214a6b4aed8dbd1d38bcecbdfe3b7d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_camera_resources_dependencies.py",
+      "bytes": 17665,
+      "sha256": "0c7afb533dc2d3db7bc9f1d499a1179192f66f8a0f9f12e405431f72c51fed37"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_camera_renderer_eh.py",
+      "bytes": 7871,
+      "sha256": "ad2f04541253acde8e51143c56126e49a3e2558e9f9fce6853bdfa02a2fb6733"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\recover_renderstack_volumes.py",
+      "bytes": 11602,
+      "sha256": "bb35268a970447cac641ac7b0196ded11d76cfc4848ca6a7b22a607a3821d69d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_camera_resources.py",
+      "bytes": 26140,
+      "sha256": "993e3ad882803bd9b36e085c4fae359e080fc1716d5de122ab2eaff99ce0d45b"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_choice_time_recovery.py",
+      "bytes": 10977,
+      "sha256": "0d84a4f97c23bc03872c378d6203b6e251b11ca6581dec1792f42a6e4facdf20"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_camera_resources_recovery.py",
+      "bytes": 39411,
+      "sha256": "ed218a6b2caf36f95e1137aa2e5028abec67699f9c599d63daae77ced8076fe7"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_camera_renderer.py",
+      "bytes": 39888,
+      "sha256": "eccdb02c4d3ec2972ceabc03a2b2b5527bf0e55950697f1246c30b081d0c9265"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_simple_methods.py",
+      "bytes": 13702,
+      "sha256": "94cea62a777a1d7e989dd10ea154b532d1cf4d6ee9d1b377df201b2fa51c9a67"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_leaf_accessors.py",
+      "bytes": 17622,
+      "sha256": "0aacfeca7d6ebd8496a9574cbbdd803136ce620331756b5922b67f985a8dbb93"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\recover_renderstack_camera_renderer.py",
+      "bytes": 11192,
+      "sha256": "e85ed3e55202359501d660e8eb84377420c2eed8eb3b132f2ac9a337d3c444eb"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_camera_renderer_recovery.py",
+      "bytes": 40362,
+      "sha256": "c31b1b38d7ea8b6519d51b45eed32873850331abf75b047c9e422962390e2841"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+      "bytes": 129803232,
+      "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+      "bytes": 26858220,
+      "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Mono.Cecil.dll",
+      "bytes": 361472,
+      "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\BepInEx\\core\\Iced.dll",
+      "bytes": 1896448,
+      "sha256": "f058c01321b4cdfc9b9151879e88e59571c8d0ba176fbcf95bc936a8f3d073ed"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\RenderStack.dll",
+      "bytes": 1561600,
+      "sha256": "fea0d755453c440ec23db5a812fc2c98a39b5ebb2c04ffbf00547992ad81b071"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Il2CppDummyDll.dll",
+      "bytes": 4096,
+      "sha256": "fffc96de4efbb3194876808d582ed4aa286826e3bf06392ab41375343930d390"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\Il2CppDummyDll.dll",
+      "bytes": 4096,
+      "sha256": "91961d0d474d649d1ef8c7a58591f31213e3652322f1f468f17e57f8c26509e9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.CoreModule.dll",
+      "bytes": 1260544,
+      "sha256": "a122f983d2e52a2a9c2ed2c30aabdf307680974a3fc27cc5b615165fa1bcf9b9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\UnityEngine.CoreModule.dll",
+      "bytes": 1260544,
+      "sha256": "df73cc3973fdd37924aa3032fbe23ad8d69b7e902e53b55ca47d0c74e279e1c7"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.AnimationModule.dll",
+      "bytes": 84480,
+      "sha256": "69e7c291641a0c24223b31d9d99bf0572ea7c5202a1c8330ea6738ad3ab7cf54"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\UnityEngine.AnimationModule.dll",
+      "bytes": 84480,
+      "sha256": "53555dcc879276ab1754e89dd5ac78af1cca040b9b8aea2fee61c98763788fa9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.MathematicsModule.dll",
+      "bytes": 55808,
+      "sha256": "a61be51340470865287e82aa1a9fa1ecfc38723cd78fb8f184bdb39e91c19e73"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Unity.Burst.dll",
+      "bytes": 677888,
+      "sha256": "62df69a64d4f1f82d1653311ba02d675cc8d122d33381b0bf4333087f48a4a60"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\reference-provenance.json",
+      "bytes": 3132,
+      "sha256": "dc16cc60c6d5259d50be1052ae6dcd8be6c14e7efd3e56f542395cf154ecf0eb"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-search-storage-recovery.json",
+      "bytes": 54705,
+      "sha256": "29702b6bbaee4d01a7f2bfdfbfeabc014393453847ef54985d96a7a2e42496ef"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-search-storage-native.json",
+      "bytes": 515488,
+      "sha256": "07b44c80be03e5afaa8e8e6c4729dd518dfb996bb558790ac876c49beb887261"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
+      "bytes": 2359,
+      "sha256": "173bbdfa15b389ef4ac6375a476c68115abd338a390ca2b357982f01234a638d"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm\\GlobalMetadata.cpp",
+      "bytes": 85355,
+      "sha256": "903b8b4c24cf3499b32b082e6a1ae6369e40e6afc33861d0669f0f3711fc7df8"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-class-internals.h",
+      "bytes": 23078,
+      "sha256": "199634e996c4a65856b8bd232f0c5209f05c51be83274b5d511ccc3fe5231fef"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-metadata.h",
+      "bytes": 4213,
+      "sha256": "490425d72fb6ee00078a7c1b9ca75b60104144066e8618eb7083d7917324866e"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm-utils\\BlobReader.cpp",
+      "bytes": 7319,
+      "sha256": "a0b64251e2ff1136f3fadc3cb2819858f4d6eccc5edf132ac92115bf4b3d0033"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm-utils\\BlobReader.h",
+      "bytes": 979,
+      "sha256": "5d3833fa3ec36aef442e5fa779008d4079146a0e0c4b3c436151392c4fd8b510"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\utils\\MemoryRead.cpp",
+      "bytes": 1766,
+      "sha256": "a5aa927b0583f3851875cc569ce80f6cd8a6cd58293f1833c4ac8c3817a75706"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\utils\\MemoryRead.h",
+      "bytes": 2096,
+      "sha256": "e3ce4bdc587d13217ad0ccf89cdae28ce9418d222e12a9d417fb8c439192443f"
+    }
+  ],
+  "generatedInputsRechecked": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_frustum_search.py",
+      "bytes": 50083,
+      "sha256": "2410fc5ddc36d811f2a590a63cdb23a878920668327e8b18b22152b39f28c54a"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
+      "bytes": 2359,
+      "sha256": "173bbdfa15b389ef4ac6375a476c68115abd338a390ca2b357982f01234a638d"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm\\GlobalMetadata.cpp",
+      "bytes": 85355,
+      "sha256": "903b8b4c24cf3499b32b082e6a1ae6369e40e6afc33861d0669f0f3711fc7df8"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-class-internals.h",
+      "bytes": 23078,
+      "sha256": "199634e996c4a65856b8bd232f0c5209f05c51be83274b5d511ccc3fe5231fef"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-metadata.h",
+      "bytes": 4213,
+      "sha256": "490425d72fb6ee00078a7c1b9ca75b60104144066e8618eb7083d7917324866e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-frustum-search\\native\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-frustum-search\\native\\no-return-helper\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\BepInEx\\core\\Iced.dll",
+      "bytes": 1896448,
+      "sha256": "f058c01321b4cdfc9b9151879e88e59571c8d0ba176fbcf95bc936a8f3d073ed"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-frustum-search\\native\\support\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-frustum-search\\native\\engine-wrappers\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_buffers_recovery.py",
+      "bytes": 16306,
+      "sha256": "4a5718837982f0d682179c2302fb8893469b3656b24752b642e440992cc7ffb0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_pool_tools_behavior.py",
+      "bytes": 16926,
+      "sha256": "58ecc063ba8f206bd326da380c2cbfe3b00037fab67738aa17bfd139d3e0e23d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_runtime_startup.py",
+      "bytes": 22186,
+      "sha256": "b43b645c2ff40f529ff0d3248c02236fa17fc43d31aff6a694b714fc305f1e93"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_type_contracts.py",
+      "bytes": 37495,
+      "sha256": "e86caec0a280c492feab04ecee6153c995bc03673e0d7118d7f79d13c6eb7235"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_metadata107.py",
+      "bytes": 23121,
+      "sha256": "e78f11bfc91f0953bf21d9eef02ee29e75f1415884fee910b35a2dbcc964249d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_registration.py",
+      "bytes": 18592,
+      "sha256": "51764729135a1c3a272e3adbee81d0c9243bee5fc9015e0d1a9da842e0b6fd6c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_constant_buffer_dependencies.py",
+      "bytes": 7178,
+      "sha256": "176a99277e6b22da56b757e64ab2ff81aa214a6b4aed8dbd1d38bcecbdfe3b7d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-frustum-search\\native\\bodies.json",
+      "bytes": 933393,
+      "sha256": "8552dfc3008eb4e2d22c1e950a32aafa3f56ff7ab568f6355312ffb93e2c52f8"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-frustum-search\\native\\support-bodies.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-frustum-search\\native\\call-bindings.json",
+      "bytes": 50757,
+      "sha256": "f770c6989e9dba2ff39a25061bf4b794f6e4bd982e0f10d181bdb56070e5da17"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-frustum-search\\native\\exception-bodies.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-frustum-search\\native\\dependency-184A91F10\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-frustum-search\\native\\closed-dependency-184A91F10\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-frustum-search\\native\\dependency-182A8D080\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-frustum-search\\native\\closed-dependency-182A8D080\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-frustum-search\\native\\dependency-1852A2840\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-frustum-search\\native\\closed-dependency-1852A2840\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-frustum-search\\native\\dependency-1806BBB50\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-frustum-search\\native\\closed-engine-wrappers\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-frustum-search\\native\\class-initialization-runtime-boundary\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-frustum-search\\Release-visibility.json",
+      "bytes": 2685,
+      "sha256": "c651630d9dd81d682e8fdc6e13855992b6cb84a9457b55087180246f6695f662"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-frustum-search\\Release-before-visibility.dll",
+      "sizeBytes": 53760,
+      "sha256": "8298d3d3dbb541e70e064a6c81ebed1c635a8a235597af3c136928b4a20a63a5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackFrustumSearch\\Release\\net9.0\\GameAssembly.RenderStackFrustumSearch.Verification.dll",
+      "sizeBytes": 53760,
+      "sha256": "6d90b5bef26238f2dc2c4629f2982311b53ec0498c6634a84d60a6a898847c15"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-frustum-search\\Debug-visibility.json",
+      "bytes": 2679,
+      "sha256": "1fde9dbbfbac1b92cb5172a866da78699b2483edcc693ceb2a3f5f1411f58697"
+    },
+    {
+      "sizeBytes": 55808,
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-frustum-search\\Debug-before-visibility.dll",
+      "sha256": "8f35546cd1d47e1058078dcc1aeec2dc85e009b1306283b7aa398ca2a0e5c3b8"
+    },
+    {
+      "sizeBytes": 55808,
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackFrustumSearch\\Debug\\net9.0\\GameAssembly.RenderStackFrustumSearch.Verification.dll",
+      "sha256": "86c0a20c021dc4b8de539c405ac72229907dce82e028582cf75aa0de0415c149"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-frustum-search\\final\\read-selected-contracts.ps1",
+      "bytes": 5272,
+      "sha256": "a6317e9a1c847038fa278eea31e7c348d262fdb71ad2288b27a7afe6a3450392"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackFrustumSearch\\Release\\net9.0\\GameAssembly.RenderStackFrustumSearch.Verification.dll",
+      "bytes": 53760,
+      "sha256": "6d90b5bef26238f2dc2c4629f2982311b53ec0498c6634a84d60a6a898847c15"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-frustum-search\\final\\selected-contracts.json",
+      "bytes": 246142,
+      "sha256": "f687d4775e30423fc95f7c6b3e6b650f2ebfa9d32a38f5c6db977c52b70cddd0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_frustum_search_api.ps1",
+      "bytes": 4717,
+      "sha256": "b094c56e211f9a1c1591e5b4ecf0927e3416abe629afa1b05533e5a19454afef"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackFrustumSearch\\Release\\net9.0\\GameAssembly.RenderStackFrustumSearch.Verification.dll",
+      "bytes": 53760,
+      "sha256": "6d90b5bef26238f2dc2c4629f2982311b53ec0498c6634a84d60a6a898847c15"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-frustum-search\\final\\required-apis.json",
+      "bytes": 14465,
+      "sha256": "a391b5b7d550d69c48f0f88fd0638c28c728fb0fa0901ffc6a141fbac3a4a1f7"
+    }
+  ],
+  "currentRawRangesChecked": 447,
+  "rawRangeEvidence": {
+    "status": "passed",
+    "retainedFragments": 47,
+    "supportFragments": 0,
+    "dependencyClosedFragments": 5,
+    "layoutCount": 16,
+    "numericBoxedLayouts": {
+      "Unity.Mathematics.float3": {
+        "instanceSize": 28,
+        "fieldOffsets": {
+          "x": 16,
+          "y": 20,
+          "z": 24
+        }
+      },
+      "Unity.Mathematics.float4": {
+        "instanceSize": 32,
+        "fieldOffsets": {
+          "x": 16,
+          "y": 20,
+          "z": 24,
+          "w": 28
+        }
+      },
+      "Unity.Burst.Intrinsics.v256": {
+        "instanceSize": 48,
+        "fieldOffsets": {
+          "Float0": 16,
+          "Float1": 20,
+          "Float2": 24,
+          "Float3": 28,
+          "Float4": 32,
+          "Float5": 36,
+          "Float6": 40,
+          "Float7": 44
+        }
+      }
+    },
+    "canonicalSchedulingIcalls": 2,
+    "zeroFillJumpTables": 4,
+    "scope": "Original bytes, method/spec/mapping/type pointers, defaults, metadata usage slots, field/size tables, virtual/interface rows, closed dependencies and scheduling ICALL cache closure. External runtime/CRT/jobs/Burst implementations are retained boundaries, not executed or promoted."
+  },
+  "burstTypedGenericBinding": {
+    "queryOriginalToken": "0x06001A4D",
+    "compilerMethodIndex": 176296,
+    "delegateOriginalToken": "0x020003EA",
+    "typedMethodSpecIndex": 292862,
+    "rawRangesChecked": 5,
+    "rawRanges": [
+      {
+        "fileOffset": 102614504,
+        "bytesHex": "a8b00200ffffffffe65e0000",
+        "sha256": "155f4fe2d6b8c3598f8a863dcfb815f8baeae93ef0f461e3feb4c51ebb01543c",
+        "role": "Original typed CompileFunctionPointer<QueryDelegate> MethodSpec"
+      },
+      {
+        "fileOffset": 98935504,
+        "bytesHex": "10b4e68501000000",
+        "sha256": "2cdc5cafabc42a689aac03b0457cdb38f78fde28aa141875843d0174295547f7",
+        "role": "Original typed method-instantiation registration pointer"
+      },
+      {
+        "fileOffset": 98997264,
+        "bytesHex": "01000000000000006879228701000000",
+        "sha256": "4bf877bcf921ccabf7ddf343086ed32cc21d76c5550de00c246efa279a4fdd22",
+        "role": "Original Il2CppGenericInst count/pointer layout"
+      },
+      {
+        "fileOffset": 119688040,
+        "bytesHex": "c8c3338701000000",
+        "sha256": "d73679030646627e192be66877bfd73e526d8aaa5a97fe91c4354b8b7c65cfa3",
+        "role": "Original typed generic argument pointer"
+      },
+      {
+        "fileOffset": 109284720,
+        "bytesHex": "c8c3338701000000",
+        "sha256": "d73679030646627e192be66877bfd73e526d8aaa5a97fe91c4354b8b7c65cfa3",
+        "role": "Original selected delegate Il2CppType registration pointer"
+      }
+    ],
+    "scope": "Exact original metadata MethodInfo is Query, not Query$BurstManaged. Typed compiler MethodSpec/generic-instantiation points to the selected six-argument Cdecl delegate; shared registered code remains an external Burst compiler boundary."
+  },
+  "visibilityRestoration": [
+    {
+      "scope": "Verifier only: exactly3 IL-generated private argument structs require internal legal C# representation, then only their3 complete TypeAttributes values are restored to original NestedPrivate. No real dependency DLL is modified.",
+      "originalInputPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackFrustumSearch\\Release\\net9.0\\GameAssembly.RenderStackFrustumSearch.Verification.dll",
+      "status": "passed",
+      "types": [
+        {
+          "legalSourceFlags": 1048845,
+          "originalToken": "0x020003E5",
+          "beforeBytesHex": "0d011000",
+          "name": "RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit",
+          "afterBytesHex": "0b011000",
+          "restoredFlags": 1048843,
+          "fileOffset": 17526,
+          "originalFlags": 1048843
+        },
+        {
+          "legalSourceFlags": 1048845,
+          "originalToken": "0x020003E4",
+          "beforeBytesHex": "0d011000",
+          "name": "RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum",
+          "afterBytesHex": "0b011000",
+          "restoredFlags": 1048843,
+          "fileOffset": 17512,
+          "originalFlags": 1048843
+        },
+        {
+          "legalSourceFlags": 1048845,
+          "originalToken": "0x020003E3",
+          "beforeBytesHex": "0d011000",
+          "name": "RenderStackStructure.Core.Collections.FastFrustumSearch/FrustumPlane",
+          "afterBytesHex": "0b011000",
+          "restoredFlags": 1048843,
+          "fileOffset": 17498,
+          "originalFlags": 1048843
+        }
+      ],
+      "before": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-frustum-search\\Release-before-visibility.dll",
+        "sizeBytes": 53760,
+        "sha256": "8298d3d3dbb541e70e064a6c81ebed1c635a8a235597af3c136928b4a20a63a5"
+      },
+      "cecil": {
+        "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Mono.Cecil.dll",
+        "sizeBytes": 361472,
+        "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf"
+      },
+      "schemaVersion": 1,
+      "original": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\RenderStack.dll",
+        "sizeBytes": 1561600,
+        "sha256": "fea0d755453c440ec23db5a812fc2c98a39b5ebb2c04ffbf00547992ad81b071"
+      },
+      "after": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackFrustumSearch\\Release\\net9.0\\GameAssembly.RenderStackFrustumSearch.Verification.dll",
+        "sizeBytes": 53760,
+        "sha256": "6d90b5bef26238f2dc2c4629f2982311b53ec0498c6634a84d60a6a898847c15"
+      },
+      "allOtherMetadataAndBodiesCompared": true,
+      "tool": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_frustum_search_visibility.ps1",
+        "sizeBytes": 9648,
+        "sha256": "446546037022a69dc1c8a9b8eac854366c3f7e452a3cd789f71181bbba180ad6"
+      }
+    },
+    {
+      "originalInputPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackFrustumSearch\\Debug\\net9.0\\GameAssembly.RenderStackFrustumSearch.Verification.dll",
+      "types": [
+        {
+          "originalFlags": 1048843,
+          "beforeBytesHex": "0d011000",
+          "restoredFlags": 1048843,
+          "legalSourceFlags": 1048845,
+          "name": "RenderStackStructure.Core.Collections.FastFrustumSearch/DistanceLimit",
+          "fileOffset": 19058,
+          "originalToken": "0x020003E5",
+          "afterBytesHex": "0b011000"
+        },
+        {
+          "originalFlags": 1048843,
+          "beforeBytesHex": "0d011000",
+          "restoredFlags": 1048843,
+          "legalSourceFlags": 1048845,
+          "name": "RenderStackStructure.Core.Collections.FastFrustumSearch/Frustum",
+          "fileOffset": 19044,
+          "originalToken": "0x020003E4",
+          "afterBytesHex": "0b011000"
+        },
+        {
+          "originalFlags": 1048843,
+          "beforeBytesHex": "0d011000",
+          "restoredFlags": 1048843,
+          "legalSourceFlags": 1048845,
+          "name": "RenderStackStructure.Core.Collections.FastFrustumSearch/FrustumPlane",
+          "fileOffset": 19030,
+          "originalToken": "0x020003E3",
+          "afterBytesHex": "0b011000"
+        }
+      ],
+      "before": {
+        "sizeBytes": 55808,
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-frustum-search\\Debug-before-visibility.dll",
+        "sha256": "8f35546cd1d47e1058078dcc1aeec2dc85e009b1306283b7aa398ca2a0e5c3b8"
+      },
+      "schemaVersion": 1,
+      "after": {
+        "sizeBytes": 55808,
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackFrustumSearch\\Debug\\net9.0\\GameAssembly.RenderStackFrustumSearch.Verification.dll",
+        "sha256": "86c0a20c021dc4b8de539c405ac72229907dce82e028582cf75aa0de0415c149"
+      },
+      "original": {
+        "sizeBytes": 1561600,
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\RenderStack.dll",
+        "sha256": "fea0d755453c440ec23db5a812fc2c98a39b5ebb2c04ffbf00547992ad81b071"
+      },
+      "status": "passed",
+      "cecil": {
+        "sizeBytes": 361472,
+        "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Mono.Cecil.dll",
+        "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf"
+      },
+      "scope": "Verifier only: exactly3 IL-generated private argument structs require internal legal C# representation, then only their3 complete TypeAttributes values are restored to original NestedPrivate. No real dependency DLL is modified.",
+      "tool": {
+        "sizeBytes": 9648,
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_frustum_search_visibility.ps1",
+        "sha256": "446546037022a69dc1c8a9b8eac854366c3f7e452a3cd789f71181bbba180ad6"
+      },
+      "allOtherMetadataAndBodiesCompared": true
+    }
+  ],
+  "inputConsistency": "Permanent source/project/fixture/collector/readers/SDK/binary/metadata/registration/original DLLs/Cecil/Iced/Prepare/raw+derived annotation closure snapshotted before collection; generated readers, raw reports, contracts, required API report and verifier DLL snapshotted at consumption and all rechecked before publication.",
+  "reviewDecisions": [
+    "Logical capacity clamps64, allocated stride rounds16 with signed overflow, seventh stream stores saturated squared distance. Constructor allocates bounds then hit storage, pads all stride, finally commits count; failures add no cleanup.",
+    "Add/Set write before count publication and retain cached hits. Remove moves all7 streams then pads; Clear retains cached hit count. Copy tests destination capacity against active source count, copies/pads, publishes count then clears destination hit count. Resize publishes null then replacement before copy and old disposal.",
+    "Plane support chooses max for ordered >=0 (including -0) and min for negative or NaN. Four-wide distances evaluate ny*y+nx*x, then nz*z, then d; distance centers evaluate max+min times0.5 then subtract position, squared sum y*y+x*x then z*z with ordered maximum>=square.",
+    "Fallback snapshots frustum/limit, checks distance mask before planes, evaluates Left/Right and sign-bit all-reject shortcut, then Bottom/Top/Near/Far. Raw sign-bit OR accepts positive NaNs and rejects negative NaNs/-0. Store4 retains speculative writes even final mask0. No extra logical-count tail mask is added to finite inverted padding.",
+    "Find resets writer completion before plane validation; Schedule validates frustum before resetting writer. Empty calls clear hit count and skip planes. Jobs use threshold32768/chunk4096, group chunks512, batch1 and actual SearchHits ordered completion compaction.",
+    "Burst cache compiles a fresh static Query delegate on every zero-pointer retry, publishes returned pointer after compiler call, rereads cache into ref result. Invoke uses original IsEnabled/nonzero-pointer gate and exact six-argument unmanaged Cdecl callsite, otherwise SSE fallback. Tests never execute a nonzero unmanaged pointer.",
+    "Exactly three IL-generated argument structs require internal legal C# visibility. Independent Cecil token/RID binding plus CLI table parsing restores only their3 TypeDef.Flags words to original NestedPrivate, preserving every other byte and physical metadata token. Runtime delegate async signatures remain a separately documented current-compiler representation rather than a recovered APM API.",
+    "Three erased methods QueryAvx2/WidePlane.Distance/WideLimit.Inside remain explicit unknowns despite shipped zero/zero-vector/255 stubs. Four runtime delegate methods are declarations, not game-body promotions; no outer/WidePlane/WideLimit/delegate whole-type claim."
+  ],
+  "limitations": [
+    "No compiled Burst backend or erased AVX algorithm is inferred from scalar/native stubs. The original preserved SSE fallback and supported constructors/control paths are the recovered scope.",
+    "Native-array/unsafe allocator and job scheduling APIs are controlled host boundaries; valid allocated buffers are assumed for pointer kernels. Engine allocation acceptance, actual job safety/thread execution, driver/GPU/native/client effects and unsupported concurrent mutation are unclaimed.",
+    "Float4/v256/Plane layout and every required new external call signature are independently bound to original metadata/DummyDLLs. Host floating-point/BCL behavior is tested, without claiming cross-runtime NaN payload, FP-control/denormal, future Burst-fast optimization or bitwise external math equivalence.",
+    "Original runtime class-init and external CRT zero-fill initial pdata/unwind/dispatch tables are retained; complete indirect CRT CFG/runtime exception implementation is external. Registered CompileFunctionPointer/IsEnabled regions bind identity/control context only; original Burst implementation is not executed or reimplemented.",
+    "Runtime delegate Invoke/BeginInvoke add exactly2 guarded compiler InAttribute modifiers; current compiler EndInvoke repeats those2 readonly inputs before IAsyncResult, unlike original native/Cecil EndInvoke. These raw signatures and original flags/readonly attributes are retained separately; the delegate type/APM API is not complete or promoted."
+  ]
+}

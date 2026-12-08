@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// RECOVERED GAME SOURCE. Native-backed resampling command/resource behavior with retained reviewed leaves.
+// Evidence: evidence/renderstack-resampling-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -16,6 +16,11 @@ internal static class UpscalerInput
     [Address(RVA = "0x49F8820", Offset = "0x49F7220", VA = "0x1849F8820")]
     public static void Capture(CommandBuffer commandBuffer, Camera camera, RenderTexture input)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000092 token=0x6000092 RVA=0x49F8820");
+        // Reimplemented token=0x06000092; native variants in evidence/renderstack-resampling-native.json.
+        // Evidence: evidence/renderstack-resampling-recovery.json.
+        if (!ReferenceEquals(camera.targetTexture, input))
+        {
+            commandBuffer.Blit(BuiltinRenderTextureType.CameraTarget, input);
+        }
     }
 }
