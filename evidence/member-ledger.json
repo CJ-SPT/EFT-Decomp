@@ -1,7 +1,7 @@
 {
   "schemaVersion": 7,
   "targetSha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3",
-  "coverageScope": "Game code source only: 39 selected game/support assembly projects and 118 external DLL dependencies. Nine assemblies are fully reviewed. Assembly-CSharp and RenderStack are mixed; RenderStack has 2616 reviewed concrete bodies across 448 types, including 109 complete types with independent declaration contracts. Other mixed types and the complete assemblies remain unresolved. External dependency implementations are referenced.",
+  "coverageScope": "Game code source only: 39 selected game/support assembly projects and 118 external DLL dependencies. Nine assemblies are fully reviewed. Assembly-CSharp and RenderStack are mixed; RenderStack has 2635 reviewed concrete bodies across 448 types, including 111 complete types with independent declaration contracts. Other mixed types and the complete assemblies remain unresolved. External dependency implementations are referenced.",
   "records": [
     {
       "image": "PlayerEnums.dll",
@@ -316497,6 +316497,40 @@
     },
     {
       "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils/USE_PROJ",
+      "declaringTypeDefinitionIndex": 19722,
+      "originalTypeToken": "0x020002C3",
+      "status": "managed-verified",
+      "implementationKind": "reconstructed-source",
+      "source": "src/RenderStack/RenderStackStructure/Utils/RenderStackUtils.cs",
+      "fieldCount": 4,
+      "methodCount": 0,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "clientVerified": false,
+      "evidence": [
+        "evidence/renderstack-render_utils-recovery.json"
+      ]
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "declaringTypeDefinitionIndex": 19723,
+      "originalTypeToken": "0x020002C2",
+      "status": "managed-verified",
+      "implementationKind": "reconstructed-source",
+      "source": "src/RenderStack/RenderStackStructure/Utils/RenderStackUtils.cs",
+      "fieldCount": 3,
+      "methodCount": 22,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "clientVerified": false,
+      "evidence": [
+        "evidence/renderstack-render_utils-recovery.json"
+      ]
+    },
+    {
+      "image": "RenderStack.dll",
       "declaringType": "ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut",
       "declaringTypeDefinitionIndex": 19022,
       "signature": "get_VolumeValue",
@@ -384012,6 +384046,598 @@
       "image": "RenderStack.dll",
       "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
       "declaringTypeDefinitionIndex": 19723,
+      "signature": "get_CurrentTime",
+      "methodIndex": 122581,
+      "originalMethodToken": "0x06001294",
+      "declarationDummyToken": "0x06001294",
+      "originalNativeRvas": [
+        "0x1211E50"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Utils/RenderStackUtils.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "complete-type",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-render_utils-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-render_utils-recovery.json",
+        "originalToken": "0x06001294"
+      },
+      "managedBody": "return Time.time;"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "declaringTypeDefinitionIndex": 19723,
+      "signature": "get_fullscreenTriangle",
+      "methodIndex": 122582,
+      "originalMethodToken": "0x06001295",
+      "declarationDummyToken": "0x06001295",
+      "originalNativeRvas": [
+        "0x4B76990"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Utils/RenderStackUtils.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "complete-type",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-render_utils-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-render_utils-recovery.json",
+        "originalToken": "0x06001295"
+      },
+      "managedBody": "if (!s_FullscreenTriangle)\n{\n    s_FullscreenTriangle = new Mesh { name = \"Fullscreen Triangle\" };\n    s_FullscreenTriangle.SetVertices(new List<Vector3>\n    {\n        new Vector3(-1f, -1f, 0f),\n        new Vector3(-1f, 3f, 0f),\n        new Vector3(3f, -1f, 0f),\n    });\n    s_FullscreenTriangle.SetUVs(0, new List<Vector2>\n    {\n        new Vector2(0f, 0f),\n        new Vector2(0f, 2f),\n        new Vector2(2f, 0f),\n    });\n    s_FullscreenTriangle.SetIndices(new[] { 0, 1, 2 }, MeshTopology.Triangles, 0, false, 0);\n    s_FullscreenTriangle.UploadMeshData(false);\n}\nreturn s_FullscreenTriangle;"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "declaringTypeDefinitionIndex": 19723,
+      "signature": "CreateQuad",
+      "methodIndex": 122583,
+      "originalMethodToken": "0x06001296",
+      "declarationDummyToken": "0x06001296",
+      "originalNativeRvas": [
+        "0x4B76F60"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Utils/RenderStackUtils.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "complete-type",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-render_utils-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-render_utils-recovery.json",
+        "originalToken": "0x06001296"
+      },
+      "managedBody": "Vector3[] vertices = new Vector3[4];\nVector2[] uv = new Vector2[4];\nint[] triangles = new int[6];\nvertices[0] = new Vector3(-1f, -1f, 0f);\nvertices[1] = new Vector3(1f, -1f, 0f);\nvertices[2] = new Vector3(1f, 1f, 0f);\nvertices[3] = new Vector3(-1f, 1f, 0f);\nuv[0] = new Vector2(0f, 0f);\nuv[1] = new Vector2(1f, 0f);\nuv[2] = new Vector2(1f, 1f);\nuv[3] = new Vector2(0f, 1f);\ntriangles[0] = 0;\ntriangles[1] = 1;\ntriangles[2] = 2;\ntriangles[3] = 2;\ntriangles[4] = 3;\ntriangles[5] = 0;\nreturn new Mesh { vertices = vertices, uv = uv, triangles = triangles };"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "declaringTypeDefinitionIndex": 19723,
+      "signature": "ToggleKeyword",
+      "methodIndex": 122584,
+      "originalMethodToken": "0x06001297",
+      "declarationDummyToken": "0x06001297",
+      "originalNativeRvas": [
+        "0x4B77200"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Utils/RenderStackUtils.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "complete-type",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-render_utils-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-render_utils-recovery.json",
+        "originalToken": "0x06001297"
+      },
+      "managedBody": "if (value)\n{\n    material.EnableKeyword(keyword);\n}\nelse\n{\n    material.DisableKeyword(keyword);\n}"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "declaringTypeDefinitionIndex": 19723,
+      "signature": "ToggleKeyword",
+      "methodIndex": 122585,
+      "originalMethodToken": "0x06001298",
+      "declarationDummyToken": "0x06001298",
+      "originalNativeRvas": [
+        "0x4B77230"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Utils/RenderStackUtils.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "complete-type",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-render_utils-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-render_utils-recovery.json",
+        "originalToken": "0x06001298"
+      },
+      "managedBody": "if (value)\n{\n    material.EnableShaderKeyword(keyword);\n}\nelse\n{\n    material.DisableShaderKeyword(keyword);\n}"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "declaringTypeDefinitionIndex": 19723,
+      "signature": "GetJitteredOrthographicProjectionMatrix",
+      "methodIndex": 122586,
+      "originalMethodToken": "0x06001299",
+      "declarationDummyToken": "0x06001299",
+      "originalNativeRvas": [
+        "0x4B77260"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Utils/RenderStackUtils.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "complete-type",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-render_utils-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-render_utils-recovery.json",
+        "originalToken": "0x06001299"
+      },
+      "managedBody": "float vertical = camera.orthographicSize;\nfloat horizontal = camera.aspect * vertical;\nfloat offsetX = (horizontal / (camera.pixelWidth * 0.5f)) * offset.x;\nint height = camera.pixelHeight;\nfloat right = offsetX + horizontal;\nfloat offsetY = (vertical / (height * 0.5f)) * offset.y;\nfloat top = offsetY + vertical;\nfloat bottom = offsetY - vertical;\nfloat near = camera.nearClipPlane;\nfloat left = offsetX - horizontal;\nfloat far = camera.farClipPlane;\nreturn Matrix4x4.Ortho(left, right, bottom, top, near, far);"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "declaringTypeDefinitionIndex": 19723,
+      "signature": "GetJitteredPerspectiveProjectionMatrix",
+      "methodIndex": 122587,
+      "originalMethodToken": "0x0600129A",
+      "declarationDummyToken": "0x0600129A",
+      "originalNativeRvas": [
+        "0x4B776E0"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Utils/RenderStackUtils.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "complete-type",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-render_utils-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-render_utils-recovery.json",
+        "originalToken": "0x0600129A"
+      },
+      "managedBody": "float offsetX = offset.x / (camera.pixelWidth * 0.5f);\nfloat offsetY = offset.y / (camera.pixelHeight * 0.5f);\nMatrix4x4 projection = camera.nonJitteredProjectionMatrix;\nprojection.m02 += offsetX;\nprojection.m12 += offsetY;\nswitch (UseProj)\n{\n    case USE_PROJ.TR_1:\n    {\n        Matrix4x4 cameraProjection = camera.projectionMatrix;\n        Matrix4x4 translation = Matrix4x4.identity;\n        translation.m03 = offsetX;\n        translation.m13 = offsetY;\n        return cameraProjection * translation;\n    }\n    case USE_PROJ.TR_2:\n    {\n        Matrix4x4 translation = Matrix4x4.identity;\n        translation.m03 = offsetX;\n        translation.m13 = offsetY;\n        Matrix4x4 cameraProjection = camera.projectionMatrix;\n        return translation * cameraProjection;\n    }\n    default:\n        return projection;\n}"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "declaringTypeDefinitionIndex": 19723,
+      "signature": "GetJitterPerspectiveOffsetsUV",
+      "methodIndex": 122588,
+      "originalMethodToken": "0x0600129B",
+      "declarationDummyToken": "0x0600129B",
+      "originalNativeRvas": [
+        "0x4B77CC0"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Utils/RenderStackUtils.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "complete-type",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-render_utils-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-render_utils-recovery.json",
+        "originalToken": "0x0600129B"
+      },
+      "managedBody": "offset.x /= camera.pixelWidth * 0.5f;\noffset.y /= camera.pixelHeight * 0.5f;\nreturn offset;"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "declaringTypeDefinitionIndex": 19723,
+      "signature": "GetQuadMesh",
+      "methodIndex": 122589,
+      "originalMethodToken": "0x0600129C",
+      "declarationDummyToken": "0x0600129C",
+      "originalNativeRvas": [
+        "0x4B77E20"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Utils/RenderStackUtils.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "complete-type",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-render_utils-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-render_utils-recovery.json",
+        "originalToken": "0x0600129C"
+      },
+      "managedBody": "Vector3[] vertices = new Vector3[4];\nvertices[0] = new Vector3(-1f, -1f, 0.1f);\nvertices[1] = new Vector3(1f, -1f, 0.1f);\nvertices[2] = new Vector3(-1f, 1f, 0.1f);\nvertices[3] = new Vector3(1f, 1f, 0.1f);\nVector2[] uv = new Vector2[4];\nuv[0] = new Vector2(0f, 0f);\nuv[1] = new Vector2(1f, 0f);\nuv[2] = new Vector2(0f, 1f);\nuv[3] = new Vector2(1f, 1f);\nint[] triangles = { 0, 1, 3, 3, 2, 0 };\nMesh mesh = new Mesh { vertices = vertices, uv = uv, triangles = triangles, name = name };\nmesh.RecalculateBounds(MeshUpdateFlags.Default);\nreturn mesh;"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "declaringTypeDefinitionIndex": 19723,
+      "signature": "CreateCube",
+      "methodIndex": 122590,
+      "originalMethodToken": "0x0600129D",
+      "declarationDummyToken": "0x0600129D",
+      "originalNativeRvas": [
+        "0x4B780B0"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Utils/RenderStackUtils.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "complete-type",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-render_utils-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-render_utils-recovery.json",
+        "originalToken": "0x0600129D"
+      },
+      "managedBody": "Vector3[] vertices = new Vector3[8];\nvertices[0] = new Vector3(-extent, -extent, -extent);\nvertices[1] = new Vector3(extent, -extent, -extent);\nvertices[2] = new Vector3(extent, -extent, extent);\nvertices[3] = new Vector3(-extent, -extent, extent);\nvertices[4] = new Vector3(-extent, extent, -extent);\nvertices[5] = new Vector3(extent, extent, -extent);\nvertices[6] = new Vector3(extent, extent, extent);\nvertices[7] = new Vector3(-extent, extent, extent);\nint[] triangles =\n{\n    0, 2, 3, 0, 1, 2,\n    0, 7, 4, 0, 3, 7,\n    3, 6, 7, 3, 2, 6,\n    1, 4, 5, 1, 0, 4,\n    2, 5, 6, 2, 1, 5,\n    7, 5, 4, 7, 6, 5,\n};\nMesh mesh = new Mesh { vertices = vertices, triangles = triangles, name = name };\nmesh.RecalculateBounds(MeshUpdateFlags.Default);\nreturn mesh;"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "declaringTypeDefinitionIndex": 19723,
+      "signature": "BlitProceduralTriangle",
+      "methodIndex": 122591,
+      "originalMethodToken": "0x0600129E",
+      "declarationDummyToken": "0x0600129E",
+      "originalNativeRvas": [
+        "0x4B78360"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Utils/RenderStackUtils.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "complete-type",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-render_utils-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-render_utils-recovery.json",
+        "originalToken": "0x0600129E"
+      },
+      "managedBody": "cmd.SetRenderTarget(destination);\ncmd.SetGlobalTexture(MainTexId, source, RenderTextureSubElement.Default);\ncmd.DrawProcedural(Matrix4x4.identity, material, drawPass, MeshTopology.Triangles, 3, 1, prop);"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "declaringTypeDefinitionIndex": 19723,
+      "signature": "BlitFullscreenTriangle",
+      "methodIndex": 122592,
+      "originalMethodToken": "0x0600129F",
+      "declarationDummyToken": "0x0600129F",
+      "originalNativeRvas": [
+        "0x4B785D0"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Utils/RenderStackUtils.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "complete-type",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-render_utils-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-render_utils-recovery.json",
+        "originalToken": "0x0600129F"
+      },
+      "managedBody": "int mainTexId = MainTexId;\nRenderTargetIdentifier sourceTarget = new RenderTargetIdentifier(source);\ncmd.SetGlobalTexture(mainTexId, sourceTarget, RenderTextureSubElement.Default);\ncmd.SetRenderTarget(destination);\nif (viewport.HasValue)\n{\n    cmd.SetViewport(viewport.Value);\n}\nif (clear)\n{\n    cmd.ClearRenderTarget(true, true, Color.clear, 1f, 0u);\n}\ncmd.SetViewProjectionMatrices(Matrix4x4.identity, Matrix4x4.identity);\nif (prop != null)\n{\n    prop.SetTexture(MainTexId, source);\n}\ncmd.DrawMesh(fullscreenTriangle, Matrix4x4.identity, mat, 0, drawPass, prop);"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "declaringTypeDefinitionIndex": 19723,
+      "signature": "BlitFullscreenTriangle",
+      "methodIndex": 122593,
+      "originalMethodToken": "0x060012A0",
+      "declarationDummyToken": "0x060012A0",
+      "originalNativeRvas": [
+        "0x4B78B90"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Utils/RenderStackUtils.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "complete-type",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-render_utils-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-render_utils-recovery.json",
+        "originalToken": "0x060012A0"
+      },
+      "managedBody": "cmd.SetGlobalTexture(MainTexId, source, RenderTextureSubElement.Default);\ncmd.SetRenderTarget(destinations, depth);\nif (viewport.HasValue)\n{\n    cmd.SetViewport(viewport.Value);\n}\nif (clear)\n{\n    cmd.ClearRenderTarget(true, true, Color.clear, 1f, 0u);\n}\ncmd.DrawMesh(fullscreenTriangle, Matrix4x4.identity, material, 0, pass, properties);"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "declaringTypeDefinitionIndex": 19723,
+      "signature": "BlitFullscreenTriangle",
+      "methodIndex": 122594,
+      "originalMethodToken": "0x060012A1",
+      "declarationDummyToken": "0x060012A1",
+      "originalNativeRvas": [
+        "0x4B78F30"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Utils/RenderStackUtils.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "complete-type",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-render_utils-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-render_utils-recovery.json",
+        "originalToken": "0x060012A1"
+      },
+      "managedBody": "properties.SetTexture(MainTexId, source);\ncmd.SetRenderTarget(destination);\ncmd.SetViewProjectionMatrices(Matrix4x4.identity, Matrix4x4.identity);\ncmd.DrawMesh(fullscreenTriangle, Matrix4x4.identity, material, 0, pass, properties);"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "declaringTypeDefinitionIndex": 19723,
+      "signature": "BlitFullscreenTriangle",
+      "methodIndex": 122595,
+      "originalMethodToken": "0x060012A2",
+      "declarationDummyToken": "0x060012A2",
+      "originalNativeRvas": [
+        "0x4B79210"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Utils/RenderStackUtils.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "complete-type",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-render_utils-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-render_utils-recovery.json",
+        "originalToken": "0x060012A2"
+      },
+      "managedBody": "properties.SetTexture(MainTexId, source);\ncmd.SetRenderTarget(destination, load, store);\ncmd.SetViewProjectionMatrices(Matrix4x4.identity, Matrix4x4.identity);\ncmd.DrawMesh(fullscreenTriangle, Matrix4x4.identity, material, 0, pass, properties);"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "declaringTypeDefinitionIndex": 19723,
+      "signature": "BlitFullscreenTriangle",
+      "methodIndex": 122596,
+      "originalMethodToken": "0x060012A3",
+      "declarationDummyToken": "0x060012A3",
+      "originalNativeRvas": [
+        "0x4B79510"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Utils/RenderStackUtils.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "complete-type",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-render_utils-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-render_utils-recovery.json",
+        "originalToken": "0x060012A3"
+      },
+      "managedBody": "cmd.SetGlobalTexture(MainTexId, source, RenderTextureSubElement.Default);\ncmd.SetRenderTarget(destination, RenderBufferLoadAction.DontCare, RenderBufferStoreAction.Store);\ncmd.DrawMesh(fullscreenTriangle, Matrix4x4.identity, material, 0, pass, properties);"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "declaringTypeDefinitionIndex": 19723,
       "signature": "[Address(RVA = \"0x4B79770\", Offset = \"0x4B78170\", VA = \"0x184B79770\")]\n    public static void ReleaseAndDestroyRt(ref RenderTexture texture)",
       "methodIndex": 122597,
       "originalMethodToken": "0x060012A4",
@@ -384023,8 +384649,8 @@
       "implementationKind": "reviewed-concrete-method",
       "source": "src/RenderStack/RenderStackStructure/Utils/RenderStackUtils.cs",
       "sourceProject": "src/RenderStack/RenderStack.csproj",
-      "coverage": "partial-method-only",
-      "wholeDeclaringTypeReimplemented": false,
+      "coverage": "complete-type",
+      "wholeDeclaringTypeReimplemented": true,
       "wholeAssemblyReimplemented": false,
       "evidence": [
         "evidence/renderstack-camera-resources-recovery.json"
@@ -384060,8 +384686,8 @@
       "implementationKind": "reviewed-concrete-method",
       "source": "src/RenderStack/RenderStackStructure/Utils/RenderStackUtils.cs",
       "sourceProject": "src/RenderStack/RenderStack.csproj",
-      "coverage": "partial-method-only",
-      "wholeDeclaringTypeReimplemented": false,
+      "coverage": "complete-type",
+      "wholeDeclaringTypeReimplemented": true,
       "wholeAssemblyReimplemented": false,
       "evidence": [
         "evidence/renderstack-camera-resources-recovery.json"
@@ -384086,6 +384712,122 @@
       "image": "RenderStack.dll",
       "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
       "declaringTypeDefinitionIndex": 19723,
+      "signature": "DisposeIfCreated",
+      "methodIndex": 122599,
+      "originalMethodToken": "0x060012A6",
+      "declarationDummyToken": "0x060012A6",
+      "originalNativeRvas": [
+        "0x2BA1090",
+        "0x2BA10D0"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Utils/RenderStackUtils.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "complete-type",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-render_utils-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-render_utils-recovery.json",
+        "originalToken": "0x060012A6"
+      },
+      "managedBody": "if (array.IsCreated)\n{\n    array.Dispose();\n}"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "declaringTypeDefinitionIndex": 19723,
+      "signature": "DisposeIfCreated",
+      "methodIndex": 122600,
+      "originalMethodToken": "0x060012A7",
+      "declarationDummyToken": "0x060012A7",
+      "originalNativeRvas": [
+        "0x2BA10D0",
+        "0x2C75ED0",
+        "0x2C75F10",
+        "0x2C75F50",
+        "0x2C75F90"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Utils/RenderStackUtils.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "complete-type",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-render_utils-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-render_utils-recovery.json",
+        "originalToken": "0x060012A7"
+      },
+      "managedBody": "if (array.IsCreated)\n{\n    array.Dispose();\n}"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "declaringTypeDefinitionIndex": 19723,
+      "signature": "DisposeIfCreated",
+      "methodIndex": 122601,
+      "originalMethodToken": "0x060012A8",
+      "declarationDummyToken": "0x060012A8",
+      "originalNativeRvas": [
+        "0xFE1490"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Utils/RenderStackUtils.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "complete-type",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-render_utils-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-render_utils-recovery.json",
+        "originalToken": "0x060012A8"
+      },
+      "managedBody": "if (array.isCreated)\n{\n    array.Dispose();\n}"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "declaringTypeDefinitionIndex": 19723,
       "signature": "System.Void RenderStackStructure.Utils.RenderStackUtils::.cctor()",
       "methodIndex": 122602,
       "originalMethodToken": "0x060012A9",
@@ -384097,8 +384839,8 @@
       "implementationKind": "reviewed-concrete-method",
       "source": "src/RenderStack/RenderStackStructure/Utils/RenderStackUtils.cs",
       "sourceProject": "src/RenderStack/RenderStack.csproj",
-      "coverage": "partial-method-only",
-      "wholeDeclaringTypeReimplemented": false,
+      "coverage": "complete-type",
+      "wholeDeclaringTypeReimplemented": true,
       "wholeAssemblyReimplemented": false,
       "evidence": [
         "evidence/renderstack-camera-resources-recovery.json"
@@ -418484,23 +419226,23 @@
   "coverageTotals": {
     "originalMetadataImages": 157,
     "reviewedReimplementedAssemblies": 9,
-    "coveredOriginalTypeDefinitions": 181,
-    "authoredSourceTypeDefinitions": 152,
+    "coveredOriginalTypeDefinitions": 183,
+    "authoredSourceTypeDefinitions": 154,
     "compilerGeneratedNamedTypeDefinitions": 20,
     "compilerModuleDefinitions": 9,
-    "coveredOriginalMethodDefinitions": 10696,
+    "coveredOriginalMethodDefinitions": 10715,
     "compilerGeneratedConstructorDefinitions": 20,
-    "coveredOriginalFields": 899,
+    "coveredOriginalFields": 906,
     "frameworkDependenciesReimplemented": false,
     "wholeGameImplementationComplete": false,
-    "coveredConcreteMethodDefinitions": 10608,
+    "coveredConcreteMethodDefinitions": 10627,
     "coveredAbstractMethodDefinitions": 88,
     "authoredAbstractInterfaceMethodDefinitions": 88,
     "fullyReviewedAssemblyMethodDefinitions": 210,
     "fullyReviewedAssemblyConcreteMethodDefinitions": 122,
     "partiallyReviewedAssemblies": 2,
-    "partialTypeDefinitionsWithReviewedMethods": 2431,
-    "partialReviewedConcreteMethodDefinitions": 10486,
+    "partialTypeDefinitionsWithReviewedMethods": 2430,
+    "partialReviewedConcreteMethodDefinitions": 10505,
     "externalDllDependencies": 118,
     "externalDllImplementationsReconstructed": 0,
     "selectedGameSourceAssemblies": 39,
@@ -418510,14 +419252,14 @@
     "allMetadataImagesWithoutReviewedSourceMembers": 146,
     "sourceMetadataMethodDefinitions": 115600,
     "externalDllMetadataMethodDefinitions": 98384,
-    "reviewedConcreteMethodsInMixedAssemblies": 10486,
+    "reviewedConcreteMethodsInMixedAssemblies": 10505,
     "partialMainMethodDefinitions": 7870,
-    "fullyReviewedMixedTypeDefinitions": 109,
-    "fullyReviewedMixedTypeFields": 563,
-    "allFullyReviewedOriginalTypeDefinitions": 181,
+    "fullyReviewedMixedTypeDefinitions": 111,
+    "fullyReviewedMixedTypeFields": 570,
+    "allFullyReviewedOriginalTypeDefinitions": 183,
     "compilerGeneratedClosureMethodDefinitions": 3,
     "authoredConcreteMethodsInFullyReviewedAssemblies": 99,
-    "remainingExplicitUnrecoveredSourceMethods": 99012,
+    "remainingExplicitUnrecoveredSourceMethods": 98993,
     "preservedUnreviewedSourceDeclarations": 5892
   },
   "sourceCoverageInputs": [
@@ -418653,8 +419395,8 @@
     },
     {
       "path": "evidence/renderstack-leaf-accessors-recovery.json",
-      "sha256": "c9d07ff0256ab155122a35099cc4ad2320009204adf41f033a517710e2084a15",
-      "sizeBytes": 2488845
+      "sha256": "7a48f32257943e222d43ddba08d99427648846f3f780cc0db093daa982b0655a",
+      "sizeBytes": 2499421
     },
     {
       "path": "evidence/renderstack-utils-recovery.json",
@@ -418713,7 +419455,7 @@
     },
     {
       "path": "evidence/renderstack-spatial-data-recovery.json",
-      "sha256": "d90c9b611fc9a0c1fd84b4ef5acbc40d04e3b9f5df056b6346308588c7211357",
+      "sha256": "e9c694cc27b4442873be31f3854454197a8df4d876d51ff38e1ab06745d01036",
       "sizeBytes": 46345
     },
     {
@@ -418733,7 +419475,7 @@
     },
     {
       "path": "evidence/renderstack-volume-system-recovery.json",
-      "sha256": "2802d2488058326e20057b7fd196266a66bfcbd09b6691f19319811862737eeb",
+      "sha256": "e3d9d4985edd18d93df4303aa52e4b77ffb6a1d6750aedf268b5d9d27750aee9",
       "sizeBytes": 73021
     },
     {
@@ -418748,12 +419490,12 @@
     },
     {
       "path": "evidence/renderstack-constant-buffer-recovery.json",
-      "sha256": "41475ea484f9167a37f8e9b1afa88923b8e35406e91bae281c2d162dbcd1ea11",
+      "sha256": "5658be7f7e8ca933bf467b0d056fe7ec726edf29c27e80e6a680bd73aedf77a2",
       "sizeBytes": 74549
     },
     {
       "path": "evidence/renderstack-graphics-list-recovery.json",
-      "sha256": "5e407d136a1d6e0d6b70a873fae743764806c7dc6e1da778ffeae02e28cbe74c",
+      "sha256": "b49e03d660c9ea381dc8a66be5f66c862143c707341dab5811c0ed366455a6ae",
       "sizeBytes": 102433
     },
     {
@@ -418773,68 +419515,73 @@
     },
     {
       "path": "evidence/renderstack-presenters-recovery.json",
-      "sha256": "e53eef3c8f5b72fad44a1aa85fb08f1e0e151543871bd633a7c32b6c75c64826",
+      "sha256": "d0574517e2fa5024990fb9df3c2a24edfc9177a41ccce74587db7c1bf75a70b5",
       "sizeBytes": 82586
     },
     {
       "path": "evidence/renderstack-camera-resources-recovery.json",
-      "sha256": "906891fe89b70f7c80b46e8fd47251b97f9d3d4672f29d0c21f458cc5c2b6251",
-      "sizeBytes": 76554
+      "sha256": "af57ab6209974bac1421ea6ccc50209b583b7afd9570744cbfd4b9214adab647",
+      "sizeBytes": 76798
     },
     {
       "path": "evidence/renderstack-feature-context-recovery.json",
-      "sha256": "0cdb6a2349b987fb7243c6b36a20d8387acc988101daf92a9571f673e4f24c58",
-      "sizeBytes": 79254
+      "sha256": "2cd8f3988aff3dffbc3978eef2d6c862a21a2a3fea69df8eaccdf354aac48e18",
+      "sizeBytes": 79498
     },
     {
       "path": "evidence/renderstack-feature-set-recovery.json",
-      "sha256": "4b4960f8c4ccb5a98044dd03113d77cf2c4eaa1f1f694cd30d0dd539151ae0a9",
+      "sha256": "4385f5f4d609e696f13f8f9a4e88ed53c69f9ad5e112898fa7fc0e7281850f14",
       "sizeBytes": 63555
     },
     {
       "path": "evidence/renderstack-image-effects-recovery.json",
-      "sha256": "f0d664684c46d089cfc3908828bd52d0387e442091b89f6db578f922e8276895",
+      "sha256": "4c54a62495421f9d9d7bd7cc1689eae809125ae7682639a8de69232cf2a87a88",
       "sizeBytes": 43344
     },
     {
       "path": "evidence/renderstack-camera-renderer-recovery.json",
-      "sha256": "9003db21a9c53bec5b8fb8ce825df799827d1261b0ebb9f1e5e084c90ba51aa0",
-      "sizeBytes": 120415
+      "sha256": "58c5997c221b9b86b1dd58e34edcca67206bee28d3baaca1722a24a9988813e2",
+      "sizeBytes": 120669
     },
     {
       "path": "evidence/renderstack-coordination-recovery.json",
-      "sha256": "179ce869552a0f114db2c27ddc640683c561232ba2940f7d0d7a5afdf8dfaa78",
-      "sizeBytes": 100037
+      "sha256": "5f43ecbd57c441ccd42c126230fe66620b5cae98690fb8e723b415669f8346ec",
+      "sizeBytes": 100291
     },
     {
       "path": "evidence/renderstack-lifecycle-recovery.json",
-      "sha256": "24655ea206be0f0328f71648be49348c254254ea39f8485bc228958661fb8211",
+      "sha256": "1dec7fad75a53c4f61d3e23071fafd653ad4b5d38cad0001b631d226764554b8",
       "sizeBytes": 65826
     },
     {
       "path": "evidence/renderstack-rendering-profile-recovery.json",
-      "sha256": "00a5938ffea7635ca16e8327cb808ced06f0847c2d4a249ece4f8e6e5352ee01",
+      "sha256": "2f999a0b44de54a55964733e87f052c1ab30c697243574383679a33da9607172",
       "sizeBytes": 42803
     },
     {
       "path": "evidence/renderstack-object-observer-recovery.json",
-      "sha256": "4fd8914e87dc051771186016d5d580a2c1289f63e67076dafe46201fd65d8a69",
+      "sha256": "d209b8f8e5f93a8033459f4e1be0aac94ebaa7365e2660e7da8419d147134d5a",
       "sizeBytes": 74434
     },
     {
       "path": "evidence/renderstack-taa-recovery.json",
-      "sha256": "f4379f27fad27913626a641357d833fdd57e01eb2f5f26d44f542cfa78305b32",
+      "sha256": "f3e63619262b9119a4711b83ed8abf928464d02d482732bda8878b4695cdbff4",
       "sizeBytes": 56200
     },
     {
       "path": "evidence/renderstack-resampling-recovery.json",
-      "sha256": "4491c6304782aad20f3cffa90fb95d9eb10f58b8cf45e3696505a9e05110feaf",
-      "sizeBytes": 73592
+      "sha256": "bd6bef00b0afa83032aadb37f01961b9ad053e109a2ab641faa3b40c76dcc47e",
+      "sizeBytes": 84890
     },
     {
       "path": "evidence/renderstack-frustum-search-recovery.json",
-      "sha256": "3843a51970fd284c87c4c936cd5f2c2fc690354040107c9a8a050910ff852359",
+      "sha256": "0029f485471ee7781c07d75442a3d85efab77aa535fb4384720e3c6432cb881b",
       "sizeBytes": 179485
+    },
+    {
+      "path": "evidence/renderstack-render_utils-recovery.json",
+      "sha256": "c4216431dbab02b1c148467c8dc1a1be41f505e899fe150785465bec7a311dd4",
+      "sizeBytes": 167561
     }
   ],
   "sourcePathPolicy": "Current source paths use src/<original assembly>/. Historical native proof input/snapshot records retain their original locations and hashes.",
@@ -437729,14 +438476,6 @@
     },
     {
       "image": "RenderStack.dll",
-      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
-      "declaringTypeDefinitionIndex": 19723,
-      "source": "src/RenderStack/RenderStackStructure/Utils/RenderStackUtils.cs",
-      "reviewedMethodBodies": 3,
-      "wholeTypeReimplemented": false
-    },
-    {
-      "image": "RenderStack.dll",
       "declaringType": "RenderStackStructure.DetailsStructure.DetailBakeData",
       "declaringTypeDefinitionIndex": 19726,
       "source": "src/RenderStack/RenderStackStructure/DetailsStructure/DetailBakeData.cs",
@@ -438317,10 +439056,10 @@
       "status": "partially-managed-verified",
       "originalTypeDefinitions": 1028,
       "originalMethodDefinitions": 6899,
-      "reviewedConcreteMethodBodies": 2616,
-      "affectedPartialTypes": 350,
-      "fullyRecoveredTypes": 109,
-      "remainingExplicitUnrecoveredBodies": 3980,
+      "reviewedConcreteMethodBodies": 2635,
+      "affectedPartialTypes": 349,
+      "fullyRecoveredTypes": 111,
+      "remainingExplicitUnrecoveredBodies": 3961,
       "preservedDeclarationMethods": 303,
       "wholeAssemblyImplementationComplete": false,
       "wholeAssemblyClientVerified": false,
@@ -438361,7 +439100,8 @@
         "evidence/renderstack-object-observer-recovery.json",
         "evidence/renderstack-taa-recovery.json",
         "evidence/renderstack-resampling-recovery.json",
-        "evidence/renderstack-frustum-search-recovery.json"
+        "evidence/renderstack-frustum-search-recovery.json",
+        "evidence/renderstack-render_utils-recovery.json"
       ]
     }
   ],
@@ -440218,6 +440958,40 @@
       "evidence": [
         "evidence/renderstack-frustum-search-recovery.json"
       ]
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils/USE_PROJ",
+      "declaringTypeDefinitionIndex": 19722,
+      "originalTypeToken": "0x020002C3",
+      "status": "managed-verified",
+      "implementationKind": "reconstructed-source",
+      "source": "src/RenderStack/RenderStackStructure/Utils/RenderStackUtils.cs",
+      "fieldCount": 4,
+      "methodCount": 0,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "clientVerified": false,
+      "evidence": [
+        "evidence/renderstack-render_utils-recovery.json"
+      ]
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "declaringTypeDefinitionIndex": 19723,
+      "originalTypeToken": "0x020002C2",
+      "status": "managed-verified",
+      "implementationKind": "reconstructed-source",
+      "source": "src/RenderStack/RenderStackStructure/Utils/RenderStackUtils.cs",
+      "fieldCount": 3,
+      "methodCount": 22,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "clientVerified": false,
+      "evidence": [
+        "evidence/renderstack-render_utils-recovery.json"
+      ]
     }
   ],
   "updateTool": {
@@ -440231,16 +441005,16 @@
     "mainRemainingUnknownBodies": 91190,
     "mainPreservedDeclarations": 4946,
     "sourceMethodPartition": {
-      "reviewed": 10696,
-      "explicitUnknown": 99012,
+      "reviewed": 10715,
+      "explicitUnknown": 98993,
       "preservedUnreviewedDeclarations": 5892,
       "total": 115600
     },
     "allCountsDerivedFromOriginalIdentities": true,
     "externalDllImplementationsClaimed": 0,
-    "renderStackReviewedBodies": 2616,
+    "renderStackReviewedBodies": 2635,
     "renderStackOriginalMethods": 6899,
-    "renderStackRemainingUnknownBodies": 3980,
+    "renderStackRemainingUnknownBodies": 3961,
     "renderStackPreservedDeclarations": 303
   },
   "formatRevision": {

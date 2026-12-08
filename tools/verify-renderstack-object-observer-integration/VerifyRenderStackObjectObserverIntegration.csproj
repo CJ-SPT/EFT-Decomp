@@ -4,7 +4,6 @@
     <TargetFramework>net9.0</TargetFramework>
     <AssemblyName>GameAssembly.RenderStackObjectObserverIntegration.Verification</AssemblyName>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <!-- The original s_FullscreenTriangle field remains unused while its separate utility getter is unrecovered. -->
     <!-- Original private CameraPurpose fields are populated by Unity serialization, not managed constructors. -->
     <NoWarn>$(NoWarn);CS0169;CS0649</NoWarn>
   </PropertyGroup>
@@ -96,6 +95,7 @@
     <Compile Include="../../src/RenderStack/RenderStackStructure/Core/RenderStackSetup.cs" Link="Recovered/RenderStackSetup.cs" />
     <Compile Include="../../src/RenderStack/RenderStackStructure/Core/EmptyPresenter.cs" Link="Recovered/EmptyPresenter.cs" />
     <Compile Include="IntegrationFixtures.cs" />
+    <Compile Include="../verify-renderstack-camera-resources/RenderUtilsFixtures.cs" Link="External/RenderUtilsFixtures.cs" />
     <Compile Include="Program.cs" />
     <Reference Include="Il2CppDummyDll">
       <HintPath>../../out/animation-reference-inputs/Il2CppDummyDll.dll</HintPath>

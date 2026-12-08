@@ -1,0 +1,3352 @@
+{
+  "schemaVersion": 1,
+  "assembly": "RenderStack",
+  "status": "managed-verified",
+  "binary": {
+    "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+    "bytes": 129803232,
+    "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+  },
+  "metadata": {
+    "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+    "bytes": 26858220,
+    "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+  },
+  "nativeEvidence": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-render_utils-native.json",
+    "bytes": 5973611,
+    "sha256": "4492e11f20f1f83a237e146cacff395eb18dbbedecc0d206c6a405dae247b713"
+  },
+  "proofTool": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_render_utils_recovery.py",
+    "bytes": 67864,
+    "sha256": "ae6c7ad8844b03c2f6f4715b01d6436b8cad78af58221614c815f9149f36ec77"
+  },
+  "scope": "19 newly recovered render utility methods. Complete two original selected types; three previously reviewed lifetime/static-initializer bodies retain camera-resources proof ownership. No native/client/Unity/GPU execution.",
+  "methods": [
+    {
+      "originalToken": "0x06001294",
+      "dummyToken": "0x06001294",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "methodIndex": 122581,
+      "typeDefinitionIndex": 19723,
+      "originalSignature": "System.Single RenderStackStructure.Utils.RenderStackUtils::get_CurrentTime()",
+      "sourceFile": "RenderStackStructure/Utils/RenderStackUtils.cs",
+      "method": "get_CurrentTime",
+      "nativeRvas": [
+        "0x1211E50"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x181211E50",
+          "ownerEntryVA": "0x181211E50",
+          "rva": "0x1211E50",
+          "fileOffset": 18942032,
+          "endExclusive": "0x181211E96",
+          "sha256": "297664b42a1a09b1c751c0b53e51e5b2d990426d4fc1d42ada59652e54e910ee"
+        }
+      ],
+      "body": "return Time.time;",
+      "sourceBodyNormalizedSha256": "de3b03bcdf215267e6255863a6c718735ae5901a7edf16f20e2587594b002db6",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001295",
+      "dummyToken": "0x06001295",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "methodIndex": 122582,
+      "typeDefinitionIndex": 19723,
+      "originalSignature": "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::get_fullscreenTriangle()",
+      "sourceFile": "RenderStackStructure/Utils/RenderStackUtils.cs",
+      "method": "get_fullscreenTriangle",
+      "nativeRvas": [
+        "0x4B76990"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B76990",
+          "ownerEntryVA": "0x184B76990",
+          "rva": "0x4B76990",
+          "fileOffset": 79123344,
+          "endExclusive": "0x184B76F55",
+          "sha256": "66f337ed0f094bbada78a101f43ffc3dd2a6f079972353391cdbb91153520565"
+        }
+      ],
+      "body": "if (!s_FullscreenTriangle)\n{\n    s_FullscreenTriangle = new Mesh { name = \"Fullscreen Triangle\" };\n    s_FullscreenTriangle.SetVertices(new List<Vector3>\n    {\n        new Vector3(-1f, -1f, 0f),\n        new Vector3(-1f, 3f, 0f),\n        new Vector3(3f, -1f, 0f),\n    });\n    s_FullscreenTriangle.SetUVs(0, new List<Vector2>\n    {\n        new Vector2(0f, 0f),\n        new Vector2(0f, 2f),\n        new Vector2(2f, 0f),\n    });\n    s_FullscreenTriangle.SetIndices(new[] { 0, 1, 2 }, MeshTopology.Triangles, 0, false, 0);\n    s_FullscreenTriangle.UploadMeshData(false);\n}\nreturn s_FullscreenTriangle;",
+      "sourceBodyNormalizedSha256": "5b66b4b4626f78b481776b41777fc58876dce147af3333f413f6af0d3ef993f1",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001296",
+      "dummyToken": "0x06001296",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "methodIndex": 122583,
+      "typeDefinitionIndex": 19723,
+      "originalSignature": "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::CreateQuad()",
+      "sourceFile": "RenderStackStructure/Utils/RenderStackUtils.cs",
+      "method": "CreateQuad",
+      "nativeRvas": [
+        "0x4B76F60"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B76F60",
+          "ownerEntryVA": "0x184B76F60",
+          "rva": "0x4B76F60",
+          "fileOffset": 79124832,
+          "endExclusive": "0x184B771F8",
+          "sha256": "bd536790a2378b2491a7afb7e5f882e450e4d8ddbf72d9ccb0db30518e9f702b"
+        }
+      ],
+      "body": "Vector3[] vertices = new Vector3[4];\nVector2[] uv = new Vector2[4];\nint[] triangles = new int[6];\nvertices[0] = new Vector3(-1f, -1f, 0f);\nvertices[1] = new Vector3(1f, -1f, 0f);\nvertices[2] = new Vector3(1f, 1f, 0f);\nvertices[3] = new Vector3(-1f, 1f, 0f);\nuv[0] = new Vector2(0f, 0f);\nuv[1] = new Vector2(1f, 0f);\nuv[2] = new Vector2(1f, 1f);\nuv[3] = new Vector2(0f, 1f);\ntriangles[0] = 0;\ntriangles[1] = 1;\ntriangles[2] = 2;\ntriangles[3] = 2;\ntriangles[4] = 3;\ntriangles[5] = 0;\nreturn new Mesh { vertices = vertices, uv = uv, triangles = triangles };",
+      "sourceBodyNormalizedSha256": "cc49f5980a80ea5d5d1793bb9687824e03e1ff172a4de3e38e1fa70e0e5cd3bb",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001297",
+      "dummyToken": "0x06001297",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "methodIndex": 122584,
+      "typeDefinitionIndex": 19723,
+      "originalSignature": "System.Void RenderStackStructure.Utils.RenderStackUtils::ToggleKeyword(UnityEngine.Material,System.Boolean,System.String)",
+      "sourceFile": "RenderStackStructure/Utils/RenderStackUtils.cs",
+      "method": "ToggleKeyword",
+      "nativeRvas": [
+        "0x4B77200"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B77200",
+          "ownerEntryVA": "0x184B77200",
+          "rva": "0x4B77200",
+          "fileOffset": 79125504,
+          "endExclusive": "0x184B7722E",
+          "sha256": "e2dd7fe38d877908a7528990c803cf022173118f1295a66487d1a37d06ba4841"
+        }
+      ],
+      "body": "if (value)\n{\n    material.EnableKeyword(keyword);\n}\nelse\n{\n    material.DisableKeyword(keyword);\n}",
+      "sourceBodyNormalizedSha256": "c6e801f49c54211a4ef369ea90f177efe2309e146c27d50a145f20857b4238ea",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001298",
+      "dummyToken": "0x06001298",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "methodIndex": 122585,
+      "typeDefinitionIndex": 19723,
+      "originalSignature": "System.Void RenderStackStructure.Utils.RenderStackUtils::ToggleKeyword(UnityEngine.Rendering.CommandBuffer,System.Boolean,System.String)",
+      "sourceFile": "RenderStackStructure/Utils/RenderStackUtils.cs",
+      "method": "ToggleKeyword",
+      "nativeRvas": [
+        "0x4B77230"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B77230",
+          "ownerEntryVA": "0x184B77230",
+          "rva": "0x4B77230",
+          "fileOffset": 79125552,
+          "endExclusive": "0x184B7725E",
+          "sha256": "440182c8c861b902359fe6bc7241eb838ca8d1ef41373579281733045d3f5cd8"
+        }
+      ],
+      "body": "if (value)\n{\n    material.EnableShaderKeyword(keyword);\n}\nelse\n{\n    material.DisableShaderKeyword(keyword);\n}",
+      "sourceBodyNormalizedSha256": "4294a1d4d0e856941463f1282c87a9a4e69ab45cf214dec7c3afa43abfc9a6e8",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001299",
+      "dummyToken": "0x06001299",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "methodIndex": 122586,
+      "typeDefinitionIndex": 19723,
+      "originalSignature": "UnityEngine.Matrix4x4 RenderStackStructure.Utils.RenderStackUtils::GetJitteredOrthographicProjectionMatrix(UnityEngine.Camera,UnityEngine.Vector2)",
+      "sourceFile": "RenderStackStructure/Utils/RenderStackUtils.cs",
+      "method": "GetJitteredOrthographicProjectionMatrix",
+      "nativeRvas": [
+        "0x4B77260"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B77260",
+          "ownerEntryVA": "0x184B77260",
+          "rva": "0x4B77260",
+          "fileOffset": 79125600,
+          "endExclusive": "0x184B776D7",
+          "sha256": "3c69ea6ab99a64d84bbfdc1be210c72f7141d43a95dee10af10d807f8bdb4e42"
+        }
+      ],
+      "body": "float vertical = camera.orthographicSize;\nfloat horizontal = camera.aspect * vertical;\nfloat offsetX = (horizontal / (camera.pixelWidth * 0.5f)) * offset.x;\nint height = camera.pixelHeight;\nfloat right = offsetX + horizontal;\nfloat offsetY = (vertical / (height * 0.5f)) * offset.y;\nfloat top = offsetY + vertical;\nfloat bottom = offsetY - vertical;\nfloat near = camera.nearClipPlane;\nfloat left = offsetX - horizontal;\nfloat far = camera.farClipPlane;\nreturn Matrix4x4.Ortho(left, right, bottom, top, near, far);",
+      "sourceBodyNormalizedSha256": "a36e5eb591a94cad6dd825852b7b2ecf5d00bd5742738754b674109809c5d1ad",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600129A",
+      "dummyToken": "0x0600129A",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "methodIndex": 122587,
+      "typeDefinitionIndex": 19723,
+      "originalSignature": "UnityEngine.Matrix4x4 RenderStackStructure.Utils.RenderStackUtils::GetJitteredPerspectiveProjectionMatrix(UnityEngine.Camera,UnityEngine.Vector2)",
+      "sourceFile": "RenderStackStructure/Utils/RenderStackUtils.cs",
+      "method": "GetJitteredPerspectiveProjectionMatrix",
+      "nativeRvas": [
+        "0x4B776E0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B776E0",
+          "ownerEntryVA": "0x184B776E0",
+          "rva": "0x4B776E0",
+          "fileOffset": 79126752,
+          "endExclusive": "0x184B77CB8",
+          "sha256": "06f263ac099e3dc77d866b167a48f8f1e4eb30c898bb9989b3da192c6c44a59f"
+        }
+      ],
+      "body": "float offsetX = offset.x / (camera.pixelWidth * 0.5f);\nfloat offsetY = offset.y / (camera.pixelHeight * 0.5f);\nMatrix4x4 projection = camera.nonJitteredProjectionMatrix;\nprojection.m02 += offsetX;\nprojection.m12 += offsetY;\nswitch (UseProj)\n{\n    case USE_PROJ.TR_1:\n    {\n        Matrix4x4 cameraProjection = camera.projectionMatrix;\n        Matrix4x4 translation = Matrix4x4.identity;\n        translation.m03 = offsetX;\n        translation.m13 = offsetY;\n        return cameraProjection * translation;\n    }\n    case USE_PROJ.TR_2:\n    {\n        Matrix4x4 translation = Matrix4x4.identity;\n        translation.m03 = offsetX;\n        translation.m13 = offsetY;\n        Matrix4x4 cameraProjection = camera.projectionMatrix;\n        return translation * cameraProjection;\n    }\n    default:\n        return projection;\n}",
+      "sourceBodyNormalizedSha256": "35dc2c120ec2a69d901df1156dbd6ccae954178ea93414287463d97347cd3cd9",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600129B",
+      "dummyToken": "0x0600129B",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "methodIndex": 122588,
+      "typeDefinitionIndex": 19723,
+      "originalSignature": "UnityEngine.Vector2 RenderStackStructure.Utils.RenderStackUtils::GetJitterPerspectiveOffsetsUV(UnityEngine.Camera,UnityEngine.Vector2)",
+      "sourceFile": "RenderStackStructure/Utils/RenderStackUtils.cs",
+      "method": "GetJitterPerspectiveOffsetsUV",
+      "nativeRvas": [
+        "0x4B77CC0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B77CC0",
+          "ownerEntryVA": "0x184B77CC0",
+          "rva": "0x4B77CC0",
+          "fileOffset": 79128256,
+          "endExclusive": "0x184B77E1B",
+          "sha256": "125601ebb65c4c5a1cf5265696f516b6cc06884e437260e7909d95de62607a63"
+        }
+      ],
+      "body": "offset.x /= camera.pixelWidth * 0.5f;\noffset.y /= camera.pixelHeight * 0.5f;\nreturn offset;",
+      "sourceBodyNormalizedSha256": "de3241c05f90e9616dd7b57127bf9efb1e4cf5c2e1b02775dcce439a8d449122",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600129C",
+      "dummyToken": "0x0600129C",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "methodIndex": 122589,
+      "typeDefinitionIndex": 19723,
+      "originalSignature": "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::GetQuadMesh(System.String)",
+      "sourceFile": "RenderStackStructure/Utils/RenderStackUtils.cs",
+      "method": "GetQuadMesh",
+      "nativeRvas": [
+        "0x4B77E20"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B77E20",
+          "ownerEntryVA": "0x184B77E20",
+          "rva": "0x4B77E20",
+          "fileOffset": 79128608,
+          "endExclusive": "0x184B780AA",
+          "sha256": "3e6c2dd9fec8ab1b79a291063f9ce5056645553ff3a25424d58def229170fe89"
+        }
+      ],
+      "body": "Vector3[] vertices = new Vector3[4];\nvertices[0] = new Vector3(-1f, -1f, 0.1f);\nvertices[1] = new Vector3(1f, -1f, 0.1f);\nvertices[2] = new Vector3(-1f, 1f, 0.1f);\nvertices[3] = new Vector3(1f, 1f, 0.1f);\nVector2[] uv = new Vector2[4];\nuv[0] = new Vector2(0f, 0f);\nuv[1] = new Vector2(1f, 0f);\nuv[2] = new Vector2(0f, 1f);\nuv[3] = new Vector2(1f, 1f);\nint[] triangles = { 0, 1, 3, 3, 2, 0 };\nMesh mesh = new Mesh { vertices = vertices, uv = uv, triangles = triangles, name = name };\nmesh.RecalculateBounds(MeshUpdateFlags.Default);\nreturn mesh;",
+      "sourceBodyNormalizedSha256": "ad16cd59dc5a3271c91d090680588023ce1ae6bb542c43de2ee140920c673499",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600129D",
+      "dummyToken": "0x0600129D",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "methodIndex": 122590,
+      "typeDefinitionIndex": 19723,
+      "originalSignature": "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::CreateCube(System.String,System.Single)",
+      "sourceFile": "RenderStackStructure/Utils/RenderStackUtils.cs",
+      "method": "CreateCube",
+      "nativeRvas": [
+        "0x4B780B0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B780B0",
+          "ownerEntryVA": "0x184B780B0",
+          "rva": "0x4B780B0",
+          "fileOffset": 79129264,
+          "endExclusive": "0x184B78360",
+          "sha256": "2ba9a2061f08f7b864ef46510701a7ef0f1d9bfd29f1da02789dd948c90ffedd"
+        }
+      ],
+      "body": "Vector3[] vertices = new Vector3[8];\nvertices[0] = new Vector3(-extent, -extent, -extent);\nvertices[1] = new Vector3(extent, -extent, -extent);\nvertices[2] = new Vector3(extent, -extent, extent);\nvertices[3] = new Vector3(-extent, -extent, extent);\nvertices[4] = new Vector3(-extent, extent, -extent);\nvertices[5] = new Vector3(extent, extent, -extent);\nvertices[6] = new Vector3(extent, extent, extent);\nvertices[7] = new Vector3(-extent, extent, extent);\nint[] triangles =\n{\n    0, 2, 3, 0, 1, 2,\n    0, 7, 4, 0, 3, 7,\n    3, 6, 7, 3, 2, 6,\n    1, 4, 5, 1, 0, 4,\n    2, 5, 6, 2, 1, 5,\n    7, 5, 4, 7, 6, 5,\n};\nMesh mesh = new Mesh { vertices = vertices, triangles = triangles, name = name };\nmesh.RecalculateBounds(MeshUpdateFlags.Default);\nreturn mesh;",
+      "sourceBodyNormalizedSha256": "070e1209ed14374c32cf61f153b1ec872b536beec3d7df7cc94d43655a2d1cef",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600129E",
+      "dummyToken": "0x0600129E",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "methodIndex": 122591,
+      "typeDefinitionIndex": 19723,
+      "originalSignature": "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitProceduralTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,System.Int32,UnityEngine.MaterialPropertyBlock)",
+      "sourceFile": "RenderStackStructure/Utils/RenderStackUtils.cs",
+      "method": "BlitProceduralTriangle",
+      "nativeRvas": [
+        "0x4B78360"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B78360",
+          "ownerEntryVA": "0x184B78360",
+          "rva": "0x4B78360",
+          "fileOffset": 79129952,
+          "endExclusive": "0x184B785CC",
+          "sha256": "a8b3240cf69bc80ae5272a6ae2500f2437f2de1c58181f149630526c47cbacf2"
+        }
+      ],
+      "body": "cmd.SetRenderTarget(destination);\ncmd.SetGlobalTexture(MainTexId, source, RenderTextureSubElement.Default);\ncmd.DrawProcedural(Matrix4x4.identity, material, drawPass, MeshTopology.Triangles, 3, 1, prop);",
+      "sourceBodyNormalizedSha256": "3055b957054568c01d1660183f803cc5de03208a189ec22997040ccf6a3c8afa",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600129F",
+      "dummyToken": "0x0600129F",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "methodIndex": 122592,
+      "typeDefinitionIndex": 19723,
+      "originalSignature": "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Texture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,System.Int32,UnityEngine.MaterialPropertyBlock,System.Boolean,System.Nullable`1<UnityEngine.Rect>)",
+      "sourceFile": "RenderStackStructure/Utils/RenderStackUtils.cs",
+      "method": "BlitFullscreenTriangle",
+      "nativeRvas": [
+        "0x4B785D0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B785D0",
+          "ownerEntryVA": "0x184B785D0",
+          "rva": "0x4B785D0",
+          "fileOffset": 79130576,
+          "endExclusive": "0x184B78B89",
+          "sha256": "b991ed5cc2999a25ee3bdc1a290c63b5225f736d9f5c2c612f14f023b7aeacd7"
+        }
+      ],
+      "body": "int mainTexId = MainTexId;\nRenderTargetIdentifier sourceTarget = new RenderTargetIdentifier(source);\ncmd.SetGlobalTexture(mainTexId, sourceTarget, RenderTextureSubElement.Default);\ncmd.SetRenderTarget(destination);\nif (viewport.HasValue)\n{\n    cmd.SetViewport(viewport.Value);\n}\nif (clear)\n{\n    cmd.ClearRenderTarget(true, true, Color.clear, 1f, 0u);\n}\ncmd.SetViewProjectionMatrices(Matrix4x4.identity, Matrix4x4.identity);\nif (prop != null)\n{\n    prop.SetTexture(MainTexId, source);\n}\ncmd.DrawMesh(fullscreenTriangle, Matrix4x4.identity, mat, 0, drawPass, prop);",
+      "sourceBodyNormalizedSha256": "6a6159b752fae9c26a98d8cebf95caf903ad43a91bca2c53c3420516007059fc",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x060012A0",
+      "dummyToken": "0x060012A0",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "methodIndex": 122593,
+      "typeDefinitionIndex": 19723,
+      "originalSignature": "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Rendering.RenderTargetIdentifier[],UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,UnityEngine.MaterialPropertyBlock,System.Int32,System.Boolean,System.Nullable`1<UnityEngine.Rect>)",
+      "sourceFile": "RenderStackStructure/Utils/RenderStackUtils.cs",
+      "method": "BlitFullscreenTriangle",
+      "nativeRvas": [
+        "0x4B78B90"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B78B90",
+          "ownerEntryVA": "0x184B78B90",
+          "rva": "0x4B78B90",
+          "fileOffset": 79132048,
+          "endExclusive": "0x184B78F23",
+          "sha256": "e2a187457541665bb71cfb987d31aa9ddb51a8e91529feee8af92bd31242890e"
+        }
+      ],
+      "body": "cmd.SetGlobalTexture(MainTexId, source, RenderTextureSubElement.Default);\ncmd.SetRenderTarget(destinations, depth);\nif (viewport.HasValue)\n{\n    cmd.SetViewport(viewport.Value);\n}\nif (clear)\n{\n    cmd.ClearRenderTarget(true, true, Color.clear, 1f, 0u);\n}\ncmd.DrawMesh(fullscreenTriangle, Matrix4x4.identity, material, 0, pass, properties);",
+      "sourceBodyNormalizedSha256": "62d9e54d5a505541dc93d1f0ccab588f47507141b0e4b09dda3a17f9a8534e8c",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x060012A1",
+      "dummyToken": "0x060012A1",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "methodIndex": 122594,
+      "typeDefinitionIndex": 19723,
+      "originalSignature": "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.RenderTexture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,UnityEngine.MaterialPropertyBlock,System.Int32)",
+      "sourceFile": "RenderStackStructure/Utils/RenderStackUtils.cs",
+      "method": "BlitFullscreenTriangle",
+      "nativeRvas": [
+        "0x4B78F30"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B78F30",
+          "ownerEntryVA": "0x184B78F30",
+          "rva": "0x4B78F30",
+          "fileOffset": 79132976,
+          "endExclusive": "0x184B7920D",
+          "sha256": "b25981faf63dc6ddae2aad04514f40e219c5223c67ca6f57af92be7029fbf281"
+        }
+      ],
+      "body": "properties.SetTexture(MainTexId, source);\ncmd.SetRenderTarget(destination);\ncmd.SetViewProjectionMatrices(Matrix4x4.identity, Matrix4x4.identity);\ncmd.DrawMesh(fullscreenTriangle, Matrix4x4.identity, material, 0, pass, properties);",
+      "sourceBodyNormalizedSha256": "bd717f18aa1c2a06f93c11c403635041fa38feada1dd82b4c112982f3852cbc8",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x060012A2",
+      "dummyToken": "0x060012A2",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "methodIndex": 122595,
+      "typeDefinitionIndex": 19723,
+      "originalSignature": "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.RenderTexture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,UnityEngine.MaterialPropertyBlock,System.Int32,UnityEngine.Rendering.RenderBufferLoadAction,UnityEngine.Rendering.RenderBufferStoreAction)",
+      "sourceFile": "RenderStackStructure/Utils/RenderStackUtils.cs",
+      "method": "BlitFullscreenTriangle",
+      "nativeRvas": [
+        "0x4B79210"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B79210",
+          "ownerEntryVA": "0x184B79210",
+          "rva": "0x4B79210",
+          "fileOffset": 79133712,
+          "endExclusive": "0x184B79509",
+          "sha256": "70dbcc00799ab9e5dd6b2ddc0e7de2655eaee6322f5ede15b079b4b431616e96"
+        }
+      ],
+      "body": "properties.SetTexture(MainTexId, source);\ncmd.SetRenderTarget(destination, load, store);\ncmd.SetViewProjectionMatrices(Matrix4x4.identity, Matrix4x4.identity);\ncmd.DrawMesh(fullscreenTriangle, Matrix4x4.identity, material, 0, pass, properties);",
+      "sourceBodyNormalizedSha256": "7493d3cc154db845741fa6f1c43e5b83527560d1cf24dfa8f8332b75191b7fc6",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x060012A3",
+      "dummyToken": "0x060012A3",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "methodIndex": 122596,
+      "typeDefinitionIndex": 19723,
+      "originalSignature": "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,System.Int32,UnityEngine.MaterialPropertyBlock)",
+      "sourceFile": "RenderStackStructure/Utils/RenderStackUtils.cs",
+      "method": "BlitFullscreenTriangle",
+      "nativeRvas": [
+        "0x4B79510"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B79510",
+          "ownerEntryVA": "0x184B79510",
+          "rva": "0x4B79510",
+          "fileOffset": 79134480,
+          "endExclusive": "0x184B79768",
+          "sha256": "bc9d784dc7d508303e61f772ceea19064a06443fc2d78d2596ae238ce0b54e32"
+        }
+      ],
+      "body": "cmd.SetGlobalTexture(MainTexId, source, RenderTextureSubElement.Default);\ncmd.SetRenderTarget(destination, RenderBufferLoadAction.DontCare, RenderBufferStoreAction.Store);\ncmd.DrawMesh(fullscreenTriangle, Matrix4x4.identity, material, 0, pass, properties);",
+      "sourceBodyNormalizedSha256": "9e65ad27e8a597dfcc9fc21f5d1c4b0ef60127e3a9c38788dc6a857f3b6f7b34",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x060012A6",
+      "dummyToken": "0x060012A6",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "methodIndex": 122599,
+      "typeDefinitionIndex": 19723,
+      "originalSignature": "System.Void RenderStackStructure.Utils.RenderStackUtils::DisposeIfCreated(Unity.Collections.NativeArray`1<T>&)",
+      "sourceFile": "RenderStackStructure/Utils/RenderStackUtils.cs",
+      "method": "DisposeIfCreated",
+      "nativeRvas": [
+        "0x2BA1090",
+        "0x2BA10D0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x182BA1090",
+          "ownerEntryVA": "0x182BA1090",
+          "rva": "0x2BA1090",
+          "fileOffset": 45742736,
+          "endExclusive": "0x182BA10D0",
+          "sha256": "bb832bbb797b12475a0b18bc72606c5ca62dd1358b62527283e6a30c77701aea"
+        },
+        {
+          "va": "0x182BA10D0",
+          "ownerEntryVA": "0x182BA10D0",
+          "rva": "0x2BA10D0",
+          "fileOffset": 45742800,
+          "endExclusive": "0x182BA1121",
+          "sha256": "f8929a98e8d79b644409d221777a49c60c46d033b14d3a975f5772e123617cbf"
+        }
+      ],
+      "body": "if (array.IsCreated)\n{\n    array.Dispose();\n}",
+      "sourceBodyNormalizedSha256": "eab1033b361ec36ea1456d83ffe687e14b8acdb3ecd98cc5dce9907d16909371",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x060012A7",
+      "dummyToken": "0x060012A7",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "methodIndex": 122600,
+      "typeDefinitionIndex": 19723,
+      "originalSignature": "System.Void RenderStackStructure.Utils.RenderStackUtils::DisposeIfCreated(Unity.Collections.NativeList`1<T>&)",
+      "sourceFile": "RenderStackStructure/Utils/RenderStackUtils.cs",
+      "method": "DisposeIfCreated",
+      "nativeRvas": [
+        "0x2BA10D0",
+        "0x2C75ED0",
+        "0x2C75F10",
+        "0x2C75F50",
+        "0x2C75F90"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x182C75ED0",
+          "ownerEntryVA": "0x182C75ED0",
+          "rva": "0x2C75ED0",
+          "fileOffset": 46614736,
+          "endExclusive": "0x182C75F10",
+          "sha256": "d997d4e6fe81dc86c639e7372f409a315326beb30be1967a648849521fab1a71"
+        },
+        {
+          "va": "0x182C75F10",
+          "ownerEntryVA": "0x182C75F10",
+          "rva": "0x2C75F10",
+          "fileOffset": 46614800,
+          "endExclusive": "0x182C75F50",
+          "sha256": "a989abcf6e7431634e5cab2ee0804c6e9abf1aa2ba7e26e4a93307c63fc8c6c8"
+        },
+        {
+          "va": "0x182C75F50",
+          "ownerEntryVA": "0x182C75F50",
+          "rva": "0x2C75F50",
+          "fileOffset": 46614864,
+          "endExclusive": "0x182C75F90",
+          "sha256": "79c2b7f78d65a53f232e603f7c06e669144af1b2fb5631066de17d5c55749095"
+        },
+        {
+          "va": "0x182C75F90",
+          "ownerEntryVA": "0x182C75F90",
+          "rva": "0x2C75F90",
+          "fileOffset": 46614928,
+          "endExclusive": "0x182C75FD0",
+          "sha256": "e36724124dfed2427538c801dd54e9918d9316d926e4818ca70eeaa0a6aaebed"
+        },
+        {
+          "va": "0x182BA10D0",
+          "ownerEntryVA": "0x182BA10D0",
+          "rva": "0x2BA10D0",
+          "fileOffset": 45742800,
+          "endExclusive": "0x182BA1121",
+          "sha256": "f8929a98e8d79b644409d221777a49c60c46d033b14d3a975f5772e123617cbf"
+        }
+      ],
+      "body": "if (array.IsCreated)\n{\n    array.Dispose();\n}",
+      "sourceBodyNormalizedSha256": "eab1033b361ec36ea1456d83ffe687e14b8acdb3ecd98cc5dce9907d16909371",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x060012A8",
+      "dummyToken": "0x060012A8",
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "methodIndex": 122601,
+      "typeDefinitionIndex": 19723,
+      "originalSignature": "System.Void RenderStackStructure.Utils.RenderStackUtils::DisposeIfCreated(UnityEngine.Jobs.TransformAccessArray&)",
+      "sourceFile": "RenderStackStructure/Utils/RenderStackUtils.cs",
+      "method": "DisposeIfCreated",
+      "nativeRvas": [
+        "0xFE1490"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x180FE1490",
+          "ownerEntryVA": "0x180FE1490",
+          "rva": "0xFE1490",
+          "fileOffset": 16645776,
+          "endExclusive": "0x180FE149E",
+          "sha256": "5e178a2d6dec3a272662ebb1649caa692c50225d7c9863e499e372bd6120502f"
+        }
+      ],
+      "body": "if (array.isCreated)\n{\n    array.Dispose();\n}",
+      "sourceBodyNormalizedSha256": "956165b7e86136b73e9a3a267ba2ea62f96ef924aec234342b8f685195cadb4f",
+      "status": "managed-verified"
+    }
+  ],
+  "reviewedTypes": [
+    {
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils/USE_PROJ",
+      "typeDefinitionIndex": 19722,
+      "originalTypeToken": "0x020002C3",
+      "sourceFile": "RenderStackStructure/Utils/RenderStackUtils.cs",
+      "fieldCount": 4,
+      "methodCount": 0,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+      "typeDefinitionIndex": 19723,
+      "originalTypeToken": "0x020002C2",
+      "sourceFile": "RenderStackStructure/Utils/RenderStackUtils.cs",
+      "fieldCount": 3,
+      "methodCount": 22,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    }
+  ],
+  "sourceFiles": [
+    {
+      "sourceFile": "RenderStackStructure/Utils/RenderStackUtils.cs",
+      "sha256": "674a666cbf4dd6f9852cb27ba13d88dda52eb60eb9d3a4f2e628328193523f89"
+    }
+  ],
+  "counts": {
+    "newMethods": 19,
+    "originalMethods": 22,
+    "types": 2,
+    "fields": 7,
+    "completeTypes": 2,
+    "priorReviewedMethods": 3,
+    "unknownBodies": 0
+  },
+  "contractComparison": {
+    "status": "passed",
+    "scope": "Strict native-to-original-Cecil-to-actual-source type/member token, owner, full signature, flags, iflags, attributes, defaults, generic constraints, fields/properties and field offsets. No blanket flag/attribute normalization.",
+    "types": 2,
+    "methods": 22,
+    "fields": 7,
+    "properties": 2,
+    "nativeOriginalMethodBindings": [
+      {
+        "originalToken": "0x06001294",
+        "dummyToken": "0x06001294",
+        "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+        "methodIndex": 122581,
+        "typeDefinitionIndex": 19723,
+        "originalSignature": "System.Single RenderStackStructure.Utils.RenderStackUtils::get_CurrentTime()"
+      },
+      {
+        "originalToken": "0x06001295",
+        "dummyToken": "0x06001295",
+        "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+        "methodIndex": 122582,
+        "typeDefinitionIndex": 19723,
+        "originalSignature": "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::get_fullscreenTriangle()"
+      },
+      {
+        "originalToken": "0x06001296",
+        "dummyToken": "0x06001296",
+        "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+        "methodIndex": 122583,
+        "typeDefinitionIndex": 19723,
+        "originalSignature": "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::CreateQuad()"
+      },
+      {
+        "originalToken": "0x06001297",
+        "dummyToken": "0x06001297",
+        "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+        "methodIndex": 122584,
+        "typeDefinitionIndex": 19723,
+        "originalSignature": "System.Void RenderStackStructure.Utils.RenderStackUtils::ToggleKeyword(UnityEngine.Material,System.Boolean,System.String)"
+      },
+      {
+        "originalToken": "0x06001298",
+        "dummyToken": "0x06001298",
+        "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+        "methodIndex": 122585,
+        "typeDefinitionIndex": 19723,
+        "originalSignature": "System.Void RenderStackStructure.Utils.RenderStackUtils::ToggleKeyword(UnityEngine.Rendering.CommandBuffer,System.Boolean,System.String)"
+      },
+      {
+        "originalToken": "0x06001299",
+        "dummyToken": "0x06001299",
+        "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+        "methodIndex": 122586,
+        "typeDefinitionIndex": 19723,
+        "originalSignature": "UnityEngine.Matrix4x4 RenderStackStructure.Utils.RenderStackUtils::GetJitteredOrthographicProjectionMatrix(UnityEngine.Camera,UnityEngine.Vector2)"
+      },
+      {
+        "originalToken": "0x0600129A",
+        "dummyToken": "0x0600129A",
+        "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+        "methodIndex": 122587,
+        "typeDefinitionIndex": 19723,
+        "originalSignature": "UnityEngine.Matrix4x4 RenderStackStructure.Utils.RenderStackUtils::GetJitteredPerspectiveProjectionMatrix(UnityEngine.Camera,UnityEngine.Vector2)"
+      },
+      {
+        "originalToken": "0x0600129B",
+        "dummyToken": "0x0600129B",
+        "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+        "methodIndex": 122588,
+        "typeDefinitionIndex": 19723,
+        "originalSignature": "UnityEngine.Vector2 RenderStackStructure.Utils.RenderStackUtils::GetJitterPerspectiveOffsetsUV(UnityEngine.Camera,UnityEngine.Vector2)"
+      },
+      {
+        "originalToken": "0x0600129C",
+        "dummyToken": "0x0600129C",
+        "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+        "methodIndex": 122589,
+        "typeDefinitionIndex": 19723,
+        "originalSignature": "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::GetQuadMesh(System.String)"
+      },
+      {
+        "originalToken": "0x0600129D",
+        "dummyToken": "0x0600129D",
+        "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+        "methodIndex": 122590,
+        "typeDefinitionIndex": 19723,
+        "originalSignature": "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::CreateCube(System.String,System.Single)"
+      },
+      {
+        "originalToken": "0x0600129E",
+        "dummyToken": "0x0600129E",
+        "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+        "methodIndex": 122591,
+        "typeDefinitionIndex": 19723,
+        "originalSignature": "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitProceduralTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,System.Int32,UnityEngine.MaterialPropertyBlock)"
+      },
+      {
+        "originalToken": "0x0600129F",
+        "dummyToken": "0x0600129F",
+        "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+        "methodIndex": 122592,
+        "typeDefinitionIndex": 19723,
+        "originalSignature": "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Texture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,System.Int32,UnityEngine.MaterialPropertyBlock,System.Boolean,System.Nullable`1<UnityEngine.Rect>)"
+      },
+      {
+        "originalToken": "0x060012A0",
+        "dummyToken": "0x060012A0",
+        "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+        "methodIndex": 122593,
+        "typeDefinitionIndex": 19723,
+        "originalSignature": "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Rendering.RenderTargetIdentifier[],UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,UnityEngine.MaterialPropertyBlock,System.Int32,System.Boolean,System.Nullable`1<UnityEngine.Rect>)"
+      },
+      {
+        "originalToken": "0x060012A1",
+        "dummyToken": "0x060012A1",
+        "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+        "methodIndex": 122594,
+        "typeDefinitionIndex": 19723,
+        "originalSignature": "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.RenderTexture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,UnityEngine.MaterialPropertyBlock,System.Int32)"
+      },
+      {
+        "originalToken": "0x060012A2",
+        "dummyToken": "0x060012A2",
+        "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+        "methodIndex": 122595,
+        "typeDefinitionIndex": 19723,
+        "originalSignature": "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.RenderTexture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,UnityEngine.MaterialPropertyBlock,System.Int32,UnityEngine.Rendering.RenderBufferLoadAction,UnityEngine.Rendering.RenderBufferStoreAction)"
+      },
+      {
+        "originalToken": "0x060012A3",
+        "dummyToken": "0x060012A3",
+        "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+        "methodIndex": 122596,
+        "typeDefinitionIndex": 19723,
+        "originalSignature": "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,System.Int32,UnityEngine.MaterialPropertyBlock)"
+      },
+      {
+        "originalToken": "0x060012A4",
+        "dummyToken": "0x060012A4",
+        "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+        "methodIndex": 122597,
+        "typeDefinitionIndex": 19723,
+        "originalSignature": "System.Void RenderStackStructure.Utils.RenderStackUtils::ReleaseAndDestroyRt(UnityEngine.RenderTexture&)"
+      },
+      {
+        "originalToken": "0x060012A5",
+        "dummyToken": "0x060012A5",
+        "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+        "methodIndex": 122598,
+        "typeDefinitionIndex": 19723,
+        "originalSignature": "System.Void RenderStackStructure.Utils.RenderStackUtils::SafeDestroy(UnityEngine.Object)"
+      },
+      {
+        "originalToken": "0x060012A6",
+        "dummyToken": "0x060012A6",
+        "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+        "methodIndex": 122599,
+        "typeDefinitionIndex": 19723,
+        "originalSignature": "System.Void RenderStackStructure.Utils.RenderStackUtils::DisposeIfCreated(Unity.Collections.NativeArray`1<T>&)"
+      },
+      {
+        "originalToken": "0x060012A7",
+        "dummyToken": "0x060012A7",
+        "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+        "methodIndex": 122600,
+        "typeDefinitionIndex": 19723,
+        "originalSignature": "System.Void RenderStackStructure.Utils.RenderStackUtils::DisposeIfCreated(Unity.Collections.NativeList`1<T>&)"
+      },
+      {
+        "originalToken": "0x060012A8",
+        "dummyToken": "0x060012A8",
+        "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+        "methodIndex": 122601,
+        "typeDefinitionIndex": 19723,
+        "originalSignature": "System.Void RenderStackStructure.Utils.RenderStackUtils::DisposeIfCreated(UnityEngine.Jobs.TransformAccessArray&)"
+      },
+      {
+        "originalToken": "0x060012A9",
+        "dummyToken": "0x060012A9",
+        "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+        "methodIndex": 122602,
+        "typeDefinitionIndex": 19723,
+        "originalSignature": "System.Void RenderStackStructure.Utils.RenderStackUtils::.cctor()"
+      }
+    ],
+    "nativeOriginalFieldBindings": [
+      {
+        "originalToken": "0x0400126B",
+        "declaringType": "RenderStackStructure.Utils.RenderStackUtils/USE_PROJ",
+        "field": "value__",
+        "type": "System.Int32",
+        "flags": 1542,
+        "nativeOffset": 16
+      },
+      {
+        "originalToken": "0x0400126C",
+        "declaringType": "RenderStackStructure.Utils.RenderStackUtils/USE_PROJ",
+        "field": "OFFSETED",
+        "type": "RenderStackStructure.Utils.RenderStackUtils/USE_PROJ",
+        "flags": 32854,
+        "nativeOffset": 0
+      },
+      {
+        "originalToken": "0x0400126D",
+        "declaringType": "RenderStackStructure.Utils.RenderStackUtils/USE_PROJ",
+        "field": "TR_1",
+        "type": "RenderStackStructure.Utils.RenderStackUtils/USE_PROJ",
+        "flags": 32854,
+        "nativeOffset": 0
+      },
+      {
+        "originalToken": "0x0400126E",
+        "declaringType": "RenderStackStructure.Utils.RenderStackUtils/USE_PROJ",
+        "field": "TR_2",
+        "type": "RenderStackStructure.Utils.RenderStackUtils/USE_PROJ",
+        "flags": 32854,
+        "nativeOffset": 0
+      },
+      {
+        "originalToken": "0x04001268",
+        "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+        "field": "MainTexId",
+        "type": "System.Int32",
+        "flags": 49,
+        "nativeOffset": 0
+      },
+      {
+        "originalToken": "0x04001269",
+        "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+        "field": "s_FullscreenTriangle",
+        "type": "UnityEngine.Mesh",
+        "flags": 17,
+        "nativeOffset": 8
+      },
+      {
+        "originalToken": "0x0400126A",
+        "declaringType": "RenderStackStructure.Utils.RenderStackUtils",
+        "field": "UseProj",
+        "type": "RenderStackStructure.Utils.RenderStackUtils/USE_PROJ",
+        "flags": 22,
+        "nativeOffset": 16
+      }
+    ],
+    "missingNullConstantRepairs": [
+      {
+        "originalMethodToken": "0x0600129E",
+        "parameter": "prop",
+        "originalFlags": 4112,
+        "dummyConstantPresent": false,
+        "sourceConstant": null,
+        "nativeDefaultRow": {
+          "parameterIndex": 99641,
+          "typeIndex": 58728,
+          "dataIndex": -1,
+          "originalMethodToken": "0x0600129E",
+          "parameter": "prop",
+          "originalParameterToken": "0x08000AFE",
+          "parameterType": {
+            "index": 58734,
+            "kind": "CLASS",
+            "attrs": "0x1010",
+            "byref": false,
+            "valuetype": false,
+            "typeDefinitionIndex": 23469,
+            "name": "MaterialPropertyBlock",
+            "namespace": "UnityEngine",
+            "image": "UnityEngine.CoreModule.dll"
+          },
+          "constantType": {
+            "index": 58728,
+            "kind": "CLASS",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": false,
+            "typeDefinitionIndex": 23469,
+            "name": "MaterialPropertyBlock",
+            "namespace": "UnityEngine",
+            "image": "UnityEngine.CoreModule.dll"
+          },
+          "value": null,
+          "metadataFileOffset": null,
+          "rawBytes": "",
+          "defaultDataStorage": "metadata null sentinel; no data bytes"
+        }
+      },
+      {
+        "originalMethodToken": "0x0600129F",
+        "parameter": "prop",
+        "originalFlags": 4112,
+        "dummyConstantPresent": false,
+        "sourceConstant": null,
+        "nativeDefaultRow": {
+          "parameterIndex": 99647,
+          "typeIndex": 58728,
+          "dataIndex": -1,
+          "originalMethodToken": "0x0600129F",
+          "parameter": "prop",
+          "originalParameterToken": "0x08000B04",
+          "parameterType": {
+            "index": 58734,
+            "kind": "CLASS",
+            "attrs": "0x1010",
+            "byref": false,
+            "valuetype": false,
+            "typeDefinitionIndex": 23469,
+            "name": "MaterialPropertyBlock",
+            "namespace": "UnityEngine",
+            "image": "UnityEngine.CoreModule.dll"
+          },
+          "constantType": {
+            "index": 58728,
+            "kind": "CLASS",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": false,
+            "typeDefinitionIndex": 23469,
+            "name": "MaterialPropertyBlock",
+            "namespace": "UnityEngine",
+            "image": "UnityEngine.CoreModule.dll"
+          },
+          "value": null,
+          "metadataFileOffset": null,
+          "rawBytes": "",
+          "defaultDataStorage": "metadata null sentinel; no data bytes"
+        }
+      },
+      {
+        "originalMethodToken": "0x0600129F",
+        "parameter": "viewport",
+        "originalFlags": 4112,
+        "dummyConstantPresent": false,
+        "sourceConstant": null,
+        "nativeDefaultRow": {
+          "parameterIndex": 99649,
+          "typeIndex": 27873,
+          "dataIndex": -1,
+          "originalMethodToken": "0x0600129F",
+          "parameter": "viewport",
+          "originalParameterToken": "0x08000B06",
+          "parameterType": {
+            "index": 27875,
+            "kind": "GENERICINST",
+            "attrs": "0x1010",
+            "byref": false,
+            "valuetype": true,
+            "definition": {
+              "index": 60632,
+              "kind": "VALUETYPE",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17477,
+              "name": "Nullable`1",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "arguments": [
+              {
+                "index": 63939,
+                "kind": "VALUETYPE",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 23430,
+                "name": "Rect",
+                "namespace": "UnityEngine",
+                "image": "UnityEngine.CoreModule.dll"
+              }
+            ]
+          },
+          "constantType": {
+            "index": 27873,
+            "kind": "GENERICINST",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "definition": {
+              "index": 60632,
+              "kind": "VALUETYPE",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17477,
+              "name": "Nullable`1",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "arguments": [
+              {
+                "index": 63939,
+                "kind": "VALUETYPE",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 23430,
+                "name": "Rect",
+                "namespace": "UnityEngine",
+                "image": "UnityEngine.CoreModule.dll"
+              }
+            ]
+          },
+          "value": null,
+          "metadataFileOffset": null,
+          "rawBytes": "",
+          "defaultDataStorage": "metadata null sentinel; no data bytes"
+        }
+      },
+      {
+        "originalMethodToken": "0x060012A0",
+        "parameter": "viewport",
+        "originalFlags": 4112,
+        "dummyConstantPresent": false,
+        "sourceConstant": null,
+        "nativeDefaultRow": {
+          "parameterIndex": 99658,
+          "typeIndex": 27873,
+          "dataIndex": -1,
+          "originalMethodToken": "0x060012A0",
+          "parameter": "viewport",
+          "originalParameterToken": "0x08000B0F",
+          "parameterType": {
+            "index": 27875,
+            "kind": "GENERICINST",
+            "attrs": "0x1010",
+            "byref": false,
+            "valuetype": true,
+            "definition": {
+              "index": 60632,
+              "kind": "VALUETYPE",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17477,
+              "name": "Nullable`1",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "arguments": [
+              {
+                "index": 63939,
+                "kind": "VALUETYPE",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 23430,
+                "name": "Rect",
+                "namespace": "UnityEngine",
+                "image": "UnityEngine.CoreModule.dll"
+              }
+            ]
+          },
+          "constantType": {
+            "index": 27873,
+            "kind": "GENERICINST",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "definition": {
+              "index": 60632,
+              "kind": "VALUETYPE",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17477,
+              "name": "Nullable`1",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "arguments": [
+              {
+                "index": 63939,
+                "kind": "VALUETYPE",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 23430,
+                "name": "Rect",
+                "namespace": "UnityEngine",
+                "image": "UnityEngine.CoreModule.dll"
+              }
+            ]
+          },
+          "value": null,
+          "metadataFileOffset": null,
+          "rawBytes": "",
+          "defaultDataStorage": "metadata null sentinel; no data bytes"
+        }
+      },
+      {
+        "originalMethodToken": "0x060012A3",
+        "parameter": "properties",
+        "originalFlags": 4112,
+        "dummyConstantPresent": false,
+        "sourceConstant": null,
+        "nativeDefaultRow": {
+          "parameterIndex": 99678,
+          "typeIndex": 58728,
+          "dataIndex": -1,
+          "originalMethodToken": "0x060012A3",
+          "parameter": "properties",
+          "originalParameterToken": "0x08000B23",
+          "parameterType": {
+            "index": 58734,
+            "kind": "CLASS",
+            "attrs": "0x1010",
+            "byref": false,
+            "valuetype": false,
+            "typeDefinitionIndex": 23469,
+            "name": "MaterialPropertyBlock",
+            "namespace": "UnityEngine",
+            "image": "UnityEngine.CoreModule.dll"
+          },
+          "constantType": {
+            "index": 58728,
+            "kind": "CLASS",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": false,
+            "typeDefinitionIndex": 23469,
+            "name": "MaterialPropertyBlock",
+            "namespace": "UnityEngine",
+            "image": "UnityEngine.CoreModule.dll"
+          },
+          "value": null,
+          "metadataFileOffset": null,
+          "rawBytes": "",
+          "defaultDataStorage": "metadata null sentinel; no data bytes"
+        }
+      }
+    ],
+    "compilerOwnedRepresentations": [
+      {
+        "originalToken": "0x0400126B",
+        "declaringType": "RenderStackStructure.Utils.RenderStackUtils/USE_PROJ",
+        "field": "value__",
+        "reason": "C# emits the exact enum underlying field without an applicable source Token annotation."
+      },
+      {
+        "originalToken": "0x060012A9",
+        "signature": "System.Void RenderStackStructure.Utils.RenderStackUtils::.cctor()",
+        "reason": "C# field initializers retain BeforeFieldInit and exact six-op ordered body; original Token/Address remain in source comment and prior camera-resources proof ownership."
+      }
+    ],
+    "sourceAddressBindings": [
+      {
+        "originalToken": "0x06001294",
+        "sourceAddressRva": "0x1211E50",
+        "registeredEntryRvas": [
+          "0x1211E50"
+        ]
+      },
+      {
+        "originalToken": "0x06001295",
+        "sourceAddressRva": "0x4B76990",
+        "registeredEntryRvas": [
+          "0x4B76990"
+        ]
+      },
+      {
+        "originalToken": "0x06001296",
+        "sourceAddressRva": "0x4B76F60",
+        "registeredEntryRvas": [
+          "0x4B76F60"
+        ]
+      },
+      {
+        "originalToken": "0x06001297",
+        "sourceAddressRva": "0x4B77200",
+        "registeredEntryRvas": [
+          "0x4B77200"
+        ]
+      },
+      {
+        "originalToken": "0x06001298",
+        "sourceAddressRva": "0x4B77230",
+        "registeredEntryRvas": [
+          "0x4B77230"
+        ]
+      },
+      {
+        "originalToken": "0x06001299",
+        "sourceAddressRva": "0x4B77260",
+        "registeredEntryRvas": [
+          "0x4B77260"
+        ]
+      },
+      {
+        "originalToken": "0x0600129A",
+        "sourceAddressRva": "0x4B776E0",
+        "registeredEntryRvas": [
+          "0x4B776E0"
+        ]
+      },
+      {
+        "originalToken": "0x0600129B",
+        "sourceAddressRva": "0x4B77CC0",
+        "registeredEntryRvas": [
+          "0x4B77CC0"
+        ]
+      },
+      {
+        "originalToken": "0x0600129C",
+        "sourceAddressRva": "0x4B77E20",
+        "registeredEntryRvas": [
+          "0x4B77E20"
+        ]
+      },
+      {
+        "originalToken": "0x0600129D",
+        "sourceAddressRva": "0x4B780B0",
+        "registeredEntryRvas": [
+          "0x4B780B0"
+        ]
+      },
+      {
+        "originalToken": "0x0600129E",
+        "sourceAddressRva": "0x4B78360",
+        "registeredEntryRvas": [
+          "0x4B78360"
+        ]
+      },
+      {
+        "originalToken": "0x0600129F",
+        "sourceAddressRva": "0x4B785D0",
+        "registeredEntryRvas": [
+          "0x4B785D0"
+        ]
+      },
+      {
+        "originalToken": "0x060012A0",
+        "sourceAddressRva": "0x4B78B90",
+        "registeredEntryRvas": [
+          "0x4B78B90"
+        ]
+      },
+      {
+        "originalToken": "0x060012A1",
+        "sourceAddressRva": "0x4B78F30",
+        "registeredEntryRvas": [
+          "0x4B78F30"
+        ]
+      },
+      {
+        "originalToken": "0x060012A2",
+        "sourceAddressRva": "0x4B79210",
+        "registeredEntryRvas": [
+          "0x4B79210"
+        ]
+      },
+      {
+        "originalToken": "0x060012A3",
+        "sourceAddressRva": "0x4B79510",
+        "registeredEntryRvas": [
+          "0x4B79510"
+        ]
+      },
+      {
+        "originalToken": "0x060012A6",
+        "sourceAddressRva": null,
+        "registeredEntryRvas": [
+          "0x2BA1090",
+          "0x2BA10D0"
+        ]
+      },
+      {
+        "originalToken": "0x060012A7",
+        "sourceAddressRva": null,
+        "registeredEntryRvas": [
+          "0x2BA10D0",
+          "0x2C75ED0",
+          "0x2C75F10",
+          "0x2C75F50",
+          "0x2C75F90"
+        ]
+      },
+      {
+        "originalToken": "0x060012A8",
+        "sourceAddressRva": "0xFE1490",
+        "registeredEntryRvas": [
+          "0xFE1490"
+        ]
+      }
+    ],
+    "sourceFieldOffsetBindings": [
+      {
+        "originalToken": "0x0400126C",
+        "name": "OFFSETED",
+        "sourceOffset": null,
+        "nativeOffset": 0
+      },
+      {
+        "originalToken": "0x0400126D",
+        "name": "TR_1",
+        "sourceOffset": null,
+        "nativeOffset": 0
+      },
+      {
+        "originalToken": "0x0400126E",
+        "name": "TR_2",
+        "sourceOffset": null,
+        "nativeOffset": 0
+      },
+      {
+        "originalToken": "0x04001268",
+        "name": "MainTexId",
+        "sourceOffset": 0,
+        "nativeOffset": 0
+      },
+      {
+        "originalToken": "0x04001269",
+        "name": "s_FullscreenTriangle",
+        "sourceOffset": 8,
+        "nativeOffset": 8
+      },
+      {
+        "originalToken": "0x0400126A",
+        "name": "UseProj",
+        "sourceOffset": 16,
+        "nativeOffset": 16
+      }
+    ],
+    "originalDerivedEngineLiterals": [
+      {
+        "type": "UnityEngine.MeshTopology",
+        "name": "Triangles",
+        "value": 0
+      },
+      {
+        "type": "UnityEngine.Rendering.RenderBufferLoadAction",
+        "name": "Load",
+        "value": 0
+      },
+      {
+        "type": "UnityEngine.Rendering.RenderBufferLoadAction",
+        "name": "Clear",
+        "value": 1
+      },
+      {
+        "type": "UnityEngine.Rendering.RenderBufferLoadAction",
+        "name": "DontCare",
+        "value": 2
+      },
+      {
+        "type": "UnityEngine.Rendering.RenderBufferStoreAction",
+        "name": "Store",
+        "value": 0
+      },
+      {
+        "type": "UnityEngine.Rendering.RenderBufferStoreAction",
+        "name": "Resolve",
+        "value": 1
+      },
+      {
+        "type": "UnityEngine.Rendering.RenderBufferStoreAction",
+        "name": "StoreAndResolve",
+        "value": 2
+      },
+      {
+        "type": "UnityEngine.Rendering.RenderBufferStoreAction",
+        "name": "DontCare",
+        "value": 3
+      },
+      {
+        "type": "UnityEngine.Rendering.RenderTextureSubElement",
+        "name": "Color",
+        "value": 0
+      },
+      {
+        "type": "UnityEngine.Rendering.RenderTextureSubElement",
+        "name": "Depth",
+        "value": 1
+      },
+      {
+        "type": "UnityEngine.Rendering.RenderTextureSubElement",
+        "name": "Stencil",
+        "value": 2
+      },
+      {
+        "type": "UnityEngine.Rendering.RenderTextureSubElement",
+        "name": "Default",
+        "value": 3
+      },
+      {
+        "type": "UnityEngine.Rendering.MeshUpdateFlags",
+        "name": "Default",
+        "value": 0
+      }
+    ],
+    "compiledMeshInitializerData": [
+      {
+        "originalMethodToken": "0x0600129C",
+        "field": "<PrivateImplementationDetails>/__StaticArrayInitTypeSize=24 <PrivateImplementationDetails>::24CB1FF6D82F201BD58AB513792B2FF8CFB79AF77E8A4F06DBDC634F18700698",
+        "bytesHex": "000000000100000003000000030000000200000000000000",
+        "originalFieldRefIndex": 245,
+        "sizeBytes": 24,
+        "sha256": "24cb1ff6d82f201bd58ab513792b2ff8cfb79af77e8a4f06dbdc634f18700698",
+        "nativeBlob": {
+          "metadataFileOffset": 2439264,
+          "bytesHex": "000000000100000003000000030000000200000000000000",
+          "sha256": "24cb1ff6d82f201bd58ab513792b2ff8cfb79af77e8a4f06dbdc634f18700698",
+          "size": 24,
+          "int32Values": [
+            0,
+            1,
+            3,
+            3,
+            2,
+            0
+          ]
+        }
+      },
+      {
+        "originalMethodToken": "0x0600129D",
+        "field": "<PrivateImplementationDetails>/__StaticArrayInitTypeSize=144 <PrivateImplementationDetails>::131A3259771C00C2BCC3011DD7B0AD85CC64C48BA25B65E49B41352E9FD93A3D",
+        "bytesHex": "000000000200000003000000000000000100000002000000000000000700000004000000000000000300000007000000030000000600000007000000030000000200000006000000010000000400000005000000010000000000000004000000020000000500000006000000020000000100000005000000070000000500000004000000070000000600000005000000",
+        "originalFieldRefIndex": 242,
+        "sizeBytes": 144,
+        "sha256": "131a3259771c00c2bcc3011dd7b0ad85cc64c48ba25b65e49b41352e9fd93a3d",
+        "nativeBlob": {
+          "metadataFileOffset": 2144176,
+          "bytesHex": "000000000200000003000000000000000100000002000000000000000700000004000000000000000300000007000000030000000600000007000000030000000200000006000000010000000400000005000000010000000000000004000000020000000500000006000000020000000100000005000000070000000500000004000000070000000600000005000000",
+          "sha256": "131a3259771c00c2bcc3011dd7b0ad85cc64c48ba25b65e49b41352e9fd93a3d",
+          "size": 144,
+          "int32Values": [
+            0,
+            2,
+            3,
+            0,
+            1,
+            2,
+            0,
+            7,
+            4,
+            0,
+            3,
+            7,
+            3,
+            6,
+            7,
+            3,
+            2,
+            6,
+            1,
+            4,
+            5,
+            1,
+            0,
+            4,
+            2,
+            5,
+            6,
+            2,
+            1,
+            5,
+            7,
+            5,
+            4,
+            7,
+            6,
+            5
+          ]
+        }
+      }
+    ],
+    "requiredExternalApis": {
+      "status": "passed",
+      "requiredApiCount": 57,
+      "requiredApiEvidence": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\final\\required-apis\\required-apis.json",
+        "bytes": 84936,
+        "sha256": "4483e07d73d6b68c90f31a0c9ff039ab9add3c44be509fc0b15fb8b339c1892f"
+      },
+      "bindings": [
+        {
+          "image": "mscorlib.dll",
+          "originalToken": "0x0600305D",
+          "methodIndex": 116386,
+          "signature": "System.Void System.Collections.Generic.List`1::.ctor()",
+          "sourceCalls": [
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::get_fullscreenTriangle() => System.Void System.Collections.Generic.List`1<UnityEngine.Vector3>::.ctor()",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::get_fullscreenTriangle() => System.Void System.Collections.Generic.List`1<UnityEngine.Vector2>::.ctor()"
+          ],
+          "nativeEntry": {
+            "va": "0x0",
+            "pointerFileOffset": 122828288,
+            "pointerBytesHex": "0000000000000000"
+          }
+        },
+        {
+          "image": "mscorlib.dll",
+          "originalToken": "0x0600306D",
+          "methodIndex": 116402,
+          "signature": "System.Void System.Collections.Generic.List`1::Add(T)",
+          "sourceCalls": [
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::get_fullscreenTriangle() => System.Void System.Collections.Generic.List`1<UnityEngine.Vector3>::Add(!0)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::get_fullscreenTriangle() => System.Void System.Collections.Generic.List`1<UnityEngine.Vector3>::Add(!0)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::get_fullscreenTriangle() => System.Void System.Collections.Generic.List`1<UnityEngine.Vector3>::Add(!0)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::get_fullscreenTriangle() => System.Void System.Collections.Generic.List`1<UnityEngine.Vector2>::Add(!0)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::get_fullscreenTriangle() => System.Void System.Collections.Generic.List`1<UnityEngine.Vector2>::Add(!0)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::get_fullscreenTriangle() => System.Void System.Collections.Generic.List`1<UnityEngine.Vector2>::Add(!0)"
+          ],
+          "nativeEntry": {
+            "va": "0x0",
+            "pointerFileOffset": 122828416,
+            "pointerBytesHex": "0000000000000000"
+          }
+        },
+        {
+          "image": "mscorlib.dll",
+          "originalToken": "0x06000952",
+          "methodIndex": 106391,
+          "signature": "System.Boolean System.Nullable`1::get_HasValue()",
+          "sourceCalls": [
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Texture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,System.Int32,UnityEngine.MaterialPropertyBlock,System.Boolean,System.Nullable`1<UnityEngine.Rect>) => System.Boolean System.Nullable`1<UnityEngine.Rect>::get_HasValue()",
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Rendering.RenderTargetIdentifier[],UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,UnityEngine.MaterialPropertyBlock,System.Int32,System.Boolean,System.Nullable`1<UnityEngine.Rect>) => System.Boolean System.Nullable`1<UnityEngine.Rect>::get_HasValue()"
+          ],
+          "nativeEntry": {
+            "va": "0x0",
+            "pointerFileOffset": 122748328,
+            "pointerBytesHex": "0000000000000000"
+          }
+        },
+        {
+          "image": "mscorlib.dll",
+          "originalToken": "0x06000953",
+          "methodIndex": 106392,
+          "signature": "T System.Nullable`1::get_Value()",
+          "sourceCalls": [
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Texture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,System.Int32,UnityEngine.MaterialPropertyBlock,System.Boolean,System.Nullable`1<UnityEngine.Rect>) => !0 System.Nullable`1<UnityEngine.Rect>::get_Value()",
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Rendering.RenderTargetIdentifier[],UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,UnityEngine.MaterialPropertyBlock,System.Int32,System.Boolean,System.Nullable`1<UnityEngine.Rect>) => !0 System.Nullable`1<UnityEngine.Rect>::get_Value()"
+          ],
+          "nativeEntry": {
+            "va": "0x0",
+            "pointerFileOffset": 122748336,
+            "pointerBytesHex": "0000000000000000"
+          }
+        },
+        {
+          "image": "mscorlib.dll",
+          "originalToken": "0x060023D8",
+          "methodIndex": 113181,
+          "signature": "System.Void System.Runtime.CompilerServices.RuntimeHelpers::InitializeArray(System.Array,System.RuntimeFieldHandle)",
+          "sourceCalls": [
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::GetQuadMesh(System.String) => System.Void System.Runtime.CompilerServices.RuntimeHelpers::InitializeArray(System.Array,System.RuntimeFieldHandle)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::CreateCube(System.String,System.Single) => System.Void System.Runtime.CompilerServices.RuntimeHelpers::InitializeArray(System.Array,System.RuntimeFieldHandle)"
+          ],
+          "nativeEntry": {
+            "va": "0x184686350",
+            "pointerFileOffset": 122802648,
+            "pointerBytesHex": "5063688401000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x060000D5",
+          "methodIndex": 149150,
+          "signature": "System.Void Unity.Collections.NativeArray`1::Dispose()",
+          "sourceCalls": [
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::DisposeIfCreated(Unity.Collections.NativeArray`1<T>&) => System.Void Unity.Collections.NativeArray`1<T>::Dispose()"
+          ],
+          "nativeEntry": {
+            "va": "0x0",
+            "pointerFileOffset": 123313216,
+            "pointerBytesHex": "0000000000000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x060000D4",
+          "methodIndex": 149149,
+          "signature": "System.Boolean Unity.Collections.NativeArray`1::get_IsCreated()",
+          "sourceCalls": [
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::DisposeIfCreated(Unity.Collections.NativeArray`1<T>&) => System.Boolean Unity.Collections.NativeArray`1<T>::get_IsCreated()"
+          ],
+          "nativeEntry": {
+            "va": "0x0",
+            "pointerFileOffset": 123313208,
+            "pointerBytesHex": "0000000000000000"
+          }
+        },
+        {
+          "image": "Unity.Collections.dll",
+          "originalToken": "0x060007FA",
+          "methodIndex": 164196,
+          "signature": "System.Void Unity.Collections.NativeList`1::Dispose()",
+          "sourceCalls": [
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::DisposeIfCreated(Unity.Collections.NativeList`1<T>&) => System.Void Unity.Collections.NativeList`1<T>::Dispose()"
+          ],
+          "nativeEntry": {
+            "va": "0x0",
+            "pointerFileOffset": 123237224,
+            "pointerBytesHex": "0000000000000000"
+          }
+        },
+        {
+          "image": "Unity.Collections.dll",
+          "originalToken": "0x060007F9",
+          "methodIndex": 164195,
+          "signature": "System.Boolean Unity.Collections.NativeList`1::get_IsCreated()",
+          "sourceCalls": [
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::DisposeIfCreated(Unity.Collections.NativeList`1<T>&) => System.Boolean Unity.Collections.NativeList`1<T>::get_IsCreated()"
+          ],
+          "nativeEntry": {
+            "va": "0x0",
+            "pointerFileOffset": 123237216,
+            "pointerBytesHex": "0000000000000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x0600020F",
+          "methodIndex": 149464,
+          "signature": "System.Boolean UnityEngine.Application::get_isPlaying()",
+          "sourceCalls": [
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::SafeDestroy(UnityEngine.Object) => System.Boolean UnityEngine.Application::get_isPlaying()"
+          ],
+          "nativeEntry": {
+            "va": "0x185494D20",
+            "pointerFileOffset": 123315728,
+            "pointerBytesHex": "204d498501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x0600026C",
+          "methodIndex": 149557,
+          "signature": "System.Single UnityEngine.Camera::get_aspect()",
+          "sourceCalls": [
+            "UnityEngine.Matrix4x4 RenderStackStructure.Utils.RenderStackUtils::GetJitteredOrthographicProjectionMatrix(UnityEngine.Camera,UnityEngine.Vector2) => System.Single UnityEngine.Camera::get_aspect()"
+          ],
+          "nativeEntry": {
+            "va": "0x185498840",
+            "pointerFileOffset": 123316472,
+            "pointerBytesHex": "4088498501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x06000259",
+          "methodIndex": 149538,
+          "signature": "System.Single UnityEngine.Camera::get_farClipPlane()",
+          "sourceCalls": [
+            "UnityEngine.Matrix4x4 RenderStackStructure.Utils.RenderStackUtils::GetJitteredOrthographicProjectionMatrix(UnityEngine.Camera,UnityEngine.Vector2) => System.Single UnityEngine.Camera::get_farClipPlane()"
+          ],
+          "nativeEntry": {
+            "va": "0x185497BC0",
+            "pointerFileOffset": 123316320,
+            "pointerBytesHex": "c07b498501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x06000257",
+          "methodIndex": 149536,
+          "signature": "System.Single UnityEngine.Camera::get_nearClipPlane()",
+          "sourceCalls": [
+            "UnityEngine.Matrix4x4 RenderStackStructure.Utils.RenderStackUtils::GetJitteredOrthographicProjectionMatrix(UnityEngine.Camera,UnityEngine.Vector2) => System.Single UnityEngine.Camera::get_nearClipPlane()"
+          ],
+          "nativeEntry": {
+            "va": "0x185497A70",
+            "pointerFileOffset": 123316304,
+            "pointerBytesHex": "707a498501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x0600029D",
+          "methodIndex": 149606,
+          "signature": "UnityEngine.Matrix4x4 UnityEngine.Camera::get_nonJitteredProjectionMatrix()",
+          "sourceCalls": [
+            "UnityEngine.Matrix4x4 RenderStackStructure.Utils.RenderStackUtils::GetJitteredPerspectiveProjectionMatrix(UnityEngine.Camera,UnityEngine.Vector2) => UnityEngine.Matrix4x4 UnityEngine.Camera::get_nonJitteredProjectionMatrix()"
+          ],
+          "nativeEntry": {
+            "va": "0x18549ADA0",
+            "pointerFileOffset": 123316864,
+            "pointerBytesHex": "a0ad498501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x06000265",
+          "methodIndex": 149550,
+          "signature": "System.Single UnityEngine.Camera::get_orthographicSize()",
+          "sourceCalls": [
+            "UnityEngine.Matrix4x4 RenderStackStructure.Utils.RenderStackUtils::GetJitteredOrthographicProjectionMatrix(UnityEngine.Camera,UnityEngine.Vector2) => System.Single UnityEngine.Camera::get_orthographicSize()"
+          ],
+          "nativeEntry": {
+            "va": "0x1854983A0",
+            "pointerFileOffset": 123316416,
+            "pointerBytesHex": "a083498501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x06000294",
+          "methodIndex": 149597,
+          "signature": "System.Int32 UnityEngine.Camera::get_pixelHeight()",
+          "sourceCalls": [
+            "UnityEngine.Matrix4x4 RenderStackStructure.Utils.RenderStackUtils::GetJitteredOrthographicProjectionMatrix(UnityEngine.Camera,UnityEngine.Vector2) => System.Int32 UnityEngine.Camera::get_pixelHeight()",
+            "UnityEngine.Matrix4x4 RenderStackStructure.Utils.RenderStackUtils::GetJitteredPerspectiveProjectionMatrix(UnityEngine.Camera,UnityEngine.Vector2) => System.Int32 UnityEngine.Camera::get_pixelHeight()",
+            "UnityEngine.Vector2 RenderStackStructure.Utils.RenderStackUtils::GetJitterPerspectiveOffsetsUV(UnityEngine.Camera,UnityEngine.Vector2) => System.Int32 UnityEngine.Camera::get_pixelHeight()"
+          ],
+          "nativeEntry": {
+            "va": "0x18549A720",
+            "pointerFileOffset": 123316792,
+            "pointerBytesHex": "20a7498501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x06000293",
+          "methodIndex": 149596,
+          "signature": "System.Int32 UnityEngine.Camera::get_pixelWidth()",
+          "sourceCalls": [
+            "UnityEngine.Matrix4x4 RenderStackStructure.Utils.RenderStackUtils::GetJitteredOrthographicProjectionMatrix(UnityEngine.Camera,UnityEngine.Vector2) => System.Int32 UnityEngine.Camera::get_pixelWidth()",
+            "UnityEngine.Matrix4x4 RenderStackStructure.Utils.RenderStackUtils::GetJitteredPerspectiveProjectionMatrix(UnityEngine.Camera,UnityEngine.Vector2) => System.Int32 UnityEngine.Camera::get_pixelWidth()",
+            "UnityEngine.Vector2 RenderStackStructure.Utils.RenderStackUtils::GetJitterPerspectiveOffsetsUV(UnityEngine.Camera,UnityEngine.Vector2) => System.Int32 UnityEngine.Camera::get_pixelWidth()"
+          ],
+          "nativeEntry": {
+            "va": "0x18549A680",
+            "pointerFileOffset": 123316784,
+            "pointerBytesHex": "80a6498501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x0600029B",
+          "methodIndex": 149604,
+          "signature": "UnityEngine.Matrix4x4 UnityEngine.Camera::get_projectionMatrix()",
+          "sourceCalls": [
+            "UnityEngine.Matrix4x4 RenderStackStructure.Utils.RenderStackUtils::GetJitteredPerspectiveProjectionMatrix(UnityEngine.Camera,UnityEngine.Vector2) => UnityEngine.Matrix4x4 UnityEngine.Camera::get_projectionMatrix()",
+            "UnityEngine.Matrix4x4 RenderStackStructure.Utils.RenderStackUtils::GetJitteredPerspectiveProjectionMatrix(UnityEngine.Camera,UnityEngine.Vector2) => UnityEngine.Matrix4x4 UnityEngine.Camera::get_projectionMatrix()"
+          ],
+          "nativeEntry": {
+            "va": "0x18549AC30",
+            "pointerFileOffset": 123316848,
+            "pointerBytesHex": "30ac498501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x06000AE4",
+          "methodIndex": 151725,
+          "signature": "UnityEngine.Color UnityEngine.Color::get_clear()",
+          "sourceCalls": [
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Texture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,System.Int32,UnityEngine.MaterialPropertyBlock,System.Boolean,System.Nullable`1<UnityEngine.Rect>) => UnityEngine.Color UnityEngine.Color::get_clear()",
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Rendering.RenderTargetIdentifier[],UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,UnityEngine.MaterialPropertyBlock,System.Int32,System.Boolean,System.Nullable`1<UnityEngine.Rect>) => UnityEngine.Color UnityEngine.Color::get_clear()"
+          ],
+          "nativeEntry": {
+            "va": "0x1854EA600",
+            "pointerFileOffset": 123333816,
+            "pointerBytesHex": "00a64e8501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x06001143",
+          "methodIndex": 153356,
+          "signature": "System.Void UnityEngine.Jobs.TransformAccessArray::Dispose()",
+          "sourceCalls": [
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::DisposeIfCreated(UnityEngine.Jobs.TransformAccessArray&) => System.Void UnityEngine.Jobs.TransformAccessArray::Dispose()"
+          ],
+          "nativeEntry": {
+            "va": "0x185522AB0",
+            "pointerFileOffset": 123346864,
+            "pointerBytesHex": "b02a528501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x06001142",
+          "methodIndex": 153355,
+          "signature": "System.Boolean UnityEngine.Jobs.TransformAccessArray::get_isCreated()",
+          "sourceCalls": [
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::DisposeIfCreated(UnityEngine.Jobs.TransformAccessArray&) => System.Boolean UnityEngine.Jobs.TransformAccessArray::get_isCreated()"
+          ],
+          "nativeEntry": {
+            "va": "0x18312EDA0",
+            "pointerFileOffset": 123346856,
+            "pointerBytesHex": "a0ed128301000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x060006DF",
+          "methodIndex": 150696,
+          "signature": "System.Void UnityEngine.Material::DisableKeyword(System.String)",
+          "sourceCalls": [
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::ToggleKeyword(UnityEngine.Material,System.Boolean,System.String) => System.Void UnityEngine.Material::DisableKeyword(System.String)"
+          ],
+          "nativeEntry": {
+            "va": "0x1854C2300",
+            "pointerFileOffset": 123325584,
+            "pointerBytesHex": "00234c8501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x060006DE",
+          "methodIndex": 150695,
+          "signature": "System.Void UnityEngine.Material::EnableKeyword(System.String)",
+          "sourceCalls": [
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::ToggleKeyword(UnityEngine.Material,System.Boolean,System.String) => System.Void UnityEngine.Material::EnableKeyword(System.String)"
+          ],
+          "nativeEntry": {
+            "va": "0x1854C2150",
+            "pointerFileOffset": 123325576,
+            "pointerBytesHex": "50214c8501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x060005D5",
+          "methodIndex": 150430,
+          "signature": "System.Void UnityEngine.MaterialPropertyBlock::SetTexture(System.Int32,UnityEngine.Texture)",
+          "sourceCalls": [
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Texture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,System.Int32,UnityEngine.MaterialPropertyBlock,System.Boolean,System.Nullable`1<UnityEngine.Rect>) => System.Void UnityEngine.MaterialPropertyBlock::SetTexture(System.Int32,UnityEngine.Texture)",
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.RenderTexture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,UnityEngine.MaterialPropertyBlock,System.Int32) => System.Void UnityEngine.MaterialPropertyBlock::SetTexture(System.Int32,UnityEngine.Texture)",
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.RenderTexture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,UnityEngine.MaterialPropertyBlock,System.Int32,UnityEngine.Rendering.RenderBufferLoadAction,UnityEngine.Rendering.RenderBufferStoreAction) => System.Void UnityEngine.MaterialPropertyBlock::SetTexture(System.Int32,UnityEngine.Texture)"
+          ],
+          "nativeEntry": {
+            "va": "0x1854BA2F0",
+            "pointerFileOffset": 123323456,
+            "pointerBytesHex": "f0a24b8501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x06000B50",
+          "methodIndex": 151833,
+          "signature": "UnityEngine.Matrix4x4 UnityEngine.Matrix4x4::get_identity()",
+          "sourceCalls": [
+            "UnityEngine.Matrix4x4 RenderStackStructure.Utils.RenderStackUtils::GetJitteredPerspectiveProjectionMatrix(UnityEngine.Camera,UnityEngine.Vector2) => UnityEngine.Matrix4x4 UnityEngine.Matrix4x4::get_identity()",
+            "UnityEngine.Matrix4x4 RenderStackStructure.Utils.RenderStackUtils::GetJitteredPerspectiveProjectionMatrix(UnityEngine.Camera,UnityEngine.Vector2) => UnityEngine.Matrix4x4 UnityEngine.Matrix4x4::get_identity()",
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitProceduralTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,System.Int32,UnityEngine.MaterialPropertyBlock) => UnityEngine.Matrix4x4 UnityEngine.Matrix4x4::get_identity()",
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Texture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,System.Int32,UnityEngine.MaterialPropertyBlock,System.Boolean,System.Nullable`1<UnityEngine.Rect>) => UnityEngine.Matrix4x4 UnityEngine.Matrix4x4::get_identity()",
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Texture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,System.Int32,UnityEngine.MaterialPropertyBlock,System.Boolean,System.Nullable`1<UnityEngine.Rect>) => UnityEngine.Matrix4x4 UnityEngine.Matrix4x4::get_identity()",
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Texture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,System.Int32,UnityEngine.MaterialPropertyBlock,System.Boolean,System.Nullable`1<UnityEngine.Rect>) => UnityEngine.Matrix4x4 UnityEngine.Matrix4x4::get_identity()",
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Rendering.RenderTargetIdentifier[],UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,UnityEngine.MaterialPropertyBlock,System.Int32,System.Boolean,System.Nullable`1<UnityEngine.Rect>) => UnityEngine.Matrix4x4 UnityEngine.Matrix4x4::get_identity()",
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.RenderTexture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,UnityEngine.MaterialPropertyBlock,System.Int32) => UnityEngine.Matrix4x4 UnityEngine.Matrix4x4::get_identity()",
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.RenderTexture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,UnityEngine.MaterialPropertyBlock,System.Int32) => UnityEngine.Matrix4x4 UnityEngine.Matrix4x4::get_identity()",
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.RenderTexture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,UnityEngine.MaterialPropertyBlock,System.Int32) => UnityEngine.Matrix4x4 UnityEngine.Matrix4x4::get_identity()",
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.RenderTexture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,UnityEngine.MaterialPropertyBlock,System.Int32,UnityEngine.Rendering.RenderBufferLoadAction,UnityEngine.Rendering.RenderBufferStoreAction) => UnityEngine.Matrix4x4 UnityEngine.Matrix4x4::get_identity()",
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.RenderTexture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,UnityEngine.MaterialPropertyBlock,System.Int32,UnityEngine.Rendering.RenderBufferLoadAction,UnityEngine.Rendering.RenderBufferStoreAction) => UnityEngine.Matrix4x4 UnityEngine.Matrix4x4::get_identity()",
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.RenderTexture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,UnityEngine.MaterialPropertyBlock,System.Int32,UnityEngine.Rendering.RenderBufferLoadAction,UnityEngine.Rendering.RenderBufferStoreAction) => UnityEngine.Matrix4x4 UnityEngine.Matrix4x4::get_identity()",
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,System.Int32,UnityEngine.MaterialPropertyBlock) => UnityEngine.Matrix4x4 UnityEngine.Matrix4x4::get_identity()"
+          ],
+          "nativeEntry": {
+            "va": "0x1854EE600",
+            "pointerFileOffset": 123334680,
+            "pointerBytesHex": "00e64e8501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x06000B40",
+          "methodIndex": 151817,
+          "signature": "UnityEngine.Matrix4x4 UnityEngine.Matrix4x4::op_Multiply(UnityEngine.Matrix4x4,UnityEngine.Matrix4x4)",
+          "sourceCalls": [
+            "UnityEngine.Matrix4x4 RenderStackStructure.Utils.RenderStackUtils::GetJitteredPerspectiveProjectionMatrix(UnityEngine.Camera,UnityEngine.Vector2) => UnityEngine.Matrix4x4 UnityEngine.Matrix4x4::op_Multiply(UnityEngine.Matrix4x4,UnityEngine.Matrix4x4)",
+            "UnityEngine.Matrix4x4 RenderStackStructure.Utils.RenderStackUtils::GetJitteredPerspectiveProjectionMatrix(UnityEngine.Camera,UnityEngine.Vector2) => UnityEngine.Matrix4x4 UnityEngine.Matrix4x4::op_Multiply(UnityEngine.Matrix4x4,UnityEngine.Matrix4x4)"
+          ],
+          "nativeEntry": {
+            "va": "0x1854EDE40",
+            "pointerFileOffset": 123334552,
+            "pointerBytesHex": "40de4e8501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x06000B32",
+          "methodIndex": 151803,
+          "signature": "UnityEngine.Matrix4x4 UnityEngine.Matrix4x4::Ortho(System.Single,System.Single,System.Single,System.Single,System.Single,System.Single)",
+          "sourceCalls": [
+            "UnityEngine.Matrix4x4 RenderStackStructure.Utils.RenderStackUtils::GetJitteredOrthographicProjectionMatrix(UnityEngine.Camera,UnityEngine.Vector2) => UnityEngine.Matrix4x4 UnityEngine.Matrix4x4::Ortho(System.Single,System.Single,System.Single,System.Single,System.Single,System.Single)"
+          ],
+          "nativeEntry": {
+            "va": "0x1854ED9D0",
+            "pointerFileOffset": 123334440,
+            "pointerBytesHex": "d0d94e8501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x060007FF",
+          "methodIndex": 150984,
+          "signature": "System.Void UnityEngine.Mesh::.ctor()",
+          "sourceCalls": [
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::get_fullscreenTriangle() => System.Void UnityEngine.Mesh::.ctor()",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::CreateQuad() => System.Void UnityEngine.Mesh::.ctor()",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::GetQuadMesh(System.String) => System.Void UnityEngine.Mesh::.ctor()",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::CreateCube(System.String,System.Single) => System.Void UnityEngine.Mesh::.ctor()"
+          ],
+          "nativeEntry": {
+            "va": "0x1854CC480",
+            "pointerFileOffset": 123327888,
+            "pointerBytesHex": "80c44c8501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x0600088A",
+          "methodIndex": 151123,
+          "signature": "System.Void UnityEngine.Mesh::RecalculateBounds(UnityEngine.Rendering.MeshUpdateFlags)",
+          "sourceCalls": [
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::GetQuadMesh(System.String) => System.Void UnityEngine.Mesh::RecalculateBounds(UnityEngine.Rendering.MeshUpdateFlags)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::CreateCube(System.String,System.Single) => System.Void UnityEngine.Mesh::RecalculateBounds(UnityEngine.Rendering.MeshUpdateFlags)"
+          ],
+          "nativeEntry": {
+            "va": "0x1854D3F60",
+            "pointerFileOffset": 123329000,
+            "pointerBytesHex": "603f4d8501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x06000866",
+          "methodIndex": 151087,
+          "signature": "System.Void UnityEngine.Mesh::set_triangles(System.Int32[])",
+          "sourceCalls": [
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::CreateQuad() => System.Void UnityEngine.Mesh::set_triangles(System.Int32[])",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::GetQuadMesh(System.String) => System.Void UnityEngine.Mesh::set_triangles(System.Int32[])",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::CreateCube(System.String,System.Single) => System.Void UnityEngine.Mesh::set_triangles(System.Int32[])"
+          ],
+          "nativeEntry": {
+            "va": "0x1854D1A80",
+            "pointerFileOffset": 123328712,
+            "pointerBytesHex": "801a4d8501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x06000838",
+          "methodIndex": 151041,
+          "signature": "System.Void UnityEngine.Mesh::set_uv(UnityEngine.Vector2[])",
+          "sourceCalls": [
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::CreateQuad() => System.Void UnityEngine.Mesh::set_uv(UnityEngine.Vector2[])",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::GetQuadMesh(System.String) => System.Void UnityEngine.Mesh::set_uv(UnityEngine.Vector2[])"
+          ],
+          "nativeEntry": {
+            "va": "0x1854CF580",
+            "pointerFileOffset": 123328344,
+            "pointerBytesHex": "80f54c8501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x06000832",
+          "methodIndex": 151035,
+          "signature": "System.Void UnityEngine.Mesh::set_vertices(UnityEngine.Vector3[])",
+          "sourceCalls": [
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::CreateQuad() => System.Void UnityEngine.Mesh::set_vertices(UnityEngine.Vector3[])",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::GetQuadMesh(System.String) => System.Void UnityEngine.Mesh::set_vertices(UnityEngine.Vector3[])",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::CreateCube(System.String,System.Single) => System.Void UnityEngine.Mesh::set_vertices(UnityEngine.Vector3[])"
+          ],
+          "nativeEntry": {
+            "va": "0x1854CF1E0",
+            "pointerFileOffset": 123328296,
+            "pointerBytesHex": "e0f14c8501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x06000880",
+          "methodIndex": 151113,
+          "signature": "System.Void UnityEngine.Mesh::SetIndices(System.Int32[],UnityEngine.MeshTopology,System.Int32,System.Boolean,System.Int32)",
+          "sourceCalls": [
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::get_fullscreenTriangle() => System.Void UnityEngine.Mesh::SetIndices(System.Int32[],UnityEngine.MeshTopology,System.Int32,System.Boolean,System.Int32)"
+          ],
+          "nativeEntry": {
+            "va": "0x1854D3970",
+            "pointerFileOffset": 123328920,
+            "pointerBytesHex": "70394d8501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x06000855",
+          "methodIndex": 151070,
+          "signature": "System.Void UnityEngine.Mesh::SetUVs(System.Int32,System.Collections.Generic.List`1<UnityEngine.Vector2>)",
+          "sourceCalls": [
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::get_fullscreenTriangle() => System.Void UnityEngine.Mesh::SetUVs(System.Int32,System.Collections.Generic.List`1<UnityEngine.Vector2>)"
+          ],
+          "nativeEntry": {
+            "va": "0x1854D0B40",
+            "pointerFileOffset": 123328576,
+            "pointerBytesHex": "400b4d8501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x06000842",
+          "methodIndex": 151051,
+          "signature": "System.Void UnityEngine.Mesh::SetVertices(System.Collections.Generic.List`1<UnityEngine.Vector3>)",
+          "sourceCalls": [
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::get_fullscreenTriangle() => System.Void UnityEngine.Mesh::SetVertices(System.Collections.Generic.List`1<UnityEngine.Vector3>)"
+          ],
+          "nativeEntry": {
+            "va": "0x1854CFBB0",
+            "pointerFileOffset": 123328424,
+            "pointerBytesHex": "b0fb4c8501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x0600088E",
+          "methodIndex": 151127,
+          "signature": "System.Void UnityEngine.Mesh::UploadMeshData(System.Boolean)",
+          "sourceCalls": [
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::get_fullscreenTriangle() => System.Void UnityEngine.Mesh::UploadMeshData(System.Boolean)"
+          ],
+          "nativeEntry": {
+            "va": "0x1854D4610",
+            "pointerFileOffset": 123329032,
+            "pointerBytesHex": "10464d8501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x06000EFC",
+          "methodIndex": 152773,
+          "signature": "System.Void UnityEngine.Object::Destroy(UnityEngine.Object,System.Single)",
+          "sourceCalls": [
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::SafeDestroy(UnityEngine.Object) => System.Void UnityEngine.Object::Destroy(UnityEngine.Object,System.Single)"
+          ],
+          "nativeEntry": {
+            "va": "0x18550B250",
+            "pointerFileOffset": 123342200,
+            "pointerBytesHex": "50b2508501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x06000EFE",
+          "methodIndex": 152775,
+          "signature": "System.Void UnityEngine.Object::DestroyImmediate(UnityEngine.Object,System.Boolean)",
+          "sourceCalls": [
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::SafeDestroy(UnityEngine.Object) => System.Void UnityEngine.Object::DestroyImmediate(UnityEngine.Object,System.Boolean)"
+          ],
+          "nativeEntry": {
+            "va": "0x18550B380",
+            "pointerFileOffset": 123342216,
+            "pointerBytesHex": "80b3508501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x06000EEC",
+          "methodIndex": 152757,
+          "signature": "System.Boolean UnityEngine.Object::op_Implicit(UnityEngine.Object)",
+          "sourceCalls": [
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::get_fullscreenTriangle() => System.Boolean UnityEngine.Object::op_Implicit(UnityEngine.Object)",
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::ReleaseAndDestroyRt(UnityEngine.RenderTexture&) => System.Boolean UnityEngine.Object::op_Implicit(UnityEngine.Object)",
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::SafeDestroy(UnityEngine.Object) => System.Boolean UnityEngine.Object::op_Implicit(UnityEngine.Object)"
+          ],
+          "nativeEntry": {
+            "va": "0x18550A370",
+            "pointerFileOffset": 123342072,
+            "pointerBytesHex": "70a3508501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x06000EF2",
+          "methodIndex": 152763,
+          "signature": "System.Void UnityEngine.Object::set_name(System.String)",
+          "sourceCalls": [
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::get_fullscreenTriangle() => System.Void UnityEngine.Object::set_name(System.String)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::GetQuadMesh(System.String) => System.Void UnityEngine.Object::set_name(System.String)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::CreateCube(System.String,System.Single) => System.Void UnityEngine.Object::set_name(System.String)"
+          ],
+          "nativeEntry": {
+            "va": "0x18550A500",
+            "pointerFileOffset": 123342120,
+            "pointerBytesHex": "00a5508501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x060014D6",
+          "methodIndex": 154271,
+          "signature": "System.Void UnityEngine.Rendering.CommandBuffer::ClearRenderTarget(System.Boolean,System.Boolean,UnityEngine.Color,System.Single,System.UInt32)",
+          "sourceCalls": [
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Texture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,System.Int32,UnityEngine.MaterialPropertyBlock,System.Boolean,System.Nullable`1<UnityEngine.Rect>) => System.Void UnityEngine.Rendering.CommandBuffer::ClearRenderTarget(System.Boolean,System.Boolean,UnityEngine.Color,System.Single,System.UInt32)",
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Rendering.RenderTargetIdentifier[],UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,UnityEngine.MaterialPropertyBlock,System.Int32,System.Boolean,System.Nullable`1<UnityEngine.Rect>) => System.Void UnityEngine.Rendering.CommandBuffer::ClearRenderTarget(System.Boolean,System.Boolean,UnityEngine.Color,System.Single,System.UInt32)"
+          ],
+          "nativeEntry": {
+            "va": "0x18553F050",
+            "pointerFileOffset": 123354184,
+            "pointerBytesHex": "50f0538501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x060014DE",
+          "methodIndex": 154279,
+          "signature": "System.Void UnityEngine.Rendering.CommandBuffer::DisableShaderKeyword(System.String)",
+          "sourceCalls": [
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::ToggleKeyword(UnityEngine.Rendering.CommandBuffer,System.Boolean,System.String) => System.Void UnityEngine.Rendering.CommandBuffer::DisableShaderKeyword(System.String)"
+          ],
+          "nativeEntry": {
+            "va": "0x18553F670",
+            "pointerFileOffset": 123354248,
+            "pointerBytesHex": "70f6538501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x06001519",
+          "methodIndex": 154338,
+          "signature": "System.Void UnityEngine.Rendering.CommandBuffer::DrawMesh(UnityEngine.Mesh,UnityEngine.Matrix4x4,UnityEngine.Material,System.Int32,System.Int32,UnityEngine.MaterialPropertyBlock)",
+          "sourceCalls": [
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Texture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,System.Int32,UnityEngine.MaterialPropertyBlock,System.Boolean,System.Nullable`1<UnityEngine.Rect>) => System.Void UnityEngine.Rendering.CommandBuffer::DrawMesh(UnityEngine.Mesh,UnityEngine.Matrix4x4,UnityEngine.Material,System.Int32,System.Int32,UnityEngine.MaterialPropertyBlock)",
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Rendering.RenderTargetIdentifier[],UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,UnityEngine.MaterialPropertyBlock,System.Int32,System.Boolean,System.Nullable`1<UnityEngine.Rect>) => System.Void UnityEngine.Rendering.CommandBuffer::DrawMesh(UnityEngine.Mesh,UnityEngine.Matrix4x4,UnityEngine.Material,System.Int32,System.Int32,UnityEngine.MaterialPropertyBlock)",
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.RenderTexture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,UnityEngine.MaterialPropertyBlock,System.Int32) => System.Void UnityEngine.Rendering.CommandBuffer::DrawMesh(UnityEngine.Mesh,UnityEngine.Matrix4x4,UnityEngine.Material,System.Int32,System.Int32,UnityEngine.MaterialPropertyBlock)",
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.RenderTexture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,UnityEngine.MaterialPropertyBlock,System.Int32,UnityEngine.Rendering.RenderBufferLoadAction,UnityEngine.Rendering.RenderBufferStoreAction) => System.Void UnityEngine.Rendering.CommandBuffer::DrawMesh(UnityEngine.Mesh,UnityEngine.Matrix4x4,UnityEngine.Material,System.Int32,System.Int32,UnityEngine.MaterialPropertyBlock)",
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,System.Int32,UnityEngine.MaterialPropertyBlock) => System.Void UnityEngine.Rendering.CommandBuffer::DrawMesh(UnityEngine.Mesh,UnityEngine.Matrix4x4,UnityEngine.Material,System.Int32,System.Int32,UnityEngine.MaterialPropertyBlock)"
+          ],
+          "nativeEntry": {
+            "va": "0x185543080",
+            "pointerFileOffset": 123354720,
+            "pointerBytesHex": "8030548501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x06001520",
+          "methodIndex": 154345,
+          "signature": "System.Void UnityEngine.Rendering.CommandBuffer::DrawProcedural(UnityEngine.Matrix4x4,UnityEngine.Material,System.Int32,UnityEngine.MeshTopology,System.Int32,System.Int32,UnityEngine.MaterialPropertyBlock)",
+          "sourceCalls": [
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitProceduralTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,System.Int32,UnityEngine.MaterialPropertyBlock) => System.Void UnityEngine.Rendering.CommandBuffer::DrawProcedural(UnityEngine.Matrix4x4,UnityEngine.Material,System.Int32,UnityEngine.MeshTopology,System.Int32,System.Int32,UnityEngine.MaterialPropertyBlock)"
+          ],
+          "nativeEntry": {
+            "va": "0x185543AF0",
+            "pointerFileOffset": 123354776,
+            "pointerBytesHex": "f03a548501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x060014DD",
+          "methodIndex": 154278,
+          "signature": "System.Void UnityEngine.Rendering.CommandBuffer::EnableShaderKeyword(System.String)",
+          "sourceCalls": [
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::ToggleKeyword(UnityEngine.Rendering.CommandBuffer,System.Boolean,System.String) => System.Void UnityEngine.Rendering.CommandBuffer::EnableShaderKeyword(System.String)"
+          ],
+          "nativeEntry": {
+            "va": "0x18553F4F0",
+            "pointerFileOffset": 123354240,
+            "pointerBytesHex": "f0f4538501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x06001547",
+          "methodIndex": 154384,
+          "signature": "System.Void UnityEngine.Rendering.CommandBuffer::SetGlobalTexture(System.Int32,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Rendering.RenderTextureSubElement)",
+          "sourceCalls": [
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitProceduralTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,System.Int32,UnityEngine.MaterialPropertyBlock) => System.Void UnityEngine.Rendering.CommandBuffer::SetGlobalTexture(System.Int32,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Rendering.RenderTextureSubElement)",
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Texture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,System.Int32,UnityEngine.MaterialPropertyBlock,System.Boolean,System.Nullable`1<UnityEngine.Rect>) => System.Void UnityEngine.Rendering.CommandBuffer::SetGlobalTexture(System.Int32,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Rendering.RenderTextureSubElement)",
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Rendering.RenderTargetIdentifier[],UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,UnityEngine.MaterialPropertyBlock,System.Int32,System.Boolean,System.Nullable`1<UnityEngine.Rect>) => System.Void UnityEngine.Rendering.CommandBuffer::SetGlobalTexture(System.Int32,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Rendering.RenderTextureSubElement)",
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,System.Int32,UnityEngine.MaterialPropertyBlock) => System.Void UnityEngine.Rendering.CommandBuffer::SetGlobalTexture(System.Int32,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Rendering.RenderTextureSubElement)"
+          ],
+          "nativeEntry": {
+            "va": "0x185547120",
+            "pointerFileOffset": 123355088,
+            "pointerBytesHex": "2071548501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x060014F2",
+          "methodIndex": 154299,
+          "signature": "System.Void UnityEngine.Rendering.CommandBuffer::SetRenderTarget(UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Rendering.RenderBufferLoadAction,UnityEngine.Rendering.RenderBufferStoreAction)",
+          "sourceCalls": [
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.RenderTexture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,UnityEngine.MaterialPropertyBlock,System.Int32,UnityEngine.Rendering.RenderBufferLoadAction,UnityEngine.Rendering.RenderBufferStoreAction) => System.Void UnityEngine.Rendering.CommandBuffer::SetRenderTarget(UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Rendering.RenderBufferLoadAction,UnityEngine.Rendering.RenderBufferStoreAction)",
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,System.Int32,UnityEngine.MaterialPropertyBlock) => System.Void UnityEngine.Rendering.CommandBuffer::SetRenderTarget(UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Rendering.RenderBufferLoadAction,UnityEngine.Rendering.RenderBufferStoreAction)"
+          ],
+          "nativeEntry": {
+            "va": "0x185540750",
+            "pointerFileOffset": 123354408,
+            "pointerBytesHex": "5007548501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x060014F1",
+          "methodIndex": 154298,
+          "signature": "System.Void UnityEngine.Rendering.CommandBuffer::SetRenderTarget(UnityEngine.Rendering.RenderTargetIdentifier)",
+          "sourceCalls": [
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitProceduralTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,System.Int32,UnityEngine.MaterialPropertyBlock) => System.Void UnityEngine.Rendering.CommandBuffer::SetRenderTarget(UnityEngine.Rendering.RenderTargetIdentifier)",
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Texture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,System.Int32,UnityEngine.MaterialPropertyBlock,System.Boolean,System.Nullable`1<UnityEngine.Rect>) => System.Void UnityEngine.Rendering.CommandBuffer::SetRenderTarget(UnityEngine.Rendering.RenderTargetIdentifier)",
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.RenderTexture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,UnityEngine.MaterialPropertyBlock,System.Int32) => System.Void UnityEngine.Rendering.CommandBuffer::SetRenderTarget(UnityEngine.Rendering.RenderTargetIdentifier)"
+          ],
+          "nativeEntry": {
+            "va": "0x185540630",
+            "pointerFileOffset": 123354400,
+            "pointerBytesHex": "3006548501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x060014F6",
+          "methodIndex": 154303,
+          "signature": "System.Void UnityEngine.Rendering.CommandBuffer::SetRenderTarget(UnityEngine.Rendering.RenderTargetIdentifier[],UnityEngine.Rendering.RenderTargetIdentifier)",
+          "sourceCalls": [
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Rendering.RenderTargetIdentifier[],UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,UnityEngine.MaterialPropertyBlock,System.Int32,System.Boolean,System.Nullable`1<UnityEngine.Rect>) => System.Void UnityEngine.Rendering.CommandBuffer::SetRenderTarget(UnityEngine.Rendering.RenderTargetIdentifier[],UnityEngine.Rendering.RenderTargetIdentifier)"
+          ],
+          "nativeEntry": {
+            "va": "0x185541000",
+            "pointerFileOffset": 123354440,
+            "pointerBytesHex": "0010548501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x060014BE",
+          "methodIndex": 154247,
+          "signature": "System.Void UnityEngine.Rendering.CommandBuffer::SetViewport(UnityEngine.Rect)",
+          "sourceCalls": [
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Texture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,System.Int32,UnityEngine.MaterialPropertyBlock,System.Boolean,System.Nullable`1<UnityEngine.Rect>) => System.Void UnityEngine.Rendering.CommandBuffer::SetViewport(UnityEngine.Rect)",
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Rendering.RenderTargetIdentifier[],UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,UnityEngine.MaterialPropertyBlock,System.Int32,System.Boolean,System.Nullable`1<UnityEngine.Rect>) => System.Void UnityEngine.Rendering.CommandBuffer::SetViewport(UnityEngine.Rect)"
+          ],
+          "nativeEntry": {
+            "va": "0x18553DC50",
+            "pointerFileOffset": 123353992,
+            "pointerBytesHex": "50dc538501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x060014E3",
+          "methodIndex": 154284,
+          "signature": "System.Void UnityEngine.Rendering.CommandBuffer::SetViewProjectionMatrices(UnityEngine.Matrix4x4,UnityEngine.Matrix4x4)",
+          "sourceCalls": [
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Texture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,System.Int32,UnityEngine.MaterialPropertyBlock,System.Boolean,System.Nullable`1<UnityEngine.Rect>) => System.Void UnityEngine.Rendering.CommandBuffer::SetViewProjectionMatrices(UnityEngine.Matrix4x4,UnityEngine.Matrix4x4)",
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.RenderTexture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,UnityEngine.MaterialPropertyBlock,System.Int32) => System.Void UnityEngine.Rendering.CommandBuffer::SetViewProjectionMatrices(UnityEngine.Matrix4x4,UnityEngine.Matrix4x4)",
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.RenderTexture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,UnityEngine.MaterialPropertyBlock,System.Int32,UnityEngine.Rendering.RenderBufferLoadAction,UnityEngine.Rendering.RenderBufferStoreAction) => System.Void UnityEngine.Rendering.CommandBuffer::SetViewProjectionMatrices(UnityEngine.Matrix4x4,UnityEngine.Matrix4x4)"
+          ],
+          "nativeEntry": {
+            "va": "0x18553FAF0",
+            "pointerFileOffset": 123354288,
+            "pointerBytesHex": "f0fa538501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x06001471",
+          "methodIndex": 154170,
+          "signature": "System.Void UnityEngine.Rendering.RenderTargetIdentifier::.ctor(UnityEngine.Texture)",
+          "sourceCalls": [
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::BlitFullscreenTriangle(UnityEngine.Rendering.CommandBuffer,UnityEngine.Texture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material,System.Int32,UnityEngine.MaterialPropertyBlock,System.Boolean,System.Nullable`1<UnityEngine.Rect>) => System.Void UnityEngine.Rendering.RenderTargetIdentifier::.ctor(UnityEngine.Texture)"
+          ],
+          "nativeEntry": {
+            "va": "0x185539700",
+            "pointerFileOffset": 123353376,
+            "pointerBytesHex": "0097538501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x060009E2",
+          "methodIndex": 151467,
+          "signature": "System.Void UnityEngine.RenderTexture::Release()",
+          "sourceCalls": [
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::ReleaseAndDestroyRt(UnityEngine.RenderTexture&) => System.Void UnityEngine.RenderTexture::Release()"
+          ],
+          "nativeEntry": {
+            "va": "0x1854E1C40",
+            "pointerFileOffset": 123331752,
+            "pointerBytesHex": "401c4e8501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x06000693",
+          "methodIndex": 150620,
+          "signature": "System.Int32 UnityEngine.Shader::PropertyToID(System.String)",
+          "sourceCalls": [
+            "System.Void RenderStackStructure.Utils.RenderStackUtils::.cctor() => System.Int32 UnityEngine.Shader::PropertyToID(System.String)"
+          ],
+          "nativeEntry": {
+            "va": "0x1854BF930",
+            "pointerFileOffset": 123324976,
+            "pointerBytesHex": "30f94b8501000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x06001006",
+          "methodIndex": 153039,
+          "signature": "System.Single UnityEngine.Time::get_time()",
+          "sourceCalls": [
+            "System.Single RenderStackStructure.Utils.RenderStackUtils::get_CurrentTime() => System.Single UnityEngine.Time::get_time()"
+          ],
+          "nativeEntry": {
+            "va": "0x181211E50",
+            "pointerFileOffset": 123344328,
+            "pointerBytesHex": "501e218101000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x06000C25",
+          "methodIndex": 152046,
+          "signature": "System.Void UnityEngine.Vector2::.ctor(System.Single,System.Single)",
+          "sourceCalls": [
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::get_fullscreenTriangle() => System.Void UnityEngine.Vector2::.ctor(System.Single,System.Single)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::get_fullscreenTriangle() => System.Void UnityEngine.Vector2::.ctor(System.Single,System.Single)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::get_fullscreenTriangle() => System.Void UnityEngine.Vector2::.ctor(System.Single,System.Single)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::CreateQuad() => System.Void UnityEngine.Vector2::.ctor(System.Single,System.Single)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::CreateQuad() => System.Void UnityEngine.Vector2::.ctor(System.Single,System.Single)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::CreateQuad() => System.Void UnityEngine.Vector2::.ctor(System.Single,System.Single)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::CreateQuad() => System.Void UnityEngine.Vector2::.ctor(System.Single,System.Single)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::GetQuadMesh(System.String) => System.Void UnityEngine.Vector2::.ctor(System.Single,System.Single)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::GetQuadMesh(System.String) => System.Void UnityEngine.Vector2::.ctor(System.Single,System.Single)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::GetQuadMesh(System.String) => System.Void UnityEngine.Vector2::.ctor(System.Single,System.Single)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::GetQuadMesh(System.String) => System.Void UnityEngine.Vector2::.ctor(System.Single,System.Single)"
+          ],
+          "nativeEntry": {
+            "va": "0x1806E30D0",
+            "pointerFileOffset": 123336384,
+            "pointerBytesHex": "d0306e8001000000"
+          }
+        },
+        {
+          "image": "UnityEngine.CoreModule.dll",
+          "originalToken": "0x06000B6E",
+          "methodIndex": 151863,
+          "signature": "System.Void UnityEngine.Vector3::.ctor(System.Single,System.Single,System.Single)",
+          "sourceCalls": [
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::get_fullscreenTriangle() => System.Void UnityEngine.Vector3::.ctor(System.Single,System.Single,System.Single)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::get_fullscreenTriangle() => System.Void UnityEngine.Vector3::.ctor(System.Single,System.Single,System.Single)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::get_fullscreenTriangle() => System.Void UnityEngine.Vector3::.ctor(System.Single,System.Single,System.Single)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::CreateQuad() => System.Void UnityEngine.Vector3::.ctor(System.Single,System.Single,System.Single)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::CreateQuad() => System.Void UnityEngine.Vector3::.ctor(System.Single,System.Single,System.Single)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::CreateQuad() => System.Void UnityEngine.Vector3::.ctor(System.Single,System.Single,System.Single)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::CreateQuad() => System.Void UnityEngine.Vector3::.ctor(System.Single,System.Single,System.Single)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::GetQuadMesh(System.String) => System.Void UnityEngine.Vector3::.ctor(System.Single,System.Single,System.Single)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::GetQuadMesh(System.String) => System.Void UnityEngine.Vector3::.ctor(System.Single,System.Single,System.Single)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::GetQuadMesh(System.String) => System.Void UnityEngine.Vector3::.ctor(System.Single,System.Single,System.Single)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::GetQuadMesh(System.String) => System.Void UnityEngine.Vector3::.ctor(System.Single,System.Single,System.Single)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::CreateCube(System.String,System.Single) => System.Void UnityEngine.Vector3::.ctor(System.Single,System.Single,System.Single)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::CreateCube(System.String,System.Single) => System.Void UnityEngine.Vector3::.ctor(System.Single,System.Single,System.Single)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::CreateCube(System.String,System.Single) => System.Void UnityEngine.Vector3::.ctor(System.Single,System.Single,System.Single)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::CreateCube(System.String,System.Single) => System.Void UnityEngine.Vector3::.ctor(System.Single,System.Single,System.Single)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::CreateCube(System.String,System.Single) => System.Void UnityEngine.Vector3::.ctor(System.Single,System.Single,System.Single)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::CreateCube(System.String,System.Single) => System.Void UnityEngine.Vector3::.ctor(System.Single,System.Single,System.Single)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::CreateCube(System.String,System.Single) => System.Void UnityEngine.Vector3::.ctor(System.Single,System.Single,System.Single)",
+            "UnityEngine.Mesh RenderStackStructure.Utils.RenderStackUtils::CreateCube(System.String,System.Single) => System.Void UnityEngine.Vector3::.ctor(System.Single,System.Single,System.Single)"
+          ],
+          "nativeEntry": {
+            "va": "0x1806E30C0",
+            "pointerFileOffset": 123334920,
+            "pointerBytesHex": "c0306e8001000000"
+          }
+        }
+      ],
+      "scope": "Every method reference in actual utility IL resolves to an independently inspected original public API with exact token/image/owner/signature/instance shape/type and method generic constraints. Engine/BCL/native implementations and fixture ABI/behavior equivalence are not claimed.",
+      "nativeEvidence": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-render_utils-native.json",
+        "bytes": 5973611,
+        "sha256": "4492e11f20f1f83a237e146cacff395eb18dbbedecc0d206c6a405dae247b713"
+      },
+      "reader": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\final\\required-apis\\read-required-apis.ps1",
+        "bytes": 7548,
+        "sha256": "c197d4996b2e01eff3296f04d93413ed318f906494d93b005ec0377a2e8acdb3"
+      },
+      "inputs": [
+        {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_render_utils.py",
+          "bytes": 75187,
+          "sha256": "c887a1a64e08995cfefd93cdb9da29d2d5d8b6c2064a8d3cd4fa1d533e1e2463"
+        },
+        {
+          "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Mono.Cecil.dll",
+          "bytes": 361472,
+          "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf"
+        },
+        {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackRenderUtilities\\Release\\net9.0\\GameAssembly.RenderStackRenderUtilities.Verification.dll",
+          "bytes": 54784,
+          "sha256": "93edd89fb39fec038ca7f6fa8aa5fa3b24f3badadba41225a364685fa4209471"
+        },
+        {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-render_utils-native.json",
+          "bytes": 5973611,
+          "sha256": "4492e11f20f1f83a237e146cacff395eb18dbbedecc0d206c6a405dae247b713"
+        },
+        {
+          "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Unity.Collections.dll",
+          "bytes": 589312,
+          "sha256": "da0c740f2fea123b0daa208ee7ed3652c0ab790d9d2210de4d9f0dfe41e23912"
+        },
+        {
+          "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.CoreModule.dll",
+          "bytes": 1260544,
+          "sha256": "a122f983d2e52a2a9c2ed2c30aabdf307680974a3fc27cc5b615165fa1bcf9b9"
+        },
+        {
+          "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\mscorlib.dll",
+          "bytes": 2716160,
+          "sha256": "34ee0ae93fc7796ea8e0f5f585561d2e03d67c1e098914bc3dddb11b47c052c2"
+        }
+      ]
+    },
+    "negativeGuardChecks": [
+      {
+        "name": "source BeforeFieldInit removed",
+        "status": "passed"
+      },
+      {
+        "name": "source type annotation owner swapped",
+        "status": "passed"
+      },
+      {
+        "name": "source method flags changed",
+        "status": "passed"
+      },
+      {
+        "name": "source method iflags changed",
+        "status": "passed"
+      },
+      {
+        "name": "source return attributes changed",
+        "status": "passed"
+      },
+      {
+        "name": "source method token swapped",
+        "status": "passed"
+      },
+      {
+        "name": "source field token swapped",
+        "status": "passed"
+      },
+      {
+        "name": "source property token swapped",
+        "status": "passed"
+      },
+      {
+        "name": "source generic constraints changed",
+        "status": "passed"
+      },
+      {
+        "name": "native generic container owner changed",
+        "status": "passed"
+      },
+      {
+        "name": "native MVAR number changed",
+        "status": "passed"
+      },
+      {
+        "name": "native return type identity changed",
+        "status": "passed"
+      },
+      {
+        "name": "native parameter flags changed",
+        "status": "passed"
+      },
+      {
+        "name": "original method token swapped",
+        "status": "passed"
+      },
+      {
+        "name": "original field token swapped",
+        "status": "passed"
+      },
+      {
+        "name": "source null default changed",
+        "status": "passed"
+      },
+      {
+        "name": "source null HasDefault removed",
+        "status": "passed"
+      },
+      {
+        "name": "native null default sentinel changed",
+        "status": "passed"
+      },
+      {
+        "name": "native null default fabricated address",
+        "status": "passed"
+      },
+      {
+        "name": "source enum backing flags changed",
+        "status": "passed"
+      },
+      {
+        "name": "initializer constant changed",
+        "status": "passed"
+      },
+      {
+        "name": "initializer constant changed after logical token binding",
+        "status": "passed"
+      },
+      {
+        "name": "initializer opcode order changed",
+        "status": "passed"
+      },
+      {
+        "name": "initializer opcode order changed after logical token binding",
+        "status": "passed"
+      },
+      {
+        "name": "source body changed",
+        "status": "passed"
+      },
+      {
+        "name": "source RVA changed",
+        "status": "passed"
+      },
+      {
+        "name": "source field offset changed",
+        "status": "passed"
+      },
+      {
+        "name": "source reference null attributes removed",
+        "status": "passed"
+      },
+      {
+        "name": "source nullable null syntax changed",
+        "status": "passed"
+      },
+      {
+        "name": "FieldRva usage kind changed",
+        "status": "passed"
+      },
+      {
+        "name": "FieldRva blob changed",
+        "status": "passed"
+      },
+      {
+        "name": "compiled mesh data changed",
+        "status": "passed"
+      },
+      {
+        "name": "fixture literal changed",
+        "status": "passed"
+      },
+      {
+        "name": "native unwind bytes changed",
+        "status": "passed"
+      },
+      {
+        "name": "canonical ICALL API changed",
+        "status": "passed"
+      },
+      {
+        "name": "native default metadata owner changed",
+        "status": "passed"
+      },
+      {
+        "name": "native RGCTX slot owner changed",
+        "status": "passed"
+      }
+    ],
+    "retainedContracts": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\final\\selected-contracts.json",
+      "bytes": 118853,
+      "sha256": "d275af38615b47667156679ff1cfd8b0203583fae56c615234e35dc41cd7d302"
+    }
+  },
+  "managedVerification": {
+    "project": "tools/verify-renderstack-render-utilities/VerifyRenderStackRenderUtilities.csproj",
+    "runs": [
+      {
+        "configuration": "Release",
+        "status": "passed",
+        "checks": 483,
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\final\\Release.log",
+          "bytes": 43,
+          "sha256": "9c639d4be252b76b359a189082ac72af7786ce5fe7572796ab86a355b8512dc3"
+        },
+        "verifierAssembly": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackRenderUtilities\\Release\\net9.0\\GameAssembly.RenderStackRenderUtilities.Verification.dll",
+          "bytes": 54784,
+          "sha256": "93edd89fb39fec038ca7f6fa8aa5fa3b24f3badadba41225a364685fa4209471"
+        }
+      },
+      {
+        "configuration": "Debug",
+        "status": "passed",
+        "checks": 483,
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\final\\Debug.log",
+          "bytes": 43,
+          "sha256": "9c639d4be252b76b359a189082ac72af7786ce5fe7572796ab86a355b8512dc3"
+        },
+        "verifierAssembly": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackRenderUtilities\\Debug\\net9.0\\GameAssembly.RenderStackRenderUtilities.Verification.dll",
+          "bytes": 56832,
+          "sha256": "5a08fd8924434b0cada6ca267e124be6cf7a81db783bc8ad82bbdd5d91d25ebe"
+        }
+      }
+    ],
+    "scope": "Unmodified actual RenderStackUtils source linked with explicit engine/GPU/native-array/list/transform/math boundaries. Checks cover data and command/callback/failure/publication order; fixtures do not reimplement external engines."
+  },
+  "verificationInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_render_utils_recovery.py",
+      "bytes": 67864,
+      "sha256": "ae6c7ad8844b03c2f6f4715b01d6436b8cad78af58221614c815f9149f36ec77"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-render-utilities\\VerifyRenderStackRenderUtilities.csproj",
+      "bytes": 1425,
+      "sha256": "6ea1bea735a30932883664a369e51d12f33d42236da5943ff7446a278155967a"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+      "bytes": 543,
+      "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\.type-reference-map.json",
+      "bytes": 331719,
+      "sha256": "bd7ff6a4c3551bcfdb809dd562a0cca578c1b635b63d8f81b0ead4c398133a2c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\registration-feasibility.json",
+      "bytes": 63458,
+      "sha256": "57d34abe93209b6654abae2fbfd5c4804dadf968c9c3191e3953dd099ffd11cc"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
+      "bytes": 3111,
+      "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\Prepare-AnimationReferences.ps1",
+      "bytes": 5202,
+      "sha256": "be1a3f95d7cca47f821c9dca3e433b22bdca7cb02de914d44e63895fa944f242"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\recover_renderstack_render_utils.py",
+      "bytes": 8724,
+      "sha256": "7fa3a96c3581cb917b45aee9f8f3c5fdfebc6176c35ba22d05308f9718d13d05"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_render_utils.py",
+      "bytes": 75187,
+      "sha256": "c887a1a64e08995cfefd93cdb9da29d2d5d8b6c2064a8d3cd4fa1d533e1e2463"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_render_utils_eh.py",
+      "bytes": 7817,
+      "sha256": "5c2a5ba4754b241d4943f5c2983ffd4d8ea64c8d61b4c94c361b646bcf3a1a45"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Utils\\RenderStackUtils.cs",
+      "bytes": 18821,
+      "sha256": "674a666cbf4dd6f9852cb27ba13d88dda52eb60eb9d3a4f2e628328193523f89"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-camera-resources\\Fixtures.cs",
+      "bytes": 7122,
+      "sha256": "5dceda828b160e05ca141876e669bd4a931de78cd7afe84d1d5226ec52487df8"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-camera-resources\\CameraFixtures.cs",
+      "bytes": 13614,
+      "sha256": "8cb1db7d7578f45f3bc48ecd141e806fb88cf349afe7ec1d82009579164b319b"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-camera-resources\\RenderUtilsFixtures.cs",
+      "bytes": 8867,
+      "sha256": "2c2b545ffbc23d524818f80d775391b07eaf8e3902f99c1aeacb0342332f2a96"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-render-utilities\\Program.cs",
+      "bytes": 33190,
+      "sha256": "4f3dd1f0079ada30ba49ad6b1a71ce52feba211516127c7de85bbca5ee27d30a"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_registration.py",
+      "bytes": 18592,
+      "sha256": "51764729135a1c3a272e3adbee81d0c9243bee5fc9015e0d1a9da842e0b6fd6c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_runtime_startup.py",
+      "bytes": 22186,
+      "sha256": "b43b645c2ff40f529ff0d3248c02236fa17fc43d31aff6a694b714fc305f1e93"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_metadata107.py",
+      "bytes": 23121,
+      "sha256": "e78f11bfc91f0953bf21d9eef02ee29e75f1415884fee910b35a2dbcc964249d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_type_contracts.py",
+      "bytes": 37495,
+      "sha256": "e86caec0a280c492feab04ecee6153c995bc03673e0d7118d7f79d13c6eb7235"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_buffers_recovery.py",
+      "bytes": 16306,
+      "sha256": "4a5718837982f0d682179c2302fb8893469b3656b24752b642e440992cc7ffb0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_pool_tools_behavior.py",
+      "bytes": 16926,
+      "sha256": "58ecc063ba8f206bd326da380c2cbfe3b00037fab67738aa17bfd139d3e0e23d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_constant_buffer_dependencies.py",
+      "bytes": 7178,
+      "sha256": "176a99277e6b22da56b757e64ab2ff81aa214a6b4aed8dbd1d38bcecbdfe3b7d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_camera_resources_dependencies.py",
+      "bytes": 17665,
+      "sha256": "0c7afb533dc2d3db7bc9f1d499a1179192f66f8a0f9f12e405431f72c51fed37"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_camera_resources.py",
+      "bytes": 26140,
+      "sha256": "993e3ad882803bd9b36e085c4fae359e080fc1716d5de122ab2eaff99ce0d45b"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_choice_time_recovery.py",
+      "bytes": 10977,
+      "sha256": "0d84a4f97c23bc03872c378d6203b6e251b11ca6581dec1792f42a6e4facdf20"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_camera_resources_recovery.py",
+      "bytes": 39436,
+      "sha256": "307912ac208bcfe06f967aeb2721393161ccdfad0970557c617f18dba50f7e70"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_camera_renderer_eh.py",
+      "bytes": 7871,
+      "sha256": "ad2f04541253acde8e51143c56126e49a3e2558e9f9fce6853bdfa02a2fb6733"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_camera_renderer.py",
+      "bytes": 39888,
+      "sha256": "eccdb02c4d3ec2972ceabc03a2b2b5527bf0e55950697f1246c30b081d0c9265"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_simple_methods.py",
+      "bytes": 13702,
+      "sha256": "94cea62a777a1d7e989dd10ea154b532d1cf4d6ee9d1b377df201b2fa51c9a67"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_leaf_accessors.py",
+      "bytes": 17622,
+      "sha256": "0aacfeca7d6ebd8496a9574cbbdd803136ce620331756b5922b67f985a8dbb93"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\recover_renderstack_volumes.py",
+      "bytes": 11602,
+      "sha256": "bb35268a970447cac641ac7b0196ded11d76cfc4848ca6a7b22a607a3821d69d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\recover_renderstack_camera_renderer.py",
+      "bytes": 11192,
+      "sha256": "e85ed3e55202359501d660e8eb84377420c2eed8eb3b132f2ac9a337d3c444eb"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_camera_renderer_recovery.py",
+      "bytes": 40362,
+      "sha256": "c31b1b38d7ea8b6519d51b45eed32873850331abf75b047c9e422962390e2841"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+      "bytes": 129803232,
+      "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+      "bytes": 26858220,
+      "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Mono.Cecil.dll",
+      "bytes": 361472,
+      "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\BepInEx\\core\\Iced.dll",
+      "bytes": 1896448,
+      "sha256": "f058c01321b4cdfc9b9151879e88e59571c8d0ba176fbcf95bc936a8f3d073ed"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\RenderStack.dll",
+      "bytes": 1561600,
+      "sha256": "fea0d755453c440ec23db5a812fc2c98a39b5ebb2c04ffbf00547992ad81b071"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Il2CppDummyDll.dll",
+      "bytes": 4096,
+      "sha256": "fffc96de4efbb3194876808d582ed4aa286826e3bf06392ab41375343930d390"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\Il2CppDummyDll.dll",
+      "bytes": 4096,
+      "sha256": "91961d0d474d649d1ef8c7a58591f31213e3652322f1f468f17e57f8c26509e9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.CoreModule.dll",
+      "bytes": 1260544,
+      "sha256": "a122f983d2e52a2a9c2ed2c30aabdf307680974a3fc27cc5b615165fa1bcf9b9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\UnityEngine.CoreModule.dll",
+      "bytes": 1260544,
+      "sha256": "df73cc3973fdd37924aa3032fbe23ad8d69b7e902e53b55ca47d0c74e279e1c7"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.AnimationModule.dll",
+      "bytes": 84480,
+      "sha256": "69e7c291641a0c24223b31d9d99bf0572ea7c5202a1c8330ea6738ad3ab7cf54"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\UnityEngine.AnimationModule.dll",
+      "bytes": 84480,
+      "sha256": "53555dcc879276ab1754e89dd5ac78af1cca040b9b8aea2fee61c98763788fa9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Unity.Collections.dll",
+      "bytes": 589312,
+      "sha256": "da0c740f2fea123b0daa208ee7ed3652c0ab790d9d2210de4d9f0dfe41e23912"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\mscorlib.dll",
+      "bytes": 2716160,
+      "sha256": "34ee0ae93fc7796ea8e0f5f585561d2e03d67c1e098914bc3dddb11b47c052c2"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\reference-provenance.json",
+      "bytes": 3132,
+      "sha256": "dc16cc60c6d5259d50be1052ae6dcd8be6c14e7efd3e56f542395cf154ecf0eb"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
+      "bytes": 2359,
+      "sha256": "173bbdfa15b389ef4ac6375a476c68115abd338a390ca2b357982f01234a638d"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm\\GlobalMetadata.cpp",
+      "bytes": 85355,
+      "sha256": "903b8b4c24cf3499b32b082e6a1ae6369e40e6afc33861d0669f0f3711fc7df8"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-class-internals.h",
+      "bytes": 23078,
+      "sha256": "199634e996c4a65856b8bd232f0c5209f05c51be83274b5d511ccc3fe5231fef"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-metadata.h",
+      "bytes": 4213,
+      "sha256": "490425d72fb6ee00078a7c1b9ca75b60104144066e8618eb7083d7917324866e"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm-utils\\BlobReader.cpp",
+      "bytes": 7319,
+      "sha256": "a0b64251e2ff1136f3fadc3cb2819858f4d6eccc5edf132ac92115bf4b3d0033"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm-utils\\BlobReader.h",
+      "bytes": 979,
+      "sha256": "5d3833fa3ec36aef442e5fa779008d4079146a0e0c4b3c436151392c4fd8b510"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\utils\\MemoryRead.cpp",
+      "bytes": 1766,
+      "sha256": "a5aa927b0583f3851875cc569ce80f6cd8a6cd58293f1833c4ac8c3817a75706"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\utils\\MemoryRead.h",
+      "bytes": 2096,
+      "sha256": "e3ce4bdc587d13217ad0ccf89cdae28ce9418d222e12a9d417fb8c439192443f"
+    }
+  ],
+  "generatedInputsRechecked": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_render_utils.py",
+      "bytes": 75187,
+      "sha256": "c887a1a64e08995cfefd93cdb9da29d2d5d8b6c2064a8d3cd4fa1d533e1e2463"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
+      "bytes": 2359,
+      "sha256": "173bbdfa15b389ef4ac6375a476c68115abd338a390ca2b357982f01234a638d"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm\\GlobalMetadata.cpp",
+      "bytes": 85355,
+      "sha256": "903b8b4c24cf3499b32b082e6a1ae6369e40e6afc33861d0669f0f3711fc7df8"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-class-internals.h",
+      "bytes": 23078,
+      "sha256": "199634e996c4a65856b8bd232f0c5209f05c51be83274b5d511ccc3fe5231fef"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-metadata.h",
+      "bytes": 4213,
+      "sha256": "490425d72fb6ee00078a7c1b9ca75b60104144066e8618eb7083d7917324866e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\native\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\BepInEx\\core\\Iced.dll",
+      "bytes": 1896448,
+      "sha256": "f058c01321b4cdfc9b9151879e88e59571c8d0ba176fbcf95bc936a8f3d073ed"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\native\\support\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\native\\no-return-helper\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\native\\engine-wrappers\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\native\\closed-engine-wrappers\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_buffers_recovery.py",
+      "bytes": 16306,
+      "sha256": "4a5718837982f0d682179c2302fb8893469b3656b24752b642e440992cc7ffb0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_pool_tools_behavior.py",
+      "bytes": 16926,
+      "sha256": "58ecc063ba8f206bd326da380c2cbfe3b00037fab67738aa17bfd139d3e0e23d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_runtime_startup.py",
+      "bytes": 22186,
+      "sha256": "b43b645c2ff40f529ff0d3248c02236fa17fc43d31aff6a694b714fc305f1e93"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_type_contracts.py",
+      "bytes": 37495,
+      "sha256": "e86caec0a280c492feab04ecee6153c995bc03673e0d7118d7f79d13c6eb7235"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_metadata107.py",
+      "bytes": 23121,
+      "sha256": "e78f11bfc91f0953bf21d9eef02ee29e75f1415884fee910b35a2dbcc964249d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_registration.py",
+      "bytes": 18592,
+      "sha256": "51764729135a1c3a272e3adbee81d0c9243bee5fc9015e0d1a9da842e0b6fd6c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_constant_buffer_dependencies.py",
+      "bytes": 7178,
+      "sha256": "176a99277e6b22da56b757e64ab2ff81aa214a6b4aed8dbd1d38bcecbdfe3b7d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_camera_resources_dependencies.py",
+      "bytes": 17665,
+      "sha256": "0c7afb533dc2d3db7bc9f1d499a1179192f66f8a0f9f12e405431f72c51fed37"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_render_utils_eh.py",
+      "bytes": 7817,
+      "sha256": "5c2a5ba4754b241d4943f5c2983ffd4d8ea64c8d61b4c94c361b646bcf3a1a45"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\native\\matrix-boundaries\\1806E32B0\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\native\\matrix-boundaries\\closed-1806E32B0\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\native\\matrix-boundaries\\1854EDE40\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\native\\matrix-boundaries\\closed-1854EDE40\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\native\\matrix-boundaries\\1854EE600\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\native\\matrix-boundaries\\closed-1854EE600\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\native\\matrix-boundaries\\1854EECE0\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\native\\matrix-boundaries\\closed-1854EECE0\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\native\\bodies.json",
+      "bytes": 897121,
+      "sha256": "e810e35cfdafeba7c9a4d9d6a9506abbba85addd3f7cbe50684c135d052b2795"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\native\\support-bodies.json",
+      "bytes": 48393,
+      "sha256": "9e247a8a6c800aca13bd2560d80679c47131d2a9834bf5d46fc119e9bfac252e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\native\\call-bindings.json",
+      "bytes": 109595,
+      "sha256": "10f9b42348e17386b278dd4f37834414c1a97e2143535fd0bf21548938ff6e54"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\native\\exception-bodies.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\native\\matrix-boundaries\\1806E32B0\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\native\\matrix-boundaries\\closed-1806E32B0\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\native\\matrix-boundaries\\1854EDE40\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\native\\matrix-boundaries\\closed-1854EDE40\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\native\\matrix-boundaries\\1854EE600\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\native\\matrix-boundaries\\closed-1854EE600\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\native\\matrix-boundaries\\1854EECE0\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\native\\matrix-boundaries\\closed-1854EECE0\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\native\\engine-wrappers\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\native\\closed-engine-wrappers\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackRenderUtilities\\Release\\net9.0\\GameAssembly.RenderStackRenderUtilities.Verification.dll",
+      "bytes": 54784,
+      "sha256": "93edd89fb39fec038ca7f6fa8aa5fa3b24f3badadba41225a364685fa4209471"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackRenderUtilities\\Debug\\net9.0\\GameAssembly.RenderStackRenderUtilities.Verification.dll",
+      "bytes": 56832,
+      "sha256": "5a08fd8924434b0cada6ca267e124be6cf7a81db783bc8ad82bbdd5d91d25ebe"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\final\\read-selected-contracts.ps1",
+      "bytes": 5472,
+      "sha256": "fd02597d31490b88f76627f061e9c2a7c78ab926531149c0033294f31deb4dbe"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackRenderUtilities\\Release\\net9.0\\GameAssembly.RenderStackRenderUtilities.Verification.dll",
+      "bytes": 54784,
+      "sha256": "93edd89fb39fec038ca7f6fa8aa5fa3b24f3badadba41225a364685fa4209471"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\final\\selected-contracts.json",
+      "bytes": 118853,
+      "sha256": "d275af38615b47667156679ff1cfd8b0203583fae56c615234e35dc41cd7d302"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_render_utils.py",
+      "bytes": 75187,
+      "sha256": "c887a1a64e08995cfefd93cdb9da29d2d5d8b6c2064a8d3cd4fa1d533e1e2463"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Mono.Cecil.dll",
+      "bytes": 361472,
+      "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackRenderUtilities\\Release\\net9.0\\GameAssembly.RenderStackRenderUtilities.Verification.dll",
+      "bytes": 54784,
+      "sha256": "93edd89fb39fec038ca7f6fa8aa5fa3b24f3badadba41225a364685fa4209471"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-render_utils-native.json",
+      "bytes": 5973611,
+      "sha256": "4492e11f20f1f83a237e146cacff395eb18dbbedecc0d206c6a405dae247b713"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Unity.Collections.dll",
+      "bytes": 589312,
+      "sha256": "da0c740f2fea123b0daa208ee7ed3652c0ab790d9d2210de4d9f0dfe41e23912"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.CoreModule.dll",
+      "bytes": 1260544,
+      "sha256": "a122f983d2e52a2a9c2ed2c30aabdf307680974a3fc27cc5b615165fa1bcf9b9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\mscorlib.dll",
+      "bytes": 2716160,
+      "sha256": "34ee0ae93fc7796ea8e0f5f585561d2e03d67c1e098914bc3dddb11b47c052c2"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\final\\required-apis\\read-required-apis.ps1",
+      "bytes": 7548,
+      "sha256": "c197d4996b2e01eff3296f04d93413ed318f906494d93b005ec0377a2e8acdb3"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-render_utils\\final\\required-apis\\required-apis.json",
+      "bytes": 84936,
+      "sha256": "4483e07d73d6b68c90f31a0c9ff039ab9add3c44be509fc0b15fb8b339c1892f"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+      "bytes": 129803232,
+      "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+      "bytes": 26858220,
+      "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\registration-feasibility.json",
+      "bytes": 63458,
+      "sha256": "57d34abe93209b6654abae2fbfd5c4804dadf968c9c3191e3953dd099ffd11cc"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
+      "bytes": 2359,
+      "sha256": "173bbdfa15b389ef4ac6375a476c68115abd338a390ca2b357982f01234a638d"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm\\GlobalMetadata.cpp",
+      "bytes": 85355,
+      "sha256": "903b8b4c24cf3499b32b082e6a1ae6369e40e6afc33861d0669f0f3711fc7df8"
+    }
+  ],
+  "currentRawRangesChecked": 7272,
+  "rawRangeEvidence": {
+    "status": "passed",
+    "inheritedEnumRuntimeSlots": [
+      {
+        "metadataFileOffset": 18144404,
+        "bytesHex": "254a03608d4f0360274a0360294a03602d4a03602b4a0360354a0360374a0360394a03603b4a03603d4a03603f4a0360414a0360434a0360454a0360474a0360494a03604b4a03604d4a03604f4a0360514a0360314a0360534a0360",
+        "sha256": "f703f884dad6a3801c40f87cba44926d9be9660f4eace8981cedbdc3194dc49f",
+        "section": "vtableMethods",
+        "ownerToken": "0x020002C3"
+      },
+      {
+        "metadataFileOffset": 5895996,
+        "bytesHex": "e4d100000400000070d30000050000002dd2000006000000",
+        "sha256": "fc397b9c0f4a7e78242dcaaf1fd7cfbe6b166e4c117b1753833e50fce74b2274",
+        "section": "interfaceOffsets",
+        "ownerToken": "0x020002C3"
+      },
+      {
+        "metadataFileOffset": 18144388,
+        "bytesHex": "874f03608d4f03608f4f0360954f0360",
+        "sha256": "2ed56f36668eab35ab0a7ddd0c5e50c48f8b8f22c6ad3f9e6c08b56fcf0031d8",
+        "section": "vtableMethods",
+        "ownerToken": "0x020002C2"
+      }
+    ],
+    "matrixBoxedSize": 80,
+    "matrixNativeSize": 64,
+    "matrixFieldOffsets": {
+      "m00": 16,
+      "m01": 32,
+      "m02": 48,
+      "m03": 64,
+      "m10": 20,
+      "m11": 36,
+      "m12": 52,
+      "m13": 68,
+      "m20": 24,
+      "m21": 40,
+      "m22": 56,
+      "m23": 72,
+      "m30": 28,
+      "m31": 44,
+      "m32": 60,
+      "m33": 76
+    },
+    "canonicalIcalls": 16,
+    "scope": "Current raw module/generic registrations, metadata identities/defaults/slots, complete caller/support/wrapper/matrix data and cache closures; inherited enum slots and external engine/BCL implementations are not new game-body claims."
+  },
+  "fieldRvaEvidence": {
+    "status": "passed",
+    "checkedDataRanges": 24,
+    "regeneratedFieldRvaBlobs": 2,
+    "inputs": [
+      {
+        "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+        "bytes": 129803232,
+        "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+        "bytes": 26858220,
+        "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\registration-feasibility.json",
+        "bytes": 63458,
+        "sha256": "57d34abe93209b6654abae2fbfd5c4804dadf968c9c3191e3953dd099ffd11cc"
+      },
+      {
+        "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
+        "bytes": 2359,
+        "sha256": "173bbdfa15b389ef4ac6375a476c68115abd338a390ca2b357982f01234a638d"
+      },
+      {
+        "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm\\GlobalMetadata.cpp",
+        "bytes": 85355,
+        "sha256": "903b8b4c24cf3499b32b082e6a1ae6369e40e6afc33861d0669f0f3711fc7df8"
+      }
+    ],
+    "bindings": [
+      {
+        "originalMethodToken": "0x0600129C",
+        "usageSlot": "0x1872C0100",
+        "fieldRefIndex": 245,
+        "originalFieldToken": "0x040019E5",
+        "fieldIndex": 102851,
+        "dataSize": 24,
+        "metadataDataOffset": 2439264,
+        "dataSha256": "24cb1ff6d82f201bd58ab513792b2ff8cfb79af77e8a4f06dbdc634f18700698",
+        "int32Values": [
+          0,
+          1,
+          3,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "originalMethodToken": "0x0600129D",
+        "usageSlot": "0x1872C7738",
+        "fieldRefIndex": 242,
+        "originalFieldToken": "0x040019E2",
+        "fieldIndex": 102848,
+        "dataSize": 144,
+        "metadataDataOffset": 2144176,
+        "dataSha256": "131a3259771c00c2bcc3011dd7b0ad85cc64c48ba25b65e49b41352e9fd93a3d",
+        "int32Values": [
+          0,
+          2,
+          3,
+          0,
+          1,
+          2,
+          0,
+          7,
+          4,
+          0,
+          3,
+          7,
+          3,
+          6,
+          7,
+          3,
+          2,
+          6,
+          1,
+          4,
+          5,
+          1,
+          0,
+          4,
+          2,
+          5,
+          6,
+          2,
+          1,
+          5,
+          7,
+          5,
+          4,
+          7,
+          6,
+          5
+        ]
+      }
+    ],
+    "scope": "Independent fresh original PE/metadata fieldRef/owner/field/default/type/size regeneration, bounded data bytes, encoded usage slots and original caller instruction owners. Installed SDK usage7 field/default semantics are checked; no original execution."
+  },
+  "inputConsistency": "Permanent source/writer/project/fixtures/imported tools/SDK/header/PE/metadata/registration/original DLLs/Cecil/Iced/template/Prepare/raw+derived annotation identities captured before native collection. Generated native decoders/reports and compiled DLLs/readers/contracts/API JSON captured at consumption, then all rechecked before publication.",
+  "reviewDecisions": [
+    "Projection helpers retain original camera getter order, half-width/half-height scalar divisions and near/far reads. Perspective helper always reads and offsets nonJitteredProjectionMatrix before UseProj selection; TR_1 returns cameraProjection*translation, TR_2 returns translation*cameraProjection, and other modes return the offset matrix.",
+    "Fullscreen-triangle cache publishes after new mesh/name initialization and before vertex/UV/index/upload calls; failed geometry setup leaves partial cache visible. Destroyed Unity objects trigger retry through engine truth semantics. Quad/cube vertex, UV, index, bounds and naming operations retain original allocation/call order; two compiled initialized-array blobs exactly match original usage7 data.",
+    "Blit overloads retain all command ordering, exact original default values, target load/store/depth constants, viewport conditional calls, global texture binding, draw and optional clear order. Failed commands add no invented restoration cleanup.",
+    "DisposeIfCreated overloads test original IsCreated and conditionally call Dispose without assigning default back to the ref; ref identity, call order, allocation failures and publication remain visible to maintained checks.",
+    "Exactly five optional null constants omitted by DummyDLL extraction are restored from original parameterDefaultValues dataIndex=-1 rows. Three reference parameters use Optional/DefaultParameterValue attributes; two Nullable<Rect> parameters require legal source =null syntax. Flags0x1010 remain unchanged.",
+    "The enum implicit value__ field is bound by exact type/flags/owner; its compiler source annotation is absent. The implicit cctor remains BeforeFieldInit, exact six-op ordered initialization, and prior proof ownership. Installed original SDK enum construction interprets parentIndex as the underlying cast/element class before runtime parent becomes System.Enum."
+  ],
+  "limitations": [
+    "No original binary, client, Unity native ICALL, driver/GPU or engine allocator execution. API presence, original registrations/cache identity/layouts and game source control flow are established; complete external implementation equivalence is unclaimed.",
+    "Host matrices and command/native-container fixtures expose selected observable call/data/failure semantics. Original external matrix/FPU/CRT/BCL/engine allocation, float exceptional-bit behavior and unsupported concurrent/external mutation remain external boundaries.",
+    "Original FieldRva7 routes use precise current metadata fieldRef/field/default/type/size bytes and checked installed SDK semantics. Initial matrix/native helper pdata and bounded direct closures are retained; external runtime/ICALL implementations are neither promoted nor claimed fully reimplemented.",
+    "Whole-type completion applies only to the two selected original game types; compiler-generated private initialized-array fields belong to the verifier representation and do not add game type/body promotions."
+  ]
+}

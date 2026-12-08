@@ -176,8 +176,8 @@ public class SuperSamplingUpscaler : IUpscaler
         // Reimplemented token=0x06001787; native variants in evidence/renderstack-resampling-native.json.
         // Evidence: evidence/renderstack-resampling-recovery.json.
         _featureContext.RemoveCommandBuffer(_superSamplingSettings.InjectionPoint, _superSamplingBuffer);
-        LowResTarget?.Dispose();
-        HighResTarget?.Dispose();
+        LowResTarget?.Release();
+        HighResTarget?.Release();
         _superSamplingBuffer?.Dispose();
         RemoveResampledBuffers();
         RenderStackStructure.Utils.RenderStackUtils.SafeDestroy(_material);

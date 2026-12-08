@@ -504,13 +504,13 @@ namespace RenderStackStructure.Core
         }
     }
 
-    public sealed class DynamicRenderTarget : IDisposable
+    public sealed class DynamicRenderTarget
     {
         internal static readonly List<DynamicRenderTarget> Created = new();
         public readonly string Name;
         public readonly UnityEngine.RenderTexture Texture;
         public UnityEngine.Vector2Int Size;
-        public bool Disposed;
+        public bool Released;
 
         public DynamicRenderTarget(string name, UnityEngine.RenderTextureFormat format, UnityEngine.Vector2Int size)
         {
@@ -527,10 +527,10 @@ namespace RenderStackStructure.Core
             Size = size;
         }
 
-        public void Dispose()
+        public void Release()
         {
-            Boundary.Hit("target.dispose:" + Name);
-            Disposed = true;
+            Boundary.Hit("target.release:" + Name);
+            Released = true;
         }
 
         public static implicit operator UnityEngine.RenderTexture(DynamicRenderTarget target) => target.Texture;

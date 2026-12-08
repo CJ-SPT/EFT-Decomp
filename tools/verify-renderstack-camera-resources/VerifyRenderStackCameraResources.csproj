@@ -4,7 +4,6 @@
     <TargetFramework>net9.0</TargetFramework>
     <AssemblyName>GameAssembly.RenderStackCameraResources.Verification</AssemblyName>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <!-- The original s_FullscreenTriangle field remains unused while its separate utility getter is unrecovered. -->
     <NoWarn>$(NoWarn);CS0169</NoWarn>
   </PropertyGroup>
   <ItemGroup>
@@ -24,6 +23,7 @@
     <Compile Include="../../src/RenderStack/RenderStackStructure/Utils/RenderStackUtils.cs" Link="Recovered/RenderStackUtils.cs" />
     <Compile Include="Fixtures.cs" />
     <Compile Include="CameraFixtures.cs" />
+    <Compile Include="RenderUtilsFixtures.cs" />
     <Compile Include="Program.cs" />
     <Reference Include="Il2CppDummyDll">
       <HintPath>../../out/animation-reference-inputs/Il2CppDummyDll.dll</HintPath>

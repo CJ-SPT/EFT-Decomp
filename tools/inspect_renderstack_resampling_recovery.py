@@ -185,6 +185,31 @@ def validate_source(texts,native):
     if any('UNRECOVERED IL2CPP BODY'in text for text in texts.values()):raise ValueError('Selected concrete body remains unknown')
 
 
+def bind_game_apis(report,native):
+    expected={0x0600188F,0x06001890,0x06001891,0x06001892,0x06001894}
+    if report['status']!='passed'or not report['requiredApisDerivedFromActualGameIL']or len(report['apis'])!=5 or {int(r['originalToken'],16)for r in report['apis']}!=expected:raise ValueError('Required original game API inventory differs')
+    by_token={r['token']:r for r in native['gameDependencyApis']};bindings=[]
+    if set(by_token)!=set(range(0x0600188D,0x06001895))or len(native['gameDependencyApis'])!=8:raise ValueError('Original DynamicRenderTarget metadata inventory differs')
+    for row in report['apis']:
+        original=by_token[int(row['originalToken'],16)];owner=original['owner']
+        parameters=[{'name':p['name'],'type':native_type_name(p['typeContract']),'flags':int(p['typeContract']['attrs'],16),'hasConstant':False,'constant':None}for p in original['parameters']]
+        signature=native_type_name(original['returnTypeContract'])+' '+owner+'::'+original['name']+'('+','.join(p['type']for p in parameters)+')'
+        if row['owner']!=owner or row['name']!=original['name']or row['originalSignature']!=signature or row['returnType']!=native_type_name(original['returnTypeContract'])or row['flags']!=original['flags']or row['implementationFlags']!=original['iflags']or row['hasThis']!=(not bool(original['flags']&0x10))or row['parameters']!=parameters or row['genericParameters']or original['genericParameters']:raise ValueError('Original game API native/Cecil signature/flags/defaults differ')
+        if not row['requiredSourceCalls']or any(c['callSignature']!=signature for c in row['requiredSourceCalls']):raise ValueError('Actual game callsite does not bind original dependency API')
+        bindings.append({'originalToken':row['originalToken'],'methodIndex':original['methodIndex'],'signature':signature,'nativeVA':original['nativeVA'],'sourceCalls':row['requiredSourceCalls']})
+    return {'status':'passed','requiredApis':5,'nativeDeclarations':len(by_token),'bindings':bindings}
+
+
+def game_api_contracts(out,native):
+    script=ROOT/'tools/inspect_renderstack_resampling_game_apis.ps1';assembly=ROOT/'out/managed/VerifyRenderStackResampling/Release/net9.0/GameAssembly.RenderStackResampling.Verification.dll'
+    consumed=[identity(script),identity(assembly)];path=out/'game-apis.json'
+    run(['pwsh','-NoProfile','-File',str(script),'-CecilPath',str(GAME/'SPT_Runtime/Mono.Cecil.dll'),'-OriginalPath',str(GAME/'IL2CPP Dump/DummyDll/RenderStack.dll'),'-RecoveredPath',str(assembly),'-OutputPath',str(path)],out/'game-apis.log')
+    raw=path.read_bytes();record=identity(path)
+    if hashlib.sha256(raw).hexdigest()!=record['sha256']:raise ValueError('Consumed original game API JSON changed at parse')
+    consumed.append(record);report=json.loads(raw.decode('utf-8-sig'));binding=bind_game_apis(report,native);check_identities(consumed)
+    return report,binding,consumed
+
+
 def check_native(native):
     binary=Path(native['binary']['path']).read_bytes();metadata=Path(native['metadata']['path']).read_bytes();count=0
     if hashlib.sha256(binary).hexdigest()!=native['binary']['sha256']or hashlib.sha256(metadata).hexdigest()!=native['metadata']['sha256']:raise ValueError('Original PE/metadata identity differs')
@@ -213,7 +238,8 @@ def check_native(native):
     for enum in native['engineEnumLiterals']:
         for value in enum['values']:check(value,metadata,offset='metadataFileOffset',key='rawBytes',sha='unused')
     for usage in native['metadataUsageSlots']:check(usage)
-    for row in [m for b in bodies for m in b['mappings']]+retained['retainedCallBindings']['direct']+retained['retainedCallBindings']['generic']+native['numericBoundary']['originalApis']:
+    for row in native['gameDependencyApis']:check(row['metadataRow'],metadata,offset='metadataFileOffset',key='rawBytes')
+    for row in [m for b in bodies for m in b['mappings']]+retained['retainedCallBindings']['direct']+retained['retainedCallBindings']['generic']+native['numericBoundary']['originalApis']+native['gameDependencyApis']:
         target=row.get('nativeVA',row.get('va'));offset=row['pointerFileOffset']
         if struct.unpack_from('<Q',binary,offset)[0]!=int(target,16):raise ValueError('Original module method pointer association differs')
         count+=1
@@ -255,7 +281,7 @@ def check_native(native):
     return bodies,count
 
 
-def negative_guards(original,recovered,native,texts,consumed):
+def negative_guards(original,recovered,native,texts,consumed,game_apis):
     passed=[]
     def reject(label,fn):
         try:fn()
@@ -288,6 +314,9 @@ def negative_guards(original,recovered,native,texts,consumed):
     for low,(name,_)in INITIALIZERS.items():
         changed=dict(texts);changed[name]=re.sub(r'(// Original initializer token=0x'+format(0x06000000|low,'08X')+r' nativeRVA=)0x[0-9A-Fa-f]+',r'\g<1>0x0',changed[name]);reject('implicit initializer RVA '+format(low,'X'),lambda:validate_source(changed,native))
     changed=copy.deepcopy(consumed['verifierAssembly']);changed['sha256']='0'*64;reject('consumed declaration identity drift',lambda:check_identities([changed]))
+    changed=copy.deepcopy(game_apis);next(r for r in changed['apis']if r['name']=='Release')['originalSignature']='System.Void RenderStackStructure.Core.DynamicRenderTarget::Dispose()';reject('invented original game cleanup API',lambda:bind_game_apis(changed,native))
+    changed=copy.deepcopy(game_apis);next(r for r in changed['apis']if r['name']=='Release')['requiredSourceCalls'][0]['callSignature']='System.Void RenderStackStructure.Core.DynamicRenderTarget::Dispose()';reject('invented actual game cleanup callsite',lambda:bind_game_apis(changed,native))
+    changed=copy.deepcopy(native);next(r for r in changed['gameDependencyApis']if r['name']=='Release')['flags']=0;reject('native dependency API flags',lambda:bind_game_apis(game_apis,changed))
     changed=copy.deepcopy(native);changed['numericBoundary']['originalApis'][0]['method']='Round';reject('wrong numeric API identity',lambda:check_native(changed))
     changed=copy.deepcopy(native);changed['internalCallCacheBindings'][0]['matchedCacheVA']='0x0';reject('ICALL cache identity',lambda:check_native(changed))
     changed=copy.deepcopy(native);changed['internalCallBindings']['keys'][0]['canonicalOriginalApi']['method']='invented';reject('ICALL canonical API declaration',lambda:check_native(changed))
@@ -308,7 +337,7 @@ def inputs():
             for name in names:
                 target=ROOT/'tools'/((name or'').split('.')[0]+'.py')
                 if target.is_file()and target.resolve()not in readers:pending.append(target)
-    files=list(readers)+[PROJECT,ROOT/'Directory.Build.props',ROOT/'tools/read_global_events_contracts.ps1',ROOT/'tools/Prepare-AnimationReferences.ps1',ROOT/'evidence/registration-feasibility.json',GAME/'GameAssembly.dll',GAME/'EscapeFromTarkov_Data/il2cpp_data/Metadata/global-metadata.dat',GAME/'IL2CPP Dump/DummyDll/RenderStack.dll',GAME/'SPT_Runtime/Mono.Cecil.dll',GAME/'BepInEx/core/Iced.dll']
+    files=list(readers)+[PROJECT,ROOT/'Directory.Build.props',ROOT/'tools/read_global_events_contracts.ps1',ROOT/'tools/inspect_renderstack_resampling_game_apis.ps1',ROOT/'tools/Prepare-AnimationReferences.ps1',ROOT/'evidence/registration-feasibility.json',GAME/'GameAssembly.dll',GAME/'EscapeFromTarkov_Data/il2cpp_data/Metadata/global-metadata.dat',GAME/'IL2CPP Dump/DummyDll/RenderStack.dll',GAME/'SPT_Runtime/Mono.Cecil.dll',GAME/'BepInEx/core/Iced.dll']
     files += [(FOLDER/r.attrib['Include']).resolve()for r in ET.parse(PROJECT).getroot().iter('Compile')]
     header=Path(r'F:\Unity\Editor\6000.5.7f1\Editor\Data\il2cpp\libil2cpp')
     files += [header/p for p in ['il2cpp-blob.h','il2cpp-class-internals.h','il2cpp-metadata.h','vm/GlobalMetadata.cpp','vm-utils/BlobReader.cpp']]
@@ -328,7 +357,8 @@ def main():
         if not match or int(match[1])<210:raise ValueError('Focused actual-source behavior marker/count absent')
         runs.append({'configuration':config,'status':'passed','checks':int(match[1]),'log':identity(log)})
     original,recovered,consumed=read_contracts(out,native);contract=compare_contracts(original,recovered,native);bindings=bind_native(original,native)
-    snapshot=copy.deepcopy([original,recovered]);guards=negative_guards(original,recovered,native,texts,consumed);compare_contracts(original,recovered,native)
+    game_apis,game_bindings,game_inputs=game_api_contracts(out,native);generated+=game_inputs
+    snapshot=copy.deepcopy([original,recovered]);guards=negative_guards(original,recovered,native,texts,consumed,game_apis);compare_contracts(original,recovered,native)
     if snapshot!=[original,recovered]:raise ValueError('Contract comparison mutated raw original/recovered input')
     methods=[];new=set(BODIES)|set(INITIALIZERS)
     for token in sorted(0x06000000|low for low in new):
@@ -345,7 +375,8 @@ def main():
         'sourceFiles':[{'sourceFile':path,'sha256':identity(ROOT/'src/RenderStack'/path)['sha256']}for path in SOURCES.values()],
         'counts':{'newMethods':30,'retainedReviewedLeaves':11,'completeTypes':6,'declarationTypes':6,'declarationMethods':41,'fields':36,'literalFields':5,'nativeEntries':38,'nativeFragments':45,'checkedRawRanges':ranges},
         'contractComparison':{'status':'passed',**contract,'nativeOriginalBindings':bindings,**consumed,'readerTemplate':identity(ROOT/'tools/read_global_events_contracts.ps1'),'originalAssembly':identity(GAME/'IL2CPP Dump/DummyDll/RenderStack.dll'),'cecil':identity(GAME/'SPT_Runtime/Mono.Cecil.dll')},
-        'managedVerification':{'project':str(PROJECT.relative_to(ROOT)),'runs':runs},'mutationGuards':{'status':'passed','guards':guards},'verificationInputs':before,'generatedInputsRechecked':generated,
+        'managedVerification':{'project':str(PROJECT.relative_to(ROOT)),'runs':runs},'originalGameDependencyApis':game_bindings,'fidelityCorrection':'Supersampling target cleanup calls original DynamicRenderTarget.Release (inlined ReleaseAndDestroyRt native1787), replacing an unsupported Dispose spelling previously accepted by a recording fixture. Actual-source integration exposed the API gap; strict original native/Cecil/actual-callsite binding now rejects invented dependency members. No promotion delta.',
+        'mutationGuards':{'status':'passed','guards':guards},'verificationInputs':before,'generatedInputsRechecked':generated,
         'inputConsistency':'All permanent PE/metadata/registration/runtime-header/BlobReader/readers/EH/ICALL helpers/annotation/Prepare/DummyDLL/Cecil/Iced/project/fixture/actual-source inputs are snapshotted before native collection and rechecked after managed declarations and negative guards. All retained raw code/field tables/module slots/defaults/literals/numeric wrapper ranges rebind before and after.',
         'limitations':['No original native, engine, client or GPU code executes, and shader algorithms or rendered pixel equivalence are not recovered.',
             'Context, TargetPool, DynamicRenderTarget, Utils and engine APIs are explicit recording boundaries in this focused verifier. Caller command/resource/publication order and selected controlled failures are established; native allocators, Unity serialization/lifetime, BCL Random internal implementation and arbitrary external scheduling remain unclaimed.',

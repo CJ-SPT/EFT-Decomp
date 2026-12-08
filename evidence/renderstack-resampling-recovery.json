@@ -15,13 +15,13 @@
   },
   "nativeEvidence": {
     "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-resampling-native.json",
-    "bytes": 463860,
-    "sha256": "370759de243610350e2ba45f663d5f9cc10adfd750e28e5ba35f24590d5445f7"
+    "bytes": 476599,
+    "sha256": "799a58a9515fbba3ef0e31fa5fe1908a7c84ec5dcd57b36769243abd6fa8031f"
   },
   "proofTool": {
     "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_resampling_recovery.py",
-    "bytes": 36127,
-    "sha256": "18d74043cb366d5eb128325247be67598eb6be40587bb7bbabae9f80eac464b6"
+    "bytes": 40561,
+    "sha256": "5a6874c8584740d190e87c30065b6cea9dc7e05025a722d988dddd5b5db62e93"
   },
   "methods": [
     {
@@ -852,7 +852,7 @@
     },
     {
       "sourceFile": "RenderStackStructure/SuperSampling/SuperSamplingUpscaler.cs",
-      "sha256": "10d4213a83482ce3306fa837f30f68793538c2feaa12c23cdf5b1090530fcc3c"
+      "sha256": "69adf07fffce1c3b234719b3a378f5ee4adec9171ddb4a4792306b91854ecb8c"
     },
     {
       "sourceFile": "RenderStackStructure/UpscalerInput.cs",
@@ -869,7 +869,7 @@
     "literalFields": 5,
     "nativeEntries": 38,
     "nativeFragments": 45,
-    "checkedRawRanges": 360
+    "checkedRawRanges": 376
   },
   "contractComparison": {
     "status": "passed",
@@ -1226,12 +1226,12 @@
     "verifierAssembly": {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackResampling\\Release\\net9.0\\GameAssembly.RenderStackResampling.Verification.dll",
       "bytes": 52224,
-      "sha256": "f4b3d9909e544a8dd28f8121a1ea0b17c89560e433c57a54a9763defe116ba95"
+      "sha256": "d84d78e6753700c38a197771bf8516189ce4fdb5d34fcf8aefb2e3eee1764def"
     },
     "retainedContracts": {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-resampling\\final\\contracts.json",
       "bytes": 169956,
-      "sha256": "0e4c25a3a933a36996af89272b9dd0dfef7f1de8a6b143eb42629a9b6cc32e99"
+      "sha256": "e25c2b708bcf71ecaa5b988eacc310d0ad0f2f930670ecccb5d0d3f10df5bd03"
     },
     "readerTemplate": {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
@@ -1274,6 +1274,166 @@
       }
     ]
   },
+  "originalGameDependencyApis": {
+    "status": "passed",
+    "requiredApis": 5,
+    "nativeDeclarations": 8,
+    "bindings": [
+      {
+        "originalToken": "0x0600188F",
+        "methodIndex": 124112,
+        "signature": "System.Void RenderStackStructure.Core.DynamicRenderTarget::.ctor(System.String,UnityEngine.RenderTextureFormat,UnityEngine.Vector2Int)",
+        "nativeVA": "0x184A765B0",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x06001784",
+            "callerLogicalOwner": "RenderStackStructure.SuperSampling.SuperSamplingUpscaler",
+            "callerSignature": "System.Void RenderStackStructure.SuperSampling.SuperSamplingUpscaler::.ctor(RenderStackStructure.SuperSampling.SuperSamplingSettings,RenderStackStructure.Core.FeatureContext)",
+            "ilOffset": "0x0078",
+            "opcode": "newobj",
+            "callSignature": "System.Void RenderStackStructure.Core.DynamicRenderTarget::.ctor(System.String,UnityEngine.RenderTextureFormat,UnityEngine.Vector2Int)"
+          },
+          {
+            "callerOriginalToken": "0x06001784",
+            "callerLogicalOwner": "RenderStackStructure.SuperSampling.SuperSamplingUpscaler",
+            "callerSignature": "System.Void RenderStackStructure.SuperSampling.SuperSamplingUpscaler::.ctor(RenderStackStructure.SuperSampling.SuperSamplingSettings,RenderStackStructure.Core.FeatureContext)",
+            "ilOffset": "0x0094",
+            "opcode": "newobj",
+            "callSignature": "System.Void RenderStackStructure.Core.DynamicRenderTarget::.ctor(System.String,UnityEngine.RenderTextureFormat,UnityEngine.Vector2Int)"
+          }
+        ]
+      },
+      {
+        "originalToken": "0x06001890",
+        "methodIndex": 124113,
+        "signature": "System.Void RenderStackStructure.Core.DynamicRenderTarget::ReCreate(UnityEngine.Vector2Int)",
+        "nativeVA": "0x184A76740",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x06001786",
+            "callerLogicalOwner": "RenderStackStructure.SuperSampling.SuperSamplingUpscaler",
+            "callerSignature": "System.Void RenderStackStructure.SuperSampling.SuperSamplingUpscaler::Render(RenderStackStructure.Core.FeatureContext)",
+            "ilOffset": "0x003A",
+            "opcode": "callvirt",
+            "callSignature": "System.Void RenderStackStructure.Core.DynamicRenderTarget::ReCreate(UnityEngine.Vector2Int)"
+          },
+          {
+            "callerOriginalToken": "0x06001788",
+            "callerLogicalOwner": "RenderStackStructure.SuperSampling.SuperSamplingUpscaler",
+            "callerSignature": "System.Void RenderStackStructure.SuperSampling.SuperSamplingUpscaler::NotifySizeChanged(UnityEngine.Vector2Int)",
+            "ilOffset": "0x002B",
+            "opcode": "callvirt",
+            "callSignature": "System.Void RenderStackStructure.Core.DynamicRenderTarget::ReCreate(UnityEngine.Vector2Int)"
+          },
+          {
+            "callerOriginalToken": "0x06001788",
+            "callerLogicalOwner": "RenderStackStructure.SuperSampling.SuperSamplingUpscaler",
+            "callerSignature": "System.Void RenderStackStructure.SuperSampling.SuperSamplingUpscaler::NotifySizeChanged(UnityEngine.Vector2Int)",
+            "ilOffset": "0x0037",
+            "opcode": "callvirt",
+            "callSignature": "System.Void RenderStackStructure.Core.DynamicRenderTarget::ReCreate(UnityEngine.Vector2Int)"
+          }
+        ]
+      },
+      {
+        "originalToken": "0x06001894",
+        "methodIndex": 124117,
+        "signature": "System.Void RenderStackStructure.Core.DynamicRenderTarget::Release()",
+        "nativeVA": "0x184A769F0",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x06001787",
+            "callerLogicalOwner": "RenderStackStructure.SuperSampling.SuperSamplingUpscaler",
+            "callerSignature": "System.Void RenderStackStructure.SuperSampling.SuperSamplingUpscaler::Dispose()",
+            "ilOffset": "0x0028",
+            "opcode": "call",
+            "callSignature": "System.Void RenderStackStructure.Core.DynamicRenderTarget::Release()"
+          },
+          {
+            "callerOriginalToken": "0x06001787",
+            "callerLogicalOwner": "RenderStackStructure.SuperSampling.SuperSamplingUpscaler",
+            "callerSignature": "System.Void RenderStackStructure.SuperSampling.SuperSamplingUpscaler::Dispose()",
+            "ilOffset": "0x0039",
+            "opcode": "call",
+            "callSignature": "System.Void RenderStackStructure.Core.DynamicRenderTarget::Release()"
+          }
+        ]
+      },
+      {
+        "originalToken": "0x06001892",
+        "methodIndex": 124115,
+        "signature": "UnityEngine.Rendering.RenderTargetIdentifier RenderStackStructure.Core.DynamicRenderTarget::op_Implicit(RenderStackStructure.Core.DynamicRenderTarget)",
+        "nativeVA": "0x184A768D0",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600178A",
+            "callerLogicalOwner": "RenderStackStructure.SuperSampling.SuperSamplingUpscaler",
+            "callerSignature": "System.Void RenderStackStructure.SuperSampling.SuperSamplingUpscaler::Upscale(RenderStackStructure.Core.DynamicRenderTarget,RenderStackStructure.Core.DynamicRenderTarget,UnityEngine.Material)",
+            "ilOffset": "0x001A",
+            "opcode": "call",
+            "callSignature": "UnityEngine.Rendering.RenderTargetIdentifier RenderStackStructure.Core.DynamicRenderTarget::op_Implicit(RenderStackStructure.Core.DynamicRenderTarget)"
+          },
+          {
+            "callerOriginalToken": "0x0600178A",
+            "callerLogicalOwner": "RenderStackStructure.SuperSampling.SuperSamplingUpscaler",
+            "callerSignature": "System.Void RenderStackStructure.SuperSampling.SuperSamplingUpscaler::Upscale(RenderStackStructure.Core.DynamicRenderTarget,RenderStackStructure.Core.DynamicRenderTarget,UnityEngine.Material)",
+            "ilOffset": "0x006A",
+            "opcode": "call",
+            "callSignature": "UnityEngine.Rendering.RenderTargetIdentifier RenderStackStructure.Core.DynamicRenderTarget::op_Implicit(RenderStackStructure.Core.DynamicRenderTarget)"
+          },
+          {
+            "callerOriginalToken": "0x0600178A",
+            "callerLogicalOwner": "RenderStackStructure.SuperSampling.SuperSamplingUpscaler",
+            "callerSignature": "System.Void RenderStackStructure.SuperSampling.SuperSamplingUpscaler::Upscale(RenderStackStructure.Core.DynamicRenderTarget,RenderStackStructure.Core.DynamicRenderTarget,UnityEngine.Material)",
+            "ilOffset": "0x00AF",
+            "opcode": "call",
+            "callSignature": "UnityEngine.Rendering.RenderTargetIdentifier RenderStackStructure.Core.DynamicRenderTarget::op_Implicit(RenderStackStructure.Core.DynamicRenderTarget)"
+          },
+          {
+            "callerOriginalToken": "0x0600178A",
+            "callerLogicalOwner": "RenderStackStructure.SuperSampling.SuperSamplingUpscaler",
+            "callerSignature": "System.Void RenderStackStructure.SuperSampling.SuperSamplingUpscaler::Upscale(RenderStackStructure.Core.DynamicRenderTarget,RenderStackStructure.Core.DynamicRenderTarget,UnityEngine.Material)",
+            "ilOffset": "0x00C5",
+            "opcode": "call",
+            "callSignature": "UnityEngine.Rendering.RenderTargetIdentifier RenderStackStructure.Core.DynamicRenderTarget::op_Implicit(RenderStackStructure.Core.DynamicRenderTarget)"
+          },
+          {
+            "callerOriginalToken": "0x0600178B",
+            "callerLogicalOwner": "RenderStackStructure.SuperSampling.SuperSamplingUpscaler",
+            "callerSignature": "System.Void RenderStackStructure.SuperSampling.SuperSamplingUpscaler::Downscale(RenderStackStructure.Core.DynamicRenderTarget,RenderStackStructure.Core.DynamicRenderTarget,UnityEngine.Material)",
+            "ilOffset": "0x000F",
+            "opcode": "call",
+            "callSignature": "UnityEngine.Rendering.RenderTargetIdentifier RenderStackStructure.Core.DynamicRenderTarget::op_Implicit(RenderStackStructure.Core.DynamicRenderTarget)"
+          },
+          {
+            "callerOriginalToken": "0x0600178B",
+            "callerLogicalOwner": "RenderStackStructure.SuperSampling.SuperSamplingUpscaler",
+            "callerSignature": "System.Void RenderStackStructure.SuperSampling.SuperSamplingUpscaler::Downscale(RenderStackStructure.Core.DynamicRenderTarget,RenderStackStructure.Core.DynamicRenderTarget,UnityEngine.Material)",
+            "ilOffset": "0x0025",
+            "opcode": "call",
+            "callSignature": "UnityEngine.Rendering.RenderTargetIdentifier RenderStackStructure.Core.DynamicRenderTarget::op_Implicit(RenderStackStructure.Core.DynamicRenderTarget)"
+          }
+        ]
+      },
+      {
+        "originalToken": "0x06001891",
+        "methodIndex": 124114,
+        "signature": "UnityEngine.RenderTexture RenderStackStructure.Core.DynamicRenderTarget::op_Implicit(RenderStackStructure.Core.DynamicRenderTarget)",
+        "nativeVA": "0x180C02640",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x06001786",
+            "callerLogicalOwner": "RenderStackStructure.SuperSampling.SuperSamplingUpscaler",
+            "callerSignature": "System.Void RenderStackStructure.SuperSampling.SuperSamplingUpscaler::Render(RenderStackStructure.Core.FeatureContext)",
+            "ilOffset": "0x005E",
+            "opcode": "call",
+            "callSignature": "UnityEngine.RenderTexture RenderStackStructure.Core.DynamicRenderTarget::op_Implicit(RenderStackStructure.Core.DynamicRenderTarget)"
+          }
+        ]
+      }
+    ]
+  },
+  "fidelityCorrection": "Supersampling target cleanup calls original DynamicRenderTarget.Release (inlined ReleaseAndDestroyRt native1787), replacing an unsupported Dispose spelling previously accepted by a recording fixture. Actual-source integration exposed the API gap; strict original native/Cecil/actual-callsite binding now rejects invented dependency members. No promotion delta.",
   "mutationGuards": {
     "status": "passed",
     "guards": [
@@ -1374,6 +1534,18 @@
         "status": "rejected"
       },
       {
+        "name": "invented original game cleanup API",
+        "status": "rejected"
+      },
+      {
+        "name": "invented actual game cleanup callsite",
+        "status": "rejected"
+      },
+      {
+        "name": "native dependency API flags",
+        "status": "rejected"
+      },
+      {
         "name": "wrong numeric API identity",
         "status": "rejected"
       },
@@ -1401,54 +1573,14 @@
   },
   "verificationInputs": [
     {
-      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_resampling_recovery.py",
-      "bytes": 36127,
-      "sha256": "18d74043cb366d5eb128325247be67598eb6be40587bb7bbabae9f80eac464b6"
-    },
-    {
-      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_metadata107.py",
-      "bytes": 23121,
-      "sha256": "e78f11bfc91f0953bf21d9eef02ee29e75f1415884fee910b35a2dbcc964249d"
-    },
-    {
-      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_pool_tools_behavior.py",
-      "bytes": 16926,
-      "sha256": "58ecc063ba8f206bd326da380c2cbfe3b00037fab67738aa17bfd139d3e0e23d"
-    },
-    {
-      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_runtime_startup.py",
-      "bytes": 22186,
-      "sha256": "b43b645c2ff40f529ff0d3248c02236fa17fc43d31aff6a694b714fc305f1e93"
-    },
-    {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_registration.py",
       "bytes": 18592,
       "sha256": "51764729135a1c3a272e3adbee81d0c9243bee5fc9015e0d1a9da842e0b6fd6c"
     },
     {
-      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_buffers_recovery.py",
-      "bytes": 16306,
-      "sha256": "4a5718837982f0d682179c2302fb8893469b3656b24752b642e440992cc7ffb0"
-    },
-    {
-      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_type_contracts.py",
-      "bytes": 37495,
-      "sha256": "e86caec0a280c492feab04ecee6153c995bc03673e0d7118d7f79d13c6eb7235"
-    },
-    {
-      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_simple_methods.py",
-      "bytes": 13702,
-      "sha256": "94cea62a777a1d7e989dd10ea154b532d1cf4d6ee9d1b377df201b2fa51c9a67"
-    },
-    {
-      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_resampling_dependencies.py",
-      "bytes": 3529,
-      "sha256": "e0daf9aa689b53281d4be280e8798d35754099fcb022ed6f126005a682a79a2e"
-    },
-    {
-      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_rendering_profile_recovery.py",
-      "bytes": 35957,
-      "sha256": "76ea1e22dd32b27923e867f62bd2be94f136e0d1416b26fcaf2b0d2622bbf4c3"
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_leaf_accessors.py",
+      "bytes": 17622,
+      "sha256": "0aacfeca7d6ebd8496a9574cbbdd803136ce620331756b5922b67f985a8dbb93"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\recover_renderstack_volumes.py",
@@ -1456,14 +1588,39 @@
       "sha256": "bb35268a970447cac641ac7b0196ded11d76cfc4848ca6a7b22a607a3821d69d"
     },
     {
-      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_rendering_profile_source.py",
-      "bytes": 3380,
-      "sha256": "5c5810ff5ca1f4168def38109360693d32c2a8f063060c79e0071980951ee5c8"
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_simple_methods.py",
+      "bytes": 13702,
+      "sha256": "94cea62a777a1d7e989dd10ea154b532d1cf4d6ee9d1b377df201b2fa51c9a67"
     },
     {
-      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_constant_buffer_dependencies.py",
-      "bytes": 7178,
-      "sha256": "176a99277e6b22da56b757e64ab2ff81aa214a6b4aed8dbd1d38bcecbdfe3b7d"
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_resampling_source.py",
+      "bytes": 13235,
+      "sha256": "58c5eed31e04fac04e87521c0161ec48ac49510e379e5d3c5220e69851eead89"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_rendering_profile_recovery.py",
+      "bytes": 35957,
+      "sha256": "76ea1e22dd32b27923e867f62bd2be94f136e0d1416b26fcaf2b0d2622bbf4c3"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_runtime_startup.py",
+      "bytes": 22186,
+      "sha256": "b43b645c2ff40f529ff0d3248c02236fa17fc43d31aff6a694b714fc305f1e93"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_type_contracts.py",
+      "bytes": 37495,
+      "sha256": "e86caec0a280c492feab04ecee6153c995bc03673e0d7118d7f79d13c6eb7235"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_buffers_recovery.py",
+      "bytes": 16306,
+      "sha256": "4a5718837982f0d682179c2302fb8893469b3656b24752b642e440992cc7ffb0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_metadata107.py",
+      "bytes": 23121,
+      "sha256": "e78f11bfc91f0953bf21d9eef02ee29e75f1415884fee910b35a2dbcc964249d"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_camera_renderer_eh.py",
@@ -1476,24 +1633,39 @@
       "sha256": "12fd942c6ae253f8883056679006cd5928367d469ac352d9bdfa1146cf666e52"
     },
     {
-      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_resampling_source.py",
-      "bytes": 13235,
-      "sha256": "ad1d2b02834a372e60bda2bd9c5ac801836220883127fe3dd9307efd9a7d433c"
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_pool_tools_behavior.py",
+      "bytes": 16926,
+      "sha256": "58ecc063ba8f206bd326da380c2cbfe3b00037fab67738aa17bfd139d3e0e23d"
     },
     {
-      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_resampling.py",
-      "bytes": 43021,
-      "sha256": "a695b23f410298550991c20ce19eb1f46b999ecc1463dfaad0aed9fc5cc6faff"
-    },
-    {
-      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_leaf_accessors.py",
-      "bytes": 17622,
-      "sha256": "0aacfeca7d6ebd8496a9574cbbdd803136ce620331756b5922b67f985a8dbb93"
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_resampling_dependencies.py",
+      "bytes": 3529,
+      "sha256": "e0daf9aa689b53281d4be280e8798d35754099fcb022ed6f126005a682a79a2e"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_camera_resources_dependencies.py",
       "bytes": 17665,
       "sha256": "0c7afb533dc2d3db7bc9f1d499a1179192f66f8a0f9f12e405431f72c51fed37"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_rendering_profile_source.py",
+      "bytes": 3380,
+      "sha256": "5c5810ff5ca1f4168def38109360693d32c2a8f063060c79e0071980951ee5c8"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_resampling_recovery.py",
+      "bytes": 40561,
+      "sha256": "5a6874c8584740d190e87c30065b6cea9dc7e05025a722d988dddd5b5db62e93"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_constant_buffer_dependencies.py",
+      "bytes": 7178,
+      "sha256": "176a99277e6b22da56b757e64ab2ff81aa214a6b4aed8dbd1d38bcecbdfe3b7d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_resampling.py",
+      "bytes": 44339,
+      "sha256": "c6df590956ed51dfacd6302f9a3b3bbba9a86ce90da41064b59d52d6ce610837"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-resampling\\VerifyRenderStackResampling.csproj",
@@ -1509,6 +1681,11 @@
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
       "bytes": 3111,
       "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_resampling_game_apis.ps1",
+      "bytes": 7257,
+      "sha256": "f1445f313ed22b4ff1d9c96deca93ab55f58e86a3cccbbdee42f490f68aa65d4"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\Prepare-AnimationReferences.ps1",
@@ -1568,7 +1745,7 @@
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\SuperSampling\\SuperSamplingUpscaler.cs",
       "bytes": 14704,
-      "sha256": "10d4213a83482ce3306fa837f30f68793538c2feaa12c23cdf5b1090530fcc3c"
+      "sha256": "69adf07fffce1c3b234719b3a378f5ee4adec9171ddb4a4792306b91854ecb8c"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\UpscalerInput.cs",
@@ -1602,13 +1779,13 @@
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-resampling\\Fixtures.cs",
-      "bytes": 14970,
-      "sha256": "896cf95a8727669e11ddfcaccf0338e87b61207b4f6277768eda5ee77c708da1"
+      "bytes": 14956,
+      "sha256": "17d9cd3ff00709aaaa248b15c346692816b4d31b1a68e46cd9138af4babdf81f"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-resampling\\Program.cs",
       "bytes": 30171,
-      "sha256": "8094eaa6580fb6db9a0e257fb5bbf3995b916ed6fa6843b0567bdd730eb8aef2"
+      "sha256": "c4aebe98eaceff84f9862022682689f61a2eae170335f62fbfbdb0621c268d66"
     },
     {
       "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
@@ -1674,8 +1851,8 @@
   "generatedInputsRechecked": [
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_resampling.py",
-      "bytes": 43021,
-      "sha256": "a695b23f410298550991c20ce19eb1f46b999ecc1463dfaad0aed9fc5cc6faff"
+      "bytes": 44339,
+      "sha256": "c6df590956ed51dfacd6302f9a3b3bbba9a86ce90da41064b59d52d6ce610837"
     },
     {
       "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
@@ -1796,6 +1973,21 @@
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-resampling\\native\\numeric-boundaries\\decode_iced.ps1",
       "bytes": 1724,
       "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_resampling_game_apis.ps1",
+      "bytes": 7257,
+      "sha256": "f1445f313ed22b4ff1d9c96deca93ab55f58e86a3cccbbdee42f490f68aa65d4"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackResampling\\Release\\net9.0\\GameAssembly.RenderStackResampling.Verification.dll",
+      "bytes": 52224,
+      "sha256": "d84d78e6753700c38a197771bf8516189ce4fdb5d34fcf8aefb2e3eee1764def"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-resampling\\final\\game-apis.json",
+      "bytes": 13555,
+      "sha256": "8ea161f763926b89fe3abfd0d912acba77ba909d14fb937f3f32e251b3fa7136"
     }
   ],
   "inputConsistency": "All permanent PE/metadata/registration/runtime-header/BlobReader/readers/EH/ICALL helpers/annotation/Prepare/DummyDLL/Cecil/Iced/project/fixture/actual-source inputs are snapshotted before native collection and rechecked after managed declarations and negative guards. All retained raw code/field tables/module slots/defaults/literals/numeric wrapper ranges rebind before and after.",

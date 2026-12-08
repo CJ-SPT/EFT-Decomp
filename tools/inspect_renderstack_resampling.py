@@ -552,6 +552,18 @@ def collect():
             virtual_apis.append({**m,'declaringTypeIndex':m['declaringType'],'declaringType':typ['namespace']+'.'+typ['name'],'methodIndex':index,
                 'returnTypeContract':c.describe_type(m['returnType']),
                 'parameters':[{**p,'typeContract':c.describe_type(p['typeIndex'])}for p in method_parameters(c.tables['parameters'],m)]})
+    game_apis=[]
+    dependency=next(t for t in c.tables['typeDefinitions']if t['namespace']=='RenderStackStructure.Core'and t['name']=='DynamicRenderTarget')
+    section=c.meta['sections']['methods'];stride=section['size']//section['count']
+    module=c.modules['RenderStack.dll'];module_start=pe.offset(int(module['methodPointers'],16),module['methodPointerCount']*8)
+    for index in range(dependency['methodStart'],dependency['methodStart']+dependency['method_count']):
+        m=c.tables['methods'][index];position=module_start+((m['token']&0xffffff)-1)*8;address=pe.q(position)
+        row_position=section['offset']+index*stride;row=c.metadata[row_position:row_position+stride]
+        game_apis.append({'methodIndex':index,**m,'owner':'RenderStackStructure.Core.DynamicRenderTarget','image':'RenderStack.dll',
+            'returnTypeContract':enrich(c.describe_type(m['returnType'])),'genericParameters':generics(m['genericContainerIndex']),
+            'parameters':[{**p,'typeContract':enrich(c.describe_type(p['typeIndex']))}for p in method_parameters(c.tables['parameters'],m)],
+            'nativeVA':f'0x{address:X}','pointerFileOffset':position,
+            'metadataRow':{'metadataFileOffset':row_position,'rawBytes':row.hex(),'sha256':hashlib.sha256(row).hexdigest()}})
     report={'schemaVersion':1,'scope':'RenderStack resampling and direct-helper declarations with complete registered native CFGs, engine ICALL identities, defaults and unwind context; no execution.',
         'binary':identity(binary),'metadata':identity(metadata),'registration':identity(registration),
         'readerInputs':[identity(Path(__file__)),identity(header),identity(header.parent/'vm/GlobalMetadata.cpp'),
@@ -559,7 +571,7 @@ def collect():
             identity(GAME/'BepInEx/core/Iced.dll'),identity(support_helper),icalls['decoder']]+[identity(ROOT/'tools'/name) for name in [
                 'inspect_buffers_recovery.py','inspect_pool_tools_behavior.py','inspect_runtime_startup.py',
                 'inspect_type_contracts.py','inspect_metadata107.py','inspect_registration.py','inspect_renderstack_constant_buffer_dependencies.py','inspect_renderstack_camera_resources_dependencies.py','inspect_renderstack_camera_renderer_eh.py','inspect_renderstack_resampling_dependencies.py']],
-        'virtualApiContracts':virtual_apis,'numericBoundary':numeric,'assemblyImage':image,'assemblyIdentity':c.assembly_identity(image),'declarations':declarations,'parameterDefaults':parameter_defaults,
+        'virtualApiContracts':virtual_apis,'gameDependencyApis':game_apis,'numericBoundary':numeric,'assemblyImage':image,'assemblyIdentity':c.assembly_identity(image),'declarations':declarations,'parameterDefaults':parameter_defaults,
         'nativeBodies':[{k:v for k,v in b.items() if k not in {'bytesHex','instructions','mappings'}}|{
             'methodIndices':sorted({m['methodDefinitionIndex'] for m in b['mappings']}),'mappingCount':len(b['mappings'])} for b in bodies],
         'retainedNativeAnalysis':identity(retained),

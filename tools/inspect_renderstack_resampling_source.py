@@ -57,8 +57,8 @@ if (IsNeedToRecreate(size))
 UpscalerInput.Capture(_superSamplingBuffer, _camera, LowResTarget);
 Resample(LowResTarget, HighResTarget, _material);'''),
 0x1787:('SuperSamplingUpscaler','''_featureContext.RemoveCommandBuffer(_superSamplingSettings.InjectionPoint, _superSamplingBuffer);
-LowResTarget?.Dispose();
-HighResTarget?.Dispose();
+LowResTarget?.Release();
+HighResTarget?.Release();
 _superSamplingBuffer?.Dispose();
 RemoveResampledBuffers();
 RenderStackStructure.Utils.RenderStackUtils.SafeDestroy(_material);'''),

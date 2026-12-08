@@ -403,12 +403,12 @@ internal static class Program
             Reset();
             upscaler.Dispose();
             Check(
-                low.Disposed && high.Disposed && command.Disposed && context.Buffers.Count == 0 && context.Camera.Buffers.Count == 0,
+                low.Released && high.Released && command.Disposed && context.Buffers.Count == 0 && context.Camera.Buffers.Count == 0,
                 "upscaler complete disposal"
             );
             Check(
-                Boundary.Calls.IndexOf("target.dispose:SuperSampling Source Target")
-                    < Boundary.Calls.IndexOf("target.dispose:SuperSampling Destination Target")
+                Boundary.Calls.IndexOf("target.release:SuperSampling Source Target")
+                    < Boundary.Calls.IndexOf("target.release:SuperSampling Destination Target")
                     && Boundary.Calls.Last() == "utils.destroy",
                 "low then high then commands then material"
             );
@@ -534,7 +534,7 @@ internal static class Program
             Check(
                 Boundary.Calls.Last() == failure
                     && !Boundary.Calls.Contains("utils.destroy")
-                    && !Boundary.Calls.Any(value => value.StartsWith("target.dispose:")),
+                    && !Boundary.Calls.Any(value => value.StartsWith("target.release:")),
                 "sampling factory adds no cleanup"
             );
         }
@@ -628,8 +628,8 @@ internal static class Program
             string stage in new[]
             {
                 "context.remove",
-                "target.dispose:SuperSampling Source Target",
-                "target.dispose:SuperSampling Destination Target",
+                "target.release:SuperSampling Source Target",
+                "target.release:SuperSampling Destination Target",
                 "SuperSampling:dispose",
                 "camera.remove:AfterForwardOpaque",
                 "[rs] SuperSampling AfterForwardOpaque:dispose",

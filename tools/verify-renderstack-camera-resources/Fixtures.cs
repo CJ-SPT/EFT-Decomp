@@ -24,7 +24,7 @@ internal static class Boundary
 
 namespace Unity.Collections
 {
-    public readonly struct NativeArray<T>
+    public readonly partial struct NativeArray<T>
         where T : struct
     {
         private readonly T[] values;
@@ -182,7 +182,7 @@ namespace UnityEngine
         }
     }
 
-    public sealed class Material : Object
+    public sealed partial class Material : Object
     {
         public void SetConstantBuffer(int id, GraphicsBuffer buffer, int offset, int size) =>
             Boundary.Hit($"material:{Label}:{id}:{(buffer is null ? "null" : "live")}:{offset}:{size}");
@@ -199,7 +199,7 @@ namespace UnityEngine
         }
     }
 
-    public sealed class MaterialPropertyBlock
+    public sealed partial class MaterialPropertyBlock
     {
         public void SetConstantBuffer(int id, GraphicsBuffer buffer, int offset, int size) =>
             Boundary.Hit($"block:{id}:{(buffer is null ? "null" : "live")}:{offset}:{size}");
@@ -220,8 +220,12 @@ namespace UnityEngine
 
 namespace UnityEngine.Rendering
 {
-    public sealed class CommandBuffer
+    public sealed partial class CommandBuffer
     {
+        public void EnableShaderKeyword(string keyword) => RenderUtilsBoundary.Hit("command.keyword.enable", this, keyword);
+
+        public void DisableShaderKeyword(string keyword) => RenderUtilsBoundary.Hit("command.keyword.disable", this, keyword);
+
         public void SetGlobalConstantBuffer(UnityEngine.GraphicsBuffer buffer, int id, int offset, int size) =>
             Boundary.Hit($"command.global:{id}:{(buffer is null ? "null" : "live")}:{offset}:{size}");
 

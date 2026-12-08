@@ -1,0 +1,451 @@
+{
+  "schemaVersion": 1,
+  "assembly": "RenderStack",
+  "status": "managed-verified",
+  "promotedMethods": 0,
+  "promotedTypes": 0,
+  "scope": "17 original game sources link unchanged: actual RenderStackUtils, TAA/jitter/settings, FXAA/settings, supersampling/helper/settings, UpscalerInput, original bases/interfaces/enum, TargetPool and DynamicRenderTarget. FeatureContext and engine calls remain explicit boundaries; no original native/Unity/client/GPU code executes.",
+  "project": "tools\\verify-renderstack-antialiasing-integration\\VerifyRenderStackAntialiasingIntegration.csproj",
+  "proofTool": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_antialiasing_integration.py",
+    "bytes": 9929,
+    "sha256": "7ddbee912de1a90a6f1bd6355b9af680f2a649f3a6d4edf52e6b9d81617d48e4"
+  },
+  "verificationInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_antialiasing_integration.py",
+      "bytes": 9929,
+      "sha256": "7ddbee912de1a90a6f1bd6355b9af680f2a649f3a6d4edf52e6b9d81617d48e4"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-antialiasing-integration\\VerifyRenderStackAntialiasingIntegration.csproj",
+      "bytes": 4715,
+      "sha256": "e912a941e5988f3d6ec8aafce5a088d878b030276fd813c25905f9ad4c352af0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-antialiasing-integration\\Prepare.py",
+      "bytes": 2350,
+      "sha256": "59be61b4ca0fbf56f272db46b2a56ee2c21ba5c268a84d9ac13e03365d477e13"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+      "bytes": 543,
+      "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_buffers_recovery.py",
+      "bytes": 16306,
+      "sha256": "4a5718837982f0d682179c2302fb8893469b3656b24752b642e440992cc7ffb0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\Prepare-AnimationReferences.ps1",
+      "bytes": 5202,
+      "sha256": "be1a3f95d7cca47f821c9dca3e433b22bdca7cb02de914d44e63895fa944f242"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\registration-feasibility.json",
+      "bytes": 63458,
+      "sha256": "57d34abe93209b6654abae2fbfd5c4804dadf968c9c3191e3953dd099ffd11cc"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\TAA\\JitterMath.cs",
+      "bytes": 7711,
+      "sha256": "966b7d79930819fba2dd002ef6c3c4aea093f4a9ea9f549c12f0553c845ec1e7"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\TAA\\TemporalAntialiasing.cs",
+      "bytes": 12877,
+      "sha256": "6586d7ee133ae78070fad736b249c27ed743b79be5228f85daf5b4d856d84981"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\TAA\\TemporalAntialiasingSettings.cs",
+      "bytes": 5781,
+      "sha256": "ae92b9d971195d074ae4ec0cb181143f49c10f877b3c1c31b30017d3709c48b7"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\IAntialiasing.cs",
+      "bytes": 826,
+      "sha256": "3f8482a1276ad01316761035054c9c85a6326a490a1aa109ee548e974b24553e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\AntialiasingSettings.cs",
+      "bytes": 1440,
+      "sha256": "1900ca27d4b7eef90bfbc3bbb992e97174d54d62d6094c216564f11e0f374aa8"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Utils\\TargetPool.cs",
+      "bytes": 2096,
+      "sha256": "3cf41ffe4f23283ce6e5ebaa9c26621734dc33fcbe0ca51514c44386d41614ab"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\FXAA\\FastApproximateAntialiasing.cs",
+      "bytes": 7436,
+      "sha256": "5766949772dfc5616220a9377aae7b36203e37c6b95cf89cc2ec4a2f1b2557d0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\FXAA\\FastApproximateAntialiasingSettings.cs",
+      "bytes": 4316,
+      "sha256": "33c4aa91280f4dd60d6c67ecd237dd2f1ae0af5fc75eddd92ae660bf2001482e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\SuperSampling\\SuperSamplingHelper.cs",
+      "bytes": 1612,
+      "sha256": "558b460de6e029adff159e4ef0d21c87e7f4a5b2bbcfef0d37e688b5f33fd5d2"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\SuperSampling\\SuperSamplingSettings.cs",
+      "bytes": 3292,
+      "sha256": "c436d169264b16b36d8f667a9b7746e23657f9293a4d64c49863f283038f559b"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\SuperSampling\\SuperSamplingUpscaler.cs",
+      "bytes": 14704,
+      "sha256": "69adf07fffce1c3b234719b3a378f5ee4adec9171ddb4a4792306b91854ecb8c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\UpscalerInput.cs",
+      "bytes": 982,
+      "sha256": "d389c31c86c63e5e11eda022d574edaac47c76970c4ab8bc5cbcaa66f36e09da"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\SuperSampling\\ESuperSamplingMode.cs",
+      "bytes": 567,
+      "sha256": "f8f6703716dd7485332a33ab043d1cd41914be3908d642eacd1f19a40993326c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\IUpscaler.cs",
+      "bytes": 1555,
+      "sha256": "e88db499da1eb247fc6dee9f47f45ecdfeda303bf80592a5469ad5be5e615477"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\UpscalerSettings.cs",
+      "bytes": 1502,
+      "sha256": "ebf151a3e8882d829cc4db51f9f5d2fb808a8bd2cbcfc4706fc043be90287fd8"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Utils\\RenderStackUtils.cs",
+      "bytes": 18821,
+      "sha256": "674a666cbf4dd6f9852cb27ba13d88dda52eb60eb9d3a4f2e628328193523f89"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\DynamicRenderTarget.cs",
+      "bytes": 3973,
+      "sha256": "53cbf2e50e1b3d947e4cc02d9be42ee06de387feb06bba72793f546c0b0d9230"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-antialiasing-integration\\fixtures\\DerivedFixtures.cs",
+      "bytes": 7158,
+      "sha256": "faef3585e7e5af19d8e748b4e977b1188824b08fd829e07c048f8bc7c8b6dde9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-antialiasing-integration\\fixtures\\DerivedCameraFixtures.cs",
+      "bytes": 13928,
+      "sha256": "6de4e91f3a3fa0f5141546a66789d58486f3a906006854656b8b3f7a49069c14"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-camera-resources\\RenderUtilsFixtures.cs",
+      "bytes": 8867,
+      "sha256": "2c2b545ffbc23d524818f80d775391b07eaf8e3902f99c1aeacb0342332f2a96"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-antialiasing-integration\\Extensions.cs",
+      "bytes": 10006,
+      "sha256": "01c4b8fe9dcb3c246130d2127fea36cc839c6bcdeee97b2b1f03c0746ea32b51"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-antialiasing-integration\\Program.cs",
+      "bytes": 20876,
+      "sha256": "5e0836953fb602046f69e6ac6c3504f9746c308a4466608ae3392ea9b0fcd3d5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-render_utils-recovery.json",
+      "bytes": 167561,
+      "sha256": "c4216431dbab02b1c148467c8dc1a1be41f505e899fe150785465bec7a311dd4"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-taa-recovery.json",
+      "bytes": 56200,
+      "sha256": "f3e63619262b9119a4711b83ed8abf928464d02d482732bda8878b4695cdbff4"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-resampling-recovery.json",
+      "bytes": 84890,
+      "sha256": "bd6bef00b0afa83032aadb37f01961b9ad053e109a2ab641faa3b40c76dcc47e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-camera-resources-recovery.json",
+      "bytes": 76798,
+      "sha256": "af57ab6209974bac1421ea6ccc50209b583b7afd9570744cbfd4b9214adab647"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-utility-next-recovery.json",
+      "bytes": 18144,
+      "sha256": "facca76361c996026ad1c7c0401fdbb8a49e2301e03af830f6e31d5aabd252c4"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-camera-resources\\Fixtures.cs",
+      "bytes": 7122,
+      "sha256": "5dceda828b160e05ca141876e669bd4a931de78cd7afe84d1d5226ec52487df8"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-camera-resources\\CameraFixtures.cs",
+      "bytes": 13614,
+      "sha256": "8cb1db7d7578f45f3bc48ecd141e806fb88cf349afe7ec1d82009579164b319b"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+      "bytes": 129803232,
+      "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+      "bytes": 26858220,
+      "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\RenderStack.dll",
+      "bytes": 1561600,
+      "sha256": "fea0d755453c440ec23db5a812fc2c98a39b5ebb2c04ffbf00547992ad81b071"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Il2CppDummyDll.dll",
+      "bytes": 4096,
+      "sha256": "fffc96de4efbb3194876808d582ed4aa286826e3bf06392ab41375343930d390"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\Il2CppDummyDll.dll",
+      "bytes": 4096,
+      "sha256": "91961d0d474d649d1ef8c7a58591f31213e3652322f1f468f17e57f8c26509e9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.CoreModule.dll",
+      "bytes": 1260544,
+      "sha256": "a122f983d2e52a2a9c2ed2c30aabdf307680974a3fc27cc5b615165fa1bcf9b9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\UnityEngine.CoreModule.dll",
+      "bytes": 1260544,
+      "sha256": "df73cc3973fdd37924aa3032fbe23ad8d69b7e902e53b55ca47d0c74e279e1c7"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.AnimationModule.dll",
+      "bytes": 84480,
+      "sha256": "69e7c291641a0c24223b31d9d99bf0572ea7c5202a1c8330ea6738ad3ab7cf54"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\UnityEngine.AnimationModule.dll",
+      "bytes": 84480,
+      "sha256": "53555dcc879276ab1754e89dd5ac78af1cca040b9b8aea2fee61c98763788fa9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\reference-provenance.json",
+      "bytes": 3132,
+      "sha256": "dc16cc60c6d5259d50be1052ae6dcd8be6c14e7efd3e56f542395cf154ecf0eb"
+    }
+  ],
+  "actualSources": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\TAA\\JitterMath.cs",
+      "bytes": 7711,
+      "sha256": "966b7d79930819fba2dd002ef6c3c4aea093f4a9ea9f549c12f0553c845ec1e7"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\TAA\\TemporalAntialiasing.cs",
+      "bytes": 12877,
+      "sha256": "6586d7ee133ae78070fad736b249c27ed743b79be5228f85daf5b4d856d84981"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\TAA\\TemporalAntialiasingSettings.cs",
+      "bytes": 5781,
+      "sha256": "ae92b9d971195d074ae4ec0cb181143f49c10f877b3c1c31b30017d3709c48b7"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\IAntialiasing.cs",
+      "bytes": 826,
+      "sha256": "3f8482a1276ad01316761035054c9c85a6326a490a1aa109ee548e974b24553e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\AntialiasingSettings.cs",
+      "bytes": 1440,
+      "sha256": "1900ca27d4b7eef90bfbc3bbb992e97174d54d62d6094c216564f11e0f374aa8"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Utils\\TargetPool.cs",
+      "bytes": 2096,
+      "sha256": "3cf41ffe4f23283ce6e5ebaa9c26621734dc33fcbe0ca51514c44386d41614ab"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\FXAA\\FastApproximateAntialiasing.cs",
+      "bytes": 7436,
+      "sha256": "5766949772dfc5616220a9377aae7b36203e37c6b95cf89cc2ec4a2f1b2557d0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\FXAA\\FastApproximateAntialiasingSettings.cs",
+      "bytes": 4316,
+      "sha256": "33c4aa91280f4dd60d6c67ecd237dd2f1ae0af5fc75eddd92ae660bf2001482e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\SuperSampling\\SuperSamplingHelper.cs",
+      "bytes": 1612,
+      "sha256": "558b460de6e029adff159e4ef0d21c87e7f4a5b2bbcfef0d37e688b5f33fd5d2"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\SuperSampling\\SuperSamplingSettings.cs",
+      "bytes": 3292,
+      "sha256": "c436d169264b16b36d8f667a9b7746e23657f9293a4d64c49863f283038f559b"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\SuperSampling\\SuperSamplingUpscaler.cs",
+      "bytes": 14704,
+      "sha256": "69adf07fffce1c3b234719b3a378f5ee4adec9171ddb4a4792306b91854ecb8c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\UpscalerInput.cs",
+      "bytes": 982,
+      "sha256": "d389c31c86c63e5e11eda022d574edaac47c76970c4ab8bc5cbcaa66f36e09da"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\SuperSampling\\ESuperSamplingMode.cs",
+      "bytes": 567,
+      "sha256": "f8f6703716dd7485332a33ab043d1cd41914be3908d642eacd1f19a40993326c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\IUpscaler.cs",
+      "bytes": 1555,
+      "sha256": "e88db499da1eb247fc6dee9f47f45ecdfeda303bf80592a5469ad5be5e615477"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\UpscalerSettings.cs",
+      "bytes": 1502,
+      "sha256": "ebf151a3e8882d829cc4db51f9f5d2fb808a8bd2cbcfc4706fc043be90287fd8"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Utils\\RenderStackUtils.cs",
+      "bytes": 18821,
+      "sha256": "674a666cbf4dd6f9852cb27ba13d88dda52eb60eb9d3a4f2e628328193523f89"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\DynamicRenderTarget.cs",
+      "bytes": 3973,
+      "sha256": "53cbf2e50e1b3d947e4cc02d9be42ee06de387feb06bba72793f546c0b0d9230"
+    }
+  ],
+  "managedVerification": [
+    {
+      "configuration": "Release",
+      "status": "passed",
+      "checks": 66,
+      "log": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-antialiasing-integration\\Release.log",
+        "bytes": 50,
+        "sha256": "0681e196c78c4f7833fa550fe55ba10ff159d9e82ba6f1503c6f30ad16725421"
+      }
+    },
+    {
+      "configuration": "Debug",
+      "status": "passed",
+      "checks": 66,
+      "log": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-antialiasing-integration\\Debug.log",
+        "bytes": 50,
+        "sha256": "0681e196c78c4f7833fa550fe55ba10ff159d9e82ba6f1503c6f30ad16725421"
+      }
+    }
+  ],
+  "focusedNativeProofs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-render_utils-recovery.json",
+      "bytes": 167561,
+      "sha256": "c4216431dbab02b1c148467c8dc1a1be41f505e899fe150785465bec7a311dd4"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-taa-recovery.json",
+      "bytes": 56200,
+      "sha256": "f3e63619262b9119a4711b83ed8abf928464d02d482732bda8878b4695cdbff4"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-resampling-recovery.json",
+      "bytes": 84890,
+      "sha256": "bd6bef00b0afa83032aadb37f01961b9ad053e109a2ab641faa3b40c76dcc47e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-camera-resources-recovery.json",
+      "bytes": 76798,
+      "sha256": "af57ab6209974bac1421ea6ccc50209b583b7afd9570744cbfd4b9214adab647"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-utility-next-recovery.json",
+      "bytes": 18144,
+      "sha256": "facca76361c996026ad1c7c0401fdbb8a49e2301e03af830f6e31d5aabd252c4"
+    }
+  ],
+  "verifierAssemblies": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackAntialiasingIntegration\\Release\\net9.0\\GameAssembly.RenderStackAntialiasingIntegration.Verification.dll",
+      "bytes": 80384,
+      "sha256": "7a591c316bc6c1cc7cbf117061a1b3fb35d0df052258452a50c26cd0b6fff016"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackAntialiasingIntegration\\Debug\\net9.0\\GameAssembly.RenderStackAntialiasingIntegration.Verification.dll",
+      "bytes": 83968,
+      "sha256": "a61013f8ce0a27aa75fa71f71580c274f9f004d5e025e16446abc5420900b1b1"
+    }
+  ],
+  "sourceLinkGuard": {
+    "status": "passed",
+    "actualSources": 17,
+    "compileEntries": 22,
+    "recoveredImplementationFixtures": 0,
+    "scope": "Exact original source path inventory and bytes are retained and rechecked; no game source is copied, rewritten or injected. Explicit context/InjectionPoint/CameraPurpose boundary declarations remain outside the selected recovered implementation scope."
+  },
+  "fixtureDerivation": {
+    "tool": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-antialiasing-integration\\Prepare.py",
+      "bytes": 2350,
+      "sha256": "59be61b4ca0fbf56f272db46b2a56ee2c21ba5c268a84d9ac13e03365d477e13"
+    },
+    "inputs": [
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-camera-resources\\Fixtures.cs",
+        "bytes": 7122,
+        "sha256": "5dceda828b160e05ca141876e669bd4a931de78cd7afe84d1d5226ec52487df8"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-camera-resources\\CameraFixtures.cs",
+        "bytes": 13614,
+        "sha256": "8cb1db7d7578f45f3bc48ecd141e806fb88cf349afe7ec1d82009579164b319b"
+      }
+    ],
+    "generated": [
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-antialiasing-integration\\fixtures\\DerivedFixtures.cs",
+        "bytes": 7158,
+        "sha256": "faef3585e7e5af19d8e748b4e977b1188824b08fd829e07c048f8bc7c8b6dde9"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-antialiasing-integration\\fixtures\\DerivedCameraFixtures.cs",
+        "bytes": 13928,
+        "sha256": "6de4e91f3a3fa0f5141546a66789d58486f3a906006854656b8b3f7a49069c14"
+      }
+    ],
+    "sharedEngineExtension": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-camera-resources\\RenderUtilsFixtures.cs",
+      "bytes": 8867,
+      "sha256": "2c2b545ffbc23d524818f80d775391b07eaf8e3902f99c1aeacb0342332f2a96"
+    },
+    "scope": "Strict single-match replacements extend only engine recording fixtures under out: Shader becomes an instantiable controlled class with deterministic distinct IDs; camera projection gains a recording setter; vector/math/texture/identifier types receive legal extension points. All identifier fields share one declaration to avoid undefined partial-struct layout order. No existing frozen fixture or original game source is changed."
+  },
+  "checkedBehavior": [
+    "Actual TAA jitter and the actual UV helper connect pixel offsets to projection/shader operands. History reset allocates and publishes two buffers, uses the actual cached fullscreen mesh for copies, then actual Utils builds the solver MRT colors/depth with exact material/pass/property/subelement operands before caller blit/release/reset commit.",
+    "Stable TAA frames reuse history and mesh, swap read/write roles and avoid extra copies. Mesh UV population failure retains the already-published live partial cache and history; retry exposes that cache. History resize draw failure retains replacement publication, skips old release and solver/ping commit; retry resizes only the remaining history. MRT target failure follows history/ping and temporary allocation but precedes release/reset commit.",
+    "Actual FXAA calls the actual RTI helper for pass0/pass1 with DontCare/Store. Source passes through the original TargetPool temporary identifier; seeded first noise index, descriptor/noise ratios, luma/alpha and keywords reach recorded block/command calls. TAA and FXAA share one actual Utils mesh cache. Final-draw failure retains consumed noise and original missing temporary cleanup.",
+    "Actual supersampling creates actual DynamicRenderTargets at floor-based dimensions, registers both auxiliary camera stages, captures built-in CameraTarget unless its input is already the camera target, and emits exact7-argument procedural draws. Downscale resizes only the low target and removes auxiliary buffers; NotifySizeChanged routes context-derived low size and explicit high size.",
+    "Supersampling cleanup executes actual DynamicRenderTarget.Release and actual Utils.ReleaseAndDestroyRt/SafeDestroy in low/high/command/aux/material order. A high-target release failure preserves completed low release and prior unregister while aborting later command/aux/material cleanup; retry completes remaining cleanup."
+  ],
+  "limitations": [
+    "This integration promotes zero methods and types; independent native-backed focused proofs own every recovery claim. It checks selected cross-source behavior, not full RenderStack compilation or engine ABI equivalence.",
+    "FeatureContext/InjectionPoint/CameraPurpose are explicit dependency boundaries. Engine camera/shader/material/texture/mesh/command/native-array APIs, object liveness, temporary allocation, tags, timers and callbacks are controlled recording fixtures. No original engine/native/client/Burst/GPU code or shader algorithm executes.",
+    "Matrix4x4.Ortho returns a controlled matrix and the math fixtures implement selected host scalar/vector/matrix operations. Required numeric Floor/Round behavior inherits the focused proofs; host CRT/FPU control, NaN payloads, arbitrary engine reentry/concurrency and rendering/pixel equivalence remain unclaimed.",
+    "The valid temporary and DynamicRenderTarget fixtures provide controlled allocation/lifetime states and failure hooks; external resource acceptance, disposal implementation and driver cleanup are not equated to the original engine."
+  ]
+}

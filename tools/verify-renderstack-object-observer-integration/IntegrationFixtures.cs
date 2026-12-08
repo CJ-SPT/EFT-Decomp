@@ -62,12 +62,6 @@ namespace UnityEngine
         public bool enabled = true;
     }
 
-    public sealed partial class Camera
-    {
-        public int pixelWidth = 640,
-            pixelHeight = 480;
-    }
-
     public class GameObject : Object
     {
         public bool activeInHierarchy = true;

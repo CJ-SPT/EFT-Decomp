@@ -19,8 +19,8 @@
   "readerInputs": [
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_resampling.py",
-      "bytes": 43021,
-      "sha256": "a695b23f410298550991c20ce19eb1f46b999ecc1463dfaad0aed9fc5cc6faff"
+      "bytes": 44339,
+      "sha256": "c6df590956ed51dfacd6302f9a3b3bbba9a86ce90da41064b59d52d6ce610837"
     },
     {
       "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
@@ -202,6 +202,428 @@
         "image": "mscorlib.dll"
       },
       "parameters": []
+    }
+  ],
+  "gameDependencyApis": [
+    {
+      "methodIndex": 124110,
+      "nameIndex": 2559747,
+      "declaringType": 19949,
+      "returnType": 64526,
+      "returnParameterToken": 134217728,
+      "parameterStart": -1,
+      "genericContainerIndex": -1,
+      "token": 100669581,
+      "flags": 2182,
+      "iflags": 0,
+      "slot": 65535,
+      "parameterCount": 0,
+      "name": "get_Descriptor",
+      "owner": "RenderStackStructure.Core.DynamicRenderTarget",
+      "image": "RenderStack.dll",
+      "returnTypeContract": {
+        "index": 64526,
+        "kind": "VALUETYPE",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 23542,
+        "name": "RenderTextureDescriptor",
+        "namespace": "UnityEngine",
+        "image": "UnityEngine.CoreModule.dll"
+      },
+      "genericParameters": [],
+      "parameters": [],
+      "nativeVA": "0x184A76500",
+      "pointerFileOffset": 122936896,
+      "metadataRow": {
+        "metadataFileOffset": 9967100,
+        "rawBytes": "030f2700ed4d0efc000000000008ffffffffffff8d18000686080000ffff0000",
+        "sha256": "8ef2213140f83b7a8fba46ab55954d588867994ea39948abcf3ffd2a0ce16a96"
+      }
+    },
+    {
+      "methodIndex": 124111,
+      "nameIndex": 612250,
+      "declaringType": 19949,
+      "returnType": 71362,
+      "returnParameterToken": 134217728,
+      "parameterStart": -1,
+      "genericContainerIndex": -1,
+      "token": 100669582,
+      "flags": 2182,
+      "iflags": 0,
+      "slot": 65535,
+      "parameterCount": 0,
+      "name": "get_Size",
+      "owner": "RenderStackStructure.Core.DynamicRenderTarget",
+      "image": "RenderStack.dll",
+      "returnTypeContract": {
+        "index": 71362,
+        "kind": "VALUETYPE",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 23573,
+        "name": "Vector2Int",
+        "namespace": "UnityEngine",
+        "image": "UnityEngine.CoreModule.dll"
+      },
+      "genericParameters": [],
+      "parameters": [],
+      "nativeVA": "0x184A76550",
+      "pointerFileOffset": 122936904,
+      "metadataRow": {
+        "metadataFileOffset": 9967132,
+        "rawBytes": "9a570900ed4dc216010000000008ffffffffffff8e18000686080000ffff0000",
+        "sha256": "baf125c29500c2e8cba7ff93b7b97251702a95fbc447f2553f085273694561ca"
+      }
+    },
+    {
+      "methodIndex": 124112,
+      "nameIndex": 91,
+      "declaringType": 19949,
+      "returnType": 71712,
+      "returnParameterToken": 134217728,
+      "parameterStart": 101003,
+      "genericContainerIndex": -1,
+      "token": 100669583,
+      "flags": 6278,
+      "iflags": 0,
+      "slot": 65535,
+      "parameterCount": 3,
+      "name": ".ctor",
+      "owner": "RenderStackStructure.Core.DynamicRenderTarget",
+      "image": "RenderStack.dll",
+      "returnTypeContract": {
+        "index": 71712,
+        "kind": "VOID",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17543,
+        "name": "Void",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "genericParameters": [],
+      "parameters": [
+        {
+          "nameIndex": 12241,
+          "token": 134221905,
+          "typeIndex": 67908,
+          "name": "name",
+          "typeContract": {
+            "index": 67908,
+            "kind": "STRING",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": false,
+            "typeDefinitionIndex": 17339,
+            "name": "String",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          }
+        },
+        {
+          "nameIndex": 362028,
+          "token": 134221906,
+          "typeIndex": 64529,
+          "name": "format",
+          "typeContract": {
+            "index": 64529,
+            "kind": "VALUETYPE",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 23511,
+            "name": "RenderTextureFormat",
+            "namespace": "UnityEngine",
+            "image": "UnityEngine.CoreModule.dll"
+          }
+        },
+        {
+          "nameIndex": 16319,
+          "token": 134221907,
+          "typeIndex": 71362,
+          "name": "size",
+          "typeContract": {
+            "index": 71362,
+            "kind": "VALUETYPE",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 23573,
+            "name": "Vector2Int",
+            "namespace": "UnityEngine",
+            "image": "UnityEngine.CoreModule.dll"
+          }
+        }
+      ],
+      "nativeVA": "0x184A765B0",
+      "pointerFileOffset": 122936912,
+      "metadataRow": {
+        "metadataFileOffset": 9967164,
+        "rawBytes": "5b000000ed4d20180100000000088b8a0100ffff8f18000686180000ffff0300",
+        "sha256": "cf2cf5b15985bf47299ebd9d47f62fa14d669e2149d1bbbd38bb354146153c65"
+      }
+    },
+    {
+      "methodIndex": 124113,
+      "nameIndex": 2559762,
+      "declaringType": 19949,
+      "returnType": 71712,
+      "returnParameterToken": 134217728,
+      "parameterStart": 101006,
+      "genericContainerIndex": -1,
+      "token": 100669584,
+      "flags": 134,
+      "iflags": 0,
+      "slot": 65535,
+      "parameterCount": 1,
+      "name": "ReCreate",
+      "owner": "RenderStackStructure.Core.DynamicRenderTarget",
+      "image": "RenderStack.dll",
+      "returnTypeContract": {
+        "index": 71712,
+        "kind": "VOID",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17543,
+        "name": "Void",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "genericParameters": [],
+      "parameters": [
+        {
+          "nameIndex": 16319,
+          "token": 134221908,
+          "typeIndex": 71362,
+          "name": "size",
+          "typeContract": {
+            "index": 71362,
+            "kind": "VALUETYPE",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 23573,
+            "name": "Vector2Int",
+            "namespace": "UnityEngine",
+            "image": "UnityEngine.CoreModule.dll"
+          }
+        }
+      ],
+      "nativeVA": "0x184A76740",
+      "pointerFileOffset": 122936920,
+      "metadataRow": {
+        "metadataFileOffset": 9967196,
+        "rawBytes": "120f2700ed4d20180100000000088e8a0100ffff9018000686000000ffff0100",
+        "sha256": "0ee1237748f93b93200f137c96858c54b348c785e04b3a4d81a01a379d755a0f"
+      }
+    },
+    {
+      "methodIndex": 124114,
+      "nameIndex": 325827,
+      "declaringType": 19949,
+      "returnType": 64514,
+      "returnParameterToken": 134217728,
+      "parameterStart": 101007,
+      "genericContainerIndex": -1,
+      "token": 100669585,
+      "flags": 2198,
+      "iflags": 0,
+      "slot": 65535,
+      "parameterCount": 1,
+      "name": "op_Implicit",
+      "owner": "RenderStackStructure.Core.DynamicRenderTarget",
+      "image": "RenderStack.dll",
+      "returnTypeContract": {
+        "index": 64514,
+        "kind": "CLASS",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": false,
+        "typeDefinitionIndex": 23540,
+        "name": "RenderTexture",
+        "namespace": "UnityEngine",
+        "image": "UnityEngine.CoreModule.dll"
+      },
+      "genericParameters": [],
+      "parameters": [
+        {
+          "nameIndex": 8247,
+          "token": 134221909,
+          "typeIndex": 47355,
+          "name": "target",
+          "typeContract": {
+            "index": 47355,
+            "kind": "CLASS",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": false,
+            "typeDefinitionIndex": 19949,
+            "name": "DynamicRenderTarget",
+            "namespace": "RenderStackStructure.Core",
+            "image": "RenderStack.dll"
+          }
+        }
+      ],
+      "nativeVA": "0x180C02640",
+      "pointerFileOffset": 122936928,
+      "metadataRow": {
+        "metadataFileOffset": 9967228,
+        "rawBytes": "c3f80400ed4d02fc0000000000088f8a0100ffff9118000696080000ffff0100",
+        "sha256": "d80b991d61f60a5d6444d1cd2a5e0653492fc2349f60224d92601355d9c9ae11"
+      }
+    },
+    {
+      "methodIndex": 124115,
+      "nameIndex": 325827,
+      "declaringType": 19949,
+      "returnType": 64510,
+      "returnParameterToken": 134217728,
+      "parameterStart": 101008,
+      "genericContainerIndex": -1,
+      "token": 100669586,
+      "flags": 2198,
+      "iflags": 0,
+      "slot": 65535,
+      "parameterCount": 1,
+      "name": "op_Implicit",
+      "owner": "RenderStackStructure.Core.DynamicRenderTarget",
+      "image": "RenderStack.dll",
+      "returnTypeContract": {
+        "index": 64510,
+        "kind": "VALUETYPE",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 24109,
+        "name": "RenderTargetIdentifier",
+        "namespace": "UnityEngine.Rendering",
+        "image": "UnityEngine.CoreModule.dll"
+      },
+      "genericParameters": [],
+      "parameters": [
+        {
+          "nameIndex": 8247,
+          "token": 134221910,
+          "typeIndex": 47355,
+          "name": "target",
+          "typeContract": {
+            "index": 47355,
+            "kind": "CLASS",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": false,
+            "typeDefinitionIndex": 19949,
+            "name": "DynamicRenderTarget",
+            "namespace": "RenderStackStructure.Core",
+            "image": "RenderStack.dll"
+          }
+        }
+      ],
+      "nativeVA": "0x184A768D0",
+      "pointerFileOffset": 122936936,
+      "metadataRow": {
+        "metadataFileOffset": 9967260,
+        "rawBytes": "c3f80400ed4dfefb000000000008908a0100ffff9218000696080000ffff0100",
+        "sha256": "07797f6fc50db7db6e475fac455141b8a585b69875e01512ca5229f55ad5b655"
+      }
+    },
+    {
+      "methodIndex": 124116,
+      "nameIndex": 325827,
+      "declaringType": 19949,
+      "returnType": 41695,
+      "returnParameterToken": 134217728,
+      "parameterStart": 101009,
+      "genericContainerIndex": -1,
+      "token": 100669587,
+      "flags": 2198,
+      "iflags": 0,
+      "slot": 65535,
+      "parameterCount": 1,
+      "name": "op_Implicit",
+      "owner": "RenderStackStructure.Core.DynamicRenderTarget",
+      "image": "RenderStack.dll",
+      "returnTypeContract": {
+        "index": 41695,
+        "kind": "BOOLEAN",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17388,
+        "name": "Boolean",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "genericParameters": [],
+      "parameters": [
+        {
+          "nameIndex": 8247,
+          "token": 134221911,
+          "typeIndex": 47355,
+          "name": "target",
+          "typeContract": {
+            "index": 47355,
+            "kind": "CLASS",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": false,
+            "typeDefinitionIndex": 19949,
+            "name": "DynamicRenderTarget",
+            "namespace": "RenderStackStructure.Core",
+            "image": "RenderStack.dll"
+          }
+        }
+      ],
+      "nativeVA": "0x184A76910",
+      "pointerFileOffset": 122936944,
+      "metadataRow": {
+        "metadataFileOffset": 9967292,
+        "rawBytes": "c3f80400ed4ddfa2000000000008918a0100ffff9318000696080000ffff0100",
+        "sha256": "1f8ff670ef5379ec721998d2cde8fbfc9cfaed78dd0e41c2999495244b321fe4"
+      }
+    },
+    {
+      "methodIndex": 124117,
+      "nameIndex": 250743,
+      "declaringType": 19949,
+      "returnType": 71712,
+      "returnParameterToken": 134217728,
+      "parameterStart": -1,
+      "genericContainerIndex": -1,
+      "token": 100669588,
+      "flags": 134,
+      "iflags": 0,
+      "slot": 65535,
+      "parameterCount": 0,
+      "name": "Release",
+      "owner": "RenderStackStructure.Core.DynamicRenderTarget",
+      "image": "RenderStack.dll",
+      "returnTypeContract": {
+        "index": 71712,
+        "kind": "VOID",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17543,
+        "name": "Void",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "genericParameters": [],
+      "parameters": [],
+      "nativeVA": "0x184A769F0",
+      "pointerFileOffset": 122936952,
+      "metadataRow": {
+        "metadataFileOffset": 9967324,
+        "rawBytes": "77d30300ed4d2018010000000008ffffffffffff9418000686000000ffff0000",
+        "sha256": "ded407179473eea30167e9678beaaa5e1ac263be975b74d8f4f66fbec1df81a6"
+      }
     }
   ],
   "numericBoundary": {

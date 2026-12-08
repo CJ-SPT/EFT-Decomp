@@ -289,7 +289,7 @@ def permanent_inputs():
     inputs += [ROOT/'src/RenderStack/RenderStackStructure/Core/Collections'/name for name in
         ['ConstantBuffer.cs','IBindGraphicsBuffer.cs','IDataGraphicsBuffer.cs']]
     inputs += [ROOT/PROJECT,ROOT/'Directory.Build.props',Path(__file__)]
-    inputs += [ROOT/'tools/verify-renderstack-camera-resources'/name for name in ['Program.cs','Fixtures.cs','CameraFixtures.cs']]
+    inputs += [ROOT/'tools/verify-renderstack-camera-resources'/name for name in ['Program.cs','Fixtures.cs','CameraFixtures.cs','RenderUtilsFixtures.cs']]
     inputs += [GAME/'GameAssembly.dll',GAME/'EscapeFromTarkov_Data/il2cpp_data/Metadata/global-metadata.dat',
         ROOT/'evidence/registration-feasibility.json',GAME/'SPT_Runtime/Mono.Cecil.dll',GAME/'BepInEx/core/Iced.dll',
         GAME/'IL2CPP Dump/DummyDll/RenderStack.dll']

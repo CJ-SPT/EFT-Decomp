@@ -4,21 +4,20 @@ using System.Collections.Generic;
 
 namespace Unity.Collections
 {
-    public struct NativeList<T>
+    public partial struct NativeList<T>
         where T : struct { }
 }
 
 namespace UnityEngine.Jobs
 {
-    public struct TransformAccessArray { }
+    public partial struct TransformAccessArray { }
 }
 
 namespace UnityEngine
 {
-    // Signature-only boundaries for still-unrecovered RenderStackUtils declarations.
-    public struct Rect { }
+    public partial struct Rect { }
 
-    public sealed class Mesh : Object { }
+    public sealed partial class Mesh : Object { }
 
     public enum RenderTextureFormat
     {
@@ -109,7 +108,7 @@ namespace UnityEngine
         }
     }
 
-    public struct Matrix4x4
+    public partial struct Matrix4x4
     {
         public float m00,
             m10,
@@ -280,7 +279,7 @@ namespace UnityEngine
         }
     }
 
-    public sealed class Camera : Component
+    public sealed partial class Camera : Component
     {
         public RenderTexture Target;
         public Queue<RenderTexture> TargetReads = new();
@@ -385,7 +384,7 @@ namespace UnityEngine
         }
     }
 
-    public static class Time
+    public static partial class Time
     {
         public static int Frame;
         public static readonly Queue<int> Reads = new();
@@ -522,9 +521,20 @@ namespace UnityEngine
 
 namespace UnityEngine.Rendering
 {
-    public enum RenderBufferLoadAction { }
+    public enum RenderBufferLoadAction
+    {
+        Load = 0,
+        Clear = 1,
+        DontCare = 2,
+    }
 
-    public enum RenderBufferStoreAction { }
+    public enum RenderBufferStoreAction
+    {
+        Store = 0,
+        Resolve = 1,
+        StoreAndResolve = 2,
+        DontCare = 3,
+    }
 
     public readonly struct RenderTargetIdentifier
     {
