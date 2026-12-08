@@ -1,4 +1,4 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// MIXED GAME SOURCE. Reviewed volume-state and native leaf bodies; remaining members are explicit unknowns.
 // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
@@ -33,7 +33,9 @@ internal sealed class VolumePropertySet : IDisposable
         [Address(RVA = "0x700780", Offset = "0x6FF180", VA = "0x180700780")]
         public StateEntry(VolumePropertyState state)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001018 token=0x6001018 RVA=0x700780");
+            // Reimplemented token=0x06001018 nativeRVA=0x700780.
+            // Evidence: evidence/renderstack-volume-state-recovery.json.
+            State = state;
         }
     }
 
@@ -52,7 +54,10 @@ internal sealed class VolumePropertySet : IDisposable
         [Address(RVA = "0x6C2020", Offset = "0x6C0A20", VA = "0x1806C2020")]
         public Range(int start, int count)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001019 token=0x6001019 RVA=0x6C2020");
+            // Reimplemented token=0x06001019 nativeRVA=0x6C2020.
+            // Evidence: evidence/renderstack-volume-state-recovery.json.
+            Start = start;
+            Count = count;
         }
     }
 
@@ -71,7 +76,10 @@ internal sealed class VolumePropertySet : IDisposable
         [Address(RVA = "0x3201AA0", Offset = "0x32004A0", VA = "0x183201AA0")]
         public PlayerRange(RenderStackPlayerVolume volume, Range range)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600101A token=0x600101A RVA=0x3201AA0");
+            // Reimplemented token=0x0600101A nativeRVA=0x3201AA0.
+            // Evidence: evidence/renderstack-volume-state-recovery.json.
+            Volume = volume;
+            Range = range;
         }
     }
 
@@ -173,7 +181,12 @@ internal sealed class VolumePropertySet : IDisposable
         [Token(Token = "0x6001004")]
         [Address(RVA = "0x7227D0", Offset = "0x7211D0", VA = "0x1807227D0")]
         [CompilerGenerated]
-        private set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001004 token=0x6001004 RVA=0x7227D0"); }
+        private set
+        {
+            // Reimplemented token=0x06001004 nativeRVA=0x7227D0.
+            // Evidence: evidence/renderstack-volume-state-recovery.json.
+            Ranges__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000679")]
@@ -182,11 +195,21 @@ internal sealed class VolumePropertySet : IDisposable
         [Token(Token = "0x6001005")]
         [Address(RVA = "0x722830", Offset = "0x721230", VA = "0x180722830")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001005 token=0x6001005 RVA=0x722830"); }
+        get
+        {
+            // Reimplemented token=0x06001005 nativeRVA=0x722830.
+            // Evidence: evidence/renderstack-volume-state-recovery.json.
+            return GlobalRange__BackingField;
+        }
         [Token(Token = "0x6001006")]
         [Address(RVA = "0xF03D70", Offset = "0xF02770", VA = "0x180F03D70")]
         [CompilerGenerated]
-        private set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001006 token=0x6001006 RVA=0xF03D70"); }
+        private set
+        {
+            // Reimplemented token=0x06001006 nativeRVA=0xF03D70.
+            // Evidence: evidence/renderstack-volume-state-recovery.json.
+            GlobalRange__BackingField = value;
+        }
     }
 
     [Token(Token = "0x1700067A")]
@@ -194,7 +217,12 @@ internal sealed class VolumePropertySet : IDisposable
     {
         [Token(Token = "0x6001007")]
         [Address(RVA = "0x718780", Offset = "0x717180", VA = "0x180718780")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001007 token=0x6001007 RVA=0x718780"); }
+        get
+        {
+            // Reimplemented token=0x06001007 nativeRVA=0x718780.
+            // Evidence: evidence/renderstack-volume-state-recovery.json.
+            return _players;
+        }
     }
 
     [Token(Token = "0x1700067B")]

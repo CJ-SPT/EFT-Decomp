@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// REVIEWED GAME SOURCE. Selected managed utility behavior recovered from native code.
+// Evidence: evidence/renderstack-utility-next-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -25,7 +25,10 @@ internal readonly struct Bounds2
     [Address(RVA = "0x26A9840", Offset = "0x26A8240", VA = "0x1826A9840")]
     public Bounds2(float2 min, float2 max)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001265 token=0x6001265 RVA=0x26A9840");
+        // Reimplemented token=0x06001265 nativeRVA=0x26A9840.
+        // Evidence: evidence/renderstack-utility-next-native.json.
+        Min = min;
+        Max = max;
     }
 
     [MethodImpl(MethodImplOptions.AggressiveInlining)]
@@ -33,7 +36,9 @@ internal readonly struct Bounds2
     [Address(RVA = "0x4B73E80", Offset = "0x4B72880", VA = "0x184B73E80")]
     public static Bounds2 FromCenterRadius(float2 center, float radius)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001266 token=0x6001266 RVA=0x4B73E80");
+        // Reimplemented token=0x06001266 nativeRVA=0x4B73E80.
+        // Evidence: evidence/renderstack-utility-next-native.json.
+        return new Bounds2(new float2(center.x - radius, center.y - radius), new float2(center.x + radius, center.y + radius));
     }
 
     [MethodImpl(MethodImplOptions.AggressiveInlining)]
@@ -41,6 +46,8 @@ internal readonly struct Bounds2
     [Address(RVA = "0x4B73EC0", Offset = "0x4B728C0", VA = "0x184B73EC0")]
     public bool Overlaps(in Bounds2 other)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001267 token=0x6001267 RVA=0x4B73EC0");
+        // Reimplemented token=0x06001267 nativeRVA=0x4B73EC0.
+        // Evidence: evidence/renderstack-utility-next-native.json.
+        return (Max.x >= other.Min.x & Max.y >= other.Min.y) & (other.Max.x >= Min.x & other.Max.y >= Min.y);
     }
 }

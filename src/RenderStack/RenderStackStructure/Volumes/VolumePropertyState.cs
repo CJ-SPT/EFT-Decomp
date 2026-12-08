@@ -1,4 +1,4 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// MIXED GAME SOURCE. Reviewed volume-state and native leaf bodies; remaining members are explicit unknowns.
 // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
@@ -81,7 +81,7 @@ internal sealed class VolumePropertyState : IDisposable
         }
 
         [Token(Token = "0x600103A")]
-        private void RenderStackStructure_002EVolumes_002EVolumePropertyState_002EIBinding_002ESetEnabled(bool enabled)
+        void IBinding.SetEnabled(bool enabled)
         {
             throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600103A token=0x600103A RVA=unavailable");
         }
@@ -93,37 +93,37 @@ internal sealed class VolumePropertyState : IDisposable
         }
 
         [Token(Token = "0x600103C")]
-        private void RenderStackStructure_002EVolumes_002EVolumePropertyState_002EIBinding_002EBind(RenderStack stack)
+        void IBinding.Bind(RenderStack stack)
         {
             throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600103C token=0x600103C RVA=unavailable");
         }
 
         [Token(Token = "0x600103D")]
-        private void RenderStackStructure_002EVolumes_002EVolumePropertyState_002EIBinding_002ERefresh(RenderStack stack)
+        void IBinding.Refresh(RenderStack stack)
         {
             throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600103D token=0x600103D RVA=unavailable");
         }
 
         [Token(Token = "0x600103E")]
-        private void RenderStackStructure_002EVolumes_002EVolumePropertyState_002EIBinding_002EStage()
+        void IBinding.Stage()
         {
             throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600103E token=0x600103E RVA=unavailable");
         }
 
         [Token(Token = "0x600103F")]
-        private void RenderStackStructure_002EVolumes_002EVolumePropertyState_002EIBinding_002EEvaluate(VolumePropertyState state)
+        void IBinding.Evaluate(VolumePropertyState state)
         {
             throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600103F token=0x600103F RVA=unavailable");
         }
 
         [Token(Token = "0x6001040")]
-        private void RenderStackStructure_002EVolumes_002EVolumePropertyState_002EIBinding_002EApply()
+        void IBinding.Apply()
         {
             throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001040 token=0x6001040 RVA=unavailable");
         }
 
         [Token(Token = "0x6001041")]
-        private void RenderStackStructure_002EVolumes_002EVolumePropertyState_002EIBinding_002EDispose()
+        void IBinding.Dispose()
         {
             throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001041 token=0x6001041 RVA=unavailable");
         }
@@ -182,7 +182,12 @@ internal sealed class VolumePropertyState : IDisposable
     {
         [Token(Token = "0x600101B")]
         [Address(RVA = "0x4B512D0", Offset = "0x4B4FCD0", VA = "0x184B512D0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600101B token=0x600101B RVA=0x4B512D0"); }
+        get
+        {
+            // Reimplemented token=0x0600101B nativeRVA=0x4B512D0.
+            // Evidence: evidence/renderstack-volume-state-recovery.json.
+            return _parameters[parameter.Index];
+        }
     }
 
     [Token(Token = "0x1700067F")]
@@ -198,14 +203,41 @@ internal sealed class VolumePropertyState : IDisposable
         }
         [Token(Token = "0x600101D")]
         [Address(RVA = "0x4B51310", Offset = "0x4B4FD10", VA = "0x184B51310")]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600101D token=0x600101D RVA=0x4B51310"); }
+        set
+        {
+            // Reimplemented token=0x0600101D nativeRVA=0x4B51310.
+            // Evidence: evidence/renderstack-volume-state-recovery.json.
+            if (_enabled == value)
+            {
+                return;
+            }
+            _enabled = value;
+            foreach (IBinding binding in _bindings)
+            {
+                binding.SetEnabled(value);
+            }
+            _mask = 0;
+            _appliedMask = 0;
+            _applyBaseline = false;
+            _baselineDirty = value;
+        }
     }
 
     [Token(Token = "0x600101E")]
     [Address(RVA = "0x4B51550", Offset = "0x4B4FF50", VA = "0x184B51550")]
     public VolumePropertyState(RenderStackVolumeProperty property, bool applyWithoutOverrides = false)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600101E token=0x600101E RVA=0x4B51550");
+        // Reimplemented token=0x0600101E nativeRVA=0x4B51550.
+        // Evidence: evidence/renderstack-volume-state-recovery.json.
+        _bindings = new List<IBinding>();
+        _enabled = true;
+        _applyWithoutOverrides = applyWithoutOverrides;
+        VolumeParameter[] parameters = property.Parameters;
+        _parameters = new VolumeParameter.State[parameters.Length];
+        for (int i = 0; i < parameters.Length; i++)
+        {
+            _parameters[i] = parameters[i].CreateState();
+        }
     }
 
     [Token(Token = "0x600101F")]
@@ -239,76 +271,143 @@ internal sealed class VolumePropertyState : IDisposable
     [Address(RVA = "0x4B517F0", Offset = "0x4B501F0", VA = "0x184B517F0")]
     public bool IsActive(VolumeParameter parameter)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001023 token=0x6001023 RVA=0x4B517F0");
+        // Reimplemented token=0x06001023 nativeRVA=0x4B517F0.
+        // Evidence: evidence/renderstack-volume-state-recovery.json.
+        return _parameters[parameter.Index].Active;
     }
 
     [Token(Token = "0x6001024")]
     [Address(RVA = "0x4B51830", Offset = "0x4B50230", VA = "0x184B51830")]
     public float Scale(VolumeParameter parameter)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001024 token=0x6001024 RVA=0x4B51830");
+        // Reimplemented token=0x06001024 nativeRVA=0x4B51830.
+        // Evidence: evidence/renderstack-volume-state-recovery.json.
+        return _parameters[parameter.Index].Scale;
     }
 
     [Token(Token = "0x6001025")]
     [Address(RVA = "0x4B51880", Offset = "0x4B50280", VA = "0x184B51880")]
     public void Bind(RenderStack renderStack)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001025 token=0x6001025 RVA=0x4B51880");
+        // Reimplemented token=0x06001025 nativeRVA=0x4B51880.
+        // Evidence: evidence/renderstack-volume-state-recovery.json.
+        _stack = renderStack;
+        foreach (IBinding binding in _bindings)
+        {
+            binding.Bind(renderStack);
+        }
     }
 
     [Token(Token = "0x6001026")]
     [Address(RVA = "0x4B51B00", Offset = "0x4B50500", VA = "0x184B51B00")]
     public bool BaselineChanged()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001026 token=0x6001026 RVA=0x4B51B00");
+        // Reimplemented token=0x06001026 nativeRVA=0x4B51B00.
+        // Evidence: evidence/renderstack-volume-state-recovery.json.
+        foreach (IBinding binding in _bindings)
+        {
+            binding.Refresh(_stack);
+        }
+        return _baselineDirty;
     }
 
     [Token(Token = "0x6001027")]
     [Address(RVA = "0x4B51D20", Offset = "0x4B50720", VA = "0x184B51D20")]
     public void Reset()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001027 token=0x6001027 RVA=0x4B51D20");
+        // Reimplemented token=0x06001027 nativeRVA=0x4B51D20.
+        // Evidence: evidence/renderstack-volume-state-recovery.json.
+        _mask = 0;
+        foreach (VolumeParameter.State parameter in _parameters)
+        {
+            parameter.Reset();
+        }
     }
 
     [Token(Token = "0x6001028")]
     [Address(RVA = "0x4B51D90", Offset = "0x4B50790", VA = "0x184B51D90")]
     public void Blend(RenderStackVolumeProperty property, uint setMask, uint addMask, float opacity)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001028 token=0x6001028 RVA=0x4B51D90");
+        // Reimplemented token=0x06001028 nativeRVA=0x4B51D90.
+        // Evidence: evidence/renderstack-volume-state-recovery.json.
+        _mask |= setMask | addMask;
+        VolumeParameter[] parameters = property.Parameters;
+        uint mask = setMask | addMask;
+        for (int i = 0; i < parameters.Length; i++)
+        {
+            uint bit = 1u << i;
+            if ((mask & bit) != 0)
+            {
+                _parameters[i].Blend(parameters[i], opacity, (addMask & bit) != 0);
+            }
+        }
     }
 
     [Token(Token = "0x6001029")]
     [Address(RVA = "0x4B51EE0", Offset = "0x4B508E0", VA = "0x184B51EE0")]
     public void Stage()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001029 token=0x6001029 RVA=0x4B51EE0");
+        // Reimplemented token=0x06001029 nativeRVA=0x4B51EE0.
+        // Evidence: evidence/renderstack-volume-state-recovery.json.
+        foreach (IBinding binding in _bindings)
+        {
+            binding.Stage();
+        }
     }
 
     [Token(Token = "0x600102A")]
     [Address(RVA = "0x4B520D0", Offset = "0x4B50AD0", VA = "0x184B520D0")]
     public void Evaluate()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600102A token=0x600102A RVA=0x4B520D0");
+        // Reimplemented token=0x0600102A nativeRVA=0x4B520D0.
+        // Evidence: evidence/renderstack-volume-state-recovery.json.
+        _applyBaseline |= _baselineDirty;
+        _baselineDirty = false;
+        foreach (IBinding binding in _bindings)
+        {
+            binding.Evaluate(this);
+        }
     }
 
     [Token(Token = "0x600102B")]
     [Address(RVA = "0x4B522F0", Offset = "0x4B50CF0", VA = "0x184B522F0")]
     public void Apply()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600102B token=0x600102B RVA=0x4B522F0");
+        // Reimplemented token=0x0600102B nativeRVA=0x4B522F0.
+        // Evidence: evidence/renderstack-volume-state-recovery.json.
+        if ((_appliedMask | _mask) != 0 || _applyWithoutOverrides || _applyBaseline)
+        {
+            _applyBaseline = false;
+            foreach (IBinding binding in _bindings)
+            {
+                binding.Apply();
+            }
+        }
+        _appliedMask = _mask;
     }
 
     [Token(Token = "0x600102C")]
     [Address(RVA = "0x4B52530", Offset = "0x4B50F30", VA = "0x184B52530", Slot = "4")]
     public void Dispose()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600102C token=0x600102C RVA=0x4B52530");
+        // Reimplemented token=0x0600102C nativeRVA=0x4B52530.
+        // Evidence: evidence/renderstack-volume-state-recovery.json.
+        foreach (IBinding binding in _bindings)
+        {
+            binding.Dispose();
+        }
+        _bindings.Clear();
+        _stack = null;
+        _baselineDirty = false;
+        _applyBaseline = false;
     }
 
     [Token(Token = "0x600102D")]
     [Address(RVA = "0x2300BD0", Offset = "0x22FF5D0", VA = "0x182300BD0")]
     private void OnBaselineChanged()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600102D token=0x600102D RVA=0x2300BD0");
+        // Reimplemented token=0x0600102D nativeRVA=0x2300BD0.
+        // Evidence: evidence/renderstack-volume-state-recovery.json.
+        _baselineDirty = true;
     }
 }

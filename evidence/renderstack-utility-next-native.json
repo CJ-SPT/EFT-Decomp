@@ -1,0 +1,5479 @@
+{
+  "schemaVersion": 1,
+  "scope": "Static original RenderStack utility declarations and full selected native bodies; no target code executed.",
+  "binary": {
+    "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+    "bytes": 129803232,
+    "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+  },
+  "metadata": {
+    "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+    "bytes": 26858220,
+    "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+  },
+  "registration": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\registration-feasibility.json",
+    "bytes": 63458,
+    "sha256": "57d34abe93209b6654abae2fbfd5c4804dadf968c9c3191e3953dd099ffd11cc"
+  },
+  "readerInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_utility_next.py",
+      "bytes": 13068,
+      "sha256": "4c4ae3cb3d2030ea8203e4b01257b885ad316452aaaa72903d06acbb1c994ccf"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
+      "bytes": 2359,
+      "sha256": "173bbdfa15b389ef4ac6375a476c68115abd338a390ca2b357982f01234a638d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-utility-next\\native\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\BepInEx\\core\\Iced.dll",
+      "bytes": 1896448,
+      "sha256": "f058c01321b4cdfc9b9151879e88e59571c8d0ba176fbcf95bc936a8f3d073ed"
+    }
+  ],
+  "assemblyImage": {
+    "nameIndex": 2461323,
+    "assemblyIndex": 2,
+    "typeStart": 19017,
+    "typeCount": 1028,
+    "exportedTypeStart": -1,
+    "exportedTypeCount": 0,
+    "entryPointIndex": -1,
+    "token": 1,
+    "customAttributeStart": 50172,
+    "customAttributeCount": 3352,
+    "name": "RenderStack.dll",
+    "methodCount": 6899
+  },
+  "assemblyIdentity": {
+    "assemblyIndex": 2,
+    "imageIndex": 2,
+    "token": "0x20000001",
+    "moduleToken": "0x00000001",
+    "name": "RenderStack",
+    "culture": "",
+    "publicKey": "",
+    "hashAlgorithm": 32772,
+    "hashLength": 0,
+    "flags": "0x00000000",
+    "version": "0.0.0.0",
+    "publicKeyTokenRaw": "0000000000000000",
+    "references": [
+      {
+        "assemblyIndex": 1,
+        "name": "mscorlib"
+      },
+      {
+        "assemblyIndex": 7,
+        "name": "UnityEngine.CoreModule"
+      },
+      {
+        "assemblyIndex": 52,
+        "name": "UnityEngine.TerrainModule"
+      },
+      {
+        "assemblyIndex": 11,
+        "name": "System.Core"
+      },
+      {
+        "assemblyIndex": 5,
+        "name": "System"
+      },
+      {
+        "assemblyIndex": 64,
+        "name": "UnityEngine.MathematicsModule"
+      },
+      {
+        "assemblyIndex": 15,
+        "name": "Unity.Burst"
+      },
+      {
+        "assemblyIndex": 10,
+        "name": "Unity.Collections"
+      },
+      {
+        "assemblyIndex": 38,
+        "name": "UnityEngine.PhysicsModule"
+      },
+      {
+        "assemblyIndex": 43,
+        "name": "UnityEngine.AnimationModule"
+      },
+      {
+        "assemblyIndex": 66,
+        "name": "UnityEngine.ParticleSystemModule"
+      }
+    ],
+    "metadataFileOffset": 5611100,
+    "raw68Bytes": "020000000100002001000000610000000b0000007c8e250010000000888e2500048000000000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "declarations": [
+    {
+      "typeDefinitionIndex": 19710,
+      "nameIndex": 2532817,
+      "namespaceIndex": 2532610,
+      "byvalTypeIndex": 42517,
+      "declaringTypeIndex": -1,
+      "parentIndex": 71269,
+      "genericContainerIndex": -1,
+      "flags": 1048840,
+      "fieldStart": 100874,
+      "methodStart": 122534,
+      "eventStart": -1,
+      "propertyStart": -1,
+      "nestedTypesStart": -1,
+      "interfacesStart": -1,
+      "vtableStart": 231959,
+      "interfaceOffsetsStart": -1,
+      "method_count": 3,
+      "property_count": 0,
+      "field_count": 2,
+      "event_count": 0,
+      "nested_type_count": 0,
+      "vtable_count": 4,
+      "interfaces_count": 0,
+      "interface_offsets_count": 0,
+      "bitfield": 3089,
+      "token": 33555126,
+      "name": "Bounds2",
+      "namespace": "RenderStackStructure.Utils",
+      "imageIndex": 2,
+      "fields": [
+        {
+          "fieldIndex": 100874,
+          "nameIndex": 103173,
+          "typeIndex": 73337,
+          "token": 67113516,
+          "name": "Min",
+          "typeContract": {
+            "index": 73337,
+            "kind": "VALUETYPE",
+            "attrs": "0x0026",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 31703,
+            "name": "float2",
+            "namespace": "Unity.Mathematics",
+            "image": "UnityEngine.MathematicsModule.dll"
+          },
+          "nativeOffset": 16
+        },
+        {
+          "fieldIndex": 100875,
+          "nameIndex": 103177,
+          "typeIndex": 73337,
+          "token": 67113517,
+          "name": "Max",
+          "typeContract": {
+            "index": 73337,
+            "kind": "VALUETYPE",
+            "attrs": "0x0026",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 31703,
+            "name": "float2",
+            "namespace": "Unity.Mathematics",
+            "image": "UnityEngine.MathematicsModule.dll"
+          },
+          "nativeOffset": 24
+        }
+      ],
+      "methods": [
+        {
+          "methodIndex": 122534,
+          "nameIndex": 91,
+          "declaringType": "RenderStackStructure.Utils.Bounds2",
+          "returnType": 71712,
+          "returnParameterToken": 134217728,
+          "parameterStart": 99550,
+          "genericContainerIndex": -1,
+          "token": 100668005,
+          "flags": 6278,
+          "iflags": 256,
+          "slot": 65535,
+          "parameterCount": 2,
+          "name": ".ctor",
+          "typeDefinitionIndex": 19710,
+          "originalToken": "0x06001265",
+          "returnTypeContract": {
+            "index": 71712,
+            "kind": "VOID",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17543,
+            "name": "Void",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          },
+          "parameters": [
+            {
+              "nameIndex": 21065,
+              "token": 134220450,
+              "typeIndex": 73335,
+              "name": "min",
+              "typeContract": {
+                "index": 73335,
+                "kind": "VALUETYPE",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 31703,
+                "name": "float2",
+                "namespace": "Unity.Mathematics",
+                "image": "UnityEngine.MathematicsModule.dll"
+              }
+            },
+            {
+              "nameIndex": 21086,
+              "token": 134220451,
+              "typeIndex": 73335,
+              "name": "max",
+              "typeContract": {
+                "index": 73335,
+                "kind": "VALUETYPE",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 31703,
+                "name": "float2",
+                "namespace": "Unity.Mathematics",
+                "image": "UnityEngine.MathematicsModule.dll"
+              }
+            }
+          ],
+          "nativeVA": "0x1826A9840",
+          "nativeRva": "0x26A9840",
+          "pointerFileOffset": 122924288
+        },
+        {
+          "methodIndex": 122535,
+          "nameIndex": 2532825,
+          "declaringType": "RenderStackStructure.Utils.Bounds2",
+          "returnType": 42517,
+          "returnParameterToken": 134217728,
+          "parameterStart": 99552,
+          "genericContainerIndex": -1,
+          "token": 100668006,
+          "flags": 150,
+          "iflags": 256,
+          "slot": 65535,
+          "parameterCount": 2,
+          "name": "FromCenterRadius",
+          "typeDefinitionIndex": 19710,
+          "originalToken": "0x06001266",
+          "returnTypeContract": {
+            "index": 42517,
+            "kind": "VALUETYPE",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 19710,
+            "name": "Bounds2",
+            "namespace": "RenderStackStructure.Utils",
+            "image": "RenderStack.dll"
+          },
+          "parameters": [
+            {
+              "nameIndex": 16162,
+              "token": 134220452,
+              "typeIndex": 73335,
+              "name": "center",
+              "typeContract": {
+                "index": 73335,
+                "kind": "VALUETYPE",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 31703,
+                "name": "float2",
+                "namespace": "Unity.Mathematics",
+                "image": "UnityEngine.MathematicsModule.dll"
+              }
+            },
+            {
+              "nameIndex": 17513,
+              "token": 134220453,
+              "typeIndex": 66583,
+              "name": "radius",
+              "typeContract": {
+                "index": 66583,
+                "kind": "R4",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 17500,
+                "name": "Single",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              }
+            }
+          ],
+          "nativeVA": "0x184B73E80",
+          "nativeRva": "0x4B73E80",
+          "pointerFileOffset": 122924296
+        },
+        {
+          "methodIndex": 122536,
+          "nameIndex": 2532842,
+          "declaringType": "RenderStackStructure.Utils.Bounds2",
+          "returnType": 41695,
+          "returnParameterToken": 134217728,
+          "parameterStart": 99554,
+          "genericContainerIndex": -1,
+          "token": 100668007,
+          "flags": 134,
+          "iflags": 256,
+          "slot": 65535,
+          "parameterCount": 1,
+          "name": "Overlaps",
+          "typeDefinitionIndex": 19710,
+          "originalToken": "0x06001267",
+          "returnTypeContract": {
+            "index": 41695,
+            "kind": "BOOLEAN",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17388,
+            "name": "Boolean",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          },
+          "parameters": [
+            {
+              "nameIndex": 49012,
+              "token": 134220454,
+              "typeIndex": 33625,
+              "name": "other",
+              "typeContract": {
+                "index": 33625,
+                "kind": "VALUETYPE",
+                "attrs": "0x0001",
+                "byref": true,
+                "valuetype": false,
+                "typeDefinitionIndex": 19710,
+                "name": "Bounds2",
+                "namespace": "RenderStackStructure.Utils",
+                "image": "RenderStack.dll"
+              }
+            }
+          ],
+          "nativeVA": "0x184B73EC0",
+          "nativeRva": "0x4B73EC0",
+          "pointerFileOffset": 122924304
+        }
+      ]
+    },
+    {
+      "typeDefinitionIndex": 19724,
+      "nameIndex": 2533924,
+      "namespaceIndex": 2532610,
+      "byvalTypeIndex": 66930,
+      "declaringTypeIndex": -1,
+      "parentIndex": 71269,
+      "genericContainerIndex": -1,
+      "flags": 1048840,
+      "fieldStart": 100941,
+      "methodStart": 122603,
+      "eventStart": -1,
+      "propertyStart": -1,
+      "nestedTypesStart": -1,
+      "interfacesStart": 8583,
+      "vtableStart": 232039,
+      "interfaceOffsetsStart": 22860,
+      "method_count": 1,
+      "property_count": 0,
+      "field_count": 7,
+      "event_count": 0,
+      "nested_type_count": 0,
+      "vtable_count": 5,
+      "interfaces_count": 1,
+      "interface_offsets_count": 1,
+      "bitfield": 3089,
+      "token": 33555140,
+      "name": "SortedIndexDiffJob",
+      "namespace": "RenderStackStructure.Utils",
+      "imageIndex": 2,
+      "fields": [
+        {
+          "fieldIndex": 100941,
+          "nameIndex": 2533943,
+          "typeIndex": 26969,
+          "token": 67113583,
+          "name": "OldIndices",
+          "typeContract": {
+            "index": 26969,
+            "kind": "GENERICINST",
+            "attrs": "0x0006",
+            "byref": false,
+            "valuetype": true,
+            "definition": {
+              "index": 59836,
+              "kind": "VALUETYPE",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 23324,
+              "name": "NativeArray`1",
+              "namespace": "Unity.Collections",
+              "image": "UnityEngine.CoreModule.dll"
+            },
+            "arguments": [
+              {
+                "index": 56092,
+                "kind": "I4",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 17452,
+                "name": "Int32",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              }
+            ]
+          },
+          "nativeOffset": 16
+        },
+        {
+          "fieldIndex": 100942,
+          "nameIndex": 2533954,
+          "typeIndex": 26969,
+          "token": 67113584,
+          "name": "NewIndices",
+          "typeContract": {
+            "index": 26969,
+            "kind": "GENERICINST",
+            "attrs": "0x0006",
+            "byref": false,
+            "valuetype": true,
+            "definition": {
+              "index": 59836,
+              "kind": "VALUETYPE",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 23324,
+              "name": "NativeArray`1",
+              "namespace": "Unity.Collections",
+              "image": "UnityEngine.CoreModule.dll"
+            },
+            "arguments": [
+              {
+                "index": 56092,
+                "kind": "I4",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 17452,
+                "name": "Int32",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              }
+            ]
+          },
+          "nativeOffset": 32
+        },
+        {
+          "fieldIndex": 100943,
+          "nameIndex": 2533965,
+          "typeIndex": 26969,
+          "token": 67113585,
+          "name": "AddedIndices",
+          "typeContract": {
+            "index": 26969,
+            "kind": "GENERICINST",
+            "attrs": "0x0006",
+            "byref": false,
+            "valuetype": true,
+            "definition": {
+              "index": 59836,
+              "kind": "VALUETYPE",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 23324,
+              "name": "NativeArray`1",
+              "namespace": "Unity.Collections",
+              "image": "UnityEngine.CoreModule.dll"
+            },
+            "arguments": [
+              {
+                "index": 56092,
+                "kind": "I4",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 17452,
+                "name": "Int32",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              }
+            ]
+          },
+          "nativeOffset": 48
+        },
+        {
+          "fieldIndex": 100944,
+          "nameIndex": 2533978,
+          "typeIndex": 26969,
+          "token": 67113586,
+          "name": "RemovedIndices",
+          "typeContract": {
+            "index": 26969,
+            "kind": "GENERICINST",
+            "attrs": "0x0006",
+            "byref": false,
+            "valuetype": true,
+            "definition": {
+              "index": 59836,
+              "kind": "VALUETYPE",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 23324,
+              "name": "NativeArray`1",
+              "namespace": "Unity.Collections",
+              "image": "UnityEngine.CoreModule.dll"
+            },
+            "arguments": [
+              {
+                "index": 56092,
+                "kind": "I4",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 17452,
+                "name": "Int32",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              }
+            ]
+          },
+          "nativeOffset": 64
+        },
+        {
+          "fieldIndex": 100945,
+          "nameIndex": 79646,
+          "typeIndex": 26969,
+          "token": 67113587,
+          "name": "Counts",
+          "typeContract": {
+            "index": 26969,
+            "kind": "GENERICINST",
+            "attrs": "0x0006",
+            "byref": false,
+            "valuetype": true,
+            "definition": {
+              "index": 59836,
+              "kind": "VALUETYPE",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 23324,
+              "name": "NativeArray`1",
+              "namespace": "Unity.Collections",
+              "image": "UnityEngine.CoreModule.dll"
+            },
+            "arguments": [
+              {
+                "index": 56092,
+                "kind": "I4",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 17452,
+                "name": "Int32",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              }
+            ]
+          },
+          "nativeOffset": 80
+        },
+        {
+          "fieldIndex": 100946,
+          "nameIndex": 2533993,
+          "typeIndex": 56097,
+          "token": 67113588,
+          "name": "OldCount",
+          "typeContract": {
+            "index": 56097,
+            "kind": "I4",
+            "attrs": "0x0006",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17452,
+            "name": "Int32",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          },
+          "nativeOffset": 96
+        },
+        {
+          "fieldIndex": 100947,
+          "nameIndex": 2534002,
+          "typeIndex": 56097,
+          "token": 67113589,
+          "name": "NewCount",
+          "typeContract": {
+            "index": 56097,
+            "kind": "I4",
+            "attrs": "0x0006",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17452,
+            "name": "Int32",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          },
+          "nativeOffset": 100
+        }
+      ],
+      "methods": [
+        {
+          "methodIndex": 122603,
+          "nameIndex": 250980,
+          "declaringType": "RenderStackStructure.Utils.SortedIndexDiffJob",
+          "returnType": 71712,
+          "returnParameterToken": 134217728,
+          "parameterStart": -1,
+          "genericContainerIndex": -1,
+          "token": 100668074,
+          "flags": 486,
+          "iflags": 0,
+          "slot": 4,
+          "parameterCount": 0,
+          "name": "Execute",
+          "typeDefinitionIndex": 19724,
+          "originalToken": "0x060012AA",
+          "returnTypeContract": {
+            "index": 71712,
+            "kind": "VOID",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17543,
+            "name": "Void",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          },
+          "parameters": [],
+          "nativeVA": "0x184B79B40",
+          "nativeRva": "0x4B79B40",
+          "pointerFileOffset": 122924840
+        }
+      ]
+    },
+    {
+      "typeDefinitionIndex": 19725,
+      "nameIndex": 2534011,
+      "namespaceIndex": 2532610,
+      "byvalTypeIndex": 68714,
+      "declaringTypeIndex": -1,
+      "parentIndex": 60673,
+      "genericContainerIndex": -1,
+      "flags": 1048577,
+      "fieldStart": 100948,
+      "methodStart": 122604,
+      "eventStart": -1,
+      "propertyStart": -1,
+      "nestedTypesStart": -1,
+      "interfacesStart": -1,
+      "vtableStart": 232044,
+      "interfaceOffsetsStart": -1,
+      "method_count": 4,
+      "property_count": 0,
+      "field_count": 2,
+      "event_count": 0,
+      "nested_type_count": 0,
+      "vtable_count": 4,
+      "interfaces_count": 0,
+      "interface_offsets_count": 0,
+      "bitfield": 3072,
+      "token": 33555141,
+      "name": "TargetPool",
+      "namespace": "RenderStackStructure.Utils",
+      "imageIndex": 2,
+      "fields": [
+        {
+          "fieldIndex": 100948,
+          "nameIndex": 2534022,
+          "typeIndex": 25346,
+          "token": 67113590,
+          "name": "m_Pool",
+          "typeContract": {
+            "index": 25346,
+            "kind": "GENERICINST",
+            "attrs": "0x0021",
+            "byref": false,
+            "valuetype": false,
+            "definition": {
+              "index": 57839,
+              "kind": "CLASS",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "typeDefinitionIndex": 18795,
+              "name": "List`1",
+              "namespace": "System.Collections.Generic",
+              "image": "mscorlib.dll"
+            },
+            "arguments": [
+              {
+                "index": 56092,
+                "kind": "I4",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 17452,
+                "name": "Int32",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              }
+            ]
+          },
+          "nativeOffset": 16
+        },
+        {
+          "fieldIndex": 100949,
+          "nameIndex": 2534029,
+          "typeIndex": 56093,
+          "token": 67113591,
+          "name": "m_Current",
+          "typeContract": {
+            "index": 56093,
+            "kind": "I4",
+            "attrs": "0x0001",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17452,
+            "name": "Int32",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          },
+          "nativeOffset": 24
+        }
+      ],
+      "methods": [
+        {
+          "methodIndex": 122604,
+          "nameIndex": 91,
+          "declaringType": "RenderStackStructure.Utils.TargetPool",
+          "returnType": 71712,
+          "returnParameterToken": 134217728,
+          "parameterStart": -1,
+          "genericContainerIndex": -1,
+          "token": 100668075,
+          "flags": 6275,
+          "iflags": 0,
+          "slot": 65535,
+          "parameterCount": 0,
+          "name": ".ctor",
+          "typeDefinitionIndex": 19725,
+          "originalToken": "0x060012AB",
+          "returnTypeContract": {
+            "index": 71712,
+            "kind": "VOID",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17543,
+            "name": "Void",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          },
+          "parameters": [],
+          "nativeVA": "0x184B79C80",
+          "nativeRva": "0x4B79C80",
+          "pointerFileOffset": 122924848
+        },
+        {
+          "methodIndex": 122605,
+          "nameIndex": 290217,
+          "declaringType": "RenderStackStructure.Utils.TargetPool",
+          "returnType": 56092,
+          "returnParameterToken": 134217728,
+          "parameterStart": -1,
+          "genericContainerIndex": -1,
+          "token": 100668076,
+          "flags": 131,
+          "iflags": 0,
+          "slot": 65535,
+          "parameterCount": 0,
+          "name": "Get",
+          "typeDefinitionIndex": 19725,
+          "originalToken": "0x060012AC",
+          "returnTypeContract": {
+            "index": 56092,
+            "kind": "I4",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17452,
+            "name": "Int32",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          },
+          "parameters": [],
+          "nativeVA": "0x184B79D50",
+          "nativeRva": "0x4B79D50",
+          "pointerFileOffset": 122924856
+        },
+        {
+          "methodIndex": 122606,
+          "nameIndex": 290217,
+          "declaringType": "RenderStackStructure.Utils.TargetPool",
+          "returnType": 56092,
+          "returnParameterToken": 134217728,
+          "parameterStart": 99684,
+          "genericContainerIndex": -1,
+          "token": 100668077,
+          "flags": 129,
+          "iflags": 0,
+          "slot": 65535,
+          "parameterCount": 1,
+          "name": "Get",
+          "typeDefinitionIndex": 19725,
+          "originalToken": "0x060012AD",
+          "returnTypeContract": {
+            "index": 56092,
+            "kind": "I4",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17452,
+            "name": "Int32",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          },
+          "parameters": [
+            {
+              "nameIndex": 19626,
+              "token": 134220585,
+              "typeIndex": 56092,
+              "name": "i",
+              "typeContract": {
+                "index": 56092,
+                "kind": "I4",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 17452,
+                "name": "Int32",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              }
+            }
+          ],
+          "nativeVA": "0x184B79D70",
+          "nativeRva": "0x4B79D70",
+          "pointerFileOffset": 122924864
+        },
+        {
+          "methodIndex": 122607,
+          "nameIndex": 19086,
+          "declaringType": "RenderStackStructure.Utils.TargetPool",
+          "returnType": 71712,
+          "returnParameterToken": 134217728,
+          "parameterStart": -1,
+          "genericContainerIndex": -1,
+          "token": 100668078,
+          "flags": 131,
+          "iflags": 0,
+          "slot": 65535,
+          "parameterCount": 0,
+          "name": "Reset",
+          "typeDefinitionIndex": 19725,
+          "originalToken": "0x060012AE",
+          "returnTypeContract": {
+            "index": 71712,
+            "kind": "VOID",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17543,
+            "name": "Void",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          },
+          "parameters": [],
+          "nativeVA": "0x18121E910",
+          "nativeRva": "0x121E910",
+          "pointerFileOffset": 122924872
+        }
+      ]
+    }
+  ],
+  "methods": [
+    {
+      "methodIndex": 122534,
+      "nameIndex": 91,
+      "declaringType": "RenderStackStructure.Utils.Bounds2",
+      "returnType": 71712,
+      "returnParameterToken": 134217728,
+      "parameterStart": 99550,
+      "genericContainerIndex": -1,
+      "token": 100668005,
+      "flags": 6278,
+      "iflags": 256,
+      "slot": 65535,
+      "parameterCount": 2,
+      "name": ".ctor",
+      "typeDefinitionIndex": 19710,
+      "originalToken": "0x06001265",
+      "returnTypeContract": {
+        "index": 71712,
+        "kind": "VOID",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17543,
+        "name": "Void",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [
+        {
+          "nameIndex": 21065,
+          "token": 134220450,
+          "typeIndex": 73335,
+          "name": "min",
+          "typeContract": {
+            "index": 73335,
+            "kind": "VALUETYPE",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 31703,
+            "name": "float2",
+            "namespace": "Unity.Mathematics",
+            "image": "UnityEngine.MathematicsModule.dll"
+          }
+        },
+        {
+          "nameIndex": 21086,
+          "token": 134220451,
+          "typeIndex": 73335,
+          "name": "max",
+          "typeContract": {
+            "index": 73335,
+            "kind": "VALUETYPE",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 31703,
+            "name": "float2",
+            "namespace": "Unity.Mathematics",
+            "image": "UnityEngine.MathematicsModule.dll"
+          }
+        }
+      ],
+      "nativeVA": "0x1826A9840",
+      "nativeRva": "0x26A9840",
+      "pointerFileOffset": 122924288
+    },
+    {
+      "methodIndex": 122535,
+      "nameIndex": 2532825,
+      "declaringType": "RenderStackStructure.Utils.Bounds2",
+      "returnType": 42517,
+      "returnParameterToken": 134217728,
+      "parameterStart": 99552,
+      "genericContainerIndex": -1,
+      "token": 100668006,
+      "flags": 150,
+      "iflags": 256,
+      "slot": 65535,
+      "parameterCount": 2,
+      "name": "FromCenterRadius",
+      "typeDefinitionIndex": 19710,
+      "originalToken": "0x06001266",
+      "returnTypeContract": {
+        "index": 42517,
+        "kind": "VALUETYPE",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 19710,
+        "name": "Bounds2",
+        "namespace": "RenderStackStructure.Utils",
+        "image": "RenderStack.dll"
+      },
+      "parameters": [
+        {
+          "nameIndex": 16162,
+          "token": 134220452,
+          "typeIndex": 73335,
+          "name": "center",
+          "typeContract": {
+            "index": 73335,
+            "kind": "VALUETYPE",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 31703,
+            "name": "float2",
+            "namespace": "Unity.Mathematics",
+            "image": "UnityEngine.MathematicsModule.dll"
+          }
+        },
+        {
+          "nameIndex": 17513,
+          "token": 134220453,
+          "typeIndex": 66583,
+          "name": "radius",
+          "typeContract": {
+            "index": 66583,
+            "kind": "R4",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17500,
+            "name": "Single",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          }
+        }
+      ],
+      "nativeVA": "0x184B73E80",
+      "nativeRva": "0x4B73E80",
+      "pointerFileOffset": 122924296
+    },
+    {
+      "methodIndex": 122536,
+      "nameIndex": 2532842,
+      "declaringType": "RenderStackStructure.Utils.Bounds2",
+      "returnType": 41695,
+      "returnParameterToken": 134217728,
+      "parameterStart": 99554,
+      "genericContainerIndex": -1,
+      "token": 100668007,
+      "flags": 134,
+      "iflags": 256,
+      "slot": 65535,
+      "parameterCount": 1,
+      "name": "Overlaps",
+      "typeDefinitionIndex": 19710,
+      "originalToken": "0x06001267",
+      "returnTypeContract": {
+        "index": 41695,
+        "kind": "BOOLEAN",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17388,
+        "name": "Boolean",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [
+        {
+          "nameIndex": 49012,
+          "token": 134220454,
+          "typeIndex": 33625,
+          "name": "other",
+          "typeContract": {
+            "index": 33625,
+            "kind": "VALUETYPE",
+            "attrs": "0x0001",
+            "byref": true,
+            "valuetype": false,
+            "typeDefinitionIndex": 19710,
+            "name": "Bounds2",
+            "namespace": "RenderStackStructure.Utils",
+            "image": "RenderStack.dll"
+          }
+        }
+      ],
+      "nativeVA": "0x184B73EC0",
+      "nativeRva": "0x4B73EC0",
+      "pointerFileOffset": 122924304
+    },
+    {
+      "methodIndex": 122603,
+      "nameIndex": 250980,
+      "declaringType": "RenderStackStructure.Utils.SortedIndexDiffJob",
+      "returnType": 71712,
+      "returnParameterToken": 134217728,
+      "parameterStart": -1,
+      "genericContainerIndex": -1,
+      "token": 100668074,
+      "flags": 486,
+      "iflags": 0,
+      "slot": 4,
+      "parameterCount": 0,
+      "name": "Execute",
+      "typeDefinitionIndex": 19724,
+      "originalToken": "0x060012AA",
+      "returnTypeContract": {
+        "index": 71712,
+        "kind": "VOID",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17543,
+        "name": "Void",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "nativeVA": "0x184B79B40",
+      "nativeRva": "0x4B79B40",
+      "pointerFileOffset": 122924840
+    },
+    {
+      "methodIndex": 122604,
+      "nameIndex": 91,
+      "declaringType": "RenderStackStructure.Utils.TargetPool",
+      "returnType": 71712,
+      "returnParameterToken": 134217728,
+      "parameterStart": -1,
+      "genericContainerIndex": -1,
+      "token": 100668075,
+      "flags": 6275,
+      "iflags": 0,
+      "slot": 65535,
+      "parameterCount": 0,
+      "name": ".ctor",
+      "typeDefinitionIndex": 19725,
+      "originalToken": "0x060012AB",
+      "returnTypeContract": {
+        "index": 71712,
+        "kind": "VOID",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17543,
+        "name": "Void",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "nativeVA": "0x184B79C80",
+      "nativeRva": "0x4B79C80",
+      "pointerFileOffset": 122924848
+    },
+    {
+      "methodIndex": 122605,
+      "nameIndex": 290217,
+      "declaringType": "RenderStackStructure.Utils.TargetPool",
+      "returnType": 56092,
+      "returnParameterToken": 134217728,
+      "parameterStart": -1,
+      "genericContainerIndex": -1,
+      "token": 100668076,
+      "flags": 131,
+      "iflags": 0,
+      "slot": 65535,
+      "parameterCount": 0,
+      "name": "Get",
+      "typeDefinitionIndex": 19725,
+      "originalToken": "0x060012AC",
+      "returnTypeContract": {
+        "index": 56092,
+        "kind": "I4",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17452,
+        "name": "Int32",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "nativeVA": "0x184B79D50",
+      "nativeRva": "0x4B79D50",
+      "pointerFileOffset": 122924856
+    },
+    {
+      "methodIndex": 122606,
+      "nameIndex": 290217,
+      "declaringType": "RenderStackStructure.Utils.TargetPool",
+      "returnType": 56092,
+      "returnParameterToken": 134217728,
+      "parameterStart": 99684,
+      "genericContainerIndex": -1,
+      "token": 100668077,
+      "flags": 129,
+      "iflags": 0,
+      "slot": 65535,
+      "parameterCount": 1,
+      "name": "Get",
+      "typeDefinitionIndex": 19725,
+      "originalToken": "0x060012AD",
+      "returnTypeContract": {
+        "index": 56092,
+        "kind": "I4",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17452,
+        "name": "Int32",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [
+        {
+          "nameIndex": 19626,
+          "token": 134220585,
+          "typeIndex": 56092,
+          "name": "i",
+          "typeContract": {
+            "index": 56092,
+            "kind": "I4",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17452,
+            "name": "Int32",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          }
+        }
+      ],
+      "nativeVA": "0x184B79D70",
+      "nativeRva": "0x4B79D70",
+      "pointerFileOffset": 122924864
+    },
+    {
+      "methodIndex": 122607,
+      "nameIndex": 19086,
+      "declaringType": "RenderStackStructure.Utils.TargetPool",
+      "returnType": 71712,
+      "returnParameterToken": 134217728,
+      "parameterStart": -1,
+      "genericContainerIndex": -1,
+      "token": 100668078,
+      "flags": 131,
+      "iflags": 0,
+      "slot": 65535,
+      "parameterCount": 0,
+      "name": "Reset",
+      "typeDefinitionIndex": 19725,
+      "originalToken": "0x060012AE",
+      "returnTypeContract": {
+        "index": 71712,
+        "kind": "VOID",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17543,
+        "name": "Void",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "nativeVA": "0x18121E910",
+      "nativeRva": "0x121E910",
+      "pointerFileOffset": 122924872
+    }
+  ],
+  "nativeBodies": [
+    {
+      "va": "0x18121E910",
+      "rva": "0x121E910",
+      "fileOffset": 18993936,
+      "endExclusive": "0x18121E918",
+      "bytesHex": "c7411800000000c3",
+      "sha256": "ce6f7d0bc1641be579596b625873396d66b785cb9fa706329b3da74d74655a69",
+      "ownerEntryVA": "0x18121E910",
+      "originalTokens": [
+        "0x060012AE"
+      ],
+      "instructions": [
+        {
+          "address": 6461450512,
+          "length": 7,
+          "text": "mov dword ptr [rcx+18h],0",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Immediate32",
+          "op1Register": "None"
+        },
+        {
+          "address": 6461450519,
+          "length": 1,
+          "text": "ret",
+          "flow": "Return",
+          "mnemonic": "Ret",
+          "op0Kind": "Register",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        }
+      ]
+    },
+    {
+      "va": "0x1826A9840",
+      "rva": "0x26A9840",
+      "fileOffset": 40534592,
+      "endExclusive": "0x1826A9848",
+      "bytesHex": "4889114c894108c3",
+      "sha256": "ef80df0863e05fa567470d43785c68a89e68c6a78365bacd84334a2addabb87a",
+      "ownerEntryVA": "0x1826A9840",
+      "originalTokens": [
+        "0x06001265"
+      ],
+      "instructions": [
+        {
+          "address": 6482991168,
+          "length": 3,
+          "text": "mov [rcx],rdx",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "RDX"
+        },
+        {
+          "address": 6482991171,
+          "length": 4,
+          "text": "mov [rcx+8],r8",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "R8"
+        },
+        {
+          "address": 6482991175,
+          "length": 1,
+          "text": "ret",
+          "flow": "Return",
+          "mnemonic": "Ret",
+          "op0Kind": "Register",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        }
+      ]
+    },
+    {
+      "va": "0x184B73E80",
+      "rva": "0x4B73E80",
+      "fileOffset": 79112320,
+      "endExclusive": "0x184B73EBE",
+      "bytesHex": "4889542408488bc1f30f10642408f30f105c240c0f28c40f28cbf30f5cc2f30f5ccaf30f58e2f30f58daf30f1101f30f114904f30f116108f30f11590cc3",
+      "sha256": "a49e956cc093b0bd332c80074bf7ad99326378deeeb0d5e3e2abed09d81afd4d",
+      "ownerEntryVA": "0x184B73E80",
+      "originalTokens": [
+        "0x06001266"
+      ],
+      "instructions": [
+        {
+          "address": 6521568896,
+          "length": 5,
+          "text": "mov [rsp+8],rdx",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "RDX"
+        },
+        {
+          "address": 6521568901,
+          "length": 3,
+          "text": "mov rax,rcx",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RAX",
+          "op1Kind": "Register",
+          "op1Register": "RCX"
+        },
+        {
+          "address": 6521568904,
+          "length": 6,
+          "text": "movss xmm4,dword ptr [rsp+8]",
+          "flow": "Next",
+          "mnemonic": "Movss",
+          "op0Kind": "Register",
+          "op0Register": "XMM4",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521568910,
+          "length": 6,
+          "text": "movss xmm3,dword ptr [rsp+0Ch]",
+          "flow": "Next",
+          "mnemonic": "Movss",
+          "op0Kind": "Register",
+          "op0Register": "XMM3",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521568916,
+          "length": 3,
+          "text": "movaps xmm0,xmm4",
+          "flow": "Next",
+          "mnemonic": "Movaps",
+          "op0Kind": "Register",
+          "op0Register": "XMM0",
+          "op1Kind": "Register",
+          "op1Register": "XMM4"
+        },
+        {
+          "address": 6521568919,
+          "length": 3,
+          "text": "movaps xmm1,xmm3",
+          "flow": "Next",
+          "mnemonic": "Movaps",
+          "op0Kind": "Register",
+          "op0Register": "XMM1",
+          "op1Kind": "Register",
+          "op1Register": "XMM3"
+        },
+        {
+          "address": 6521568922,
+          "length": 4,
+          "text": "subss xmm0,xmm2",
+          "flow": "Next",
+          "mnemonic": "Subss",
+          "op0Kind": "Register",
+          "op0Register": "XMM0",
+          "op1Kind": "Register",
+          "op1Register": "XMM2"
+        },
+        {
+          "address": 6521568926,
+          "length": 4,
+          "text": "subss xmm1,xmm2",
+          "flow": "Next",
+          "mnemonic": "Subss",
+          "op0Kind": "Register",
+          "op0Register": "XMM1",
+          "op1Kind": "Register",
+          "op1Register": "XMM2"
+        },
+        {
+          "address": 6521568930,
+          "length": 4,
+          "text": "addss xmm4,xmm2",
+          "flow": "Next",
+          "mnemonic": "Addss",
+          "op0Kind": "Register",
+          "op0Register": "XMM4",
+          "op1Kind": "Register",
+          "op1Register": "XMM2"
+        },
+        {
+          "address": 6521568934,
+          "length": 4,
+          "text": "addss xmm3,xmm2",
+          "flow": "Next",
+          "mnemonic": "Addss",
+          "op0Kind": "Register",
+          "op0Register": "XMM3",
+          "op1Kind": "Register",
+          "op1Register": "XMM2"
+        },
+        {
+          "address": 6521568938,
+          "length": 4,
+          "text": "movss dword ptr [rcx],xmm0",
+          "flow": "Next",
+          "mnemonic": "Movss",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "XMM0"
+        },
+        {
+          "address": 6521568942,
+          "length": 5,
+          "text": "movss dword ptr [rcx+4],xmm1",
+          "flow": "Next",
+          "mnemonic": "Movss",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "XMM1"
+        },
+        {
+          "address": 6521568947,
+          "length": 5,
+          "text": "movss dword ptr [rcx+8],xmm4",
+          "flow": "Next",
+          "mnemonic": "Movss",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "XMM4"
+        },
+        {
+          "address": 6521568952,
+          "length": 5,
+          "text": "movss dword ptr [rcx+0Ch],xmm3",
+          "flow": "Next",
+          "mnemonic": "Movss",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "XMM3"
+        },
+        {
+          "address": 6521568957,
+          "length": 1,
+          "text": "ret",
+          "flow": "Return",
+          "mnemonic": "Ret",
+          "op0Kind": "Register",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        }
+      ]
+    },
+    {
+      "va": "0x184B73EC0",
+      "rva": "0x4B73EC0",
+      "fileOffset": 79112384,
+      "endExclusive": "0x184B73F42",
+      "bytesHex": "f30f1041084533c90f2f024c8bc26644894c24106644894c24086644894c2420f30f10410c0f93c00f2f420488442410f30f1042080f934424110f2f01f3410f10400c0f93c20f2f4104885424080f9344240922d00fb74c24080fb744241066c1e90866c1e80822c888542420884c242184d2750332c0c30fb744242066c1e808c3",
+      "sha256": "f84231c7eebcbc66f169a12b1066b061010292318c3756138773736dcaf5cda9",
+      "ownerEntryVA": "0x184B73EC0",
+      "originalTokens": [
+        "0x06001267"
+      ],
+      "instructions": [
+        {
+          "address": 6521568960,
+          "length": 5,
+          "text": "movss xmm0,dword ptr [rcx+8]",
+          "flow": "Next",
+          "mnemonic": "Movss",
+          "op0Kind": "Register",
+          "op0Register": "XMM0",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521568965,
+          "length": 3,
+          "text": "xor r9d,r9d",
+          "flow": "Next",
+          "mnemonic": "Xor",
+          "op0Kind": "Register",
+          "op0Register": "R9D",
+          "op1Kind": "Register",
+          "op1Register": "R9D"
+        },
+        {
+          "address": 6521568968,
+          "length": 3,
+          "text": "comiss xmm0,dword ptr [rdx]",
+          "flow": "Next",
+          "mnemonic": "Comiss",
+          "op0Kind": "Register",
+          "op0Register": "XMM0",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521568971,
+          "length": 3,
+          "text": "mov r8,rdx",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "R8",
+          "op1Kind": "Register",
+          "op1Register": "RDX"
+        },
+        {
+          "address": 6521568974,
+          "length": 6,
+          "text": "mov [rsp+10h],r9w",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "R9W"
+        },
+        {
+          "address": 6521568980,
+          "length": 6,
+          "text": "mov [rsp+8],r9w",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "R9W"
+        },
+        {
+          "address": 6521568986,
+          "length": 6,
+          "text": "mov [rsp+20h],r9w",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "R9W"
+        },
+        {
+          "address": 6521568992,
+          "length": 5,
+          "text": "movss xmm0,dword ptr [rcx+0Ch]",
+          "flow": "Next",
+          "mnemonic": "Movss",
+          "op0Kind": "Register",
+          "op0Register": "XMM0",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521568997,
+          "length": 3,
+          "text": "setae al",
+          "flow": "Next",
+          "mnemonic": "Setae",
+          "op0Kind": "Register",
+          "op0Register": "AL",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521569000,
+          "length": 4,
+          "text": "comiss xmm0,dword ptr [rdx+4]",
+          "flow": "Next",
+          "mnemonic": "Comiss",
+          "op0Kind": "Register",
+          "op0Register": "XMM0",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521569004,
+          "length": 4,
+          "text": "mov [rsp+10h],al",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "AL"
+        },
+        {
+          "address": 6521569008,
+          "length": 5,
+          "text": "movss xmm0,dword ptr [rdx+8]",
+          "flow": "Next",
+          "mnemonic": "Movss",
+          "op0Kind": "Register",
+          "op0Register": "XMM0",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521569013,
+          "length": 5,
+          "text": "setae byte ptr [rsp+11h]",
+          "flow": "Next",
+          "mnemonic": "Setae",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521569018,
+          "length": 3,
+          "text": "comiss xmm0,dword ptr [rcx]",
+          "flow": "Next",
+          "mnemonic": "Comiss",
+          "op0Kind": "Register",
+          "op0Register": "XMM0",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521569021,
+          "length": 6,
+          "text": "movss xmm0,dword ptr [r8+0Ch]",
+          "flow": "Next",
+          "mnemonic": "Movss",
+          "op0Kind": "Register",
+          "op0Register": "XMM0",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521569027,
+          "length": 3,
+          "text": "setae dl",
+          "flow": "Next",
+          "mnemonic": "Setae",
+          "op0Kind": "Register",
+          "op0Register": "DL",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521569030,
+          "length": 4,
+          "text": "comiss xmm0,dword ptr [rcx+4]",
+          "flow": "Next",
+          "mnemonic": "Comiss",
+          "op0Kind": "Register",
+          "op0Register": "XMM0",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521569034,
+          "length": 4,
+          "text": "mov [rsp+8],dl",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "DL"
+        },
+        {
+          "address": 6521569038,
+          "length": 5,
+          "text": "setae byte ptr [rsp+9]",
+          "flow": "Next",
+          "mnemonic": "Setae",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521569043,
+          "length": 2,
+          "text": "and dl,al",
+          "flow": "Next",
+          "mnemonic": "And",
+          "op0Kind": "Register",
+          "op0Register": "DL",
+          "op1Kind": "Register",
+          "op1Register": "AL"
+        },
+        {
+          "address": 6521569045,
+          "length": 5,
+          "text": "movzx ecx,word ptr [rsp+8]",
+          "flow": "Next",
+          "mnemonic": "Movzx",
+          "op0Kind": "Register",
+          "op0Register": "ECX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521569050,
+          "length": 5,
+          "text": "movzx eax,word ptr [rsp+10h]",
+          "flow": "Next",
+          "mnemonic": "Movzx",
+          "op0Kind": "Register",
+          "op0Register": "EAX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521569055,
+          "length": 4,
+          "text": "shr cx,8",
+          "flow": "Next",
+          "mnemonic": "Shr",
+          "op0Kind": "Register",
+          "op0Register": "CX",
+          "op1Kind": "Immediate8",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521569059,
+          "length": 4,
+          "text": "shr ax,8",
+          "flow": "Next",
+          "mnemonic": "Shr",
+          "op0Kind": "Register",
+          "op0Register": "AX",
+          "op1Kind": "Immediate8",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521569063,
+          "length": 2,
+          "text": "and cl,al",
+          "flow": "Next",
+          "mnemonic": "And",
+          "op0Kind": "Register",
+          "op0Register": "CL",
+          "op1Kind": "Register",
+          "op1Register": "AL"
+        },
+        {
+          "address": 6521569065,
+          "length": 4,
+          "text": "mov [rsp+20h],dl",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "DL"
+        },
+        {
+          "address": 6521569069,
+          "length": 4,
+          "text": "mov [rsp+21h],cl",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "CL"
+        },
+        {
+          "address": 6521569073,
+          "length": 2,
+          "text": "test dl,dl",
+          "flow": "Next",
+          "mnemonic": "Test",
+          "op0Kind": "Register",
+          "op0Register": "DL",
+          "op1Kind": "Register",
+          "op1Register": "DL"
+        },
+        {
+          "address": 6521569075,
+          "length": 2,
+          "text": "jne short 0000000184B73F38h",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Jne",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521569080
+        },
+        {
+          "address": 6521569077,
+          "length": 2,
+          "text": "xor al,al",
+          "flow": "Next",
+          "mnemonic": "Xor",
+          "op0Kind": "Register",
+          "op0Register": "AL",
+          "op1Kind": "Register",
+          "op1Register": "AL"
+        },
+        {
+          "address": 6521569079,
+          "length": 1,
+          "text": "ret",
+          "flow": "Return",
+          "mnemonic": "Ret",
+          "op0Kind": "Register",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521569080,
+          "length": 5,
+          "text": "movzx eax,word ptr [rsp+20h]",
+          "flow": "Next",
+          "mnemonic": "Movzx",
+          "op0Kind": "Register",
+          "op0Register": "EAX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521569085,
+          "length": 4,
+          "text": "shr ax,8",
+          "flow": "Next",
+          "mnemonic": "Shr",
+          "op0Kind": "Register",
+          "op0Register": "AX",
+          "op1Kind": "Immediate8",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521569089,
+          "length": 1,
+          "text": "ret",
+          "flow": "Return",
+          "mnemonic": "Ret",
+          "op0Kind": "Register",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        }
+      ]
+    },
+    {
+      "va": "0x184B79B40",
+      "rva": "0x4B79B40",
+      "fileOffset": 79136064,
+      "endExclusive": "0x184B79B5D",
+      "bytesHex": "40535556574863415033d24c8bc1448bda8bf28bea85c00f8e8c000000",
+      "sha256": "c2d2197726ca925080a1f0fa93991ab94a48ec004fb40830b1ba32b75c66ff03",
+      "ownerEntryVA": "0x184B79B40",
+      "originalTokens": [
+        "0x060012AA"
+      ],
+      "instructions": [
+        {
+          "address": 6521592640,
+          "length": 2,
+          "text": "push rbx",
+          "flow": "Next",
+          "mnemonic": "Push",
+          "op0Kind": "Register",
+          "op0Register": "RBX",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592642,
+          "length": 1,
+          "text": "push rbp",
+          "flow": "Next",
+          "mnemonic": "Push",
+          "op0Kind": "Register",
+          "op0Register": "RBP",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592643,
+          "length": 1,
+          "text": "push rsi",
+          "flow": "Next",
+          "mnemonic": "Push",
+          "op0Kind": "Register",
+          "op0Register": "RSI",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592644,
+          "length": 1,
+          "text": "push rdi",
+          "flow": "Next",
+          "mnemonic": "Push",
+          "op0Kind": "Register",
+          "op0Register": "RDI",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592645,
+          "length": 4,
+          "text": "movsxd rax,dword ptr [rcx+50h]",
+          "flow": "Next",
+          "mnemonic": "Movsxd",
+          "op0Kind": "Register",
+          "op0Register": "RAX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592649,
+          "length": 2,
+          "text": "xor edx,edx",
+          "flow": "Next",
+          "mnemonic": "Xor",
+          "op0Kind": "Register",
+          "op0Register": "EDX",
+          "op1Kind": "Register",
+          "op1Register": "EDX"
+        },
+        {
+          "address": 6521592651,
+          "length": 3,
+          "text": "mov r8,rcx",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "R8",
+          "op1Kind": "Register",
+          "op1Register": "RCX"
+        },
+        {
+          "address": 6521592654,
+          "length": 3,
+          "text": "mov r11d,edx",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "R11D",
+          "op1Kind": "Register",
+          "op1Register": "EDX"
+        },
+        {
+          "address": 6521592657,
+          "length": 2,
+          "text": "mov esi,edx",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "ESI",
+          "op1Kind": "Register",
+          "op1Register": "EDX"
+        },
+        {
+          "address": 6521592659,
+          "length": 2,
+          "text": "mov ebp,edx",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "EBP",
+          "op1Kind": "Register",
+          "op1Register": "EDX"
+        },
+        {
+          "address": 6521592661,
+          "length": 2,
+          "text": "test eax,eax",
+          "flow": "Next",
+          "mnemonic": "Test",
+          "op0Kind": "Register",
+          "op0Register": "EAX",
+          "op1Kind": "Register",
+          "op1Register": "EAX"
+        },
+        {
+          "address": 6521592663,
+          "length": 6,
+          "text": "jle near ptr 0000000184B79BE9h",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Jle",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521592809
+        }
+      ]
+    },
+    {
+      "va": "0x184B79C80",
+      "rva": "0x4B79C80",
+      "fileOffset": 79136384,
+      "endExclusive": "0x184B79D4D",
+      "bytesHex": "48895c2408574883ec20803d9ffba70200488bf97529488d0dab577902e8ee23a8fbf0830c2400488d0d82577902e8dd23a8fbf0830c2400c60571fba70201488b0d6a577902e8657faefb488b1576577902488bc8488bd8e8738748fb833ddc81a6020048895f1074474c8d471049c1e80c488d0d0725ad024181e0ffff1f00418bc048c1e8064183e03f488d14c10f0d0a0f1f400066660f1f840000000000488b02488bc84c0fabc1f0480fb10a75ef8b57184533c0488bcfe831000000ff4718488b5c24304883c4205fc3",
+      "sha256": "75d1c1b51e2ed94c3a2b42be70fbc0bbe76a757b0c43729cd0f3cdbb4af6cec3",
+      "ownerEntryVA": "0x184B79C80",
+      "originalTokens": [
+        "0x060012AB"
+      ],
+      "instructions": [
+        {
+          "address": 6521592960,
+          "length": 5,
+          "text": "mov [rsp+8],rbx",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "RBX"
+        },
+        {
+          "address": 6521592965,
+          "length": 1,
+          "text": "push rdi",
+          "flow": "Next",
+          "mnemonic": "Push",
+          "op0Kind": "Register",
+          "op0Register": "RDI",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592966,
+          "length": 4,
+          "text": "sub rsp,20h",
+          "flow": "Next",
+          "mnemonic": "Sub",
+          "op0Kind": "Register",
+          "op0Register": "RSP",
+          "op1Kind": "Immediate8to64",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592970,
+          "length": 7,
+          "text": "cmp byte ptr [1875F9830h],0",
+          "flow": "Next",
+          "mnemonic": "Cmp",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Immediate8",
+          "op1Register": "None",
+          "memoryAddress": 6566156336
+        },
+        {
+          "address": 6521592977,
+          "length": 3,
+          "text": "mov rdi,rcx",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RDI",
+          "op1Kind": "Register",
+          "op1Register": "RCX"
+        },
+        {
+          "address": 6521592980,
+          "length": 2,
+          "text": "jne short 0000000184B79CBFh",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Jne",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521593023
+        },
+        {
+          "address": 6521592982,
+          "length": 7,
+          "text": "lea rcx,[18730F448h]",
+          "flow": "Next",
+          "mnemonic": "Lea",
+          "op0Kind": "Register",
+          "op0Register": "RCX",
+          "op1Kind": "Memory",
+          "op1Register": "None",
+          "memoryAddress": 6563099720
+        },
+        {
+          "address": 6521592989,
+          "length": 5,
+          "text": "call 00000001805FC090h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6448726160
+        },
+        {
+          "address": 6521592994,
+          "length": 5,
+          "text": "lock or dword ptr [rsp],0",
+          "flow": "Next",
+          "mnemonic": "Or",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Immediate8to32",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592999,
+          "length": 7,
+          "text": "lea rcx,[18730F430h]",
+          "flow": "Next",
+          "mnemonic": "Lea",
+          "op0Kind": "Register",
+          "op0Register": "RCX",
+          "op1Kind": "Memory",
+          "op1Register": "None",
+          "memoryAddress": 6563099696
+        },
+        {
+          "address": 6521593006,
+          "length": 5,
+          "text": "call 00000001805FC090h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6448726160
+        },
+        {
+          "address": 6521593011,
+          "length": 5,
+          "text": "lock or dword ptr [rsp],0",
+          "flow": "Next",
+          "mnemonic": "Or",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Immediate8to32",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593016,
+          "length": 7,
+          "text": "mov byte ptr [1875F9830h],1",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Immediate8",
+          "op1Register": "None",
+          "memoryAddress": 6566156336
+        },
+        {
+          "address": 6521593023,
+          "length": 7,
+          "text": "mov rcx,[18730F430h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RCX",
+          "op1Kind": "Memory",
+          "op1Register": "None",
+          "memoryAddress": 6563099696
+        },
+        {
+          "address": 6521593030,
+          "length": 5,
+          "text": "call 0000000180661C30h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6449142832
+        },
+        {
+          "address": 6521593035,
+          "length": 7,
+          "text": "mov rdx,[18730F448h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RDX",
+          "op1Kind": "Memory",
+          "op1Register": "None",
+          "memoryAddress": 6563099720
+        },
+        {
+          "address": 6521593042,
+          "length": 3,
+          "text": "mov rcx,rax",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RCX",
+          "op1Kind": "Register",
+          "op1Register": "RAX"
+        },
+        {
+          "address": 6521593045,
+          "length": 3,
+          "text": "mov rbx,rax",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RBX",
+          "op1Kind": "Register",
+          "op1Register": "RAX"
+        },
+        {
+          "address": 6521593048,
+          "length": 5,
+          "text": "call 0000000180002450h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6442460240
+        },
+        {
+          "address": 6521593053,
+          "length": 7,
+          "text": "cmp dword ptr [1875E1EC0h],0",
+          "flow": "Next",
+          "mnemonic": "Cmp",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Immediate8to32",
+          "op1Register": "None",
+          "memoryAddress": 6566059712
+        },
+        {
+          "address": 6521593060,
+          "length": 4,
+          "text": "mov [rdi+10h],rbx",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "RBX"
+        },
+        {
+          "address": 6521593064,
+          "length": 2,
+          "text": "je short 0000000184B79D31h",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Je",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521593137
+        },
+        {
+          "address": 6521593066,
+          "length": 4,
+          "text": "lea r8,[rdi+10h]",
+          "flow": "Next",
+          "mnemonic": "Lea",
+          "op0Kind": "Register",
+          "op0Register": "R8",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593070,
+          "length": 4,
+          "text": "shr r8,0Ch",
+          "flow": "Next",
+          "mnemonic": "Shr",
+          "op0Kind": "Register",
+          "op0Register": "R8",
+          "op1Kind": "Immediate8",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593074,
+          "length": 7,
+          "text": "lea rcx,[18764C200h]",
+          "flow": "Next",
+          "mnemonic": "Lea",
+          "op0Kind": "Register",
+          "op0Register": "RCX",
+          "op1Kind": "Memory",
+          "op1Register": "None",
+          "memoryAddress": 6566494720
+        },
+        {
+          "address": 6521593081,
+          "length": 7,
+          "text": "and r8d,1FFFFFh",
+          "flow": "Next",
+          "mnemonic": "And",
+          "op0Kind": "Register",
+          "op0Register": "R8D",
+          "op1Kind": "Immediate32",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593088,
+          "length": 3,
+          "text": "mov eax,r8d",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "EAX",
+          "op1Kind": "Register",
+          "op1Register": "R8D"
+        },
+        {
+          "address": 6521593091,
+          "length": 4,
+          "text": "shr rax,6",
+          "flow": "Next",
+          "mnemonic": "Shr",
+          "op0Kind": "Register",
+          "op0Register": "RAX",
+          "op1Kind": "Immediate8",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593095,
+          "length": 4,
+          "text": "and r8d,3Fh",
+          "flow": "Next",
+          "mnemonic": "And",
+          "op0Kind": "Register",
+          "op0Register": "R8D",
+          "op1Kind": "Immediate8to32",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593099,
+          "length": 4,
+          "text": "lea rdx,[rcx+rax*8]",
+          "flow": "Next",
+          "mnemonic": "Lea",
+          "op0Kind": "Register",
+          "op0Register": "RDX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593103,
+          "length": 3,
+          "text": "prefetchw [rdx]",
+          "flow": "Next",
+          "mnemonic": "Prefetchw",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593106,
+          "length": 4,
+          "text": "nop dword ptr [rax]",
+          "flow": "Next",
+          "mnemonic": "Nop",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593110,
+          "length": 10,
+          "text": "nop word ptr [rax+rax]",
+          "flow": "Next",
+          "mnemonic": "Nop",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593120,
+          "length": 3,
+          "text": "mov rax,[rdx]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RAX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593123,
+          "length": 3,
+          "text": "mov rcx,rax",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RCX",
+          "op1Kind": "Register",
+          "op1Register": "RAX"
+        },
+        {
+          "address": 6521593126,
+          "length": 4,
+          "text": "bts rcx,r8",
+          "flow": "Next",
+          "mnemonic": "Bts",
+          "op0Kind": "Register",
+          "op0Register": "RCX",
+          "op1Kind": "Register",
+          "op1Register": "R8"
+        },
+        {
+          "address": 6521593130,
+          "length": 5,
+          "text": "lock cmpxchg [rdx],rcx",
+          "flow": "Next",
+          "mnemonic": "Cmpxchg",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "RCX"
+        },
+        {
+          "address": 6521593135,
+          "length": 2,
+          "text": "jne short 0000000184B79D20h",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Jne",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521593120
+        },
+        {
+          "address": 6521593137,
+          "length": 3,
+          "text": "mov edx,[rdi+18h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "EDX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593140,
+          "length": 3,
+          "text": "xor r8d,r8d",
+          "flow": "Next",
+          "mnemonic": "Xor",
+          "op0Kind": "Register",
+          "op0Register": "R8D",
+          "op1Kind": "Register",
+          "op1Register": "R8D"
+        },
+        {
+          "address": 6521593143,
+          "length": 3,
+          "text": "mov rcx,rdi",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RCX",
+          "op1Kind": "Register",
+          "op1Register": "RDI"
+        },
+        {
+          "address": 6521593146,
+          "length": 5,
+          "text": "call 0000000184B79D70h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521593200
+        },
+        {
+          "address": 6521593151,
+          "length": 3,
+          "text": "inc dword ptr [rdi+18h]",
+          "flow": "Next",
+          "mnemonic": "Inc",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593154,
+          "length": 5,
+          "text": "mov rbx,[rsp+30h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RBX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593159,
+          "length": 4,
+          "text": "add rsp,20h",
+          "flow": "Next",
+          "mnemonic": "Add",
+          "op0Kind": "Register",
+          "op0Register": "RSP",
+          "op1Kind": "Immediate8to64",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593163,
+          "length": 1,
+          "text": "pop rdi",
+          "flow": "Next",
+          "mnemonic": "Pop",
+          "op0Kind": "Register",
+          "op0Register": "RDI",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593164,
+          "length": 1,
+          "text": "ret",
+          "flow": "Return",
+          "mnemonic": "Ret",
+          "op0Kind": "Register",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        }
+      ]
+    },
+    {
+      "va": "0x184B79D50",
+      "rva": "0x4B79D50",
+      "fileOffset": 79136592,
+      "endExclusive": "0x184B79D6D",
+      "bytesHex": "40534883ec208b51184533c0488bd9e80c000000ff43184883c4205bc3",
+      "sha256": "14c3818a56f2979233469253af2e9d0bd187089bf0f16d70066dadacaa0c76c6",
+      "ownerEntryVA": "0x184B79D50",
+      "originalTokens": [
+        "0x060012AC"
+      ],
+      "instructions": [
+        {
+          "address": 6521593168,
+          "length": 2,
+          "text": "push rbx",
+          "flow": "Next",
+          "mnemonic": "Push",
+          "op0Kind": "Register",
+          "op0Register": "RBX",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593170,
+          "length": 4,
+          "text": "sub rsp,20h",
+          "flow": "Next",
+          "mnemonic": "Sub",
+          "op0Kind": "Register",
+          "op0Register": "RSP",
+          "op1Kind": "Immediate8to64",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593174,
+          "length": 3,
+          "text": "mov edx,[rcx+18h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "EDX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593177,
+          "length": 3,
+          "text": "xor r8d,r8d",
+          "flow": "Next",
+          "mnemonic": "Xor",
+          "op0Kind": "Register",
+          "op0Register": "R8D",
+          "op1Kind": "Register",
+          "op1Register": "R8D"
+        },
+        {
+          "address": 6521593180,
+          "length": 3,
+          "text": "mov rbx,rcx",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RBX",
+          "op1Kind": "Register",
+          "op1Register": "RCX"
+        },
+        {
+          "address": 6521593183,
+          "length": 5,
+          "text": "call 0000000184B79D70h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521593200
+        },
+        {
+          "address": 6521593188,
+          "length": 3,
+          "text": "inc dword ptr [rbx+18h]",
+          "flow": "Next",
+          "mnemonic": "Inc",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593191,
+          "length": 4,
+          "text": "add rsp,20h",
+          "flow": "Next",
+          "mnemonic": "Add",
+          "op0Kind": "Register",
+          "op0Register": "RSP",
+          "op1Kind": "Immediate8to64",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593195,
+          "length": 1,
+          "text": "pop rbx",
+          "flow": "Next",
+          "mnemonic": "Pop",
+          "op0Kind": "Register",
+          "op0Register": "RBX",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593196,
+          "length": 1,
+          "text": "ret",
+          "flow": "Return",
+          "mnemonic": "Ret",
+          "op0Kind": "Register",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        }
+      ]
+    },
+    {
+      "va": "0x184B79D70",
+      "rva": "0x4B79D70",
+      "fileOffset": 79136624,
+      "endExclusive": "0x184B79F61",
+      "bytesHex": "4889742410574883ec40803db0faa70200488bf14863fa754b488d0d80567902e8fb22a8fbf0830c2400488d0d67a67902e8ea22a8fbf0830c2400488d0dfe557902e8d922a8fbf0830c2400488d0d7dd97402e8c822a8fbf0830c2400c6055dfaa70201488b4e1048895c24500f297424304885c90f846a010000488bc13979180f8f44010000660f1f840000000000488b5e103978180f8ffd000000803d8ee0a702007529488d0ddb2c7402e86e22a8fbf0830c2400488d0df2f47102e85d22a8fbf0830c2400c60563e0a70201488b05daf47102488b4820f68135010000017505e8a877a7fb488b0d992c74020f57f683b9e4000000007505e870aaa6fb4533c9660f7f7424204533c0488d5424208bcfe86814c4ff488b0db1d874024533c0488bd0e82682a1ff33d2488bc8e88c5a9400448bc84885db0f84a5000000488b0559557902ff431c488b53104885d20f848e00000048634b183b4a18721c488b4020418bd1488bcb4c8b80a80000004d8b4070e8068b8efeeb108d41018943183b4a18736444894c8a20488b46104885c07450e9f6feffff4885db74463b7b187339488b4b104885c974383b791873398b44b9200f28742430488b5c2450488b7424584883c4405fc37610488b49104885c9740f3b79187310ebd533c9e85c6fc6ffcce8569da5fbcce8609da5fbcc",
+      "sha256": "71a3100b12c9bcd4669cf8f1ffafc9364599a984f2f71c440ac031d38a1db854",
+      "ownerEntryVA": "0x184B79D70",
+      "originalTokens": [
+        "0x060012AD"
+      ],
+      "instructions": [
+        {
+          "address": 6521593200,
+          "length": 5,
+          "text": "mov [rsp+10h],rsi",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "RSI"
+        },
+        {
+          "address": 6521593205,
+          "length": 1,
+          "text": "push rdi",
+          "flow": "Next",
+          "mnemonic": "Push",
+          "op0Kind": "Register",
+          "op0Register": "RDI",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593206,
+          "length": 4,
+          "text": "sub rsp,40h",
+          "flow": "Next",
+          "mnemonic": "Sub",
+          "op0Kind": "Register",
+          "op0Register": "RSP",
+          "op1Kind": "Immediate8to64",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593210,
+          "length": 7,
+          "text": "cmp byte ptr [1875F9831h],0",
+          "flow": "Next",
+          "mnemonic": "Cmp",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Immediate8",
+          "op1Register": "None",
+          "memoryAddress": 6566156337
+        },
+        {
+          "address": 6521593217,
+          "length": 3,
+          "text": "mov rsi,rcx",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RSI",
+          "op1Kind": "Register",
+          "op1Register": "RCX"
+        },
+        {
+          "address": 6521593220,
+          "length": 3,
+          "text": "movsxd rdi,edx",
+          "flow": "Next",
+          "mnemonic": "Movsxd",
+          "op0Kind": "Register",
+          "op0Register": "RDI",
+          "op1Kind": "Register",
+          "op1Register": "EDX"
+        },
+        {
+          "address": 6521593223,
+          "length": 2,
+          "text": "jne short 0000000184B79DD4h",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Jne",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521593300
+        },
+        {
+          "address": 6521593225,
+          "length": 7,
+          "text": "lea rcx,[18730F410h]",
+          "flow": "Next",
+          "mnemonic": "Lea",
+          "op0Kind": "Register",
+          "op0Register": "RCX",
+          "op1Kind": "Memory",
+          "op1Register": "None",
+          "memoryAddress": 6563099664
+        },
+        {
+          "address": 6521593232,
+          "length": 5,
+          "text": "call 00000001805FC090h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6448726160
+        },
+        {
+          "address": 6521593237,
+          "length": 5,
+          "text": "lock or dword ptr [rsp],0",
+          "flow": "Next",
+          "mnemonic": "Or",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Immediate8to32",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593242,
+          "length": 7,
+          "text": "lea rcx,[187314408h]",
+          "flow": "Next",
+          "mnemonic": "Lea",
+          "op0Kind": "Register",
+          "op0Register": "RCX",
+          "op1Kind": "Memory",
+          "op1Register": "None",
+          "memoryAddress": 6563120136
+        },
+        {
+          "address": 6521593249,
+          "length": 5,
+          "text": "call 00000001805FC090h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6448726160
+        },
+        {
+          "address": 6521593254,
+          "length": 5,
+          "text": "lock or dword ptr [rsp],0",
+          "flow": "Next",
+          "mnemonic": "Or",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Immediate8to32",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593259,
+          "length": 7,
+          "text": "lea rcx,[18730F3B0h]",
+          "flow": "Next",
+          "mnemonic": "Lea",
+          "op0Kind": "Register",
+          "op0Register": "RCX",
+          "op1Kind": "Memory",
+          "op1Register": "None",
+          "memoryAddress": 6563099568
+        },
+        {
+          "address": 6521593266,
+          "length": 5,
+          "text": "call 00000001805FC090h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6448726160
+        },
+        {
+          "address": 6521593271,
+          "length": 5,
+          "text": "lock or dword ptr [rsp],0",
+          "flow": "Next",
+          "mnemonic": "Or",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Immediate8to32",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593276,
+          "length": 7,
+          "text": "lea rcx,[1872C7740h]",
+          "flow": "Next",
+          "mnemonic": "Lea",
+          "op0Kind": "Register",
+          "op0Register": "RCX",
+          "op1Kind": "Memory",
+          "op1Register": "None",
+          "memoryAddress": 6562805568
+        },
+        {
+          "address": 6521593283,
+          "length": 5,
+          "text": "call 00000001805FC090h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6448726160
+        },
+        {
+          "address": 6521593288,
+          "length": 5,
+          "text": "lock or dword ptr [rsp],0",
+          "flow": "Next",
+          "mnemonic": "Or",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Immediate8to32",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593293,
+          "length": 7,
+          "text": "mov byte ptr [1875F9831h],1",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Immediate8",
+          "op1Register": "None",
+          "memoryAddress": 6566156337
+        },
+        {
+          "address": 6521593300,
+          "length": 4,
+          "text": "mov rcx,[rsi+10h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RCX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593304,
+          "length": 5,
+          "text": "mov [rsp+50h],rbx",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "RBX"
+        },
+        {
+          "address": 6521593309,
+          "length": 5,
+          "text": "movaps [rsp+30h],xmm6",
+          "flow": "Next",
+          "mnemonic": "Movaps",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "XMM6"
+        },
+        {
+          "address": 6521593314,
+          "length": 3,
+          "text": "test rcx,rcx",
+          "flow": "Next",
+          "mnemonic": "Test",
+          "op0Kind": "Register",
+          "op0Register": "RCX",
+          "op1Kind": "Register",
+          "op1Register": "RCX"
+        },
+        {
+          "address": 6521593317,
+          "length": 6,
+          "text": "je near ptr 0000000184B79F55h",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Je",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521593685
+        },
+        {
+          "address": 6521593323,
+          "length": 3,
+          "text": "mov rax,rcx",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RAX",
+          "op1Kind": "Register",
+          "op1Register": "RCX"
+        },
+        {
+          "address": 6521593326,
+          "length": 3,
+          "text": "cmp [rcx+18h],edi",
+          "flow": "Next",
+          "mnemonic": "Cmp",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "EDI"
+        },
+        {
+          "address": 6521593329,
+          "length": 6,
+          "text": "jg near ptr 0000000184B79F3Bh",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Jg",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521593659
+        },
+        {
+          "address": 6521593335,
+          "length": 9,
+          "text": "nop word ptr [rax+rax]",
+          "flow": "Next",
+          "mnemonic": "Nop",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593344,
+          "length": 4,
+          "text": "mov rbx,[rsi+10h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RBX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593348,
+          "length": 3,
+          "text": "cmp [rax+18h],edi",
+          "flow": "Next",
+          "mnemonic": "Cmp",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "EDI"
+        },
+        {
+          "address": 6521593351,
+          "length": 6,
+          "text": "jg near ptr 0000000184B79F0Ah",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Jg",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521593610
+        },
+        {
+          "address": 6521593357,
+          "length": 7,
+          "text": "cmp byte ptr [1875F7EA2h],0",
+          "flow": "Next",
+          "mnemonic": "Cmp",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Immediate8",
+          "op1Register": "None",
+          "memoryAddress": 6566149794
+        },
+        {
+          "address": 6521593364,
+          "length": 2,
+          "text": "jne short 0000000184B79E3Fh",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Jne",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521593407
+        },
+        {
+          "address": 6521593366,
+          "length": 7,
+          "text": "lea rcx,[1872BCAF8h]",
+          "flow": "Next",
+          "mnemonic": "Lea",
+          "op0Kind": "Register",
+          "op0Register": "RCX",
+          "op1Kind": "Memory",
+          "op1Register": "None",
+          "memoryAddress": 6562761464
+        },
+        {
+          "address": 6521593373,
+          "length": 5,
+          "text": "call 00000001805FC090h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6448726160
+        },
+        {
+          "address": 6521593378,
+          "length": 5,
+          "text": "lock or dword ptr [rsp],0",
+          "flow": "Next",
+          "mnemonic": "Or",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Immediate8to32",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593383,
+          "length": 7,
+          "text": "lea rcx,[187299320h]",
+          "flow": "Next",
+          "mnemonic": "Lea",
+          "op0Kind": "Register",
+          "op0Register": "RCX",
+          "op1Kind": "Memory",
+          "op1Register": "None",
+          "memoryAddress": 6562616096
+        },
+        {
+          "address": 6521593390,
+          "length": 5,
+          "text": "call 00000001805FC090h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6448726160
+        },
+        {
+          "address": 6521593395,
+          "length": 5,
+          "text": "lock or dword ptr [rsp],0",
+          "flow": "Next",
+          "mnemonic": "Or",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Immediate8to32",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593400,
+          "length": 7,
+          "text": "mov byte ptr [1875F7EA2h],1",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Immediate8",
+          "op1Register": "None",
+          "memoryAddress": 6566149794
+        },
+        {
+          "address": 6521593407,
+          "length": 7,
+          "text": "mov rax,[187299320h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RAX",
+          "op1Kind": "Memory",
+          "op1Register": "None",
+          "memoryAddress": 6562616096
+        },
+        {
+          "address": 6521593414,
+          "length": 4,
+          "text": "mov rcx,[rax+20h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RCX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593418,
+          "length": 7,
+          "text": "test byte ptr [rcx+135h],1",
+          "flow": "Next",
+          "mnemonic": "Test",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Immediate8",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593425,
+          "length": 2,
+          "text": "jne short 0000000184B79E58h",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Jne",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521593432
+        },
+        {
+          "address": 6521593427,
+          "length": 5,
+          "text": "call 00000001805F1600h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6448682496
+        },
+        {
+          "address": 6521593432,
+          "length": 7,
+          "text": "mov rcx,[1872BCAF8h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RCX",
+          "op1Kind": "Memory",
+          "op1Register": "None",
+          "memoryAddress": 6562761464
+        },
+        {
+          "address": 6521593439,
+          "length": 3,
+          "text": "xorps xmm6,xmm6",
+          "flow": "Next",
+          "mnemonic": "Xorps",
+          "op0Kind": "Register",
+          "op0Register": "XMM6",
+          "op1Kind": "Register",
+          "op1Register": "XMM6"
+        },
+        {
+          "address": 6521593442,
+          "length": 7,
+          "text": "cmp dword ptr [rcx+0E4h],0",
+          "flow": "Next",
+          "mnemonic": "Cmp",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Immediate8to32",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593449,
+          "length": 2,
+          "text": "jne short 0000000184B79E70h",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Jne",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521593456
+        },
+        {
+          "address": 6521593451,
+          "length": 5,
+          "text": "call 00000001805E48E0h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6448629984
+        },
+        {
+          "address": 6521593456,
+          "length": 3,
+          "text": "xor r9d,r9d",
+          "flow": "Next",
+          "mnemonic": "Xor",
+          "op0Kind": "Register",
+          "op0Register": "R9D",
+          "op1Kind": "Register",
+          "op1Register": "R9D"
+        },
+        {
+          "address": 6521593459,
+          "length": 6,
+          "text": "movdqa [rsp+20h],xmm6",
+          "flow": "Next",
+          "mnemonic": "Movdqa",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "XMM6"
+        },
+        {
+          "address": 6521593465,
+          "length": 3,
+          "text": "xor r8d,r8d",
+          "flow": "Next",
+          "mnemonic": "Xor",
+          "op0Kind": "Register",
+          "op0Register": "R8D",
+          "op1Kind": "Register",
+          "op1Register": "R8D"
+        },
+        {
+          "address": 6521593468,
+          "length": 5,
+          "text": "lea rdx,[rsp+20h]",
+          "flow": "Next",
+          "mnemonic": "Lea",
+          "op0Kind": "Register",
+          "op0Register": "RDX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593473,
+          "length": 2,
+          "text": "mov ecx,edi",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "ECX",
+          "op1Kind": "Register",
+          "op1Register": "EDI"
+        },
+        {
+          "address": 6521593475,
+          "length": 5,
+          "text": "call 00000001847BB2F0h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6517666544
+        },
+        {
+          "address": 6521593480,
+          "length": 7,
+          "text": "mov rcx,[1872C7740h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RCX",
+          "op1Kind": "Memory",
+          "op1Register": "None",
+          "memoryAddress": 6562805568
+        },
+        {
+          "address": 6521593487,
+          "length": 3,
+          "text": "xor r8d,r8d",
+          "flow": "Next",
+          "mnemonic": "Xor",
+          "op0Kind": "Register",
+          "op0Register": "R8D",
+          "op1Kind": "Register",
+          "op1Register": "R8D"
+        },
+        {
+          "address": 6521593490,
+          "length": 3,
+          "text": "mov rdx,rax",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RDX",
+          "op1Kind": "Register",
+          "op1Register": "RAX"
+        },
+        {
+          "address": 6521593493,
+          "length": 5,
+          "text": "call 00000001845920C0h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6515400896
+        },
+        {
+          "address": 6521593498,
+          "length": 2,
+          "text": "xor edx,edx",
+          "flow": "Next",
+          "mnemonic": "Xor",
+          "op0Kind": "Register",
+          "op0Register": "EDX",
+          "op1Kind": "Register",
+          "op1Register": "EDX"
+        },
+        {
+          "address": 6521593500,
+          "length": 3,
+          "text": "mov rcx,rax",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RCX",
+          "op1Kind": "Register",
+          "op1Register": "RAX"
+        },
+        {
+          "address": 6521593503,
+          "length": 5,
+          "text": "call 00000001854BF930h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6531316016
+        },
+        {
+          "address": 6521593508,
+          "length": 3,
+          "text": "mov r9d,eax",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "R9D",
+          "op1Kind": "Register",
+          "op1Register": "EAX"
+        },
+        {
+          "address": 6521593511,
+          "length": 3,
+          "text": "test rbx,rbx",
+          "flow": "Next",
+          "mnemonic": "Test",
+          "op0Kind": "Register",
+          "op0Register": "RBX",
+          "op1Kind": "Register",
+          "op1Register": "RBX"
+        },
+        {
+          "address": 6521593514,
+          "length": 6,
+          "text": "je near ptr 0000000184B79F55h",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Je",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521593685
+        },
+        {
+          "address": 6521593520,
+          "length": 7,
+          "text": "mov rax,[18730F410h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RAX",
+          "op1Kind": "Memory",
+          "op1Register": "None",
+          "memoryAddress": 6563099664
+        },
+        {
+          "address": 6521593527,
+          "length": 3,
+          "text": "inc dword ptr [rbx+1Ch]",
+          "flow": "Next",
+          "mnemonic": "Inc",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593530,
+          "length": 4,
+          "text": "mov rdx,[rbx+10h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RDX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593534,
+          "length": 3,
+          "text": "test rdx,rdx",
+          "flow": "Next",
+          "mnemonic": "Test",
+          "op0Kind": "Register",
+          "op0Register": "RDX",
+          "op1Kind": "Register",
+          "op1Register": "RDX"
+        },
+        {
+          "address": 6521593537,
+          "length": 6,
+          "text": "je near ptr 0000000184B79F55h",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Je",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521593685
+        },
+        {
+          "address": 6521593543,
+          "length": 4,
+          "text": "movsxd rcx,dword ptr [rbx+18h]",
+          "flow": "Next",
+          "mnemonic": "Movsxd",
+          "op0Kind": "Register",
+          "op0Register": "RCX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593547,
+          "length": 3,
+          "text": "cmp ecx,[rdx+18h]",
+          "flow": "Next",
+          "mnemonic": "Cmp",
+          "op0Kind": "Register",
+          "op0Register": "ECX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593550,
+          "length": 2,
+          "text": "jb short 0000000184B79EECh",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Jb",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521593580
+        },
+        {
+          "address": 6521593552,
+          "length": 4,
+          "text": "mov rax,[rax+20h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RAX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593556,
+          "length": 3,
+          "text": "mov edx,r9d",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "EDX",
+          "op1Kind": "Register",
+          "op1Register": "R9D"
+        },
+        {
+          "address": 6521593559,
+          "length": 3,
+          "text": "mov rcx,rbx",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RCX",
+          "op1Kind": "Register",
+          "op1Register": "RBX"
+        },
+        {
+          "address": 6521593562,
+          "length": 7,
+          "text": "mov r8,[rax+0A8h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "R8",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593569,
+          "length": 4,
+          "text": "mov r8,[r8+70h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "R8",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593573,
+          "length": 5,
+          "text": "call 00000001834629F0h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6497380848
+        },
+        {
+          "address": 6521593578,
+          "length": 2,
+          "text": "jmp short 0000000184B79EFCh",
+          "flow": "UnconditionalBranch",
+          "mnemonic": "Jmp",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521593596
+        },
+        {
+          "address": 6521593580,
+          "length": 3,
+          "text": "lea eax,[rcx+1]",
+          "flow": "Next",
+          "mnemonic": "Lea",
+          "op0Kind": "Register",
+          "op0Register": "EAX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593583,
+          "length": 3,
+          "text": "mov [rbx+18h],eax",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "EAX"
+        },
+        {
+          "address": 6521593586,
+          "length": 3,
+          "text": "cmp ecx,[rdx+18h]",
+          "flow": "Next",
+          "mnemonic": "Cmp",
+          "op0Kind": "Register",
+          "op0Register": "ECX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593589,
+          "length": 2,
+          "text": "jae short 0000000184B79F5Bh",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Jae",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521593691
+        },
+        {
+          "address": 6521593591,
+          "length": 5,
+          "text": "mov [rdx+rcx*4+20h],r9d",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "R9D"
+        },
+        {
+          "address": 6521593596,
+          "length": 4,
+          "text": "mov rax,[rsi+10h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RAX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593600,
+          "length": 3,
+          "text": "test rax,rax",
+          "flow": "Next",
+          "mnemonic": "Test",
+          "op0Kind": "Register",
+          "op0Register": "RAX",
+          "op1Kind": "Register",
+          "op1Register": "RAX"
+        },
+        {
+          "address": 6521593603,
+          "length": 2,
+          "text": "je short 0000000184B79F55h",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Je",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521593685
+        },
+        {
+          "address": 6521593605,
+          "length": 5,
+          "text": "jmp near ptr 0000000184B79E00h",
+          "flow": "UnconditionalBranch",
+          "mnemonic": "Jmp",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521593344
+        },
+        {
+          "address": 6521593610,
+          "length": 3,
+          "text": "test rbx,rbx",
+          "flow": "Next",
+          "mnemonic": "Test",
+          "op0Kind": "Register",
+          "op0Register": "RBX",
+          "op1Kind": "Register",
+          "op1Register": "RBX"
+        },
+        {
+          "address": 6521593613,
+          "length": 2,
+          "text": "je short 0000000184B79F55h",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Je",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521593685
+        },
+        {
+          "address": 6521593615,
+          "length": 3,
+          "text": "cmp edi,[rbx+18h]",
+          "flow": "Next",
+          "mnemonic": "Cmp",
+          "op0Kind": "Register",
+          "op0Register": "EDI",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593618,
+          "length": 2,
+          "text": "jae short 0000000184B79F4Dh",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Jae",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521593677
+        },
+        {
+          "address": 6521593620,
+          "length": 4,
+          "text": "mov rcx,[rbx+10h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RCX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593624,
+          "length": 3,
+          "text": "test rcx,rcx",
+          "flow": "Next",
+          "mnemonic": "Test",
+          "op0Kind": "Register",
+          "op0Register": "RCX",
+          "op1Kind": "Register",
+          "op1Register": "RCX"
+        },
+        {
+          "address": 6521593627,
+          "length": 2,
+          "text": "je short 0000000184B79F55h",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Je",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521593685
+        },
+        {
+          "address": 6521593629,
+          "length": 3,
+          "text": "cmp edi,[rcx+18h]",
+          "flow": "Next",
+          "mnemonic": "Cmp",
+          "op0Kind": "Register",
+          "op0Register": "EDI",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593632,
+          "length": 2,
+          "text": "jae short 0000000184B79F5Bh",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Jae",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521593691
+        },
+        {
+          "address": 6521593634,
+          "length": 4,
+          "text": "mov eax,[rcx+rdi*4+20h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "EAX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593638,
+          "length": 5,
+          "text": "movaps xmm6,[rsp+30h]",
+          "flow": "Next",
+          "mnemonic": "Movaps",
+          "op0Kind": "Register",
+          "op0Register": "XMM6",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593643,
+          "length": 5,
+          "text": "mov rbx,[rsp+50h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RBX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593648,
+          "length": 5,
+          "text": "mov rsi,[rsp+58h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RSI",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593653,
+          "length": 4,
+          "text": "add rsp,40h",
+          "flow": "Next",
+          "mnemonic": "Add",
+          "op0Kind": "Register",
+          "op0Register": "RSP",
+          "op1Kind": "Immediate8to64",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593657,
+          "length": 1,
+          "text": "pop rdi",
+          "flow": "Next",
+          "mnemonic": "Pop",
+          "op0Kind": "Register",
+          "op0Register": "RDI",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593658,
+          "length": 1,
+          "text": "ret",
+          "flow": "Return",
+          "mnemonic": "Ret",
+          "op0Kind": "Register",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593659,
+          "length": 2,
+          "text": "jbe short 0000000184B79F4Dh",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Jbe",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521593677
+        },
+        {
+          "address": 6521593661,
+          "length": 4,
+          "text": "mov rcx,[rcx+10h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RCX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593665,
+          "length": 3,
+          "text": "test rcx,rcx",
+          "flow": "Next",
+          "mnemonic": "Test",
+          "op0Kind": "Register",
+          "op0Register": "RCX",
+          "op1Kind": "Register",
+          "op1Register": "RCX"
+        },
+        {
+          "address": 6521593668,
+          "length": 2,
+          "text": "je short 0000000184B79F55h",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Je",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521593685
+        },
+        {
+          "address": 6521593670,
+          "length": 3,
+          "text": "cmp edi,[rcx+18h]",
+          "flow": "Next",
+          "mnemonic": "Cmp",
+          "op0Kind": "Register",
+          "op0Register": "EDI",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593673,
+          "length": 2,
+          "text": "jae short 0000000184B79F5Bh",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Jae",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521593691
+        },
+        {
+          "address": 6521593675,
+          "length": 2,
+          "text": "jmp short 0000000184B79F22h",
+          "flow": "UnconditionalBranch",
+          "mnemonic": "Jmp",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521593634
+        },
+        {
+          "address": 6521593677,
+          "length": 2,
+          "text": "xor ecx,ecx",
+          "flow": "Next",
+          "mnemonic": "Xor",
+          "op0Kind": "Register",
+          "op0Register": "ECX",
+          "op1Kind": "Register",
+          "op1Register": "ECX"
+        },
+        {
+          "address": 6521593679,
+          "length": 5,
+          "text": "call 00000001847E0EB0h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6517821104
+        },
+        {
+          "address": 6521593684,
+          "length": 1,
+          "text": "int 3",
+          "flow": "Interrupt",
+          "mnemonic": "Int3",
+          "op0Kind": "Register",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593685,
+          "length": 5,
+          "text": "call 00000001805D3CB0h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6448561328
+        },
+        {
+          "address": 6521593690,
+          "length": 1,
+          "text": "int 3",
+          "flow": "Interrupt",
+          "mnemonic": "Int3",
+          "op0Kind": "Register",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521593691,
+          "length": 5,
+          "text": "call 00000001805D3CC0h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6448561344
+        },
+        {
+          "address": 6521593696,
+          "length": 1,
+          "text": "int 3",
+          "flow": "Interrupt",
+          "mnemonic": "Int3",
+          "op0Kind": "Register",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        }
+      ]
+    },
+    {
+      "va": "0x184B79BE9",
+      "rva": "0x4B79BE9",
+      "fileOffset": 79136233,
+      "endExclusive": "0x184B79C74",
+      "bytesHex": "418b40503bd07d36498b182bc2498b78304c63ca4c63d503e88bd00f1f40000f1f840000000000428b048b4d8d4901498bca49ffc289048f4883ea0175e9418b4054443bd87d36498b5810412bc3498b78204c63ce03f0448bd04963d366660f1f8400000000008b0493488d5201498bc949ffc189048f4983ea0175ea498b404089308968045f5e5d5bc3",
+      "sha256": "22944040a36d6e4d4f29fcab8c608db1105c532b20d356acb75744562056a7df",
+      "ownerEntryVA": "0x184B79B40",
+      "originalTokens": [
+        "0x060012AA"
+      ],
+      "instructions": [
+        {
+          "address": 6521592809,
+          "length": 4,
+          "text": "mov eax,[r8+50h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "EAX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592813,
+          "length": 2,
+          "text": "cmp edx,eax",
+          "flow": "Next",
+          "mnemonic": "Cmp",
+          "op0Kind": "Register",
+          "op0Register": "EDX",
+          "op1Kind": "Register",
+          "op1Register": "EAX"
+        },
+        {
+          "address": 6521592815,
+          "length": 2,
+          "text": "jge short 0000000184B79C27h",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Jge",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521592871
+        },
+        {
+          "address": 6521592817,
+          "length": 3,
+          "text": "mov rbx,[r8]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RBX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592820,
+          "length": 2,
+          "text": "sub eax,edx",
+          "flow": "Next",
+          "mnemonic": "Sub",
+          "op0Kind": "Register",
+          "op0Register": "EAX",
+          "op1Kind": "Register",
+          "op1Register": "EDX"
+        },
+        {
+          "address": 6521592822,
+          "length": 4,
+          "text": "mov rdi,[r8+30h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RDI",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592826,
+          "length": 3,
+          "text": "movsxd r9,edx",
+          "flow": "Next",
+          "mnemonic": "Movsxd",
+          "op0Kind": "Register",
+          "op0Register": "R9",
+          "op1Kind": "Register",
+          "op1Register": "EDX"
+        },
+        {
+          "address": 6521592829,
+          "length": 3,
+          "text": "movsxd r10,ebp",
+          "flow": "Next",
+          "mnemonic": "Movsxd",
+          "op0Kind": "Register",
+          "op0Register": "R10",
+          "op1Kind": "Register",
+          "op1Register": "EBP"
+        },
+        {
+          "address": 6521592832,
+          "length": 2,
+          "text": "add ebp,eax",
+          "flow": "Next",
+          "mnemonic": "Add",
+          "op0Kind": "Register",
+          "op0Register": "EBP",
+          "op1Kind": "Register",
+          "op1Register": "EAX"
+        },
+        {
+          "address": 6521592834,
+          "length": 2,
+          "text": "mov edx,eax",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "EDX",
+          "op1Kind": "Register",
+          "op1Register": "EAX"
+        },
+        {
+          "address": 6521592836,
+          "length": 4,
+          "text": "nop dword ptr [rax]",
+          "flow": "Next",
+          "mnemonic": "Nop",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592840,
+          "length": 8,
+          "text": "nop dword ptr [rax+rax]",
+          "flow": "Next",
+          "mnemonic": "Nop",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592848,
+          "length": 4,
+          "text": "mov eax,[rbx+r9*4]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "EAX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592852,
+          "length": 4,
+          "text": "lea r9,[r9+1]",
+          "flow": "Next",
+          "mnemonic": "Lea",
+          "op0Kind": "Register",
+          "op0Register": "R9",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592856,
+          "length": 3,
+          "text": "mov rcx,r10",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RCX",
+          "op1Kind": "Register",
+          "op1Register": "R10"
+        },
+        {
+          "address": 6521592859,
+          "length": 3,
+          "text": "inc r10",
+          "flow": "Next",
+          "mnemonic": "Inc",
+          "op0Kind": "Register",
+          "op0Register": "R10",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592862,
+          "length": 3,
+          "text": "mov [rdi+rcx*4],eax",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "EAX"
+        },
+        {
+          "address": 6521592865,
+          "length": 4,
+          "text": "sub rdx,1",
+          "flow": "Next",
+          "mnemonic": "Sub",
+          "op0Kind": "Register",
+          "op0Register": "RDX",
+          "op1Kind": "Immediate8to64",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592869,
+          "length": 2,
+          "text": "jne short 0000000184B79C10h",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Jne",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521592848
+        },
+        {
+          "address": 6521592871,
+          "length": 4,
+          "text": "mov eax,[r8+54h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "EAX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592875,
+          "length": 3,
+          "text": "cmp r11d,eax",
+          "flow": "Next",
+          "mnemonic": "Cmp",
+          "op0Kind": "Register",
+          "op0Register": "R11D",
+          "op1Kind": "Register",
+          "op1Register": "EAX"
+        },
+        {
+          "address": 6521592878,
+          "length": 2,
+          "text": "jge short 0000000184B79C66h",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Jge",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521592934
+        },
+        {
+          "address": 6521592880,
+          "length": 4,
+          "text": "mov rbx,[r8+10h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RBX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592884,
+          "length": 3,
+          "text": "sub eax,r11d",
+          "flow": "Next",
+          "mnemonic": "Sub",
+          "op0Kind": "Register",
+          "op0Register": "EAX",
+          "op1Kind": "Register",
+          "op1Register": "R11D"
+        },
+        {
+          "address": 6521592887,
+          "length": 4,
+          "text": "mov rdi,[r8+20h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RDI",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592891,
+          "length": 3,
+          "text": "movsxd r9,esi",
+          "flow": "Next",
+          "mnemonic": "Movsxd",
+          "op0Kind": "Register",
+          "op0Register": "R9",
+          "op1Kind": "Register",
+          "op1Register": "ESI"
+        },
+        {
+          "address": 6521592894,
+          "length": 2,
+          "text": "add esi,eax",
+          "flow": "Next",
+          "mnemonic": "Add",
+          "op0Kind": "Register",
+          "op0Register": "ESI",
+          "op1Kind": "Register",
+          "op1Register": "EAX"
+        },
+        {
+          "address": 6521592896,
+          "length": 3,
+          "text": "mov r10d,eax",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "R10D",
+          "op1Kind": "Register",
+          "op1Register": "EAX"
+        },
+        {
+          "address": 6521592899,
+          "length": 3,
+          "text": "movsxd rdx,r11d",
+          "flow": "Next",
+          "mnemonic": "Movsxd",
+          "op0Kind": "Register",
+          "op0Register": "RDX",
+          "op1Kind": "Register",
+          "op1Register": "R11D"
+        },
+        {
+          "address": 6521592902,
+          "length": 10,
+          "text": "nop word ptr [rax+rax]",
+          "flow": "Next",
+          "mnemonic": "Nop",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592912,
+          "length": 3,
+          "text": "mov eax,[rbx+rdx*4]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "EAX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592915,
+          "length": 4,
+          "text": "lea rdx,[rdx+1]",
+          "flow": "Next",
+          "mnemonic": "Lea",
+          "op0Kind": "Register",
+          "op0Register": "RDX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592919,
+          "length": 3,
+          "text": "mov rcx,r9",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RCX",
+          "op1Kind": "Register",
+          "op1Register": "R9"
+        },
+        {
+          "address": 6521592922,
+          "length": 3,
+          "text": "inc r9",
+          "flow": "Next",
+          "mnemonic": "Inc",
+          "op0Kind": "Register",
+          "op0Register": "R9",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592925,
+          "length": 3,
+          "text": "mov [rdi+rcx*4],eax",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "EAX"
+        },
+        {
+          "address": 6521592928,
+          "length": 4,
+          "text": "sub r10,1",
+          "flow": "Next",
+          "mnemonic": "Sub",
+          "op0Kind": "Register",
+          "op0Register": "R10",
+          "op1Kind": "Immediate8to64",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592932,
+          "length": 2,
+          "text": "jne short 0000000184B79C50h",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Jne",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521592912
+        },
+        {
+          "address": 6521592934,
+          "length": 4,
+          "text": "mov rax,[r8+40h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RAX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592938,
+          "length": 2,
+          "text": "mov [rax],esi",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "ESI"
+        },
+        {
+          "address": 6521592940,
+          "length": 3,
+          "text": "mov [rax+4],ebp",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "EBP"
+        },
+        {
+          "address": 6521592943,
+          "length": 1,
+          "text": "pop rdi",
+          "flow": "Next",
+          "mnemonic": "Pop",
+          "op0Kind": "Register",
+          "op0Register": "RDI",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592944,
+          "length": 1,
+          "text": "pop rsi",
+          "flow": "Next",
+          "mnemonic": "Pop",
+          "op0Kind": "Register",
+          "op0Register": "RSI",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592945,
+          "length": 1,
+          "text": "pop rbp",
+          "flow": "Next",
+          "mnemonic": "Pop",
+          "op0Kind": "Register",
+          "op0Register": "RBP",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592946,
+          "length": 1,
+          "text": "pop rbx",
+          "flow": "Next",
+          "mnemonic": "Pop",
+          "op0Kind": "Register",
+          "op0Register": "RBX",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592947,
+          "length": 1,
+          "text": "ret",
+          "flow": "Return",
+          "mnemonic": "Ret",
+          "op0Kind": "Register",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        }
+      ]
+    },
+    {
+      "va": "0x184B79B5D",
+      "rva": "0x4B79B5D",
+      "fileOffset": 79136093,
+      "endExclusive": "0x184B79BE9",
+      "bytesHex": "4c89642428448bca4c636154448bd24c896c24304c8be84c89742438448bf24c897c2440448bfa4d3bd47d4c498b00428b1c88498b4010428b3c903bdf74297c11498b4020498bceffc649ffc6893c88eb1b498b4030498bcfffc549ffc7ffc249ffc1891c88eb0bffc249ffc141ffc349ffc24d3bcd7caf4c8b7424384c8b6c24304c8b6424284c8b7c2440",
+      "sha256": "c90b00b8d99a9f663d654f62c4e8ade09966087abe9d621804ffc34f5ad2309c",
+      "ownerEntryVA": "0x184B79B40",
+      "originalTokens": [
+        "0x060012AA"
+      ],
+      "instructions": [
+        {
+          "address": 6521592669,
+          "length": 5,
+          "text": "mov [rsp+28h],r12",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "R12"
+        },
+        {
+          "address": 6521592674,
+          "length": 3,
+          "text": "mov r9d,edx",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "R9D",
+          "op1Kind": "Register",
+          "op1Register": "EDX"
+        },
+        {
+          "address": 6521592677,
+          "length": 4,
+          "text": "movsxd r12,dword ptr [rcx+54h]",
+          "flow": "Next",
+          "mnemonic": "Movsxd",
+          "op0Kind": "Register",
+          "op0Register": "R12",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592681,
+          "length": 3,
+          "text": "mov r10d,edx",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "R10D",
+          "op1Kind": "Register",
+          "op1Register": "EDX"
+        },
+        {
+          "address": 6521592684,
+          "length": 5,
+          "text": "mov [rsp+30h],r13",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "R13"
+        },
+        {
+          "address": 6521592689,
+          "length": 3,
+          "text": "mov r13,rax",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "R13",
+          "op1Kind": "Register",
+          "op1Register": "RAX"
+        },
+        {
+          "address": 6521592692,
+          "length": 5,
+          "text": "mov [rsp+38h],r14",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "R14"
+        },
+        {
+          "address": 6521592697,
+          "length": 3,
+          "text": "mov r14d,edx",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "R14D",
+          "op1Kind": "Register",
+          "op1Register": "EDX"
+        },
+        {
+          "address": 6521592700,
+          "length": 5,
+          "text": "mov [rsp+40h],r15",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "R15"
+        },
+        {
+          "address": 6521592705,
+          "length": 3,
+          "text": "mov r15d,edx",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "R15D",
+          "op1Kind": "Register",
+          "op1Register": "EDX"
+        },
+        {
+          "address": 6521592708,
+          "length": 3,
+          "text": "cmp r10,r12",
+          "flow": "Next",
+          "mnemonic": "Cmp",
+          "op0Kind": "Register",
+          "op0Register": "R10",
+          "op1Kind": "Register",
+          "op1Register": "R12"
+        },
+        {
+          "address": 6521592711,
+          "length": 2,
+          "text": "jge short 0000000184B79BD5h",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Jge",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521592789
+        },
+        {
+          "address": 6521592713,
+          "length": 3,
+          "text": "mov rax,[r8]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RAX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592716,
+          "length": 4,
+          "text": "mov ebx,[rax+r9*4]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "EBX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592720,
+          "length": 4,
+          "text": "mov rax,[r8+10h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RAX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592724,
+          "length": 4,
+          "text": "mov edi,[rax+r10*4]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "EDI",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592728,
+          "length": 2,
+          "text": "cmp ebx,edi",
+          "flow": "Next",
+          "mnemonic": "Cmp",
+          "op0Kind": "Register",
+          "op0Register": "EBX",
+          "op1Kind": "Register",
+          "op1Register": "EDI"
+        },
+        {
+          "address": 6521592730,
+          "length": 2,
+          "text": "je short 0000000184B79BC5h",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Je",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521592773
+        },
+        {
+          "address": 6521592732,
+          "length": 2,
+          "text": "jl short 0000000184B79BAFh",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Jl",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521592751
+        },
+        {
+          "address": 6521592734,
+          "length": 4,
+          "text": "mov rax,[r8+20h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RAX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592738,
+          "length": 3,
+          "text": "mov rcx,r14",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RCX",
+          "op1Kind": "Register",
+          "op1Register": "R14"
+        },
+        {
+          "address": 6521592741,
+          "length": 2,
+          "text": "inc esi",
+          "flow": "Next",
+          "mnemonic": "Inc",
+          "op0Kind": "Register",
+          "op0Register": "ESI",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592743,
+          "length": 3,
+          "text": "inc r14",
+          "flow": "Next",
+          "mnemonic": "Inc",
+          "op0Kind": "Register",
+          "op0Register": "R14",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592746,
+          "length": 3,
+          "text": "mov [rax+rcx*4],edi",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "EDI"
+        },
+        {
+          "address": 6521592749,
+          "length": 2,
+          "text": "jmp short 0000000184B79BCAh",
+          "flow": "UnconditionalBranch",
+          "mnemonic": "Jmp",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521592778
+        },
+        {
+          "address": 6521592751,
+          "length": 4,
+          "text": "mov rax,[r8+30h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RAX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592755,
+          "length": 3,
+          "text": "mov rcx,r15",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RCX",
+          "op1Kind": "Register",
+          "op1Register": "R15"
+        },
+        {
+          "address": 6521592758,
+          "length": 2,
+          "text": "inc ebp",
+          "flow": "Next",
+          "mnemonic": "Inc",
+          "op0Kind": "Register",
+          "op0Register": "EBP",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592760,
+          "length": 3,
+          "text": "inc r15",
+          "flow": "Next",
+          "mnemonic": "Inc",
+          "op0Kind": "Register",
+          "op0Register": "R15",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592763,
+          "length": 2,
+          "text": "inc edx",
+          "flow": "Next",
+          "mnemonic": "Inc",
+          "op0Kind": "Register",
+          "op0Register": "EDX",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592765,
+          "length": 3,
+          "text": "inc r9",
+          "flow": "Next",
+          "mnemonic": "Inc",
+          "op0Kind": "Register",
+          "op0Register": "R9",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592768,
+          "length": 3,
+          "text": "mov [rax+rcx*4],ebx",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "EBX"
+        },
+        {
+          "address": 6521592771,
+          "length": 2,
+          "text": "jmp short 0000000184B79BD0h",
+          "flow": "UnconditionalBranch",
+          "mnemonic": "Jmp",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521592784
+        },
+        {
+          "address": 6521592773,
+          "length": 2,
+          "text": "inc edx",
+          "flow": "Next",
+          "mnemonic": "Inc",
+          "op0Kind": "Register",
+          "op0Register": "EDX",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592775,
+          "length": 3,
+          "text": "inc r9",
+          "flow": "Next",
+          "mnemonic": "Inc",
+          "op0Kind": "Register",
+          "op0Register": "R9",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592778,
+          "length": 3,
+          "text": "inc r11d",
+          "flow": "Next",
+          "mnemonic": "Inc",
+          "op0Kind": "Register",
+          "op0Register": "R11D",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592781,
+          "length": 3,
+          "text": "inc r10",
+          "flow": "Next",
+          "mnemonic": "Inc",
+          "op0Kind": "Register",
+          "op0Register": "R10",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592784,
+          "length": 3,
+          "text": "cmp r9,r13",
+          "flow": "Next",
+          "mnemonic": "Cmp",
+          "op0Kind": "Register",
+          "op0Register": "R9",
+          "op1Kind": "Register",
+          "op1Register": "R13"
+        },
+        {
+          "address": 6521592787,
+          "length": 2,
+          "text": "jl short 0000000184B79B84h",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Jl",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6521592708
+        },
+        {
+          "address": 6521592789,
+          "length": 5,
+          "text": "mov r14,[rsp+38h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "R14",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592794,
+          "length": 5,
+          "text": "mov r13,[rsp+30h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "R13",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592799,
+          "length": 5,
+          "text": "mov r12,[rsp+28h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "R12",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": 6521592804,
+          "length": 5,
+          "text": "mov r15,[rsp+40h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "R15",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        }
+      ]
+    }
+  ],
+  "managedCallCandidates": [
+    {
+      "va": "0x1845920C0",
+      "image": "mscorlib.dll",
+      "type": "System.String",
+      "method": "Concat",
+      "methodIndex": 104739
+    },
+    {
+      "va": "0x1847BB2F0",
+      "image": "mscorlib.dll",
+      "type": "System.Number",
+      "method": "FormatInt32",
+      "methodIndex": 106413
+    },
+    {
+      "va": "0x1847E0EB0",
+      "image": "mscorlib.dll",
+      "type": "System.ThrowHelper",
+      "method": "ThrowArgumentOutOfRange_IndexException",
+      "methodIndex": 107392
+    },
+    {
+      "va": "0x184B79D70",
+      "image": "RenderStack.dll",
+      "type": "RenderStackStructure.Utils.TargetPool",
+      "method": "Get",
+      "methodIndex": 122606
+    },
+    {
+      "va": "0x1854BF930",
+      "image": "UnityEngine.CoreModule.dll",
+      "type": "UnityEngine.Shader",
+      "method": "PropertyToID",
+      "methodIndex": 150620
+    }
+  ],
+  "genericCallCandidates": [
+    {
+      "va": "0x1834629F0",
+      "methodIndex": 116403,
+      "method": "AddWithResize",
+      "type": "System.Collections.Generic.List`1",
+      "methodSpecIndex": 131683,
+      "classArguments": [
+        {
+          "index": 56092,
+          "kind": "I4",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 17452,
+          "name": "Int32",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        }
+      ],
+      "methodArguments": []
+    },
+    {
+      "va": "0x1834629F0",
+      "methodIndex": 116403,
+      "method": "AddWithResize",
+      "type": "System.Collections.Generic.List`1",
+      "methodSpecIndex": 137957,
+      "classArguments": [
+        {
+          "index": 70515,
+          "kind": "U4",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 17529,
+          "name": "UInt32",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        }
+      ],
+      "methodArguments": []
+    },
+    {
+      "va": "0x1834629F0",
+      "methodIndex": 116403,
+      "method": "AddWithResize",
+      "type": "System.Collections.Generic.List`1",
+      "methodSpecIndex": 139606,
+      "classArguments": [
+        {
+          "index": 73323,
+          "kind": "VALUETYPE",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 33110,
+          "name": "__Il2CppInt32Enum",
+          "namespace": "Unity.IL2CPP.Metadata",
+          "image": "__Generated"
+        }
+      ],
+      "methodArguments": []
+    },
+    {
+      "va": "0x1834629F0",
+      "methodIndex": 116403,
+      "method": "AddWithResize",
+      "type": "System.Collections.Generic.List`1",
+      "methodSpecIndex": 139728,
+      "classArguments": [
+        {
+          "index": 73327,
+          "kind": "VALUETYPE",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 33114,
+          "name": "__Il2CppUInt32Enum",
+          "namespace": "Unity.IL2CPP.Metadata",
+          "image": "__Generated"
+        }
+      ],
+      "methodArguments": []
+    }
+  ],
+  "metadataUsageSlots": [
+    {
+      "va": "0x18730F448",
+      "nativeFileOffset": 120637000,
+      "encoded": "0xC00404BB",
+      "kind": 6,
+      "index": 131677,
+      "method": {
+        "methodIndex": 116386,
+        "method": ".ctor",
+        "type": "System.Collections.Generic.List`1"
+      },
+      "classArguments": [
+        {
+          "index": 56092,
+          "kind": "I4",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 17452,
+          "name": "Int32",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        }
+      ],
+      "methodArguments": []
+    },
+    {
+      "va": "0x18730F430",
+      "nativeFileOffset": 120636976,
+      "encoded": "0x2000C5FB",
+      "kind": 1,
+      "index": 25341,
+      "type": {
+        "index": 25341,
+        "kind": "GENERICINST",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": false,
+        "definition": {
+          "index": 57839,
+          "kind": "CLASS",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": false,
+          "typeDefinitionIndex": 18795,
+          "name": "List`1",
+          "namespace": "System.Collections.Generic",
+          "image": "mscorlib.dll"
+        },
+        "arguments": [
+          {
+            "index": 56092,
+            "kind": "I4",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17452,
+            "name": "Int32",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          }
+        ]
+      }
+    },
+    {
+      "va": "0x18730F410",
+      "nativeFileOffset": 120636944,
+      "encoded": "0xC00404C1",
+      "kind": 6,
+      "index": 131680,
+      "method": {
+        "methodIndex": 116402,
+        "method": "Add",
+        "type": "System.Collections.Generic.List`1"
+      },
+      "classArguments": [
+        {
+          "index": 56092,
+          "kind": "I4",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 17452,
+          "name": "Int32",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        }
+      ],
+      "methodArguments": []
+    },
+    {
+      "va": "0x187314408",
+      "nativeFileOffset": 120657416,
+      "encoded": "0xC004052B",
+      "kind": 6,
+      "index": 131733,
+      "method": {
+        "methodIndex": 116391,
+        "method": "get_Count",
+        "type": "System.Collections.Generic.List`1"
+      },
+      "classArguments": [
+        {
+          "index": 56092,
+          "kind": "I4",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 17452,
+          "name": "Int32",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        }
+      ],
+      "methodArguments": []
+    },
+    {
+      "va": "0x18730F3B0",
+      "nativeFileOffset": 120636848,
+      "encoded": "0xC004052D",
+      "kind": 6,
+      "index": 131734,
+      "method": {
+        "methodIndex": 116397,
+        "method": "get_Item",
+        "type": "System.Collections.Generic.List`1"
+      },
+      "classArguments": [
+        {
+          "index": 56092,
+          "kind": "I4",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 17452,
+          "name": "Int32",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        }
+      ],
+      "methodArguments": []
+    },
+    {
+      "va": "0x1872C7740",
+      "nativeFileOffset": 120342848,
+      "encoded": "0xA000B839",
+      "kind": 5,
+      "index": 23580,
+      "literal": "_TargetPool",
+      "metadataFileOffset": 915657,
+      "bytesHex": "5f546172676574506f6f6c"
+    },
+    {
+      "va": "0x1872BCAF8",
+      "nativeFileOffset": 120298744,
+      "encoded": "0x2001D9B3",
+      "kind": 1,
+      "index": 60633,
+      "type": {
+        "index": 60633,
+        "kind": "CLASS",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": false,
+        "typeDefinitionIndex": 17481,
+        "name": "Number",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      }
+    },
+    {
+      "va": "0x187299320",
+      "nativeFileOffset": 120153376,
+      "encoded": "0xC005B121",
+      "kind": 6,
+      "index": 186512,
+      "method": {
+        "methodIndex": 106604,
+        "method": "op_Implicit",
+        "type": "System.ReadOnlySpan`1"
+      },
+      "classArguments": [
+        {
+          "index": 43411,
+          "kind": "CHAR",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 17391,
+          "name": "Char",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        }
+      ],
+      "methodArguments": []
+    }
+  ],
+  "floatConstants": [],
+  "limitations": [
+    "Native instructions establish static behavior only.",
+    "NativeArray unchecked pointer accesses assume valid caller buffers; invalid pointer behavior is not executed."
+  ]
+}

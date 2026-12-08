@@ -52,6 +52,16 @@ class SliceMergeTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "multiple slices"):
             collect_methods(self.root, paths, "target")
 
+    def test_absolute_source_identity_changed_after_verification_is_rejected(self):
+        self.proof["sources"] = [{"path": str(self.root / "src/RenderStack/Volumes/Example.cs"), "sha256": "old-hash"}]
+        with self.assertRaisesRegex(ValueError, "source changed after verification"):
+            collect_methods(self.root, [self.save()], "target")
+
+    def test_absolute_source_identity_cannot_escape_renderstack(self):
+        self.proof["sources"] = [{"path": str(self.root / "outside.cs"), "sha256": "old-hash"}]
+        with self.assertRaisesRegex(ValueError, "outside RenderStack"):
+            collect_methods(self.root, [self.save()], "target")
+
     def test_source_path_cannot_escape_renderstack(self):
         self.proof["methods"][0]["sourceFile"] = "../../outside.cs"
         (self.root / "outside.cs").write_text("", encoding="utf-8")

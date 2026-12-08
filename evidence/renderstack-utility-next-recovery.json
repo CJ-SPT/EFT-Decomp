@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 1,
+  "assembly": "RenderStack",
+  "status": "managed-verified",
+  "validationStatus": "passed",
+  "scope": "Eight original RenderStack utility method bodies and the logical declarations of three selected types.",
+  "binary": {
+    "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+    "bytes": 129803232,
+    "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+  },
+  "metadata": {
+    "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+    "bytes": 26858220,
+    "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+  },
+  "nativeEvidence": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-utility-next-native.json",
+    "bytes": 161268,
+    "sha256": "21403b77601b97731b67c772e9453ef7fbc4e7899bbe292472c43620743a887b"
+  },
+  "proofTool": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_utility_next_recovery.py",
+    "bytes": 15272,
+    "sha256": "99bd77ba0064d70a4e2b34670a61a966f4ed258164c22184536536efa7eaacfc"
+  },
+  "methods": [
+    {
+      "originalToken": "0x06001265",
+      "dummyToken": "0x06001265",
+      "methodIndex": 122534,
+      "typeDefinitionIndex": 19710,
+      "declaringType": "RenderStackStructure.Utils.Bounds2",
+      "sourceFile": "RenderStackStructure/Utils/Bounds2.cs",
+      "method": ".ctor",
+      "signature": "[Address(RVA = \"0x26A9840\", Offset = \"0x26A8240\", VA = \"0x1826A9840\")]\n    public Bounds2(float2 min, float2 max)",
+      "nativeRva": "0x26A9840",
+      "nativeBodies": [
+        {
+          "va": "0x1826A9840",
+          "rva": "0x26A9840",
+          "fileOffset": 40534592,
+          "endExclusive": "0x1826A9848",
+          "sha256": "ef80df0863e05fa567470d43785c68a89e68c6a78365bacd84334a2addabb87a"
+        }
+      ],
+      "body": "Min = min;\n        Max = max;",
+      "sourceBodyNormalizedSha256": "4cd827afc4c9d4622ca18d5681757fe545a542a8fc9974e7cbf3cc0fad03dda0",
+      "status": "managed-verified",
+      "behavior": "Store min and max float2 bit patterns without normalization."
+    },
+    {
+      "originalToken": "0x06001266",
+      "dummyToken": "0x06001266",
+      "methodIndex": 122535,
+      "typeDefinitionIndex": 19710,
+      "declaringType": "RenderStackStructure.Utils.Bounds2",
+      "sourceFile": "RenderStackStructure/Utils/Bounds2.cs",
+      "method": "FromCenterRadius",
+      "signature": "[Address(RVA = \"0x4B73E80\", Offset = \"0x4B72880\", VA = \"0x184B73E80\")]\n    public static Bounds2 FromCenterRadius(float2 center, float radius)",
+      "nativeRva": "0x4B73E80",
+      "nativeBodies": [
+        {
+          "va": "0x184B73E80",
+          "rva": "0x4B73E80",
+          "fileOffset": 79112320,
+          "endExclusive": "0x184B73EBE",
+          "sha256": "a49e956cc093b0bd332c80074bf7ad99326378deeeb0d5e3e2abed09d81afd4d"
+        }
+      ],
+      "body": "return new Bounds2(new float2(center.x - radius, center.y - radius), new float2(center.x + radius, center.y + radius));",
+      "sourceBodyNormalizedSha256": "8d55217ed4cf06810b3b3aeb8e7ca49173043159b68c8f318cf111b81287cfea",
+      "status": "managed-verified",
+      "behavior": "Return component-wise center minus radius and center plus radius with single-precision arithmetic, retaining negative radii, infinities and NaNs."
+    },
+    {
+      "originalToken": "0x06001267",
+      "dummyToken": "0x06001267",
+      "methodIndex": 122536,
+      "typeDefinitionIndex": 19710,
+      "declaringType": "RenderStackStructure.Utils.Bounds2",
+      "sourceFile": "RenderStackStructure/Utils/Bounds2.cs",
+      "method": "Overlaps",
+      "signature": "[Address(RVA = \"0x4B73EC0\", Offset = \"0x4B728C0\", VA = \"0x184B73EC0\")]\n    public bool Overlaps(in Bounds2 other)",
+      "nativeRva": "0x4B73EC0",
+      "nativeBodies": [
+        {
+          "va": "0x184B73EC0",
+          "rva": "0x4B73EC0",
+          "fileOffset": 79112384,
+          "endExclusive": "0x184B73F42",
+          "sha256": "f84231c7eebcbc66f169a12b1066b061010292318c3756138773736dcaf5cda9"
+        }
+      ],
+      "body": "return (Max.x >= other.Min.x & Max.y >= other.Min.y) & (other.Max.x >= Min.x & other.Max.y >= Min.y);",
+      "sourceBodyNormalizedSha256": "18f52bf0bd9c441fc44cc8a71d4c4696fed7f5360ea7305f6b4a7847379d0a67",
+      "status": "managed-verified",
+      "behavior": "Test both ordered inclusive endpoint comparisons on both axes; NaN in any compared component fails the overlap."
+    },
+    {
+      "originalToken": "0x060012AA",
+      "dummyToken": "0x060012AA",
+      "methodIndex": 122603,
+      "typeDefinitionIndex": 19724,
+      "declaringType": "RenderStackStructure.Utils.SortedIndexDiffJob",
+      "sourceFile": "RenderStackStructure/Utils/SortedIndexDiffJob.cs",
+      "method": "Execute",
+      "signature": "[Address(RVA = \"0x4B79B40\", Offset = \"0x4B78540\", VA = \"0x184B79B40\", Slot = \"4\")]\n    public void Execute()",
+      "nativeRva": "0x4B79B40",
+      "nativeBodies": [
+        {
+          "va": "0x184B79B40",
+          "rva": "0x4B79B40",
+          "fileOffset": 79136064,
+          "endExclusive": "0x184B79B5D",
+          "sha256": "c2d2197726ca925080a1f0fa93991ab94a48ec004fb40830b1ba32b75c66ff03"
+        },
+        {
+          "va": "0x184B79BE9",
+          "rva": "0x4B79BE9",
+          "fileOffset": 79136233,
+          "endExclusive": "0x184B79C74",
+          "sha256": "22944040a36d6e4d4f29fcab8c608db1105c532b20d356acb75744562056a7df"
+        },
+        {
+          "va": "0x184B79B5D",
+          "rva": "0x4B79B5D",
+          "fileOffset": 79136093,
+          "endExclusive": "0x184B79BE9",
+          "sha256": "c90b00b8d99a9f663d654f62c4e8ade09966087abe9d621804ffc34f5ad2309c"
+        }
+      ],
+      "body": "int oldIndex = 0;\n        int newIndex = 0;\n        int addedCount = 0;\n        int removedCount = 0;\n\n        while (oldIndex < OldCount && newIndex < NewCount)\n        {\n            int oldValue = OldIndices[oldIndex];\n            int newValue = NewIndices[newIndex];\n            if (oldValue == newValue)\n            {\n                oldIndex++;\n                newIndex++;\n            }\n            else if (oldValue < newValue)\n            {\n                RemovedIndices[removedCount++] = oldValue;\n                oldIndex++;\n            }\n            else\n            {\n                AddedIndices[addedCount++] = newValue;\n                newIndex++;\n            }\n        }\n\n        while (oldIndex < OldCount)\n        {\n            RemovedIndices[removedCount++] = OldIndices[oldIndex++];\n        }\n        while (newIndex < NewCount)\n        {\n            AddedIndices[addedCount++] = NewIndices[newIndex++];\n        }\n\n        Counts[0] = addedCount;\n        Counts[1] = removedCount;",
+      "sourceBodyNormalizedSha256": "4ea6807c3e3ba8b33b7cff9a780921c31afbdc2c8c41dcd519d0b0ee5abb10b6",
+      "status": "managed-verified",
+      "behavior": "Merge the caller-counted sorted input prefixes. Equal indices consume one from each side; emit unequal elements in encounter order and preserve duplicate multiplicity. Append remaining tails, then write added and removed counts to slots zero and one. Negative counts behave as empty prefixes. Does not sort or validate caller buffers."
+    },
+    {
+      "originalToken": "0x060012AB",
+      "dummyToken": "0x060012AB",
+      "methodIndex": 122604,
+      "typeDefinitionIndex": 19725,
+      "declaringType": "RenderStackStructure.Utils.TargetPool",
+      "sourceFile": "RenderStackStructure/Utils/TargetPool.cs",
+      "method": ".ctor",
+      "signature": "[Address(RVA = \"0x4B79C80\", Offset = \"0x4B78680\", VA = \"0x184B79C80\")]\n    internal TargetPool()",
+      "nativeRva": "0x4B79C80",
+      "nativeBodies": [
+        {
+          "va": "0x184B79C80",
+          "rva": "0x4B79C80",
+          "fileOffset": 79136384,
+          "endExclusive": "0x184B79D4D",
+          "sha256": "75d1c1b51e2ed94c3a2b42be70fbc0bbe76a757b0c43729cd0f3cdbb4af6cec3"
+        }
+      ],
+      "body": "m_Pool = new List<int>();\n        Get(m_Current);\n        m_Current = unchecked(m_Current + 1);",
+      "sourceBodyNormalizedSha256": "8eed950d1cf147d5f78b7e38a5ad8274498f9c7dddd482b89055943ec5474bb9",
+      "status": "managed-verified",
+      "behavior": "Create an empty List<int>, request/reserve index zero through the private getter, then increment the cursor only after successful resolution."
+    },
+    {
+      "originalToken": "0x060012AC",
+      "dummyToken": "0x060012AC",
+      "methodIndex": 122605,
+      "typeDefinitionIndex": 19725,
+      "declaringType": "RenderStackStructure.Utils.TargetPool",
+      "sourceFile": "RenderStackStructure/Utils/TargetPool.cs",
+      "method": "Get",
+      "signature": "[Address(RVA = \"0x4B79D50\", Offset = \"0x4B78750\", VA = \"0x184B79D50\")]\n    internal int Get()",
+      "nativeRva": "0x4B79D50",
+      "nativeBodies": [
+        {
+          "va": "0x184B79D50",
+          "rva": "0x4B79D50",
+          "fileOffset": 79136592,
+          "endExclusive": "0x184B79D6D",
+          "sha256": "14c3818a56f2979233469253af2e9d0bd187089bf0f16d70066dadacaa0c76c6"
+        }
+      ],
+      "body": "int result = Get(m_Current);\n        m_Current = unchecked(m_Current + 1);\n        return result;",
+      "sourceBodyNormalizedSha256": "e03e5a76e46e1e953bfdb80adcaaf3c37e15a55dd626b18f8b4b5271f321f030",
+      "status": "managed-verified",
+      "behavior": "Resolve the current index, increment cursor after success with int32 wrapping, and return the resolved identifier."
+    },
+    {
+      "originalToken": "0x060012AD",
+      "dummyToken": "0x060012AD",
+      "methodIndex": 122606,
+      "typeDefinitionIndex": 19725,
+      "declaringType": "RenderStackStructure.Utils.TargetPool",
+      "sourceFile": "RenderStackStructure/Utils/TargetPool.cs",
+      "method": "Get",
+      "signature": "[Address(RVA = \"0x4B79D70\", Offset = \"0x4B78770\", VA = \"0x184B79D70\")]\n    private int Get(int i)",
+      "nativeRva": "0x4B79D70",
+      "nativeBodies": [
+        {
+          "va": "0x184B79D70",
+          "rva": "0x4B79D70",
+          "fileOffset": 79136624,
+          "endExclusive": "0x184B79F61",
+          "sha256": "71a3100b12c9bcd4669cf8f1ffafc9364599a984f2f71c440ac031d38a1db854"
+        }
+      ],
+      "body": "while (m_Pool.Count <= i)\n        {\n            m_Pool.Add(Shader.PropertyToID(\"_TargetPool\" + i));\n        }\n        return m_Pool[i];",
+      "sourceBodyNormalizedSha256": "5798cb8019a0dd4fd6c8079385d9803bc8e3a6f5f39456093ee70fff799d79da",
+      "status": "managed-verified",
+      "behavior": "While the pool count is at most the requested index, resolve Shader.PropertyToID of the metadata string _TargetPool plus that requested index formatted using current culture, and append. Gaps repeat the same requested identifier. Return the indexed pool entry; negative indices throw through List indexing."
+    },
+    {
+      "originalToken": "0x060012AE",
+      "dummyToken": "0x060012AE",
+      "methodIndex": 122607,
+      "typeDefinitionIndex": 19725,
+      "declaringType": "RenderStackStructure.Utils.TargetPool",
+      "sourceFile": "RenderStackStructure/Utils/TargetPool.cs",
+      "method": "Reset",
+      "signature": "[Address(RVA = \"0x121E910\", Offset = \"0x121D310\", VA = \"0x18121E910\")]\n    internal void Reset()",
+      "nativeRva": "0x121E910",
+      "nativeBodies": [
+        {
+          "va": "0x18121E910",
+          "rva": "0x121E910",
+          "fileOffset": 18993936,
+          "endExclusive": "0x18121E918",
+          "sha256": "ce6f7d0bc1641be579596b625873396d66b785cb9fa706329b3da74d74655a69"
+        }
+      ],
+      "body": "m_Current = 0;",
+      "sourceBodyNormalizedSha256": "d9d63198afadce34086be31b2711ab4d06f94fef5519a30a67fc3c02c8c41770",
+      "status": "managed-verified",
+      "behavior": "Set the cursor to zero, retaining cached identifiers."
+    }
+  ],
+  "sourceFiles": [
+    {
+      "file": "RenderStackStructure/Utils/Bounds2.cs",
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Utils\\Bounds2.cs",
+      "bytes": 1988,
+      "sha256": "50a8c65db906cd24e4f90a7e61a68f970e23e1d180f19a53352396ff1e4a23ee"
+    },
+    {
+      "file": "RenderStackStructure/Utils/SortedIndexDiffJob.cs",
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Utils\\SortedIndexDiffJob.cs",
+      "bytes": 2659,
+      "sha256": "185075c2c673b31395acf15946955a4adebca6055fb5d3ed3508bd1dfd089e1e"
+    },
+    {
+      "file": "RenderStackStructure/Utils/TargetPool.cs",
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Utils\\TargetPool.cs",
+      "bytes": 2096,
+      "sha256": "3cf41ffe4f23283ce6e5ebaa9c26621734dc33fcbe0ca51514c44386d41614ab"
+    }
+  ],
+  "reviewedTypes": [
+    {
+      "declaringType": "RenderStackStructure.Utils.Bounds2",
+      "typeDefinitionIndex": 19710,
+      "originalTypeToken": "0x020002B6",
+      "fieldCount": 2,
+      "methodCount": 3,
+      "sourceFile": "RenderStackStructure/Utils/Bounds2.cs",
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.Utils.SortedIndexDiffJob",
+      "typeDefinitionIndex": 19724,
+      "originalTypeToken": "0x020002C4",
+      "fieldCount": 7,
+      "methodCount": 1,
+      "sourceFile": "RenderStackStructure/Utils/SortedIndexDiffJob.cs",
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.Utils.TargetPool",
+      "typeDefinitionIndex": 19725,
+      "originalTypeToken": "0x020002C5",
+      "fieldCount": 2,
+      "methodCount": 4,
+      "sourceFile": "RenderStackStructure/Utils/TargetPool.cs",
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    }
+  ],
+  "counts": {
+    "types": 3,
+    "fields": 11,
+    "methods": 8,
+    "unknownBodiesInSelectedTypes": 0
+  },
+  "managedVerification": {
+    "project": "tools/verify-renderstack-utility-next/VerifyRenderStackUtilityNext.csproj",
+    "sourceFiles": [
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-utility-next\\VerifyRenderStackUtilityNext.csproj",
+        "bytes": 1348,
+        "sha256": "1ab60ed5c9962ace9cfc47f705b8fe7345f33607a0334e732287e905f94281ba"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-utility-next\\Program.cs",
+        "bytes": 10891,
+        "sha256": "11db0a21720dd60c1ba967690e54f2a44767790a5a6cee0a93859362d15f7afe"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-utility-next\\Fixtures.cs",
+        "bytes": 1672,
+        "sha256": "6359dc8054597fac8b57ec9ba57b5358051be27e14e988f6a8391508605a6a61"
+      }
+    ],
+    "runs": [
+      {
+        "configuration": "Release",
+        "checks": 22359,
+        "status": "passed",
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-utility-next\\final\\Release-verification.log",
+          "bytes": 50,
+          "sha256": "aafdef0f50e462e5067bc6f0fb1e0aae39abac0c10ff7f5f75fdb1f2e0950aa5"
+        }
+      },
+      {
+        "configuration": "Debug",
+        "checks": 22359,
+        "status": "passed",
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-utility-next\\final\\Debug-verification.log",
+          "bytes": 50,
+          "sha256": "aafdef0f50e462e5067bc6f0fb1e0aae39abac0c10ff7f5f75fdb1f2e0950aa5"
+        }
+      }
+    ],
+    "dependencyFixtures": "Explicit float2, NativeArray, IJob, Burst and Shader fixtures in tools/verify-renderstack-utility-next/Fixtures.cs. NativeArray buffer behavior is compared only for valid caller buffers; Shader fixture records calls, returns test identifiers and injects failure. These are not recovered Unity implementations."
+  },
+  "contractComparison": {
+    "status": "passed",
+    "types": 3,
+    "methods": 8,
+    "fields": 11,
+    "fieldOffsetsAndDefaultsChecked": 11,
+    "retainedContracts": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-utility-next\\final\\selected-contracts.json",
+      "bytes": 36791,
+      "sha256": "910f9f3b146c785be270a9341e9d2effaa558ef5f2f2a14bd1801cdbd2941bb8"
+    },
+    "readerTemplate": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
+      "bytes": 3111,
+      "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad"
+    },
+    "derivedReader": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-utility-next\\final\\read-selected-contracts.ps1",
+      "bytes": 4151,
+      "sha256": "c2d0fdbf4a0d45a66ea048b87adebf363791d351e10783e6d2d2a1583979854f"
+    },
+    "fixtureNormalization": "BurstCompileAttribute is compared by constructor signature and decoded argument/property/field types, names and values, excluding the fixture assembly qualification of its enum. All other non-annotation custom attributes retain exact serialized blobs."
+  },
+  "limitations": [
+    "Original client/native code was read as bytes and was never loaded or executed.",
+    "Focused managed checks execute the actual three recovered source files; the full RenderStack assembly is not compiled.",
+    "NativeArray accesses are unchecked native pointers. Invalid or aliasing buffer behavior, allocator exhaustion, concurrent mutation, engine Shader.PropertyToID implementation and inaccessible extreme pool sizes are not tested.",
+    "Annotation metadata associates original tokens; physical tokens in the isolated verifier are assigned by its compiler."
+  ]
+}

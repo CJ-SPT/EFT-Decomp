@@ -55,10 +55,16 @@ def collect_methods(root, proof_paths, target_sha256):
             raise ValueError(f"slice is not managed-verified RenderStack evidence: {relative}")
         if proof.get("binary", {}).get("sha256") != target_sha256:
             raise ValueError(f"slice native target identity differs: {relative}")
-        for source_record in proof.get("sourceFiles", []):
+        for source_record in proof.get("sourceFiles", []) + proof.get("sources", []):
             if not isinstance(source_record, dict):
                 continue
             relative_source = source_record.get("sourceFile", source_record.get("file"))
+            if not relative_source and source_record.get("path"):
+                recorded_path = Path(source_record["path"]).resolve()
+                source_root = (root / "src/RenderStack").resolve()
+                if not recorded_path.is_relative_to(source_root):
+                    raise ValueError("slice source identity is outside RenderStack")
+                relative_source = recorded_path.relative_to(source_root).as_posix()
             expected_hash = source_record.get("afterSha256", source_record.get("sha256"))
             if relative_source and expected_hash:
                 current = bounded_file(root / "src/RenderStack", relative_source)

@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// REVIEWED GAME SOURCE. Selected managed utility behavior recovered from native code.
+// Evidence: evidence/renderstack-utility-next-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -55,6 +55,44 @@ internal struct SortedIndexDiffJob : IJob
     [Address(RVA = "0x4B79B40", Offset = "0x4B78540", VA = "0x184B79B40", Slot = "4")]
     public void Execute()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060012AA token=0x60012AA RVA=0x4B79B40");
+        // Reimplemented token=0x060012AA nativeRVA=0x4B79B40.
+        // Evidence: evidence/renderstack-utility-next-native.json.
+        int oldIndex = 0;
+        int newIndex = 0;
+        int addedCount = 0;
+        int removedCount = 0;
+
+        while (oldIndex < OldCount && newIndex < NewCount)
+        {
+            int oldValue = OldIndices[oldIndex];
+            int newValue = NewIndices[newIndex];
+            if (oldValue == newValue)
+            {
+                oldIndex++;
+                newIndex++;
+            }
+            else if (oldValue < newValue)
+            {
+                RemovedIndices[removedCount++] = oldValue;
+                oldIndex++;
+            }
+            else
+            {
+                AddedIndices[addedCount++] = newValue;
+                newIndex++;
+            }
+        }
+
+        while (oldIndex < OldCount)
+        {
+            RemovedIndices[removedCount++] = OldIndices[oldIndex++];
+        }
+        while (newIndex < NewCount)
+        {
+            AddedIndices[addedCount++] = NewIndices[newIndex++];
+        }
+
+        Counts[0] = addedCount;
+        Counts[1] = removedCount;
     }
 }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 7,
   "targetSha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3",
-  "coverageScope": "Game code source only: 39 selected game/support assembly projects and 118 external DLL dependencies. Nine assemblies are fully reviewed. Assembly-CSharp and RenderStack are mixed; RenderStack has 1753 reviewed concrete bodies across 358 types, including 3 complete types with independent declaration contracts. Other mixed types and the complete assemblies remain unresolved. External dependency implementations are referenced.",
+  "coverageScope": "Game code source only: 39 selected game/support assembly projects and 118 external DLL dependencies. Nine assemblies are fully reviewed. Assembly-CSharp and RenderStack are mixed; RenderStack has 1802 reviewed concrete bodies across 369 types, including 6 complete types with independent declaration contracts. Other mixed types and the complete assemblies remain unresolved. External dependency implementations are referenced.",
   "records": [
     {
       "image": "PlayerEnums.dll",
@@ -314695,6 +314695,57 @@
     },
     {
       "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.Bounds2",
+      "declaringTypeDefinitionIndex": 19710,
+      "originalTypeToken": "0x020002B6",
+      "status": "managed-verified",
+      "implementationKind": "reconstructed-source",
+      "source": "src/RenderStack/RenderStackStructure/Utils/Bounds2.cs",
+      "fieldCount": 2,
+      "methodCount": 3,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "clientVerified": false,
+      "evidence": [
+        "evidence/renderstack-utility-next-recovery.json"
+      ]
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.SortedIndexDiffJob",
+      "declaringTypeDefinitionIndex": 19724,
+      "originalTypeToken": "0x020002C4",
+      "status": "managed-verified",
+      "implementationKind": "reconstructed-source",
+      "source": "src/RenderStack/RenderStackStructure/Utils/SortedIndexDiffJob.cs",
+      "fieldCount": 7,
+      "methodCount": 1,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "clientVerified": false,
+      "evidence": [
+        "evidence/renderstack-utility-next-recovery.json"
+      ]
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.TargetPool",
+      "declaringTypeDefinitionIndex": 19725,
+      "originalTypeToken": "0x020002C5",
+      "status": "managed-verified",
+      "implementationKind": "reconstructed-source",
+      "source": "src/RenderStack/RenderStackStructure/Utils/TargetPool.cs",
+      "fieldCount": 2,
+      "methodCount": 4,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "clientVerified": false,
+      "evidence": [
+        "evidence/renderstack-utility-next-recovery.json"
+      ]
+    },
+    {
+      "image": "RenderStack.dll",
       "declaringType": "ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut",
       "declaringTypeDefinitionIndex": 19022,
       "signature": "get_VolumeValue",
@@ -365122,6 +365173,510 @@
     },
     {
       "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumeChoice`1",
+      "declaringTypeDefinitionIndex": 19593,
+      "signature": "get_IsChoice",
+      "methodIndex": 121868,
+      "originalMethodToken": "0x06000FCB",
+      "declarationDummyToken": "0x06000FCB",
+      "originalNativeRvas": [
+        "0x746A10"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumeChoice.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-choice-time-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-choice-time-recovery.json",
+        "originalToken": "0x06000FCB"
+      },
+      "managedBody": "return true;",
+      "behavior": "return true;"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumeChoice`1",
+      "declaringTypeDefinitionIndex": 19593,
+      "signature": ".ctor",
+      "methodIndex": 121869,
+      "originalMethodToken": "0x06000FCC",
+      "declarationDummyToken": "0x06000FCC",
+      "originalNativeRvas": [
+        "0x3C6F8C0",
+        "0x3C6FA30",
+        "0x3C6FC60",
+        "0x3C6FE70",
+        "0x3C701D0"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumeChoice.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-choice-time-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-choice-time-recovery.json",
+        "originalToken": "0x06000FCC"
+      },
+      "behavior": "Delegate to the original base constructor."
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumeChoice`1",
+      "declaringTypeDefinitionIndex": 19593,
+      "signature": "CreateState",
+      "methodIndex": 121870,
+      "originalMethodToken": "0x06000FCD",
+      "declarationDummyToken": "0x06000FCD",
+      "originalNativeRvas": [
+        "0x2D841C0",
+        "0x2D87FE0"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumeChoice.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-choice-time-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-choice-time-recovery.json",
+        "originalToken": "0x06000FCD"
+      },
+      "managedBody": "return new ChoiceState();",
+      "behavior": "return new ChoiceState();"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumeChoice`1",
+      "declaringTypeDefinitionIndex": 19593,
+      "signature": "LerpInternal",
+      "methodIndex": 121871,
+      "originalMethodToken": "0x06000FCE",
+      "declarationDummyToken": "0x06000FCE",
+      "originalNativeRvas": [
+        "0x3C6F8D0",
+        "0x3C6FAA0",
+        "0x3C6FCC0",
+        "0x3C6FF80",
+        "0x3C701E0"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumeChoice.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-choice-time-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-choice-time-recovery.json",
+        "originalToken": "0x06000FCE"
+      },
+      "managedBody": "Value = ((VolumeChoice<T>)(t < 0.5f ? start : end)).Value;",
+      "behavior": "Value = ((VolumeChoice<T>)(t < 0.5f ? start : end)).Value;"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumeChoice`1/ChoiceState",
+      "declaringTypeDefinitionIndex": 19592,
+      "signature": "get_Value",
+      "methodIndex": 121872,
+      "originalMethodToken": "0x06000FCF",
+      "declarationDummyToken": "0x06000FCF",
+      "originalNativeRvas": [
+        "0x760320",
+        "0x765DD0",
+        "0x78F5F0",
+        "0x8BBC40",
+        "0x30A7530"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumeChoice.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-choice-time-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-choice-time-recovery.json",
+        "originalToken": "0x06000FCF"
+      },
+      "managedBody": "return Value__BackingField;",
+      "behavior": "return Value__BackingField;"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumeChoice`1/ChoiceState",
+      "declaringTypeDefinitionIndex": 19592,
+      "signature": "set_Value",
+      "methodIndex": 121873,
+      "originalMethodToken": "0x06000FD0",
+      "declarationDummyToken": "0x06000FD0",
+      "originalNativeRvas": [
+        "0x759C30",
+        "0x7D6760",
+        "0x9624D0",
+        "0x30A75E0",
+        "0x3C71490"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumeChoice.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-choice-time-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-choice-time-recovery.json",
+        "originalToken": "0x06000FD0"
+      },
+      "managedBody": "Value__BackingField = value;",
+      "behavior": "Value__BackingField = value;"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumeChoice`1/ChoiceState",
+      "declaringTypeDefinitionIndex": 19592,
+      "signature": "get_Selected",
+      "methodIndex": 121874,
+      "originalMethodToken": "0x06000FD1",
+      "declarationDummyToken": "0x06000FD1",
+      "originalNativeRvas": [
+        "0x6C3750",
+        "0x70EAC0",
+        "0x804E80",
+        "0x10BAFC0",
+        "0x3EF0C00"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumeChoice.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-choice-time-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-choice-time-recovery.json",
+        "originalToken": "0x06000FD1"
+      },
+      "managedBody": "return Selected__BackingField;",
+      "behavior": "return Selected__BackingField;"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumeChoice`1/ChoiceState",
+      "declaringTypeDefinitionIndex": 19592,
+      "signature": "set_Selected",
+      "methodIndex": 121875,
+      "originalMethodToken": "0x06000FD2",
+      "declarationDummyToken": "0x06000FD2",
+      "originalNativeRvas": [
+        "0x6C3760",
+        "0x75CC60",
+        "0x804E90",
+        "0x8709A0",
+        "0x3EF0C30"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumeChoice.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-choice-time-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-choice-time-recovery.json",
+        "originalToken": "0x06000FD2"
+      },
+      "managedBody": "Selected__BackingField = value;",
+      "behavior": "Selected__BackingField = value;"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumeChoice`1/ChoiceState",
+      "declaringTypeDefinitionIndex": 19592,
+      "signature": "Reset",
+      "methodIndex": 121876,
+      "originalMethodToken": "0x06000FD3",
+      "declarationDummyToken": "0x06000FD3",
+      "originalNativeRvas": [
+        "0x3EF0790",
+        "0x3EF0880",
+        "0x3EF0A60",
+        "0x3EF0CB0",
+        "0x3EF1060"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumeChoice.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-choice-time-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-choice-time-recovery.json",
+        "originalToken": "0x06000FD3"
+      },
+      "managedBody": "base.Reset();\nValue = default;\nSelected = false;",
+      "behavior": "base.Reset();\nValue = default;\nSelected = false;"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumeChoice`1/ChoiceState",
+      "declaringTypeDefinitionIndex": 19592,
+      "signature": "Accumulate",
+      "methodIndex": 121877,
+      "originalMethodToken": "0x06000FD4",
+      "declarationDummyToken": "0x06000FD4",
+      "originalNativeRvas": [
+        "0x3EF07B0",
+        "0x3EF0910",
+        "0x3EF0AE0",
+        "0x3EF0DE0",
+        "0x3EF1090",
+        "0x3EF0850",
+        "0x3EF07EF",
+        "0x3EF0A0A",
+        "0x3EF0953",
+        "0x3EF0BCB",
+        "0x3EF0B23",
+        "0x3EF112F",
+        "0x3EF10CF",
+        "0x3EF0856",
+        "0x3EF0A10",
+        "0x3EF0BD1",
+        "0x3EF1135"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumeChoice.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-choice-time-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-choice-time-recovery.json",
+        "originalToken": "0x06000FD4"
+      },
+      "managedBody": "Value = ((VolumeChoice<T>)parameter).Value;\nSelected = true;",
+      "behavior": "Value = ((VolumeChoice<T>)parameter).Value;\nSelected = true;"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumeChoice`1/ChoiceState",
+      "declaringTypeDefinitionIndex": 19592,
+      "signature": "Resolve",
+      "methodIndex": 121878,
+      "originalMethodToken": "0x06000FD5",
+      "declarationDummyToken": "0x06000FD5",
+      "originalNativeRvas": [
+        "0x3EF0870",
+        "0x3EF0A30",
+        "0x3EF0BF0",
+        "0x3EF0F70",
+        "0x3EF1150"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumeChoice.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-choice-time-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-choice-time-recovery.json",
+        "originalToken": "0x06000FD5"
+      },
+      "managedBody": "return Selected ? Value : baseline;",
+      "behavior": "return Selected ? Value : baseline;"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumeChoice`1/ChoiceState",
+      "declaringTypeDefinitionIndex": 19592,
+      "signature": ".ctor",
+      "methodIndex": 121879,
+      "originalMethodToken": "0x06000FD6",
+      "declarationDummyToken": "0x06000FD6",
+      "originalNativeRvas": [
+        "0x6C2000",
+        "0x36B8110"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumeChoice.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-choice-time-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-choice-time-recovery.json",
+        "originalToken": "0x06000FD6"
+      },
+      "behavior": "No additional work."
+    },
+    {
+      "image": "RenderStack.dll",
       "declaringType": "RenderStackStructure.Volumes.VolumeColor",
       "declaringTypeDefinitionIndex": 19594,
       "signature": ".ctor",
@@ -366627,6 +367182,154 @@
       "image": "RenderStack.dll",
       "declaringType": "RenderStackStructure.Volumes.VolumePropertySet",
       "declaringTypeDefinitionIndex": 19607,
+      "signature": "[Address(RVA = \"0x7227D0\", Offset = \"0x7211D0\", VA = \"0x1807227D0\")]\n        [CompilerGenerated]\n        private set",
+      "methodIndex": 121925,
+      "originalMethodToken": "0x06001004",
+      "declarationDummyToken": "0x06001004",
+      "originalNativeRvas": [
+        "0x7227D0"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumePropertySet.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-volume-state-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-volume-state-recovery.json",
+        "originalToken": "0x06001004"
+      },
+      "managedBody": "Ranges__BackingField = value;"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertySet",
+      "declaringTypeDefinitionIndex": 19607,
+      "signature": "[Address(RVA = \"0x722830\", Offset = \"0x721230\", VA = \"0x180722830\")]\n        [CompilerGenerated]\n        get",
+      "methodIndex": 121926,
+      "originalMethodToken": "0x06001005",
+      "declarationDummyToken": "0x06001005",
+      "originalNativeRvas": [
+        "0x722830"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumePropertySet.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-volume-state-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-volume-state-recovery.json",
+        "originalToken": "0x06001005"
+      },
+      "managedBody": "return GlobalRange__BackingField;"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertySet",
+      "declaringTypeDefinitionIndex": 19607,
+      "signature": "[Address(RVA = \"0xF03D70\", Offset = \"0xF02770\", VA = \"0x180F03D70\")]\n        [CompilerGenerated]\n        private set",
+      "methodIndex": 121927,
+      "originalMethodToken": "0x06001006",
+      "declarationDummyToken": "0x06001006",
+      "originalNativeRvas": [
+        "0xF03D70"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumePropertySet.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-volume-state-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-volume-state-recovery.json",
+        "originalToken": "0x06001006"
+      },
+      "managedBody": "GlobalRange__BackingField = value;"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertySet",
+      "declaringTypeDefinitionIndex": 19607,
+      "signature": "[Address(RVA = \"0x718780\", Offset = \"0x717180\", VA = \"0x180718780\")]\n        get",
+      "methodIndex": 121928,
+      "originalMethodToken": "0x06001007",
+      "declarationDummyToken": "0x06001007",
+      "originalNativeRvas": [
+        "0x718780"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumePropertySet.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-volume-state-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-volume-state-recovery.json",
+        "originalToken": "0x06001007"
+      },
+      "managedBody": "return _players;"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertySet",
+      "declaringTypeDefinitionIndex": 19607,
       "signature": "get_FieldCount",
       "methodIndex": 121931,
       "originalMethodToken": "0x0600100A",
@@ -366703,6 +367406,154 @@
     },
     {
       "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertySet/StateEntry",
+      "declaringTypeDefinitionIndex": 19603,
+      "signature": "[Address(RVA = \"0x700780\", Offset = \"0x6FF180\", VA = \"0x180700780\")]\n        public StateEntry(VolumePropertyState state)",
+      "methodIndex": 121945,
+      "originalMethodToken": "0x06001018",
+      "declarationDummyToken": "0x06001018",
+      "originalNativeRvas": [
+        "0x700780"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumePropertySet.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-volume-state-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-volume-state-recovery.json",
+        "originalToken": "0x06001018"
+      },
+      "managedBody": "State = state;"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertySet/Range",
+      "declaringTypeDefinitionIndex": 19604,
+      "signature": "[Address(RVA = \"0x6C2020\", Offset = \"0x6C0A20\", VA = \"0x1806C2020\")]\n        public Range(int start, int count)",
+      "methodIndex": 121946,
+      "originalMethodToken": "0x06001019",
+      "declarationDummyToken": "0x06001019",
+      "originalNativeRvas": [
+        "0x6C2020"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumePropertySet.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-volume-state-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-volume-state-recovery.json",
+        "originalToken": "0x06001019"
+      },
+      "managedBody": "Start = start;\nCount = count;"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertySet/PlayerRange",
+      "declaringTypeDefinitionIndex": 19605,
+      "signature": "[Address(RVA = \"0x3201AA0\", Offset = \"0x32004A0\", VA = \"0x183201AA0\")]\n        public PlayerRange(RenderStackPlayerVolume volume, Range range)",
+      "methodIndex": 121947,
+      "originalMethodToken": "0x0600101A",
+      "declarationDummyToken": "0x0600101A",
+      "originalNativeRvas": [
+        "0x3201AA0"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumePropertySet.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-volume-state-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-volume-state-recovery.json",
+        "originalToken": "0x0600101A"
+      },
+      "managedBody": "Volume = volume;\nRange = range;"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertyState",
+      "declaringTypeDefinitionIndex": 19611,
+      "signature": "[Address(RVA = \"0x4B512D0\", Offset = \"0x4B4FCD0\", VA = \"0x184B512D0\")]\n        get",
+      "methodIndex": 121948,
+      "originalMethodToken": "0x0600101B",
+      "declarationDummyToken": "0x0600101B",
+      "originalNativeRvas": [
+        "0x4B512D0"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumePropertyState.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-volume-state-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-volume-state-recovery.json",
+        "originalToken": "0x0600101B"
+      },
+      "managedBody": "return _parameters[parameter.Index];"
+    },
+    {
+      "image": "RenderStack.dll",
       "declaringType": "RenderStackStructure.Volumes.VolumePropertyState",
       "declaringTypeDefinitionIndex": 19611,
       "signature": "get_Enabled",
@@ -366739,6 +367590,487 @@
       "managedBody": "return this._enabled;",
       "nativeBodySha256": "2c8610826b1d5e050762dce33fbd55f39609ab306f8c8ab5b11b4d9ca227e46e",
       "nativePattern": "field-getter"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertyState",
+      "declaringTypeDefinitionIndex": 19611,
+      "signature": "[Address(RVA = \"0x4B51310\", Offset = \"0x4B4FD10\", VA = \"0x184B51310\")]\n        set",
+      "methodIndex": 121950,
+      "originalMethodToken": "0x0600101D",
+      "declarationDummyToken": "0x0600101D",
+      "originalNativeRvas": [
+        "0x4B51310"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumePropertyState.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-volume-state-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-volume-state-recovery.json",
+        "originalToken": "0x0600101D"
+      },
+      "managedBody": "if (_enabled == value)\n{\n    return;\n}\n_enabled = value;\nforeach (IBinding binding in _bindings)\n{\n    binding.SetEnabled(value);\n}\n_mask = 0;\n_appliedMask = 0;\n_applyBaseline = false;\n_baselineDirty = value;"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertyState",
+      "declaringTypeDefinitionIndex": 19611,
+      "signature": "[Address(RVA = \"0x4B51550\", Offset = \"0x4B4FF50\", VA = \"0x184B51550\")]\n    public VolumePropertyState(RenderStackVolumeProperty property, bool applyWithoutOverrides = false)",
+      "methodIndex": 121951,
+      "originalMethodToken": "0x0600101E",
+      "declarationDummyToken": "0x0600101E",
+      "originalNativeRvas": [
+        "0x4B51550"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumePropertyState.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-volume-state-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-volume-state-recovery.json",
+        "originalToken": "0x0600101E"
+      },
+      "managedBody": "_bindings = new List<IBinding>();\n_enabled = true;\n_applyWithoutOverrides = applyWithoutOverrides;\nVolumeParameter[] parameters = property.Parameters;\n_parameters = new VolumeParameter.State[parameters.Length];\nfor (int i = 0; i < parameters.Length; i++)\n{\n    _parameters[i] = parameters[i].CreateState();\n}"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertyState",
+      "declaringTypeDefinitionIndex": 19611,
+      "signature": "[Address(RVA = \"0x4B517F0\", Offset = \"0x4B501F0\", VA = \"0x184B517F0\")]\n    public bool IsActive(VolumeParameter parameter)",
+      "methodIndex": 121956,
+      "originalMethodToken": "0x06001023",
+      "declarationDummyToken": "0x06001023",
+      "originalNativeRvas": [
+        "0x4B517F0"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumePropertyState.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-volume-state-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-volume-state-recovery.json",
+        "originalToken": "0x06001023"
+      },
+      "managedBody": "return _parameters[parameter.Index].Active;"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertyState",
+      "declaringTypeDefinitionIndex": 19611,
+      "signature": "[Address(RVA = \"0x4B51830\", Offset = \"0x4B50230\", VA = \"0x184B51830\")]\n    public float Scale(VolumeParameter parameter)",
+      "methodIndex": 121957,
+      "originalMethodToken": "0x06001024",
+      "declarationDummyToken": "0x06001024",
+      "originalNativeRvas": [
+        "0x4B51830"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumePropertyState.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-volume-state-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-volume-state-recovery.json",
+        "originalToken": "0x06001024"
+      },
+      "managedBody": "return _parameters[parameter.Index].Scale;"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertyState",
+      "declaringTypeDefinitionIndex": 19611,
+      "signature": "[Address(RVA = \"0x4B51880\", Offset = \"0x4B50280\", VA = \"0x184B51880\")]\n    public void Bind(RenderStack renderStack)",
+      "methodIndex": 121958,
+      "originalMethodToken": "0x06001025",
+      "declarationDummyToken": "0x06001025",
+      "originalNativeRvas": [
+        "0x4B51880"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumePropertyState.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-volume-state-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-volume-state-recovery.json",
+        "originalToken": "0x06001025"
+      },
+      "managedBody": "_stack = renderStack;\nforeach (IBinding binding in _bindings)\n{\n    binding.Bind(renderStack);\n}"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertyState",
+      "declaringTypeDefinitionIndex": 19611,
+      "signature": "[Address(RVA = \"0x4B51B00\", Offset = \"0x4B50500\", VA = \"0x184B51B00\")]\n    public bool BaselineChanged()",
+      "methodIndex": 121959,
+      "originalMethodToken": "0x06001026",
+      "declarationDummyToken": "0x06001026",
+      "originalNativeRvas": [
+        "0x4B51B00"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumePropertyState.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-volume-state-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-volume-state-recovery.json",
+        "originalToken": "0x06001026"
+      },
+      "managedBody": "foreach (IBinding binding in _bindings)\n{\n    binding.Refresh(_stack);\n}\nreturn _baselineDirty;"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertyState",
+      "declaringTypeDefinitionIndex": 19611,
+      "signature": "[Address(RVA = \"0x4B51D20\", Offset = \"0x4B50720\", VA = \"0x184B51D20\")]\n    public void Reset()",
+      "methodIndex": 121960,
+      "originalMethodToken": "0x06001027",
+      "declarationDummyToken": "0x06001027",
+      "originalNativeRvas": [
+        "0x4B51D20"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumePropertyState.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-volume-state-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-volume-state-recovery.json",
+        "originalToken": "0x06001027"
+      },
+      "managedBody": "_mask = 0;\nforeach (VolumeParameter.State parameter in _parameters)\n{\n    parameter.Reset();\n}"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertyState",
+      "declaringTypeDefinitionIndex": 19611,
+      "signature": "[Address(RVA = \"0x4B51D90\", Offset = \"0x4B50790\", VA = \"0x184B51D90\")]\n    public void Blend(RenderStackVolumeProperty property, uint setMask, uint addMask, float opacity)",
+      "methodIndex": 121961,
+      "originalMethodToken": "0x06001028",
+      "declarationDummyToken": "0x06001028",
+      "originalNativeRvas": [
+        "0x4B51D90"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumePropertyState.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-volume-state-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-volume-state-recovery.json",
+        "originalToken": "0x06001028"
+      },
+      "managedBody": "_mask |= setMask | addMask;\nVolumeParameter[] parameters = property.Parameters;\nuint mask = setMask | addMask;\nfor (int i = 0; i < parameters.Length; i++)\n{\n    uint bit = 1u << i;\n    if ((mask & bit) != 0)\n    {\n        _parameters[i].Blend(parameters[i], opacity, (addMask & bit) != 0);\n    }\n}"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertyState",
+      "declaringTypeDefinitionIndex": 19611,
+      "signature": "[Address(RVA = \"0x4B51EE0\", Offset = \"0x4B508E0\", VA = \"0x184B51EE0\")]\n    public void Stage()",
+      "methodIndex": 121962,
+      "originalMethodToken": "0x06001029",
+      "declarationDummyToken": "0x06001029",
+      "originalNativeRvas": [
+        "0x4B51EE0"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumePropertyState.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-volume-state-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-volume-state-recovery.json",
+        "originalToken": "0x06001029"
+      },
+      "managedBody": "foreach (IBinding binding in _bindings)\n{\n    binding.Stage();\n}"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertyState",
+      "declaringTypeDefinitionIndex": 19611,
+      "signature": "[Address(RVA = \"0x4B520D0\", Offset = \"0x4B50AD0\", VA = \"0x184B520D0\")]\n    public void Evaluate()",
+      "methodIndex": 121963,
+      "originalMethodToken": "0x0600102A",
+      "declarationDummyToken": "0x0600102A",
+      "originalNativeRvas": [
+        "0x4B520D0"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumePropertyState.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-volume-state-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-volume-state-recovery.json",
+        "originalToken": "0x0600102A"
+      },
+      "managedBody": "_applyBaseline |= _baselineDirty;\n_baselineDirty = false;\nforeach (IBinding binding in _bindings)\n{\n    binding.Evaluate(this);\n}"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertyState",
+      "declaringTypeDefinitionIndex": 19611,
+      "signature": "[Address(RVA = \"0x4B522F0\", Offset = \"0x4B50CF0\", VA = \"0x184B522F0\")]\n    public void Apply()",
+      "methodIndex": 121964,
+      "originalMethodToken": "0x0600102B",
+      "declarationDummyToken": "0x0600102B",
+      "originalNativeRvas": [
+        "0x4B522F0"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumePropertyState.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-volume-state-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-volume-state-recovery.json",
+        "originalToken": "0x0600102B"
+      },
+      "managedBody": "if ((_appliedMask | _mask) != 0 || _applyWithoutOverrides || _applyBaseline)\n{\n    _applyBaseline = false;\n    foreach (IBinding binding in _bindings)\n    {\n        binding.Apply();\n    }\n}\n_appliedMask = _mask;"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertyState",
+      "declaringTypeDefinitionIndex": 19611,
+      "signature": "[Address(RVA = \"0x4B52530\", Offset = \"0x4B50F30\", VA = \"0x184B52530\", Slot = \"4\")]\n    public void Dispose()",
+      "methodIndex": 121965,
+      "originalMethodToken": "0x0600102C",
+      "declarationDummyToken": "0x0600102C",
+      "originalNativeRvas": [
+        "0x4B52530"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumePropertyState.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-volume-state-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-volume-state-recovery.json",
+        "originalToken": "0x0600102C"
+      },
+      "managedBody": "foreach (IBinding binding in _bindings)\n{\n    binding.Dispose();\n}\n_bindings.Clear();\n_stack = null;\n_baselineDirty = false;\n_applyBaseline = false;"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertyState",
+      "declaringTypeDefinitionIndex": 19611,
+      "signature": "[Address(RVA = \"0x2300BD0\", Offset = \"0x22FF5D0\", VA = \"0x182300BD0\")]\n    private void OnBaselineChanged()",
+      "methodIndex": 121966,
+      "originalMethodToken": "0x0600102D",
+      "declarationDummyToken": "0x0600102D",
+      "originalNativeRvas": [
+        "0x2300BD0"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumePropertyState.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-volume-state-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-volume-state-recovery.json",
+        "originalToken": "0x0600102D"
+      },
+      "managedBody": "_baselineDirty = true;"
     },
     {
       "image": "RenderStack.dll",
@@ -366817,6 +368149,311 @@
       "managedBody": "this.Version__BackingField = value;",
       "nativeBodySha256": "fe00d6fc244cec4fe399b6783657bcf04b12a3ea12e8ae85e30f5bb5f7182f14",
       "nativePattern": "field-setter"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumeTime",
+      "declaringTypeDefinitionIndex": 19620,
+      "signature": ".ctor",
+      "methodIndex": 122018,
+      "originalMethodToken": "0x06001061",
+      "declarationDummyToken": "0x06001061",
+      "originalNativeRvas": [
+        "0x4B556D0"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumeTime.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-choice-time-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-choice-time-recovery.json",
+        "originalToken": "0x06001061"
+      },
+      "behavior": "Delegate to the original base constructor."
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumeTime",
+      "declaringTypeDefinitionIndex": 19620,
+      "signature": "CreateState",
+      "methodIndex": 122019,
+      "originalMethodToken": "0x06001062",
+      "declarationDummyToken": "0x06001062",
+      "originalNativeRvas": [
+        "0x4B55740"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumeTime.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-choice-time-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-choice-time-recovery.json",
+        "originalToken": "0x06001062"
+      },
+      "managedBody": "return new TimeState();",
+      "behavior": "return new TimeState();"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumeTime",
+      "declaringTypeDefinitionIndex": 19620,
+      "signature": "LerpInternal",
+      "methodIndex": 122020,
+      "originalMethodToken": "0x06001063",
+      "declarationDummyToken": "0x06001063",
+      "originalNativeRvas": [
+        "0x4B55830",
+        "0x4B55975",
+        "0x4B5590C"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumeTime.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-choice-time-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-choice-time-recovery.json",
+        "originalToken": "0x06001063"
+      },
+      "managedBody": "float from = ((VolumeTime)start).Value;\nfloat to = ((VolumeTime)end).Value;\nif (Operation == RenderStackVolumeOperation.Add)\n{\n    Value = from + (to - from) * t;\n}\nelse\n{\n    Value = Mathf.Repeat(from + Mathf.DeltaAngle(from * 15f, to * 15f) / 15f * t, 24f);\n}",
+      "behavior": "float from = ((VolumeTime)start).Value;\nfloat to = ((VolumeTime)end).Value;\nif (Operation == RenderStackVolumeOperation.Add)\n{\n    Value = from + (to - from) * t;\n}\nelse\n{\n    Value = Mathf.Repeat(from + Mathf.DeltaAngle(from * 15f, to * 15f) / 15f * t, 24f);\n}"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumeTime/TimeState",
+      "declaringTypeDefinitionIndex": 19619,
+      "signature": "Reset",
+      "methodIndex": 122021,
+      "originalMethodToken": "0x06001064",
+      "declarationDummyToken": "0x06001064",
+      "originalNativeRvas": [
+        "0x4B559B0"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumeTime.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-choice-time-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-choice-time-recovery.json",
+        "originalToken": "0x06001064"
+      },
+      "managedBody": "base.Reset();\n_steps.Clear();",
+      "behavior": "base.Reset();\n_steps.Clear();"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumeTime/TimeState",
+      "declaringTypeDefinitionIndex": 19619,
+      "signature": "Accumulate",
+      "methodIndex": 122022,
+      "originalMethodToken": "0x06001065",
+      "declarationDummyToken": "0x06001065",
+      "originalNativeRvas": [
+        "0x4B55A00"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumeTime.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-choice-time-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-choice-time-recovery.json",
+        "originalToken": "0x06001065"
+      },
+      "managedBody": "_steps.Add(new Step(((VolumeTime)parameter).Value, opacity, add));",
+      "behavior": "_steps.Add(new Step(((VolumeTime)parameter).Value, opacity, add));"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumeTime/TimeState",
+      "declaringTypeDefinitionIndex": 19619,
+      "signature": "Resolve",
+      "methodIndex": 122023,
+      "originalMethodToken": "0x06001066",
+      "declarationDummyToken": "0x06001066",
+      "originalNativeRvas": [
+        "0x4B55B60"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumeTime.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-choice-time-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-choice-time-recovery.json",
+        "originalToken": "0x06001066"
+      },
+      "managedBody": "foreach (Step step in _steps)\n{\n    if (step.Add)\n    {\n        baseline += step.Value * step.Opacity;\n    }\n    else\n    {\n        baseline += Mathf.DeltaAngle(baseline * 15f, step.Value * 15f) / 15f * step.Opacity;\n    }\n}\nreturn baseline;",
+      "behavior": "foreach (Step step in _steps)\n{\n    if (step.Add)\n    {\n        baseline += step.Value * step.Opacity;\n    }\n    else\n    {\n        baseline += Mathf.DeltaAngle(baseline * 15f, step.Value * 15f) / 15f * step.Opacity;\n    }\n}\nreturn baseline;"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumeTime/TimeState",
+      "declaringTypeDefinitionIndex": 19619,
+      "signature": ".ctor",
+      "methodIndex": 122024,
+      "originalMethodToken": "0x06001067",
+      "declarationDummyToken": "0x06001067",
+      "originalNativeRvas": [
+        "0x4B55D40"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumeTime.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-choice-time-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-choice-time-recovery.json",
+        "originalToken": "0x06001067"
+      },
+      "managedBody": "_steps = new List<Step>();",
+      "behavior": "_steps = new List<Step>();"
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumeTime/TimeState/Step",
+      "declaringTypeDefinitionIndex": 19618,
+      "signature": ".ctor",
+      "methodIndex": 122025,
+      "originalMethodToken": "0x06001068",
+      "declarationDummyToken": "0x06001068",
+      "originalNativeRvas": [
+        "0x4B55E10"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumeTime.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-choice-time-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-choice-time-recovery.json",
+        "originalToken": "0x06001068"
+      },
+      "managedBody": "Value = value;\nOpacity = opacity;\nAdd = add;",
+      "behavior": "Value = value;\nOpacity = opacity;\nAdd = add;"
     },
     {
       "image": "RenderStack.dll",
@@ -371609,6 +373246,120 @@
     },
     {
       "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.Bounds2",
+      "declaringTypeDefinitionIndex": 19710,
+      "signature": "[Address(RVA = \"0x26A9840\", Offset = \"0x26A8240\", VA = \"0x1826A9840\")]\n    public Bounds2(float2 min, float2 max)",
+      "methodIndex": 122534,
+      "originalMethodToken": "0x06001265",
+      "declarationDummyToken": "0x06001265",
+      "originalNativeRvas": [
+        "0x26A9840"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Utils/Bounds2.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "complete-type",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-utility-next-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-utility-next-recovery.json",
+        "originalToken": "0x06001265"
+      },
+      "managedBody": "Min = min;\n        Max = max;",
+      "behavior": "Store min and max float2 bit patterns without normalization."
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.Bounds2",
+      "declaringTypeDefinitionIndex": 19710,
+      "signature": "[Address(RVA = \"0x4B73E80\", Offset = \"0x4B72880\", VA = \"0x184B73E80\")]\n    public static Bounds2 FromCenterRadius(float2 center, float radius)",
+      "methodIndex": 122535,
+      "originalMethodToken": "0x06001266",
+      "declarationDummyToken": "0x06001266",
+      "originalNativeRvas": [
+        "0x4B73E80"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Utils/Bounds2.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "complete-type",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-utility-next-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-utility-next-recovery.json",
+        "originalToken": "0x06001266"
+      },
+      "managedBody": "return new Bounds2(new float2(center.x - radius, center.y - radius), new float2(center.x + radius, center.y + radius));",
+      "behavior": "Return component-wise center minus radius and center plus radius with single-precision arithmetic, retaining negative radii, infinities and NaNs."
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.Bounds2",
+      "declaringTypeDefinitionIndex": 19710,
+      "signature": "[Address(RVA = \"0x4B73EC0\", Offset = \"0x4B728C0\", VA = \"0x184B73EC0\")]\n    public bool Overlaps(in Bounds2 other)",
+      "methodIndex": 122536,
+      "originalMethodToken": "0x06001267",
+      "declarationDummyToken": "0x06001267",
+      "originalNativeRvas": [
+        "0x4B73EC0"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Utils/Bounds2.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "complete-type",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-utility-next-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-utility-next-recovery.json",
+        "originalToken": "0x06001267"
+      },
+      "managedBody": "return (Max.x >= other.Min.x & Max.y >= other.Min.y) & (other.Max.x >= Min.x & other.Max.y >= Min.y);",
+      "behavior": "Test both ordered inclusive endpoint comparisons on both axes; NaN in any compared component fails the overlap."
+    },
+    {
+      "image": "RenderStack.dll",
       "declaringType": "RenderStackStructure.Utils.Bounds2Index",
       "declaringTypeDefinitionIndex": 19714,
       "signature": "get_Count",
@@ -371876,6 +373627,198 @@
       },
       "managedBody": "float fraction = 1f / radix;\nfloat result = 0f;\nwhile (index > 0)\n{\n    int remainder = index % radix;\n    index /= radix;\n    float contribution = remainder * fraction;\n    fraction /= radix;\n    result += contribution;\n}\nreturn result;",
       "behavior": "Compute a single-precision radical-inverse sample by signed division/remainder. Return positive zero for nonpositive indices. Positive index with radix zero reaches integer division; radix one does not terminate."
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.SortedIndexDiffJob",
+      "declaringTypeDefinitionIndex": 19724,
+      "signature": "[Address(RVA = \"0x4B79B40\", Offset = \"0x4B78540\", VA = \"0x184B79B40\", Slot = \"4\")]\n    public void Execute()",
+      "methodIndex": 122603,
+      "originalMethodToken": "0x060012AA",
+      "declarationDummyToken": "0x060012AA",
+      "originalNativeRvas": [
+        "0x4B79B40",
+        "0x4B79BE9",
+        "0x4B79B5D"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Utils/SortedIndexDiffJob.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "complete-type",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-utility-next-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-utility-next-recovery.json",
+        "originalToken": "0x060012AA"
+      },
+      "managedBody": "int oldIndex = 0;\n        int newIndex = 0;\n        int addedCount = 0;\n        int removedCount = 0;\n\n        while (oldIndex < OldCount && newIndex < NewCount)\n        {\n            int oldValue = OldIndices[oldIndex];\n            int newValue = NewIndices[newIndex];\n            if (oldValue == newValue)\n            {\n                oldIndex++;\n                newIndex++;\n            }\n            else if (oldValue < newValue)\n            {\n                RemovedIndices[removedCount++] = oldValue;\n                oldIndex++;\n            }\n            else\n            {\n                AddedIndices[addedCount++] = newValue;\n                newIndex++;\n            }\n        }\n\n        while (oldIndex < OldCount)\n        {\n            RemovedIndices[removedCount++] = OldIndices[oldIndex++];\n        }\n        while (newIndex < NewCount)\n        {\n            AddedIndices[addedCount++] = NewIndices[newIndex++];\n        }\n\n        Counts[0] = addedCount;\n        Counts[1] = removedCount;",
+      "behavior": "Merge the caller-counted sorted input prefixes. Equal indices consume one from each side; emit unequal elements in encounter order and preserve duplicate multiplicity. Append remaining tails, then write added and removed counts to slots zero and one. Negative counts behave as empty prefixes. Does not sort or validate caller buffers."
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.TargetPool",
+      "declaringTypeDefinitionIndex": 19725,
+      "signature": "[Address(RVA = \"0x4B79C80\", Offset = \"0x4B78680\", VA = \"0x184B79C80\")]\n    internal TargetPool()",
+      "methodIndex": 122604,
+      "originalMethodToken": "0x060012AB",
+      "declarationDummyToken": "0x060012AB",
+      "originalNativeRvas": [
+        "0x4B79C80"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Utils/TargetPool.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "complete-type",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-utility-next-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-utility-next-recovery.json",
+        "originalToken": "0x060012AB"
+      },
+      "managedBody": "m_Pool = new List<int>();\n        Get(m_Current);\n        m_Current = unchecked(m_Current + 1);",
+      "behavior": "Create an empty List<int>, request/reserve index zero through the private getter, then increment the cursor only after successful resolution."
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.TargetPool",
+      "declaringTypeDefinitionIndex": 19725,
+      "signature": "[Address(RVA = \"0x4B79D50\", Offset = \"0x4B78750\", VA = \"0x184B79D50\")]\n    internal int Get()",
+      "methodIndex": 122605,
+      "originalMethodToken": "0x060012AC",
+      "declarationDummyToken": "0x060012AC",
+      "originalNativeRvas": [
+        "0x4B79D50"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Utils/TargetPool.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "complete-type",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-utility-next-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-utility-next-recovery.json",
+        "originalToken": "0x060012AC"
+      },
+      "managedBody": "int result = Get(m_Current);\n        m_Current = unchecked(m_Current + 1);\n        return result;",
+      "behavior": "Resolve the current index, increment cursor after success with int32 wrapping, and return the resolved identifier."
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.TargetPool",
+      "declaringTypeDefinitionIndex": 19725,
+      "signature": "[Address(RVA = \"0x4B79D70\", Offset = \"0x4B78770\", VA = \"0x184B79D70\")]\n    private int Get(int i)",
+      "methodIndex": 122606,
+      "originalMethodToken": "0x060012AD",
+      "declarationDummyToken": "0x060012AD",
+      "originalNativeRvas": [
+        "0x4B79D70"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Utils/TargetPool.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "complete-type",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-utility-next-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-utility-next-recovery.json",
+        "originalToken": "0x060012AD"
+      },
+      "managedBody": "while (m_Pool.Count <= i)\n        {\n            m_Pool.Add(Shader.PropertyToID(\"_TargetPool\" + i));\n        }\n        return m_Pool[i];",
+      "behavior": "While the pool count is at most the requested index, resolve Shader.PropertyToID of the metadata string _TargetPool plus that requested index formatted using current culture, and append. Gaps repeat the same requested identifier. Return the indexed pool entry; negative indices throw through List indexing."
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.TargetPool",
+      "declaringTypeDefinitionIndex": 19725,
+      "signature": "[Address(RVA = \"0x121E910\", Offset = \"0x121D310\", VA = \"0x18121E910\")]\n    internal void Reset()",
+      "methodIndex": 122607,
+      "originalMethodToken": "0x060012AE",
+      "declarationDummyToken": "0x060012AE",
+      "originalNativeRvas": [
+        "0x121E910"
+      ],
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/RenderStack/RenderStackStructure/Utils/TargetPool.cs",
+      "sourceProject": "src/RenderStack/RenderStack.csproj",
+      "coverage": "complete-type",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/renderstack-utility-next-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Selected actual source executes in focused managed verifiers; original native code and the complete RenderStack project are not executed."
+      },
+      "bodyEvidence": {
+        "report": "evidence/renderstack-utility-next-recovery.json",
+        "originalToken": "0x060012AE"
+      },
+      "managedBody": "m_Current = 0;",
+      "behavior": "Set the cursor to zero, retaining cached identifiers."
     },
     {
       "image": "RenderStack.dll",
@@ -383337,23 +385280,23 @@
   "coverageTotals": {
     "originalMetadataImages": 157,
     "reviewedReimplementedAssemblies": 9,
-    "coveredOriginalTypeDefinitions": 75,
-    "authoredSourceTypeDefinitions": 46,
+    "coveredOriginalTypeDefinitions": 78,
+    "authoredSourceTypeDefinitions": 49,
     "compilerGeneratedNamedTypeDefinitions": 20,
     "compilerModuleDefinitions": 9,
-    "coveredOriginalMethodDefinitions": 9833,
+    "coveredOriginalMethodDefinitions": 9882,
     "compilerGeneratedConstructorDefinitions": 20,
-    "coveredOriginalFields": 347,
+    "coveredOriginalFields": 358,
     "frameworkDependenciesReimplemented": false,
     "wholeGameImplementationComplete": false,
-    "coveredConcreteMethodDefinitions": 9745,
+    "coveredConcreteMethodDefinitions": 9794,
     "coveredAbstractMethodDefinitions": 88,
     "authoredAbstractInterfaceMethodDefinitions": 88,
     "fullyReviewedAssemblyMethodDefinitions": 210,
     "fullyReviewedAssemblyConcreteMethodDefinitions": 122,
     "partiallyReviewedAssemblies": 2,
-    "partialTypeDefinitionsWithReviewedMethods": 2436,
-    "partialReviewedConcreteMethodDefinitions": 9623,
+    "partialTypeDefinitionsWithReviewedMethods": 2444,
+    "partialReviewedConcreteMethodDefinitions": 9672,
     "externalDllDependencies": 118,
     "externalDllImplementationsReconstructed": 0,
     "selectedGameSourceAssemblies": 39,
@@ -383363,14 +385306,14 @@
     "allMetadataImagesWithoutReviewedSourceMembers": 146,
     "sourceMetadataMethodDefinitions": 115600,
     "externalDllMetadataMethodDefinitions": 98384,
-    "reviewedConcreteMethodsInMixedAssemblies": 9623,
+    "reviewedConcreteMethodsInMixedAssemblies": 9672,
     "partialMainMethodDefinitions": 7870,
-    "fullyReviewedMixedTypeDefinitions": 3,
-    "fullyReviewedMixedTypeFields": 11,
-    "allFullyReviewedOriginalTypeDefinitions": 75,
+    "fullyReviewedMixedTypeDefinitions": 6,
+    "fullyReviewedMixedTypeFields": 22,
+    "allFullyReviewedOriginalTypeDefinitions": 78,
     "compilerGeneratedClosureMethodDefinitions": 3,
     "authoredConcreteMethodsInFullyReviewedAssemblies": 99,
-    "remainingExplicitUnrecoveredSourceMethods": 99875,
+    "remainingExplicitUnrecoveredSourceMethods": 99826,
     "preservedUnreviewedSourceDeclarations": 5892
   },
   "sourceCoverageInputs": [
@@ -383506,8 +385449,8 @@
     },
     {
       "path": "evidence/renderstack-leaf-accessors-recovery.json",
-      "sha256": "576aa3eaaf6e4a0091a6d488a5a59f9b7743c58d64eec1008976fe92794ac492",
-      "sizeBytes": 2341706
+      "sha256": "70d575c7b8611d7ae42c89262bbb7fb071f4010ed0429b68077a723e8d7ce806",
+      "sizeBytes": 2354775
     },
     {
       "path": "evidence/renderstack-utils-recovery.json",
@@ -383518,6 +385461,21 @@
       "path": "evidence/renderstack-volumes-recovery.json",
       "sha256": "36eb576068bac78d824f78f8cd65493b7e9522760e9c1d344196fe4aff35f057",
       "sizeBytes": 68606
+    },
+    {
+      "path": "evidence/renderstack-choice-time-recovery.json",
+      "sha256": "136d6565068bea04dd6c90d1d24e37f4eff85ccebed1a2a896072681b9a47c4d",
+      "sizeBytes": 41973
+    },
+    {
+      "path": "evidence/renderstack-volume-state-recovery.json",
+      "sha256": "422a7a09452fbdf61c5222ad2339f690d1da01b5c230f019573a98c83a168f99",
+      "sizeBytes": 28711
+    },
+    {
+      "path": "evidence/renderstack-utility-next-recovery.json",
+      "sha256": "facca76361c996026ad1c7c0401fdbb8a49e2301e03af830f6e31d5aabd252c4",
+      "sizeBytes": 18144
     }
   ],
   "sourcePathPolicy": "Current source paths use src/<original assembly>/. Historical native proof input/snapshot records retain their original locations and hashes.",
@@ -402076,6 +404034,22 @@
     },
     {
       "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumeChoice`1/ChoiceState",
+      "declaringTypeDefinitionIndex": 19592,
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumeChoice.cs",
+      "reviewedMethodBodies": 8,
+      "wholeTypeReimplemented": false
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumeChoice`1",
+      "declaringTypeDefinitionIndex": 19593,
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumeChoice.cs",
+      "reviewedMethodBodies": 4,
+      "wholeTypeReimplemented": false
+    },
+    {
+      "image": "RenderStack.dll",
       "declaringType": "RenderStackStructure.Volumes.VolumeColor",
       "declaringTypeDefinitionIndex": 19594,
       "source": "src/RenderStack/RenderStackStructure/Volumes/VolumeColor.cs",
@@ -402148,10 +404122,34 @@
     },
     {
       "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertySet/StateEntry",
+      "declaringTypeDefinitionIndex": 19603,
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumePropertySet.cs",
+      "reviewedMethodBodies": 1,
+      "wholeTypeReimplemented": false
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertySet/Range",
+      "declaringTypeDefinitionIndex": 19604,
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumePropertySet.cs",
+      "reviewedMethodBodies": 1,
+      "wholeTypeReimplemented": false
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertySet/PlayerRange",
+      "declaringTypeDefinitionIndex": 19605,
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumePropertySet.cs",
+      "reviewedMethodBodies": 1,
+      "wholeTypeReimplemented": false
+    },
+    {
+      "image": "RenderStack.dll",
       "declaringType": "RenderStackStructure.Volumes.VolumePropertySet",
       "declaringTypeDefinitionIndex": 19607,
       "source": "src/RenderStack/RenderStackStructure/Volumes/VolumePropertySet.cs",
-      "reviewedMethodBodies": 3,
+      "reviewedMethodBodies": 7,
       "wholeTypeReimplemented": false
     },
     {
@@ -402159,7 +404157,7 @@
       "declaringType": "RenderStackStructure.Volumes.VolumePropertyState",
       "declaringTypeDefinitionIndex": 19611,
       "source": "src/RenderStack/RenderStackStructure/Volumes/VolumePropertyState.cs",
-      "reviewedMethodBodies": 1,
+      "reviewedMethodBodies": 15,
       "wholeTypeReimplemented": false
     },
     {
@@ -402168,6 +404166,30 @@
       "declaringTypeDefinitionIndex": 19617,
       "source": "src/RenderStack/RenderStackStructure/Volumes/VolumeSpatialData.cs",
       "reviewedMethodBodies": 2,
+      "wholeTypeReimplemented": false
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumeTime/TimeState/Step",
+      "declaringTypeDefinitionIndex": 19618,
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumeTime.cs",
+      "reviewedMethodBodies": 1,
+      "wholeTypeReimplemented": false
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumeTime/TimeState",
+      "declaringTypeDefinitionIndex": 19619,
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumeTime.cs",
+      "reviewedMethodBodies": 4,
+      "wholeTypeReimplemented": false
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Volumes.VolumeTime",
+      "declaringTypeDefinitionIndex": 19620,
+      "source": "src/RenderStack/RenderStackStructure/Volumes/VolumeTime.cs",
+      "reviewedMethodBodies": 3,
       "wholeTypeReimplemented": false
     },
     {
@@ -403040,17 +405062,20 @@
       "status": "partially-managed-verified",
       "originalTypeDefinitions": 1028,
       "originalMethodDefinitions": 6899,
-      "reviewedConcreteMethodBodies": 1753,
-      "affectedPartialTypes": 355,
-      "fullyRecoveredTypes": 3,
-      "remainingExplicitUnrecoveredBodies": 4843,
+      "reviewedConcreteMethodBodies": 1802,
+      "affectedPartialTypes": 363,
+      "fullyRecoveredTypes": 6,
+      "remainingExplicitUnrecoveredBodies": 4794,
       "preservedDeclarationMethods": 303,
       "wholeAssemblyImplementationComplete": false,
       "wholeAssemblyClientVerified": false,
       "evidence": [
         "evidence/renderstack-leaf-accessors-recovery.json",
         "evidence/renderstack-utils-recovery.json",
-        "evidence/renderstack-volumes-recovery.json"
+        "evidence/renderstack-volumes-recovery.json",
+        "evidence/renderstack-choice-time-recovery.json",
+        "evidence/renderstack-volume-state-recovery.json",
+        "evidence/renderstack-utility-next-recovery.json"
       ]
     }
   ],
@@ -403105,6 +405130,57 @@
       "evidence": [
         "evidence/renderstack-utils-recovery.json"
       ]
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.Bounds2",
+      "declaringTypeDefinitionIndex": 19710,
+      "originalTypeToken": "0x020002B6",
+      "status": "managed-verified",
+      "implementationKind": "reconstructed-source",
+      "source": "src/RenderStack/RenderStackStructure/Utils/Bounds2.cs",
+      "fieldCount": 2,
+      "methodCount": 3,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "clientVerified": false,
+      "evidence": [
+        "evidence/renderstack-utility-next-recovery.json"
+      ]
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.SortedIndexDiffJob",
+      "declaringTypeDefinitionIndex": 19724,
+      "originalTypeToken": "0x020002C4",
+      "status": "managed-verified",
+      "implementationKind": "reconstructed-source",
+      "source": "src/RenderStack/RenderStackStructure/Utils/SortedIndexDiffJob.cs",
+      "fieldCount": 7,
+      "methodCount": 1,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "clientVerified": false,
+      "evidence": [
+        "evidence/renderstack-utility-next-recovery.json"
+      ]
+    },
+    {
+      "image": "RenderStack.dll",
+      "declaringType": "RenderStackStructure.Utils.TargetPool",
+      "declaringTypeDefinitionIndex": 19725,
+      "originalTypeToken": "0x020002C5",
+      "status": "managed-verified",
+      "implementationKind": "reconstructed-source",
+      "source": "src/RenderStack/RenderStackStructure/Utils/TargetPool.cs",
+      "fieldCount": 2,
+      "methodCount": 4,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "clientVerified": false,
+      "evidence": [
+        "evidence/renderstack-utility-next-recovery.json"
+      ]
     }
   ],
   "updateTool": {
@@ -403118,16 +405194,16 @@
     "mainRemainingUnknownBodies": 91190,
     "mainPreservedDeclarations": 4946,
     "sourceMethodPartition": {
-      "reviewed": 9833,
-      "explicitUnknown": 99875,
+      "reviewed": 9882,
+      "explicitUnknown": 99826,
       "preservedUnreviewedDeclarations": 5892,
       "total": 115600
     },
     "allCountsDerivedFromOriginalIdentities": true,
     "externalDllImplementationsClaimed": 0,
-    "renderStackReviewedBodies": 1753,
+    "renderStackReviewedBodies": 1802,
     "renderStackOriginalMethods": 6899,
-    "renderStackRemainingUnknownBodies": 4843,
+    "renderStackRemainingUnknownBodies": 4794,
     "renderStackPreservedDeclarations": 303
   },
   "formatRevision": {
@@ -403146,7 +405222,7 @@
   },
   "partialAssemblyUpdateTool": {
     "path": "tools/update_renderstack_coverage.py",
-    "sha256": "c83a265fec4ae8472157f3c8bd27e18e3523bc320425e20d2559ea11d0430a1c",
-    "sizeBytes": 18284
+    "sha256": "78a642d5072be3dfd6e6343bb592cdf7cd586a8f84315eab3ce662b8de94ddd8",
+    "sizeBytes": 18749
   }
 }

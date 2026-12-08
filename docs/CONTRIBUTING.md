@@ -46,6 +46,8 @@ git diff --check
 
 Refresh affected native/source proofs and focused guard checks when their inputs change. The workspace audit checks scope, original identities, method states, generated-file ownership and DLL provenance; it does not establish every original behavior.
 
+When a later RenderStack recovery adds methods to a file containing reviewed leaf accessors, run `python tools/refresh_renderstack_leaf_sources.py` before publishing coverage. It rebinds every existing leaf to the original metadata, module slot, native bytes and source statement, then reruns the actual-source leaf verifier in Debug and Release. The proof retains the initial recovery fingerprints and records the later source revision separately; a failed verifier restores the previous proof.
+
 Source ownership manifests hash exact file bytes. `.gitattributes` preserves those bytes across checkouts. Coordinate bulk formatting and line-ending conversion with the ownership/proof refresh described above.
 
 ## Commit a milestone
