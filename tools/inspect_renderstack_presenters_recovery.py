@@ -283,6 +283,10 @@ def main():
         marker=re.search(r'^RENDERSTACK_PRESENTERS_OK checks=(\d+)$',output,re.M)
         if not marker:raise ValueError('actual source behavioral marker absent')
         runs.append({'configuration':config,'status':'passed','checks':int(marker[1]),'log':identity(log)})
+    depth_method=next(m for t in native['declarations']for m in t['methods']if m['token']==0x06001911)
+    depth_code=[i for b in bodies if any(m['methodDefinitionIndex']==depth_method['methodIndex'] for m in b['mappings']) for i in b['instructions']]
+    conversions=[i for i in depth_code if i['mnemonic']=='Cvttss2si']
+    if len(conversions)!=1:raise ValueError('Original single truncating depth conversion differs')
     original,recovered,contract=contracts(out,native)
     negative=guards(texts,native,pe,bodies,original,recovered)
     reviewed=[]
@@ -307,7 +311,7 @@ def main():
             'External recording fixtures establish caller-visible camera/viewport/buffer/lifetime and failure order only; GPU execution, engine validation and object destruction cascades remain dependencies.',
             'DynamicRenderTarget allocation/resizing/lifetime and RenderStackUtils.SafeDestroy implementation are separate recovery slices. This verifier only exercises their explicit presenter-facing field/size or recording boundary. CameraTarget is actual source.',
             'FeatureContext and InjectionPoint appear only in no-op signatures here; broader render-order/callback/shader/effects behavior is outside this proof.',
-            'Native float-to-int depth conversion and unchecked increment are preserved. Invalid/nonfinite/out-of-range depth conversions are not executed against the original native code; ordinary fractional/negative integer contracts and recovered static instructions establish the selected source operation.',
+            'Original CVTTSS2SI depth conversion uses Int32.MinValue for NaN/out-of-range before unchecked increment. Explicit source bounds preserve that instruction behavior on the current managed runtime, whose ordinary casts saturate differently. Managed edge checks cover both NaN signs/payloads, infinities, range boundaries and fractional values; the original native code is not executed.',
             'Registered external unconditional transfers end at exact original module API entries. Their dependencies are not silently promoted. Selected presenter native graphs have no language-specific EH handler; chained unwind data and all selected regions are retained.']}
     (ROOT/PROOF).write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8',newline='\n')
     print(json.dumps({'output':PROOF,'newMethods':54,'completeClasses':7,'checksPerConfiguration':runs[0]['checks'],'mutationGuards':len(negative['guards']),'status':'passed'}))

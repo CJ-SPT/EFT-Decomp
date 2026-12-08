@@ -92,7 +92,9 @@ internal sealed class SupersamplingPresenter : IPresenter
         {
             if (_presenterCamera == null)
             {
-                _presenterCamera = new PresenterCamera(unchecked((int)_camera.depth + 1));
+                float depth = _camera.depth;
+                int order = depth >= -2147483648f && depth < 2147483648f ? (int)depth : int.MinValue;
+                _presenterCamera = new PresenterCamera(unchecked(order + 1));
             }
             _presenterCamera.SetActive(true);
             Render();

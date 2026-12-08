@@ -1,5 +1,5 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+// REVIEWED RENDERER SUPPORT. Original identities retained; enclosing partial/abstract contracts stay explicit.
+// Evidence: evidence/renderstack-camera-renderer-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -41,6 +41,7 @@ public abstract class UpscalerSettings : ScriptableObject
     [Address(RVA = "0x9624C0", Offset = "0x960EC0", VA = "0x1809624C0")]
     protected UpscalerSettings()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000096 token=0x6000096 RVA=0x9624C0");
+        // Reimplemented token=0x06000096 nativeRVA=0x9624C0.
+        // Evidence: evidence/renderstack-camera-renderer-native.json.
     }
 }

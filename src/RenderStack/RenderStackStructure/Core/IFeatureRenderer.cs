@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// REVIEWED RENDERER SUPPORT. Original identities retained; enclosing partial/abstract contracts stay explicit.
+// Evidence: evidence/renderstack-camera-renderer-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -22,7 +22,8 @@ public interface IFeatureRenderer
     [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000", Slot = "1")]
     void Cull()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019BB token=0x60019BB RVA=0x6C2000");
+        // Reimplemented token=0x060019BB nativeRVA=0x6C2000.
+        // Evidence: evidence/renderstack-camera-renderer-native.json.
     }
 
     [Token(Token = "0x60019BC")]

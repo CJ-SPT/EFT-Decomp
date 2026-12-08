@@ -1,0 +1,498 @@
+"""Inspect RenderStack FeatureSet, iterator and feature factory/default closure, offline only."""
+import hashlib
+import json
+from pathlib import Path
+import re
+import struct
+
+from inspect_buffers_recovery import identity
+from inspect_pool_tools_behavior import method_parameters
+from inspect_runtime_startup import StartupPE, decode
+from inspect_type_contracts import Contracts, constant_value
+from inspect_renderstack_constant_buffer_dependencies import collect_icall_wrappers
+from inspect_renderstack_feature_set_eh import collect_cleanup_dependencies
+
+ROOT=Path(__file__).resolve().parent.parent
+GAME=ROOT.parent.parent
+NO_RETURN_TARGETS={0x1805D3C70,0x1805D3CB0,0x1805D3CA0}
+
+
+def validate_fragments(bodies, external_entries=()):
+    """Fail closed if a retained method is missing a local code edge."""
+    groups = {}
+    for body in bodies:
+        group = groups.setdefault(body['ownerEntryVA'], {})
+        for instruction in body['instructions']:
+            address = instruction['address']
+            if address in group:
+                raise ValueError(f'overlapping native fragment ownership at {address:X}')
+            group[address] = instruction
+    for owner, instructions in groups.items():
+        if int(owner, 16) not in instructions:
+            raise ValueError('native owner entry absent from retained fragments')
+        for instruction in instructions.values():
+            flow = instruction['flow']
+            if flow in ('ConditionalBranch', 'UnconditionalBranch') and instruction['nearTarget'] not in instructions and not (flow=='UnconditionalBranch' and instruction['nearTarget'] in external_entries):
+                raise ValueError(f'unresolved local native branch at {instruction["address"]:X}')
+            if flow in ('Next', 'Call', 'IndirectCall', 'ConditionalBranch') and not (flow=='Call' and instruction['nearTarget']in NO_RETURN_TARGETS):
+                following = instruction['address'] + instruction['length']
+                if following not in instructions:
+                    raise ValueError(f'unresolved native fallthrough at {instruction["address"]:X}')
+
+
+def bind_icall_caches(bodies,icalls):
+    """Require identical lazy resolver/cache identity in caller and wrapper."""
+    keys={int(k['va'],16):k for k in icalls['keys']}
+    def lookups(regions,owned):
+        groups={}
+        for region in regions:
+            owner=region['ownerEntryVA'] if owned else region['va']
+            group=groups.setdefault(owner,{})
+            for i in region['instructions']:group[i['address']]=i
+        found={}
+        for owner,code in groups.items():
+            instructions=[code[a]for a in sorted(code)]
+            for index,i in enumerate(instructions):
+                if i.get('nearTarget')!=0x1805DD390:continue
+                previous=instructions[index-1]
+                if previous['mnemonic']!='Lea' or previous.get('op0Register')!='RCX' or previous.get('memoryAddress')not in keys:
+                    raise ValueError('ICALL resolver lacks exact selected lookup key')
+                stores=[n for n in instructions[index+1:index+8]if n['mnemonic']=='Mov' and n.get('op0Kind')=='Memory'and n.get('op1Register')=='RAX'and'memoryAddress'in n]
+                if len(stores)!=1:raise ValueError('ICALL resolver cache publication shape differs')
+                store=stores[0];cache=store['memoryAddress']
+                loads=[n for n in instructions[max(0,index-30):index]if n['mnemonic']=='Mov'and n.get('op0Register')=='RAX'and n.get('op1Kind')=='Memory'and n.get('memoryAddress')==cache]
+                if not loads:raise ValueError('ICALL lazy cache load/store differs')
+                store_index=instructions.index(store)
+                dispatch=[n for n in instructions[store_index+1:store_index+17]if n['flow']in ('IndirectCall','IndirectBranch')and n.get('op0Register')=='RAX']
+                if not dispatch:raise ValueError('ICALL cache has no bound indirect dispatch')
+                found.setdefault(previous['memoryAddress'],[]).append({'ownerEntryVA':owner,'lookupVA':f"0x{previous['address']:X}",
+                    'resolverCallVA':f"0x{i['address']:X}",'cacheVA':f'0x{cache:X}','cacheLoadVA':f"0x{loads[-1]['address']:X}",
+                    'cacheStoreVA':f"0x{store['address']:X}",'dispatchVA':f"0x{dispatch[0]['address']:X}"})
+        if set(found)!=set(keys):raise ValueError('ICALL lookup inventory incomplete')
+        return found
+    callers=lookups(bodies,True);wrappers=lookups(icalls['nativeWrapperRegions'],False)
+    records=[]
+    for key in keys:
+        caller_caches={r['cacheVA']for r in callers[key]};wrapper_caches={r['cacheVA']for r in wrappers[key]}
+        if len(caller_caches)!=1 or caller_caches!=wrapper_caches:raise ValueError('caller/wrapper ICALL cache identity differs')
+        owners={r['ownerEntryVA']for r in wrappers[key]}
+        registered={r['registeredEntryVA']for r in keys[key]['registeredWrapperMatches']}
+        if owners!=registered:raise ValueError('resolver wrapper owner lacks original metadata registration')
+        records.append({'lookupStringVA':f'0x{key:X}','matchedCacheVA':next(iter(caller_caches)),
+            'selectedCallerLookupSites':callers[key],'registeredWrapperLookupSites':wrappers[key],
+            'scope':'Exact LEA RCX key then resolver call, same lazy RAX cache load/publication and indirect dispatch in each selected caller and original registered wrapper.'})
+    return records
+
+
+def collect_registrations(pe, contracts, registration, wanted_methods):
+    specs = contracts.reg_fields["methodSpecs"]
+    mappings = contracts.reg_fields["genericMethodTable"]
+    pointers = registration["codeRegistrationCandidates"][0]["fields"]["genericMethodPointers"]
+    spec_rows = [struct.unpack_from("<iii", pe.data, specs["offset"]+i*12) for i in range(specs["count"])]
+    rows = []
+    inst_field = contracts.reg_fields["genericInsts"]
+    for i in range(mappings["count"]):
+        spec, pointer_index, invoker, adjustor = struct.unpack_from("<iiii", pe.data, mappings["offset"]+i*16)
+        if not 0 <= spec < len(spec_rows) or not -1 <= pointer_index < pointers["count"]:
+            raise ValueError("generic registration index outside recorded bounds")
+        if pointer_index < 0:
+            continue
+        method, class_inst, method_inst = spec_rows[spec]
+        va = pe.q(pointers["fileOffset"]+pointer_index*8)
+        if method not in wanted_methods:
+            continue
+        if not va:
+            continue
+        m = contracts.tables["methods"][method]
+        owner = contracts.tables["typeDefinitions"][m["declaringType"]]
+        item = dict(genericMappingIndex=i, methodSpecIndex=spec, methodDefinitionIndex=method,
+                    declaringType=owner["name"], method=m["name"],
+                    classInstIndex=class_inst, methodInstIndex=method_inst,
+                    genericMethodPointerIndex=pointer_index, invokerIndex=invoker, adjustorIndex=adjustor,
+                    nativeVA=f"0x{va:X}", nativeRVA=f"0x{va-pe.base:X}", nativeFileOffset=pe.offset(va))
+        if method_inst >= 0:
+            pointer = pe.q(inst_field['offset']+method_inst*8)
+            instance = contracts.instances[pointer]
+            item['methodArguments'] = [contracts.describe_type(t) for t in instance['typeIndices']]
+        if class_inst >= 0:
+            pointer = pe.q(inst_field["offset"]+class_inst*8)
+            instance = contracts.instances[pointer]
+            item["typeArguments"] = [contracts.describe_type(t) for t in instance["typeIndices"]]
+        item.update(genericMappingFileOffset=mappings['offset']+i*16,
+            genericMappingBytesHex=pe.data[mappings['offset']+i*16:mappings['offset']+(i+1)*16].hex(),
+            methodSpecFileOffset=specs['offset']+spec*12,methodSpecBytesHex=pe.data[specs['offset']+spec*12:specs['offset']+(spec+1)*12].hex(),
+            genericPointerFileOffset=pointers['fileOffset']+pointer_index*8,
+            genericPointerBytesHex=pe.data[pointers['fileOffset']+pointer_index*8:pointers['fileOffset']+(pointer_index+1)*8].hex())
+        if method in wanted_methods:
+            rows.append(item)
+    return rows, []
+
+
+def collect():
+    binary=GAME/'GameAssembly.dll'
+    metadata=GAME/'EscapeFromTarkov_Data/il2cpp_data/Metadata/global-metadata.dat'
+    registration=ROOT/'evidence/registration-feasibility.json'
+    reg=json.loads(registration.read_text(encoding='utf-8-sig'))
+    pe=StartupPE(binary)
+    if hashlib.sha256(pe.data).hexdigest()!=reg['binary']['sha256'] or identity(metadata)['sha256']!=reg['metadata']['sha256']:
+        raise ValueError('Original inputs differ from frozen registration')
+    header=Path(r'F:\Unity\Editor\6000.5.7f1\Editor\Data\il2cpp\libil2cpp\il2cpp-blob.h')
+    kinds={int(v,16):n for n,v in re.findall(r'IL2CPP_TYPE_(\w+)\s*=\s*(0x[0-9a-fA-F]+)',header.read_text())}
+    c=Contracts(pe,metadata.read_bytes(),reg,kinds)
+    image=next(i for i in c.meta['images'] if i['name']=='RenderStack.dll')
+    declarations=[]
+    methods={}
+    def logical_name(contract):
+        return (logical_name(contract['declaringType'])+'/' if 'declaringType'in contract else contract.get('namespace','')+'.' if contract.get('namespace')else '')+contract['name']
+    def enrich(contract):
+        if 'genericParameterIndex'in contract:
+            parameter=c.tables['genericParameters'][contract['genericParameterIndex']];contract['name']=parameter['name'];contract['genericParameterNumber']=parameter['num']
+        for key in ['element','definition','declaringType']:
+            if key in contract:enrich(contract[key])
+        for child in contract.get('arguments',[]):enrich(child)
+        return contract
+    def generics(index):
+        if index<0:return []
+        container=c.tables['genericContainers'][index];section=c.meta['sections']['genericParameterConstraints'];width=c.meta['serializedIndexWidths']['typeIndex'];rows=[]
+        for pi in range(container['genericParameterStart'],container['genericParameterStart']+container['type_argc']):
+            parameter=c.tables['genericParameters'][pi];constraints=[]
+            for j in range(parameter['constraintsStart'],parameter['constraintsStart']+parameter['constraintsCount']):
+                position=section['offset']+j*width;ti=int.from_bytes(c.metadata[position:position+width],'little');constraints.append(enrich(c.describe_type(ti)))
+            rows.append({'genericParameterIndex':pi,**parameter,'constraints':constraints})
+        return rows
+    for ti in range(image['typeStart'],image['typeStart']+image['typeCount']):
+        t=c.tables['typeDefinitions'][ti]
+        if t['token'] not in {0x020003A6,0x020003A7,0x020003AA,0x0200039F}:continue
+        fields=[]
+        for fi in range(max(t['fieldStart'],0),t['fieldStart']+t['field_count']):
+            f=c.tables['fields'][fi]
+            fields.append({'fieldIndex':fi,**f,'typeContract':enrich(c.describe_type(f['typeIndex']))})
+        offsets=pe.q(c.reg_fields['fieldOffsets']['offset']+ti*8)
+        for local,f in enumerate(fields):f['nativeOffset']=struct.unpack_from('<i',pe.data,pe.offset(offsets)+local*4)[0]
+        defaults={row['fieldIndex']:row for row in c.tables['fieldDefaultValues']}
+        section=c.meta['sections']['fieldAndParameterDefaultValueData'];data=c.metadata[section['offset']:section['offset']+section['size']]
+        for f in fields:
+            if f['fieldIndex'] in defaults:
+                default=defaults[f['fieldIndex']];value,end=constant_value(data,default['dataIndex'],c.types[default['typeIndex']]['kind'])
+                f['default']={**default,'value':value,'rawBytes':data[default['dataIndex']:end].hex(),'metadataFileOffset':section['offset']+default['dataIndex']}
+
+        tm=[]
+        for mi in range(max(t['methodStart'],0),t['methodStart']+t['method_count']):
+            m=c.tables['methods'][mi]
+            item={'methodIndex':mi,**m,'tokenHex':f"0x{m['token']:08X}",
+                'returnTypeContract':enrich(c.describe_type(m['returnType'])),'genericParameters':generics(m['genericContainerIndex']),
+                'parameters':[{**p,'typeContract':enrich(c.describe_type(p['typeIndex']))} for p in method_parameters(c.tables['parameters'],m)]}
+            tm.append(item);methods[mi]=item
+        logical=(logical_name(c.describe_type(t['declaringTypeIndex']))+'/' if t['declaringTypeIndex']>=0 else t['namespace']+'.' if t['namespace']else '')+t['name']
+        pointer_offset=c.reg_fields['fieldOffsets']['offset']+ti*8
+        field_evidence={'registrationPointerFileOffset':pointer_offset,'registrationPointerBytesHex':pe.data[pointer_offset:pointer_offset+8].hex()}
+        if fields:
+            field_offset=pe.offset(offsets,len(fields)*4);field_raw=pe.data[field_offset:field_offset+len(fields)*4]
+            field_evidence.update(fileOffset=field_offset,bytesHex=field_raw.hex(),sha256=hashlib.sha256(field_raw).hexdigest())
+        declarations.append({'typeDefinitionIndex':ti,**t,'logicalTypeName':logical,'fields':fields,'methods':tm,'fieldOffsetTableEvidence':field_evidence})
+    parameter_owners={pi:m for m in methods.values()for pi in range(m['parameterStart'],m['parameterStart']+m['parameterCount'])}
+    default_section=c.meta['sections']['fieldAndParameterDefaultValueData']
+    default_data=c.metadata[default_section['offset']:default_section['offset']+default_section['size']]
+    parameter_defaults=[]
+    for row in c.tables['parameterDefaultValues']:
+        if row['parameterIndex'] not in parameter_owners:continue
+        m=parameter_owners[row['parameterIndex']];p=c.tables['parameters'][row['parameterIndex']]
+        value,end=constant_value(default_data,row['dataIndex'],c.types[row['typeIndex']]['kind'])
+        parameter_defaults.append({**row,'originalMethodToken':f"0x{m['token']:08X}",'parameter':p['name'],
+            'originalParameterToken':f"0x{p['token']:08X}",'parameterType':c.describe_type(p['typeIndex']),
+            'constantType':c.describe_type(row['typeIndex']),'value':value,
+            'metadataFileOffset':default_section['offset']+row['dataIndex'],'rawBytes':default_data[row['dataIndex']:end].hex()})
+    dispatch_bindings=[]
+    def reference_name(contract):
+        if contract['kind']in ('VAR','MVAR'):return ('!!'if contract['kind']=='MVAR'else'!')+str(contract['genericParameterNumber'])
+        if contract['kind']=='GENERICINST':return reference_name(contract['definition'])+'<'+','.join(reference_name(a)for a in contract['arguments'])+'>'
+        return logical_name(contract)
+    iterator=next(t for t in declarations if t['token']==0x020003A7)
+    vtable_section=c.meta['sections']['vtableMethods'];interface_section=c.meta['sections']['interfaceOffsets']
+    for index in range(iterator['interfaceOffsetsStart'],iterator['interfaceOffsetsStart']+iterator['interface_offsets_count']):
+        interface=c.tables['interfaceOffsets'][index];iface_type=enrich(c.describe_type(interface['interfaceTypeIndex']))
+        definition=iface_type['definition']if iface_type['kind']=='GENERICINST'else iface_type
+        iface=c.tables['typeDefinitions'][definition['typeDefinitionIndex']]
+        for mi in range(iface['methodStart'],iface['methodStart']+iface['method_count']):
+            declaration=c.tables['methods'][mi];slot=interface['offset']+declaration['slot']
+            vo=vtable_section['offset']+(iterator['vtableStart']+slot)*4;raw=c.metadata[vo:vo+4];encoded=struct.unpack('<I',raw)[0]
+            if encoded>>29!=3 or encoded&1!=1:raise ValueError('Iterator vtable requires direct original method-definition encoding')
+            implementation=(encoded&0x1fffffff)>>1
+            selected=methods.get(implementation)
+            if selected is None or selected['slot']!=slot:raise ValueError('Iterator vtable implementation owner/slot differs')
+            target=reference_name(enrich(c.describe_type(declaration['returnType'])))+' '+reference_name(iface_type)+'::'+declaration['name']+'('+','.join(reference_name(enrich(c.describe_type(p['typeIndex'])))for p in method_parameters(c.tables['parameters'],declaration))+')'
+            io=interface_section['offset']+index*interface_section['serializedStride'];iraw=c.metadata[io:io+interface_section['serializedStride']]
+            dispatch_bindings.append({'originalMethodToken':f"0x{selected['token']:08X}",'methodDefinitionIndex':implementation,'nativeVtableSlot':slot,
+                'interfaceType':iface_type,'interfaceMethodIndex':mi,'interfaceMethodToken':f"0x{declaration['token']:08X}",'interfaceSlot':declaration['slot'],
+                'compiledOverrideSignature':target,'vtableMetadataFileOffset':vo,'vtableBytesHex':raw.hex(),'encodedMethodIndex':f'0x{encoded:X}',
+                'interfaceOffsetMetadataFileOffset':io,'interfaceOffsetBytesHex':iraw.hex()})
+    if len(dispatch_bindings)!=7:raise ValueError('Iterator interface-dispatch binding count differs')
+    mappings,_=collect_registrations(pe,c,reg,set(methods))
+    groups={}
+    for m in mappings:
+        groups.setdefault(int(m['nativeVA'],16),[]).append(m)
+    # Bind every concrete selected declaration through its original module slot.
+    module=c.modules['RenderStack.dll']
+    for mi,m in methods.items():
+        slot=m['token']&0xffffff
+        off=pe.offset(int(module['methodPointers'],16),module['methodPointerCount']*8)+(slot-1)*8
+        va=pe.q(off)
+        if va:
+            groups.setdefault(va,[]).append({'methodDefinitionIndex':mi,'method':m['name'],'nativeVA':f'0x{va:X}',
+                'nativeRVA':f'0x{va-pe.base:X}','source':'module method pointer','pointerFileOffset':off})
+    external_entries=set()
+    for mod in c.modules.values():
+        if not mod['methodPointerCount']:continue
+        po=pe.offset(int(mod['methodPointers'],16),mod['methodPointerCount']*8)
+        external_entries.update(pe.q(po+i*8)for i in range(mod['methodPointerCount']))
+    external_entries-=set(groups);external_entries.discard(0)
+    out=ROOT/'out/renderstack-feature-set/native'
+    out.mkdir(parents=True,exist_ok=True)
+    # Decode containers once; retain each entry's reachable instruction graph.
+    # Compiler-folded cold fragments may be shared by several entry points.
+    ranges={}
+    def add_container(address):
+        f=pe.function(address)
+        if f is None:
+            offset=pe.offset(address,4096)
+            padding=pe.data[offset:offset+4096].find(b'\xcc\xcc')
+            if padding<0:raise ValueError(f'no bounded non-unwind code at {address:X}')
+            f=(address,address+padding,0)
+        if f[0] not in ranges:ranges[f[0]]=f;return True
+        return False
+    for seed in groups:add_container(seed)
+    for round_index in range(32):
+        decoded,path,helper=decode(pe,list(ranges.values()),out,GAME/'BepInEx/core/Iced.dll')
+        all_instructions={}
+        for job in decoded:
+            for instruction in job['instructions']:
+                prior=all_instructions.setdefault(instruction['address'],instruction)
+                if prior!=instruction:raise ValueError('conflicting overlapping native decoding')
+        missing=set();reachable={}
+        for seed in groups:
+            pending=[seed];seen=set()
+            while pending:
+                address=pending.pop()
+                if address in seen:continue
+                instruction=all_instructions.get(address)
+                if instruction is None:
+                    missing.add(address);continue
+                seen.add(address);flow=instruction['flow']
+                if flow=='ConditionalBranch':pending.append(instruction['nearTarget'])
+                if flow=='UnconditionalBranch':
+                    target=instruction['nearTarget']
+                    if target not in external_entries:pending.append(target)
+                elif flow not in ('Return','IndirectBranch','Interrupt','Exception') and not (flow=='Call' and instruction['nearTarget']in NO_RETURN_TARGETS):
+                    pending.append(address+instruction['length'])
+            reachable[seed]=seen
+        if not missing:break
+        if len(ranges)>1024:raise ValueError('native fragment graph exceeds 1024 containers')
+        if not any([add_container(target) for target in sorted(missing)]):
+            raise ValueError('native graph target is not on a decoded instruction boundary')
+    else:raise ValueError('native graph did not close within 32 rounds')
+    bodies=[]
+    for seed,seen in reachable.items():
+        addresses=sorted(seen);runs=[]
+        for address in addresses:
+            if not runs or address!=runs[-1][-1]+all_instructions[runs[-1][-1]]['length']:runs.append([])
+            runs[-1].append(address)
+        for run in runs:
+            begin=run[0];end=run[-1]+all_instructions[run[-1]]['length'];offset=pe.offset(begin,end-begin)
+            bodies.append({'va':f'0x{begin:X}','rva':f'0x{begin-pe.base:X}','fileOffset':offset,'endExclusive':f'0x{end:X}',
+                'bytesHex':pe.data[offset:offset+end-begin].hex(),'sha256':hashlib.sha256(pe.data[offset:offset+end-begin]).hexdigest(),
+                'ownerEntryVA':f'0x{seed:X}','mappings':groups[seed],'instructions':[all_instructions[a] for a in run]})
+    validate_fragments(bodies,external_entries)
+    retained=out/'bodies.json'
+    retained.write_text(json.dumps(bodies,indent=2)+'\n',encoding='utf-8')
+    called={i['nearTarget'] for b in bodies for i in b['instructions'] if i['flow'] in ('Call','UnconditionalBranch')}
+    call_bindings=[]
+    for image_row in c.meta['images']:
+        mod=c.modules.get(image_row['name'])
+        if not mod or not mod['methodPointerCount']:continue
+        pointer_offset=pe.offset(int(mod['methodPointers'],16),mod['methodPointerCount']*8)
+        for ti in range(image_row['typeStart'],image_row['typeStart']+image_row['typeCount']):
+            t=c.tables['typeDefinitions'][ti]
+            for mi in range(max(0,t['methodStart']),t['methodStart']+t['method_count']):
+                m=c.tables['methods'][mi]
+                slot=(m['token']&0xffffff)-1
+                if not 0<=slot<mod['methodPointerCount']:continue
+                va=pe.q(pointer_offset+slot*8)
+                if va in called:
+                    call_bindings.append({'va':f'0x{va:X}','rva':f'0x{va-pe.base:X}','image':image_row['name'],
+                        'type':t['namespace']+'.'+t['name'],'method':m['name'],'methodIndex':mi,
+                        'parameters':[{**p,'typeContract':enrich(c.describe_type(p['typeIndex']))} for p in method_parameters(c.tables['parameters'],m)]})
+    specs_field=c.reg_fields['methodSpecs'];map_field=c.reg_fields['genericMethodTable']
+    pointers=reg['codeRegistrationCandidates'][0]['fields']['genericMethodPointers']
+    def arguments(index):
+        if index<0:return []
+        instance=c.instances[pe.q(c.reg_fields['genericInsts']['offset']+index*8)]
+        return [c.describe_type(i) for i in instance['typeIndices']]
+    def describe_method(mi):
+        m=c.tables['methods'][mi];owner=c.tables['typeDefinitions'][m['declaringType']]
+        return {'methodIndex':mi,'type':owner['name'],'namespace':owner['namespace'],'method':m['name'],
+            'image':c.meta['images'][owner['imageIndex']]['name']}
+    generic_helpers=[]
+    for i in range(map_field['count']):
+        spec,pi,invoker,adjustor=struct.unpack_from('<iiii',pe.data,map_field['offset']+i*16)
+        if pi<0:continue
+        va=pe.q(pointers['fileOffset']+pi*8)
+        if va not in called:continue
+        mi,ci,mii=struct.unpack_from('<iii',pe.data,specs_field['offset']+spec*12)
+        generic_helpers.append({'va':f'0x{va:X}','rva':f'0x{va-pe.base:X}',**describe_method(mi),
+            'methodSpecIndex':spec,'classArguments':arguments(ci),'methodArguments':arguments(mii)})
+    usages={}
+    for b in bodies:
+        for instruction in b['instructions']:
+            for match in re.finditer(r'\[([0-9A-Fa-f]{9})h\]',instruction['text']):
+                va=int(match.group(1),16)
+                try:encoded=pe.q(pe.offset(va))
+                except ValueError:continue
+                kind=(encoded>>29)&7;index=(encoded&0x1fffffff)>>1
+                if encoded>>32 or not encoded&1 or kind not in range(1,7):continue
+                row={'va':f'0x{va:X}','encoded':f'0x{encoded:X}','kind':kind,'index':index}
+                try:
+                    if kind in (1,2):row['type']=c.describe_type(index)
+                    elif kind==3:row['method']=describe_method(index)
+                    elif kind==5:
+                        table=c.meta['sections']['stringLiterals'];data=c.meta['sections']['stringLiteralData']
+                        a,z=struct.unpack_from('<II',c.metadata,table['offset']+index*4)
+                        if not 0<=a<=z<=data['size']:continue
+                        row['literal']=c.metadata[data['offset']+a:data['offset']+z].decode('utf-8')
+                    elif kind==6:
+                        mi,ci,mii=struct.unpack_from('<iii',pe.data,specs_field['offset']+index*12)
+                        row['method']=describe_method(mi);row['classArguments']=arguments(ci);row['methodArguments']=arguments(mii)
+                    else:row['fieldRef']=c.tables['fieldRefs'][index]
+                except (IndexError,KeyError,UnicodeDecodeError,struct.error):continue
+                usages[va]=row
+    binding_path=out/'call-bindings.json'
+    binding_path.write_text(json.dumps({'direct':call_bindings,'generic':generic_helpers,'usages':list(usages.values())},indent=2)+'\n',encoding='utf-8')
+    compact_calls={}
+    for row in call_bindings+generic_helpers:
+        bucket=compact_calls.setdefault(row['va'],{'va':row['va'],'rva':row['rva'],'candidates':{}})
+        item=bucket['candidates'].setdefault(row['methodIndex'],{k:row[k] for k in ['methodIndex','type','method','image']})
+        item['mappingCount']=item.get('mappingCount',0)+1
+    for row in compact_calls.values():row['candidates']=list(row['candidates'].values())
+    # Bind runtime generic-context slots to their original metadata declarations.
+    module_offset=pe.offset(int(module['va'],16),96)
+    range_count=pe.q(module_offset+64);range_offset=pe.offset(pe.q(module_offset+72),range_count*12)
+    definition_count=pe.q(module_offset+80);definition_offset=pe.offset(pe.q(module_offset+88),definition_count*16)
+    generic_contexts=[]
+    for ri in range(range_count):
+        token,start,count=struct.unpack_from('<Iii',pe.data,range_offset+ri*12)
+        if token not in ({t['token'] for t in declarations}|{m['token'] for m in methods.values()}):continue
+        entries=[]
+        for slot in range(count):
+            kind,data_va=struct.unpack_from('<I4xQ',pe.data,definition_offset+(start+slot)*16)
+            index=struct.unpack_from('<i',pe.data,pe.offset(data_va,4))[0]
+            entry={'slot':slot,'kind':kind,'index':index,'definitionFileOffset':definition_offset+(start+slot)*16}
+            if kind in (1,2,4):entry['type']=c.describe_type(index)
+            elif kind==3:
+                mi,ci,mii=struct.unpack_from('<iii',pe.data,specs_field['offset']+index*12)
+                entry['method']=describe_method(mi);entry['classArguments']=arguments(ci);entry['methodArguments']=arguments(mii)
+            entries.append(entry)
+        generic_contexts.append({'originalToken':f'0x{token:08X}','entries':entries})
+    constants=[]
+    enum_literals=[]
+    eh_records=[];eh_bodies=[]
+    for entry in groups:
+        f=pe.function(entry)
+        if f and pe.data[pe.offset(f[2])]&0x18:
+            eh_retained,eh=collect_cleanup_dependencies(pe,entry,out/('eh-'+f'{entry:X}'),GAME/'BepInEx/core/Iced.dll')
+            eh_bodies.extend(eh_retained);eh_records.append(eh)
+    no_return_helpers=[]
+    for entry in sorted(NO_RETURN_TARGETS):
+        jobs,_,primitive_decoder=decode(pe,[pe.function(entry)],out/('no-return-'+f'{entry:X}'),GAME/'BepInEx/core/Iced.dll')
+        code=jobs[0]['instructions']
+        if code[-1]['flow']!='Interrupt'or any(i['flow']not in ('Next','Call','Interrupt')for i in code):
+            raise ValueError('compiler exception primitive no-return proof changed')
+        begin,end,_=pe.function(entry);offset=pe.offset(begin,end-begin);raw=pe.data[offset:offset+end-begin]
+        no_return_helpers.append({'va':f'0x{begin:X}','endExclusive':f'0x{end:X}','fileOffset':offset,'bytesHex':raw.hex(),
+            'sha256':hashlib.sha256(raw).hexdigest(),'instructions':code,'decoder':identity(primitive_decoder),
+            'scope':'Compiler exception primitive has no normal return and ends in INT3. Managed source retains the observed language operation; original runtime exception machinery is external.'})
+    # Retain unregistered interface-dispatch helper bodies reached by this slice.
+    # The specialized IFeature renderer dispatcher is included explicitly; none of
+    # these compiler/runtime helpers is promoted as an original declaration.
+    registered = {int(r['va'],16) for r in call_bindings+generic_helpers}
+    wrapper_targets = sorted({i['nearTarget'] for b in bodies for i in b['instructions']
+        if i['flow']=='Call' and (pe.base < i['nearTarget'] < pe.base+0x500000 or i['nearTarget']==0x180548AE0) and i['nearTarget'] not in registered})
+    support_ranges = {}
+    def add_support(address):
+        region=pe.function(address)
+        if not region:
+            offset=pe.offset(address,4096);padding=pe.data[offset:offset+4096].find(b'\xcc\xcc')
+            if padding<0:raise ValueError('unregistered support body lacks bound')
+            region=(address,address+padding,0)
+        if region[0] not in support_ranges:support_ranges[region[0]]=region;return True
+        return False
+    for target in wrapper_targets:add_support(target)
+    for _ in range(32):
+        jobs,_,support_helper=decode(pe,list(support_ranges.values()),out/'support',GAME/'BepInEx/core/Iced.dll')
+        code={i['address']:i for b in jobs for i in b['instructions']}
+        missing=set();support_seen={}
+        for target in wrapper_targets:
+            pending=[target];seen=set()
+            while pending:
+                address=pending.pop()
+                if address in seen:continue
+                instruction=code.get(address)
+                if instruction is None:missing.add(address);continue
+                seen.add(address);flow=instruction['flow']
+                if flow in ('ConditionalBranch','UnconditionalBranch'):pending.append(instruction['nearTarget'])
+                if flow not in ('Return','IndirectBranch','UnconditionalBranch','Interrupt','Exception') and not (flow=='Call' and instruction['nearTarget']in NO_RETURN_TARGETS):pending.append(address+instruction['length'])
+            support_seen[target]=seen
+        if not missing:break
+        if not any([add_support(address) for address in missing]):raise ValueError('support graph is not instruction aligned')
+    else:raise ValueError('support graph did not close')
+    support_bodies=[]
+    for owner,seen in support_seen.items():
+        runs=[]
+        for address in sorted(seen):
+            if not runs or address!=runs[-1][-1]+code[runs[-1][-1]]['length']:runs.append([])
+            runs[-1].append(address)
+        for addresses in runs:
+            begin=addresses[0];end=addresses[-1]+code[addresses[-1]]['length'];offset=pe.offset(begin,end-begin);raw=pe.data[offset:offset+end-begin]
+            support_bodies.append({'ownerEntryVA':f'0x{owner:X}','va':f'0x{begin:X}','endExclusive':f'0x{end:X}',
+                'fileOffset':offset,'bytesHex':raw.hex(),'sha256':hashlib.sha256(raw).hexdigest(),
+                'instructions':[code[a] for a in addresses],
+                'callerEntries':sorted({b['ownerEntryVA'] for b in bodies if any(i.get('nearTarget')==owner and i['flow']=='Call' for i in b['instructions'])}),
+                'scope':'Unregistered compiler array-store/interface-dispatch helper; interpreted by retained complete code, original caller operands, interface/type metadata and dispatch slot. No independent method promotion.'})
+    validate_fragments(support_bodies)
+    support_path=out/'support-bodies.json';support_path.write_text(json.dumps(support_bodies,indent=2)+'\n',encoding='utf-8')
+    icalls=collect_icall_wrappers(pe,c,bodies,out/'engine-wrappers',GAME/'BepInEx/core/Iced.dll')
+    icall_caches=bind_icall_caches(bodies,icalls)
+    containers=[]
+    for begin,(va,end,unwind)in ranges.items():
+        record={'va':f'0x{va:X}','endExclusive':f'0x{end:X}','unwindVA':f'0x{unwind:X}'}
+        if unwind:
+            off=pe.offset(unwind,4);version_flags,prolog,count,frame=pe.data[off:off+4];flags=version_flags>>3
+            tail=4+((count+1)&~1)*2;size=tail+(12 if flags&4 else 4 if flags&3 else 0)
+            record.update(unwindFlags=flags,unwindFileOffset=off,unwindBytesHex=pe.data[off:off+size].hex())
+            if flags&3:record['languageSpecificHandlerDataDecoded']=False
+        containers.append(record)
+    report={'schemaVersion':1,'scope':'RenderStack FeatureSet/iterator and feature factory/default declarations with complete registered native CFGs, original API identities, defaults and unwind context; no execution.',
+        'binary':identity(binary),'metadata':identity(metadata),'registration':identity(registration),
+        'readerInputs':[identity(Path(__file__)),identity(header),identity(header.parent/'vm/GlobalMetadata.cpp'),
+            identity(header.parent/'il2cpp-class-internals.h'),identity(header.parent/'il2cpp-metadata.h'),identity(helper),
+            identity(GAME/'BepInEx/core/Iced.dll'),identity(ROOT/'tools/inspect_renderstack_feature_set_eh.py'),identity(support_helper),icalls['decoder']]+[identity(ROOT/'tools'/name) for name in [
+                'inspect_buffers_recovery.py','inspect_pool_tools_behavior.py','inspect_runtime_startup.py',
+                'inspect_type_contracts.py','inspect_metadata107.py','inspect_registration.py','inspect_renderstack_constant_buffer_dependencies.py']],
+        'iteratorInterfaceDispatch':dispatch_bindings,'genericRegistrations':mappings,'assemblyImage':image,'assemblyIdentity':c.assembly_identity(image),'declarations':declarations,'parameterDefaults':parameter_defaults,
+        'nativeBodies':[{k:v for k,v in b.items() if k not in {'bytesHex','instructions','mappings'}}|{
+            'methodIndices':sorted({m['methodDefinitionIndex'] for m in b['mappings']}),'mappingCount':len(b['mappings'])} for b in bodies],
+        'retainedNativeAnalysis':identity(retained),
+        'managedCallCandidates':list(compact_calls.values()),
+        'retainedCallBindings':identity(binding_path),
+        'retainedSupportAnalysis':identity(support_path),'unregisteredCallWrappers':[f'0x{x:X}'for x in wrapper_targets],
+        'internalCallBindings':icalls,'internalCallCacheBindings':icall_caches,'nativeContainers':containers,'externalTailTransfers':[{'ownerEntryVA':b['ownerEntryVA'],'siteVA':f"0x{i['address']:X}",'targetVA':f"0x{i['nearTarget']:X}"}for b in bodies for i in b['instructions']if i['flow']=='UnconditionalBranch'and i['nearTarget']in external_entries],
+        'noNormalReturnHelpers':no_return_helpers,'metadataUsageSlots':list(usages.values()),'genericContexts':generic_contexts,'selectedDataConstants':constants,'engineEnumLiterals':enum_literals,'ehRecords':eh_records,'ehNativeBodies':eh_bodies,
+        'fragmentValidation':'Every local branch and normal fallthrough resolves per registered entry. Bound external module-entry unconditional tails terminate at the external API boundary; registered target candidates are retained separately.',
+        'tailCallTargets':sorted({f"0x{i['nearTarget']:X}" for b in bodies for i in b['instructions'] if i['flow']=='UnconditionalBranch' and i['nearTarget'] not in {n['address'] for fragment in bodies if fragment['ownerEntryVA']==b['ownerEntryVA'] for n in fragment['instructions']}}),
+        'status':'static native inventory decoded; behavioral source validation is separate in renderstack-feature-set-recovery.json',
+        'summary':{'types':len(declarations),'methods':len(methods),'fields':sum(len(t['fields']) for t in declarations),'ehMethods':len(eh_records),
+            'genericMappings':len(mappings),'nativeEntryBodies':len(groups),'nativeFragmentRanges':len(bodies)}}
+    (ROOT/'evidence/renderstack-feature-set-native.json').write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8',newline='\n')
+    print(json.dumps(report['summary']))
+    return report
+
+
+if __name__=='__main__':collect()

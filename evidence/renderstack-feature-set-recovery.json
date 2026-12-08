@@ -1,0 +1,1500 @@
+{
+  "schemaVersion": 1,
+  "assembly": "RenderStack",
+  "status": "managed-verified",
+  "scope": "FeatureSet and its explicit iterator; default IFeature.Initialize and FeatureProfileBase factory/constructor.21 new bodies, two complete concrete types; existing profile leaf retained. Profile abstract declarations and neighboring interfaces are not promoted.",
+  "binary": {
+    "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+    "bytes": 129803232,
+    "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+  },
+  "metadata": {
+    "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+    "bytes": 26858220,
+    "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+  },
+  "nativeEvidence": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-feature-set-native.json",
+    "bytes": 718133,
+    "sha256": "55a0c50e12627086865c15e8755660723fd4db146d32f33bd55735b224a1d46d"
+  },
+  "proofTool": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_feature_set_recovery.py",
+    "bytes": 31793,
+    "sha256": "8901279d976e5788cf810e6c3103887bc42ce4f82386dde1ff094a7c0db2d487"
+  },
+  "methods": [
+    {
+      "originalToken": "0x06001867",
+      "dummyToken": "0x06001867",
+      "methodIndex": 124072,
+      "typeDefinitionIndex": 19943,
+      "declaringType": "RenderStackStructure.Data.FeatureProfileBase",
+      "method": "Create",
+      "sourceFile": "RenderStackStructure/Data/FeatureProfileBase.cs",
+      "nativeRvas": [
+        "0x2B42230"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x182B42230",
+          "rva": "0x2B42230",
+          "fileOffset": 45354032,
+          "endExclusive": "0x182B422C4",
+          "sha256": "e527ad610e4649cb84f79bbeeb1cd8eda7bcd1ff039e155a5e17dba797f05595",
+          "ownerEntryVA": "0x182B42230"
+        }
+      ],
+      "body": "T profile = ScriptableObject.CreateInstance<T>();\nprofile._cameraPurpose = cameraPurpose;\nreturn profile;",
+      "sourceBodyNormalizedSha256": "dbcb5d965cdd1fce727c4e9cc56a798bd9cd33e8162006244bbadff085c61028",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001868",
+      "dummyToken": "0x06001868",
+      "methodIndex": 124073,
+      "typeDefinitionIndex": 19943,
+      "declaringType": "RenderStackStructure.Data.FeatureProfileBase",
+      "method": ".ctor",
+      "sourceFile": "RenderStackStructure/Data/FeatureProfileBase.cs",
+      "nativeRvas": [
+        "0x9624C0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1809624C0",
+          "rva": "0x9624C0",
+          "fileOffset": 9834176,
+          "endExclusive": "0x1809624C7",
+          "sha256": "2badc9b71b8e761100c4c7d0284a09e9f68d24af28c91a4616c87ebb40eb264f",
+          "ownerEntryVA": "0x1809624C0"
+        }
+      ],
+      "body": "",
+      "sourceBodyNormalizedSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x060018AB",
+      "dummyToken": "0x060018AB",
+      "methodIndex": 124140,
+      "typeDefinitionIndex": 19954,
+      "declaringType": "RenderStackStructure.Core.IFeature",
+      "method": "Initialize",
+      "sourceFile": "RenderStackStructure/Core/IFeature.cs",
+      "nativeRvas": [
+        "0x6C2000"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1806C2000",
+          "rva": "0x6C2000",
+          "fileOffset": 7080448,
+          "endExclusive": "0x1806C2003",
+          "sha256": "b6cbececf1b07e74f37d57710c68c31f0b92cb08d51093252b321b07542e177b",
+          "ownerEntryVA": "0x1806C2000"
+        }
+      ],
+      "body": "",
+      "sourceBodyNormalizedSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001895",
+      "dummyToken": "0x06001895",
+      "methodIndex": 124118,
+      "typeDefinitionIndex": 19951,
+      "declaringType": "RenderStackStructure.Core.FeatureSet",
+      "method": "get_FeaturesName",
+      "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+      "nativeRvas": [
+        "0x4A76A40"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A76A40",
+          "rva": "0x4A76A40",
+          "fileOffset": 78074944,
+          "endExclusive": "0x184A76A71",
+          "sha256": "0d6d6ae93607bfe2c06955eabcf9c554e2ac2ec28e3b897d33ff88448afa8fe3",
+          "ownerEntryVA": "0x184A76A40"
+        }
+      ],
+      "body": "return \"_features\";",
+      "sourceBodyNormalizedSha256": "7f5cf06b94bdab8971a9045cb89587cc67c1035cf1ed577641f0022f14589a32",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001896",
+      "dummyToken": "0x06001896",
+      "methodIndex": 124119,
+      "typeDefinitionIndex": 19951,
+      "declaringType": "RenderStackStructure.Core.FeatureSet",
+      "method": ".ctor",
+      "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+      "nativeRvas": [
+        "0x4A76A80",
+        "0x4A76EB8",
+        "0x4A76ED5",
+        "0x4A76EFB"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A76A80",
+          "rva": "0x4A76A80",
+          "fileOffset": 78075008,
+          "endExclusive": "0x184A76E8B",
+          "sha256": "cd7340e27fcd538934e5b4debd721d7f0e5fbd23489fe0ad3aba1c72f15d194e",
+          "ownerEntryVA": "0x184A76A80"
+        },
+        {
+          "va": "0x184A76EB8",
+          "rva": "0x4A76EB8",
+          "fileOffset": 78076088,
+          "endExclusive": "0x184A76ED4",
+          "sha256": "5aa172c491c42cb11738950be2e456ff360c748c3c1866c479ebc79294757447",
+          "ownerEntryVA": "0x184A76A80"
+        },
+        {
+          "va": "0x184A76ED5",
+          "rva": "0x4A76ED5",
+          "fileOffset": 78076117,
+          "endExclusive": "0x184A76EEE",
+          "sha256": "4e5404680d59966681622910cb065ac3ed555bec648e05474b7de05f3ce9f44c",
+          "ownerEntryVA": "0x184A76A80"
+        },
+        {
+          "va": "0x184A76EFB",
+          "rva": "0x4A76EFB",
+          "fileOffset": 78076155,
+          "endExclusive": "0x184A76F00",
+          "sha256": "58c9fe2020cdbcc86f2354168c0a1fcdf2061c63267d7f2a70e182c2cacda953",
+          "ownerEntryVA": "0x184A76A80"
+        }
+      ],
+      "body": "_features = new List<IFeature>();\n_cache = new Dictionary<Type, IFeature>();\n_profileMap = new Dictionary<IFeature, FeatureProfileBase>();\nforeach (FeatureProfileBase profile in profiles)\n{\n    IFeature feature = profile.Create();\n    _profileMap[feature] = profile;\n    _features.Add(feature);\n}",
+      "sourceBodyNormalizedSha256": "360a8e7816fbc40deacbf7fb03d989c9f48bf5007bff40a3dcfb878c79282387",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001897",
+      "dummyToken": "0x06001897",
+      "methodIndex": 124120,
+      "typeDefinitionIndex": 19951,
+      "declaringType": "RenderStackStructure.Core.FeatureSet",
+      "method": "Get",
+      "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+      "nativeRvas": [
+        "0x2B422D0",
+        "0x2B42571",
+        "0x2B42604"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x182B422D0",
+          "rva": "0x2B422D0",
+          "fileOffset": 45354192,
+          "endExclusive": "0x182B42558",
+          "sha256": "03e390ba01a348f60ab0ff2c9ada2462a789f1dd4aedbd16bfd019a280256304",
+          "ownerEntryVA": "0x182B422D0"
+        },
+        {
+          "va": "0x182B42571",
+          "rva": "0x2B42571",
+          "fileOffset": 45354865,
+          "endExclusive": "0x182B42603",
+          "sha256": "5a757b8094e3503ac2c266362e2fd58e5dd0fcb4f4fb4f62ba12ec160e206c0d",
+          "ownerEntryVA": "0x182B422D0"
+        },
+        {
+          "va": "0x182B42604",
+          "rva": "0x2B42604",
+          "fileOffset": 45355012,
+          "endExclusive": "0x182B42609",
+          "sha256": "79cc9f1924451bff07bdcdcd25d6aaa5c9958188c6c5381dd9ac983c41d3d8c3",
+          "ownerEntryVA": "0x182B422D0"
+        }
+      ],
+      "body": "if (_cache.TryGetValue(typeof(T), out IFeature cached))\n{\n    return cached as T;\n}\nforeach (IFeature feature in _features)\n{\n    if (feature is T result)\n    {\n        _cache.Add(typeof(T), result);\n        return result;\n    }\n}\nreturn null;",
+      "sourceBodyNormalizedSha256": "bec8165367e41ee043d7b8ed6fef31977ba276011008b3d66f983439d6ad971f",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001898",
+      "dummyToken": "0x06001898",
+      "methodIndex": 124121,
+      "typeDefinitionIndex": 19951,
+      "declaringType": "RenderStackStructure.Core.FeatureSet",
+      "method": "Dispose",
+      "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+      "nativeRvas": [
+        "0x4A76F10",
+        "0x4A77124",
+        "0x4A7718D"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A76F10",
+          "rva": "0x4A76F10",
+          "fileOffset": 78076176,
+          "endExclusive": "0x184A7710C",
+          "sha256": "c69be5cb8faac3d9b80d3cfe0b50a5cb991e8cd71a04318a8bb572c807fe5906",
+          "ownerEntryVA": "0x184A76F10"
+        },
+        {
+          "va": "0x184A77124",
+          "rva": "0x4A77124",
+          "fileOffset": 78076708,
+          "endExclusive": "0x184A7718C",
+          "sha256": "d76ca23df2f9f1aaaf53cc1f63e6d3cf60be75463bdc6f6cf8a02b8fa024344e",
+          "ownerEntryVA": "0x184A76F10"
+        },
+        {
+          "va": "0x184A7718D",
+          "rva": "0x4A7718D",
+          "fileOffset": 78076813,
+          "endExclusive": "0x184A77192",
+          "sha256": "a7c1966e34e48d915481673b326988ecbc95beaf1125c1cdfb9c1c2cf418e1d8",
+          "ownerEntryVA": "0x184A76F10"
+        }
+      ],
+      "body": "foreach (IFeature feature in _features)\n{\n    feature.Dispose();\n}\n_features.Clear();\n_cache.Clear();\n_profileMap.Clear();",
+      "sourceBodyNormalizedSha256": "adc17a90aadfaea47df0db80eb4580278260afda10159098a2196cb402b97a50",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001899",
+      "dummyToken": "0x06001899",
+      "methodIndex": 124122,
+      "typeDefinitionIndex": 19951,
+      "declaringType": "RenderStackStructure.Core.FeatureSet",
+      "method": "Initialize",
+      "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+      "nativeRvas": [
+        "0x4A771A0",
+        "0x4A773CB",
+        "0x4A774D1",
+        "0x4A774FF"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A771A0",
+          "rva": "0x4A771A0",
+          "fileOffset": 78076832,
+          "endExclusive": "0x184A773A1",
+          "sha256": "a6b9874a403828b8ae2c878268c12f296cb942f4ebc2d3f54fe9427f3c973929",
+          "ownerEntryVA": "0x184A771A0"
+        },
+        {
+          "va": "0x184A773CB",
+          "rva": "0x4A773CB",
+          "fileOffset": 78077387,
+          "endExclusive": "0x184A774C0",
+          "sha256": "e2ce2559855169fb9a630b58cacebf5595fa5d0984fb685bf9571eb9c5863392",
+          "ownerEntryVA": "0x184A771A0"
+        },
+        {
+          "va": "0x184A774D1",
+          "rva": "0x4A774D1",
+          "fileOffset": 78077649,
+          "endExclusive": "0x184A774EC",
+          "sha256": "9a2807d537ecded79c712e5b5f1e444bb6d017eaee2577655735716bc839bb82",
+          "ownerEntryVA": "0x184A771A0"
+        },
+        {
+          "va": "0x184A774FF",
+          "rva": "0x4A774FF",
+          "fileOffset": 78077695,
+          "endExclusive": "0x184A77504",
+          "sha256": "f9c57b7ce737d409fd097b4708e53dd5a0e6034f613471a23679b1b74d555343",
+          "ownerEntryVA": "0x184A771A0"
+        }
+      ],
+      "body": "foreach (IFeature feature in _features)\n{\n    feature.Initialize(this, cameraRegistry);\n}\nforeach (IFeature feature in _features)\n{\n    if (feature is IRenderStackObjectHost host)\n    {\n        host.Collect();\n    }\n}",
+      "sourceBodyNormalizedSha256": "adff038d54ba7fd80fe286ca4b71c0e6ae6212b0bc4591e882729c27a98ca142",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600189A",
+      "dummyToken": "0x0600189A",
+      "methodIndex": 124123,
+      "typeDefinitionIndex": 19951,
+      "declaringType": "RenderStackStructure.Core.FeatureSet",
+      "method": "FlushObjects",
+      "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+      "nativeRvas": [
+        "0x4A77510",
+        "0x4A77674",
+        "0x4A77686"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A77510",
+          "rva": "0x4A77510",
+          "fileOffset": 78077712,
+          "endExclusive": "0x184A77663",
+          "sha256": "ec2330e2ce187e957a6a2baccfa5b8cbb1e79406b567b102db663a49656bd3c5",
+          "ownerEntryVA": "0x184A77510"
+        },
+        {
+          "va": "0x184A77674",
+          "rva": "0x4A77674",
+          "fileOffset": 78078068,
+          "endExclusive": "0x184A7767A",
+          "sha256": "6114965b2048d0b747f7f0d62aef5e8608943b7644609d272a450ce28ebd8c8e",
+          "ownerEntryVA": "0x184A77510"
+        },
+        {
+          "va": "0x184A77686",
+          "rva": "0x4A77686",
+          "fileOffset": 78078086,
+          "endExclusive": "0x184A7768B",
+          "sha256": "8b12400007c8dbf7b9e68ebfeee9d6c5c1cacfbcdc9dd061f2b751b532e675e1",
+          "ownerEntryVA": "0x184A77510"
+        }
+      ],
+      "body": "foreach (IFeature feature in _features)\n{\n    if (feature is IRenderStackObjectHost host)\n    {\n        host.Flush();\n    }\n}",
+      "sourceBodyNormalizedSha256": "d68c9b9041819c4ee6ca5cc6fb04c90d2147f25091531b27fd1704ab05e67e59",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600189B",
+      "dummyToken": "0x0600189B",
+      "methodIndex": 124124,
+      "typeDefinitionIndex": 19951,
+      "declaringType": "RenderStackStructure.Core.FeatureSet",
+      "method": "EarlyUpdate",
+      "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+      "nativeRvas": [
+        "0x4A77690",
+        "0x4A7785D",
+        "0x4A7787A"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A77690",
+          "rva": "0x4A77690",
+          "fileOffset": 78078096,
+          "endExclusive": "0x184A7784C",
+          "sha256": "9d6f01a4ea5c6978d2f90b7be36a910d90f86b94898c04dda52eaf3a7d2c7e9c",
+          "ownerEntryVA": "0x184A77690"
+        },
+        {
+          "va": "0x184A7785D",
+          "rva": "0x4A7785D",
+          "fileOffset": 78078557,
+          "endExclusive": "0x184A7786D",
+          "sha256": "36d091bcc6635ebf247ba7c932a0c38748f12254e82afe82eebb1c2a8fb17dbc",
+          "ownerEntryVA": "0x184A77690"
+        },
+        {
+          "va": "0x184A7787A",
+          "rva": "0x4A7787A",
+          "fileOffset": 78078586,
+          "endExclusive": "0x184A7787F",
+          "sha256": "636530b42c008c314239332166b48e079789a359492feb7d52357d8240f28f78",
+          "ownerEntryVA": "0x184A77690"
+        }
+      ],
+      "body": "foreach (IFeature feature in _features)\n{\n    feature.EarlyUpdate();\n}",
+      "sourceBodyNormalizedSha256": "521062da16d26b38302c0c207446188d7ac12094d3298e800620654bf89359fa",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600189C",
+      "dummyToken": "0x0600189C",
+      "methodIndex": 124125,
+      "typeDefinitionIndex": 19951,
+      "declaringType": "RenderStackStructure.Core.FeatureSet",
+      "method": "LateUpdate",
+      "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+      "nativeRvas": [
+        "0x4A77880",
+        "0x4A77A4D",
+        "0x4A77A6A"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A77880",
+          "rva": "0x4A77880",
+          "fileOffset": 78078592,
+          "endExclusive": "0x184A77A3C",
+          "sha256": "a7d7d7ae14dfb116e400098402a1cb5634be03d06d2be562f2f1008bdb4e571f",
+          "ownerEntryVA": "0x184A77880"
+        },
+        {
+          "va": "0x184A77A4D",
+          "rva": "0x4A77A4D",
+          "fileOffset": 78079053,
+          "endExclusive": "0x184A77A5D",
+          "sha256": "c6018922eabe104a7579fe1ae50fc77787687ed1ab380d7e49ae0226e8716b2e",
+          "ownerEntryVA": "0x184A77880"
+        },
+        {
+          "va": "0x184A77A6A",
+          "rva": "0x4A77A6A",
+          "fileOffset": 78079082,
+          "endExclusive": "0x184A77A6F",
+          "sha256": "adb1bcadbe1cf34e7689b3adb55748619e33df7d4dc232caba3204e42426579e",
+          "ownerEntryVA": "0x184A77880"
+        }
+      ],
+      "body": "foreach (IFeature feature in _features)\n{\n    feature.LateUpdate();\n}",
+      "sourceBodyNormalizedSha256": "87b65a9529006dbd45365533078d6bb66f9bd51a656d3c41e6e31731024aff3d",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600189D",
+      "dummyToken": "0x0600189D",
+      "methodIndex": 124126,
+      "typeDefinitionIndex": 19951,
+      "declaringType": "RenderStackStructure.Core.FeatureSet",
+      "method": "CreateRenderers",
+      "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+      "nativeRvas": [
+        "0x4A77A70"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A77A70",
+          "rva": "0x4A77A70",
+          "fileOffset": 78079088,
+          "endExclusive": "0x184A77B7C",
+          "sha256": "10d428d04bfd0b230f58cea66466130c8e19aede25d5dda0f70b3cc174725f4b",
+          "ownerEntryVA": "0x184A77A70"
+        }
+      ],
+      "body": "return new _003CCreateRenderers_003Ed__12(-2)\n{\n    _003C_003E4__this = this,\n    _003C_003E3__featureContext = featureContext\n};",
+      "sourceBodyNormalizedSha256": "ec46bde941c635e79475d74f6a2776b2d86a63f70f4ac2cf832c97bc55960cd6",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600189E",
+      "dummyToken": "0x0600189E",
+      "methodIndex": 124127,
+      "typeDefinitionIndex": 19950,
+      "declaringType": "RenderStackStructure.Core.FeatureSet/<CreateRenderers>d__12",
+      "method": ".ctor",
+      "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+      "nativeRvas": [
+        "0x76B320"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x18076B320",
+          "rva": "0x76B320",
+          "fileOffset": 7773472,
+          "endExclusive": "0x18076B33C",
+          "sha256": "0a375ad812db04671318c0cf06ded03dcd7f095129c34d6aac4446cebccb953f",
+          "ownerEntryVA": "0x18076B320"
+        }
+      ],
+      "body": "this._003C_003E1__state = _003C_003E1__state;\n_003C_003El__initialThreadId = Environment.CurrentManagedThreadId;",
+      "sourceBodyNormalizedSha256": "432dc5d89d323172e2f2a24afaefc21a194a77280378a5ecd877111c46a4e8d7",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600189F",
+      "dummyToken": "0x0600189F",
+      "methodIndex": 124128,
+      "typeDefinitionIndex": 19950,
+      "declaringType": "RenderStackStructure.Core.FeatureSet/<CreateRenderers>d__12",
+      "method": "System.IDisposable.Dispose",
+      "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+      "nativeRvas": [
+        "0x4A77B80",
+        "0x4A77BF9"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A77B80",
+          "rva": "0x4A77B80",
+          "fileOffset": 78079360,
+          "endExclusive": "0x184A77BDE",
+          "sha256": "2a9bcafeae80ab1314061d793ee6041eb0ef78db14716a6949d81e0ef1f49515",
+          "ownerEntryVA": "0x184A77B80"
+        },
+        {
+          "va": "0x184A77BF9",
+          "rva": "0x4A77BF9",
+          "fileOffset": 78079481,
+          "endExclusive": "0x184A77BFF",
+          "sha256": "9667a65fa9fcd422997054c459d7dc5ef772caf643d2919ba96ded1b69752224",
+          "ownerEntryVA": "0x184A77B80"
+        }
+      ],
+      "body": "if (_003C_003E1__state == -3 || _003C_003E1__state == 1)\n{\n    _003C_003Em__Finally1();\n}",
+      "sourceBodyNormalizedSha256": "4fd61c0bf3d1781148d3e837fb286e1ee697c8e289fd76383b190a89727ee17d",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x060018A0",
+      "dummyToken": "0x060018A0",
+      "methodIndex": 124129,
+      "typeDefinitionIndex": 19950,
+      "declaringType": "RenderStackStructure.Core.FeatureSet/<CreateRenderers>d__12",
+      "method": "MoveNext",
+      "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+      "nativeRvas": [
+        "0x4A77C50",
+        "0x4A77FA8",
+        "0x4A77FBF"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A77C50",
+          "rva": "0x4A77C50",
+          "fileOffset": 78079568,
+          "endExclusive": "0x184A77F96",
+          "sha256": "b095a07b423f387848a6f1bba9194bc7acd3f274bd3989d67ac734b594b41a70",
+          "ownerEntryVA": "0x184A77C50"
+        },
+        {
+          "va": "0x184A77FA8",
+          "rva": "0x4A77FA8",
+          "fileOffset": 78080424,
+          "endExclusive": "0x184A77FBE",
+          "sha256": "f44d8638b583ae62800d55b16f9aa09fa3d455cb9717602e3248e2f3c37f23bd",
+          "ownerEntryVA": "0x184A77C50"
+        },
+        {
+          "va": "0x184A77FBF",
+          "rva": "0x4A77FBF",
+          "fileOffset": 78080447,
+          "endExclusive": "0x184A77FE2",
+          "sha256": "348570a140a9bf5127a9fd611086bc5043f00b757df5f59aefca42220890afce",
+          "ownerEntryVA": "0x184A77C50"
+        }
+      ],
+      "body": "try\n{\n    FeatureSet owner = _003C_003E4__this;\n    if (_003C_003E1__state == 0)\n    {\n        _003C_003E1__state = -1;\n        _003C_003E7__wrap1 = owner._features.GetEnumerator();\n    }\n    else if (_003C_003E1__state != 1)\n    {\n        return false;\n    }\n    _003C_003E1__state = -3;\n    while (_003C_003E7__wrap1.MoveNext())\n    {\n        IFeature feature = _003C_003E7__wrap1.Current;\n        if (owner._profileMap[feature].CameraPurpose.IsValid(featureContext.CameraType))\n        {\n            IFeatureRenderer renderer = feature.CreateRenderer(featureContext);\n            if (renderer != null)\n            {\n                _003C_003E2__current = renderer;\n                _003C_003E1__state = 1;\n                return true;\n            }\n        }\n    }\n    _003C_003Em__Finally1();\n    _003C_003E7__wrap1 = default;\n    return false;\n}\ncatch\n{\n    ((IDisposable)this).Dispose();\n    throw;\n}",
+      "sourceBodyNormalizedSha256": "4198ed2b4f407ff8e7241bbb229875b355307f1e04689457e74505aed981a303",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x060018A1",
+      "dummyToken": "0x060018A1",
+      "methodIndex": 124130,
+      "typeDefinitionIndex": 19950,
+      "declaringType": "RenderStackStructure.Core.FeatureSet/<CreateRenderers>d__12",
+      "method": "<>m__Finally1",
+      "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+      "nativeRvas": [
+        "0x4A78010"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A78010",
+          "rva": "0x4A78010",
+          "fileOffset": 78080528,
+          "endExclusive": "0x184A78054",
+          "sha256": "609965a1bac90f3b869cca469809869d985a8d75f4529d9dd9f9999c3310bb51",
+          "ownerEntryVA": "0x184A78010"
+        }
+      ],
+      "body": "_003C_003E1__state = -1;\n_003C_003E7__wrap1.Dispose();",
+      "sourceBodyNormalizedSha256": "33dbb8ef81441de42dad68b4664d40c07d7957e2aaa7e06028d739a609b00598",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x060018A2",
+      "dummyToken": "0x060018A2",
+      "methodIndex": 124131,
+      "typeDefinitionIndex": 19950,
+      "declaringType": "RenderStackStructure.Core.FeatureSet/<CreateRenderers>d__12",
+      "method": "System.Collections.Generic.IEnumerator<RenderStackStructure.Core.IFeatureRenderer>.get_Current",
+      "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+      "nativeRvas": [
+        "0x765DD0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x180765DD0",
+          "rva": "0x765DD0",
+          "fileOffset": 7751632,
+          "endExclusive": "0x180765DD5",
+          "sha256": "0c6b8858e139e1a255688dfc8b1fca61c89ccea689e8da8bcd4276a9918f1dbe",
+          "ownerEntryVA": "0x180765DD0"
+        }
+      ],
+      "body": "return _003C_003E2__current;",
+      "sourceBodyNormalizedSha256": "d5eb534f0d049d7e4ebc9d1314eef933c2dfb3f7b0e41f2c2b1beee2cea78903",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x060018A3",
+      "dummyToken": "0x060018A3",
+      "methodIndex": 124132,
+      "typeDefinitionIndex": 19950,
+      "declaringType": "RenderStackStructure.Core.FeatureSet/<CreateRenderers>d__12",
+      "method": "System.Collections.IEnumerator.Reset",
+      "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+      "nativeRvas": [
+        "0x4A78060"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A78060",
+          "rva": "0x4A78060",
+          "fileOffset": 78080608,
+          "endExclusive": "0x184A7809E",
+          "sha256": "87969335529f9408c840a0a6d75669eed9fcbcd2fbe746d52a77044b59656688",
+          "ownerEntryVA": "0x184A78060"
+        }
+      ],
+      "body": "throw new NotSupportedException();",
+      "sourceBodyNormalizedSha256": "d7740910023a4adce0dbc68fdb2f0efacbea498d2379399cdb490b8c7ac8bc88",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x060018A4",
+      "dummyToken": "0x060018A4",
+      "methodIndex": 124133,
+      "typeDefinitionIndex": 19950,
+      "declaringType": "RenderStackStructure.Core.FeatureSet/<CreateRenderers>d__12",
+      "method": "System.Collections.IEnumerator.get_Current",
+      "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+      "nativeRvas": [
+        "0x765DD0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x180765DD0",
+          "rva": "0x765DD0",
+          "fileOffset": 7751632,
+          "endExclusive": "0x180765DD5",
+          "sha256": "0c6b8858e139e1a255688dfc8b1fca61c89ccea689e8da8bcd4276a9918f1dbe",
+          "ownerEntryVA": "0x180765DD0"
+        }
+      ],
+      "body": "return _003C_003E2__current;",
+      "sourceBodyNormalizedSha256": "d5eb534f0d049d7e4ebc9d1314eef933c2dfb3f7b0e41f2c2b1beee2cea78903",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x060018A5",
+      "dummyToken": "0x060018A5",
+      "methodIndex": 124134,
+      "typeDefinitionIndex": 19950,
+      "declaringType": "RenderStackStructure.Core.FeatureSet/<CreateRenderers>d__12",
+      "method": "System.Collections.Generic.IEnumerable<RenderStackStructure.Core.IFeatureRenderer>.GetEnumerator",
+      "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+      "nativeRvas": [
+        "0x4A780A0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A780A0",
+          "rva": "0x4A780A0",
+          "fileOffset": 78080672,
+          "endExclusive": "0x184A781E1",
+          "sha256": "f211298149ed3df229728d5f47eb1bb33d51fb614b7d1ae67aa5f53ed5ed91a0",
+          "ownerEntryVA": "0x184A780A0"
+        }
+      ],
+      "body": "_003CCreateRenderers_003Ed__12 enumerator;\nif (_003C_003E1__state == -2 && _003C_003El__initialThreadId == Environment.CurrentManagedThreadId)\n{\n    _003C_003E1__state = 0;\n    enumerator = this;\n}\nelse\n{\n    enumerator = new _003CCreateRenderers_003Ed__12(0) { _003C_003E4__this = _003C_003E4__this };\n}\nenumerator.featureContext = _003C_003E3__featureContext;\nreturn enumerator;",
+      "sourceBodyNormalizedSha256": "f5d40622cb808d9f703f4bce2647acb3163f648b09bc01cb4add25f9d657cfb1",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x060018A6",
+      "dummyToken": "0x060018A6",
+      "methodIndex": 124135,
+      "typeDefinitionIndex": 19950,
+      "declaringType": "RenderStackStructure.Core.FeatureSet/<CreateRenderers>d__12",
+      "method": "System.Collections.IEnumerable.GetEnumerator",
+      "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+      "nativeRvas": [
+        "0x4A780A0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A780A0",
+          "rva": "0x4A780A0",
+          "fileOffset": 78080672,
+          "endExclusive": "0x184A781E1",
+          "sha256": "f211298149ed3df229728d5f47eb1bb33d51fb614b7d1ae67aa5f53ed5ed91a0",
+          "ownerEntryVA": "0x184A780A0"
+        }
+      ],
+      "body": "return ((IEnumerable<IFeatureRenderer>)this).GetEnumerator();",
+      "sourceBodyNormalizedSha256": "b7ff5c220a12000db1c3d606f9a4c612c5b1b5eb93251df5adb7419ec1087202",
+      "status": "managed-verified"
+    }
+  ],
+  "sourceFiles": [
+    {
+      "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+      "sha256": "d475a8e9d0ef71df25707938d7d35e88304bfcb8f493d83e319c0621aeb71dde"
+    },
+    {
+      "sourceFile": "RenderStackStructure/Core/IFeature.cs",
+      "sha256": "96b4406fd6ac6906c573823ca1401f156624e27d0e54e897e93bfe2f700fca0e"
+    },
+    {
+      "sourceFile": "RenderStackStructure/Data/FeatureProfileBase.cs",
+      "sha256": "5579c5f8d4ad4975396e93948dcb1b1be176450aa018414ebb90dd812bf79490"
+    }
+  ],
+  "reviewedTypes": [
+    {
+      "declaringType": "RenderStackStructure.Core.FeatureSet/<CreateRenderers>d__12",
+      "typeDefinitionIndex": 19950,
+      "originalTypeToken": "0x020003A7",
+      "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+      "fieldCount": 7,
+      "methodCount": 9,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.Core.FeatureSet",
+      "typeDefinitionIndex": 19951,
+      "originalTypeToken": "0x020003A6",
+      "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+      "fieldCount": 3,
+      "methodCount": 9,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    }
+  ],
+  "counts": {
+    "newMethods": 21,
+    "completeTypes": 2,
+    "declarationTypes": 4,
+    "declarationMethods": 27,
+    "fields": 11,
+    "genericRegistrations": 2,
+    "nativeEntries": 19,
+    "nativeFragments": 38,
+    "fh4Methods": 9,
+    "unknownSelectedConcreteBodies": 0
+  },
+  "contractComparison": {
+    "status": "passed",
+    "types": 4,
+    "methods": 27,
+    "fields": 11,
+    "retainedContracts": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-feature-set\\final\\contracts.json",
+      "bytes": 81581,
+      "sha256": "e84f6e74bb71f291e5dfe79f3dc2e45acf18a7e31ad3ee0f5f528a364d424987"
+    },
+    "derivedReader": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-feature-set\\final\\read-contracts.ps1",
+      "bytes": 3886,
+      "sha256": "91bb9f1868c0deb702827d4e20d79fdf7d71ddc54ea02937acab7ff5fc3b776e"
+    },
+    "readerTemplate": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
+      "bytes": 3111,
+      "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad"
+    },
+    "originalAssembly": {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\RenderStack.dll",
+      "bytes": 1561600,
+      "sha256": "fea0d755453c440ec23db5a812fc2c98a39b5ebb2c04ffbf00547992ad81b071"
+    },
+    "verifierAssembly": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackFeatureSet\\Release\\net9.0\\GameAssembly.RenderStackFeatureSet.Verification.dll",
+      "bytes": 38912,
+      "sha256": "f207a3e117dab10a725ed915846d78caacd9fae4d88c2fc47daec5795af206c4"
+    },
+    "cecil": {
+      "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Mono.Cecil.dll",
+      "bytes": 361472,
+      "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf"
+    },
+    "exactIdentifierAliases": {
+      "<CreateRenderers>d__12": "_003CCreateRenderers_003Ed__12",
+      "<>1__state": "_003C_003E1__state",
+      "<>2__current": "_003C_003E2__current",
+      "<>l__initialThreadId": "_003C_003El__initialThreadId",
+      "<>4__this": "_003C_003E4__this",
+      "<>3__featureContext": "_003C_003E3__featureContext",
+      "<>7__wrap1": "_003C_003E7__wrap1",
+      "<>m__Finally1": "_003C_003Em__Finally1"
+    },
+    "methodNameRepresentation": {
+      "originalToken": "0x060018A0",
+      "originalName": "MoveNext",
+      "sourceMetadataName": "System.Collections.IEnumerator.MoveNext",
+      "flags": 481,
+      "scope": "One explicit-interface implementation represents the original private/final/virtual method with exact0x1E1 flags. No flag weakening or extra bridge method."
+    },
+    "iteratorAttributeRepresentations": [
+      {
+        "side": "original",
+        "originalMethodToken": "0x0600189D",
+        "attributeConstructor": "System.Void System.Runtime.CompilerServices.IteratorStateMachineAttribute::.ctor(System.Type)",
+        "rawBlobBase64": "AQB/UmVuZGVyU3RhY2tTdHJ1Y3R1cmUuQ29yZS5GZWF0dXJlU2V0KzxDcmVhdGVSZW5kZXJlcnM+ZF9fMTIsIFJlbmRlclN0YWNrLCBWZXJzaW9uPTAuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbAAA",
+        "serializedType": "RenderStackStructure.Core.FeatureSet+<CreateRenderers>d__12, RenderStack, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "logicalIteratorToken": "0x020003A7",
+        "sourceRepresentation": "Exact original assembly-qualified illegal nested type and exact compiled local legal nested type represent the same independently token-bound iterator. Blob prolog, length and zero named-argument count remain exact."
+      },
+      {
+        "side": "compiled source",
+        "originalMethodToken": "0x0600189D",
+        "attributeConstructor": "System.Void System.Runtime.CompilerServices.IteratorStateMachineAttribute::.ctor(System.Type)",
+        "rawBlobBase64": "AQBDUmVuZGVyU3RhY2tTdHJ1Y3R1cmUuQ29yZS5GZWF0dXJlU2V0K18wMDNDQ3JlYXRlUmVuZGVyZXJzXzAwM0VkX18xMgAA",
+        "serializedType": "RenderStackStructure.Core.FeatureSet+_003CCreateRenderers_003Ed__12",
+        "logicalIteratorToken": "0x020003A7",
+        "sourceRepresentation": "Exact original assembly-qualified illegal nested type and exact compiled local legal nested type represent the same independently token-bound iterator. Blob prolog, length and zero named-argument count remain exact."
+      }
+    ],
+    "dummyMissingIteratorMethodImpls": [
+      {
+        "originalMethodToken": "0x060018A5",
+        "methodDefinitionIndex": 124134,
+        "nativeVtableSlot": 4,
+        "interfaceType": {
+          "index": 19754,
+          "kind": "GENERICINST",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": false,
+          "definition": {
+            "index": 54013,
+            "kind": "CLASS",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": false,
+            "typeDefinitionIndex": 18784,
+            "name": "IEnumerable`1",
+            "namespace": "System.Collections.Generic",
+            "image": "mscorlib.dll"
+          },
+          "arguments": [
+            {
+              "index": 54090,
+              "kind": "CLASS",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "typeDefinitionIndex": 19990,
+              "name": "IFeatureRenderer",
+              "namespace": "RenderStackStructure.Core",
+              "image": "RenderStack.dll"
+            }
+          ]
+        },
+        "interfaceMethodIndex": 116361,
+        "interfaceMethodToken": "0x06003044",
+        "interfaceSlot": 0,
+        "compiledOverrideSignature": "System.Collections.Generic.IEnumerator`1<!0> System.Collections.Generic.IEnumerable`1<RenderStackStructure.Core.IFeatureRenderer>::GetEnumerator()",
+        "vtableMetadataFileOffset": 18150432,
+        "vtableBytesHex": "cdc90360",
+        "encodedMethodIndex": "0x6003C9CD",
+        "interfaceOffsetMetadataFileOffset": 5897076,
+        "interfaceOffsetBytesHex": "2a4d000004000000"
+      },
+      {
+        "originalMethodToken": "0x060018A6",
+        "methodDefinitionIndex": 124135,
+        "nativeVtableSlot": 5,
+        "interfaceType": {
+          "index": 54003,
+          "kind": "CLASS",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": false,
+          "typeDefinitionIndex": 18699,
+          "name": "IEnumerable",
+          "namespace": "System.Collections",
+          "image": "mscorlib.dll"
+        },
+        "interfaceMethodIndex": 115471,
+        "interfaceMethodToken": "0x06002CCA",
+        "interfaceSlot": 0,
+        "compiledOverrideSignature": "System.Collections.IEnumerator System.Collections.IEnumerable::GetEnumerator()",
+        "vtableMetadataFileOffset": 18150436,
+        "vtableBytesHex": "cfc90360",
+        "encodedMethodIndex": "0x6003C9CF",
+        "interfaceOffsetMetadataFileOffset": 5897084,
+        "interfaceOffsetBytesHex": "f3d2000005000000"
+      },
+      {
+        "originalMethodToken": "0x060018A2",
+        "methodDefinitionIndex": 124131,
+        "nativeVtableSlot": 6,
+        "interfaceType": {
+          "index": 20377,
+          "kind": "GENERICINST",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": false,
+          "definition": {
+            "index": 54020,
+            "kind": "CLASS",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": false,
+            "typeDefinitionIndex": 18785,
+            "name": "IEnumerator`1",
+            "namespace": "System.Collections.Generic",
+            "image": "mscorlib.dll"
+          },
+          "arguments": [
+            {
+              "index": 54090,
+              "kind": "CLASS",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "typeDefinitionIndex": 19990,
+              "name": "IFeatureRenderer",
+              "namespace": "RenderStackStructure.Core",
+              "image": "RenderStack.dll"
+            }
+          ]
+        },
+        "interfaceMethodIndex": 116362,
+        "interfaceMethodToken": "0x06003045",
+        "interfaceSlot": 0,
+        "compiledOverrideSignature": "!0 System.Collections.Generic.IEnumerator`1<RenderStackStructure.Core.IFeatureRenderer>::get_Current()",
+        "vtableMetadataFileOffset": 18150440,
+        "vtableBytesHex": "c7c90360",
+        "encodedMethodIndex": "0x6003C9C7",
+        "interfaceOffsetMetadataFileOffset": 5897092,
+        "interfaceOffsetBytesHex": "994f000006000000"
+      },
+      {
+        "originalMethodToken": "0x0600189F",
+        "methodDefinitionIndex": 124128,
+        "nativeVtableSlot": 7,
+        "interfaceType": {
+          "index": 53937,
+          "kind": "CLASS",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": false,
+          "typeDefinitionIndex": 17443,
+          "name": "IDisposable",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        },
+        "interfaceMethodIndex": 106092,
+        "interfaceMethodToken": "0x06000827",
+        "interfaceSlot": 0,
+        "compiledOverrideSignature": "System.Void System.IDisposable::Dispose()",
+        "vtableMetadataFileOffset": 18150444,
+        "vtableBytesHex": "c1c90360",
+        "encodedMethodIndex": "0x6003C9C1",
+        "interfaceOffsetMetadataFileOffset": 5897100,
+        "interfaceOffsetBytesHex": "b1d2000007000000"
+      },
+      {
+        "originalMethodToken": "0x060018A0",
+        "methodDefinitionIndex": 124129,
+        "nativeVtableSlot": 8,
+        "interfaceType": {
+          "index": 54014,
+          "kind": "CLASS",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": false,
+          "typeDefinitionIndex": 18700,
+          "name": "IEnumerator",
+          "namespace": "System.Collections",
+          "image": "mscorlib.dll"
+        },
+        "interfaceMethodIndex": 115472,
+        "interfaceMethodToken": "0x06002CCB",
+        "interfaceSlot": 0,
+        "compiledOverrideSignature": "System.Boolean System.Collections.IEnumerator::MoveNext()",
+        "vtableMetadataFileOffset": 18150448,
+        "vtableBytesHex": "c3c90360",
+        "encodedMethodIndex": "0x6003C9C3",
+        "interfaceOffsetMetadataFileOffset": 5897108,
+        "interfaceOffsetBytesHex": "fed2000008000000"
+      },
+      {
+        "originalMethodToken": "0x060018A4",
+        "methodDefinitionIndex": 124133,
+        "nativeVtableSlot": 9,
+        "interfaceType": {
+          "index": 54014,
+          "kind": "CLASS",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": false,
+          "typeDefinitionIndex": 18700,
+          "name": "IEnumerator",
+          "namespace": "System.Collections",
+          "image": "mscorlib.dll"
+        },
+        "interfaceMethodIndex": 115473,
+        "interfaceMethodToken": "0x06002CCC",
+        "interfaceSlot": 1,
+        "compiledOverrideSignature": "System.Object System.Collections.IEnumerator::get_Current()",
+        "vtableMetadataFileOffset": 18150452,
+        "vtableBytesHex": "cbc90360",
+        "encodedMethodIndex": "0x6003C9CB",
+        "interfaceOffsetMetadataFileOffset": 5897108,
+        "interfaceOffsetBytesHex": "fed2000008000000"
+      },
+      {
+        "originalMethodToken": "0x060018A3",
+        "methodDefinitionIndex": 124132,
+        "nativeVtableSlot": 10,
+        "interfaceType": {
+          "index": 54014,
+          "kind": "CLASS",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": false,
+          "typeDefinitionIndex": 18700,
+          "name": "IEnumerator",
+          "namespace": "System.Collections",
+          "image": "mscorlib.dll"
+        },
+        "interfaceMethodIndex": 115474,
+        "interfaceMethodToken": "0x06002CCD",
+        "interfaceSlot": 2,
+        "compiledOverrideSignature": "System.Void System.Collections.IEnumerator::Reset()",
+        "vtableMetadataFileOffset": 18150456,
+        "vtableBytesHex": "c9c90360",
+        "encodedMethodIndex": "0x6003C9C9",
+        "interfaceOffsetMetadataFileOffset": 5897108,
+        "interfaceOffsetBytesHex": "fed2000008000000"
+      }
+    ],
+    "scope": "Exact type/member flags, hierarchy/interfaces, generic constraints, names/signatures, fields/properties, constants, parameters/defaults/attributes. Every original type/method/field token binds its native metadata owner/signature/type/flags; all other attributes retain exact constructor/blob bytes. Only listed illegal compiler identifiers, the single MoveNext explicit name and precisely guarded iterator attribute type serialization differ. Seven exact missing DummyDll iterator MethodImpl rows are supplied solely from original native interface-offset/vtable dispatch and checked against exact compiled override targets. Physical compiler tokens/body IL are excluded."
+  },
+  "mutationGuards": {
+    "status": "passed",
+    "guards": [
+      "private final virtual MoveNext flags",
+      "MoveNext explicit-interface name",
+      "generic reference constraint",
+      "method token association",
+      "type flags",
+      "field token association",
+      "iterator attribute blob",
+      "iterator MethodImpl target",
+      "parameter name",
+      "source native Address RVA",
+      "source native field offset",
+      "cache add overwrite edit",
+      "iterator exhaustion field-clear edit",
+      "source field token swap",
+      "missing CFG instruction"
+    ],
+    "scope": "Read-only in-memory negative controls with independent fresh copies; no source or native bytes mutated."
+  },
+  "managedVerification": {
+    "project": "tools/verify-renderstack-feature-set/VerifyRenderStackFeatureSet.csproj",
+    "runs": [
+      {
+        "configuration": "Release",
+        "status": "passed",
+        "checks": 138,
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-feature-set\\final\\Release.log",
+          "bytes": 38,
+          "sha256": "11b5388616a4dcdcf525c8ed3dc237ad3521310fa1fbe956aae2163f58d3b813"
+        }
+      },
+      {
+        "configuration": "Debug",
+        "status": "passed",
+        "checks": 138,
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-feature-set\\final\\Debug.log",
+          "bytes": 38,
+          "sha256": "11b5388616a4dcdcf525c8ed3dc237ad3521310fa1fbe956aae2163f58d3b813"
+        }
+      }
+    ],
+    "sourceInputs": [
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_buffers_recovery.py",
+        "bytes": 16306,
+        "sha256": "4a5718837982f0d682179c2302fb8893469b3656b24752b642e440992cc7ffb0"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_metadata107.py",
+        "bytes": 23121,
+        "sha256": "e78f11bfc91f0953bf21d9eef02ee29e75f1415884fee910b35a2dbcc964249d"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_pool_tools_behavior.py",
+        "bytes": 16926,
+        "sha256": "58ecc063ba8f206bd326da380c2cbfe3b00037fab67738aa17bfd139d3e0e23d"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_registration.py",
+        "bytes": 18592,
+        "sha256": "51764729135a1c3a272e3adbee81d0c9243bee5fc9015e0d1a9da842e0b6fd6c"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_constant_buffer_dependencies.py",
+        "bytes": 7178,
+        "sha256": "176a99277e6b22da56b757e64ab2ff81aa214a6b4aed8dbd1d38bcecbdfe3b7d"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_feature_set.py",
+        "bytes": 36396,
+        "sha256": "35dc226eb6da2e6b1b53d38f19d7fd15d7766ed5c0c90c82e17c2fd4dd8408be"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_feature_set_eh.py",
+        "bytes": 7911,
+        "sha256": "e1d20d5a0cbc18dbfe479635df40b791bfb8d5aea303e6127b18544b1ccd30e0"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_feature_set_recovery.py",
+        "bytes": 31793,
+        "sha256": "8901279d976e5788cf810e6c3103887bc42ce4f82386dde1ff094a7c0db2d487"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_leaf_accessors.py",
+        "bytes": 17622,
+        "sha256": "0aacfeca7d6ebd8496a9574cbbdd803136ce620331756b5922b67f985a8dbb93"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_runtime_startup.py",
+        "bytes": 22186,
+        "sha256": "b43b645c2ff40f529ff0d3248c02236fa17fc43d31aff6a694b714fc305f1e93"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_simple_methods.py",
+        "bytes": 13702,
+        "sha256": "94cea62a777a1d7e989dd10ea154b532d1cf4d6ee9d1b377df201b2fa51c9a67"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_type_contracts.py",
+        "bytes": 37495,
+        "sha256": "e86caec0a280c492feab04ecee6153c995bc03673e0d7118d7f79d13c6eb7235"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\recover_renderstack_feature_set.py",
+        "bytes": 7003,
+        "sha256": "fb7b9ff85e92c0506ff8afb3aec810cd932e16b76af6ac4196e40b61063d0e75"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\recover_renderstack_volumes.py",
+        "bytes": 11602,
+        "sha256": "bb35268a970447cac641ac7b0196ded11d76cfc4848ca6a7b22a607a3821d69d"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-feature-set\\VerifyRenderStackFeatureSet.csproj",
+        "bytes": 1727,
+        "sha256": "f25f8e0c27f3cf09c73366aa2be421dbb7b05d2ed95f733d13f8bb24d3f72939"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+        "bytes": 543,
+        "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
+        "bytes": 3111,
+        "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\Prepare-AnimationReferences.ps1",
+        "bytes": 5202,
+        "sha256": "be1a3f95d7cca47f821c9dca3e433b22bdca7cb02de914d44e63895fa944f242"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\registration-feasibility.json",
+        "bytes": 63458,
+        "sha256": "57d34abe93209b6654abae2fbfd5c4804dadf968c9c3191e3953dd099ffd11cc"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+        "bytes": 129803232,
+        "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+        "bytes": 26858220,
+        "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\RenderStack.dll",
+        "bytes": 1561600,
+        "sha256": "fea0d755453c440ec23db5a812fc2c98a39b5ebb2c04ffbf00547992ad81b071"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Mono.Cecil.dll",
+        "bytes": 361472,
+        "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\BepInEx\\core\\Iced.dll",
+        "bytes": 1896448,
+        "sha256": "f058c01321b4cdfc9b9151879e88e59571c8d0ba176fbcf95bc936a8f3d073ed"
+      },
+      {
+        "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
+        "bytes": 2359,
+        "sha256": "173bbdfa15b389ef4ac6375a476c68115abd338a390ca2b357982f01234a638d"
+      },
+      {
+        "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm\\GlobalMetadata.cpp",
+        "bytes": 85355,
+        "sha256": "903b8b4c24cf3499b32b082e6a1ae6369e40e6afc33861d0669f0f3711fc7df8"
+      },
+      {
+        "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-class-internals.h",
+        "bytes": 23078,
+        "sha256": "199634e996c4a65856b8bd232f0c5209f05c51be83274b5d511ccc3fe5231fef"
+      },
+      {
+        "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-metadata.h",
+        "bytes": 4213,
+        "sha256": "490425d72fb6ee00078a7c1b9ca75b60104144066e8618eb7083d7917324866e"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\FeatureSet.cs",
+        "bytes": 13263,
+        "sha256": "d475a8e9d0ef71df25707938d7d35e88304bfcb8f493d83e319c0621aeb71dde"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\IFeature.cs",
+        "bytes": 1015,
+        "sha256": "96b4406fd6ac6906c573823ca1401f156624e27d0e54e897e93bfe2f700fca0e"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Data\\FeatureProfileBase.cs",
+        "bytes": 1906,
+        "sha256": "5579c5f8d4ad4975396e93948dcb1b1be176450aa018414ebb90dd812bf79490"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\IFeatureSet.cs",
+        "bytes": 451,
+        "sha256": "b4aea1806717fd258f1cbaf397f0dca1ae6f0b33a6af03dc6fefb1dc905e6dea"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\IFeatureRenderer.cs",
+        "bytes": 1002,
+        "sha256": "3a2e92a0cf6d26a7a13cb9423c1723cbde72acdf4b054765889311364ac1249e"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\ICameraRegistry.cs",
+        "bytes": 486,
+        "sha256": "7733c5173089d6ba36934f05710f9d3e9921daf435713989409f188cb70433ca"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-feature-set\\Fixtures.cs",
+        "bytes": 2369,
+        "sha256": "7fc9fd096c5576377a56349c254135e79a33d49e09a628caa255fd4fba712922"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-feature-set\\Program.cs",
+        "bytes": 26293,
+        "sha256": "57f4c4f4645e164a4009d72f771d2d4e37d51b0e40447276d5a7107f4f477f2d"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Il2CppDummyDll.dll",
+        "bytes": 4096,
+        "sha256": "fffc96de4efbb3194876808d582ed4aa286826e3bf06392ab41375343930d390"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\Il2CppDummyDll.dll",
+        "bytes": 4096,
+        "sha256": "91961d0d474d649d1ef8c7a58591f31213e3652322f1f468f17e57f8c26509e9"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.CoreModule.dll",
+        "bytes": 1260544,
+        "sha256": "a122f983d2e52a2a9c2ed2c30aabdf307680974a3fc27cc5b615165fa1bcf9b9"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\UnityEngine.CoreModule.dll",
+        "bytes": 1260544,
+        "sha256": "df73cc3973fdd37924aa3032fbe23ad8d69b7e902e53b55ca47d0c74e279e1c7"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.AnimationModule.dll",
+        "bytes": 84480,
+        "sha256": "69e7c291641a0c24223b31d9d99bf0572ea7c5202a1c8330ea6738ad3ab7cf54"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\UnityEngine.AnimationModule.dll",
+        "bytes": 84480,
+        "sha256": "53555dcc879276ab1754e89dd5ac78af1cca040b9b8aea2fee61c98763788fa9"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\reference-provenance.json",
+        "bytes": 3132,
+        "sha256": "dc16cc60c6d5259d50be1052ae6dcd8be6c14e7efd3e56f542395cf154ecf0eb"
+      }
+    ],
+    "fixtureBoundary": "Actual FeatureSet/iterator, IFeature, FeatureProfileBase and neighboring IFeatureSet/IFeatureRenderer/ICameraRegistry sources compile and execute. FeatureContext.CameraType, CameraPurpose.IsValid, ScriptableObject base/factory and nongeneric object-host contract are explicit external recording boundaries. Host .NET collections implement the same observed collection API operations; no original engine/client/native/GPU code executes."
+  },
+  "currentRawRangesChecked": 174,
+  "generatedInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_feature_set.py",
+      "bytes": 36396,
+      "sha256": "35dc226eb6da2e6b1b53d38f19d7fd15d7766ed5c0c90c82e17c2fd4dd8408be"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
+      "bytes": 2359,
+      "sha256": "173bbdfa15b389ef4ac6375a476c68115abd338a390ca2b357982f01234a638d"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm\\GlobalMetadata.cpp",
+      "bytes": 85355,
+      "sha256": "903b8b4c24cf3499b32b082e6a1ae6369e40e6afc33861d0669f0f3711fc7df8"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-class-internals.h",
+      "bytes": 23078,
+      "sha256": "199634e996c4a65856b8bd232f0c5209f05c51be83274b5d511ccc3fe5231fef"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-metadata.h",
+      "bytes": 4213,
+      "sha256": "490425d72fb6ee00078a7c1b9ca75b60104144066e8618eb7083d7917324866e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-feature-set\\native\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\BepInEx\\core\\Iced.dll",
+      "bytes": 1896448,
+      "sha256": "f058c01321b4cdfc9b9151879e88e59571c8d0ba176fbcf95bc936a8f3d073ed"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_feature_set_eh.py",
+      "bytes": 7911,
+      "sha256": "e1d20d5a0cbc18dbfe479635df40b791bfb8d5aea303e6127b18544b1ccd30e0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-feature-set\\native\\support\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-feature-set\\native\\engine-wrappers\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_buffers_recovery.py",
+      "bytes": 16306,
+      "sha256": "4a5718837982f0d682179c2302fb8893469b3656b24752b642e440992cc7ffb0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_pool_tools_behavior.py",
+      "bytes": 16926,
+      "sha256": "58ecc063ba8f206bd326da380c2cbfe3b00037fab67738aa17bfd139d3e0e23d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_runtime_startup.py",
+      "bytes": 22186,
+      "sha256": "b43b645c2ff40f529ff0d3248c02236fa17fc43d31aff6a694b714fc305f1e93"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_type_contracts.py",
+      "bytes": 37495,
+      "sha256": "e86caec0a280c492feab04ecee6153c995bc03673e0d7118d7f79d13c6eb7235"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_metadata107.py",
+      "bytes": 23121,
+      "sha256": "e78f11bfc91f0953bf21d9eef02ee29e75f1415884fee910b35a2dbcc964249d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_registration.py",
+      "bytes": 18592,
+      "sha256": "51764729135a1c3a272e3adbee81d0c9243bee5fc9015e0d1a9da842e0b6fd6c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_constant_buffer_dependencies.py",
+      "bytes": 7178,
+      "sha256": "176a99277e6b22da56b757e64ab2ff81aa214a6b4aed8dbd1d38bcecbdfe3b7d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-feature-set\\native\\bodies.json",
+      "bytes": 490429,
+      "sha256": "eba5798f633e0cf362b64ee399a95c6aff5c767d8fbdb6e950885543b80e205c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-feature-set\\native\\support-bodies.json",
+      "bytes": 33137,
+      "sha256": "110ce6d8a237e0df8c93cb8ba0eb651a08573bae86ae0e5c34b227d36d0d9fd8"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-feature-set\\native\\call-bindings.json",
+      "bytes": 776021,
+      "sha256": "eeb0be21757cb2b386753a0de94e5962ad1778707363e5a2b72977466250c2cc"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-feature-set\\native\\eh-182B422D0\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-feature-set\\native\\eh-184A77B80\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-feature-set\\native\\eh-184A77C50\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-feature-set\\native\\eh-184A76A80\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-feature-set\\native\\eh-184A76F10\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-feature-set\\native\\eh-184A771A0\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-feature-set\\native\\eh-184A77510\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-feature-set\\native\\eh-184A77690\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-feature-set\\native\\eh-184A77880\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-feature-set\\native\\no-return-1805D3C70\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-feature-set\\native\\no-return-1805D3CA0\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-feature-set\\native\\no-return-1805D3CB0\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    }
+  ],
+  "verificationInputConsistency": "Every permanent source/tool reader closure, original PE/metadata/registration/DummyDLL/Cecil/Iced/header and project/props/reference/template input is hashed before native collection and rechecked after both configurations and independent contracts/negative controls. Freshly regenerated decoder/analysis identities and all original body/FH4/field-table/module ranges are checked separately before/after managed verification.",
+  "limitations": [
+    "No original client/native/engine/GPU code is executed; complete renderer, allocator, ABI and runtime compatibility is not claimed.",
+    "CameraPurpose filtering, FeatureContext getter and ScriptableObject construction/factory are explicit dependencies. Their fixtures record forwarding/order and selected failures, not original engine implementations.",
+    "Original generic bindings contain the shared reference canonical instantiation; actual managed cases cover concrete feature classes, derived hosts and feature interfaces. Original generic/type metadata is retained independently.",
+    "Original BCL enumerator/dictionary operations are recovered at call/field/control-flow level; external Mono-versus-host collection implementation details, allocator failures, thread-abort machinery and arbitrary CLR/native-runtime equivalence remain dependencies.",
+    "The original iterator MoveNext FH4 catch is the Il2CppExceptionWrapper handler; other selected foreach cleanup regions also have native thread-abort handlers. Managed source retains normal exception disposal/rethrow, without claiming cross-runtime native thread-abort equivalence.",
+    "Iterator illegal compiler identifiers use only listed legal aliases. Its private/final/virtual MoveNext uses one explicit-interface metadata-name representation with unchanged0x1E1 flags; the IteratorStateMachine attribute type serialization is guarded exactly.",
+    "Abstract declarations are preserved. Whole-type promotion is limited to FeatureSet and its iterator; FeatureProfileBase and IFeature retain independently compared declarations without whole-type promotion."
+  ]
+}

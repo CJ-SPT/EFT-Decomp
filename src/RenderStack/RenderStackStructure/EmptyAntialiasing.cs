@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// REVIEWED RENDERER SUPPORT. Original identities retained; enclosing partial/abstract contracts stay explicit.
+// Evidence: evidence/renderstack-camera-renderer-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -17,41 +17,51 @@ public class EmptyAntialiasing : IAntialiasing
     {
         [Token(Token = "0x600006F")]
         [Address(RVA = "0x6C36F0", Offset = "0x6C20F0", VA = "0x1806C36F0", Slot = "4")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600006F token=0x600006F RVA=0x6C36F0"); }
+        get
+        {
+            // Reimplemented token=0x0600006F nativeRVA=0x6C36F0.
+            // Evidence: evidence/renderstack-camera-renderer-native.json.
+            return DepthTextureMode.None;
+        }
     }
 
     [Token(Token = "0x6000070")]
     [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000", Slot = "5")]
     public void Dispose()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000070 token=0x6000070 RVA=0x6C2000");
+        // Reimplemented token=0x06000070 nativeRVA=0x6C2000.
+        // Evidence: evidence/renderstack-camera-renderer-native.json.
     }
 
     [Token(Token = "0x6000071")]
     [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000", Slot = "7")]
     public void Render(FeatureContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000071 token=0x6000071 RVA=0x6C2000");
+        // Reimplemented token=0x06000071 nativeRVA=0x6C2000.
+        // Evidence: evidence/renderstack-camera-renderer-native.json.
     }
 
     [Token(Token = "0x6000072")]
     [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000", Slot = "6")]
     public void PrepareRender(FeatureContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000072 token=0x6000072 RVA=0x6C2000");
+        // Reimplemented token=0x06000072 nativeRVA=0x6C2000.
+        // Evidence: evidence/renderstack-camera-renderer-native.json.
     }
 
     [Token(Token = "0x6000073")]
     [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000", Slot = "8")]
     public void NotifySizeChanged()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000073 token=0x6000073 RVA=0x6C2000");
+        // Reimplemented token=0x06000073 nativeRVA=0x6C2000.
+        // Evidence: evidence/renderstack-camera-renderer-native.json.
     }
 
     [Token(Token = "0x6000074")]
     [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
     public EmptyAntialiasing()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000074 token=0x6000074 RVA=0x6C2000");
+        // Reimplemented token=0x06000074 nativeRVA=0x6C2000.
+        // Evidence: evidence/renderstack-camera-renderer-native.json.
     }
 }

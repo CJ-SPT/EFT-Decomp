@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// REIMPLEMENTED GAME SOURCE. Native-backed camera keyword scope and command-buffer lifetime.
+// Evidence: evidence/renderstack-feature-context-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -42,41 +42,79 @@ internal sealed class CameraScope : IDisposable
     [Address(RVA = "0x4A87300", Offset = "0x4A85D00", VA = "0x184A87300")]
     public CameraScope(Camera camera)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600199E token=0x600199E RVA=0x4A87300");
+        // Reimplemented token=0x0600199E nativeRVA=0x4A87300.
+        // Evidence: evidence/renderstack-feature-context-recovery.json.
+        _camera = camera;
+        _beforeGBuffer = new CommandBuffer { name = "[rs] Camera Shader State (Deferred)" };
+        _beforeForwardOpaque = new CommandBuffer { name = "[rs] Camera Shader State (Forward)" };
+        _camera.AddCommandBuffer(CameraEvent.BeforeGBuffer, _beforeGBuffer);
+        _camera.AddCommandBuffer(CameraEvent.BeforeForwardOpaque, _beforeForwardOpaque);
+        RebuildBuffers();
     }
 
     [Token(Token = "0x600199F")]
     [Address(RVA = "0x4A87580", Offset = "0x4A85F80", VA = "0x184A87580")]
     public void SetTemporalKeywords(bool taaEnabled, bool dlssEnabled)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600199F token=0x600199F RVA=0x4A87580");
+        // Reimplemented token=0x0600199F nativeRVA=0x4A87580.
+        // Evidence: evidence/renderstack-feature-context-recovery.json.
+        if (_taaEnabled != taaEnabled || _dlssEnabled != dlssEnabled)
+        {
+            _taaEnabled = taaEnabled;
+            _dlssEnabled = dlssEnabled;
+            RebuildBuffers();
+        }
     }
 
     [Token(Token = "0x60019A0")]
     [Address(RVA = "0x4A875D0", Offset = "0x4A85FD0", VA = "0x184A875D0", Slot = "4")]
     public void Dispose()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019A0 token=0x60019A0 RVA=0x4A875D0");
+        // Reimplemented token=0x060019A0 nativeRVA=0x4A875D0.
+        // Evidence: evidence/renderstack-feature-context-recovery.json.
+        if (_camera)
+        {
+            _camera.RemoveCommandBuffer(CameraEvent.BeforeGBuffer, _beforeGBuffer);
+            _camera.RemoveCommandBuffer(CameraEvent.BeforeForwardOpaque, _beforeForwardOpaque);
+        }
+        _beforeGBuffer.Dispose();
+        _beforeForwardOpaque.Dispose();
     }
 
     [Token(Token = "0x60019A1")]
     [Address(RVA = "0x4A87700", Offset = "0x4A86100", VA = "0x184A87700")]
     private void RebuildBuffers()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019A1 token=0x60019A1 RVA=0x4A87700");
+        // Reimplemented token=0x060019A1 nativeRVA=0x4A87700.
+        // Evidence: evidence/renderstack-feature-context-recovery.json.
+        FillBuffer(_beforeGBuffer);
+        FillBuffer(_beforeForwardOpaque);
     }
 
     [Token(Token = "0x60019A2")]
     [Address(RVA = "0x4A87730", Offset = "0x4A86130", VA = "0x184A87730")]
     private void FillBuffer(CommandBuffer commandBuffer)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019A2 token=0x60019A2 RVA=0x4A87730");
+        // Reimplemented token=0x060019A2 nativeRVA=0x4A87730.
+        // Evidence: evidence/renderstack-feature-context-recovery.json.
+        commandBuffer.Clear();
+        SetKeyword(commandBuffer, TaaKeyword, _taaEnabled);
+        SetKeyword(commandBuffer, DlssKeyword, _dlssEnabled);
     }
 
     [Token(Token = "0x60019A3")]
     [Address(RVA = "0xC01590", Offset = "0xBFFF90", VA = "0x180C01590")]
     private static void SetKeyword(CommandBuffer commandBuffer, string keyword, bool enabled)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019A3 token=0x60019A3 RVA=0xC01590");
+        // Reimplemented token=0x060019A3 nativeRVA=0xC01590.
+        // Evidence: evidence/renderstack-feature-context-recovery.json.
+        if (enabled)
+        {
+            commandBuffer.EnableShaderKeyword(keyword);
+        }
+        else
+        {
+            commandBuffer.DisableShaderKeyword(keyword);
+        }
     }
 }

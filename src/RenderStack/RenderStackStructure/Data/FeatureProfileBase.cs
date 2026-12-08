@@ -1,5 +1,5 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+// REIMPLEMENTED GAME SOURCE. Native-backed feature profile factory with retained reviewed leaf.
+// Evidence: evidence/renderstack-feature-set-recovery.json; evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -37,13 +37,18 @@ public abstract class FeatureProfileBase : ScriptableObject
     public static T Create<T>(CameraPurpose cameraPurpose)
         where T : FeatureProfileBase
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001867 token=0x6001867 RVA=unavailable");
+        // Reimplemented token=0x06001867; native variants in evidence/renderstack-feature-set-native.json.
+        // Evidence: evidence/renderstack-feature-set-recovery.json.
+        T profile = ScriptableObject.CreateInstance<T>();
+        profile._cameraPurpose = cameraPurpose;
+        return profile;
     }
 
     [Token(Token = "0x6001868")]
     [Address(RVA = "0x9624C0", Offset = "0x960EC0", VA = "0x1809624C0")]
     protected FeatureProfileBase()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001868 token=0x6001868 RVA=0x9624C0");
+        // Reimplemented token=0x06001868; native variants in evidence/renderstack-feature-set-native.json.
+        // Evidence: evidence/renderstack-feature-set-recovery.json.
     }
 }

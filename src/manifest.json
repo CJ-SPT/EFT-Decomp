@@ -67484,7 +67484,7 @@
           }
         ],
         "metadataModuleTypeOmitted": 1,
-        "verifiedUnrecoveredMethodMarkers": 4290,
+        "verifiedUnrecoveredMethodMarkers": 4178,
         "forcedTypeExports": [
           "Microsoft.CodeAnalysis.EmbeddedAttribute",
           "System.Runtime.CompilerServices.IsUnmanagedAttribute",
@@ -67492,8 +67492,8 @@
         ],
         "forcedMemberExports": [],
         "duplicateMarkerOccurrences": 0,
-        "reviewedMemberCount": 2306,
-        "fullyReviewedTypeCount": 67
+        "reviewedMemberCount": 2418,
+        "fullyReviewedTypeCount": 83
       },
       "preservedReasons": {
         "abstract-or-interface": 266,
@@ -67539,6 +67539,7 @@
         "RenderStackStructure/Core/CameraConstant.cs",
         "RenderStackStructure/Core/CameraConstantBuffer.cs",
         "RenderStackStructure/Core/CameraRenderer.cs",
+        "RenderStackStructure/Core/CameraScope.cs",
         "RenderStackStructure/Core/CameraTarget.cs",
         "RenderStackStructure/Core/Collections/AabbStreams.cs",
         "RenderStackStructure/Core/Collections/ConstantBuffer.cs",
@@ -67557,6 +67558,10 @@
         "RenderStackStructure/Core/DynamicRenderTarget.cs",
         "RenderStackStructure/Core/EmptyPresenter.cs",
         "RenderStackStructure/Core/FeatureContext.cs",
+        "RenderStackStructure/Core/FeatureSet.cs",
+        "RenderStackStructure/Core/IFeature.cs",
+        "RenderStackStructure/Core/IFeatureRenderer.cs",
+        "RenderStackStructure/Core/IImageEffect.cs",
         "RenderStackStructure/Core/ImageEffectContext.cs",
         "RenderStackStructure/Core/ImageEffects.cs",
         "RenderStackStructure/Core/InjectionEventData.cs",
@@ -67578,6 +67583,8 @@
         "RenderStackStructure/Data/CameraInfo.cs",
         "RenderStackStructure/Data/CameraOutputSettings.cs",
         "RenderStackStructure/Data/CameraOutputSettingsPair.cs",
+        "RenderStackStructure/Data/CameraPurpose.cs",
+        "RenderStackStructure/Data/CameraType.cs",
         "RenderStackStructure/Data/FeatureProfileBase.cs",
         "RenderStackStructure/Data/ImageEffectProfileBase.cs",
         "RenderStackStructure/Data/Profile.cs",
@@ -67607,6 +67614,8 @@
         "RenderStackStructure/DistortionStructure/DistortRenderer.cs",
         "RenderStackStructure/DistortionStructure/Distortion.cs",
         "RenderStackStructure/DistortionStructure/DistortionProfile.cs",
+        "RenderStackStructure/EmptyAntialiasing.cs",
+        "RenderStackStructure/EmptyAntialiasingSettings.cs",
         "RenderStackStructure/EmptyUpscaler.cs",
         "RenderStackStructure/EmptyUpscalerSettings.cs",
         "RenderStackStructure/EyeBurnStructure/EyeBurnSpot.cs",
@@ -67818,6 +67827,7 @@
         "RenderStackStructure/Utils/GpuCopyRange.cs",
         "RenderStackStructure/Utils/GpuCopyRangeBuilder.cs",
         "RenderStackStructure/Utils/HaltonSeq.cs",
+        "RenderStackStructure/Utils/ProfilerMarkers.cs",
         "RenderStackStructure/Utils/RenderStackUtils.cs",
         "RenderStackStructure/Utils/SortedIndexDiffJob.cs",
         "RenderStackStructure/Utils/TargetPool.cs",
@@ -68164,6 +68174,78 @@
           ],
           "status": "managed-verified"
         },
+        "0x0600006E": {
+          "dummyToken": "0x0600006E",
+          "sourceFile": "RenderStackStructure/AntialiasingSettings.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600006F": {
+          "dummyToken": "0x0600006F",
+          "sourceFile": "RenderStackStructure/EmptyAntialiasing.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000070": {
+          "dummyToken": "0x06000070",
+          "sourceFile": "RenderStackStructure/EmptyAntialiasing.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000071": {
+          "dummyToken": "0x06000071",
+          "sourceFile": "RenderStackStructure/EmptyAntialiasing.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000072": {
+          "dummyToken": "0x06000072",
+          "sourceFile": "RenderStackStructure/EmptyAntialiasing.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000073": {
+          "dummyToken": "0x06000073",
+          "sourceFile": "RenderStackStructure/EmptyAntialiasing.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000074": {
+          "dummyToken": "0x06000074",
+          "sourceFile": "RenderStackStructure/EmptyAntialiasing.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000075": {
+          "dummyToken": "0x06000075",
+          "sourceFile": "RenderStackStructure/EmptyAntialiasingSettings.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000076": {
+          "dummyToken": "0x06000076",
+          "sourceFile": "RenderStackStructure/EmptyAntialiasingSettings.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
         "0x0600007C": {
           "dummyToken": "0x0600007C",
           "sourceFile": "RenderStackStructure/EmptyUpscaler.cs",
@@ -68252,6 +68334,22 @@
           ],
           "status": "managed-verified"
         },
+        "0x06000087": {
+          "dummyToken": "0x06000087",
+          "sourceFile": "RenderStackStructure/EmptyUpscalerSettings.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000088": {
+          "dummyToken": "0x06000088",
+          "sourceFile": "RenderStackStructure/EmptyUpscalerSettings.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
         "0x0600008D": {
           "dummyToken": "0x0600008D",
           "sourceFile": "RenderStackStructure/IUpscaler.cs",
@@ -68265,6 +68363,14 @@
           "sourceFile": "RenderStackStructure/UpscalerSettings.cs",
           "evidence": [
             "evidence/renderstack-leaf-accessors-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000096": {
+          "dummyToken": "0x06000096",
+          "sourceFile": "RenderStackStructure/UpscalerSettings.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
           ],
           "status": "managed-verified"
         },
@@ -81628,6 +81734,22 @@
           ],
           "status": "managed-verified"
         },
+        "0x06001292": {
+          "dummyToken": "0x06001292",
+          "sourceFile": "RenderStackStructure/Utils/ProfilerMarkers.cs",
+          "evidence": [
+            "evidence/renderstack-image-effects-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001293": {
+          "dummyToken": "0x06001293",
+          "sourceFile": "RenderStackStructure/Utils/ProfilerMarkers.cs",
+          "evidence": [
+            "evidence/renderstack-image-effects-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
         "0x060012A4": {
           "dummyToken": "0x060012A4",
           "sourceFile": "RenderStackStructure/Utils/RenderStackUtils.cs",
@@ -83620,6 +83742,14 @@
           ],
           "status": "managed-verified"
         },
+        "0x06001851": {
+          "dummyToken": "0x06001851",
+          "sourceFile": "RenderStackStructure/Data/CameraInfo.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
         "0x06001852": {
           "dummyToken": "0x06001852",
           "sourceFile": "RenderStackStructure/Data/CameraOutputSettings.cs",
@@ -83668,6 +83798,30 @@
           ],
           "status": "managed-verified"
         },
+        "0x06001858": {
+          "dummyToken": "0x06001858",
+          "sourceFile": "RenderStackStructure/Data/CameraOutputSettings.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001859": {
+          "dummyToken": "0x06001859",
+          "sourceFile": "RenderStackStructure/Data/CameraOutputSettings.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600185A": {
+          "dummyToken": "0x0600185A",
+          "sourceFile": "RenderStackStructure/Data/CameraOutputSettings.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
         "0x0600185B": {
           "dummyToken": "0x0600185B",
           "sourceFile": "RenderStackStructure/Data/CameraOutputSettingsPair.cs",
@@ -83684,11 +83838,59 @@
           ],
           "status": "managed-verified"
         },
+        "0x0600185E": {
+          "dummyToken": "0x0600185E",
+          "sourceFile": "RenderStackStructure/Data/CameraPurpose.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600185F": {
+          "dummyToken": "0x0600185F",
+          "sourceFile": "RenderStackStructure/Data/CameraPurpose.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001860": {
+          "dummyToken": "0x06001860",
+          "sourceFile": "RenderStackStructure/Data/CameraPurpose.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001861": {
+          "dummyToken": "0x06001861",
+          "sourceFile": "RenderStackStructure/Data/CameraType.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
         "0x06001865": {
           "dummyToken": "0x06001865",
           "sourceFile": "RenderStackStructure/Data/FeatureProfileBase.cs",
           "evidence": [
             "evidence/renderstack-leaf-accessors-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001867": {
+          "dummyToken": "0x06001867",
+          "sourceFile": "RenderStackStructure/Data/FeatureProfileBase.cs",
+          "evidence": [
+            "evidence/renderstack-feature-set-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001868": {
+          "dummyToken": "0x06001868",
+          "sourceFile": "RenderStackStructure/Data/FeatureProfileBase.cs",
+          "evidence": [
+            "evidence/renderstack-feature-set-recovery.json"
           ],
           "status": "managed-verified"
         },
@@ -83804,11 +84006,187 @@
           ],
           "status": "managed-verified"
         },
+        "0x06001895": {
+          "dummyToken": "0x06001895",
+          "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+          "evidence": [
+            "evidence/renderstack-feature-set-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001896": {
+          "dummyToken": "0x06001896",
+          "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+          "evidence": [
+            "evidence/renderstack-feature-set-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001897": {
+          "dummyToken": "0x06001897",
+          "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+          "evidence": [
+            "evidence/renderstack-feature-set-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001898": {
+          "dummyToken": "0x06001898",
+          "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+          "evidence": [
+            "evidence/renderstack-feature-set-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001899": {
+          "dummyToken": "0x06001899",
+          "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+          "evidence": [
+            "evidence/renderstack-feature-set-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600189A": {
+          "dummyToken": "0x0600189A",
+          "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+          "evidence": [
+            "evidence/renderstack-feature-set-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600189B": {
+          "dummyToken": "0x0600189B",
+          "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+          "evidence": [
+            "evidence/renderstack-feature-set-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600189C": {
+          "dummyToken": "0x0600189C",
+          "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+          "evidence": [
+            "evidence/renderstack-feature-set-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600189D": {
+          "dummyToken": "0x0600189D",
+          "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+          "evidence": [
+            "evidence/renderstack-feature-set-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600189E": {
+          "dummyToken": "0x0600189E",
+          "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+          "evidence": [
+            "evidence/renderstack-feature-set-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600189F": {
+          "dummyToken": "0x0600189F",
+          "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+          "evidence": [
+            "evidence/renderstack-feature-set-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060018A0": {
+          "dummyToken": "0x060018A0",
+          "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+          "evidence": [
+            "evidence/renderstack-feature-set-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060018A1": {
+          "dummyToken": "0x060018A1",
+          "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+          "evidence": [
+            "evidence/renderstack-feature-set-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060018A2": {
+          "dummyToken": "0x060018A2",
+          "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+          "evidence": [
+            "evidence/renderstack-feature-set-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060018A3": {
+          "dummyToken": "0x060018A3",
+          "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+          "evidence": [
+            "evidence/renderstack-feature-set-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060018A4": {
+          "dummyToken": "0x060018A4",
+          "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+          "evidence": [
+            "evidence/renderstack-feature-set-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060018A5": {
+          "dummyToken": "0x060018A5",
+          "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+          "evidence": [
+            "evidence/renderstack-feature-set-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060018A6": {
+          "dummyToken": "0x060018A6",
+          "sourceFile": "RenderStackStructure/Core/FeatureSet.cs",
+          "evidence": [
+            "evidence/renderstack-feature-set-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060018AB": {
+          "dummyToken": "0x060018AB",
+          "sourceFile": "RenderStackStructure/Core/IFeature.cs",
+          "evidence": [
+            "evidence/renderstack-feature-set-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060018BA": {
+          "dummyToken": "0x060018BA",
+          "sourceFile": "RenderStackStructure/Core/IImageEffect.cs",
+          "evidence": [
+            "evidence/renderstack-image-effects-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
         "0x060018BB": {
           "dummyToken": "0x060018BB",
           "sourceFile": "RenderStackStructure/Core/ImageEffectContext.cs",
           "evidence": [
             "evidence/renderstack-leaf-accessors-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060018BC": {
+          "dummyToken": "0x060018BC",
+          "sourceFile": "RenderStackStructure/Core/ImageEffectContext.cs",
+          "evidence": [
+            "evidence/renderstack-image-effects-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060018BD": {
+          "dummyToken": "0x060018BD",
+          "sourceFile": "RenderStackStructure/Core/ImageEffectContext.cs",
+          "evidence": [
+            "evidence/renderstack-image-effects-recovery.json"
           ],
           "status": "managed-verified"
         },
@@ -83820,6 +84198,14 @@
           ],
           "status": "managed-verified"
         },
+        "0x060018BF": {
+          "dummyToken": "0x060018BF",
+          "sourceFile": "RenderStackStructure/Core/ImageEffectContext.cs",
+          "evidence": [
+            "evidence/renderstack-image-effects-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
         "0x060018C0": {
           "dummyToken": "0x060018C0",
           "sourceFile": "RenderStackStructure/Core/ImageEffectContext.cs",
@@ -83828,11 +84214,123 @@
           ],
           "status": "managed-verified"
         },
+        "0x060018C1": {
+          "dummyToken": "0x060018C1",
+          "sourceFile": "RenderStackStructure/Core/ImageEffectContext.cs",
+          "evidence": [
+            "evidence/renderstack-image-effects-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060018C2": {
+          "dummyToken": "0x060018C2",
+          "sourceFile": "RenderStackStructure/Core/ImageEffectContext.cs",
+          "evidence": [
+            "evidence/renderstack-image-effects-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060018C3": {
+          "dummyToken": "0x060018C3",
+          "sourceFile": "RenderStackStructure/Core/ImageEffectContext.cs",
+          "evidence": [
+            "evidence/renderstack-image-effects-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060018C4": {
+          "dummyToken": "0x060018C4",
+          "sourceFile": "RenderStackStructure/Core/ImageEffectContext.cs",
+          "evidence": [
+            "evidence/renderstack-image-effects-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060018C5": {
+          "dummyToken": "0x060018C5",
+          "sourceFile": "RenderStackStructure/Core/ImageEffectContext.cs",
+          "evidence": [
+            "evidence/renderstack-image-effects-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
         "0x060018C6": {
           "dummyToken": "0x060018C6",
           "sourceFile": "RenderStackStructure/Core/ImageEffects.cs",
           "evidence": [
             "evidence/renderstack-leaf-accessors-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060018C7": {
+          "dummyToken": "0x060018C7",
+          "sourceFile": "RenderStackStructure/Core/ImageEffects.cs",
+          "evidence": [
+            "evidence/renderstack-image-effects-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060018C8": {
+          "dummyToken": "0x060018C8",
+          "sourceFile": "RenderStackStructure/Core/ImageEffects.cs",
+          "evidence": [
+            "evidence/renderstack-image-effects-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060018C9": {
+          "dummyToken": "0x060018C9",
+          "sourceFile": "RenderStackStructure/Core/ImageEffects.cs",
+          "evidence": [
+            "evidence/renderstack-image-effects-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060018CA": {
+          "dummyToken": "0x060018CA",
+          "sourceFile": "RenderStackStructure/Core/ImageEffects.cs",
+          "evidence": [
+            "evidence/renderstack-image-effects-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060018CB": {
+          "dummyToken": "0x060018CB",
+          "sourceFile": "RenderStackStructure/Core/ImageEffects.cs",
+          "evidence": [
+            "evidence/renderstack-image-effects-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060018CC": {
+          "dummyToken": "0x060018CC",
+          "sourceFile": "RenderStackStructure/Core/ImageEffects.cs",
+          "evidence": [
+            "evidence/renderstack-image-effects-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060018CD": {
+          "dummyToken": "0x060018CD",
+          "sourceFile": "RenderStackStructure/Core/ImageEffects.cs",
+          "evidence": [
+            "evidence/renderstack-image-effects-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060018CE": {
+          "dummyToken": "0x060018CE",
+          "sourceFile": "RenderStackStructure/Core/ImageEffects.cs",
+          "evidence": [
+            "evidence/renderstack-image-effects-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060018CF": {
+          "dummyToken": "0x060018CF",
+          "sourceFile": "RenderStackStructure/Core/ImageEffects.cs",
+          "evidence": [
+            "evidence/renderstack-image-effects-recovery.json"
           ],
           "status": "managed-verified"
         },
@@ -84564,11 +85062,283 @@
           ],
           "status": "managed-verified"
         },
+        "0x06001981": {
+          "dummyToken": "0x06001981",
+          "sourceFile": "RenderStackStructure/Core/CameraRenderer.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001982": {
+          "dummyToken": "0x06001982",
+          "sourceFile": "RenderStackStructure/Core/CameraRenderer.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001983": {
+          "dummyToken": "0x06001983",
+          "sourceFile": "RenderStackStructure/Core/CameraRenderer.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
         "0x06001984": {
           "dummyToken": "0x06001984",
           "sourceFile": "RenderStackStructure/Core/CameraRenderer.cs",
           "evidence": [
             "evidence/renderstack-leaf-accessors-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001985": {
+          "dummyToken": "0x06001985",
+          "sourceFile": "RenderStackStructure/Core/CameraRenderer.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001986": {
+          "dummyToken": "0x06001986",
+          "sourceFile": "RenderStackStructure/Core/CameraRenderer.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001987": {
+          "dummyToken": "0x06001987",
+          "sourceFile": "RenderStackStructure/Core/CameraRenderer.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001988": {
+          "dummyToken": "0x06001988",
+          "sourceFile": "RenderStackStructure/Core/CameraRenderer.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001989": {
+          "dummyToken": "0x06001989",
+          "sourceFile": "RenderStackStructure/Core/CameraRenderer.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600198A": {
+          "dummyToken": "0x0600198A",
+          "sourceFile": "RenderStackStructure/Core/CameraRenderer.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600198B": {
+          "dummyToken": "0x0600198B",
+          "sourceFile": "RenderStackStructure/Core/CameraRenderer.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600198C": {
+          "dummyToken": "0x0600198C",
+          "sourceFile": "RenderStackStructure/Core/CameraRenderer.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600198D": {
+          "dummyToken": "0x0600198D",
+          "sourceFile": "RenderStackStructure/Core/CameraRenderer.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600198E": {
+          "dummyToken": "0x0600198E",
+          "sourceFile": "RenderStackStructure/Core/CameraRenderer.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600198F": {
+          "dummyToken": "0x0600198F",
+          "sourceFile": "RenderStackStructure/Core/CameraRenderer.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001990": {
+          "dummyToken": "0x06001990",
+          "sourceFile": "RenderStackStructure/Core/CameraRenderer.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001991": {
+          "dummyToken": "0x06001991",
+          "sourceFile": "RenderStackStructure/Core/CameraRenderer.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001992": {
+          "dummyToken": "0x06001992",
+          "sourceFile": "RenderStackStructure/Core/CameraRenderer.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001993": {
+          "dummyToken": "0x06001993",
+          "sourceFile": "RenderStackStructure/Core/CameraRenderer.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001994": {
+          "dummyToken": "0x06001994",
+          "sourceFile": "RenderStackStructure/Core/CameraRenderer.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001995": {
+          "dummyToken": "0x06001995",
+          "sourceFile": "RenderStackStructure/Core/CameraRenderer.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001996": {
+          "dummyToken": "0x06001996",
+          "sourceFile": "RenderStackStructure/Core/CameraRenderer.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001997": {
+          "dummyToken": "0x06001997",
+          "sourceFile": "RenderStackStructure/Core/CameraRenderer.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001998": {
+          "dummyToken": "0x06001998",
+          "sourceFile": "RenderStackStructure/Core/CameraRenderer.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001999": {
+          "dummyToken": "0x06001999",
+          "sourceFile": "RenderStackStructure/Core/CameraRenderer.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600199A": {
+          "dummyToken": "0x0600199A",
+          "sourceFile": "RenderStackStructure/Core/CameraRenderer.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600199B": {
+          "dummyToken": "0x0600199B",
+          "sourceFile": "RenderStackStructure/Core/CameraRenderer.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600199C": {
+          "dummyToken": "0x0600199C",
+          "sourceFile": "RenderStackStructure/Core/CameraRenderer.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600199D": {
+          "dummyToken": "0x0600199D",
+          "sourceFile": "RenderStackStructure/Core/CameraRenderer.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600199E": {
+          "dummyToken": "0x0600199E",
+          "sourceFile": "RenderStackStructure/Core/CameraScope.cs",
+          "evidence": [
+            "evidence/renderstack-feature-context-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600199F": {
+          "dummyToken": "0x0600199F",
+          "sourceFile": "RenderStackStructure/Core/CameraScope.cs",
+          "evidence": [
+            "evidence/renderstack-feature-context-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060019A0": {
+          "dummyToken": "0x060019A0",
+          "sourceFile": "RenderStackStructure/Core/CameraScope.cs",
+          "evidence": [
+            "evidence/renderstack-feature-context-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060019A1": {
+          "dummyToken": "0x060019A1",
+          "sourceFile": "RenderStackStructure/Core/CameraScope.cs",
+          "evidence": [
+            "evidence/renderstack-feature-context-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060019A2": {
+          "dummyToken": "0x060019A2",
+          "sourceFile": "RenderStackStructure/Core/CameraScope.cs",
+          "evidence": [
+            "evidence/renderstack-feature-context-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060019A3": {
+          "dummyToken": "0x060019A3",
+          "sourceFile": "RenderStackStructure/Core/CameraScope.cs",
+          "evidence": [
+            "evidence/renderstack-feature-context-recovery.json"
           ],
           "status": "managed-verified"
         },
@@ -84617,6 +85387,142 @@
           "sourceFile": "RenderStackStructure/Core/FeatureContext.cs",
           "evidence": [
             "evidence/renderstack-leaf-accessors-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060019AA": {
+          "dummyToken": "0x060019AA",
+          "sourceFile": "RenderStackStructure/Core/FeatureContext.cs",
+          "evidence": [
+            "evidence/renderstack-feature-context-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060019AB": {
+          "dummyToken": "0x060019AB",
+          "sourceFile": "RenderStackStructure/Core/FeatureContext.cs",
+          "evidence": [
+            "evidence/renderstack-feature-context-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060019AC": {
+          "dummyToken": "0x060019AC",
+          "sourceFile": "RenderStackStructure/Core/FeatureContext.cs",
+          "evidence": [
+            "evidence/renderstack-feature-context-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060019AD": {
+          "dummyToken": "0x060019AD",
+          "sourceFile": "RenderStackStructure/Core/FeatureContext.cs",
+          "evidence": [
+            "evidence/renderstack-feature-context-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060019AE": {
+          "dummyToken": "0x060019AE",
+          "sourceFile": "RenderStackStructure/Core/FeatureContext.cs",
+          "evidence": [
+            "evidence/renderstack-feature-context-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060019AF": {
+          "dummyToken": "0x060019AF",
+          "sourceFile": "RenderStackStructure/Core/FeatureContext.cs",
+          "evidence": [
+            "evidence/renderstack-feature-context-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060019B0": {
+          "dummyToken": "0x060019B0",
+          "sourceFile": "RenderStackStructure/Core/FeatureContext.cs",
+          "evidence": [
+            "evidence/renderstack-feature-context-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060019B1": {
+          "dummyToken": "0x060019B1",
+          "sourceFile": "RenderStackStructure/Core/FeatureContext.cs",
+          "evidence": [
+            "evidence/renderstack-feature-context-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060019B2": {
+          "dummyToken": "0x060019B2",
+          "sourceFile": "RenderStackStructure/Core/FeatureContext.cs",
+          "evidence": [
+            "evidence/renderstack-feature-context-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060019B3": {
+          "dummyToken": "0x060019B3",
+          "sourceFile": "RenderStackStructure/Core/FeatureContext.cs",
+          "evidence": [
+            "evidence/renderstack-feature-context-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060019B4": {
+          "dummyToken": "0x060019B4",
+          "sourceFile": "RenderStackStructure/Core/FeatureContext.cs",
+          "evidence": [
+            "evidence/renderstack-feature-context-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060019B5": {
+          "dummyToken": "0x060019B5",
+          "sourceFile": "RenderStackStructure/Core/FeatureContext.cs",
+          "evidence": [
+            "evidence/renderstack-feature-context-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060019B6": {
+          "dummyToken": "0x060019B6",
+          "sourceFile": "RenderStackStructure/Core/FeatureContext.cs",
+          "evidence": [
+            "evidence/renderstack-feature-context-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060019B7": {
+          "dummyToken": "0x060019B7",
+          "sourceFile": "RenderStackStructure/Core/FeatureContext.cs",
+          "evidence": [
+            "evidence/renderstack-feature-context-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060019B8": {
+          "dummyToken": "0x060019B8",
+          "sourceFile": "RenderStackStructure/Core/FeatureContext.cs",
+          "evidence": [
+            "evidence/renderstack-feature-context-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060019B9": {
+          "dummyToken": "0x060019B9",
+          "sourceFile": "RenderStackStructure/Core/FeatureContext.cs",
+          "evidence": [
+            "evidence/renderstack-feature-context-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060019BB": {
+          "dummyToken": "0x060019BB",
+          "sourceFile": "RenderStackStructure/Core/IFeatureRenderer.cs",
+          "evidence": [
+            "evidence/renderstack-camera-renderer-recovery.json"
           ],
           "status": "managed-verified"
         },
@@ -89265,8 +90171,8 @@
     "nativeMethodsRepresented": 115600,
     "nativeFieldsRepresented": 99086,
     "reviewedAssemblyMethods": 210,
-    "reviewedMemberMethods": 10176,
-    "explicitUnrecoveredMethods": 99322,
+    "reviewedMemberMethods": 10288,
+    "explicitUnrecoveredMethods": 99210,
     "preservedDeclarationMethods": 5892,
     "generatedCsharpTypeDeclarations": 19153,
     "generatedIlOnlyTypeDeclarations": 51

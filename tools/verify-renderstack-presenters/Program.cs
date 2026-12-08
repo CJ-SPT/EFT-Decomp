@@ -840,6 +840,44 @@ internal static class Program
         Boundary.Reset();
     }
 
+    private static void DepthConversionEdges()
+    {
+        // Expected final depths follow CVTTSS2SI, wrapping +1, then Int32-to-float.
+        var cases = new (float Input, float Expected)[]
+        {
+            (float.NaN, -2147483648f),
+            (BitConverter.Int32BitsToSingle(0x7FC00001), -2147483648f),
+            (BitConverter.Int32BitsToSingle(unchecked((int)0xFFC00001)), -2147483648f),
+            (float.PositiveInfinity, -2147483648f),
+            (float.NegativeInfinity, -2147483648f),
+            (2147483648f, -2147483648f),
+            (-2147483904f, -2147483648f),
+            (2147483520f, 2147483520f),
+            (-2147483520f, -2147483520f),
+            (-1.9f, 0f),
+            (-0f, 1f),
+            (0.99f, 1f),
+            (1.999f, 2f),
+        };
+        foreach (var item in cases)
+        {
+            Camera camera = Camera(100, 200);
+            camera.Depth = item.Input;
+            var presenter = new SupersamplingPresenter(camera);
+            var upscaler = new Upscaler { Low = Target(400, 300), High = Target(100, 200) };
+            Boundary.Reset();
+            presenter.SetUpscaler(upscaler);
+            Camera output = Field<Camera>(Field<PresenterCamera>(presenter, "_presenterCamera"), "_presenterCamera");
+            Check(
+                BitConverter.SingleToInt32Bits(output.Depth) == BitConverter.SingleToInt32Bits(item.Expected),
+                "native depth conversion edge"
+            );
+            Check(Boundary.Calls.Count(c => c.Op == "Camera.depth.get") == 1, "depth getter read once");
+            presenter.Dispose();
+        }
+        Boundary.Reset();
+    }
+
     private static void Main()
     {
         Check((typeof(DisplayPresenter).Attributes & TypeAttributes.BeforeFieldInit) != 0, "display BeforeFieldInit");
@@ -859,6 +897,7 @@ internal static class Program
         Viewport();
         ViewportNumericsAndFailures();
         Supersampling();
+        DepthConversionEdges();
         Display();
         ActualDisplayIntegration();
         Console.WriteLine("RENDERSTACK_PRESENTERS_OK checks=" + checks);

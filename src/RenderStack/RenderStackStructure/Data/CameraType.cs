@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// REVIEWED RENDERER SUPPORT. Original identities retained; enclosing partial/abstract contracts stay explicit.
+// Evidence: evidence/renderstack-camera-renderer-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -16,6 +16,7 @@ public class CameraType : ScriptableObject
     [Address(RVA = "0x9624C0", Offset = "0x960EC0", VA = "0x1809624C0")]
     public CameraType()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001861 token=0x6001861 RVA=0x9624C0");
+        // Reimplemented token=0x06001861 nativeRVA=0x9624C0.
+        // Evidence: evidence/renderstack-camera-renderer-native.json.
     }
 }

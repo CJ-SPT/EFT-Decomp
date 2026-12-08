@@ -1,6 +1,6 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
-// Original Token/Address/FieldOffset attributes are retained for navigation.
+// RECOVERED GAME SOURCE. Original native-backed image-effect and profiler orchestration.
+// Evidence: evidence/renderstack-image-effects-recovery.json.
+// Original Token/Address/FieldOffset attributes and reviewed leaf comments are retained.
 
 using System;
 using System.Collections.Generic;
@@ -14,19 +14,23 @@ public static class ProfilerMarkers
 {
     [Token(Token = "0x4001267")]
     [FieldOffset(Offset = "0x0")]
-    private static readonly Dictionary<Type, (string Name, ProfilerMarker Marker)> Markers;
+    // Reimplemented token=0x06001293; implicit field initializer preserves BeforeFieldInit.
+    // Evidence: evidence/renderstack-image-effects-recovery.json.
+    private static readonly Dictionary<Type, (string Name, ProfilerMarker Marker)> Markers =
+        new Dictionary<Type, (string Name, ProfilerMarker Marker)>();
 
     [Token(Token = "0x6001292")]
     [Address(RVA = "0x4B76580", Offset = "0x4B74F80", VA = "0x184B76580")]
     public static (string, ProfilerMarker) Get(Type type)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001292 token=0x6001292 RVA=0x4B76580");
-    }
-
-    [Token(Token = "0x6001293")]
-    [Address(RVA = "0x4B76830", Offset = "0x4B75230", VA = "0x184B76830")]
-    static ProfilerMarkers()
-    {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001293 token=0x6001293 RVA=0x4B76830");
+        // Reimplemented token=0x06001292; native variants in evidence/renderstack-image-effects-native.json.
+        // Evidence: evidence/renderstack-image-effects-recovery.json.
+        if (!Markers.TryGetValue(type, out (string Name, ProfilerMarker Marker) result))
+        {
+            string name = "[rs] " + type.FullName;
+            result = (name, new ProfilerMarker(name));
+            Markers.Add(type, result);
+        }
+        return result;
     }
 }

@@ -1,5 +1,5 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+// REVIEWED RENDERER SUPPORT. Original identities retained; enclosing partial/abstract contracts stay explicit.
+// Evidence: evidence/renderstack-camera-renderer-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -74,6 +74,10 @@ public class CameraInfo
     [Address(RVA = "0x4A75B10", Offset = "0x4A74510", VA = "0x184A75B10")]
     public CameraInfo(Camera camera, CameraType cameraType, IPresenter presenter)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001851 token=0x6001851 RVA=0x4A75B10");
+        // Reimplemented token=0x06001851 nativeRVA=0x4A75B10.
+        // Evidence: evidence/renderstack-camera-renderer-native.json.
+        Camera__BackingField = camera;
+        CameraType__BackingField = cameraType;
+        Presenter__BackingField = presenter;
     }
 }

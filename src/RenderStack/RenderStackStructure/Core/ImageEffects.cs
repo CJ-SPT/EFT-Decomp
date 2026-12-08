@@ -1,6 +1,6 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
-// Original Token/Address/FieldOffset attributes are retained for navigation.
+// RECOVERED GAME SOURCE. Original native-backed image-effect and profiler orchestration.
+// Evidence: evidence/renderstack-image-effects-recovery.json.
+// Original Token/Address/FieldOffset attributes and reviewed leaf comments are retained.
 
 using System;
 using System.Collections.Generic;
@@ -24,11 +24,11 @@ public class ImageEffects
 
     [Token(Token = "0x4001896")]
     [FieldOffset(Offset = "0x20")]
-    private readonly List<IImageEffect> _imageEffects;
+    private readonly List<IImageEffect> _imageEffects = new List<IImageEffect>();
 
     [Token(Token = "0x4001897")]
     [FieldOffset(Offset = "0x28")]
-    private readonly Dictionary<Type, IImageEffect> _effectsByType;
+    private readonly Dictionary<Type, IImageEffect> _effectsByType = new Dictionary<Type, IImageEffect>(32);
 
     [Token(Token = "0x4001898")]
     [FieldOffset(Offset = "0x30")]
@@ -66,7 +66,12 @@ public class ImageEffects
     {
         [Token(Token = "0x60018C7")]
         [Address(RVA = "0x4A783D0", Offset = "0x4A76DD0", VA = "0x184A783D0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018C7 token=0x60018C7 RVA=0x4A783D0"); }
+        get
+        {
+            // Reimplemented token=0x060018C7; native variants in evidence/renderstack-image-effects-native.json.
+            // Evidence: evidence/renderstack-image-effects-recovery.json.
+            return "_imageEffects";
+        }
     }
 
     [Token(Token = "0x17000920")]
@@ -74,55 +79,147 @@ public class ImageEffects
     {
         [Token(Token = "0x60018C8")]
         [Address(RVA = "0x4A78410", Offset = "0x4A76E10", VA = "0x184A78410")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018C8 token=0x60018C8 RVA=0x4A78410"); }
+        get
+        {
+            // Reimplemented token=0x060018C8; native variants in evidence/renderstack-image-effects-native.json.
+            // Evidence: evidence/renderstack-image-effects-recovery.json.
+            foreach (IImageEffect effect in _imageEffects)
+            {
+                if (effect.IsEnabled)
+                {
+                    return true;
+                }
+            }
+            return false;
+        }
     }
 
     [Token(Token = "0x60018C9")]
     [Address(RVA = "0x4A78590", Offset = "0x4A76F90", VA = "0x184A78590")]
     public ImageEffects(FeatureContext featureContext, InjectionPoint injectionPoint)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018C9 token=0x60018C9 RVA=0x4A78590");
+        // Reimplemented token=0x060018C9; native variants in evidence/renderstack-image-effects-native.json.
+        // Evidence: evidence/renderstack-image-effects-recovery.json.
+        _featureContext = featureContext;
+        _injectionPoint = injectionPoint;
+        _commandBuffer = new CommandBuffer { name = "Image Effects" };
+        Context__BackingField = new ImageEffectContext(_featureContext, _commandBuffer, _injectionPoint);
+        CreateTextures();
+        _featureContext.AddCommandBuffer(_injectionPoint, _commandBuffer);
     }
 
     [Token(Token = "0x60018CA")]
     [Address(RVA = "0x4A78AB0", Offset = "0x4A774B0", VA = "0x184A78AB0")]
     public void Dispose()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018CA token=0x60018CA RVA=0x4A78AB0");
+        // Reimplemented token=0x060018CA; native variants in evidence/renderstack-image-effects-native.json.
+        // Evidence: evidence/renderstack-image-effects-recovery.json.
+        foreach (IImageEffect effect in _imageEffects)
+        {
+            effect.Dispose();
+        }
+        _imageEffects.Clear();
+        _effectsByType.Clear();
+        RenderStackStructure.Utils.RenderStackUtils.ReleaseAndDestroyRt(ref _tex1);
+        RenderStackStructure.Utils.RenderStackUtils.ReleaseAndDestroyRt(ref _tex2);
+        _featureContext.RemoveCommandBuffer(_injectionPoint, _commandBuffer);
+        _commandBuffer.Dispose();
     }
 
     [Token(Token = "0x60018CB")]
     [Address(RVA = "0x4A78D90", Offset = "0x4A77790", VA = "0x184A78D90")]
     public void NotifySizeChanged()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018CB token=0x60018CB RVA=0x4A78D90");
+        // Reimplemented token=0x060018CB; native variants in evidence/renderstack-image-effects-native.json.
+        // Evidence: evidence/renderstack-image-effects-recovery.json.
+        CreateTextures();
+        RenderTextureDescriptor descriptor = _featureContext.GetActiveTargetDescriptor(_injectionPoint);
+        Vector2Int size = new Vector2Int(descriptor.width, descriptor.height);
+        foreach (IImageEffect effect in _imageEffects)
+        {
+            effect.NotifySizeChanged(size);
+        }
     }
 
     [Token(Token = "0x60018CC")]
     [Address(RVA = "0x4A78FF0", Offset = "0x4A779F0", VA = "0x184A78FF0")]
     public void Add(IImageEffect imageEffect)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018CC token=0x60018CC RVA=0x4A78FF0");
+        // Reimplemented token=0x060018CC; native variants in evidence/renderstack-image-effects-native.json.
+        // Evidence: evidence/renderstack-image-effects-recovery.json.
+        _imageEffects.Add(imageEffect);
+        _effectsByType.Clear();
     }
 
     [Token(Token = "0x60018CD")]
     [Address(RVA = "0x4A790B0", Offset = "0x4A77AB0", VA = "0x184A790B0")]
     public IImageEffect Get(Type imageEffectType)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018CD token=0x60018CD RVA=0x4A790B0");
+        // Reimplemented token=0x060018CD; native variants in evidence/renderstack-image-effects-native.json.
+        // Evidence: evidence/renderstack-image-effects-recovery.json.
+        if (!_effectsByType.TryGetValue(imageEffectType, out IImageEffect result))
+        {
+            for (int i = 0; i < _imageEffects.Count; i++)
+            {
+                IImageEffect effect = _imageEffects[i];
+                if (imageEffectType.IsAssignableFrom(effect.GetType()))
+                {
+                    result = effect;
+                    break;
+                }
+            }
+            _effectsByType.Add(imageEffectType, result);
+        }
+        return result;
     }
 
     [Token(Token = "0x60018CE")]
     [Address(RVA = "0x4A79260", Offset = "0x4A77C60", VA = "0x184A79260")]
     public void Render()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018CE token=0x60018CE RVA=0x4A79260");
+        // Reimplemented token=0x060018CE; native variants in evidence/renderstack-image-effects-native.json.
+        // Evidence: evidence/renderstack-image-effects-recovery.json.
+        RenderTexture source = _tex1;
+        RenderTexture destination = _tex2;
+        _commandBuffer.Clear();
+        if (!HasEnabledEffects)
+        {
+            return;
+        }
+        _commandBuffer.Blit(_featureContext.GetCurrentActive(_injectionPoint), source);
+        foreach (IImageEffect effect in _imageEffects)
+        {
+            if (!effect.IsEnabled)
+            {
+                continue;
+            }
+            string name = RenderStackStructure.Utils.ProfilerMarkers.Get(effect.GetType()).Item1;
+            _commandBuffer.BeginSample(name);
+            Context.Prepare(source, destination);
+            RenderResult result = effect.Render(Context);
+            _commandBuffer.EndSample(name);
+            if (result != RenderResult.Skip)
+            {
+                RenderTexture temporary = destination;
+                destination = source;
+                source = temporary;
+            }
+        }
+        _commandBuffer.Blit(source, _featureContext.GetCameraTarget(_injectionPoint));
     }
 
     [Token(Token = "0x60018CF")]
     [Address(RVA = "0x4A79730", Offset = "0x4A78130", VA = "0x184A79730")]
     public void CreateTextures()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018CF token=0x60018CF RVA=0x4A79730");
+        // Reimplemented token=0x060018CF; native variants in evidence/renderstack-image-effects-native.json.
+        // Evidence: evidence/renderstack-image-effects-recovery.json.
+        RenderStackStructure.Utils.RenderStackUtils.ReleaseAndDestroyRt(ref _tex1);
+        RenderStackStructure.Utils.RenderStackUtils.ReleaseAndDestroyRt(ref _tex2);
+        RenderTextureDescriptor descriptor = _featureContext.GetActiveTargetDescriptor(_injectionPoint);
+        _tex1 = new RenderTexture(descriptor) { name = "ImgEffectsTex1" };
+        _tex2 = new RenderTexture(descriptor) { name = "ImgEffectsTex2" };
+        _tex1.Create();
+        _tex2.Create();
     }
 }

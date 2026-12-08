@@ -1,4 +1,4 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// REIMPLEMENTED GAME SOURCE. Native-backed feature context; original reviewed leaves retain their evidence.
 // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
@@ -146,84 +146,140 @@ public class FeatureContext
     {
         [Token(Token = "0x60019AA")]
         [Address(RVA = "0x4A87840", Offset = "0x4A86240", VA = "0x184A87840")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019AA token=0x60019AA RVA=0x4A87840"); }
+        get
+        {
+            // Reimplemented token=0x060019AA nativeRVA=0x4A87840.
+            // Evidence: evidence/renderstack-feature-context-recovery.json.
+            return _presenter.ScreenSize;
+        }
     }
 
     [Token(Token = "0x60019AB")]
     [Address(RVA = "0x4A87890", Offset = "0x4A86290", VA = "0x184A87890")]
     public FeatureContext(CameraInfo cameraInfo, RenderOrderProfile orderProfile, CameraOutputSettings outputSettings, IPresenter presenter)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019AB token=0x60019AB RVA=0x4A87890");
+        // Reimplemented token=0x060019AB nativeRVA=0x4A87890.
+        // Evidence: evidence/renderstack-feature-context-recovery.json.
+        CameraData__BackingField = new CameraConstantBuffer();
+        var cameraHandle = new UnityCameraHandle(cameraInfo.Camera);
+        _presenter = presenter;
+        _upscaler = new EmptyUpscaler();
+        _renderOrderManager = new RenderOrderManager(cameraHandle, orderProfile);
+        Camera__BackingField = cameraInfo.Camera;
+        CameraType__BackingField = cameraInfo.CameraType;
+        CameraName__BackingField = Camera.name;
+        TargetPool__BackingField = new TargetPool();
+        TargetFormat__BackingField = Camera.allowHDR ? RenderTextureFormat.ARGBHalf : RenderTextureFormat.ARGB32;
+        ApplySettings(outputSettings);
     }
 
     [Token(Token = "0x60019AC")]
     [Address(RVA = "0x4A87FF0", Offset = "0x4A869F0", VA = "0x184A87FF0")]
     public void Dispose()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019AC token=0x60019AC RVA=0x4A87FF0");
+        // Reimplemented token=0x060019AC nativeRVA=0x4A87FF0.
+        // Evidence: evidence/renderstack-feature-context-recovery.json.
+        _renderOrderManager.Clear();
+        CameraData.Dispose();
     }
 
     [Token(Token = "0x60019AD")]
     [Address(RVA = "0x710A20", Offset = "0x70F420", VA = "0x180710A20")]
     public void SetUpscaler(IUpscaler upscaler)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019AD token=0x60019AD RVA=0x710A20");
+        // Reimplemented token=0x060019AD nativeRVA=0x710A20.
+        // Evidence: evidence/renderstack-feature-context-recovery.json.
+        _upscaler = upscaler;
     }
 
     [Token(Token = "0x60019AE")]
     [Address(RVA = "0x4A880E0", Offset = "0x4A86AE0", VA = "0x184A880E0")]
     public void ApplySettings(CameraOutputSettings settings)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019AE token=0x60019AE RVA=0x4A880E0");
+        // Reimplemented token=0x060019AE nativeRVA=0x4A880E0.
+        // Evidence: evidence/renderstack-feature-context-recovery.json.
+        Camera.nearClipPlane = settings.NearPlane;
+        Camera.farClipPlane = settings.FarPlane;
+        Camera.clearFlags = settings.ClearFlags;
+        Camera.fieldOfView = settings.FOV;
+        Camera.orthographic = settings.IsOrthographic;
+        Camera.depth = settings.Depth;
     }
 
     [Token(Token = "0x60019AF")]
     [Address(RVA = "0x4A881A0", Offset = "0x4A86BA0", VA = "0x184A881A0")]
     public void PrepareRender()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019AF token=0x60019AF RVA=0x4A881A0");
+        // Reimplemented token=0x060019AF nativeRVA=0x4A881A0.
+        // Evidence: evidence/renderstack-feature-context-recovery.json.
+        TargetPool.Reset();
     }
 
     [Token(Token = "0x60019B0")]
     [Address(RVA = "0x4A881C0", Offset = "0x4A86BC0", VA = "0x184A881C0")]
     public void AddCommandBuffer(InjectionPoint point, CommandBuffer commandBuffer)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019B0 token=0x60019B0 RVA=0x4A881C0");
+        // Reimplemented token=0x060019B0 nativeRVA=0x4A881C0.
+        // Evidence: evidence/renderstack-feature-context-recovery.json.
+        commandBuffer.name = "[rs] " + commandBuffer.name;
+        _renderOrderManager.AddCommandBuffer(point, commandBuffer);
     }
 
     [Token(Token = "0x60019B1")]
     [Address(RVA = "0x4A882A0", Offset = "0x4A86CA0", VA = "0x184A882A0")]
     public void RemoveCommandBuffer(InjectionPoint point, CommandBuffer commandBuffer)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019B1 token=0x60019B1 RVA=0x4A882A0");
+        // Reimplemented token=0x060019B1 nativeRVA=0x4A882A0.
+        // Evidence: evidence/renderstack-feature-context-recovery.json.
+        _renderOrderManager.RemoveCommandBuffer(point, commandBuffer);
     }
 
     [Token(Token = "0x60019B2")]
     [Address(RVA = "0x4A88340", Offset = "0x4A86D40", VA = "0x184A88340")]
     public RenderTargetIdentifier GetCurrentActive(InjectionPoint injectionPoint)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019B2 token=0x60019B2 RVA=0x4A88340");
+        // Reimplemented token=0x060019B2 nativeRVA=0x4A88340.
+        // Evidence: evidence/renderstack-feature-context-recovery.json.
+        if (!_upscaler.IsEmpty() && _renderOrderManager.GetOrder(_upscaler.InjectionPoint) < _renderOrderManager.GetOrder(injectionPoint))
+        {
+            return _upscaler.HighResTarget;
+        }
+        return BuiltinRenderTextureType.CurrentActive;
     }
 
     [Token(Token = "0x60019B3")]
     [Address(RVA = "0x4A884B0", Offset = "0x4A86EB0", VA = "0x184A884B0")]
     public RenderTargetIdentifier GetCameraTarget(InjectionPoint injectionPoint)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019B3 token=0x60019B3 RVA=0x4A884B0");
+        // Reimplemented token=0x060019B3 nativeRVA=0x4A884B0.
+        // Evidence: evidence/renderstack-feature-context-recovery.json.
+        if (!_upscaler.IsEmpty() && _renderOrderManager.GetOrder(_upscaler.InjectionPoint) < _renderOrderManager.GetOrder(injectionPoint))
+        {
+            return _upscaler.HighResTarget;
+        }
+        return BuiltinRenderTextureType.CameraTarget;
     }
 
     [Token(Token = "0x60019B4")]
     [Address(RVA = "0x4A88620", Offset = "0x4A87020", VA = "0x184A88620")]
     public Vector2Int GetInputSize()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019B4 token=0x60019B4 RVA=0x4A88620");
+        // Reimplemented token=0x060019B4 nativeRVA=0x4A88620.
+        // Evidence: evidence/renderstack-feature-context-recovery.json.
+        return _upscaler.IsEmpty() ? ScreenSize : _upscaler.LowResTarget.Size;
     }
 
     [Token(Token = "0x60019B5")]
     [Address(RVA = "0x4A88710", Offset = "0x4A87110", VA = "0x184A88710")]
     public Vector2Int GetOutputSize(InjectionPoint injectionPoint)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019B5 token=0x60019B5 RVA=0x4A88710");
+        // Reimplemented token=0x060019B5 nativeRVA=0x4A88710.
+        // Evidence: evidence/renderstack-feature-context-recovery.json.
+        if (!_upscaler.IsEmpty() && _renderOrderManager.GetOrder(_upscaler.InjectionPoint) >= _renderOrderManager.GetOrder(injectionPoint))
+        {
+            return _upscaler.LowResTarget.Size;
+        }
+        return ScreenSize;
     }
 
     [Token(Token = "0x60019B6")]
@@ -235,27 +291,54 @@ public class FeatureContext
         out RenderTextureDescriptor descriptor
     )
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019B6 token=0x60019B6 RVA=0x4A88830");
+        // Reimplemented token=0x060019B6 nativeRVA=0x4A88830.
+        // Evidence: evidence/renderstack-feature-context-recovery.json.
+        source = GetCurrentActive(point);
+        destination = GetCameraTarget(point);
+        descriptor = GetActiveTargetDescriptor(point);
     }
 
     [Token(Token = "0x60019B7")]
     [Address(RVA = "0x4A88900", Offset = "0x4A87300", VA = "0x184A88900")]
     public RenderTextureDescriptor GetActiveTargetDescriptor(InjectionPoint injectionPoint)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019B7 token=0x60019B7 RVA=0x4A88900");
+        // Reimplemented token=0x060019B7 nativeRVA=0x4A88900.
+        // Evidence: evidence/renderstack-feature-context-recovery.json.
+        if (!_upscaler.IsEmpty())
+        {
+            return _renderOrderManager.GetOrder(_upscaler.InjectionPoint) < _renderOrderManager.GetOrder(injectionPoint)
+                ? _upscaler.HighResTarget.Descriptor
+                : GetTargetDescriptor(_upscaler.LowResTarget.Size);
+        }
+        return GetTargetDescriptor(ScreenSize.x, ScreenSize.y);
     }
 
     [Token(Token = "0x60019B8")]
     [Address(RVA = "0x4A88CC0", Offset = "0x4A876C0", VA = "0x184A88CC0")]
     private RenderTextureDescriptor GetTargetDescriptor(Vector2Int size)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019B8 token=0x60019B8 RVA=0x4A88CC0");
+        // Reimplemented token=0x060019B8 nativeRVA=0x4A88CC0.
+        // Evidence: evidence/renderstack-feature-context-recovery.json.
+        return GetTargetDescriptor(size.x, size.y);
     }
 
     [Token(Token = "0x60019B9")]
     [Address(RVA = "0x4A88E40", Offset = "0x4A87840", VA = "0x184A88E40")]
     private RenderTextureDescriptor GetTargetDescriptor(int width, int height, int depthBits = 24)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019B9 token=0x60019B9 RVA=0x4A88E40");
+        // Reimplemented token=0x060019B9 nativeRVA=0x4A88E40.
+        // Evidence: evidence/renderstack-feature-context-recovery.json.
+        return new RenderTextureDescriptor(width, height, TargetFormat, depthBits)
+        {
+            dimension = TextureDimension.Tex2D,
+            volumeDepth = 1,
+            shadowSamplingMode = ShadowSamplingMode.None,
+            vrUsage = VRTextureUsage.None,
+            msaaSamples = 1,
+            memoryless = RenderTextureMemoryless.None,
+            useMipMap = false,
+            autoGenerateMips = false,
+            enableRandomWrite = false,
+        };
     }
 }

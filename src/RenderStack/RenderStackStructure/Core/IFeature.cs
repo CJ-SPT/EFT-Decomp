@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// REIMPLEMENTED GAME SOURCE. Native-backed feature collection/iterator and default behavior.
+// Evidence: evidence/renderstack-feature-set-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -17,7 +17,8 @@ public interface IFeature
     [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000", Slot = "1")]
     void Initialize(IFeatureSet featureSet, ICameraRegistry cameraRegistry)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018AB token=0x60018AB RVA=0x6C2000");
+        // Reimplemented token=0x060018AB; native variants in evidence/renderstack-feature-set-native.json.
+        // Evidence: evidence/renderstack-feature-set-recovery.json.
     }
 
     [Token(Token = "0x60018AC")]

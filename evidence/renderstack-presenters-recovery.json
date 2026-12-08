@@ -20,8 +20,8 @@
   },
   "proofTool": {
     "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_presenters_recovery.py",
-    "bytes": 30009,
-    "sha256": "4fb9393119b0b845e4e839ea62c11b51f954d0220ef23c9bca8e85e0e390a8d9"
+    "bytes": 30515,
+    "sha256": "4cd65864f04cca9efdc5008c8fad0fb31eafe9964b7b25c1c35b40c96ede88d5"
   },
   "methods": [
     {
@@ -1096,8 +1096,8 @@
           "ownerEntryVA": "0x184A7D200"
         }
       ],
-      "body": "Detach();\n_upscaler = upscaler;\n_isUpscaling = !upscaler.IsEmpty();\nif (_isUpscaling)\n{\n    if (_presenterCamera == null)\n    {\n        _presenterCamera = new PresenterCamera(unchecked((int)_camera.depth + 1));\n    }\n    _presenterCamera.SetActive(true);\n    Render();\n}",
-      "sourceBodyNormalizedSha256": "5b4027e5116528a9cce44b1f0e7ecf9f1454e37d5a3065974aede26153c2e4f8",
+      "body": "Detach();\n_upscaler = upscaler;\n_isUpscaling = !upscaler.IsEmpty();\nif (_isUpscaling)\n{\n    if (_presenterCamera == null)\n    {\n        float depth = _camera.depth;\n                int order = depth >= -2147483648f && depth < 2147483648f ? (int)depth : int.MinValue;\n                _presenterCamera = new PresenterCamera(unchecked(order + 1));\n    }\n    _presenterCamera.SetActive(true);\n    Render();\n}",
+      "sourceBodyNormalizedSha256": "36edebbdd099e0aeb1a2b41ecc104e1db6b264fd62ada6a76912a276a853e600",
       "sourceRepresentation": "Original attributed managed method body.",
       "status": "managed-verified"
     },
@@ -1525,7 +1525,7 @@
     },
     {
       "sourceFile": "RenderStackStructure/Core/SupersamplingPresenter.cs",
-      "sha256": "858b90bd0724cd758785962f793630424baec2de64d5a52bba3a5347e6384102"
+      "sha256": "3dbdc1d71c6a864b1c207f3999c1c591b7ac64789564df55897e08ccff37aaeb"
     },
     {
       "sourceFile": "RenderStackStructure/Core/ViewportPresenter.cs",
@@ -1627,8 +1627,8 @@
     "fields": 27,
     "retainedContracts": {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-presenters\\final\\selected-contracts.json",
-      "bytes": 159398,
-      "sha256": "9c670dec9cf0329ca300b8a4987e7e2ef6bd23ee4afe36955a05878260c867f1"
+      "bytes": 159876,
+      "sha256": "9ba4e8b810d5f8b96abdf210cb0d55ff7bbcc8a54c07f0180b5a3ff704b81735"
     },
     "readerTemplate": {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
@@ -1647,8 +1647,8 @@
     },
     "verifierAssembly": {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackPresenters\\Release\\net9.0\\GameAssembly.RenderStackPresenters.Verification.dll",
-      "bytes": 55296,
-      "sha256": "73c68ba24fa97f073dfb3c3d556fc5b287960509ccdbafb8171b89da5a5e5549"
+      "bytes": 56320,
+      "sha256": "8ef060f2dfdfc5954a91571e053ad248a46b2fc1bdd4b4133774541001cf70de"
     },
     "cecil": {
       "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Mono.Cecil.dll",
@@ -1730,29 +1730,29 @@
       {
         "configuration": "Release",
         "status": "passed",
-        "checks": 1435,
+        "checks": 1461,
         "log": {
           "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-presenters\\final\\Release.log",
           "bytes": 38,
-          "sha256": "a6e5cd4b127aebcd7dabed33806c4a9ffc634cd84e0686fb6e8fb3a01af8ae30"
+          "sha256": "3f60d88017252ed87d8f9687051d3ff332b934345b58a8933fa05064ac30d630"
         }
       },
       {
         "configuration": "Debug",
         "status": "passed",
-        "checks": 1435,
+        "checks": 1461,
         "log": {
           "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-presenters\\final\\Debug.log",
           "bytes": 38,
-          "sha256": "a6e5cd4b127aebcd7dabed33806c4a9ffc634cd84e0686fb6e8fb3a01af8ae30"
+          "sha256": "3f60d88017252ed87d8f9687051d3ff332b934345b58a8933fa05064ac30d630"
         }
       }
     ],
     "sourceInputs": [
       {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_presenters_recovery.py",
-        "bytes": 30009,
-        "sha256": "4fb9393119b0b845e4e839ea62c11b51f954d0220ef23c9bca8e85e0e390a8d9"
+        "bytes": 30515,
+        "sha256": "4cd65864f04cca9efdc5008c8fad0fb31eafe9964b7b25c1c35b40c96ede88d5"
       },
       {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-presenters\\VerifyRenderStackPresenters.csproj",
@@ -1826,8 +1826,8 @@
       },
       {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\recover_renderstack_presenters.py",
-        "bytes": 11487,
-        "sha256": "84832554c94bb836c4d00d7b8257d1be223e5d6a6d0dc9497d57e2044a3e328f"
+        "bytes": 11621,
+        "sha256": "c57aae106efe3e1463898a781ac59d514f3197b35986af24918733d27d8bbff7"
       },
       {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_constant_buffer_dependencies.py",
@@ -1906,8 +1906,8 @@
       },
       {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\SupersamplingPresenter.cs",
-        "bytes": 4992,
-        "sha256": "858b90bd0724cd758785962f793630424baec2de64d5a52bba3a5347e6384102"
+        "bytes": 5126,
+        "sha256": "3dbdc1d71c6a864b1c207f3999c1c591b7ac64789564df55897e08ccff37aaeb"
       },
       {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\ViewportPresenter.cs",
@@ -1946,8 +1946,8 @@
       },
       {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-presenters\\Program.cs",
-        "bytes": 37686,
-        "sha256": "692a2d4f9d017d64df83836c62de50702f411703bf35e09859c52d1096b9cb9e"
+        "bytes": 39354,
+        "sha256": "99f7e4029f190f52780e1262cece279a416e33eca51a3ff6c96d1e24d554e5e9"
       },
       {
         "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Il2CppDummyDll.dll",
@@ -1998,7 +1998,7 @@
     "External recording fixtures establish caller-visible camera/viewport/buffer/lifetime and failure order only; GPU execution, engine validation and object destruction cascades remain dependencies.",
     "DynamicRenderTarget allocation/resizing/lifetime and RenderStackUtils.SafeDestroy implementation are separate recovery slices. This verifier only exercises their explicit presenter-facing field/size or recording boundary. CameraTarget is actual source.",
     "FeatureContext and InjectionPoint appear only in no-op signatures here; broader render-order/callback/shader/effects behavior is outside this proof.",
-    "Native float-to-int depth conversion and unchecked increment are preserved. Invalid/nonfinite/out-of-range depth conversions are not executed against the original native code; ordinary fractional/negative integer contracts and recovered static instructions establish the selected source operation.",
+    "Original CVTTSS2SI depth conversion uses Int32.MinValue for NaN/out-of-range before unchecked increment. Explicit source bounds preserve that instruction behavior on the current managed runtime, whose ordinary casts saturate differently. Managed edge checks cover both NaN signs/payloads, infinities, range boundaries and fractional values; the original native code is not executed.",
     "Registered external unconditional transfers end at exact original module API entries. Their dependencies are not silently promoted. Selected presenter native graphs have no language-specific EH handler; chained unwind data and all selected regions are retained."
   ]
 }

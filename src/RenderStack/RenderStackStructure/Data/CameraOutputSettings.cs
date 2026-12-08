@@ -1,5 +1,5 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+// REVIEWED RENDERER SUPPORT. Original identities retained; enclosing partial/abstract contracts stay explicit.
+// Evidence: evidence/renderstack-camera-renderer-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -15,17 +15,17 @@ public class CameraOutputSettings
     [Token(Token = "0x400186D")]
     [FieldOffset(Offset = "0x10")]
     [SerializeField]
-    private float _nearPlane;
+    private float _nearPlane = 0.3f;
 
     [Token(Token = "0x400186E")]
     [FieldOffset(Offset = "0x14")]
     [SerializeField]
-    private float _farPlane;
+    private float _farPlane = 1000f;
 
     [Token(Token = "0x400186F")]
     [FieldOffset(Offset = "0x18")]
     [SerializeField]
-    private float _fov;
+    private float _fov = 90f;
 
     [Token(Token = "0x4001870")]
     [FieldOffset(Offset = "0x1C")]
@@ -35,7 +35,7 @@ public class CameraOutputSettings
     [Token(Token = "0x4001871")]
     [FieldOffset(Offset = "0x20")]
     [SerializeField]
-    private CameraClearFlags _clearFlags;
+    private CameraClearFlags _clearFlags = CameraClearFlags.Skybox;
 
     [Token(Token = "0x4001872")]
     [FieldOffset(Offset = "0x24")]
@@ -124,20 +124,42 @@ public class CameraOutputSettings
     [Address(RVA = "0x4A75C10", Offset = "0x4A74610", VA = "0x184A75C10")]
     public CameraOutputSettings(Camera camera)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001858 token=0x6001858 RVA=0x4A75C10");
+        // Reimplemented token=0x06001858 nativeRVA=0x4A75C10.
+        // Evidence: evidence/renderstack-camera-renderer-native.json.
+        _nearPlane = camera.nearClipPlane;
+        _farPlane = camera.farClipPlane;
+        _fov = camera.fieldOfView;
+        _isOrthographic = camera.orthographic;
+        _clearFlags = camera.clearFlags;
+        float depth = camera.depth;
+        _depth = depth >= -2147483648f && depth < 2147483648f ? (int)depth : int.MinValue;
     }
 
     [Token(Token = "0x6001859")]
     [Address(RVA = "0x4A75F40", Offset = "0x4A74940", VA = "0x184A75F40")]
     public CameraOutputSettings(CameraOutputSettings other)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001859 token=0x6001859 RVA=0x4A75F40");
+        // Reimplemented token=0x06001859 nativeRVA=0x4A75F40.
+        // Evidence: evidence/renderstack-camera-renderer-native.json.
+        _nearPlane = other._nearPlane;
+        _farPlane = other._farPlane;
+        _fov = other._fov;
+        _isOrthographic = other._isOrthographic;
+        _clearFlags = other._clearFlags;
+        _depth = other._depth;
     }
 
     [Token(Token = "0x600185A")]
     [Address(RVA = "0x4A75FA0", Offset = "0x4A749A0", VA = "0x184A75FA0")]
     public CameraOutputSettings(float nearPlane, float farPlane, float fov, bool isOrthographic, CameraClearFlags clearFlags, int depth)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600185A token=0x600185A RVA=0x4A75FA0");
+        // Reimplemented token=0x0600185A nativeRVA=0x4A75FA0.
+        // Evidence: evidence/renderstack-camera-renderer-native.json.
+        _isOrthographic = isOrthographic;
+        _clearFlags = clearFlags;
+        _depth = depth;
+        _nearPlane = nearPlane;
+        _farPlane = farPlane;
+        _fov = fov;
     }
 }
