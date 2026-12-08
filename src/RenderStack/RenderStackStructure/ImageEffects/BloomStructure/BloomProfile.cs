@@ -1,6 +1,6 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
-// Original Token/Address/FieldOffset attributes are retained for navigation.
+// NATIVE-BACKED GAME SOURCE. Classic and Fast Bloom; original reviewed leaves retained.
+// Evidence: evidence/renderstack-bloom-pair-recovery.json; evidence/renderstack-bloom-pair-native.json.
+// Original Token/Address/FieldOffset attributes remain navigation identities.
 
 using System;
 using Il2CppDummyDll;
@@ -17,38 +17,38 @@ public class BloomProfile : ImageEffectProfile<Bloom>
     [Token(Token = "0x40005FB")]
     [FieldOffset(Offset = "0x28")]
     [SerializeField]
-    private BloomScreenBlendMode _screenBlendMode;
+    private BloomScreenBlendMode _screenBlendMode = BloomScreenBlendMode.Add;
 
     [Token(Token = "0x40005FC")]
     [FieldOffset(Offset = "0x2C")]
     [SerializeField]
-    private HDRBloomMode _hdr;
+    private HDRBloomMode _hdr = HDRBloomMode.Off;
 
     [Token(Token = "0x40005FD")]
     [FieldOffset(Offset = "0x30")]
     [SerializeField]
-    private float _sepBlurSpread;
+    private float _sepBlurSpread = 1.5f;
 
     [Token(Token = "0x40005FE")]
     [FieldOffset(Offset = "0x34")]
     [SerializeField]
-    private float _useSrcAlphaAsMask;
+    private float _useSrcAlphaAsMask = 0.5f;
 
     [Token(Token = "0x40005FF")]
     [FieldOffset(Offset = "0x38")]
     [SerializeField]
-    private float _bloomIntensity;
+    private float _bloomIntensity = 1f;
 
     [Token(Token = "0x4000600")]
     [FieldOffset(Offset = "0x3C")]
     [SerializeField]
-    private float _bloomThreshold;
+    private float _bloomThreshold = 0.5f;
 
     [Token(Token = "0x4000601")]
     [FieldOffset(Offset = "0x40")]
     [SerializeField]
     [Range(1f, 7f)]
-    private int _bloomBlurIterations;
+    private int _bloomBlurIterations = 2;
 
     [Token(Token = "0x4000602")]
     [FieldOffset(Offset = "0x48")]
@@ -199,13 +199,16 @@ public class BloomProfile : ImageEffectProfile<Bloom>
     [Address(RVA = "0x4AAA000", Offset = "0x4AA8A00", VA = "0x184AAA000", Slot = "6")]
     protected override Bloom CreateInternal(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000551 token=0x6000551 RVA=0x4AAA000");
+        // Reimplemented token=0x06000551; native variants in evidence/renderstack-bloom-pair-native.json.
+        // Evidence: evidence/renderstack-bloom-pair-recovery.json.
+        return new Bloom(context, this);
     }
 
     [Token(Token = "0x6000552")]
     [Address(RVA = "0x4AAA070", Offset = "0x4AA8A70", VA = "0x184AAA070")]
     public BloomProfile()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000552 token=0x6000552 RVA=0x4AAA070");
+        // Reimplemented token=0x06000552; native variants in evidence/renderstack-bloom-pair-native.json.
+        // Evidence: evidence/renderstack-bloom-pair-recovery.json.
     }
 }

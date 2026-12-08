@@ -1,5 +1,5 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+// NATIVE-BACKED GAME SOURCE. Optical filters; original reviewed leaves retained.
+// Evidence: evidence/renderstack-optical-filters-recovery.json; evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -29,19 +29,19 @@ public class HueFocusProfile : ImageEffectProfile<HueFocus>
     [FieldOffset(Offset = "0x34")]
     [SerializeField]
     [Range(1f, 180f)]
-    private float _range;
+    private float _range = 30f;
 
     [Token(Token = "0x4000360")]
     [FieldOffset(Offset = "0x38")]
     [SerializeField]
     [Range(0f, 1f)]
-    private float _boost;
+    private float _boost = 0.5f;
 
     [Token(Token = "0x4000361")]
     [FieldOffset(Offset = "0x3C")]
     [SerializeField]
     [Range(0f, 1f)]
-    private float _amount;
+    private float _amount = 1f;
 
     [Token(Token = "0x17000138")]
     public Shader Shader
@@ -112,13 +112,16 @@ public class HueFocusProfile : ImageEffectProfile<HueFocus>
     [Address(RVA = "0x4A1A000", Offset = "0x4A18A00", VA = "0x184A1A000", Slot = "6")]
     protected override HueFocus CreateInternal(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002F3 token=0x60002F3 RVA=0x4A1A000");
+        // Reimplemented token=0x060002F3; native variants in evidence/renderstack-optical-filters-native.json.
+        // Evidence: evidence/renderstack-optical-filters-recovery.json.
+        return new HueFocus(this);
     }
 
     [Token(Token = "0x60002F4")]
     [Address(RVA = "0x4A1A180", Offset = "0x4A18B80", VA = "0x184A1A180")]
     public HueFocusProfile()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002F4 token=0x60002F4 RVA=0x4A1A180");
+        // Reimplemented token=0x060002F4; native variants in evidence/renderstack-optical-filters-native.json.
+        // Evidence: evidence/renderstack-optical-filters-recovery.json.
     }
 }

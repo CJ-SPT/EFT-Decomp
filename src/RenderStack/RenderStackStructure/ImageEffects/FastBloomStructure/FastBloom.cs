@@ -1,12 +1,14 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
-// Original Token/Address/FieldOffset attributes are retained for navigation.
+// NATIVE-BACKED GAME SOURCE. Classic and Fast Bloom; original reviewed leaves retained.
+// Evidence: evidence/renderstack-bloom-pair-recovery.json; evidence/renderstack-bloom-pair-native.json.
+// Original Token/Address/FieldOffset attributes remain navigation identities.
 
 using System;
 using System.Runtime.CompilerServices;
 using Il2CppDummyDll;
 using RenderStackStructure.Core;
+using RenderStackStructure.Utils;
 using UnityEngine;
+using UnityEngine.Rendering;
 
 namespace RenderStackStructure.ImageEffects.FastBloomStructure;
 
@@ -15,11 +17,11 @@ public class FastBloom : IImageEffect
 {
     [Token(Token = "0x4000459")]
     [FieldOffset(Offset = "0x0")]
-    private static readonly int ParameterId;
+    private static readonly int ParameterId = Shader.PropertyToID("_Parameter");
 
     [Token(Token = "0x400045A")]
     [FieldOffset(Offset = "0x4")]
-    private static readonly int BloomId;
+    private static readonly int BloomId = Shader.PropertyToID("_Bloom");
 
     [Token(Token = "0x400045B")]
     [FieldOffset(Offset = "0x10")]
@@ -173,27 +175,81 @@ public class FastBloom : IImageEffect
     [Address(RVA = "0x4A23780", Offset = "0x4A22180", VA = "0x184A23780")]
     public FastBloom(FastBloomProfile profile)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003D0 token=0x60003D0 RVA=0x4A23780");
+        // Reimplemented token=0x060003D0; native variants in evidence/renderstack-bloom-pair-native.json.
+        // Evidence: evidence/renderstack-bloom-pair-recovery.json.
+        IsEnabled = profile.IsEnabled;
+        _profile = profile;
+        _material = new Material(_profile.Shader);
+        Intensity = profile.Intensity;
+        Threshold = profile.Threshold;
+        BlurSize = profile.BlurSize;
+        BlurIterations = profile.BlurIterations;
     }
 
     [Token(Token = "0x60003D1")]
     [Address(RVA = "0x4A238F0", Offset = "0x4A222F0", VA = "0x184A238F0", Slot = "7")]
     public void Dispose()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003D1 token=0x60003D1 RVA=0x4A238F0");
+        // Reimplemented token=0x060003D1; native variants in evidence/renderstack-bloom-pair-native.json.
+        // Evidence: evidence/renderstack-bloom-pair-recovery.json.
+        RenderStackUtils.SafeDestroy(_material);
     }
 
     [Token(Token = "0x60003D2")]
     [Address(RVA = "0x4A23950", Offset = "0x4A22350", VA = "0x184A23950", Slot = "6")]
     public RenderResult Render(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003D2 token=0x60003D2 RVA=0x4A23950");
+        // Reimplemented token=0x060003D2; native variants in evidence/renderstack-bloom-pair-native.json.
+        // Evidence: evidence/renderstack-bloom-pair-recovery.json.
+        if (!IsEnabled)
+        {
+            return RenderResult.Skip;
+        }
+        bool lowResolution = _profile.GetResolution == FastBloomProfile.Resolution.Low;
+        int divisor = lowResolution ? 4 : 2;
+        float widthModifier = lowResolution ? 0.5f : 1f;
+        float threshold = Threshold;
+        float blurSize = widthModifier * BlurSize;
+        float intensity = Intensity;
+        context.CommandBuffer.SetGlobalVector(ParameterId, new Vector4(blurSize, 0f, threshold, intensity));
+        context.Source.filterMode = FilterMode.Bilinear;
+        int width = context.Source.width / divisor;
+        int height = context.Source.height / divisor;
+        int current = context.TargetPool.Get();
+        context.CommandBuffer.GetTemporaryRT(current, width, height, 0, FilterMode.Bilinear);
+        context.CommandBuffer.Blit(context.Source, current, _material, 1);
+        FastBloomProfile.BlurType blurType = _profile.Blur;
+        for (int i = 0; i < BlurIterations; i++)
+        {
+            threshold = Threshold;
+            blurSize = widthModifier * BlurSize + i;
+            CommandBuffer commandBuffer = context.CommandBuffer;
+            intensity = Intensity;
+            commandBuffer.SetGlobalVector(ParameterId, new Vector4(blurSize, 0f, threshold, intensity));
+            int second = context.TargetPool.Get();
+            context.CommandBuffer.GetTemporaryRT(second, width, height, 0, FilterMode.Bilinear);
+            context.CommandBuffer.Blit(
+                (RenderTargetIdentifier)current,
+                second,
+                _material,
+                blurType == FastBloomProfile.BlurType.Standard ? 2 : 4
+            );
+            context.CommandBuffer.ReleaseTemporaryRT(current);
+            current = context.TargetPool.Get();
+            context.CommandBuffer.GetTemporaryRT(current, width, height, 0, FilterMode.Bilinear);
+            context.CommandBuffer.Blit(
+                (RenderTargetIdentifier)second,
+                current,
+                _material,
+                blurType == FastBloomProfile.BlurType.Standard ? 3 : 5
+            );
+            context.CommandBuffer.ReleaseTemporaryRT(second);
+        }
+        context.CommandBuffer.SetGlobalTexture(BloomId, current);
+        context.CommandBuffer.Blit(context.Source, context.Destination, _material, 0);
+        context.CommandBuffer.ReleaseTemporaryRT(current);
+        return RenderResult.Execute;
     }
 
-    [Token(Token = "0x60003D3")]
-    [Address(RVA = "0x4A24600", Offset = "0x4A23000", VA = "0x184A24600")]
-    static FastBloom()
-    {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003D3 token=0x60003D3 RVA=0x4A24600");
-    }
+    // Original initializer token=0x060003D3 nativeRVA=0x4A24600; field initializers preserve BeforeFieldInit.
 }

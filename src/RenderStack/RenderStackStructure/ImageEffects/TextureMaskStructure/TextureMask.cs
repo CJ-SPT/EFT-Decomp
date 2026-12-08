@@ -1,5 +1,5 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+// NATIVE-BACKED GAME SOURCE. Optical filters; original reviewed leaves retained.
+// Evidence: evidence/renderstack-optical-filters-recovery.json; evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -7,6 +7,7 @@ using System.Collections.Generic;
 using System.Runtime.CompilerServices;
 using Il2CppDummyDll;
 using RenderStackStructure.Core;
+using RenderStackStructure.Utils;
 using UnityEngine;
 
 namespace RenderStackStructure.ImageEffects.TextureMaskStructure;
@@ -25,31 +26,31 @@ public class TextureMask : IImageEffect
 
     [Token(Token = "0x4000211")]
     [FieldOffset(Offset = "0x0")]
-    private static readonly int _color;
+    private static readonly int _color = Shader.PropertyToID("_Color");
 
     [Token(Token = "0x4000212")]
     [FieldOffset(Offset = "0x4")]
-    private static readonly int _mask;
+    private static readonly int _mask = Shader.PropertyToID("_Mask");
 
     [Token(Token = "0x4000213")]
     [FieldOffset(Offset = "0x8")]
-    private static readonly int _invMaskSize;
+    private static readonly int _invMaskSize = Shader.PropertyToID("_InvMaskSize");
 
     [Token(Token = "0x4000214")]
     [FieldOffset(Offset = "0xC")]
-    private static readonly int _invAspect;
+    private static readonly int _invAspect = Shader.PropertyToID("_InvAspect");
 
     [Token(Token = "0x4000215")]
     [FieldOffset(Offset = "0x10")]
-    private static readonly int _overlay;
+    private static readonly int _overlay = Shader.PropertyToID("_OverlayMask");
 
     [Token(Token = "0x4000216")]
     [FieldOffset(Offset = "0x14")]
-    private static readonly int _invOverlaySize;
+    private static readonly int _invOverlaySize = Shader.PropertyToID("_InvOverlaySize");
 
     [Token(Token = "0x4000217")]
     [FieldOffset(Offset = "0x18")]
-    private static readonly int _cameraAspect;
+    private static readonly int _cameraAspect = Shader.PropertyToID("_CameraAspect");
 
     [Token(Token = "0x4000218")]
     [FieldOffset(Offset = "0x10")]
@@ -57,7 +58,7 @@ public class TextureMask : IImageEffect
 
     [Token(Token = "0x4000219")]
     [FieldOffset(Offset = "0x18")]
-    private readonly HashSet<ITextureMaskHolder> _textureMaskHolders;
+    private readonly HashSet<ITextureMaskHolder> _textureMaskHolders = new HashSet<ITextureMaskHolder>();
 
     [Token(Token = "0x400021A")]
     [FieldOffset(Offset = "0x20")]
@@ -86,10 +87,19 @@ public class TextureMask : IImageEffect
     {
         [Token(Token = "0x600019E")]
         [Address(RVA = "0x4A0B670", Offset = "0x4A0A070", VA = "0x184A0B670", Slot = "4")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600019E token=0x600019E RVA=0x4A0B670"); }
+        get
+        {
+            // Reimplemented token=0x0600019E; native variants in evidence/renderstack-optical-filters-native.json.
+            // Evidence: evidence/renderstack-optical-filters-recovery.json.
+            return _textureMaskHolders.Count > 0 || _hasOverlay;
+        }
         [Token(Token = "0x600019F")]
         [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000", Slot = "5")]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600019F token=0x600019F RVA=0x6C2000"); }
+        set
+        {
+            // Reimplemented token=0x0600019F; native variants in evidence/renderstack-optical-filters-native.json.
+            // Evidence: evidence/renderstack-optical-filters-recovery.json.
+        }
     }
 
     [Token(Token = "0x170000A4")]
@@ -107,7 +117,12 @@ public class TextureMask : IImageEffect
         [Token(Token = "0x60001A1")]
         [Address(RVA = "0x72C160", Offset = "0x72AB60", VA = "0x18072C160")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001A1 token=0x60001A1 RVA=0x72C160"); }
+        set
+        {
+            // Reimplemented token=0x060001A1; native variants in evidence/renderstack-optical-filters-native.json.
+            // Evidence: evidence/renderstack-optical-filters-recovery.json.
+            Mask__BackingField = value;
+        }
     }
 
     [Token(Token = "0x170000A5")]
@@ -137,48 +152,75 @@ public class TextureMask : IImageEffect
     [Address(RVA = "0x4A0B6D0", Offset = "0x4A0A0D0", VA = "0x184A0B6D0")]
     public TextureMask(ImageEffectContext context, TextureMaskProfile profile)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001A4 token=0x60001A4 RVA=0x4A0B6D0");
+        // Reimplemented token=0x060001A4; native variants in evidence/renderstack-optical-filters-native.json.
+        // Evidence: evidence/renderstack-optical-filters-recovery.json.
+        _profile = profile;
+        _material = new Material(_profile.Shader);
+        _camera = context.Camera;
+        ApplySettings();
     }
 
     [Token(Token = "0x60001A5")]
     [Address(RVA = "0x4A0B910", Offset = "0x4A0A310", VA = "0x184A0B910", Slot = "7")]
     public void Dispose()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001A5 token=0x60001A5 RVA=0x4A0B910");
+        // Reimplemented token=0x060001A5; native variants in evidence/renderstack-optical-filters-native.json.
+        // Evidence: evidence/renderstack-optical-filters-recovery.json.
+        RenderStackUtils.SafeDestroy(_material);
     }
 
     [Token(Token = "0x60001A6")]
     [Address(RVA = "0x4A0B970", Offset = "0x4A0A370", VA = "0x184A0B970")]
     public void TryToEnable(ITextureMaskHolder textureMaskHolder, bool on)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001A6 token=0x60001A6 RVA=0x4A0B970");
+        // Reimplemented token=0x060001A6; native variants in evidence/renderstack-optical-filters-native.json.
+        // Evidence: evidence/renderstack-optical-filters-recovery.json.
+        if (on)
+        {
+            _textureMaskHolders.Add(textureMaskHolder);
+        }
+        else
+        {
+            _textureMaskHolders.Remove(textureMaskHolder);
+        }
+        _material.ToggleKeyword(_textureMaskHolders.Count > 0, MaskKeyword);
     }
 
     [Token(Token = "0x60001A7")]
     [Address(RVA = "0x4A0BAA0", Offset = "0x4A0A4A0", VA = "0x184A0BAA0")]
     public void SetOverlay(Texture mask, float size)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001A7 token=0x60001A7 RVA=0x4A0BAA0");
+        // Reimplemented token=0x060001A7; native variants in evidence/renderstack-optical-filters-native.json.
+        // Evidence: evidence/renderstack-optical-filters-recovery.json.
+        _hasOverlay = mask && size > 0f && !float.IsInfinity(size);
+        _material.SetTexture(_overlay, _hasOverlay ? mask : null);
+        _material.SetFloat(_invOverlaySize, _hasOverlay ? 1f / size : 1f);
+        _material.ToggleKeyword(_hasOverlay, OverlayKeyword);
     }
 
     [Token(Token = "0x60001A8")]
     [Address(RVA = "0x4A0BCD0", Offset = "0x4A0A6D0", VA = "0x184A0BCD0")]
     public void ApplySettings()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001A8 token=0x60001A8 RVA=0x4A0BCD0");
+        // Reimplemented token=0x060001A8; native variants in evidence/renderstack-optical-filters-native.json.
+        // Evidence: evidence/renderstack-optical-filters-recovery.json.
+        _material.SetColor(_color, _profile.Color);
+        _material.SetTexture(_mask, Mask);
+        _material.SetFloat(_invMaskSize, Mask ? 1f / Size : 1f);
+        _material.SetFloat(_invAspect, Mask ? (float)Mask.height / Mask.width : 1f);
+        _material.SetFloat(_cameraAspect, _camera.aspect);
+        _material.ToggleKeyword(_profile.Stretch, StretchKeyword);
     }
 
     [Token(Token = "0x60001A9")]
     [Address(RVA = "0x4A0C1B0", Offset = "0x4A0ABB0", VA = "0x184A0C1B0", Slot = "6")]
     public RenderResult Render(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001A9 token=0x60001A9 RVA=0x4A0C1B0");
+        // Reimplemented token=0x060001A9; native variants in evidence/renderstack-optical-filters-native.json.
+        // Evidence: evidence/renderstack-optical-filters-recovery.json.
+        context.CommandBuffer.Blit(context.Source, context.Destination, _material);
+        return RenderResult.Execute;
     }
 
-    [Token(Token = "0x60001AA")]
-    [Address(RVA = "0x4A0C270", Offset = "0x4A0AC70", VA = "0x184A0C270")]
-    static TextureMask()
-    {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001AA token=0x60001AA RVA=0x4A0C270");
-    }
+    // Original initializer token=0x060001AA nativeRVA=0x4A0C270; field initializers preserve BeforeFieldInit.
 }

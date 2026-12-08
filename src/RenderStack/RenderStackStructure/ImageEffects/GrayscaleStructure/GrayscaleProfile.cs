@@ -1,5 +1,5 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+// NATIVE-BACKED GAME SOURCE. Optical filters; original reviewed leaves retained.
+// Evidence: evidence/renderstack-optical-filters-recovery.json; evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -55,13 +55,16 @@ public class GrayscaleProfile : ImageEffectProfile<Grayscale>
     [Address(RVA = "0x4A1B340", Offset = "0x4A19D40", VA = "0x184A1B340", Slot = "6")]
     protected override Grayscale CreateInternal(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000320 token=0x6000320 RVA=0x4A1B340");
+        // Reimplemented token=0x06000320; native variants in evidence/renderstack-optical-filters-native.json.
+        // Evidence: evidence/renderstack-optical-filters-recovery.json.
+        return new Grayscale(this);
     }
 
     [Token(Token = "0x6000321")]
     [Address(RVA = "0x4A1B3E0", Offset = "0x4A19DE0", VA = "0x184A1B3E0")]
     public GrayscaleProfile()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000321 token=0x6000321 RVA=0x4A1B3E0");
+        // Reimplemented token=0x06000321; native variants in evidence/renderstack-optical-filters-native.json.
+        // Evidence: evidence/renderstack-optical-filters-recovery.json.
     }
 }

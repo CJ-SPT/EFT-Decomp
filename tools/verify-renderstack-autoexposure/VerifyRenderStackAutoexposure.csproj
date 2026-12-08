@@ -1,0 +1,63 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType><TargetFramework>net9.0</TargetFramework><AssemblyName>GameAssembly.RenderStackAutoexposure.Verification</AssemblyName><EnableDefaultCompileItems>false</EnableDefaultCompileItems><!-- Original serialized profile fields are populated through controlled test reflection. --><NoWarn>$(NoWarn);CS0649</NoWarn>
+  </PropertyGroup><ItemGroup>
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/ImageEffects/AutoexposureStructure/Autoexposure.cs"
+      Link="Recovered/RenderStackStructure/ImageEffects/AutoexposureStructure/Autoexposure.cs"
+    />
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/ImageEffects/AutoexposureStructure/AutoexposureProfile.cs"
+      Link="Recovered/RenderStackStructure/ImageEffects/AutoexposureStructure/AutoexposureProfile.cs"
+    />
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/ImageEffects/AutoexposureStructure/AutoexposureSettings.cs"
+      Link="Recovered/RenderStackStructure/ImageEffects/AutoexposureStructure/AutoexposureSettings.cs"
+    />
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/Core/ImageEffectContext.cs"
+      Link="Recovered/RenderStackStructure/Core/ImageEffectContext.cs"
+    />
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/Core/VolumeValue.cs"
+      Link="Recovered/RenderStackStructure/Core/VolumeValue.cs"
+    />
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/Data/ImageEffectProfile.cs"
+      Link="Recovered/RenderStackStructure/Data/ImageEffectProfile.cs"
+    />
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/Data/ImageEffectProfileBase.cs"
+      Link="Recovered/RenderStackStructure/Data/ImageEffectProfileBase.cs"
+    />
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/Core/RenderResult.cs"
+      Link="Recovered/RenderStackStructure/Core/RenderResult.cs"
+    />
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/Core/IImageEffect.cs"
+      Link="Recovered/RenderStackStructure/Core/IImageEffect.cs"
+    />
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/Utils/TargetPool.cs"
+      Link="Recovered/RenderStackStructure/Utils/TargetPool.cs"
+    />
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/Utils/RenderStackUtils.cs"
+      Link="Recovered/RenderStackStructure/Utils/RenderStackUtils.cs"
+    />
+    <Compile Include="../../out/renderstack-autoexposure/fixtures/DerivedFixtures.cs" Link="External/DerivedFixtures.cs" />
+    <Compile Include="../../out/renderstack-autoexposure/fixtures/DerivedCameraFixtures.cs" Link="External/DerivedCameraFixtures.cs" />
+    <Compile
+      Include="../../out/renderstack-autoexposure/fixtures/DerivedRenderUtilsFixtures.cs"
+      Link="External/DerivedRenderUtilsFixtures.cs"
+    />
+    <Compile Include="Extensions.cs" /><Compile Include="Program.cs" /><Reference Include="Il2CppDummyDll">
+      <HintPath>../../out/animation-reference-inputs/Il2CppDummyDll.dll</HintPath><OriginalHintPath>../../../../IL2CPP Dump/DummyDll/Il2CppDummyDll.dll</OriginalHintPath><ReferenceProvenance>../../out/animation-reference-inputs/reference-provenance.json</ReferenceProvenance>
+    </Reference>
+  </ItemGroup><Target Name="PrepareExternalFixtures" BeforeTargets="BeforeBuild">
+    <Exec Command="python &quot;$(MSBuildProjectDirectory)/Prepare.py&quot;" />
+  </Target><Target Name="PrepareAnnotationReference" BeforeTargets="ResolveAssemblyReferences">
+    <Exec Command="pwsh -NoProfile -File &quot;$(MSBuildProjectDirectory)/../Prepare-AnimationReferences.ps1&quot;" />
+  </Target>
+</Project>

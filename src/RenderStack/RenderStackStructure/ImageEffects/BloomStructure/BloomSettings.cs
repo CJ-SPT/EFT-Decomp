@@ -1,9 +1,10 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
-// Original Token/Address/FieldOffset attributes are retained for navigation.
+// NATIVE-BACKED GAME SOURCE. Classic and Fast Bloom; original reviewed leaves retained.
+// Evidence: evidence/renderstack-bloom-pair-recovery.json; evidence/renderstack-bloom-pair-native.json.
+// Original Token/Address/FieldOffset attributes remain navigation identities.
 
 using System;
 using Il2CppDummyDll;
+using UnityEngine;
 
 namespace RenderStackStructure.ImageEffects.BloomStructure;
 
@@ -34,13 +35,23 @@ public struct BloomSettings : IEquatable<BloomSettings>
     [Address(RVA = "0x4AAA0E0", Offset = "0x4AA8AE0", VA = "0x184AAA0E0", Slot = "4")]
     public bool Equals(BloomSettings other)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000553 token=0x6000553 RVA=0x4AAA0E0");
+        // Reimplemented token=0x06000553; native variants in evidence/renderstack-bloom-pair-native.json.
+        // Evidence: evidence/renderstack-bloom-pair-recovery.json.
+        return Enabled == other.Enabled
+            && Intensity.Equals(other.Intensity)
+            && Threshold.Equals(other.Threshold)
+            && Spread.Equals(other.Spread)
+            && ThresholdMax.Equals(other.ThresholdMax);
     }
 
     [Token(Token = "0x6000554")]
     [Address(RVA = "0x4AAA1C0", Offset = "0x4AA8BC0", VA = "0x184AAA1C0")]
     public static void Normalize(ref BloomSettings value)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000554 token=0x6000554 RVA=0x4AAA1C0");
+        // Reimplemented token=0x06000554; native variants in evidence/renderstack-bloom-pair-native.json.
+        // Evidence: evidence/renderstack-bloom-pair-recovery.json.
+        value.Intensity = Mathf.Max(0f, value.Intensity);
+        value.Threshold = Mathf.Clamp(value.Threshold, 0f, value.ThresholdMax);
+        value.Spread = Mathf.Max(0f, value.Spread);
     }
 }

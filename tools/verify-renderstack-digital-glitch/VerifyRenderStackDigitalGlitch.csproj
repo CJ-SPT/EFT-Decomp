@@ -1,0 +1,51 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType><TargetFramework>net9.0</TargetFramework><AssemblyName>GameAssembly.RenderStackDigitalGlitch.Verification</AssemblyName><EnableDefaultCompileItems>false</EnableDefaultCompileItems><NoWarn>$(NoWarn);CS0649;CS0414</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Il2CppDummyDll">
+      <HintPath>../../out/animation-reference-inputs/Il2CppDummyDll.dll</HintPath><OriginalHintPath>../../../../IL2CPP Dump/DummyDll/Il2CppDummyDll.dll</OriginalHintPath><ReferenceProvenance>../../out/animation-reference-inputs/reference-provenance.json</ReferenceProvenance>
+    </Reference>
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitch.cs"
+      Link="Recovered/DigitalGlitch.cs"
+    />
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitchIds.cs"
+      Link="Recovered/DigitalGlitchIds.cs"
+    />
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitchProfile.cs"
+      Link="Recovered/DigitalGlitchProfile.cs"
+    />
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitchUtils.cs"
+      Link="Recovered/DigitalGlitchUtils.cs"
+    />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/IImageEffect.cs" Link="Recovered/IImageEffect.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/RenderResult.cs" Link="Recovered/RenderResult.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Data/ImageEffectProfile.cs" Link="Recovered/ImageEffectProfile.cs" />
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/Data/ImageEffectProfileBase.cs"
+      Link="Recovered/ImageEffectProfileBase.cs"
+    />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Utils/RenderStackUtils.cs" Link="Recovered/RenderStackUtils.cs" />
+    <Compile Include="../../out/renderstack-digital-glitch/fixtures/DerivedFixtures.cs" Link="External/DerivedFixtures.cs" />
+    <Compile Include="../../out/renderstack-digital-glitch/fixtures/DerivedCameraFixtures.cs" Link="External/DerivedCameraFixtures.cs" />
+    <Compile
+      Include="../../out/renderstack-digital-glitch/fixtures/DerivedRenderUtilsFixtures.cs"
+      Link="External/DerivedRenderUtilsFixtures.cs"
+    />
+    <Compile
+      Include="../../out/renderstack-digital-glitch/fixtures/DerivedColorBoundaryFixtures.cs"
+      Link="External/DerivedColorBoundaryFixtures.cs"
+    />
+    <Compile Include="Fixtures.cs" /><Compile Include="Program.cs" />
+  </ItemGroup>
+  <Target Name="PrepareExternalFixtures" BeforeTargets="BeforeBuild">
+    <Exec Command="python &quot;$(MSBuildProjectDirectory)/Prepare.py&quot;" />
+  </Target>
+  <Target Name="PrepareAnnotationReference" BeforeTargets="ResolveAssemblyReferences">
+    <Exec Command="pwsh -NoProfile -File &quot;$(MSBuildProjectDirectory)/../Prepare-AnimationReferences.ps1&quot;" />
+  </Target>
+</Project>

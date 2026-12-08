@@ -67484,7 +67484,7 @@
           }
         ],
         "metadataModuleTypeOmitted": 1,
-        "verifiedUnrecoveredMethodMarkers": 3674,
+        "verifiedUnrecoveredMethodMarkers": 3559,
         "forcedTypeExports": [
           "Microsoft.CodeAnalysis.EmbeddedAttribute",
           "System.Runtime.CompilerServices.IsUnmanagedAttribute",
@@ -67492,8 +67492,8 @@
         ],
         "forcedMemberExports": [],
         "duplicateMarkerOccurrences": 0,
-        "reviewedMemberCount": 2922,
-        "fullyReviewedTypeCount": 187
+        "reviewedMemberCount": 3037,
+        "fullyReviewedTypeCount": 220
       },
       "preservedReasons": {
         "abstract-or-interface": 266,
@@ -67679,6 +67679,7 @@
         "RenderStackStructure/IUpscaler.cs",
         "RenderStackStructure/ImageEffects/AutoexposureStructure/Autoexposure.cs",
         "RenderStackStructure/ImageEffects/AutoexposureStructure/AutoexposureProfile.cs",
+        "RenderStackStructure/ImageEffects/AutoexposureStructure/AutoexposureSettings.cs",
         "RenderStackStructure/ImageEffects/BlendStructure/Blend.cs",
         "RenderStackStructure/ImageEffects/BlendStructure/BlendProfile.cs",
         "RenderStackStructure/ImageEffects/BloodOnScreenStructure/BloodDrop.cs",
@@ -67687,6 +67688,9 @@
         "RenderStackStructure/ImageEffects/BloodOnScreenStructure/BloodOnScreenProfile.cs",
         "RenderStackStructure/ImageEffects/BloomStructure/Bloom.cs",
         "RenderStackStructure/ImageEffects/BloomStructure/BloomProfile.cs",
+        "RenderStackStructure/ImageEffects/BloomStructure/BloomScreenBlendMode.cs",
+        "RenderStackStructure/ImageEffects/BloomStructure/BloomSettings.cs",
+        "RenderStackStructure/ImageEffects/BloomStructure/HDRBloomMode.cs",
         "RenderStackStructure/ImageEffects/ChromaticAberrationStructure/ChromaticAberration.cs",
         "RenderStackStructure/ImageEffects/ChromaticAberrationStructure/ChromaticAberrationMain.cs",
         "RenderStackStructure/ImageEffects/ChromaticAberrationStructure/ChromaticAberrationMainProfile.cs",
@@ -67710,7 +67714,9 @@
         "RenderStackStructure/ImageEffects/DesaturateStructure/Desaturate.cs",
         "RenderStackStructure/ImageEffects/DesaturateStructure/DesaturateProfile.cs",
         "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitch.cs",
+        "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitchIds.cs",
         "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitchProfile.cs",
+        "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitchUtils.cs",
         "RenderStackStructure/ImageEffects/DoubleVisionStructure/DoubleVision.cs",
         "RenderStackStructure/ImageEffects/DoubleVisionStructure/DoubleVisionProfile.cs",
         "RenderStackStructure/ImageEffects/EyeBurnStructure/EyeBurn.cs",
@@ -67726,6 +67732,7 @@
         "RenderStackStructure/ImageEffects/FilmicNoiseStructure/FilmicNoiseProfile.cs",
         "RenderStackStructure/ImageEffects/FisheyeStructure/Fisheye.cs",
         "RenderStackStructure/ImageEffects/FisheyeStructure/FisheyeProfile.cs",
+        "RenderStackStructure/ImageEffects/FisheyeStructure/FisheyeSettings.cs",
         "RenderStackStructure/ImageEffects/FrostbiteStructure/FrostbiteEffect.cs",
         "RenderStackStructure/ImageEffects/FrostbiteStructure/FrostbiteProfile.cs",
         "RenderStackStructure/ImageEffects/GradingPostFxStructure/ColorBlindConnector.cs",
@@ -67769,6 +67776,7 @@
         "RenderStackStructure/ImageEffects/SharpenStructure/SharpenSettings.cs",
         "RenderStackStructure/ImageEffects/TearsEffectStructure/TearsEffect.cs",
         "RenderStackStructure/ImageEffects/TearsEffectStructure/TearsEffectProfile.cs",
+        "RenderStackStructure/ImageEffects/TextureMaskStructure/ITextureMaskHolder.cs",
         "RenderStackStructure/ImageEffects/TextureMaskStructure/TextureMask.cs",
         "RenderStackStructure/ImageEffects/TextureMaskStructure/TextureMaskProfile.cs",
         "RenderStackStructure/ImageEffects/TonemappingStructure/TonemapType.cs",
@@ -67794,6 +67802,7 @@
         "RenderStackStructure/ImageEffects/VignetteStructure/VignetteSettings.cs",
         "RenderStackStructure/ImageEffects/VintageStructure/Vintage.cs",
         "RenderStackStructure/ImageEffects/VintageStructure/VintageProfile.cs",
+        "RenderStackStructure/ImageEffects/VintageStructure/VintageSettings.cs",
         "RenderStackStructure/ImageEffects/VisorEffectStructure/VisorEffect.cs",
         "RenderStackStructure/ImageEffects/VisorEffectStructure/VisorEffectProfile.cs",
         "RenderStackStructure/ImageEffects/WiggleStructure/Wiggle.cs",
@@ -69122,6 +69131,62 @@
           ],
           "status": "managed-verified"
         },
+        "0x060000E6": {
+          "dummyToken": "0x060000E6",
+          "sourceFile": "RenderStackStructure/ImageEffects/VintageStructure/Vintage.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060000E7": {
+          "dummyToken": "0x060000E7",
+          "sourceFile": "RenderStackStructure/ImageEffects/VintageStructure/Vintage.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060000E8": {
+          "dummyToken": "0x060000E8",
+          "sourceFile": "RenderStackStructure/ImageEffects/VintageStructure/Vintage.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060000E9": {
+          "dummyToken": "0x060000E9",
+          "sourceFile": "RenderStackStructure/ImageEffects/VintageStructure/Vintage.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060000EA": {
+          "dummyToken": "0x060000EA",
+          "sourceFile": "RenderStackStructure/ImageEffects/VintageStructure/Vintage.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060000EB": {
+          "dummyToken": "0x060000EB",
+          "sourceFile": "RenderStackStructure/ImageEffects/VintageStructure/Vintage.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060000EC": {
+          "dummyToken": "0x060000EC",
+          "sourceFile": "RenderStackStructure/ImageEffects/VintageStructure/Vintage.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
         "0x060000ED": {
           "dummyToken": "0x060000ED",
           "sourceFile": "RenderStackStructure/ImageEffects/VintageStructure/VintageProfile.cs",
@@ -69143,6 +69208,46 @@
           "sourceFile": "RenderStackStructure/ImageEffects/VintageStructure/VintageProfile.cs",
           "evidence": [
             "evidence/renderstack-leaf-accessors-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060000F0": {
+          "dummyToken": "0x060000F0",
+          "sourceFile": "RenderStackStructure/ImageEffects/VintageStructure/VintageProfile.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060000F1": {
+          "dummyToken": "0x060000F1",
+          "sourceFile": "RenderStackStructure/ImageEffects/VintageStructure/VintageProfile.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060000F2": {
+          "dummyToken": "0x060000F2",
+          "sourceFile": "RenderStackStructure/ImageEffects/VintageStructure/VintageSettings.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060000F3": {
+          "dummyToken": "0x060000F3",
+          "sourceFile": "RenderStackStructure/ImageEffects/VintageStructure/VintageSettings.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060000F4": {
+          "dummyToken": "0x060000F4",
+          "sourceFile": "RenderStackStructure/ImageEffects/VintageStructure/VintageSettings.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
           ],
           "status": "managed-verified"
         },
@@ -70314,11 +70419,35 @@
           ],
           "status": "managed-verified"
         },
+        "0x0600019E": {
+          "dummyToken": "0x0600019E",
+          "sourceFile": "RenderStackStructure/ImageEffects/TextureMaskStructure/TextureMask.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600019F": {
+          "dummyToken": "0x0600019F",
+          "sourceFile": "RenderStackStructure/ImageEffects/TextureMaskStructure/TextureMask.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
         "0x060001A0": {
           "dummyToken": "0x060001A0",
           "sourceFile": "RenderStackStructure/ImageEffects/TextureMaskStructure/TextureMask.cs",
           "evidence": [
             "evidence/renderstack-leaf-accessors-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060001A1": {
+          "dummyToken": "0x060001A1",
+          "sourceFile": "RenderStackStructure/ImageEffects/TextureMaskStructure/TextureMask.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
           ],
           "status": "managed-verified"
         },
@@ -70338,6 +70467,62 @@
           ],
           "status": "managed-verified"
         },
+        "0x060001A4": {
+          "dummyToken": "0x060001A4",
+          "sourceFile": "RenderStackStructure/ImageEffects/TextureMaskStructure/TextureMask.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060001A5": {
+          "dummyToken": "0x060001A5",
+          "sourceFile": "RenderStackStructure/ImageEffects/TextureMaskStructure/TextureMask.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060001A6": {
+          "dummyToken": "0x060001A6",
+          "sourceFile": "RenderStackStructure/ImageEffects/TextureMaskStructure/TextureMask.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060001A7": {
+          "dummyToken": "0x060001A7",
+          "sourceFile": "RenderStackStructure/ImageEffects/TextureMaskStructure/TextureMask.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060001A8": {
+          "dummyToken": "0x060001A8",
+          "sourceFile": "RenderStackStructure/ImageEffects/TextureMaskStructure/TextureMask.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060001A9": {
+          "dummyToken": "0x060001A9",
+          "sourceFile": "RenderStackStructure/ImageEffects/TextureMaskStructure/TextureMask.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060001AA": {
+          "dummyToken": "0x060001AA",
+          "sourceFile": "RenderStackStructure/ImageEffects/TextureMaskStructure/TextureMask.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
         "0x060001AB": {
           "dummyToken": "0x060001AB",
           "sourceFile": "RenderStackStructure/ImageEffects/TextureMaskStructure/TextureMaskProfile.cs",
@@ -70346,11 +70531,35 @@
           ],
           "status": "managed-verified"
         },
+        "0x060001AC": {
+          "dummyToken": "0x060001AC",
+          "sourceFile": "RenderStackStructure/ImageEffects/TextureMaskStructure/TextureMaskProfile.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
         "0x060001AD": {
           "dummyToken": "0x060001AD",
           "sourceFile": "RenderStackStructure/ImageEffects/TextureMaskStructure/TextureMaskProfile.cs",
           "evidence": [
             "evidence/renderstack-leaf-accessors-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060001AE": {
+          "dummyToken": "0x060001AE",
+          "sourceFile": "RenderStackStructure/ImageEffects/TextureMaskStructure/TextureMaskProfile.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060001AF": {
+          "dummyToken": "0x060001AF",
+          "sourceFile": "RenderStackStructure/ImageEffects/TextureMaskStructure/TextureMaskProfile.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
           ],
           "status": "managed-verified"
         },
@@ -72050,6 +72259,38 @@
           ],
           "status": "managed-verified"
         },
+        "0x060002EA": {
+          "dummyToken": "0x060002EA",
+          "sourceFile": "RenderStackStructure/ImageEffects/HueFocusStructure/HueFocus.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060002EB": {
+          "dummyToken": "0x060002EB",
+          "sourceFile": "RenderStackStructure/ImageEffects/HueFocusStructure/HueFocus.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060002EC": {
+          "dummyToken": "0x060002EC",
+          "sourceFile": "RenderStackStructure/ImageEffects/HueFocusStructure/HueFocus.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060002ED": {
+          "dummyToken": "0x060002ED",
+          "sourceFile": "RenderStackStructure/ImageEffects/HueFocusStructure/HueFocus.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
         "0x060002EE": {
           "dummyToken": "0x060002EE",
           "sourceFile": "RenderStackStructure/ImageEffects/HueFocusStructure/HueFocusProfile.cs",
@@ -72087,6 +72328,22 @@
           "sourceFile": "RenderStackStructure/ImageEffects/HueFocusStructure/HueFocusProfile.cs",
           "evidence": [
             "evidence/renderstack-leaf-accessors-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060002F3": {
+          "dummyToken": "0x060002F3",
+          "sourceFile": "RenderStackStructure/ImageEffects/HueFocusStructure/HueFocusProfile.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060002F4": {
+          "dummyToken": "0x060002F4",
+          "sourceFile": "RenderStackStructure/ImageEffects/HueFocusStructure/HueFocusProfile.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
           ],
           "status": "managed-verified"
         },
@@ -72266,6 +72523,38 @@
           ],
           "status": "managed-verified"
         },
+        "0x0600031A": {
+          "dummyToken": "0x0600031A",
+          "sourceFile": "RenderStackStructure/ImageEffects/GrayscaleStructure/Grayscale.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600031B": {
+          "dummyToken": "0x0600031B",
+          "sourceFile": "RenderStackStructure/ImageEffects/GrayscaleStructure/Grayscale.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600031C": {
+          "dummyToken": "0x0600031C",
+          "sourceFile": "RenderStackStructure/ImageEffects/GrayscaleStructure/Grayscale.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600031D": {
+          "dummyToken": "0x0600031D",
+          "sourceFile": "RenderStackStructure/ImageEffects/GrayscaleStructure/Grayscale.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
         "0x0600031E": {
           "dummyToken": "0x0600031E",
           "sourceFile": "RenderStackStructure/ImageEffects/GrayscaleStructure/GrayscaleProfile.cs",
@@ -72279,6 +72568,22 @@
           "sourceFile": "RenderStackStructure/ImageEffects/GrayscaleStructure/GrayscaleProfile.cs",
           "evidence": [
             "evidence/renderstack-leaf-accessors-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000320": {
+          "dummyToken": "0x06000320",
+          "sourceFile": "RenderStackStructure/ImageEffects/GrayscaleStructure/GrayscaleProfile.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000321": {
+          "dummyToken": "0x06000321",
+          "sourceFile": "RenderStackStructure/ImageEffects/GrayscaleStructure/GrayscaleProfile.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
           ],
           "status": "managed-verified"
         },
@@ -72530,6 +72835,102 @@
           ],
           "status": "managed-verified"
         },
+        "0x06000376": {
+          "dummyToken": "0x06000376",
+          "sourceFile": "RenderStackStructure/ImageEffects/FisheyeStructure/Fisheye.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000377": {
+          "dummyToken": "0x06000377",
+          "sourceFile": "RenderStackStructure/ImageEffects/FisheyeStructure/Fisheye.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000378": {
+          "dummyToken": "0x06000378",
+          "sourceFile": "RenderStackStructure/ImageEffects/FisheyeStructure/Fisheye.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000379": {
+          "dummyToken": "0x06000379",
+          "sourceFile": "RenderStackStructure/ImageEffects/FisheyeStructure/Fisheye.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600037A": {
+          "dummyToken": "0x0600037A",
+          "sourceFile": "RenderStackStructure/ImageEffects/FisheyeStructure/Fisheye.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600037B": {
+          "dummyToken": "0x0600037B",
+          "sourceFile": "RenderStackStructure/ImageEffects/FisheyeStructure/Fisheye.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600037C": {
+          "dummyToken": "0x0600037C",
+          "sourceFile": "RenderStackStructure/ImageEffects/FisheyeStructure/Fisheye.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600037D": {
+          "dummyToken": "0x0600037D",
+          "sourceFile": "RenderStackStructure/ImageEffects/FisheyeStructure/Fisheye.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600037E": {
+          "dummyToken": "0x0600037E",
+          "sourceFile": "RenderStackStructure/ImageEffects/FisheyeStructure/Fisheye.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600037F": {
+          "dummyToken": "0x0600037F",
+          "sourceFile": "RenderStackStructure/ImageEffects/FisheyeStructure/Fisheye.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000380": {
+          "dummyToken": "0x06000380",
+          "sourceFile": "RenderStackStructure/ImageEffects/FisheyeStructure/Fisheye.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000381": {
+          "dummyToken": "0x06000381",
+          "sourceFile": "RenderStackStructure/ImageEffects/FisheyeStructure/Fisheye.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
         "0x06000382": {
           "dummyToken": "0x06000382",
           "sourceFile": "RenderStackStructure/ImageEffects/FisheyeStructure/FisheyeProfile.cs",
@@ -72559,6 +72960,38 @@
           "sourceFile": "RenderStackStructure/ImageEffects/FisheyeStructure/FisheyeProfile.cs",
           "evidence": [
             "evidence/renderstack-leaf-accessors-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000386": {
+          "dummyToken": "0x06000386",
+          "sourceFile": "RenderStackStructure/ImageEffects/FisheyeStructure/FisheyeProfile.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000387": {
+          "dummyToken": "0x06000387",
+          "sourceFile": "RenderStackStructure/ImageEffects/FisheyeStructure/FisheyeProfile.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000388": {
+          "dummyToken": "0x06000388",
+          "sourceFile": "RenderStackStructure/ImageEffects/FisheyeStructure/FisheyeSettings.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000389": {
+          "dummyToken": "0x06000389",
+          "sourceFile": "RenderStackStructure/ImageEffects/FisheyeStructure/FisheyeSettings.cs",
+          "evidence": [
+            "evidence/renderstack-optical-filters-recovery.json"
           ],
           "status": "managed-verified"
         },
@@ -73042,6 +73475,38 @@
           ],
           "status": "managed-verified"
         },
+        "0x060003D0": {
+          "dummyToken": "0x060003D0",
+          "sourceFile": "RenderStackStructure/ImageEffects/FastBloomStructure/FastBloom.cs",
+          "evidence": [
+            "evidence/renderstack-bloom-pair-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060003D1": {
+          "dummyToken": "0x060003D1",
+          "sourceFile": "RenderStackStructure/ImageEffects/FastBloomStructure/FastBloom.cs",
+          "evidence": [
+            "evidence/renderstack-bloom-pair-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060003D2": {
+          "dummyToken": "0x060003D2",
+          "sourceFile": "RenderStackStructure/ImageEffects/FastBloomStructure/FastBloom.cs",
+          "evidence": [
+            "evidence/renderstack-bloom-pair-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060003D3": {
+          "dummyToken": "0x060003D3",
+          "sourceFile": "RenderStackStructure/ImageEffects/FastBloomStructure/FastBloom.cs",
+          "evidence": [
+            "evidence/renderstack-bloom-pair-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
         "0x060003D4": {
           "dummyToken": "0x060003D4",
           "sourceFile": "RenderStackStructure/ImageEffects/FastBloomStructure/FastBloomProfile.cs",
@@ -73095,6 +73560,22 @@
           "sourceFile": "RenderStackStructure/ImageEffects/FastBloomStructure/FastBloomProfile.cs",
           "evidence": [
             "evidence/renderstack-leaf-accessors-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060003DB": {
+          "dummyToken": "0x060003DB",
+          "sourceFile": "RenderStackStructure/ImageEffects/FastBloomStructure/FastBloomProfile.cs",
+          "evidence": [
+            "evidence/renderstack-bloom-pair-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060003DC": {
+          "dummyToken": "0x060003DC",
+          "sourceFile": "RenderStackStructure/ImageEffects/FastBloomStructure/FastBloomProfile.cs",
+          "evidence": [
+            "evidence/renderstack-bloom-pair-recovery.json"
           ],
           "status": "managed-verified"
         },
@@ -73234,6 +73715,54 @@
           ],
           "status": "managed-verified"
         },
+        "0x06000409": {
+          "dummyToken": "0x06000409",
+          "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitch.cs",
+          "evidence": [
+            "evidence/renderstack-digital-glitch-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600040A": {
+          "dummyToken": "0x0600040A",
+          "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitch.cs",
+          "evidence": [
+            "evidence/renderstack-digital-glitch-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600040B": {
+          "dummyToken": "0x0600040B",
+          "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitch.cs",
+          "evidence": [
+            "evidence/renderstack-digital-glitch-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600040C": {
+          "dummyToken": "0x0600040C",
+          "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitch.cs",
+          "evidence": [
+            "evidence/renderstack-digital-glitch-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600040D": {
+          "dummyToken": "0x0600040D",
+          "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitch.cs",
+          "evidence": [
+            "evidence/renderstack-digital-glitch-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600040E": {
+          "dummyToken": "0x0600040E",
+          "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitch.cs",
+          "evidence": [
+            "evidence/renderstack-digital-glitch-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
         "0x0600040F": {
           "dummyToken": "0x0600040F",
           "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitch.cs",
@@ -73247,6 +73776,134 @@
           "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitch.cs",
           "evidence": [
             "evidence/renderstack-leaf-accessors-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000411": {
+          "dummyToken": "0x06000411",
+          "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitch.cs",
+          "evidence": [
+            "evidence/renderstack-digital-glitch-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000412": {
+          "dummyToken": "0x06000412",
+          "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitch.cs",
+          "evidence": [
+            "evidence/renderstack-digital-glitch-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000413": {
+          "dummyToken": "0x06000413",
+          "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitch.cs",
+          "evidence": [
+            "evidence/renderstack-digital-glitch-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000414": {
+          "dummyToken": "0x06000414",
+          "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitch.cs",
+          "evidence": [
+            "evidence/renderstack-digital-glitch-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000415": {
+          "dummyToken": "0x06000415",
+          "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitch.cs",
+          "evidence": [
+            "evidence/renderstack-digital-glitch-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000416": {
+          "dummyToken": "0x06000416",
+          "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitch.cs",
+          "evidence": [
+            "evidence/renderstack-digital-glitch-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000417": {
+          "dummyToken": "0x06000417",
+          "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitch.cs",
+          "evidence": [
+            "evidence/renderstack-digital-glitch-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000418": {
+          "dummyToken": "0x06000418",
+          "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitch.cs",
+          "evidence": [
+            "evidence/renderstack-digital-glitch-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000419": {
+          "dummyToken": "0x06000419",
+          "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitch.cs",
+          "evidence": [
+            "evidence/renderstack-digital-glitch-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600041A": {
+          "dummyToken": "0x0600041A",
+          "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitch.cs",
+          "evidence": [
+            "evidence/renderstack-digital-glitch-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600041B": {
+          "dummyToken": "0x0600041B",
+          "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitch.cs",
+          "evidence": [
+            "evidence/renderstack-digital-glitch-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600041C": {
+          "dummyToken": "0x0600041C",
+          "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitch.cs",
+          "evidence": [
+            "evidence/renderstack-digital-glitch-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600041D": {
+          "dummyToken": "0x0600041D",
+          "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitch.cs",
+          "evidence": [
+            "evidence/renderstack-digital-glitch-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600041E": {
+          "dummyToken": "0x0600041E",
+          "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitch.cs",
+          "evidence": [
+            "evidence/renderstack-digital-glitch-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600041F": {
+          "dummyToken": "0x0600041F",
+          "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitchIds.cs",
+          "evidence": [
+            "evidence/renderstack-digital-glitch-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000420": {
+          "dummyToken": "0x06000420",
+          "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitchIds.cs",
+          "evidence": [
+            "evidence/renderstack-digital-glitch-recovery.json"
           ],
           "status": "managed-verified"
         },
@@ -73426,6 +74083,14 @@
           ],
           "status": "managed-verified"
         },
+        "0x06000437": {
+          "dummyToken": "0x06000437",
+          "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitchProfile.cs",
+          "evidence": [
+            "evidence/renderstack-digital-glitch-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
         "0x06000438": {
           "dummyToken": "0x06000438",
           "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitchProfile.cs",
@@ -73463,6 +74128,78 @@
           "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitchProfile.cs",
           "evidence": [
             "evidence/renderstack-leaf-accessors-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600043D": {
+          "dummyToken": "0x0600043D",
+          "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitchProfile.cs",
+          "evidence": [
+            "evidence/renderstack-digital-glitch-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600043E": {
+          "dummyToken": "0x0600043E",
+          "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitchProfile.cs",
+          "evidence": [
+            "evidence/renderstack-digital-glitch-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600043F": {
+          "dummyToken": "0x0600043F",
+          "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitchUtils.cs",
+          "evidence": [
+            "evidence/renderstack-digital-glitch-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000440": {
+          "dummyToken": "0x06000440",
+          "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitchUtils.cs",
+          "evidence": [
+            "evidence/renderstack-digital-glitch-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000441": {
+          "dummyToken": "0x06000441",
+          "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitchUtils.cs",
+          "evidence": [
+            "evidence/renderstack-digital-glitch-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000442": {
+          "dummyToken": "0x06000442",
+          "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitchUtils.cs",
+          "evidence": [
+            "evidence/renderstack-digital-glitch-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000443": {
+          "dummyToken": "0x06000443",
+          "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitchUtils.cs",
+          "evidence": [
+            "evidence/renderstack-digital-glitch-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000444": {
+          "dummyToken": "0x06000444",
+          "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitchUtils.cs",
+          "evidence": [
+            "evidence/renderstack-digital-glitch-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000445": {
+          "dummyToken": "0x06000445",
+          "sourceFile": "RenderStackStructure/ImageEffects/DigitalGlitchStructure/DigitalGlitchUtils.cs",
+          "evidence": [
+            "evidence/renderstack-digital-glitch-recovery.json"
           ],
           "status": "managed-verified"
         },
@@ -74626,6 +75363,62 @@
           ],
           "status": "managed-verified"
         },
+        "0x06000540": {
+          "dummyToken": "0x06000540",
+          "sourceFile": "RenderStackStructure/ImageEffects/BloomStructure/Bloom.cs",
+          "evidence": [
+            "evidence/renderstack-bloom-pair-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000541": {
+          "dummyToken": "0x06000541",
+          "sourceFile": "RenderStackStructure/ImageEffects/BloomStructure/Bloom.cs",
+          "evidence": [
+            "evidence/renderstack-bloom-pair-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000542": {
+          "dummyToken": "0x06000542",
+          "sourceFile": "RenderStackStructure/ImageEffects/BloomStructure/Bloom.cs",
+          "evidence": [
+            "evidence/renderstack-bloom-pair-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000543": {
+          "dummyToken": "0x06000543",
+          "sourceFile": "RenderStackStructure/ImageEffects/BloomStructure/Bloom.cs",
+          "evidence": [
+            "evidence/renderstack-bloom-pair-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000544": {
+          "dummyToken": "0x06000544",
+          "sourceFile": "RenderStackStructure/ImageEffects/BloomStructure/Bloom.cs",
+          "evidence": [
+            "evidence/renderstack-bloom-pair-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000545": {
+          "dummyToken": "0x06000545",
+          "sourceFile": "RenderStackStructure/ImageEffects/BloomStructure/Bloom.cs",
+          "evidence": [
+            "evidence/renderstack-bloom-pair-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000546": {
+          "dummyToken": "0x06000546",
+          "sourceFile": "RenderStackStructure/ImageEffects/BloomStructure/Bloom.cs",
+          "evidence": [
+            "evidence/renderstack-bloom-pair-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
         "0x06000547": {
           "dummyToken": "0x06000547",
           "sourceFile": "RenderStackStructure/ImageEffects/BloomStructure/BloomProfile.cs",
@@ -74703,6 +75496,38 @@
           "sourceFile": "RenderStackStructure/ImageEffects/BloomStructure/BloomProfile.cs",
           "evidence": [
             "evidence/renderstack-leaf-accessors-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000551": {
+          "dummyToken": "0x06000551",
+          "sourceFile": "RenderStackStructure/ImageEffects/BloomStructure/BloomProfile.cs",
+          "evidence": [
+            "evidence/renderstack-bloom-pair-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000552": {
+          "dummyToken": "0x06000552",
+          "sourceFile": "RenderStackStructure/ImageEffects/BloomStructure/BloomProfile.cs",
+          "evidence": [
+            "evidence/renderstack-bloom-pair-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000553": {
+          "dummyToken": "0x06000553",
+          "sourceFile": "RenderStackStructure/ImageEffects/BloomStructure/BloomSettings.cs",
+          "evidence": [
+            "evidence/renderstack-bloom-pair-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000554": {
+          "dummyToken": "0x06000554",
+          "sourceFile": "RenderStackStructure/ImageEffects/BloomStructure/BloomSettings.cs",
+          "evidence": [
+            "evidence/renderstack-bloom-pair-recovery.json"
           ],
           "status": "managed-verified"
         },
@@ -75114,6 +75939,78 @@
           ],
           "status": "managed-verified"
         },
+        "0x060005C5": {
+          "dummyToken": "0x060005C5",
+          "sourceFile": "RenderStackStructure/ImageEffects/AutoexposureStructure/Autoexposure.cs",
+          "evidence": [
+            "evidence/renderstack-autoexposure-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060005C6": {
+          "dummyToken": "0x060005C6",
+          "sourceFile": "RenderStackStructure/ImageEffects/AutoexposureStructure/Autoexposure.cs",
+          "evidence": [
+            "evidence/renderstack-autoexposure-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060005C7": {
+          "dummyToken": "0x060005C7",
+          "sourceFile": "RenderStackStructure/ImageEffects/AutoexposureStructure/Autoexposure.cs",
+          "evidence": [
+            "evidence/renderstack-autoexposure-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060005C8": {
+          "dummyToken": "0x060005C8",
+          "sourceFile": "RenderStackStructure/ImageEffects/AutoexposureStructure/Autoexposure.cs",
+          "evidence": [
+            "evidence/renderstack-autoexposure-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060005C9": {
+          "dummyToken": "0x060005C9",
+          "sourceFile": "RenderStackStructure/ImageEffects/AutoexposureStructure/Autoexposure.cs",
+          "evidence": [
+            "evidence/renderstack-autoexposure-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060005CA": {
+          "dummyToken": "0x060005CA",
+          "sourceFile": "RenderStackStructure/ImageEffects/AutoexposureStructure/Autoexposure.cs",
+          "evidence": [
+            "evidence/renderstack-autoexposure-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060005CB": {
+          "dummyToken": "0x060005CB",
+          "sourceFile": "RenderStackStructure/ImageEffects/AutoexposureStructure/Autoexposure.cs",
+          "evidence": [
+            "evidence/renderstack-autoexposure-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060005CC": {
+          "dummyToken": "0x060005CC",
+          "sourceFile": "RenderStackStructure/ImageEffects/AutoexposureStructure/Autoexposure.cs",
+          "evidence": [
+            "evidence/renderstack-autoexposure-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060005CD": {
+          "dummyToken": "0x060005CD",
+          "sourceFile": "RenderStackStructure/ImageEffects/AutoexposureStructure/Autoexposure.cs",
+          "evidence": [
+            "evidence/renderstack-autoexposure-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
         "0x060005CE": {
           "dummyToken": "0x060005CE",
           "sourceFile": "RenderStackStructure/ImageEffects/AutoexposureStructure/AutoexposureProfile.cs",
@@ -75159,6 +76056,38 @@
           "sourceFile": "RenderStackStructure/ImageEffects/AutoexposureStructure/AutoexposureProfile.cs",
           "evidence": [
             "evidence/renderstack-leaf-accessors-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060005D4": {
+          "dummyToken": "0x060005D4",
+          "sourceFile": "RenderStackStructure/ImageEffects/AutoexposureStructure/AutoexposureProfile.cs",
+          "evidence": [
+            "evidence/renderstack-autoexposure-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060005D5": {
+          "dummyToken": "0x060005D5",
+          "sourceFile": "RenderStackStructure/ImageEffects/AutoexposureStructure/AutoexposureProfile.cs",
+          "evidence": [
+            "evidence/renderstack-autoexposure-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060005D6": {
+          "dummyToken": "0x060005D6",
+          "sourceFile": "RenderStackStructure/ImageEffects/AutoexposureStructure/AutoexposureSettings.cs",
+          "evidence": [
+            "evidence/renderstack-autoexposure-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060005D7": {
+          "dummyToken": "0x060005D7",
+          "sourceFile": "RenderStackStructure/ImageEffects/AutoexposureStructure/AutoexposureSettings.cs",
+          "evidence": [
+            "evidence/renderstack-autoexposure-recovery.json"
           ],
           "status": "managed-verified"
         },
@@ -94247,8 +95176,8 @@
     "nativeMethodsRepresented": 115600,
     "nativeFieldsRepresented": 99086,
     "reviewedAssemblyMethods": 210,
-    "reviewedMemberMethods": 10792,
-    "explicitUnrecoveredMethods": 98706,
+    "reviewedMemberMethods": 10907,
+    "explicitUnrecoveredMethods": 98591,
     "preservedDeclarationMethods": 5892,
     "generatedCsharpTypeDeclarations": 19153,
     "generatedIlOnlyTypeDeclarations": 51

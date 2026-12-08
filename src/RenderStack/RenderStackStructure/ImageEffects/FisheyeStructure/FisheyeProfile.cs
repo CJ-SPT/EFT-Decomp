@@ -1,5 +1,5 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+// NATIVE-BACKED GAME SOURCE. Optical filters; original reviewed leaves retained.
+// Evidence: evidence/renderstack-optical-filters-recovery.json; evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -24,17 +24,17 @@ public class FisheyeProfile : ImageEffectProfile<Fisheye>
     [Space]
     [SerializeField]
     [Range(0f, 1f)]
-    private float _intensity;
+    private float _intensity = 1f;
 
     [Token(Token = "0x400041B")]
     [FieldOffset(Offset = "0x34")]
     [SerializeField]
-    private float _strengthX;
+    private float _strengthX = 0.05f;
 
     [Token(Token = "0x400041C")]
     [FieldOffset(Offset = "0x38")]
     [SerializeField]
-    private float _strengthY;
+    private float _strengthY = 0.05f;
 
     [Token(Token = "0x17000182")]
     public Shader Shader
@@ -92,13 +92,16 @@ public class FisheyeProfile : ImageEffectProfile<Fisheye>
     [Address(RVA = "0x4A211C0", Offset = "0x4A1FBC0", VA = "0x184A211C0", Slot = "6")]
     protected override Fisheye CreateInternal(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000386 token=0x6000386 RVA=0x4A211C0");
+        // Reimplemented token=0x06000386; native variants in evidence/renderstack-optical-filters-native.json.
+        // Evidence: evidence/renderstack-optical-filters-recovery.json.
+        return new Fisheye(this);
     }
 
     [Token(Token = "0x6000387")]
     [Address(RVA = "0x4A21220", Offset = "0x4A1FC20", VA = "0x184A21220")]
     public FisheyeProfile()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000387 token=0x6000387 RVA=0x4A21220");
+        // Reimplemented token=0x06000387; native variants in evidence/renderstack-optical-filters-native.json.
+        // Evidence: evidence/renderstack-optical-filters-recovery.json.
     }
 }

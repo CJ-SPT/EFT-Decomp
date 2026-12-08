@@ -1,11 +1,13 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+// NATIVE-BACKED GAME SOURCE. Optical filters; original reviewed leaves retained.
+// Evidence: evidence/renderstack-optical-filters-recovery.json; evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
 using System.Runtime.CompilerServices;
 using Il2CppDummyDll;
 using RenderStackStructure.Core;
+using RenderStackStructure.Utils;
+using UnityEngine;
 
 namespace RenderStackStructure.ImageEffects.GrayscaleStructure;
 
@@ -14,7 +16,7 @@ public class Grayscale : IImageEffect
 {
     [Token(Token = "0x4000389")]
     [FieldOffset(Offset = "0x0")]
-    private static readonly int EffectAmountId;
+    private static readonly int EffectAmountId = Shader.PropertyToID("_EffectAmount");
 
     [Token(Token = "0x400038A")]
     [FieldOffset(Offset = "0x10")]
@@ -52,27 +54,35 @@ public class Grayscale : IImageEffect
     [Address(RVA = "0x4A1B040", Offset = "0x4A19A40", VA = "0x184A1B040")]
     public Grayscale(GrayscaleProfile profile)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600031A token=0x600031A RVA=0x4A1B040");
+        // Reimplemented token=0x0600031A; native variants in evidence/renderstack-optical-filters-native.json.
+        // Evidence: evidence/renderstack-optical-filters-recovery.json.
+        IsEnabled = profile.IsEnabled;
+        _profile = profile;
     }
 
     [Token(Token = "0x600031B")]
     [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000", Slot = "7")]
     public void Dispose()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600031B token=0x600031B RVA=0x6C2000");
+        // Reimplemented token=0x0600031B; native variants in evidence/renderstack-optical-filters-native.json.
+        // Evidence: evidence/renderstack-optical-filters-recovery.json.
     }
 
     [Token(Token = "0x600031C")]
     [Address(RVA = "0x4A1B0B0", Offset = "0x4A19AB0", VA = "0x184A1B0B0", Slot = "6")]
     public RenderResult Render(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600031C token=0x600031C RVA=0x4A1B0B0");
+        // Reimplemented token=0x0600031C; native variants in evidence/renderstack-optical-filters-native.json.
+        // Evidence: evidence/renderstack-optical-filters-recovery.json.
+        float amount = _profile.EffectAmount;
+        if (amount <= 0f || !_profile.Material)
+        {
+            return RenderResult.Skip;
+        }
+        _profile.Material.SetFloat(EffectAmountId, amount);
+        context.CommandBuffer.Blit(context.Source, context.Destination, _profile.Material);
+        return RenderResult.Execute;
     }
 
-    [Token(Token = "0x600031D")]
-    [Address(RVA = "0x4A1B2E0", Offset = "0x4A19CE0", VA = "0x184A1B2E0")]
-    static Grayscale()
-    {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600031D token=0x600031D RVA=0x4A1B2E0");
-    }
+    // Original initializer token=0x0600031D nativeRVA=0x4A1B2E0; field initializers preserve BeforeFieldInit.
 }

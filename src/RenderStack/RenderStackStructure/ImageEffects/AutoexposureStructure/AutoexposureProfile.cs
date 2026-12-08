@@ -1,6 +1,6 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
-// Original Token/Address/FieldOffset attributes are retained for navigation.
+// NATIVE-BACKED GAME SOURCE. Autoexposure behavior; original reviewed leaves retained.
+// Evidence: evidence/renderstack-autoexposure-recovery.json; evidence/renderstack-autoexposure-native.json.
+// Original Token/Address/FieldOffset attributes remain navigation identities.
 
 using System;
 using Il2CppDummyDll;
@@ -27,22 +27,22 @@ public class AutoexposureProfile : ImageEffectProfile<Autoexposure>
     [Token(Token = "0x40006B7")]
     [FieldOffset(Offset = "0x38")]
     [SerializeField]
-    private float _exposureSpeed;
+    private float _exposureSpeed = 0.18f;
 
     [Token(Token = "0x40006B8")]
     [FieldOffset(Offset = "0x3C")]
     [SerializeField]
-    private float _exposureMiddleGrey;
+    private float _exposureMiddleGrey = 0.12f;
 
     [Token(Token = "0x40006B9")]
     [FieldOffset(Offset = "0x40")]
     [SerializeField]
-    private float _exposureLowerLimit;
+    private float _exposureLowerLimit = -6f;
 
     [Token(Token = "0x40006BA")]
     [FieldOffset(Offset = "0x44")]
     [SerializeField]
-    private float _exposureUpperLimit;
+    private float _exposureUpperLimit = 6f;
 
     [Token(Token = "0x1700028D")]
     public Shader ExposurePyramid
@@ -126,13 +126,16 @@ public class AutoexposureProfile : ImageEffectProfile<Autoexposure>
     [Address(RVA = "0x4AB0E90", Offset = "0x4AAF890", VA = "0x184AB0E90", Slot = "6")]
     protected override Autoexposure CreateInternal(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060005D4 token=0x60005D4 RVA=0x4AB0E90");
+        // Reimplemented token=0x060005D4; native variants in evidence/renderstack-autoexposure-native.json.
+        // Evidence: evidence/renderstack-autoexposure-recovery.json.
+        return new Autoexposure(context, this);
     }
 
     [Token(Token = "0x60005D5")]
     [Address(RVA = "0x4AB0F00", Offset = "0x4AAF900", VA = "0x184AB0F00")]
     public AutoexposureProfile()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060005D5 token=0x60005D5 RVA=0x4AB0F00");
+        // Reimplemented token=0x060005D5; native variants in evidence/renderstack-autoexposure-native.json.
+        // Evidence: evidence/renderstack-autoexposure-recovery.json.
     }
 }

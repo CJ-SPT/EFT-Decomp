@@ -1,6 +1,6 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
-// Original Token/Address/FieldOffset attributes are retained for navigation.
+// NATIVE-BACKED GAME SOURCE. Autoexposure behavior; original reviewed leaves retained.
+// Evidence: evidence/renderstack-autoexposure-recovery.json; evidence/renderstack-autoexposure-native.json.
+// Original Token/Address/FieldOffset attributes remain navigation identities.
 
 using System;
 using Il2CppDummyDll;
@@ -34,13 +34,24 @@ public struct AutoexposureSettings : IEquatable<AutoexposureSettings>
     [Address(RVA = "0x4AB0F60", Offset = "0x4AAF960", VA = "0x184AB0F60", Slot = "4")]
     public bool Equals(AutoexposureSettings other)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060005D6 token=0x60005D6 RVA=0x4AB0F60");
+        // Reimplemented token=0x060005D6; native variants in evidence/renderstack-autoexposure-native.json.
+        // Evidence: evidence/renderstack-autoexposure-recovery.json.
+        return Enabled == other.Enabled && TargetGrey.Equals(other.TargetGrey) && Range.Equals(other.Range) && Speed.Equals(other.Speed);
     }
 
     [Token(Token = "0x60005D7")]
     [Address(RVA = "0x4AB1000", Offset = "0x4AAFA00", VA = "0x184AB1000")]
     public static void Normalize(ref AutoexposureSettings value)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060005D7 token=0x60005D7 RVA=0x4AB1000");
+        // Reimplemented token=0x060005D7; native variants in evidence/renderstack-autoexposure-native.json.
+        // Evidence: evidence/renderstack-autoexposure-recovery.json.
+        value.TargetGrey = Mathf.Clamp(value.TargetGrey, MinTargetGrey, 1f);
+        if (value.Range.x > value.Range.y)
+        {
+            float mean = value.Range.y * 0.5f + value.Range.x * 0.5f;
+            value.Range.x = mean;
+            value.Range.y = mean;
+        }
+        value.Speed = Mathf.Max(0f, value.Speed);
     }
 }

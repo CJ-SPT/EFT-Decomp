@@ -1,5 +1,5 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+// NATIVE-BACKED GAME SOURCE. Optical filters; original reviewed leaves retained.
+// Evidence: evidence/renderstack-optical-filters-recovery.json; evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -47,7 +47,12 @@ public class TextureMaskProfile : ImageEffectProfile<TextureMask>
     {
         [Token(Token = "0x60001AC")]
         [Address(RVA = "0xCD24C0", Offset = "0xCD0EC0", VA = "0x180CD24C0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001AC token=0x60001AC RVA=0xCD24C0"); }
+        get
+        {
+            // Reimplemented token=0x060001AC; native variants in evidence/renderstack-optical-filters-native.json.
+            // Evidence: evidence/renderstack-optical-filters-recovery.json.
+            return _color;
+        }
     }
 
     [Token(Token = "0x170000A8")]
@@ -67,13 +72,16 @@ public class TextureMaskProfile : ImageEffectProfile<TextureMask>
     [Address(RVA = "0x4A0C3F0", Offset = "0x4A0ADF0", VA = "0x184A0C3F0", Slot = "6")]
     protected override TextureMask CreateInternal(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001AE token=0x60001AE RVA=0x4A0C3F0");
+        // Reimplemented token=0x060001AE; native variants in evidence/renderstack-optical-filters-native.json.
+        // Evidence: evidence/renderstack-optical-filters-recovery.json.
+        return new TextureMask(context, this);
     }
 
     [Token(Token = "0x60001AF")]
     [Address(RVA = "0x4A0C460", Offset = "0x4A0AE60", VA = "0x184A0C460")]
     public TextureMaskProfile()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001AF token=0x60001AF RVA=0x4A0C460");
+        // Reimplemented token=0x060001AF; native variants in evidence/renderstack-optical-filters-native.json.
+        // Evidence: evidence/renderstack-optical-filters-recovery.json.
     }
 }

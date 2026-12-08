@@ -1,6 +1,6 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
-// Original Token/Address/FieldOffset attributes are retained for navigation.
+// NATIVE-BACKED GAME SOURCE. Classic and Fast Bloom; original reviewed leaves retained.
+// Evidence: evidence/renderstack-bloom-pair-recovery.json; evidence/renderstack-bloom-pair-native.json.
+// Original Token/Address/FieldOffset attributes remain navigation identities.
 
 using System;
 using Il2CppDummyDll;
@@ -44,19 +44,19 @@ public class FastBloomProfile : ImageEffectProfile<FastBloom>
     [Space]
     [SerializeField]
     [Range(0f, 1.5f)]
-    private float _threshold;
+    private float _threshold = 0.25f;
 
     [Token(Token = "0x4000464")]
     [FieldOffset(Offset = "0x34")]
     [SerializeField]
     [Range(0f, 2.5f)]
-    private float _intensity;
+    private float _intensity = 0.75f;
 
     [Token(Token = "0x4000465")]
     [FieldOffset(Offset = "0x38")]
     [SerializeField]
     [Range(0.25f, 5.5f)]
-    private float _blurSize;
+    private float _blurSize = 1f;
 
     [Token(Token = "0x4000466")]
     [FieldOffset(Offset = "0x3C")]
@@ -68,7 +68,7 @@ public class FastBloomProfile : ImageEffectProfile<FastBloom>
     [FieldOffset(Offset = "0x40")]
     [SerializeField]
     [Range(1f, 4f)]
-    private int _blurIterations;
+    private int _blurIterations = 1;
 
     [Token(Token = "0x4000468")]
     [FieldOffset(Offset = "0x44")]
@@ -170,13 +170,16 @@ public class FastBloomProfile : ImageEffectProfile<FastBloom>
     [Address(RVA = "0x4A24690", Offset = "0x4A23090", VA = "0x184A24690", Slot = "6")]
     protected override FastBloom CreateInternal(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003DB token=0x60003DB RVA=0x4A24690");
+        // Reimplemented token=0x060003DB; native variants in evidence/renderstack-bloom-pair-native.json.
+        // Evidence: evidence/renderstack-bloom-pair-recovery.json.
+        return new FastBloom(this);
     }
 
     [Token(Token = "0x60003DC")]
     [Address(RVA = "0x4A24830", Offset = "0x4A23230", VA = "0x184A24830")]
     public FastBloomProfile()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003DC token=0x60003DC RVA=0x4A24830");
+        // Reimplemented token=0x060003DC; native variants in evidence/renderstack-bloom-pair-native.json.
+        // Evidence: evidence/renderstack-bloom-pair-recovery.json.
     }
 }

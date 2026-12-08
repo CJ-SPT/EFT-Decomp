@@ -1,11 +1,12 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+// NATIVE-BACKED GAME SOURCE. Optical filters; original reviewed leaves retained.
+// Evidence: evidence/renderstack-optical-filters-recovery.json; evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
 using System.Runtime.CompilerServices;
 using Il2CppDummyDll;
 using RenderStackStructure.Core;
+using RenderStackStructure.Utils;
 using UnityEngine;
 
 namespace RenderStackStructure.ImageEffects.HueFocusStructure;
@@ -15,11 +16,11 @@ public class HueFocus : IImageEffect
 {
     [Token(Token = "0x4000358")]
     [FieldOffset(Offset = "0x0")]
-    private static readonly int RangeId;
+    private static readonly int RangeId = Shader.PropertyToID("_Range");
 
     [Token(Token = "0x4000359")]
     [FieldOffset(Offset = "0x4")]
-    private static readonly int ParamsId;
+    private static readonly int ParamsId = Shader.PropertyToID("_Params");
 
     [Token(Token = "0x400035A")]
     [FieldOffset(Offset = "0x10")]
@@ -61,27 +62,39 @@ public class HueFocus : IImageEffect
     [Address(RVA = "0x4A19B80", Offset = "0x4A18580", VA = "0x184A19B80")]
     public HueFocus(HueFocusProfile profile)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002EA token=0x60002EA RVA=0x4A19B80");
+        // Reimplemented token=0x060002EA; native variants in evidence/renderstack-optical-filters-native.json.
+        // Evidence: evidence/renderstack-optical-filters-recovery.json.
+        IsEnabled = profile.IsEnabled;
+        _profile = profile;
+        _material = new Material(_profile.Shader);
     }
 
     [Token(Token = "0x60002EB")]
     [Address(RVA = "0x4A19CD0", Offset = "0x4A186D0", VA = "0x184A19CD0", Slot = "7")]
     public void Dispose()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002EB token=0x60002EB RVA=0x4A19CD0");
+        // Reimplemented token=0x060002EB; native variants in evidence/renderstack-optical-filters-native.json.
+        // Evidence: evidence/renderstack-optical-filters-recovery.json.
+        RenderStackUtils.SafeDestroy(_material);
     }
 
     [Token(Token = "0x60002EC")]
     [Address(RVA = "0x4A19D30", Offset = "0x4A18730", VA = "0x184A19D30", Slot = "6")]
     public RenderResult Render(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002EC token=0x60002EC RVA=0x4A19D30");
+        // Reimplemented token=0x060002EC; native variants in evidence/renderstack-optical-filters-native.json.
+        // Evidence: evidence/renderstack-optical-filters-recovery.json.
+        if (!IsEnabled)
+        {
+            return RenderResult.Skip;
+        }
+        float hue = _profile.Hue / 360f;
+        float range = _profile.Range / 180f;
+        _material.SetVector(RangeId, new Vector4(hue - range, hue + range, 0f, 0f));
+        _material.SetVector(ParamsId, new Vector4(hue, _profile.Boost + 1f, _profile.Amount, 0f));
+        context.CommandBuffer.Blit(context.Source, context.Destination, _material);
+        return RenderResult.Execute;
     }
 
-    [Token(Token = "0x60002ED")]
-    [Address(RVA = "0x4A19F70", Offset = "0x4A18970", VA = "0x184A19F70")]
-    static HueFocus()
-    {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002ED token=0x60002ED RVA=0x4A19F70");
-    }
+    // Original initializer token=0x060002ED nativeRVA=0x4A19F70; field initializers preserve BeforeFieldInit.
 }

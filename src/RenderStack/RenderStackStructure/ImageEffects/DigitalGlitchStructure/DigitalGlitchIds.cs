@@ -1,9 +1,10 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
-// Original Token/Address/FieldOffset attributes are retained for navigation.
+// NATIVE-BACKED GAME SOURCE. Digital Glitch; prior reviewed leaf bodies retained.
+// Evidence: evidence/renderstack-digital-glitch-recovery.json; evidence/renderstack-digital-glitch-native.json.
+// Original Token/Address/FieldOffset attributes remain navigation identities.
 
 using System;
 using Il2CppDummyDll;
+using UnityEngine;
 
 namespace RenderStackStructure.ImageEffects.DigitalGlitchStructure;
 
@@ -12,75 +13,75 @@ public class DigitalGlitchIds
 {
     [Token(Token = "0x4000496")]
     [FieldOffset(Offset = "0x0")]
-    public static readonly int BlurIntensityId;
+    public static readonly int BlurIntensityId = Shader.PropertyToID("_BlurIntensity");
 
     [Token(Token = "0x4000497")]
     [FieldOffset(Offset = "0x4")]
-    public static readonly int BlurProgressId;
+    public static readonly int BlurProgressId = Shader.PropertyToID("_BlurProgress");
 
     [Token(Token = "0x4000498")]
     [FieldOffset(Offset = "0x8")]
-    public static readonly int BlurStrengthId;
+    public static readonly int BlurStrengthId = Shader.PropertyToID("_BlurStrength");
 
     [Token(Token = "0x4000499")]
     [FieldOffset(Offset = "0xC")]
-    public static readonly int BlurQualityId;
+    public static readonly int BlurQualityId = Shader.PropertyToID("_BlurQuality");
 
     [Token(Token = "0x400049A")]
     [FieldOffset(Offset = "0x10")]
-    public static readonly int PixelationIntensityId;
+    public static readonly int PixelationIntensityId = Shader.PropertyToID("_PixelationIntensity");
 
     [Token(Token = "0x400049B")]
     [FieldOffset(Offset = "0x14")]
-    public static readonly int PixelationProgressId;
+    public static readonly int PixelationProgressId = Shader.PropertyToID("_PixelationProgress");
 
     [Token(Token = "0x400049C")]
     [FieldOffset(Offset = "0x18")]
-    public static readonly int PixelationStrengthId;
+    public static readonly int PixelationStrengthId = Shader.PropertyToID("_PixelationStrength");
 
     [Token(Token = "0x400049D")]
     [FieldOffset(Offset = "0x1C")]
-    public static readonly int OverlayIntensityId;
+    public static readonly int OverlayIntensityId = Shader.PropertyToID("_OverlayIntensity");
 
     [Token(Token = "0x400049E")]
     [FieldOffset(Offset = "0x20")]
-    public static readonly int OverlayAlphaId;
+    public static readonly int OverlayAlphaId = Shader.PropertyToID("_OverlayAlpha");
 
     [Token(Token = "0x400049F")]
     [FieldOffset(Offset = "0x24")]
-    public static readonly int OverlayBackgroundColorId;
+    public static readonly int OverlayBackgroundColorId = Shader.PropertyToID("_OverlayBackgroundColor");
 
     [Token(Token = "0x40004A0")]
     [FieldOffset(Offset = "0x28")]
-    public static readonly int OverlayStrengthId;
+    public static readonly int OverlayStrengthId = Shader.PropertyToID("_OverlayStrength");
 
     [Token(Token = "0x40004A1")]
     [FieldOffset(Offset = "0x2C")]
-    public static readonly int OverlayProgressId;
+    public static readonly int OverlayProgressId = Shader.PropertyToID("_OverlayProgress");
 
     [Token(Token = "0x40004A2")]
     [FieldOffset(Offset = "0x30")]
-    public static readonly int OverlayAtlasId;
+    public static readonly int OverlayAtlasId = Shader.PropertyToID("_OverlayAtlas");
 
     [Token(Token = "0x40004A3")]
     [FieldOffset(Offset = "0x34")]
-    public static readonly int OverlayAtlasEnabledId;
+    public static readonly int OverlayAtlasEnabledId = Shader.PropertyToID("_OverlayAtlasEnabled");
 
     [Token(Token = "0x40004A4")]
     [FieldOffset(Offset = "0x38")]
-    public static readonly int OverlayAtlasContrastId;
+    public static readonly int OverlayAtlasContrastId = Shader.PropertyToID("_OverlayAtlasContrast");
 
     [Token(Token = "0x40004A5")]
     [FieldOffset(Offset = "0x3C")]
-    public static readonly int OverlayAtlasFrameId;
+    public static readonly int OverlayAtlasFrameId = Shader.PropertyToID("_OverlayAtlasFrame");
 
     [Token(Token = "0x40004A6")]
     [FieldOffset(Offset = "0x40")]
-    public static readonly int BlurTexId;
+    public static readonly int BlurTexId = Shader.PropertyToID("_BlurTex");
 
     [Token(Token = "0x40004A7")]
     [FieldOffset(Offset = "0x44")]
-    public static readonly int SkipBlurId;
+    public static readonly int SkipBlurId = Shader.PropertyToID("_SkipBlur");
 
     [Token(Token = "0x40004A8")]
     public const string BLUR_QUALITY_1_KEYWORD = "_BLUR_Q1";
@@ -122,13 +123,9 @@ public class DigitalGlitchIds
     [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
     public DigitalGlitchIds()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600041F token=0x600041F RVA=0x6C2000");
+        // Reimplemented token=0x0600041F; native variants in evidence/renderstack-digital-glitch-native.json.
+        // Evidence: evidence/renderstack-digital-glitch-recovery.json.
     }
 
-    [Token(Token = "0x6000420")]
-    [Address(RVA = "0x4A974A0", Offset = "0x4A95EA0", VA = "0x184A974A0")]
-    static DigitalGlitchIds()
-    {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000420 token=0x6000420 RVA=0x4A974A0");
-    }
+    // Original initializer token=0x06000420 nativeRVA=0x4A974A0; field initializers preserve BeforeFieldInit.
 }

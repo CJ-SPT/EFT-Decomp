@@ -1,6 +1,6 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
-// Original Token/Address/FieldOffset attributes are retained for navigation.
+// NATIVE-BACKED GAME SOURCE. Digital Glitch; prior reviewed leaf bodies retained.
+// Evidence: evidence/renderstack-digital-glitch-recovery.json; evidence/renderstack-digital-glitch-native.json.
+// Original Token/Address/FieldOffset attributes remain navigation identities.
 
 using System;
 using Il2CppDummyDll;
@@ -32,7 +32,7 @@ public class DigitalGlitchProfile : ImageEffectProfile<DigitalGlitch>
     [Tooltip("How much the blurred image is blended over the original image.")]
     [SerializeField]
     [Range(0f, 1f)]
-    private float _blurIntensity;
+    private float _blurIntensity = 1f;
 
     [Token(Token = "0x40004B7")]
     [FieldOffset(Offset = "0x38")]
@@ -45,35 +45,35 @@ public class DigitalGlitchProfile : ImageEffectProfile<DigitalGlitch>
     [Tooltip("Total lifetime of the blur stage before the next stage starts, in seconds.")]
     [SerializeField]
     [Min(0.001f)]
-    private float _blurDuration;
+    private float _blurDuration = 0.6f;
 
     [Token(Token = "0x40004B9")]
     [FieldOffset(Offset = "0x40")]
     [Tooltip("Time inside the blur stage needed to grow from zero to the configured blur values.")]
     [SerializeField]
     [Min(0f)]
-    private float _blurFadeInTime;
+    private float _blurFadeInTime = 0.2f;
 
     [Token(Token = "0x40004BA")]
     [FieldOffset(Offset = "0x44")]
     [Tooltip("Blur time multiplier. 1 = normal speed, 2 = two times faster.")]
     [SerializeField]
     [Min(0f)]
-    private float _blurSpeed;
+    private float _blurSpeed = 1f;
 
     [Token(Token = "0x40004BB")]
     [FieldOffset(Offset = "0x48")]
     [Tooltip("Maximum Kawase blur offset in screen pixels.")]
     [SerializeField]
     [Range(0f, 100f)]
-    private float _blurStrength;
+    private float _blurStrength = 22f;
 
     [Token(Token = "0x40004BC")]
     [FieldOffset(Offset = "0x4C")]
     [Tooltip("Kawase blur iterations. Higher is smoother and wider, but more expensive.")]
     [SerializeField]
     [Range(1f, 4f)]
-    private int _blurQuality;
+    private int _blurQuality = 4;
 
     [Token(Token = "0x40004BD")]
     [FieldOffset(Offset = "0x50")]
@@ -81,7 +81,7 @@ public class DigitalGlitchProfile : ImageEffectProfile<DigitalGlitch>
     [Tooltip("How much the pixelated image is blended over the previous blur stage.")]
     [SerializeField]
     [Range(0f, 1f)]
-    private float _pixelationIntensity;
+    private float _pixelationIntensity = 1f;
 
     [Token(Token = "0x40004BE")]
     [FieldOffset(Offset = "0x54")]
@@ -94,28 +94,28 @@ public class DigitalGlitchProfile : ImageEffectProfile<DigitalGlitch>
     [Tooltip("Total lifetime of the pixelation stage before the next stage starts, in seconds.")]
     [SerializeField]
     [Min(0.001f)]
-    private float _pixelationDuration;
+    private float _pixelationDuration = 0.25f;
 
     [Token(Token = "0x40004C0")]
     [FieldOffset(Offset = "0x5C")]
     [Tooltip("Time inside the pixelation stage needed to grow from zero to the configured pixelation values.")]
     [SerializeField]
     [Min(0f)]
-    private float _pixelationFadeInTime;
+    private float _pixelationFadeInTime = 0.1f;
 
     [Token(Token = "0x40004C1")]
     [FieldOffset(Offset = "0x60")]
     [Tooltip("Pixelation time multiplier. 1 = normal speed, 2 = two times faster.")]
     [SerializeField]
     [Min(0f)]
-    private float _pixelationSpeed;
+    private float _pixelationSpeed = 1f;
 
     [Token(Token = "0x40004C2")]
     [FieldOffset(Offset = "0x64")]
     [Tooltip("Final size of one pixel block in screen pixels. 64 means very large blocks, like rendering the screen at a tiny resolution.")]
     [SerializeField]
     [Range(1f, 256f)]
-    private float _pixelationStrength;
+    private float _pixelationStrength = 64f;
 
     [Token(Token = "0x40004C3")]
     [FieldOffset(Offset = "0x68")]
@@ -123,7 +123,7 @@ public class DigitalGlitchProfile : ImageEffectProfile<DigitalGlitch>
     [Tooltip("How much the overlay stage is blended over the previous stages.")]
     [SerializeField]
     [Range(0f, 1f)]
-    private float _overlayIntensity;
+    private float _overlayIntensity = 1f;
 
     [Token(Token = "0x40004C4")]
     [FieldOffset(Offset = "0x6C")]
@@ -136,35 +136,35 @@ public class DigitalGlitchProfile : ImageEffectProfile<DigitalGlitch>
     [Tooltip("Total lifetime of the overlay stage before the whole effect completes, in seconds.")]
     [SerializeField]
     [Min(0.001f)]
-    private float _overlayDuration;
+    private float _overlayDuration = 2f;
 
     [Token(Token = "0x40004C6")]
     [FieldOffset(Offset = "0x74")]
     [Tooltip("Time inside the overlay stage needed to grow from zero to the configured overlay values.")]
     [SerializeField]
     [Min(0f)]
-    private float _overlayFadeInTime;
+    private float _overlayFadeInTime = 0.2f;
 
     [Token(Token = "0x40004C7")]
     [FieldOffset(Offset = "0x78")]
     [Tooltip("Overlay stage time multiplier. 1 = normal speed, 2 = two times faster.")]
     [SerializeField]
     [Min(0f)]
-    private float _overlaySpeed;
+    private float _overlaySpeed = 1f;
 
     [Token(Token = "0x40004C8")]
     [FieldOffset(Offset = "0x7C")]
     [Tooltip("Brightness / visibility strength of the overlay texture.")]
     [SerializeField]
     [Range(0f, 8f)]
-    private float _overlayStrength;
+    private float _overlayStrength = 1f;
 
     [Token(Token = "0x40004C9")]
     [FieldOffset(Offset = "0x80")]
     [Tooltip("Alpha of the visible colored overlay texture itself. This does not affect the background color.")]
     [SerializeField]
     [Range(0f, 1f)]
-    private float _overlayAlpha;
+    private float _overlayAlpha = 1f;
 
     [Token(Token = "0x40004CA")]
     [FieldOffset(Offset = "0x84")]
@@ -172,7 +172,7 @@ public class DigitalGlitchProfile : ImageEffectProfile<DigitalGlitch>
         "Background color that appears behind the overlay textures. Alpha controls how strongly this color covers the underlying image."
     )]
     [SerializeField]
-    private Color overlayBackgroundColor;
+    private Color overlayBackgroundColor = new Color(0f, 0f, 0f, 0.95f);
 
     [Token(Token = "0x40004CB")]
     [FieldOffset(Offset = "0x98")]
@@ -185,26 +185,26 @@ public class DigitalGlitchProfile : ImageEffectProfile<DigitalGlitch>
     [Tooltip("How many atlas cells are switched per second.")]
     [SerializeField]
     [Min(0f)]
-    private float _overlayAtlasFrameRate;
+    private float _overlayAtlasFrameRate = 12f;
 
     [Token(Token = "0x40004CD")]
     [FieldOffset(Offset = "0xA4")]
     [Tooltip("Random seed for choosing atlas cells.")]
     [SerializeField]
-    private int _overlayAtlasSeed;
+    private int _overlayAtlasSeed = 12345;
 
     [Token(Token = "0x40004CE")]
     [FieldOffset(Offset = "0xA8")]
     [Tooltip("If enabled, atlas cells are selected randomly over time. If disabled, cells play sequentially from 0 to 15.")]
     [SerializeField]
-    private bool _overlayAtlasRandomize;
+    private bool _overlayAtlasRandomize = true;
 
     [Token(Token = "0x40004CF")]
     [FieldOffset(Offset = "0xAC")]
     [Tooltip("Contrast of the overlay atlas. Higher values make the overlay texture read more clearly.")]
     [SerializeField]
     [Range(0.1f, 8f)]
-    private float _overlayAtlasContrast;
+    private float _overlayAtlasContrast = 0.75f;
 
     [Token(Token = "0x170001BF")]
     public Shader Shader
@@ -497,7 +497,12 @@ public class DigitalGlitchProfile : ImageEffectProfile<DigitalGlitch>
     {
         [Token(Token = "0x6000437")]
         [Address(RVA = "0x4A97830", Offset = "0x4A96230", VA = "0x184A97830")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000437 token=0x6000437 RVA=0x4A97830"); }
+        get
+        {
+            // Reimplemented token=0x06000437; native variants in evidence/renderstack-digital-glitch-native.json.
+            // Evidence: evidence/renderstack-digital-glitch-recovery.json.
+            return overlayBackgroundColor;
+        }
     }
 
     [Token(Token = "0x170001D6")]
@@ -569,13 +574,16 @@ public class DigitalGlitchProfile : ImageEffectProfile<DigitalGlitch>
     [Address(RVA = "0x4A97840", Offset = "0x4A96240", VA = "0x184A97840", Slot = "6")]
     protected override DigitalGlitch CreateInternal(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600043D token=0x600043D RVA=0x4A97840");
+        // Reimplemented token=0x0600043D; native variants in evidence/renderstack-digital-glitch-native.json.
+        // Evidence: evidence/renderstack-digital-glitch-recovery.json.
+        return new DigitalGlitch(this);
     }
 
     [Token(Token = "0x600043E")]
     [Address(RVA = "0x4A979C0", Offset = "0x4A963C0", VA = "0x184A979C0")]
     public DigitalGlitchProfile()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600043E token=0x600043E RVA=0x4A979C0");
+        // Reimplemented token=0x0600043E; native variants in evidence/renderstack-digital-glitch-native.json.
+        // Evidence: evidence/renderstack-digital-glitch-recovery.json.
     }
 }

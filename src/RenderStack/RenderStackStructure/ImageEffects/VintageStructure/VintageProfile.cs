@@ -1,5 +1,5 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+// NATIVE-BACKED GAME SOURCE. Optical filters; original reviewed leaves retained.
+// Evidence: evidence/renderstack-optical-filters-recovery.json; evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -73,13 +73,16 @@ public class VintageProfile : ImageEffectProfile<Vintage>
     [Address(RVA = "0x49FE280", Offset = "0x49FCC80", VA = "0x1849FE280", Slot = "6")]
     protected override Vintage CreateInternal(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000F0 token=0x60000F0 RVA=0x49FE280");
+        // Reimplemented token=0x060000F0; native variants in evidence/renderstack-optical-filters-native.json.
+        // Evidence: evidence/renderstack-optical-filters-recovery.json.
+        return new Vintage(context, this);
     }
 
     [Token(Token = "0x60000F1")]
     [Address(RVA = "0x49FE2F0", Offset = "0x49FCCF0", VA = "0x1849FE2F0")]
     public VintageProfile()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000F1 token=0x60000F1 RVA=0x49FE2F0");
+        // Reimplemented token=0x060000F1; native variants in evidence/renderstack-optical-filters-native.json.
+        // Evidence: evidence/renderstack-optical-filters-recovery.json.
     }
 }
