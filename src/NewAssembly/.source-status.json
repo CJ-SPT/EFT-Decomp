@@ -1,7 +1,7 @@
 {
   "generator": "GameAssembly.SourceDeclarations",
   "assembly": "NewAssembly",
-  "status": "unrecovered-source",
+  "status": "partially-reviewed",
   "projectPath": "src/NewAssembly/NewAssembly.csproj",
   "defaultSolutionBuild": false,
   "input": {
@@ -43,13 +43,14 @@
     "ilOnlyTypeDeclarations": 0,
     "ilOnlyTypes": [],
     "metadataModuleTypeOmitted": 1,
-    "verifiedUnrecoveredMethodMarkers": 26,
+    "verifiedUnrecoveredMethodMarkers": 16,
     "forcedTypeExports": [
       "Microsoft.CodeAnalysis.EmbeddedAttribute",
       "System.Runtime.CompilerServices.RefSafetyRulesAttribute"
     ],
     "forcedMemberExports": [],
-    "duplicateMarkerOccurrences": 0
+    "duplicateMarkerOccurrences": 0,
+    "reviewedMemberCount": 10
   },
   "preservedReasons": {
     "abstract-or-interface": 5
@@ -62,10 +63,96 @@
     "Forced exports may repeat wrappers. Projects are navigation material, not certified compilable.",
     "netstandard2.1 is an IDE reference choice, not the original compiler target."
   ],
-  "role": "declaration",
+  "role": "mixed",
   "originalCounts": {
     "types": 8,
     "methods": 31,
     "fields": 13
+  },
+  "recoveryStatus": "partially-reviewed",
+  "protectedFiles": [
+    "TypesDictionary.cs"
+  ],
+  "reviewedMembers": {
+    "0x06000003": {
+      "dummyToken": "0x06000003",
+      "sourceFile": "TypesDictionary.cs",
+      "evidence": [
+        "evidence/types-dictionary-recovery.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06000004": {
+      "dummyToken": "0x06000004",
+      "sourceFile": "TypesDictionary.cs",
+      "evidence": [
+        "evidence/types-dictionary-recovery.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06000005": {
+      "dummyToken": "0x06000005",
+      "sourceFile": "TypesDictionary.cs",
+      "evidence": [
+        "evidence/types-dictionary-recovery.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06000006": {
+      "dummyToken": "0x06000006",
+      "sourceFile": "TypesDictionary.cs",
+      "evidence": [
+        "evidence/types-dictionary-recovery.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06000007": {
+      "dummyToken": "0x06000007",
+      "sourceFile": "TypesDictionary.cs",
+      "evidence": [
+        "evidence/types-dictionary-recovery.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06000008": {
+      "dummyToken": "0x06000008",
+      "sourceFile": "TypesDictionary.cs",
+      "evidence": [
+        "evidence/types-dictionary-recovery.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06000009": {
+      "dummyToken": "0x06000009",
+      "sourceFile": "TypesDictionary.cs",
+      "evidence": [
+        "evidence/types-dictionary-recovery.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x0600000A": {
+      "dummyToken": "0x0600000A",
+      "sourceFile": "TypesDictionary.cs",
+      "evidence": [
+        "evidence/types-dictionary-recovery.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x0600000B": {
+      "dummyToken": "0x0600000B",
+      "sourceFile": "TypesDictionary.cs",
+      "evidence": [
+        "evidence/types-dictionary-recovery.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x0600000C": {
+      "dummyToken": "0x0600000C",
+      "sourceFile": "TypesDictionary.cs",
+      "evidence": [
+        "evidence/types-dictionary-recovery.json"
+      ],
+      "status": "managed-verified"
+    }
   }
 }

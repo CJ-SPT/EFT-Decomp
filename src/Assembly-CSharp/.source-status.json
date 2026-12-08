@@ -236,7 +236,7 @@
       }
     ],
     "metadataModuleTypeOmitted": 1,
-    "verifiedUnrecoveredMethodMarkers": 99040,
+    "verifiedUnrecoveredMethodMarkers": 99025,
     "forcedTypeExports": [
       "Microsoft.CodeAnalysis.EmbeddedAttribute",
       "System.Runtime.CompilerServices.IsUnmanagedAttribute",
@@ -247,7 +247,7 @@
       "0x06019644"
     ],
     "duplicateMarkerOccurrences": 0,
-    "reviewedMemberCount": 20
+    "reviewedMemberCount": 35
   },
   "preservedReasons": {
     "abstract-or-interface": 4539,
@@ -257,7 +257,7 @@
   "decompilerLog": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\reference-sources\\20261208-012748-0f02f58b\\logs\\Assembly-CSharp.ilspy.log",
   "rawProject": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\reference-sources\\20261208-012748-0f02f58b\\exports\\Assembly-CSharp\\Assembly-CSharp.csproj",
   "limitations": [
-    "Dummy declarations and address annotations are reference material; behavior remains unrecovered.",
+    "Selected reviewedMembers have reimplemented bodies with individual evidence; all remaining explicit UNRECOVERED markers denote unrecovered behavior.",
     "ILSpy can rename identifiers that are illegal in C# and reconstruct syntax from metadata.",
     "Forced exports may repeat wrappers. Projects are navigation material, not certified compilable.",
     "netstandard2.1 is an IDE reference choice, not the original compiler target."
@@ -273,7 +273,8 @@
     "EFT/InventoryLogic/AmmoTemplate.cs",
     "EFT/InventoryLogic/Item.cs",
     "EFT/InventoryLogic/ItemTemplate.cs",
-    "EFT/InventoryLogic/Weapon.cs"
+    "EFT/InventoryLogic/Weapon.cs",
+    "IntVec2.cs"
   ],
   "reviewedMembers": {
     "0x06011E53": {
@@ -453,6 +454,141 @@
       "evidence": [
         "evidence/simple-method-candidates.json",
         "evidence/main-simple-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06003C83": {
+      "dummyToken": "0x06003C83",
+      "sourceFile": "IntVec2.cs",
+      "evidence": [
+        "evidence/inventory-methods-native.json",
+        "evidence/inventory-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06011C21": {
+      "dummyToken": "0x06011C21",
+      "sourceFile": "EFT/InventoryLogic/AmmoTemplate.cs",
+      "evidence": [
+        "evidence/inventory-methods-native.json",
+        "evidence/inventory-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06011C22": {
+      "dummyToken": "0x06011C22",
+      "sourceFile": "EFT/InventoryLogic/AmmoTemplate.cs",
+      "evidence": [
+        "evidence/inventory-methods-native.json",
+        "evidence/inventory-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06011E37": {
+      "dummyToken": "0x06011E37",
+      "sourceFile": "EFT/InventoryLogic/Item.cs",
+      "evidence": [
+        "evidence/inventory-methods-native.json",
+        "evidence/inventory-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06011E38": {
+      "dummyToken": "0x06011E38",
+      "sourceFile": "EFT/InventoryLogic/Item.cs",
+      "evidence": [
+        "evidence/inventory-methods-native.json",
+        "evidence/inventory-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06011E41": {
+      "dummyToken": "0x06011E41",
+      "sourceFile": "EFT/InventoryLogic/Item.cs",
+      "evidence": [
+        "evidence/inventory-methods-native.json",
+        "evidence/inventory-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06011E42": {
+      "dummyToken": "0x06011E42",
+      "sourceFile": "EFT/InventoryLogic/Item.cs",
+      "evidence": [
+        "evidence/inventory-methods-native.json",
+        "evidence/inventory-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06011E52": {
+      "dummyToken": "0x06011E52",
+      "sourceFile": "EFT/InventoryLogic/Item.cs",
+      "evidence": [
+        "evidence/inventory-methods-native.json",
+        "evidence/inventory-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06011E57": {
+      "dummyToken": "0x06011E57",
+      "sourceFile": "EFT/InventoryLogic/Item.cs",
+      "evidence": [
+        "evidence/inventory-methods-native.json",
+        "evidence/inventory-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06011E58": {
+      "dummyToken": "0x06011E58",
+      "sourceFile": "EFT/InventoryLogic/Item.cs",
+      "evidence": [
+        "evidence/inventory-methods-native.json",
+        "evidence/inventory-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06011E5C": {
+      "dummyToken": "0x06011E5C",
+      "sourceFile": "EFT/InventoryLogic/Item.cs",
+      "evidence": [
+        "evidence/inventory-methods-native.json",
+        "evidence/inventory-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06011E5D": {
+      "dummyToken": "0x06011E5D",
+      "sourceFile": "EFT/InventoryLogic/Item.cs",
+      "evidence": [
+        "evidence/inventory-methods-native.json",
+        "evidence/inventory-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06011E62": {
+      "dummyToken": "0x06011E62",
+      "sourceFile": "EFT/InventoryLogic/Item.cs",
+      "evidence": [
+        "evidence/inventory-methods-native.json",
+        "evidence/inventory-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06011E67": {
+      "dummyToken": "0x06011E67",
+      "sourceFile": "EFT/InventoryLogic/Item.cs",
+      "evidence": [
+        "evidence/inventory-methods-native.json",
+        "evidence/inventory-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06011E6B": {
+      "dummyToken": "0x06011E6B",
+      "sourceFile": "EFT/InventoryLogic/Item.cs",
+      "evidence": [
+        "evidence/inventory-methods-native.json",
+        "evidence/inventory-methods-promotion.json"
       ],
       "status": "managed-verified"
     }

@@ -700,7 +700,9 @@ public class Item
 		[Address(RVA = "0x10C4A30", Offset = "0x10C3430", VA = "0x1810C4A30", Slot = "4")]
 		get
 		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06011E37 token=0x6011E37 RVA=0x10C4A30");
+			// Reimplemented token=0x06011E37 nativeRVA=0x10C4A30.
+			// Evidence: evidence/inventory-methods-native.json.
+			return Weight * (StackObjectsCount > 0 ? StackObjectsCount : 1);
 		}
 	}
 
@@ -711,7 +713,9 @@ public class Item
 		[Address(RVA = "0x10C4A80", Offset = "0x10C3480", VA = "0x1810C4A80", Slot = "5")]
 		get
 		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06011E38 token=0x6011E38 RVA=0x10C4A80");
+			// Reimplemented token=0x06011E38 nativeRVA=0x10C4A80.
+			// Evidence: evidence/inventory-methods-native.json.
+			return Template.Weight;
 		}
 	}
 
@@ -810,7 +814,9 @@ public class Item
 		[Address(RVA = "0x10C4C30", Offset = "0x10C3630", VA = "0x1810C4C30")]
 		get
 		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06011E41 token=0x6011E41 RVA=0x10C4C30");
+			// Reimplemented token=0x06011E41 nativeRVA=0x10C4C30.
+			// Evidence: evidence/inventory-methods-native.json.
+			return Template.NotShownInSlot;
 		}
 	}
 
@@ -821,7 +827,9 @@ public class Item
 		[Address(RVA = "0x10C4C60", Offset = "0x10C3660", VA = "0x1810C4C60")]
 		get
 		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06011E42 token=0x6011E42 RVA=0x10C4C60");
+			// Reimplemented token=0x06011E42 nativeRVA=0x10C4C60.
+			// Evidence: evidence/inventory-methods-native.json.
+			return !Template.NotShownInSlot;
 		}
 	}
 
@@ -998,7 +1006,9 @@ public class Item
 		[CompilerGenerated]
 		get
 		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06011E52 token=0x6011E52 RVA=0x747140");
+			// Reimplemented token=0x06011E52 nativeRVA=0x747140.
+			// Evidence: evidence/inventory-methods-native.json.
+			return DiscardLimit__BackingField;
 		}
 	}
 
@@ -1046,7 +1056,9 @@ public class Item
 		[Address(RVA = "0x10C67E0", Offset = "0x10C51E0", VA = "0x1810C67E0", Slot = "13")]
 		get
 		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06011E5C token=0x6011E5C RVA=0x10C67E0");
+			// Reimplemented token=0x06011E5C nativeRVA=0x10C67E0.
+			// Evidence: evidence/inventory-methods-native.json.
+			return Template.Width;
 		}
 	}
 
@@ -1057,7 +1069,9 @@ public class Item
 		[Address(RVA = "0x10C6810", Offset = "0x10C5210", VA = "0x1810C6810", Slot = "14")]
 		get
 		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06011E5D token=0x6011E5D RVA=0x10C6810");
+			// Reimplemented token=0x06011E5D nativeRVA=0x10C6810.
+			// Evidence: evidence/inventory-methods-native.json.
+			return Template.Height;
 		}
 	}
 
@@ -1111,7 +1125,9 @@ public class Item
 		[CompilerGenerated]
 		get
 		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06011E62 token=0x6011E62 RVA=0x7227C0");
+			// Reimplemented token=0x06011E62 nativeRVA=0x7227C0.
+			// Evidence: evidence/inventory-methods-native.json.
+			return Template__BackingField;
 		}
 	}
 
@@ -1173,7 +1189,9 @@ public class Item
 		[CompilerGenerated]
 		get
 		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06011E67 token=0x6011E67 RVA=0x714AA0");
+			// Reimplemented token=0x06011E67 nativeRVA=0x714AA0.
+			// Evidence: evidence/inventory-methods-native.json.
+			return SpawnedInSession__BackingField;
 		}
 		[Token(Token = "0x6011E68")]
 		[Address(RVA = "0x10C6AA0", Offset = "0x10C54A0", VA = "0x1810C6AA0", Slot = "19")]
@@ -1215,7 +1233,9 @@ public class Item
 		[Address(RVA = "0x10C6AB0", Offset = "0x10C54B0", VA = "0x1810C6AB0")]
 		get
 		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06011E6B token=0x6011E6B RVA=0x10C6AB0");
+			// Reimplemented token=0x06011E6B nativeRVA=0x10C6AB0.
+			// Evidence: evidence/inventory-methods-native.json.
+			return Undiscardable || (!SpawnedInSession && DiscardLimit.HasValue);
 		}
 	}
 
@@ -1280,14 +1300,19 @@ public class Item
 	[Address(RVA = "0x10C64E0", Offset = "0x10C4EE0", VA = "0x1810C64E0", Slot = "12")]
 	public virtual IntVec2 CalculateCellSize()
 	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06011E57 token=0x6011E57 RVA=0x10C64E0");
+		// Reimplemented token=0x06011E57 nativeRVA=0x10C64E0.
+		// Evidence: evidence/inventory-methods-native.json.
+		return new IntVec2(Width, Height);
 	}
 
 	[Token(Token = "0x6011E58")]
 	[Address(RVA = "0x10C6530", Offset = "0x10C4F30", VA = "0x1810C6530")]
 	public IntVec2 CalculateRotatedSize(ItemRotation rotation)
 	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06011E58 token=0x6011E58 RVA=0x10C6530");
+		// Reimplemented token=0x06011E58 nativeRVA=0x10C6530.
+		// Evidence: evidence/inventory-methods-native.json.
+		IntVec2 size = CalculateCellSize();
+		return rotation == ItemRotation.Horizontal ? size : new IntVec2(size.Y, size.X);
 	}
 
 	[Token(Token = "0x6011E59")]

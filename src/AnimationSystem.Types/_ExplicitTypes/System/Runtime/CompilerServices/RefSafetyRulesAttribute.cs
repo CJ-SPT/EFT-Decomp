@@ -1,8 +1,6 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
-// Original Token/Address/FieldOffset attributes are retained for navigation.
+// Reconstructed from original AnimationSystem.Types metadata and native bytes.
+// Evidence: evidence/animation-types-contract.json. Unity APIs remain DLL dependencies.
 
-// Declaration-only reference; bodies are explicit UNRECOVERED IL2CPP BODY placeholders.
 using Il2CppDummyDll;
 using Microsoft.CodeAnalysis;
 
@@ -22,6 +20,7 @@ internal sealed class RefSafetyRulesAttribute : Attribute
 	[Address(RVA = "0x6C2010", Offset = "0x6C0A10", VA = "0x1806C2010")]
 	public RefSafetyRulesAttribute(int P_0)
 	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000002 token=0x6000002 RVA=0x6C2010");
+		// Original token 0x06000002, RVA 0x6C2010: stores Version.
+		Version = P_0;
 	}
 }

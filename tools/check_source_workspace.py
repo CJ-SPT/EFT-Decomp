@@ -12,6 +12,7 @@ import hashlib
 import json
 from pathlib import Path
 import re
+import subprocess
 import xml.etree.ElementTree as ET
 
 from inspect_registration import validate_output
@@ -20,6 +21,8 @@ PROJECT = re.compile(r'^Project\("\{[^}]+\}"\) = "([^"]+)", "([^"]+\.csproj)", "
 MARKER = re.compile(r'UNRECOVERED IL2CPP BODY dummyToken=(0x[0-9A-Fa-f]+)')
 REVIEWED_STATES = {"native-reviewed", "implemented", "managed-verified", "IL2cpp-verified", "il2cpp-verified"}
 AUXILIARY = {"_ExplicitMembers", "_ExplicitTypes", "_MetadataOnlyIL"}
+DERIVED_IDENTITIES = {"UnityEngine.AnimationModule", "UnityEngine.CoreModule", "Il2CppDummyDll"}
+BCL_SCOPES = {"mscorlib", "System.Private.CoreLib", "System", "System.Core", "System.Runtime"}
 
 
 def load(path):
@@ -59,6 +62,58 @@ def checked_partition(originals, scope):
     if source_set & dll_set or source_set | dll_set != set(originals):
         raise ValueError("source/DLL scopes are not a disjoint complete original image partition")
     return source_set,dll_set
+
+
+def checked_bcl_scopes(scopes):
+    if not scopes or any(scope.split(",",1)[0] not in BCL_SCOPES for scope in scopes):
+        raise ValueError("derived reference changes a non-permitted BCL scope")
+
+
+def checked_file_record(record, expected):
+    path=Path(record["path"]).resolve()
+    if path!=expected.resolve() or not path.is_file():
+        raise ValueError(f"derived reference provenance path differs: {path}")
+    if record.get("sha256")!=digest(path) or record.get("sizeBytes")!=path.stat().st_size:
+        raise ValueError(f"derived reference provenance hash/size differs: {path}")
+    return path
+
+
+def checked_derivation(root, proof_path, catalog):
+    """Only the explicitly bounded Animation BCL-scope rewrite is permitted.
+
+    The independent Cecil helper reproduces the entire expected PE in memory;
+    byte equality rejects additional API/IL/identity changes, beyond a claim
+    that a few signatures happened to match.
+    """
+    directory=root/"out/animation-reference-inputs"
+    if proof_path.resolve()!=(directory/"reference-provenance.json").resolve() or not proof_path.resolve().is_relative_to(root):
+        raise ValueError("unsupported derived reference provenance location")
+    manifest=load(proof_path)
+    checked_file_record(manifest["preparer"],root/"tools/Prepare-AnimationReferences.ps1")
+    checked_file_record(manifest["cecil"],root.parent.parent/"SPT_Runtime/Mono.Cecil.dll")
+    rows={Path(row["source"]["path"]).stem:row for row in manifest["references"]}
+    if set(rows)!=DERIVED_IDENTITIES or len(rows)!=len(manifest["references"]):
+        raise ValueError("unsupported/duplicate derived reference identity")
+    source_directory=Path(catalog["UnityEngine.CoreModule"]["path"]).parent
+    for name,row in rows.items():
+        original=Path(catalog[name]["path"]) if name in catalog else source_directory/(name+".dll")
+        checked_file_record(row["source"],original)
+        checked_file_record(row["derived"],directory/(name+".dll"))
+        if name in catalog and row["source"]["sha256"]!=catalog[name]["sha256"]:
+            raise ValueError(f"derived reference origin differs from raw DLL catalog: {name}")
+        checked_bcl_scopes(row["retargetedBclScopes"])
+        if row["referenceKind"]!="derived metadata-only API compile input; DummyDll bodies are not implementations":
+            raise ValueError("derived DLL lost its explicit metadata-only status")
+    helper=root/"tools/verify_reference_derivation.ps1"
+    process=subprocess.run(["pwsh","-NoProfile","-File",str(helper),"-ManifestPath",str(proof_path)],
+        capture_output=True,text=True,timeout=45)
+    if process.returncode:
+        raise ValueError("derived DLL scope-only proof failed: "+process.stderr.strip())
+    verified=json.loads(process.stdout)
+    if {row["assembly"] for row in verified}!=DERIVED_IDENTITIES:
+        raise ValueError("derived reference verifier returned incomplete identities")
+    return {"provenance":identity(proof_path),"verifier":identity(helper),"references":rows,"verification":verified,
+        "originalIdentityCountAdded":0,"implementationVerified":False}
 
 
 def marker_views(directory):
@@ -259,6 +314,7 @@ def inspect(root):
     # A project dependency can enter a solution build even without its own
     # Build.0 entry. Inspect that transitive boundary as well.
     references = {}
+    derivations = {}
     for path, xml in project_xml.items():
         targets = []
         for row in xml.findall(".//ProjectReference"):
@@ -280,10 +336,25 @@ def inspect(root):
             if dependency_name in dll_published:
                 declared=Path(dll_published[dependency_name]["path"])
                 if not declared.is_absolute():declared=root/declared
-                if target!=declared.resolve():
-                    raise ValueError(f"external dependency HintPath differs from catalog: {dependency_name}")
+            elif dependency_name=="Il2CppDummyDll":
+                declared=Path(dll_published["UnityEngine.CoreModule"]["path"]).parent/"Il2CppDummyDll.dll"
             elif projects[path].startswith("src/") and dependency_name not in expected and dependency_name!="Il2CppDummyDll":
                 raise ValueError(f"unclassified compile-time DLL dependency: {dependency_name}")
+            else:
+                continue
+            if target!=declared.resolve():
+                origin=row.findtext("OriginalHintPath")
+                provenance=row.findtext("ReferenceProvenance")
+                if not origin or not provenance or dependency_name not in DERIVED_IDENTITIES:
+                    raise ValueError(f"external dependency HintPath differs from catalog without narrow proof: {dependency_name}")
+                if (path.parent/origin.replace("\\","/")).resolve()!=declared.resolve():
+                    raise ValueError(f"derived reference OriginalHintPath differs from catalog: {dependency_name}")
+                proof_path=(path.parent/provenance.replace("\\","/")).resolve()
+                if proof_path not in derivations:
+                    derivations[proof_path]=checked_derivation(root,proof_path,dll_published)
+                approved=derivations[proof_path]["references"][dependency_name]
+                if target!=Path(approved["derived"]["path"]).resolve():
+                    raise ValueError(f"derived HintPath differs from verified output: {dependency_name}")
     closure = set(build_projects)
     queue = list(closure)
     while queue:
@@ -439,6 +510,7 @@ def inspect(root):
                    **{("source"+key.capitalize() if key in {"types","methods","fields"} else key):value for key,value in totals.items()}},
         "currentOriginalProjects":originals,"perAssemblyMethodStates":per_assembly,
         "externalDllReferences":checked_dlls,
+        "derivedCompileReferenceProofs":list(derivations.values()),
         "allOriginalMetadataTotals":{key:sum(a["counts"][key] for a in original_images.values()) for key in ("types","methods","fields")},
         "sourceMetadataTotals":{key:sum(a["counts"][key] for a in expected.values()) for key in ("types","methods","fields")},
         "dllMetadataTotals":{key:sum(original_images[name]["counts"][key] for name in dll_names) for key in ("types","methods","fields")},

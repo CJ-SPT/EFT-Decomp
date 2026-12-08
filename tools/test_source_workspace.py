@@ -5,7 +5,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
-from check_source_workspace import checked_mixed_members, checked_partition, inspect_method_states
+from check_source_workspace import checked_mixed_members, checked_partition, checked_bcl_scopes, checked_file_record, inspect_method_states
 
 
 class MethodStatesTests(unittest.TestCase):
@@ -69,6 +69,21 @@ class MethodStatesTests(unittest.TestCase):
 
 
 class SourceProtectionTests(unittest.TestCase):
+    def test_only_framework_scopes_can_be_retargeted(self):
+        checked_bcl_scopes(['mscorlib, Version=4.0.0.0','System.Private.CoreLib, Version=8.0.0.0'])
+        with self.assertRaisesRegex(ValueError,"non-permitted"):
+            checked_bcl_scopes(['UnityEngine.CoreModule, Version=0.0.0.0'])
+        with self.assertRaisesRegex(ValueError,"non-permitted"):
+            checked_bcl_scopes([])
+
+    def test_proof_hash_cannot_authorize_another_path(self):
+        with TemporaryDirectory() as temporary:
+            path=Path(temporary)/'original.dll';path.write_bytes(b'not executed')
+            with self.assertRaisesRegex(ValueError,"path differs"):
+                checked_file_record({'path':str(path),'sha256':'0','sizeBytes':12},path.parent/'other.dll')
+            with self.assertRaisesRegex(ValueError,"hash/size differs"):
+                checked_file_record({'path':str(path),'sha256':'0','sizeBytes':12},path)
+
     def test_sources_and_dlls_form_complete_original_partition(self):
         self.assertEqual(checked_partition({'Game','Library'}, {'sourceAssemblies':['Game'],
             'dllAssemblies':['Library']}), ({'Game'},{'Library'}))

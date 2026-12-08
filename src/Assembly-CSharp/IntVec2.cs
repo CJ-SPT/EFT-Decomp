@@ -1,6 +1,6 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
-// Original Token/Address/FieldOffset attributes are retained for navigation.
+// MIXED SOURCE: marked bodies are reimplemented; remaining concrete bodies explicitly throw.
+// Original Token/Address/FieldOffset metadata and unrecovered declarations are retained.
+// Per-member evidence: .source-status.json and .unrecovered-methods.json.
 
 using System;
 using Il2CppDummyDll;
@@ -124,7 +124,10 @@ public struct IntVec2
 	[Address(RVA = "0x6C2020", Offset = "0x6C0A20", VA = "0x1806C2020")]
 	public IntVec2(int x, int y)
 	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06003C83 token=0x6003C83 RVA=0x6C2020");
+		// Reimplemented token=0x06003C83 nativeRVA=0x6C2020.
+		// Evidence: evidence/inventory-methods-native.json.
+		X = x;
+		Y = y;
 	}
 
 	[Token(Token = "0x6003C84")]

@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 5,
+  "schemaVersion": 6,
   "targetSha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3",
-  "coverageScope": "Code-only reimplementation of five fully reviewed game/support assemblies and twenty reviewed method bodies in partially recovered Assembly-CSharp.dll. The selected scope is39 game source assemblies and118 external DLL dependencies. Four Main declaring types and34 selected game assemblies remain incomplete; external dependency implementations are referenced rather than reconstructed.",
+  "coverageScope": "Game code source only: 39 selected game/support assembly projects and 118 external DLL dependencies. Seven assemblies are fully reviewed; Assembly-CSharp has 35 reviewed bodies across five partial types, and mixed NewAssembly has the complete TypesDictionary<T> type (10 bodies, one field). External dependency implementations are referenced, not reconstructed.",
   "records": [
     {
       "image": "PlayerEnums.dll",
@@ -2280,6 +2280,3276 @@
         "clientVerified": false,
         "originalNativeExecuted": false
       }
+    },
+    {
+      "image": "LoopedQueue.dll",
+      "declaringType": "<Module>",
+      "declaringTypeDefinitionIndex": 33020,
+      "kind": "class",
+      "status": "managed-verified",
+      "source": null,
+      "implementationKind": "compiler-generated",
+      "compilerContract": "src/LoopedQueue/Runtime/AssemblyContracts.cs",
+      "fieldCount": 0,
+      "methodCount": 0,
+      "evidence": [
+        "evidence/looped-queue-native.json",
+        "evidence/looped-queue-recovery.json"
+      ],
+      "wholeTypeReimplemented": true,
+      "clientVerified": false
+    },
+    {
+      "image": "LoopedQueue.dll",
+      "declaringType": "Microsoft.CodeAnalysis.EmbeddedAttribute",
+      "declaringTypeDefinitionIndex": 33021,
+      "kind": "class",
+      "status": "managed-verified",
+      "source": null,
+      "implementationKind": "compiler-generated",
+      "compilerContract": "src/LoopedQueue/Runtime/AssemblyContracts.cs",
+      "fieldCount": 0,
+      "methodCount": 1,
+      "evidence": [
+        "evidence/looped-queue-native.json",
+        "evidence/looped-queue-recovery.json"
+      ],
+      "wholeTypeReimplemented": true,
+      "clientVerified": false
+    },
+    {
+      "image": "LoopedQueue.dll",
+      "declaringType": "Microsoft.CodeAnalysis.EmbeddedAttribute",
+      "signature": ".ctor()",
+      "methodIndex": 213831,
+      "originalMethodToken": "0x06000001",
+      "originalNativeRva": "0x6c2000",
+      "status": "managed-verified",
+      "implementationKind": "compiler-generated",
+      "source": null,
+      "compilerContract": "src/LoopedQueue/Runtime/AssemblyContracts.cs",
+      "evidence": [
+        "evidence/looped-queue-native.json",
+        "evidence/looped-queue-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "LoopedQueue.dll",
+      "declaringType": "System.Runtime.CompilerServices.RefSafetyRulesAttribute",
+      "declaringTypeDefinitionIndex": 33022,
+      "kind": "class",
+      "status": "managed-verified",
+      "source": null,
+      "implementationKind": "compiler-generated",
+      "compilerContract": "src/LoopedQueue/Runtime/AssemblyContracts.cs",
+      "fieldCount": 1,
+      "methodCount": 1,
+      "evidence": [
+        "evidence/looped-queue-native.json",
+        "evidence/looped-queue-recovery.json"
+      ],
+      "wholeTypeReimplemented": true,
+      "clientVerified": false
+    },
+    {
+      "image": "LoopedQueue.dll",
+      "declaringType": "System.Runtime.CompilerServices.RefSafetyRulesAttribute",
+      "signature": ".ctor(System.Int32)",
+      "methodIndex": 213832,
+      "originalMethodToken": "0x06000002",
+      "originalNativeRva": "0x6c2010",
+      "status": "managed-verified",
+      "implementationKind": "compiler-generated",
+      "source": null,
+      "compilerContract": "src/LoopedQueue/Runtime/AssemblyContracts.cs",
+      "evidence": [
+        "evidence/looped-queue-native.json",
+        "evidence/looped-queue-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "LoopedQueue.dll",
+      "declaringType": "LoopedQueue`1",
+      "declaringTypeDefinitionIndex": 33023,
+      "kind": "class",
+      "status": "managed-verified",
+      "source": "src/LoopedQueue/LoopedQueue.cs",
+      "implementationKind": "reviewed-source-type",
+      "fieldCount": 5,
+      "methodCount": 16,
+      "evidence": [
+        "evidence/looped-queue-native.json",
+        "evidence/looped-queue-recovery.json"
+      ],
+      "wholeTypeReimplemented": true,
+      "clientVerified": false
+    },
+    {
+      "image": "LoopedQueue.dll",
+      "declaringType": "LoopedQueue`1",
+      "signature": "get_Size()",
+      "methodIndex": 213833,
+      "originalMethodToken": "0x06000003",
+      "originalNativeRva": "0x75eb90",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/LoopedQueue/LoopedQueue.cs",
+      "evidence": [
+        "evidence/looped-queue-native.json",
+        "evidence/looped-queue-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "LoopedQueue.dll",
+      "declaringType": "LoopedQueue`1",
+      "signature": "set_Size(System.Int32)",
+      "methodIndex": 213834,
+      "originalMethodToken": "0x06000004",
+      "originalNativeRva": "0x75eba0",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/LoopedQueue/LoopedQueue.cs",
+      "evidence": [
+        "evidence/looped-queue-native.json",
+        "evidence/looped-queue-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "LoopedQueue.dll",
+      "declaringType": "LoopedQueue`1",
+      "signature": "get_ReservedSize()",
+      "methodIndex": 213835,
+      "originalMethodToken": "0x06000005",
+      "originalNativeRva": "0xa98ad0",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/LoopedQueue/LoopedQueue.cs",
+      "evidence": [
+        "evidence/looped-queue-native.json",
+        "evidence/looped-queue-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "LoopedQueue.dll",
+      "declaringType": "LoopedQueue`1",
+      "signature": ".ctor(System.Int32)",
+      "methodIndex": 213836,
+      "originalMethodToken": "0x06000006",
+      "originalNativeRva": "0x361d3e0",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/LoopedQueue/LoopedQueue.cs",
+      "evidence": [
+        "evidence/looped-queue-native.json",
+        "evidence/looped-queue-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "LoopedQueue.dll",
+      "declaringType": "LoopedQueue`1",
+      "signature": ".ctor(GENERICINST#28019)",
+      "methodIndex": 213837,
+      "originalMethodToken": "0x06000007",
+      "originalNativeRva": "0x361d460",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/LoopedQueue/LoopedQueue.cs",
+      "evidence": [
+        "evidence/looped-queue-native.json",
+        "evidence/looped-queue-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "LoopedQueue.dll",
+      "declaringType": "LoopedQueue`1",
+      "signature": ".ctor(GENERICINST#21528)",
+      "methodIndex": 213838,
+      "originalMethodToken": "0x06000008",
+      "originalNativeRva": "0x361e100",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/LoopedQueue/LoopedQueue.cs",
+      "evidence": [
+        "evidence/looped-queue-native.json",
+        "evidence/looped-queue-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "LoopedQueue.dll",
+      "declaringType": "LoopedQueue`1",
+      "signature": "Dispose()",
+      "methodIndex": 213839,
+      "originalMethodToken": "0x06000009",
+      "originalNativeRva": "0x361d830",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/LoopedQueue/LoopedQueue.cs",
+      "evidence": [
+        "evidence/looped-queue-native.json",
+        "evidence/looped-queue-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "LoopedQueue.dll",
+      "declaringType": "LoopedQueue`1",
+      "signature": "Enqueue(!7860)",
+      "methodIndex": 213840,
+      "originalMethodToken": "0x0600000A",
+      "originalNativeRva": "0x361e410",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/LoopedQueue/LoopedQueue.cs",
+      "evidence": [
+        "evidence/looped-queue-native.json",
+        "evidence/looped-queue-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "LoopedQueue.dll",
+      "declaringType": "LoopedQueue`1",
+      "signature": "Dequeue()",
+      "methodIndex": 213841,
+      "originalMethodToken": "0x0600000B",
+      "originalNativeRva": "0x361e4e0",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/LoopedQueue/LoopedQueue.cs",
+      "evidence": [
+        "evidence/looped-queue-native.json",
+        "evidence/looped-queue-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "LoopedQueue.dll",
+      "declaringType": "LoopedQueue`1",
+      "signature": "Peek()",
+      "methodIndex": 213842,
+      "originalMethodToken": "0x0600000C",
+      "originalNativeRva": "0x361e580",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/LoopedQueue/LoopedQueue.cs",
+      "evidence": [
+        "evidence/looped-queue-native.json",
+        "evidence/looped-queue-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "LoopedQueue.dll",
+      "declaringType": "LoopedQueue`1",
+      "signature": "PeekBack()",
+      "methodIndex": 213843,
+      "originalMethodToken": "0x0600000D",
+      "originalNativeRva": "0x361e5f0",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/LoopedQueue/LoopedQueue.cs",
+      "evidence": [
+        "evidence/looped-queue-native.json",
+        "evidence/looped-queue-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "LoopedQueue.dll",
+      "declaringType": "LoopedQueue`1",
+      "signature": "TryPeekBack(!7860)",
+      "methodIndex": 213844,
+      "originalMethodToken": "0x0600000E",
+      "originalNativeRva": "0x361e670",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/LoopedQueue/LoopedQueue.cs",
+      "evidence": [
+        "evidence/looped-queue-native.json",
+        "evidence/looped-queue-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "LoopedQueue.dll",
+      "declaringType": "LoopedQueue`1",
+      "signature": "RemoveValues(System.Int32)",
+      "methodIndex": 213845,
+      "originalMethodToken": "0x0600000F",
+      "originalNativeRva": "0x361de10",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/LoopedQueue/LoopedQueue.cs",
+      "evidence": [
+        "evidence/looped-queue-native.json",
+        "evidence/looped-queue-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "LoopedQueue.dll",
+      "declaringType": "LoopedQueue`1",
+      "signature": "Clear()",
+      "methodIndex": 213846,
+      "originalMethodToken": "0x06000010",
+      "originalNativeRva": "0x361def0",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/LoopedQueue/LoopedQueue.cs",
+      "evidence": [
+        "evidence/looped-queue-native.json",
+        "evidence/looped-queue-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "LoopedQueue.dll",
+      "declaringType": "LoopedQueue`1",
+      "signature": "get_Item(System.Int32)",
+      "methodIndex": 213847,
+      "originalMethodToken": "0x06000011",
+      "originalNativeRva": "0x361e710",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/LoopedQueue/LoopedQueue.cs",
+      "evidence": [
+        "evidence/looped-queue-native.json",
+        "evidence/looped-queue-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "LoopedQueue.dll",
+      "declaringType": "LoopedQueue`1",
+      "signature": "set_Item(System.Int32, !7860)",
+      "methodIndex": 213848,
+      "originalMethodToken": "0x06000012",
+      "originalNativeRva": "0x361e790",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/LoopedQueue/LoopedQueue.cs",
+      "evidence": [
+        "evidence/looped-queue-native.json",
+        "evidence/looped-queue-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "<Module>",
+      "declaringTypeDefinitionIndex": 32977,
+      "kind": "class",
+      "status": "managed-verified",
+      "source": null,
+      "implementationKind": "compiler-generated",
+      "compilerContract": "src/AnimationSystem.Types/Properties/AssemblyInfo.cs",
+      "fieldCount": 0,
+      "methodCount": 0,
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "wholeTypeReimplemented": true,
+      "clientVerified": false
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "Microsoft.CodeAnalysis.EmbeddedAttribute",
+      "declaringTypeDefinitionIndex": 32978,
+      "kind": "class",
+      "status": "managed-verified",
+      "source": "src/AnimationSystem.Types/_ExplicitTypes/Microsoft/CodeAnalysis/EmbeddedAttribute.cs",
+      "implementationKind": "compiler-generated",
+      "compilerContract": "src/AnimationSystem.Types/Properties/AssemblyInfo.cs",
+      "fieldCount": 0,
+      "methodCount": 1,
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "wholeTypeReimplemented": true,
+      "clientVerified": false
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "Microsoft.CodeAnalysis.EmbeddedAttribute",
+      "signature": ".ctor()",
+      "methodIndex": 213668,
+      "originalMethodToken": "0x06000001",
+      "originalNativeRva": "0x6C2000",
+      "status": "managed-verified",
+      "implementationKind": "compiler-generated",
+      "source": "src/AnimationSystem.Types/_ExplicitTypes/Microsoft/CodeAnalysis/EmbeddedAttribute.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "System.Runtime.CompilerServices.RefSafetyRulesAttribute",
+      "declaringTypeDefinitionIndex": 32979,
+      "kind": "class",
+      "status": "managed-verified",
+      "source": "src/AnimationSystem.Types/_ExplicitTypes/System/Runtime/CompilerServices/RefSafetyRulesAttribute.cs",
+      "implementationKind": "compiler-generated",
+      "compilerContract": "src/AnimationSystem.Types/Properties/AssemblyInfo.cs",
+      "fieldCount": 1,
+      "methodCount": 1,
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "wholeTypeReimplemented": true,
+      "clientVerified": false
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "System.Runtime.CompilerServices.RefSafetyRulesAttribute",
+      "signature": ".ctor(System.Int32)",
+      "methodIndex": 213669,
+      "originalMethodToken": "0x06000002",
+      "originalNativeRva": "0x6C2010",
+      "status": "managed-verified",
+      "implementationKind": "compiler-generated",
+      "source": "src/AnimationSystem.Types/_ExplicitTypes/System/Runtime/CompilerServices/RefSafetyRulesAttribute.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "AnimatorParameterInfo",
+      "declaringTypeDefinitionIndex": 32980,
+      "kind": "struct",
+      "status": "managed-verified",
+      "source": "src/AnimationSystem.Types/AnimatorParameterInfo.cs",
+      "implementationKind": "reviewed-source-type",
+      "fieldCount": 2,
+      "methodCount": 1,
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "wholeTypeReimplemented": true,
+      "clientVerified": false
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "AnimatorParameterInfo",
+      "signature": ".ctor(System.Int32, UnityEngine.AnimatorControllerParameterType)",
+      "methodIndex": 213670,
+      "originalMethodToken": "0x06000003",
+      "originalNativeRva": "0x6C2020",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/AnimationSystem.Types/AnimatorParameterInfo.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "AnimatorStateInfoWrapper",
+      "declaringTypeDefinitionIndex": 32981,
+      "kind": "struct",
+      "status": "managed-verified",
+      "source": "src/AnimationSystem.Types/AnimatorStateInfoWrapper.cs",
+      "implementationKind": "reviewed-source-type",
+      "fieldCount": 7,
+      "methodCount": 2,
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "wholeTypeReimplemented": true,
+      "clientVerified": false
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "AnimatorStateInfoWrapper",
+      "signature": ".ctor(System.Int32, System.Single, System.Boolean, System.Int32, System.Int32, System.Single, System.Single)",
+      "methodIndex": 213671,
+      "originalMethodToken": "0x06000004",
+      "originalNativeRva": "0x6C2030",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/AnimationSystem.Types/AnimatorStateInfoWrapper.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "AnimatorStateInfoWrapper",
+      "signature": "IsName(System.String)",
+      "methodIndex": 213672,
+      "originalMethodToken": "0x06000005",
+      "originalNativeRva": "0x6C2060",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/AnimationSystem.Types/AnimatorStateInfoWrapper.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IStateBehaviour",
+      "declaringTypeDefinitionIndex": 32982,
+      "kind": "interface",
+      "status": "managed-verified",
+      "source": "src/AnimationSystem.Types/IStateBehaviour.cs",
+      "implementationKind": "reviewed-source-type",
+      "fieldCount": 0,
+      "methodCount": 0,
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "wholeTypeReimplemented": true,
+      "clientVerified": false
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "declaringTypeDefinitionIndex": 32983,
+      "kind": "interface",
+      "status": "managed-verified",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "implementationKind": "reviewed-source-type",
+      "fieldCount": 0,
+      "methodCount": 59,
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "wholeTypeReimplemented": true,
+      "clientVerified": false
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "get_name()",
+      "methodIndex": 213673,
+      "originalMethodToken": "0x06000006",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "get_enabled()",
+      "methodIndex": 213674,
+      "originalMethodToken": "0x06000007",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "set_enabled(System.Boolean)",
+      "methodIndex": 213675,
+      "originalMethodToken": "0x06000008",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "get_runtimeAnimatorController()",
+      "methodIndex": 213676,
+      "originalMethodToken": "0x06000009",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "set_runtimeAnimatorController(UnityEngine.RuntimeAnimatorController)",
+      "methodIndex": 213677,
+      "originalMethodToken": "0x0600000A",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "get_updateMode()",
+      "methodIndex": 213678,
+      "originalMethodToken": "0x0600000B",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "set_updateMode(UnityEngine.AnimatorUpdateMode)",
+      "methodIndex": 213679,
+      "originalMethodToken": "0x0600000C",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "get_cullingMode()",
+      "methodIndex": 213680,
+      "originalMethodToken": "0x0600000D",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "set_cullingMode(UnityEngine.AnimatorCullingMode)",
+      "methodIndex": 213681,
+      "originalMethodToken": "0x0600000E",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "get_layerCount()",
+      "methodIndex": 213682,
+      "originalMethodToken": "0x0600000F",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "get_speed()",
+      "methodIndex": 213683,
+      "originalMethodToken": "0x06000010",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "set_speed(System.Single)",
+      "methodIndex": 213684,
+      "originalMethodToken": "0x06000011",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "get_parameterCount()",
+      "methodIndex": 213685,
+      "originalMethodToken": "0x06000012",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "get_deltaPosition()",
+      "methodIndex": 213686,
+      "originalMethodToken": "0x06000013",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "get_deltaRotation()",
+      "methodIndex": 213687,
+      "originalMethodToken": "0x06000014",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "get_avatar()",
+      "methodIndex": 213688,
+      "originalMethodToken": "0x06000015",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "set_avatar(UnityEngine.Avatar)",
+      "methodIndex": 213689,
+      "originalMethodToken": "0x06000016",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "GetParameter(System.Int32)",
+      "methodIndex": 213690,
+      "originalMethodToken": "0x06000017",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "GetParameterNameHash(System.Int32)",
+      "methodIndex": 213691,
+      "originalMethodToken": "0x06000018",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "GetParameterType(System.Int32)",
+      "methodIndex": 213692,
+      "originalMethodToken": "0x06000019",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "get_keepAnimatorControllerStateOnDisable()",
+      "methodIndex": 213693,
+      "originalMethodToken": "0x0600001A",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "set_keepAnimatorControllerStateOnDisable(System.Boolean)",
+      "methodIndex": 213694,
+      "originalMethodToken": "0x0600001B",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "StringToHash(System.String)",
+      "methodIndex": 213695,
+      "originalMethodToken": "0x0600001C",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "IsParameterControlledByCurve(System.Int32)",
+      "methodIndex": 213696,
+      "originalMethodToken": "0x0600001D",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "GetParameterName(System.Int32)",
+      "methodIndex": 213697,
+      "originalMethodToken": "0x0600001E",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "GetStateName(AnimatorStateInfoWrapper&)",
+      "methodIndex": 213698,
+      "originalMethodToken": "0x0600001F",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "IsInTransition(System.Int32)",
+      "methodIndex": 213699,
+      "originalMethodToken": "0x06000020",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "GetNextAnimatorStateInfo(System.Int32)",
+      "methodIndex": 213700,
+      "originalMethodToken": "0x06000021",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "GetCurrentAnimatorStateInfo(System.Int32)",
+      "methodIndex": 213701,
+      "originalMethodToken": "0x06000022",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "GetBehaviours()",
+      "methodIndex": 213702,
+      "originalMethodToken": "0x06000023",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "GetBehavioursNonAlloc(GENERICINST#24152)",
+      "methodIndex": 213703,
+      "originalMethodToken": "0x06000024",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "SetLayerWeight(System.Int32, System.Single)",
+      "methodIndex": 213704,
+      "originalMethodToken": "0x06000025",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "GetLayerWeight(System.Int32)",
+      "methodIndex": 213705,
+      "originalMethodToken": "0x06000026",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "GetLayerIndex(System.String)",
+      "methodIndex": 213706,
+      "originalMethodToken": "0x06000027",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "GetLayerName(System.Int32)",
+      "methodIndex": 213707,
+      "originalMethodToken": "0x06000028",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "GetCurrentTransitionStartOffset(System.Int32)",
+      "methodIndex": 213708,
+      "originalMethodToken": "0x06000029",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "GetTransitionNormalizedTime(System.Int32)",
+      "methodIndex": 213709,
+      "originalMethodToken": "0x0600002A",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "GetFloat(System.Int32)",
+      "methodIndex": 213710,
+      "originalMethodToken": "0x0600002B",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "GetFloat(System.String)",
+      "methodIndex": 213711,
+      "originalMethodToken": "0x0600002C",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "GetInteger(System.Int32)",
+      "methodIndex": 213712,
+      "originalMethodToken": "0x0600002D",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "GetInteger(System.String)",
+      "methodIndex": 213713,
+      "originalMethodToken": "0x0600002E",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "GetBool(System.Int32)",
+      "methodIndex": 213714,
+      "originalMethodToken": "0x0600002F",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "GetBool(System.String)",
+      "methodIndex": 213715,
+      "originalMethodToken": "0x06000030",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "SetBool(System.String, System.Boolean)",
+      "methodIndex": 213716,
+      "originalMethodToken": "0x06000031",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "SetBool(System.Int32, System.Boolean)",
+      "methodIndex": 213717,
+      "originalMethodToken": "0x06000032",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "SetInteger(System.Int32, System.Int32)",
+      "methodIndex": 213718,
+      "originalMethodToken": "0x06000033",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "SetInteger(System.String, System.Int32)",
+      "methodIndex": 213719,
+      "originalMethodToken": "0x06000034",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "SetFloat(System.Int32, System.Single)",
+      "methodIndex": 213720,
+      "originalMethodToken": "0x06000035",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "SetFloat(System.String, System.Single)",
+      "methodIndex": 213721,
+      "originalMethodToken": "0x06000036",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "SetTrigger(System.Int32)",
+      "methodIndex": 213722,
+      "originalMethodToken": "0x06000037",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "SetTrigger(System.String)",
+      "methodIndex": 213723,
+      "originalMethodToken": "0x06000038",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "ResetTrigger(System.Int32)",
+      "methodIndex": 213724,
+      "originalMethodToken": "0x06000039",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "ResetTrigger(System.String)",
+      "methodIndex": 213725,
+      "originalMethodToken": "0x0600003A",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "Update(System.Single)",
+      "methodIndex": 213726,
+      "originalMethodToken": "0x0600003B",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "Play(System.String, System.Int32, System.Single)",
+      "methodIndex": 213727,
+      "originalMethodToken": "0x0600003C",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "Play(System.Int32, System.Int32, System.Single)",
+      "methodIndex": 213728,
+      "originalMethodToken": "0x0600003D",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "RebindBones()",
+      "methodIndex": 213729,
+      "originalMethodToken": "0x0600003E",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "Reset()",
+      "methodIndex": 213730,
+      "originalMethodToken": "0x0600003F",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimator",
+      "signature": "HasParameter(System.Int32)",
+      "methodIndex": 213731,
+      "originalMethodToken": "0x06000040",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimatorNotificator",
+      "declaringTypeDefinitionIndex": 32984,
+      "kind": "interface",
+      "status": "managed-verified",
+      "source": "src/AnimationSystem.Types/IAnimatorNotificator.cs",
+      "implementationKind": "reviewed-source-type",
+      "fieldCount": 0,
+      "methodCount": 8,
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "wholeTypeReimplemented": true,
+      "clientVerified": false
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimatorNotificator",
+      "signature": "add_OnBoolValueChanged(GENERICINST#10301)",
+      "methodIndex": 213732,
+      "originalMethodToken": "0x06000041",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimatorNotificator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimatorNotificator",
+      "signature": "remove_OnBoolValueChanged(GENERICINST#10301)",
+      "methodIndex": 213733,
+      "originalMethodToken": "0x06000042",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimatorNotificator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimatorNotificator",
+      "signature": "add_OnIntegerValueChanged(GENERICINST#10308)",
+      "methodIndex": 213734,
+      "originalMethodToken": "0x06000043",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimatorNotificator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimatorNotificator",
+      "signature": "remove_OnIntegerValueChanged(GENERICINST#10308)",
+      "methodIndex": 213735,
+      "originalMethodToken": "0x06000044",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimatorNotificator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimatorNotificator",
+      "signature": "add_OnFloatValueChanged(GENERICINST#10315)",
+      "methodIndex": 213736,
+      "originalMethodToken": "0x06000045",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimatorNotificator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimatorNotificator",
+      "signature": "remove_OnFloatValueChanged(GENERICINST#10315)",
+      "methodIndex": 213737,
+      "originalMethodToken": "0x06000046",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimatorNotificator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimatorNotificator",
+      "signature": "add_OnTriggerChanged(GENERICINST#10301)",
+      "methodIndex": 213738,
+      "originalMethodToken": "0x06000047",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimatorNotificator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "declaringType": "IAnimatorNotificator",
+      "signature": "remove_OnTriggerChanged(GENERICINST#10301)",
+      "methodIndex": 213739,
+      "originalMethodToken": "0x06000048",
+      "originalNativeRva": null,
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/AnimationSystem.Types/IAnimatorNotificator.cs",
+      "evidence": [
+        "evidence/animation-types-contract.json",
+        "evidence/animation-types-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": false,
+        "implemented": false,
+        "bodyRequired": false,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "IntVec2",
+      "declaringTypeDefinitionIndex": 2185,
+      "signature": ".ctor(System.Int32, System.Int32)",
+      "methodIndex": 15490,
+      "originalMethodToken": "0x06003C83",
+      "declarationDummyToken": "0x06003C83",
+      "originalNativeRva": "0x6C2020",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/IntVec2.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "X = x;\nY = y;",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/inventory-methods-native.json",
+        "evidence/inventory-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+      "declaringTypeDefinitionIndex": 11815,
+      "signature": "get_AmmoFactor()",
+      "methodIndex": 72736,
+      "originalMethodToken": "0x06011C21",
+      "declarationDummyToken": "0x06011C21",
+      "originalNativeRva": "0x10960D0",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/AmmoTemplate.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "int accuracy = ammoAccr;\nif (accuracy > 0)\n{\n    return 100f / unchecked(accuracy + 100);\n}\nreturn ((float)unchecked(-accuracy) + 100f) / 100f;",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/inventory-methods-native.json",
+        "evidence/inventory-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+      "declaringTypeDefinitionIndex": 11815,
+      "signature": "get_ArmorDamagePortion()",
+      "methodIndex": 72737,
+      "originalMethodToken": "0x06011C22",
+      "declarationDummyToken": "0x06011C22",
+      "originalNativeRva": "0x1096160",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/AmmoTemplate.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "return ArmorDamage / 100f;",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/inventory-methods-native.json",
+        "evidence/inventory-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "signature": "get_TotalWeight()",
+      "methodIndex": 73270,
+      "originalMethodToken": "0x06011E37",
+      "declarationDummyToken": "0x06011E37",
+      "originalNativeRva": "0x10C4A30",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/Item.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "return Weight * (StackObjectsCount > 0 ? StackObjectsCount : 1);",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/inventory-methods-native.json",
+        "evidence/inventory-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "signature": "get_Weight()",
+      "methodIndex": 73271,
+      "originalMethodToken": "0x06011E38",
+      "declarationDummyToken": "0x06011E38",
+      "originalNativeRva": "0x10C4A80",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/Item.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "return Template.Weight;",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/inventory-methods-native.json",
+        "evidence/inventory-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "signature": "get_NotShownInSlot()",
+      "methodIndex": 73280,
+      "originalMethodToken": "0x06011E41",
+      "declarationDummyToken": "0x06011E41",
+      "originalNativeRva": "0x10C4C30",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/Item.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "return Template.NotShownInSlot;",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/inventory-methods-native.json",
+        "evidence/inventory-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "signature": "get_ShownInSlot()",
+      "methodIndex": 73281,
+      "originalMethodToken": "0x06011E42",
+      "declarationDummyToken": "0x06011E42",
+      "originalNativeRva": "0x10C4C60",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/Item.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "return !Template.NotShownInSlot;",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/inventory-methods-native.json",
+        "evidence/inventory-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "signature": "get_DiscardLimit()",
+      "methodIndex": 73297,
+      "originalMethodToken": "0x06011E52",
+      "declarationDummyToken": "0x06011E52",
+      "originalNativeRva": "0x747140",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/Item.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "return DiscardLimit__BackingField;",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/inventory-methods-native.json",
+        "evidence/inventory-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "signature": "CalculateCellSize()",
+      "methodIndex": 73302,
+      "originalMethodToken": "0x06011E57",
+      "declarationDummyToken": "0x06011E57",
+      "originalNativeRva": "0x10C64E0",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/Item.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "return new IntVec2(Width, Height);",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/inventory-methods-native.json",
+        "evidence/inventory-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "signature": "CalculateRotatedSize(ItemRotation)",
+      "methodIndex": 73303,
+      "originalMethodToken": "0x06011E58",
+      "declarationDummyToken": "0x06011E58",
+      "originalNativeRva": "0x10C6530",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/Item.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "IntVec2 size = CalculateCellSize();\nreturn rotation == ItemRotation.Horizontal ? size : new IntVec2(size.Y, size.X);",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/inventory-methods-native.json",
+        "evidence/inventory-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "signature": "get_Width()",
+      "methodIndex": 73307,
+      "originalMethodToken": "0x06011E5C",
+      "declarationDummyToken": "0x06011E5C",
+      "originalNativeRva": "0x10C67E0",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/Item.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "return Template.Width;",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/inventory-methods-native.json",
+        "evidence/inventory-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "signature": "get_Height()",
+      "methodIndex": 73308,
+      "originalMethodToken": "0x06011E5D",
+      "declarationDummyToken": "0x06011E5D",
+      "originalNativeRva": "0x10C6810",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/Item.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "return Template.Height;",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/inventory-methods-native.json",
+        "evidence/inventory-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "signature": "get_Template()",
+      "methodIndex": 73313,
+      "originalMethodToken": "0x06011E62",
+      "declarationDummyToken": "0x06011E62",
+      "originalNativeRva": "0x7227C0",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/Item.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "return Template__BackingField;",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/inventory-methods-native.json",
+        "evidence/inventory-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "signature": "get_SpawnedInSession()",
+      "methodIndex": 73318,
+      "originalMethodToken": "0x06011E67",
+      "declarationDummyToken": "0x06011E67",
+      "originalNativeRva": "0x714AA0",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/Item.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "return SpawnedInSession__BackingField;",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/inventory-methods-native.json",
+        "evidence/inventory-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "signature": "get_LimitedDiscard()",
+      "methodIndex": 73322,
+      "originalMethodToken": "0x06011E6B",
+      "declarationDummyToken": "0x06011E6B",
+      "originalNativeRva": "0x10C6AB0",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/Item.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "return Undiscardable || (!SpawnedInSession && DiscardLimit.HasValue);",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/inventory-methods-native.json",
+        "evidence/inventory-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "NewAssembly.dll",
+      "declaringType": "TypesDictionary`1",
+      "declaringTypeDefinitionIndex": 32972,
+      "kind": "class",
+      "status": "managed-verified",
+      "source": "src/NewAssembly/TypesDictionary.cs",
+      "implementationKind": "reviewed-source-type",
+      "fieldCount": 1,
+      "methodCount": 10,
+      "evidence": [
+        "evidence/types-dictionary-recovery.json"
+      ],
+      "coverage": "complete-type-within-mixed-assembly",
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "clientVerified": false
+    },
+    {
+      "image": "NewAssembly.dll",
+      "declaringType": "TypesDictionary`1",
+      "declaringTypeDefinitionIndex": 32972,
+      "signature": "get_Values",
+      "methodIndex": 213639,
+      "originalMethodToken": "0x06000003",
+      "declarationDummyToken": "0x06000003",
+      "originalNativeRva": "0x31561b0",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/NewAssembly/TypesDictionary.cs",
+      "sourceProject": "src/NewAssembly/NewAssembly.csproj",
+      "coverage": "complete-type-within-mixed-assembly",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "behavior": "Return the underlying dictionary's live ValueCollection.",
+      "evidence": [
+        "evidence/types-dictionary-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "NewAssembly.dll",
+      "declaringType": "TypesDictionary`1",
+      "declaringTypeDefinitionIndex": 32972,
+      "signature": "ContainsType",
+      "methodIndex": 213640,
+      "originalMethodToken": "0x06000004",
+      "declarationDummyToken": "0x06000004",
+      "originalNativeRva": "0x3aaf9f0",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/NewAssembly/TypesDictionary.cs",
+      "sourceProject": "src/NewAssembly/NewAssembly.csproj",
+      "coverage": "complete-type-within-mixed-assembly",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "behavior": "Dictionary.ContainsKey: FindEntry >= 0.",
+      "evidence": [
+        "evidence/types-dictionary-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "NewAssembly.dll",
+      "declaringType": "TypesDictionary`1",
+      "declaringTypeDefinitionIndex": 32972,
+      "signature": "Add",
+      "methodIndex": 213641,
+      "originalMethodToken": "0x06000005",
+      "declarationDummyToken": "0x06000005",
+      "originalNativeRva": "0x2d76720",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/NewAssembly/TypesDictionary.cs",
+      "sourceProject": "src/NewAssembly/NewAssembly.csproj",
+      "coverage": "complete-type-within-mixed-assembly",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "behavior": "Insert explicit key and converted GT value with duplicate-key throwing behavior.",
+      "evidence": [
+        "evidence/types-dictionary-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "NewAssembly.dll",
+      "declaringType": "TypesDictionary`1",
+      "declaringTypeDefinitionIndex": 32972,
+      "signature": "Add",
+      "methodIndex": 213642,
+      "originalMethodToken": "0x06000006",
+      "declarationDummyToken": "0x06000006",
+      "originalNativeRva": "0x2d76a70",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/NewAssembly/TypesDictionary.cs",
+      "sourceProject": "src/NewAssembly/NewAssembly.csproj",
+      "coverage": "complete-type-within-mixed-assembly",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "behavior": "Insert under typeof(GT), obtained from the generic method's type handle; not the object's runtime type.",
+      "evidence": [
+        "evidence/types-dictionary-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "NewAssembly.dll",
+      "declaringType": "TypesDictionary`1",
+      "declaringTypeDefinitionIndex": 32972,
+      "signature": "Get",
+      "methodIndex": 213643,
+      "originalMethodToken": "0x06000007",
+      "declarationDummyToken": "0x06000007",
+      "originalNativeRva": "0x2d767f0",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/NewAssembly/TypesDictionary.cs",
+      "sourceProject": "src/NewAssembly/NewAssembly.csproj",
+      "coverage": "complete-type-within-mixed-assembly",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "behavior": "TryGetValue(typeof(GT)); cast a found value, return default(GT) when missing.",
+      "evidence": [
+        "evidence/types-dictionary-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "NewAssembly.dll",
+      "declaringType": "TypesDictionary`1",
+      "declaringTypeDefinitionIndex": 32972,
+      "signature": "Get",
+      "methodIndex": 213644,
+      "originalMethodToken": "0x06000008",
+      "declarationDummyToken": "0x06000008",
+      "originalNativeRva": "0x2d76950",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/NewAssembly/TypesDictionary.cs",
+      "sourceProject": "src/NewAssembly/NewAssembly.csproj",
+      "coverage": "complete-type-within-mixed-assembly",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "behavior": "TryGetValue(explicit key); cast a found value, return default(GT) when missing.",
+      "evidence": [
+        "evidence/types-dictionary-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "NewAssembly.dll",
+      "declaringType": "TypesDictionary`1",
+      "declaringTypeDefinitionIndex": 32972,
+      "signature": "Remove",
+      "methodIndex": 213645,
+      "originalMethodToken": "0x06000009",
+      "declarationDummyToken": "0x06000009",
+      "originalNativeRva": "0x3aafa40",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/NewAssembly/TypesDictionary.cs",
+      "sourceProject": "src/NewAssembly/NewAssembly.csproj",
+      "coverage": "complete-type-within-mixed-assembly",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "behavior": "Remove the supplied Type key and return Dictionary.Remove's Boolean result.",
+      "evidence": [
+        "evidence/types-dictionary-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "NewAssembly.dll",
+      "declaringType": "TypesDictionary`1",
+      "declaringTypeDefinitionIndex": 32972,
+      "signature": "Remove",
+      "methodIndex": 213646,
+      "originalMethodToken": "0x0600000A",
+      "declarationDummyToken": "0x0600000A",
+      "originalNativeRva": "0x3aafa70",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/NewAssembly/TypesDictionary.cs",
+      "sourceProject": "src/NewAssembly/NewAssembly.csproj",
+      "coverage": "complete-type-within-mixed-assembly",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "behavior": "Call element.GetType, remove that runtime Type key; value identity/equality is not consulted.",
+      "evidence": [
+        "evidence/types-dictionary-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "NewAssembly.dll",
+      "declaringType": "TypesDictionary`1",
+      "declaringTypeDefinitionIndex": 32972,
+      "signature": "Clear",
+      "methodIndex": 213647,
+      "originalMethodToken": "0x0600000B",
+      "declarationDummyToken": "0x0600000B",
+      "originalNativeRva": "0x375f4d0",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/NewAssembly/TypesDictionary.cs",
+      "sourceProject": "src/NewAssembly/NewAssembly.csproj",
+      "coverage": "complete-type-within-mixed-assembly",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "behavior": "Clear the existing dictionary instance.",
+      "evidence": [
+        "evidence/types-dictionary-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "NewAssembly.dll",
+      "declaringType": "TypesDictionary`1",
+      "declaringTypeDefinitionIndex": 32972,
+      "signature": ".ctor",
+      "methodIndex": 213648,
+      "originalMethodToken": "0x0600000C",
+      "declarationDummyToken": "0x0600000C",
+      "originalNativeRva": "0x3aafb00",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/NewAssembly/TypesDictionary.cs",
+      "sourceProject": "src/NewAssembly/NewAssembly.csproj",
+      "coverage": "complete-type-within-mixed-assembly",
+      "wholeDeclaringTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "behavior": "Allocate a default Dictionary<Type,T> and store it in the readonly field.",
+      "evidence": [
+        "evidence/types-dictionary-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
     }
   ],
   "assemblies": [
@@ -2426,40 +5696,101 @@
         "evidence/item-types-recovery.json"
       ],
       "note": "Code-only source closure. Abstract interface methods retain declarations and are excluded from recovered-body totals. Compiler constructors use the observed C# 11 pattern; framework implementations remain dependencies."
+    },
+    {
+      "image": "LoopedQueue.dll",
+      "sourceProject": "src/LoopedQueue/LoopedQueue.csproj",
+      "status": "managed-verified",
+      "originalTypeDefinitions": 4,
+      "originalMethodDefinitions": 18,
+      "originalFields": 6,
+      "authoredTypes": 1,
+      "compilerGeneratedNamedTypes": 2,
+      "compilerModuleDefinitions": 1,
+      "authoredConcreteMethods": 16,
+      "compilerGeneratedConstructors": 2,
+      "abstractInterfaceMethodDefinitions": 0,
+      "concreteMethodDefinitions": 18,
+      "reconstructedTypes": 4,
+      "reconstructedMethods": 18,
+      "verifiedAbstractMethodDeclarations": 0,
+      "coveredMethodDeclarations": 18,
+      "outstandingOriginalTypeDefinitions": 0,
+      "outstandingOriginalMethodDefinitions": 0,
+      "outstandingOriginalConcreteBodies": 0,
+      "wholeAssemblyImplementationComplete": true,
+      "wholeAssemblyClientVerified": false,
+      "frameworkDependenciesReimplemented": false,
+      "evidence": [
+        "evidence/looped-queue-recovery.json"
+      ]
+    },
+    {
+      "image": "AnimationSystem.Types.dll",
+      "sourceProject": "src/AnimationSystem.Types/AnimationSystem.Types.csproj",
+      "status": "managed-verified",
+      "originalTypeDefinitions": 8,
+      "originalMethodDefinitions": 72,
+      "originalFields": 10,
+      "authoredTypes": 5,
+      "compilerGeneratedNamedTypes": 2,
+      "compilerModuleDefinitions": 1,
+      "authoredConcreteMethods": 3,
+      "compilerGeneratedConstructors": 2,
+      "abstractInterfaceMethodDefinitions": 67,
+      "concreteMethodDefinitions": 5,
+      "reconstructedTypes": 8,
+      "reconstructedMethods": 5,
+      "verifiedAbstractMethodDeclarations": 67,
+      "coveredMethodDeclarations": 72,
+      "outstandingOriginalTypeDefinitions": 0,
+      "outstandingOriginalMethodDefinitions": 0,
+      "outstandingOriginalConcreteBodies": 0,
+      "wholeAssemblyImplementationComplete": true,
+      "wholeAssemblyClientVerified": false,
+      "frameworkDependenciesReimplemented": false,
+      "evidence": [
+        "evidence/animation-types-validation.json"
+      ]
     }
   ],
   "currentObjectiveScope": "Maintain original logical assembly/type/member contracts and faithful managed behavior for mod-author source use; no actual-game build, runtime replacement, integration or deployment.",
   "historicalVerificationPolicy": "Existing PlayerEnums IL2cpp-verified statuses and snapshot-bound native provenance remain historical evidence. Ledger source/compilerContract/sourceProject fields identify the current src/ files; historical build sourceInputs and snapshotPath values in their evidence are not rewritten. New inventory records distinguish abstract declarations from recovered concrete bodies.",
   "coverageTotals": {
     "originalMetadataImages": 157,
-    "reviewedReimplementedAssemblies": 5,
-    "coveredOriginalTypeDefinitions": 37,
-    "authoredSourceTypeDefinitions": 22,
-    "compilerGeneratedNamedTypeDefinitions": 10,
-    "compilerModuleDefinitions": 5,
-    "coveredOriginalMethodDefinitions": 49,
-    "authoredBusinessMethodDefinitions": 32,
-    "compilerGeneratedConstructorDefinitions": 10,
-    "coveredOriginalFields": 285,
+    "reviewedReimplementedAssemblies": 7,
+    "coveredOriginalTypeDefinitions": 49,
+    "authoredSourceTypeDefinitions": 28,
+    "compilerGeneratedNamedTypeDefinitions": 14,
+    "compilerModuleDefinitions": 7,
+    "coveredOriginalMethodDefinitions": 164,
+    "authoredBusinessMethodDefinitions": 76,
+    "compilerGeneratedConstructorDefinitions": 14,
+    "coveredOriginalFields": 301,
     "frameworkDependenciesReimplemented": false,
     "wholeGameImplementationComplete": false,
-    "coveredConcreteMethodDefinitions": 42,
-    "coveredAbstractMethodDefinitions": 7,
-    "authoredAbstractInterfaceMethodDefinitions": 7,
-    "fullyReviewedAssemblyMethodDefinitions": 29,
-    "fullyReviewedAssemblyConcreteMethodDefinitions": 22,
-    "partiallyReviewedAssemblies": 1,
-    "partialTypeDefinitionsWithReviewedMethods": 4,
-    "partialReviewedConcreteMethodDefinitions": 20,
+    "coveredConcreteMethodDefinitions": 90,
+    "coveredAbstractMethodDefinitions": 74,
+    "authoredAbstractInterfaceMethodDefinitions": 74,
+    "fullyReviewedAssemblyMethodDefinitions": 119,
+    "fullyReviewedAssemblyConcreteMethodDefinitions": 45,
+    "partiallyReviewedAssemblies": 2,
+    "partialTypeDefinitionsWithReviewedMethods": 5,
+    "partialReviewedConcreteMethodDefinitions": 45,
     "externalDllDependencies": 118,
     "externalDllImplementationsReconstructed": 0,
     "selectedGameSourceAssemblies": 39,
-    "remainingGameSourceAssembliesNotFullyReviewed": 34,
-    "gameSourceAssembliesWithoutReviewedMembers": 33,
-    "allMetadataImagesNotFullyReviewedAsSource": 152,
-    "allMetadataImagesWithoutReviewedSourceMembers": 151,
+    "remainingGameSourceAssembliesNotFullyReviewed": 32,
+    "gameSourceAssembliesWithoutReviewedMembers": 30,
+    "allMetadataImagesNotFullyReviewedAsSource": 150,
+    "allMetadataImagesWithoutReviewedSourceMembers": 148,
     "sourceMetadataMethodDefinitions": 115600,
-    "externalDllMetadataMethodDefinitions": 98384
+    "externalDllMetadataMethodDefinitions": 98384,
+    "reviewedConcreteMethodsInMixedAssemblies": 45,
+    "partialMainMethodDefinitions": 35,
+    "fullyReviewedMixedTypeDefinitions": 1,
+    "fullyReviewedMixedTypeFields": 1,
+    "allFullyReviewedOriginalTypeDefinitions": 50
   },
   "sourceCoverageInputs": [
     {
@@ -2499,13 +5830,48 @@
     },
     {
       "path": "evidence/main-simple-methods-promotion.json",
-      "sha256": "659f0b320c7ad38212fa0bd8bd521a6dc2acc4da614cb82a023ac4807fae4a65",
-      "sizeBytes": 15117
+      "sha256": "81dff8cdaeedc28be37bc84ee93be47e3b29682c3796dcd6d9ec28f17d6848a8",
+      "sizeBytes": 17829
     },
     {
       "path": "config/source-scope.json",
       "sha256": "99448a4bc731b583e6bbdea9c4549c52e3f8b9113990bf02f16cf1a826abc051",
       "sizeBytes": 6624
+    },
+    {
+      "path": "evidence/looped-queue-native.json",
+      "sha256": "d49fa4718a8b99eb858347a089a3306c0cf052ed96ec712da1eb47329852aa9c",
+      "sizeBytes": 63404
+    },
+    {
+      "path": "evidence/looped-queue-recovery.json",
+      "sha256": "1d2e66bcc5df6f8ac6c0bdeca2279c1f28486df9ffc78b17c3b0774d401649ac",
+      "sizeBytes": 18820
+    },
+    {
+      "path": "evidence/animation-types-contract.json",
+      "sha256": "6aa7272dc099822a8f3becfde8a39b31bff9fefd3b4111f2e50f3c4471bfb2e6",
+      "sizeBytes": 182981
+    },
+    {
+      "path": "evidence/animation-types-validation.json",
+      "sha256": "97b61299704e618f1fc1a6a465697c3280b2754d5805facdce4223ae65f262ec",
+      "sizeBytes": 12284
+    },
+    {
+      "path": "evidence/inventory-methods-native.json",
+      "sha256": "572a31ffb1d59c4236a3420aea93999b5767542faccf6ae46851fe945da09ca8",
+      "sizeBytes": 76209
+    },
+    {
+      "path": "evidence/inventory-methods-promotion.json",
+      "sha256": "0f603f969f1141b2b2d636c91ac72fe63b878e1803efdc0b99168a91bce1ae44",
+      "sizeBytes": 16277
+    },
+    {
+      "path": "evidence/types-dictionary-recovery.json",
+      "sha256": "ec2f2f2cbb9f06b7becd4b961939a818a25cfe11960d047efc6ae11c60162c2f",
+      "sizeBytes": 20238
     }
   ],
   "sourcePathPolicy": "Current source paths use src/<original assembly>/. Historical native proof input/snapshot records retain their original locations and hashes.",
@@ -2515,7 +5881,7 @@
       "declaringType": "EFT.InventoryLogic.Item",
       "declaringTypeDefinitionIndex": 11966,
       "source": "src/Assembly-CSharp/EFT/InventoryLogic/Item.cs",
-      "reviewedMethodBodies": 6,
+      "reviewedMethodBodies": 18,
       "wholeTypeReimplemented": false
     },
     {
@@ -2523,7 +5889,7 @@
       "declaringType": "EFT.InventoryLogic.AmmoTemplate",
       "declaringTypeDefinitionIndex": 11815,
       "source": "src/Assembly-CSharp/EFT/InventoryLogic/AmmoTemplate.cs",
-      "reviewedMethodBodies": 9,
+      "reviewedMethodBodies": 11,
       "wholeTypeReimplemented": false
     },
     {
@@ -2541,6 +5907,14 @@
       "source": "src/Assembly-CSharp/EFT/InventoryLogic/ItemTemplate.cs",
       "reviewedMethodBodies": 2,
       "wholeTypeReimplemented": false
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "IntVec2",
+      "declaringTypeDefinitionIndex": 2185,
+      "source": "src/Assembly-CSharp/IntVec2.cs",
+      "reviewedMethodBodies": 1,
+      "wholeTypeReimplemented": false
     }
   ],
   "partialAssemblies": [
@@ -2551,15 +5925,48 @@
       "status": "partially-managed-verified",
       "originalTypeDefinitions": 17192,
       "originalMethodDefinitions": 104006,
-      "reviewedConcreteMethodBodies": 20,
-      "affectedPartialTypes": 4,
+      "reviewedConcreteMethodBodies": 35,
+      "affectedPartialTypes": 5,
       "fullyRecoveredTypes": 0,
-      "remainingExplicitUnrecoveredBodies": 99040,
+      "remainingExplicitUnrecoveredBodies": 99025,
       "preservedDeclarationMethods": 4946,
       "wholeAssemblyImplementationComplete": false,
       "wholeAssemblyClientVerified": false,
       "evidence": [
-        "evidence/main-simple-methods-promotion.json"
+        "evidence/main-simple-methods-promotion.json",
+        "evidence/inventory-methods-promotion.json"
+      ]
+    },
+    {
+      "image": "NewAssembly.dll",
+      "sourceProject": "src/NewAssembly/NewAssembly.csproj",
+      "role": "mixed",
+      "status": "partially-managed-verified",
+      "originalTypeDefinitions": 8,
+      "originalMethodDefinitions": 31,
+      "reviewedConcreteMethodBodies": 10,
+      "fullyRecoveredTypes": 1,
+      "remainingExplicitUnrecoveredBodies": 16,
+      "preservedDeclarationMethods": 5,
+      "wholeAssemblyImplementationComplete": false,
+      "wholeAssemblyClientVerified": false,
+      "evidence": [
+        "evidence/types-dictionary-recovery.json"
+      ]
+    }
+  ],
+  "reviewedTypesInMixedAssemblies": [
+    {
+      "image": "NewAssembly.dll",
+      "declaringType": "TypesDictionary`1",
+      "declaringTypeDefinitionIndex": 32972,
+      "source": "src/NewAssembly/TypesDictionary.cs",
+      "reviewedMethodBodies": 10,
+      "coveredFields": 1,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/types-dictionary-recovery.json"
       ]
     }
   ]

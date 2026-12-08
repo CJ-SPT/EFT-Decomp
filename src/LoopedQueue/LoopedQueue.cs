@@ -1,142 +1,163 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
-// Original Token/Address/FieldOffset attributes are retained for navigation.
-
+// Recovered from the token-bound native bodies documented in evidence/looped-queue-recovery.json.
+// Original logical type 0x02000004; fixed capacity and original edge behavior are intentional.
 using System;
 using System.Collections.Generic;
-using System.Runtime.CompilerServices;
-using Il2CppDummyDll;
 using Microsoft.Extensions.ObjectPool;
 
-[Token(Token = "0x2000004")]
 public class LoopedQueue<T> : IDisposable
 {
-	[Token(Token = "0x4000002")]
-	[FieldOffset(Offset = "0x0")]
-	private ObjectPool<T[]> _pool;
+    private ObjectPool<T[]> _pool;
+    private T[] _array;
+    private int _head;
+    private int _tail;
 
-	[Token(Token = "0x4000003")]
-	[FieldOffset(Offset = "0x0")]
-	private T[] _array;
+    // Original methods 0x06000003 and 0x06000004.
+    public int Size { get; private set; }
 
-	[Token(Token = "0x4000004")]
-	[FieldOffset(Offset = "0x0")]
-	private int _head;
+    // Original method 0x06000005.
+    public int ReservedSize => _array.Length;
 
-	[Token(Token = "0x4000005")]
-	[FieldOffset(Offset = "0x0")]
-	private int _tail;
+    // Original method 0x06000006.
+    public LoopedQueue(int length)
+    {
+        _array = new T[length];
+        _head = 0;
+        _tail = 0;
+        Size = 0;
+    }
 
-	[Token(Token = "0x4000006")]
-	[FieldOffset(Offset = "0x0")]
-	[CompilerGenerated]
-	private int Size__BackingField;
+    // Original method 0x06000007.
+    public LoopedQueue(ObjectPool<T[]> pool)
+    {
+        _pool = pool;
+        _array = pool.Get();
+        _head = 0;
+        _tail = 0;
+        Size = 0;
+    }
 
-	[Token(Token = "0x17000001")]
-	public int Size
-	{
-		[Token(Token = "0x6000003")]
-		[CompilerGenerated]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000003 token=0x6000003 RVA=unavailable");
-		}
-		[Token(Token = "0x6000004")]
-		[CompilerGenerated]
-		private set
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000004 token=0x6000004 RVA=unavailable");
-		}
-	}
+    // Original method 0x06000008. The Count reads and unwrapped tail match the client.
+    public LoopedQueue(IList<T> list) : this(list.Count)
+    {
+        for (int i = 0; i < list.Count; i++)
+            _array[i] = list[i];
+        _tail = list.Count;
+        Size = list.Count;
+    }
 
-	[Token(Token = "0x17000002")]
-	public int ReservedSize
-	{
-		[Token(Token = "0x6000005")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000005 token=0x6000005 RVA=unavailable");
-		}
-	}
+    // Original method 0x06000009. A failed Return leaves the array, but consumes the pool.
+    public virtual void Dispose()
+    {
+        ObjectPool<T[]> pool = _pool;
+        _pool = null;
+        pool?.Return(_array);
+        _array = null;
+    }
 
-	[Token(Token = "0x17000003")]
-	public T this[int index]
-	{
-		[Token(Token = "0x6000011")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000011 token=0x6000011 RVA=unavailable");
-		}
-		[Token(Token = "0x6000012")]
-		set
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000012 token=0x6000012 RVA=unavailable");
-		}
-	}
+    // Original method 0x0600000A. There is no resize path.
+    public virtual void Enqueue(T packet)
+    {
+        if (Size == _array.Length)
+        {
+            UnityEngine.Debug.LogError("Can't enqueue data");
+            throw new OutOfMemoryException("Can't enqueue data");
+        }
+        _array[_tail] = packet;
+        _tail = (_tail + 1) % _array.Length;
+        Size++;
+    }
 
-	[Token(Token = "0x6000006")]
-	public LoopedQueue(int length)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000006 token=0x6000006 RVA=unavailable");
-	}
+    // Original method 0x0600000B.
+    public virtual T Dequeue()
+    {
+        if (Size == 0)
+            throw new InvalidOperationException();
+        T packet = _array[_head];
+        _array[_head] = default;
+        _head = (_head + 1) % _array.Length;
+        Size--;
+        return packet;
+    }
 
-	[Token(Token = "0x6000007")]
-	public LoopedQueue(ObjectPool<T[]> pool)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000007 token=0x6000007 RVA=unavailable");
-	}
+    // Original method 0x0600000C.
+    public T Peek()
+    {
+        if (Size == 0)
+            throw new InvalidOperationException();
+        return _array[_head];
+    }
 
-	[Token(Token = "0x6000008")]
-	public LoopedQueue(IList<T> list)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000008 token=0x6000008 RVA=unavailable");
-	}
+    // Original method 0x0600000D.
+    public T PeekBack()
+    {
+        if (Size == 0)
+            throw new InvalidOperationException();
+        return _array[(_tail - 1 + _array.Length) % _array.Length];
+    }
 
-	[Token(Token = "0x6000009")]
-	public virtual void Dispose()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000009 token=0x6000009 RVA=unavailable");
-	}
+    // Original method 0x0600000E.
+    public bool TryPeekBack(out T value)
+    {
+        if (Size > 0)
+        {
+            value = _array[(_tail - 1 + _array.Length) % _array.Length];
+            return true;
+        }
+        value = default;
+        return false;
+    }
 
-	[Token(Token = "0x600000A")]
-	public virtual void Enqueue(T packet)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600000A token=0x600000A RVA=unavailable");
-	}
+    // Original method 0x0600000F. Validation is deliberately the original count > Size test.
+    public virtual void RemoveValues(int count)
+    {
+        if (count > Size)
+            throw new IndexOutOfRangeException();
+        if (_head >= _tail && _head + count > _array.Length)
+        {
+            int firstCount = _array.Length - _head;
+            Array.Clear(_array, _head, firstCount);
+            Array.Clear(_array, 0, count - firstCount);
+        }
+        else
+        {
+            Array.Clear(_array, _head, count);
+        }
+        int newHead = (_head + count) % _array.Length;
+        Size -= count;
+        _head = newHead;
+    }
 
-	[Token(Token = "0x600000B")]
-	public virtual T Dequeue()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600000B token=0x600000B RVA=unavailable");
-	}
+    // Original method 0x06000010. Equal head/tail clears both reserved segments.
+    public virtual void Clear()
+    {
+        if (_head >= _tail)
+        {
+            Array.Clear(_array, _head, _array.Length - _head);
+            Array.Clear(_array, 0, _tail);
+        }
+        else
+        {
+            Array.Clear(_array, _head, Size);
+        }
+        _head = 0;
+        _tail = 0;
+        Size = 0;
+    }
 
-	[Token(Token = "0x600000C")]
-	public T Peek()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600000C token=0x600000C RVA=unavailable");
-	}
-
-	[Token(Token = "0x600000D")]
-	public T PeekBack()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600000D token=0x600000D RVA=unavailable");
-	}
-
-	[Token(Token = "0x600000E")]
-	public bool TryPeekBack(out T value)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600000E token=0x600000E RVA=unavailable");
-	}
-
-	[Token(Token = "0x600000F")]
-	public virtual void RemoveValues(int count)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600000F token=0x600000F RVA=unavailable");
-	}
-
-	[Token(Token = "0x6000010")]
-	public virtual void Clear()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000010 token=0x6000010 RVA=unavailable");
-	}
+    // Original methods 0x06000011 and 0x06000012. No separate negative-index guard exists.
+    public T this[int index]
+    {
+        get
+        {
+            if (index >= Size)
+                throw new IndexOutOfRangeException();
+            return _array[(_head + index) % _array.Length];
+        }
+        set
+        {
+            if (index >= Size)
+                throw new IndexOutOfRangeException();
+            _array[(_head + index) % _array.Length] = value;
+        }
+    }
 }

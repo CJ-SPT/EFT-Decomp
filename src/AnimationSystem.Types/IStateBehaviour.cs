@@ -1,6 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
-// Original Token/Address/FieldOffset attributes are retained for navigation.
+// Reconstructed from original AnimationSystem.Types metadata and native bytes.
+// Evidence: evidence/animation-types-contract.json. Unity APIs remain DLL dependencies.
 
 using Il2CppDummyDll;
 

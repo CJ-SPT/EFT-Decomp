@@ -1,9 +1,9 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
-// Original Token/Address/FieldOffset attributes are retained for navigation.
+// Reconstructed from original AnimationSystem.Types metadata and native bytes.
+// Evidence: evidence/animation-types-contract.json. Unity APIs remain DLL dependencies.
 
 using System;
 using Il2CppDummyDll;
+using UnityEngine;
 
 [Token(Token = "0x2000005")]
 public readonly struct AnimatorStateInfoWrapper
@@ -40,13 +40,22 @@ public readonly struct AnimatorStateInfoWrapper
 	[Address(RVA = "0x6C2030", Offset = "0x6C0A30", VA = "0x1806C2030")]
 	public AnimatorStateInfoWrapper(int fullPathHash, float normalizedTime, bool loop, int shortNameHash, int nameHash, float length, float speed)
 	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000004 token=0x6000004 RVA=0x6C2030");
+		// Original token 0x06000004, RVA 0x6C2030: seven direct stores.
+		this.fullPathHash = fullPathHash;
+		this.normalizedTime = normalizedTime;
+		this.loop = loop;
+		this.shortNameHash = shortNameHash;
+		this.nameHash = nameHash;
+		this.length = length;
+		this.speed = speed;
 	}
 
 	[Token(Token = "0x6000005")]
 	[Address(RVA = "0x6C2060", Offset = "0x6C0A60", VA = "0x1806C2060")]
 	public bool IsName(string name)
 	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000005 token=0x6000005 RVA=0x6C2060");
+		// Original token 0x06000005, RVA 0x6C2060. The engine owns hashing.
+		int hash = Animator.StringToHash(name);
+		return hash == fullPathHash || hash == shortNameHash || hash == nameHash;
 	}
 }

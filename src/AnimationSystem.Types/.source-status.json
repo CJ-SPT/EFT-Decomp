@@ -1,31 +1,9 @@
 {
-  "generator": "GameAssembly.SourceDeclarations",
   "assembly": "AnimationSystem.Types",
-  "status": "unrecovered-source",
+  "role": "reviewed",
   "projectPath": "src/AnimationSystem.Types/AnimationSystem.Types.csproj",
-  "defaultSolutionBuild": false,
-  "input": {
-    "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\AnimationSystem.Types.dll",
-    "size": 9728,
-    "sha256": "d04ab7652045a667c8cb2a6016829d8ff297cb56a53e06ae24d8dab8ed024276"
-  },
-  "rewritten": {
-    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\reference-sources\\20261208-005808-0540c6f2\\rewritten\\AnimationSystem.Types.dll",
-    "size": 10752,
-    "sha256": "53098de5ae2710126f06fd325cbc8d860fd8124d7bd7a91353d9e8fce0540aa3"
-  },
-  "counts": {
-    "types": 8,
-    "fields": 10,
-    "methods": 72,
-    "properties": 12,
-    "events": 4,
-    "rewrittenBodies": 5,
-    "preservedDeclarations": 67,
-    "verifiedMarkerBodies": 5,
-    "estimatedUserStringHeapBytes": 756
-  },
-  "nativeInventoryCounts": {
+  "defaultSolutionBuild": true,
+  "originalCounts": {
     "types": 8,
     "methods": 72,
     "fields": 10,
@@ -37,35 +15,20 @@
     "genericTypeDefinitions": 0,
     "genericMethodDefinitions": 2
   },
-  "coverage": {
-    "sourceTypeDeclarations": 7,
-    "csharpTypeDeclarations": 7,
-    "ilOnlyTypeDeclarations": 0,
-    "ilOnlyTypes": [],
-    "metadataModuleTypeOmitted": 1,
-    "verifiedUnrecoveredMethodMarkers": 5,
-    "forcedTypeExports": [
-      "Microsoft.CodeAnalysis.EmbeddedAttribute",
-      "System.Runtime.CompilerServices.RefSafetyRulesAttribute"
-    ],
-    "forcedMemberExports": [],
-    "duplicateMarkerOccurrences": 0
+  "recoveryStatus": "managed-verified",
+  "methodDetails": "evidence/animation-types-recovery.json",
+  "contractEvidence": "evidence/animation-types-contract.json",
+  "managedValidation": "evidence/animation-types-validation.json",
+  "derivedDllReferences": {
+    "preparer": "tools/Prepare-AnimationReferences.ps1",
+    "proof": "out/animation-reference-inputs/reference-provenance.json",
+    "kind": "derived metadata-only DLL API compile inputs; no external implementation recovered"
   },
-  "preservedReasons": {
-    "abstract-or-interface": 67
-  },
-  "decompilerLog": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\reference-sources\\20261208-012748-0f02f58b\\logs\\AnimationSystem.Types.ilspy.log",
-  "rawProject": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\reference-sources\\20261208-012748-0f02f58b\\exports\\AnimationSystem.Types\\AnimationSystem.Types.csproj",
   "limitations": [
-    "Dummy declarations and address annotations are reference material; behavior remains unrecovered.",
-    "ILSpy can rename identifiers that are illegal in C# and reconstruct syntax from metadata.",
-    "Forced exports may repeat wrappers. Projects are navigation material, not certified compilable.",
-    "netstandard2.1 is an IDE reference choice, not the original compiler target."
-  ],
-  "role": "declaration",
-  "originalCounts": {
-    "types": 8,
-    "methods": 72,
-    "fields": 10
-  }
+    "No original native or Unity/game code was executed.",
+    "Managed IsName cases use a test-only patched DummyDll hash function returning string length or -123 for null; this verifies one-call argument forwarding and comparisons, not Unity hashing.",
+    "Reference preparation retargets only DummyDll BCL metadata scope to netstandard; no external implementation is inferred.",
+    "IL2CPP/DummyDll lacks the C# interface in-parameter modreq(InAttribute); comparison normalizes only that modifier while separately requiring rebuilt readonly byref, In flag and IsReadOnlyAttribute.",
+    "The RefSafetyRulesAttribute constructor parameter is unnamed in original metadata; P_0 is its C# spelling. No original business parameter name is substituted."
+  ]
 }

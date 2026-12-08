@@ -1,17 +1,17 @@
 {
   "generator": "GameAssembly.SourceDeclarations",
   "schemaVersion": 3,
-  "generatedAtUtc": "2026-12-08T06:53:03.518938+00:00",
+  "generatedAtUtc": "2026-12-08T07:15:00.386575+00:00",
   "scope": "Game assemblies are source projects. External original identities are DLL references.",
   "originalImageCount": 157,
   "sourceImageCount": 39,
   "dllImageCount": 118,
   "publishedProjectCount": 39,
   "dllReferenceCount": 118,
-  "reviewedProjectCount": 5,
-  "declarationProjectCount": 33,
-  "unrecoveredProjectCount": 34,
-  "mixedProjectCount": 1,
+  "reviewedProjectCount": 7,
+  "declarationProjectCount": 30,
+  "unrecoveredProjectCount": 32,
+  "mixedProjectCount": 2,
   "projects": [
     {
       "generator": "GameAssembly.SourceDeclarations",
@@ -80,33 +80,11 @@
       }
     },
     {
-      "generator": "GameAssembly.SourceDeclarations",
       "assembly": "AnimationSystem.Types",
-      "status": "unrecovered-source",
+      "role": "reviewed",
       "projectPath": "src/AnimationSystem.Types/AnimationSystem.Types.csproj",
-      "defaultSolutionBuild": false,
-      "input": {
-        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\AnimationSystem.Types.dll",
-        "size": 9728,
-        "sha256": "d04ab7652045a667c8cb2a6016829d8ff297cb56a53e06ae24d8dab8ed024276"
-      },
-      "rewritten": {
-        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\reference-sources\\20261208-005808-0540c6f2\\rewritten\\AnimationSystem.Types.dll",
-        "size": 10752,
-        "sha256": "53098de5ae2710126f06fd325cbc8d860fd8124d7bd7a91353d9e8fce0540aa3"
-      },
-      "counts": {
-        "types": 8,
-        "fields": 10,
-        "methods": 72,
-        "properties": 12,
-        "events": 4,
-        "rewrittenBodies": 5,
-        "preservedDeclarations": 67,
-        "verifiedMarkerBodies": 5,
-        "estimatedUserStringHeapBytes": 756
-      },
-      "nativeInventoryCounts": {
+      "defaultSolutionBuild": true,
+      "originalCounts": {
         "types": 8,
         "methods": 72,
         "fields": 10,
@@ -118,37 +96,22 @@
         "genericTypeDefinitions": 0,
         "genericMethodDefinitions": 2
       },
-      "coverage": {
-        "sourceTypeDeclarations": 7,
-        "csharpTypeDeclarations": 7,
-        "ilOnlyTypeDeclarations": 0,
-        "ilOnlyTypes": [],
-        "metadataModuleTypeOmitted": 1,
-        "verifiedUnrecoveredMethodMarkers": 5,
-        "forcedTypeExports": [
-          "Microsoft.CodeAnalysis.EmbeddedAttribute",
-          "System.Runtime.CompilerServices.RefSafetyRulesAttribute"
-        ],
-        "forcedMemberExports": [],
-        "duplicateMarkerOccurrences": 0
+      "recoveryStatus": "managed-verified",
+      "methodDetails": "evidence/animation-types-recovery.json",
+      "contractEvidence": "evidence/animation-types-contract.json",
+      "managedValidation": "evidence/animation-types-validation.json",
+      "derivedDllReferences": {
+        "preparer": "tools/Prepare-AnimationReferences.ps1",
+        "proof": "out/animation-reference-inputs/reference-provenance.json",
+        "kind": "derived metadata-only DLL API compile inputs; no external implementation recovered"
       },
-      "preservedReasons": {
-        "abstract-or-interface": 67
-      },
-      "decompilerLog": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\reference-sources\\20261208-012748-0f02f58b\\logs\\AnimationSystem.Types.ilspy.log",
-      "rawProject": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\reference-sources\\20261208-012748-0f02f58b\\exports\\AnimationSystem.Types\\AnimationSystem.Types.csproj",
       "limitations": [
-        "Dummy declarations and address annotations are reference material; behavior remains unrecovered.",
-        "ILSpy can rename identifiers that are illegal in C# and reconstruct syntax from metadata.",
-        "Forced exports may repeat wrappers. Projects are navigation material, not certified compilable.",
-        "netstandard2.1 is an IDE reference choice, not the original compiler target."
-      ],
-      "role": "declaration",
-      "originalCounts": {
-        "types": 8,
-        "methods": 72,
-        "fields": 10
-      }
+        "No original native or Unity/game code was executed.",
+        "Managed IsName cases use a test-only patched DummyDll hash function returning string length or -123 for null; this verifies one-call argument forwarding and comparisons, not Unity hashing.",
+        "Reference preparation retargets only DummyDll BCL metadata scope to netstandard; no external implementation is inferred.",
+        "IL2CPP/DummyDll lacks the C# interface in-parameter modreq(InAttribute); comparison normalizes only that modifier while separately requiring rebuilt readonly byref, In flag and IsReadOnlyAttribute.",
+        "The RefSafetyRulesAttribute constructor parameter is unnamed in original metadata; P_0 is its C# spelling. No original business parameter name is substituted."
+      ]
     },
     {
       "generator": "GameAssembly.SourceDeclarations",
@@ -388,7 +351,7 @@
           }
         ],
         "metadataModuleTypeOmitted": 1,
-        "verifiedUnrecoveredMethodMarkers": 99040,
+        "verifiedUnrecoveredMethodMarkers": 99025,
         "forcedTypeExports": [
           "Microsoft.CodeAnalysis.EmbeddedAttribute",
           "System.Runtime.CompilerServices.IsUnmanagedAttribute",
@@ -399,7 +362,7 @@
           "0x06019644"
         ],
         "duplicateMarkerOccurrences": 0,
-        "reviewedMemberCount": 20
+        "reviewedMemberCount": 35
       },
       "preservedReasons": {
         "abstract-or-interface": 4539,
@@ -409,7 +372,7 @@
       "decompilerLog": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\reference-sources\\20261208-012748-0f02f58b\\logs\\Assembly-CSharp.ilspy.log",
       "rawProject": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\reference-sources\\20261208-012748-0f02f58b\\exports\\Assembly-CSharp\\Assembly-CSharp.csproj",
       "limitations": [
-        "Dummy declarations and address annotations are reference material; behavior remains unrecovered.",
+        "Selected reviewedMembers have reimplemented bodies with individual evidence; all remaining explicit UNRECOVERED markers denote unrecovered behavior.",
         "ILSpy can rename identifiers that are illegal in C# and reconstruct syntax from metadata.",
         "Forced exports may repeat wrappers. Projects are navigation material, not certified compilable.",
         "netstandard2.1 is an IDE reference choice, not the original compiler target."
@@ -425,7 +388,8 @@
         "EFT/InventoryLogic/AmmoTemplate.cs",
         "EFT/InventoryLogic/Item.cs",
         "EFT/InventoryLogic/ItemTemplate.cs",
-        "EFT/InventoryLogic/Weapon.cs"
+        "EFT/InventoryLogic/Weapon.cs",
+        "IntVec2.cs"
       ],
       "reviewedMembers": {
         "0x06011E53": {
@@ -605,6 +569,141 @@
           "evidence": [
             "evidence/simple-method-candidates.json",
             "evidence/main-simple-methods-promotion.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06003C83": {
+          "dummyToken": "0x06003C83",
+          "sourceFile": "IntVec2.cs",
+          "evidence": [
+            "evidence/inventory-methods-native.json",
+            "evidence/inventory-methods-promotion.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06011C21": {
+          "dummyToken": "0x06011C21",
+          "sourceFile": "EFT/InventoryLogic/AmmoTemplate.cs",
+          "evidence": [
+            "evidence/inventory-methods-native.json",
+            "evidence/inventory-methods-promotion.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06011C22": {
+          "dummyToken": "0x06011C22",
+          "sourceFile": "EFT/InventoryLogic/AmmoTemplate.cs",
+          "evidence": [
+            "evidence/inventory-methods-native.json",
+            "evidence/inventory-methods-promotion.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06011E37": {
+          "dummyToken": "0x06011E37",
+          "sourceFile": "EFT/InventoryLogic/Item.cs",
+          "evidence": [
+            "evidence/inventory-methods-native.json",
+            "evidence/inventory-methods-promotion.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06011E38": {
+          "dummyToken": "0x06011E38",
+          "sourceFile": "EFT/InventoryLogic/Item.cs",
+          "evidence": [
+            "evidence/inventory-methods-native.json",
+            "evidence/inventory-methods-promotion.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06011E41": {
+          "dummyToken": "0x06011E41",
+          "sourceFile": "EFT/InventoryLogic/Item.cs",
+          "evidence": [
+            "evidence/inventory-methods-native.json",
+            "evidence/inventory-methods-promotion.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06011E42": {
+          "dummyToken": "0x06011E42",
+          "sourceFile": "EFT/InventoryLogic/Item.cs",
+          "evidence": [
+            "evidence/inventory-methods-native.json",
+            "evidence/inventory-methods-promotion.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06011E52": {
+          "dummyToken": "0x06011E52",
+          "sourceFile": "EFT/InventoryLogic/Item.cs",
+          "evidence": [
+            "evidence/inventory-methods-native.json",
+            "evidence/inventory-methods-promotion.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06011E57": {
+          "dummyToken": "0x06011E57",
+          "sourceFile": "EFT/InventoryLogic/Item.cs",
+          "evidence": [
+            "evidence/inventory-methods-native.json",
+            "evidence/inventory-methods-promotion.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06011E58": {
+          "dummyToken": "0x06011E58",
+          "sourceFile": "EFT/InventoryLogic/Item.cs",
+          "evidence": [
+            "evidence/inventory-methods-native.json",
+            "evidence/inventory-methods-promotion.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06011E5C": {
+          "dummyToken": "0x06011E5C",
+          "sourceFile": "EFT/InventoryLogic/Item.cs",
+          "evidence": [
+            "evidence/inventory-methods-native.json",
+            "evidence/inventory-methods-promotion.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06011E5D": {
+          "dummyToken": "0x06011E5D",
+          "sourceFile": "EFT/InventoryLogic/Item.cs",
+          "evidence": [
+            "evidence/inventory-methods-native.json",
+            "evidence/inventory-methods-promotion.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06011E62": {
+          "dummyToken": "0x06011E62",
+          "sourceFile": "EFT/InventoryLogic/Item.cs",
+          "evidence": [
+            "evidence/inventory-methods-native.json",
+            "evidence/inventory-methods-promotion.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06011E67": {
+          "dummyToken": "0x06011E67",
+          "sourceFile": "EFT/InventoryLogic/Item.cs",
+          "evidence": [
+            "evidence/inventory-methods-native.json",
+            "evidence/inventory-methods-promotion.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06011E6B": {
+          "dummyToken": "0x06011E6B",
+          "sourceFile": "EFT/InventoryLogic/Item.cs",
+          "evidence": [
+            "evidence/inventory-methods-native.json",
+            "evidence/inventory-methods-promotion.json"
           ],
           "status": "managed-verified"
         }
@@ -2045,73 +2144,32 @@
       }
     },
     {
-      "generator": "GameAssembly.SourceDeclarations",
       "assembly": "LoopedQueue",
-      "status": "unrecovered-source",
+      "role": "reviewed",
       "projectPath": "src/LoopedQueue/LoopedQueue.csproj",
-      "defaultSolutionBuild": false,
-      "input": {
-        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\LoopedQueue.dll",
-        "size": 4608,
-        "sha256": "00a1ff48fb2225560601d7755328e94fec3a81e3c8ace87bc6e5d4183cb927a9"
-      },
-      "rewritten": {
-        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\reference-sources\\20261208-005808-0540c6f2\\rewritten\\LoopedQueue.dll",
-        "size": 7680,
-        "sha256": "5b981ba10458c81901cdb9a9b43a05af10d83b9f412efabebad72f30b4310694"
-      },
-      "counts": {
-        "types": 4,
-        "fields": 6,
-        "methods": 18,
-        "properties": 3,
-        "events": 0,
-        "rewrittenBodies": 18,
-        "preservedDeclarations": 0,
-        "verifiedMarkerBodies": 18,
-        "estimatedUserStringHeapBytes": 2815
-      },
-      "nativeInventoryCounts": {
-        "types": 4,
-        "methods": 18,
-        "fields": 6,
-        "compilerAttributeMethods": 2,
-        "bodyCandidateMethods": 16,
-        "abstractMethods": 0,
-        "pinvokeMethods": 0,
-        "runtimeMethods": 0,
-        "genericTypeDefinitions": 1,
-        "genericMethodDefinitions": 0
-      },
-      "coverage": {
-        "sourceTypeDeclarations": 3,
-        "csharpTypeDeclarations": 3,
-        "ilOnlyTypeDeclarations": 0,
-        "ilOnlyTypes": [],
-        "metadataModuleTypeOmitted": 1,
-        "verifiedUnrecoveredMethodMarkers": 18,
-        "forcedTypeExports": [
-          "Microsoft.CodeAnalysis.EmbeddedAttribute",
-          "System.Runtime.CompilerServices.RefSafetyRulesAttribute"
-        ],
-        "forcedMemberExports": [],
-        "duplicateMarkerOccurrences": 0
-      },
-      "preservedReasons": {},
-      "decompilerLog": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\reference-sources\\20261208-012748-0f02f58b\\logs\\LoopedQueue.ilspy.log",
-      "rawProject": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\reference-sources\\20261208-012748-0f02f58b\\exports\\LoopedQueue\\LoopedQueue.csproj",
-      "limitations": [
-        "Dummy declarations and address annotations are reference material; behavior remains unrecovered.",
-        "ILSpy can rename identifiers that are illegal in C# and reconstruct syntax from metadata.",
-        "Forced exports may repeat wrappers. Projects are navigation material, not certified compilable.",
-        "netstandard2.1 is an IDE reference choice, not the original compiler target."
-      ],
-      "role": "declaration",
+      "defaultSolutionBuild": true,
       "originalCounts": {
         "types": 4,
         "methods": 18,
         "fields": 6
-      }
+      },
+      "recoveryStatus": "managed-verified",
+      "methodDetails": "evidence/looped-queue-recovery.json",
+      "coverage": {
+        "wholeAssemblyImplementationComplete": true,
+        "originalTypes": 4,
+        "originalMethodDeclarations": 18,
+        "concreteMethodBodies": 18,
+        "abstractMethodDeclarations": 0,
+        "authoredTypes": 1,
+        "compilerGeneratedNamedTypes": 2,
+        "moduleDefinitions": 1
+      },
+      "limitations": [
+        "Static original native evidence; original runtime code was not executed.",
+        "Reconstructed source tested using dependency fixtures; external DLL implementations are referenced, not reconstructed.",
+        "Core framework target is netstandard2.1; original compiler helper parameter names were stripped."
+      ]
     },
     {
       "generator": "GameAssembly.SourceDeclarations",
@@ -2267,7 +2325,7 @@
     {
       "generator": "GameAssembly.SourceDeclarations",
       "assembly": "NewAssembly",
-      "status": "unrecovered-source",
+      "status": "partially-reviewed",
       "projectPath": "src/NewAssembly/NewAssembly.csproj",
       "defaultSolutionBuild": false,
       "input": {
@@ -2309,13 +2367,14 @@
         "ilOnlyTypeDeclarations": 0,
         "ilOnlyTypes": [],
         "metadataModuleTypeOmitted": 1,
-        "verifiedUnrecoveredMethodMarkers": 26,
+        "verifiedUnrecoveredMethodMarkers": 16,
         "forcedTypeExports": [
           "Microsoft.CodeAnalysis.EmbeddedAttribute",
           "System.Runtime.CompilerServices.RefSafetyRulesAttribute"
         ],
         "forcedMemberExports": [],
-        "duplicateMarkerOccurrences": 0
+        "duplicateMarkerOccurrences": 0,
+        "reviewedMemberCount": 10
       },
       "preservedReasons": {
         "abstract-or-interface": 5
@@ -2328,11 +2387,97 @@
         "Forced exports may repeat wrappers. Projects are navigation material, not certified compilable.",
         "netstandard2.1 is an IDE reference choice, not the original compiler target."
       ],
-      "role": "declaration",
+      "role": "mixed",
       "originalCounts": {
         "types": 8,
         "methods": 31,
         "fields": 13
+      },
+      "recoveryStatus": "partially-reviewed",
+      "protectedFiles": [
+        "TypesDictionary.cs"
+      ],
+      "reviewedMembers": {
+        "0x06000003": {
+          "dummyToken": "0x06000003",
+          "sourceFile": "TypesDictionary.cs",
+          "evidence": [
+            "evidence/types-dictionary-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000004": {
+          "dummyToken": "0x06000004",
+          "sourceFile": "TypesDictionary.cs",
+          "evidence": [
+            "evidence/types-dictionary-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000005": {
+          "dummyToken": "0x06000005",
+          "sourceFile": "TypesDictionary.cs",
+          "evidence": [
+            "evidence/types-dictionary-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000006": {
+          "dummyToken": "0x06000006",
+          "sourceFile": "TypesDictionary.cs",
+          "evidence": [
+            "evidence/types-dictionary-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000007": {
+          "dummyToken": "0x06000007",
+          "sourceFile": "TypesDictionary.cs",
+          "evidence": [
+            "evidence/types-dictionary-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000008": {
+          "dummyToken": "0x06000008",
+          "sourceFile": "TypesDictionary.cs",
+          "evidence": [
+            "evidence/types-dictionary-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000009": {
+          "dummyToken": "0x06000009",
+          "sourceFile": "TypesDictionary.cs",
+          "evidence": [
+            "evidence/types-dictionary-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600000A": {
+          "dummyToken": "0x0600000A",
+          "sourceFile": "TypesDictionary.cs",
+          "evidence": [
+            "evidence/types-dictionary-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600000B": {
+          "dummyToken": "0x0600000B",
+          "sourceFile": "TypesDictionary.cs",
+          "evidence": [
+            "evidence/types-dictionary-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x0600000C": {
+          "dummyToken": "0x0600000C",
+          "sourceFile": "TypesDictionary.cs",
+          "evidence": [
+            "evidence/types-dictionary-recovery.json"
+          ],
+          "status": "managed-verified"
+        }
       }
     },
     {
@@ -5554,7 +5699,7 @@
     "size": 38103,
     "sha256": "7e57777977be15d157513e053160c3f6603aa3bf4d7986f0519107a56d707b94"
   },
-  "lastRun": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\external-source-archive\\20261208-015300-4e364302",
+  "lastRun": null,
   "ilspyVersion": null,
   "failures": [],
   "defaultBuildPolicy": "reviewed projects only",
@@ -5562,11 +5707,11 @@
     "nativeTypesRepresented": 19306,
     "nativeMethodsRepresented": 115600,
     "nativeFieldsRepresented": 99086,
-    "reviewedAssemblyMethods": 29,
-    "reviewedMemberMethods": 20,
-    "explicitUnrecoveredMethods": 109578,
-    "preservedDeclarationMethods": 5973,
-    "generatedCsharpTypeDeclarations": 19184,
+    "reviewedAssemblyMethods": 119,
+    "reviewedMemberMethods": 45,
+    "explicitUnrecoveredMethods": 109530,
+    "preservedDeclarationMethods": 5906,
+    "generatedCsharpTypeDeclarations": 19174,
     "generatedIlOnlyTypeDeclarations": 51
   },
   "metadataHelper": "Il2CppDummyDll.dll is a metadata attribute dependency, not an original assembly project."

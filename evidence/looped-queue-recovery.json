@@ -1,0 +1,464 @@
+{
+  "schemaVersion": 1,
+  "scope": "Complete managed source reconstruction of original LoopedQueue assembly; external libraries remain DLL references.",
+  "evidenceKind": "Ordinary offline native-byte/metadata/Cecil inspection plus reconstructed managed tests; not REA Evidence.",
+  "nativeEvidence": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\looped-queue-native.json",
+    "bytes": 63404,
+    "sha256": "d49fa4718a8b99eb858347a089a3306c0cf052ed96ec712da1eb47329852aa9c"
+  },
+  "originalBinary": {
+    "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+    "bytes": 129803232,
+    "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+  },
+  "metadata": {
+    "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+    "bytes": 26858220,
+    "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+  },
+  "originalAssemblyIdentity": {
+    "assemblyIndex": 139,
+    "imageIndex": 139,
+    "token": "0x20000001",
+    "moduleToken": "0x00000001",
+    "name": "LoopedQueue",
+    "culture": "",
+    "publicKey": "",
+    "hashAlgorithm": 32772,
+    "hashLength": 0,
+    "flags": "0x00000000",
+    "version": "0.0.0.0",
+    "publicKeyTokenRaw": "0000000000000000",
+    "references": [
+      {
+        "assemblyIndex": 1,
+        "name": "mscorlib"
+      },
+      {
+        "assemblyIndex": 131,
+        "name": "bsg.microsoft.extensions.objectpool"
+      },
+      {
+        "assemblyIndex": 7,
+        "name": "UnityEngine.CoreModule"
+      }
+    ],
+    "metadataFileOffset": 5620416,
+    "raw68Bytes": "8b0000000100002001000000330300000300000072b34000100000007eb34000048000000000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "sourceInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\LoopedQueue\\LoopedQueue.cs",
+      "bytes": 4441,
+      "sha256": "42e00706c4fa5c0701725991e120ebd5ccf1ecfb33c51eeb621e3246008a42c4"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\LoopedQueue\\LoopedQueue.csproj",
+      "bytes": 1130,
+      "sha256": "e633120fdee3831179b9ed2fcd1f16a4209f99c486cdd854a8530cc80a10d828"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\LoopedQueue\\Runtime\\AssemblyContracts.cs",
+      "bytes": 384,
+      "sha256": "6a1a288d2a90eeaf482d5c622422939ac35660ec5a99bda86efe4ea666a2ebb6"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\LoopedQueue\\Properties\\AssemblyInfo.cs",
+      "bytes": 64,
+      "sha256": "6eefe36d08fda22da4c9aef5935aede926a5377fb9cf9d23dad9385dad71c9bc"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-looped-queue\\VerifyLoopedQueue.csproj",
+      "bytes": 519,
+      "sha256": "670ede7f33d7c8737b13366081c02e2c184283eb3d25d43adafb2d0422befb51"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-looped-queue\\Program.cs",
+      "bytes": 12649,
+      "sha256": "2216ae42ef791e109bec29697c47fa722fd139445943f9b284ca90c6f141550a"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-looped-queue\\DependencyFixtures.cs",
+      "bytes": 637,
+      "sha256": "17b1480dca1f37d98e61b9f7ab3e51782ec4eb9a63fdc55a31637c06dfd31d8d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+      "bytes": 502,
+      "sha256": "215adb8ba61f1cf72e7839cb2e16af834bfe1b28d8aef0d694d8e459d189e9ac"
+    }
+  ],
+  "readerInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_looped_queue_recovery.py",
+      "bytes": 11780,
+      "sha256": "a7748777d9253ec89eee70b6aa8702531dda2c928b347ad90a1de0e8ee517573"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_looped_queue.py",
+      "bytes": 9500,
+      "sha256": "502f36dcf1256d273e00453c256604fc9df69a4dadb140d815c889202c9154f4"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_item_types.py",
+      "bytes": 18877,
+      "sha256": "4b76489e96714c6a69d0f4d020ac3aa34b086ff1824f03e6de1943cc90622ea9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Mono.Cecil.dll",
+      "bytes": 361472,
+      "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf"
+    }
+  ],
+  "methods": [
+    {
+      "originalToken": "0x06000001",
+      "methodIndex": 213831,
+      "declaringType": "EmbeddedAttribute",
+      "method": ".ctor",
+      "status": "managed-verified",
+      "implementationKind": "compiler-generated-pattern",
+      "behavior": "Compiler EmbeddedAttribute constructor has no field writes; C# 11 compiler pattern.",
+      "nativeAnchors": [
+        "0x1806C2000"
+      ],
+      "source": null
+    },
+    {
+      "originalToken": "0x06000002",
+      "methodIndex": 213832,
+      "declaringType": "RefSafetyRulesAttribute",
+      "method": ".ctor",
+      "status": "managed-verified",
+      "implementationKind": "compiler-generated-pattern",
+      "behavior": "Compiler RefSafetyRulesAttribute constructor stores its int32 Version argument at +0x10; C# 11 compiler pattern.",
+      "nativeAnchors": [
+        "0x1806C2010"
+      ],
+      "source": null
+    },
+    {
+      "originalToken": "0x06000003",
+      "methodIndex": 213833,
+      "declaringType": "LoopedQueue`1",
+      "method": "get_Size",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Read Size backing field at +0x28.",
+      "nativeAnchors": [
+        "0x18075EB90"
+      ],
+      "source": "src/LoopedQueue/LoopedQueue.cs"
+    },
+    {
+      "originalToken": "0x06000004",
+      "methodIndex": 213834,
+      "declaringType": "LoopedQueue`1",
+      "method": "set_Size",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Write Size backing field at +0x28.",
+      "nativeAnchors": [
+        "0x18075EBA0"
+      ],
+      "source": "src/LoopedQueue/LoopedQueue.cs"
+    },
+    {
+      "originalToken": "0x06000005",
+      "methodIndex": 213835,
+      "declaringType": "LoopedQueue`1",
+      "method": "get_ReservedSize",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Return backing-array Length; no disposed/null guard.",
+      "nativeAnchors": [
+        "0x180A98AD0"
+      ],
+      "source": "src/LoopedQueue/LoopedQueue.cs"
+    },
+    {
+      "originalToken": "0x06000006",
+      "methodIndex": 213836,
+      "declaringType": "LoopedQueue`1",
+      "method": ".ctor",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Allocate T[length], then zero head, tail and Size; no eager length validation.",
+      "nativeAnchors": [
+        "0x18361D3E0",
+        "0x18361E800"
+      ],
+      "source": "src/LoopedQueue/LoopedQueue.cs"
+    },
+    {
+      "originalToken": "0x06000007",
+      "methodIndex": 213837,
+      "declaringType": "LoopedQueue`1",
+      "method": ".ctor",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Store pool first, call pool.Get once, store returned array without clearing/validation, then zero head/tail/Size.",
+      "nativeAnchors": [
+        "0x18361D460",
+        "0x18361E8A0"
+      ],
+      "source": "src/LoopedQueue/LoopedQueue.cs"
+    },
+    {
+      "originalToken": "0x06000008",
+      "methodIndex": 213838,
+      "declaringType": "LoopedQueue`1",
+      "method": ".ctor",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Allocate using list.Count; repeatedly compare i<list.Count and copy list[i]; independently reread Count for tail and Size. Tail is not reduced modulo length.",
+      "nativeAnchors": [
+        "0x18361E100",
+        "0x18361E3AD",
+        "0x18361E3DE"
+      ],
+      "source": "src/LoopedQueue/LoopedQueue.cs"
+    },
+    {
+      "originalToken": "0x06000009",
+      "methodIndex": 213839,
+      "declaringType": "LoopedQueue`1",
+      "method": "Dispose",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Capture pool, set _pool=null before callback, call Return(_array) if pool nonnull, then _array=null. Return failure leaves array and Size but consumes pool; indices/Size are never reset.",
+      "nativeAnchors": [
+        "0x18361D830",
+        "0x18361D84F",
+        "0x18361D8B3",
+        "0x18361D8BC"
+      ],
+      "source": "src/LoopedQueue/LoopedQueue.cs"
+    },
+    {
+      "originalToken": "0x0600000A",
+      "methodIndex": 213840,
+      "declaringType": "LoopedQueue`1",
+      "method": "Enqueue",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "When Size equals array length, call Debug.LogError and throw OutOfMemoryException, both with literal \"Can't enqueue data\". Otherwise store at tail, advance tail modulo length, increment Size. No growth.",
+      "nativeAnchors": [
+        "0x18361E410",
+        "0x18361E48F",
+        "0x18361E4C0"
+      ],
+      "source": "src/LoopedQueue/LoopedQueue.cs"
+    },
+    {
+      "originalToken": "0x0600000B",
+      "methodIndex": 213841,
+      "declaringType": "LoopedQueue`1",
+      "method": "Dequeue",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Size==0 throws InvalidOperationException; otherwise copy front, clear its array slot to default(T), advance head modulo length, decrement Size and return copy.",
+      "nativeAnchors": [
+        "0x18361E4E0",
+        "0x18361E519",
+        "0x18361E52D"
+      ],
+      "source": "src/LoopedQueue/LoopedQueue.cs"
+    },
+    {
+      "originalToken": "0x0600000C",
+      "methodIndex": 213842,
+      "declaringType": "LoopedQueue`1",
+      "method": "Peek",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Size==0 throws InvalidOperationException; otherwise return array[head].",
+      "nativeAnchors": [
+        "0x18361E580"
+      ],
+      "source": "src/LoopedQueue/LoopedQueue.cs"
+    },
+    {
+      "originalToken": "0x0600000D",
+      "methodIndex": 213843,
+      "declaringType": "LoopedQueue`1",
+      "method": "PeekBack",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Size==0 throws InvalidOperationException; otherwise return array[(tail-1+length)%length] using signed int32 remainder.",
+      "nativeAnchors": [
+        "0x18361E5F0",
+        "0x18361E614"
+      ],
+      "source": "src/LoopedQueue/LoopedQueue.cs"
+    },
+    {
+      "originalToken": "0x0600000E",
+      "methodIndex": 213844,
+      "declaringType": "LoopedQueue`1",
+      "method": "TryPeekBack",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Only Size>0 accesses the back slot and returns true; otherwise write default(T) to out value and return false.",
+      "nativeAnchors": [
+        "0x18361E670",
+        "0x18361E67E",
+        "0x18361E680"
+      ],
+      "source": "src/LoopedQueue/LoopedQueue.cs"
+    },
+    {
+      "originalToken": "0x0600000F",
+      "methodIndex": 213845,
+      "declaringType": "LoopedQueue`1",
+      "method": "RemoveValues",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Reject count>Size only. Clear from head, splitting at array end only when head>=tail and head+count>length; calculate newHead=(head+count)%length, decrement Size, then store newHead. No negative-count or zero-capacity guard.",
+      "nativeAnchors": [
+        "0x18361DE10",
+        "0x18361DE2C",
+        "0x18361DE53",
+        "0x18361DEA3",
+        "0x18361DEA6",
+        "0x18361DEAE"
+      ],
+      "source": "src/LoopedQueue/LoopedQueue.cs"
+    },
+    {
+      "originalToken": "0x06000010",
+      "methodIndex": 213846,
+      "declaringType": "LoopedQueue`1",
+      "method": "Clear",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "If head>=tail, clear [head,length) then [0,tail); otherwise clear Size from head. Set head,tail,Size=0 after successful clears. Equal head/tail clears full reserve, even empty.",
+      "nativeAnchors": [
+        "0x18361DEF0",
+        "0x18361DEFC",
+        "0x18361DF37"
+      ],
+      "source": "src/LoopedQueue/LoopedQueue.cs"
+    },
+    {
+      "originalToken": "0x06000011",
+      "methodIndex": 213847,
+      "declaringType": "LoopedQueue`1",
+      "method": "get_Item",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Reject index>=Size only, then return array[(head+index)%length]; signed negative indices retain their original physical-slot/error behavior.",
+      "nativeAnchors": [
+        "0x18361E710",
+        "0x18361E719",
+        "0x18361E72D"
+      ],
+      "source": "src/LoopedQueue/LoopedQueue.cs"
+    },
+    {
+      "originalToken": "0x06000012",
+      "methodIndex": 213848,
+      "declaringType": "LoopedQueue`1",
+      "method": "set_Item",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Reject index>=Size only, then assign array[(head+index)%length]; no added negative-index guard. Native reference path performs checked array store.",
+      "nativeAnchors": [
+        "0x18361E790",
+        "0x18361E799",
+        "0x18361E7BC"
+      ],
+      "source": "src/LoopedQueue/LoopedQueue.cs"
+    }
+  ],
+  "coverage": {
+    "originalTypeDefinitions": 4,
+    "originalMethodDefinitions": 18,
+    "originalFields": 6,
+    "authoredTypes": 1,
+    "compilerGeneratedNamedTypes": 2,
+    "compilerModuleDefinitions": 1,
+    "authoredConcreteMethods": 16,
+    "compilerGeneratedConstructors": 2,
+    "abstractMethods": 0,
+    "unsupportedPlaceholderBodies": 0,
+    "wholeAssemblyImplementationComplete": true,
+    "status": "managed-verified"
+  },
+  "managedVerification": {
+    "status": "passed",
+    "checks": 6735,
+    "marker": "LOOPED_QUEUE_MANAGED_OK checks=6735",
+    "log": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\looped-queue\\final\\managed-verification.log",
+      "bytes": 37,
+      "sha256": "320252016e87d1f222c8fd86c70464c26bf8593c7f859a14f000575e26f64a06"
+    },
+    "buildLog": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\looped-queue\\final\\managed-build.log",
+      "bytes": 283,
+      "sha256": "6003dc72b0efa66ed0b34c875714188aaa7289cc6fa65068c8348cccdcbda4f6"
+    },
+    "artifactSnapshot": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\looped-queue\\final\\managed\\LoopedQueue.dll",
+      "bytes": 6144,
+      "sha256": "fae8bd2b260d263400e2b85abbe89a60a81c116c7d10b1c6cfd36cd2c125a832"
+    },
+    "scope": "Actual recovered source is linked into an isolated verifier with test-only ObjectPool/Debug shapes. Actual library separately compiles against original DLL API references; dummy DLL bodies are not executed.",
+    "cases": [
+      "Reference/int/struct sequences and1500 deterministic operation steps",
+      "Fixed capacity, no growth, exact full-capacity log/exception",
+      "Wrapped head/tail, split removal and storage release",
+      "Zero/one capacity and signed int32 invalid inputs",
+      "Original negative-index physical slot behavior",
+      "Repeated IList.Count/index ordering and unwrapped constructor tail",
+      "Dirty/null/covariant pooled arrays",
+      "Return failure/reentrant disposal/pool-consumption ordering"
+    ]
+  },
+  "contractComparison": {
+    "status": "matched",
+    "assemblyIdentity": "LoopedQueue, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "typesFieldsPropertiesGenericConstraintsFlagsMethodOrderSignaturesParameterFlags": "matched",
+    "businessParameterNames": "matched",
+    "originalDummyReferences": [
+      "Il2CppDummyDll, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "bsg.microsoft.extensions.objectpool, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    ],
+    "managedReferences": [
+      "netstandard, Version=2.1.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+      "bsg.microsoft.extensions.objectpool, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    ],
+    "originalNonFrameworkDependencyIdentities": "matched",
+    "details": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\looped-queue\\final\\managed-contracts.json",
+      "bytes": 37817,
+      "sha256": "d08ae5f97238c2d3191916d9bb42bada0e4c50b4d0787ecdea857a0c8be5cf8c"
+    },
+    "helper": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\looped-queue\\final\\read-contracts.ps1",
+      "bytes": 2262,
+      "sha256": "217ee2c250114ba51963fab73f449917bed3fcb5286b32cbaf0f7c64077f6362"
+    },
+    "frameworkProfile": "Original mscorlib4 core profile is represented by SDK netstandard2.1. This does not claim byte-identical framework reference identity.",
+    "compilerParameterNames": "Original compiler helper constructor parameter names were stripped; C#11 supplies its own names, excluded from this one name comparison."
+  },
+  "executionBoundary": {
+    "originalGameExecuted": false,
+    "originalNativeCodeExecuted": false,
+    "unityEditorLaunched": false,
+    "externalDummyBodiesExecuted": false,
+    "gameOrNativeBuildRun": false,
+    "reconstructedManagedSourceExecuted": true
+  },
+  "limitations": [
+    "Native behavior is inferred from the artifact-bound generic registrations/instructions; original runtime behavior was not observed.",
+    "Test dependency shapes record virtual pool and logging interactions; they are not recovered implementations of external DLLs.",
+    "Original physical filenames/compiler inputs and native instruction scheduling/addresses are not reconstructed.",
+    "Framework Array semantics and allocation failures remain delegated to the target framework. No thread-safety or added input validation is introduced."
+  ]
+}

@@ -1,69 +1,28 @@
 {
-  "generator": "GameAssembly.SourceDeclarations",
   "assembly": "LoopedQueue",
-  "status": "unrecovered-source",
+  "role": "reviewed",
   "projectPath": "src/LoopedQueue/LoopedQueue.csproj",
-  "defaultSolutionBuild": false,
-  "input": {
-    "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\LoopedQueue.dll",
-    "size": 4608,
-    "sha256": "00a1ff48fb2225560601d7755328e94fec3a81e3c8ace87bc6e5d4183cb927a9"
-  },
-  "rewritten": {
-    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\reference-sources\\20261208-005808-0540c6f2\\rewritten\\LoopedQueue.dll",
-    "size": 7680,
-    "sha256": "5b981ba10458c81901cdb9a9b43a05af10d83b9f412efabebad72f30b4310694"
-  },
-  "counts": {
-    "types": 4,
-    "fields": 6,
-    "methods": 18,
-    "properties": 3,
-    "events": 0,
-    "rewrittenBodies": 18,
-    "preservedDeclarations": 0,
-    "verifiedMarkerBodies": 18,
-    "estimatedUserStringHeapBytes": 2815
-  },
-  "nativeInventoryCounts": {
-    "types": 4,
-    "methods": 18,
-    "fields": 6,
-    "compilerAttributeMethods": 2,
-    "bodyCandidateMethods": 16,
-    "abstractMethods": 0,
-    "pinvokeMethods": 0,
-    "runtimeMethods": 0,
-    "genericTypeDefinitions": 1,
-    "genericMethodDefinitions": 0
-  },
-  "coverage": {
-    "sourceTypeDeclarations": 3,
-    "csharpTypeDeclarations": 3,
-    "ilOnlyTypeDeclarations": 0,
-    "ilOnlyTypes": [],
-    "metadataModuleTypeOmitted": 1,
-    "verifiedUnrecoveredMethodMarkers": 18,
-    "forcedTypeExports": [
-      "Microsoft.CodeAnalysis.EmbeddedAttribute",
-      "System.Runtime.CompilerServices.RefSafetyRulesAttribute"
-    ],
-    "forcedMemberExports": [],
-    "duplicateMarkerOccurrences": 0
-  },
-  "preservedReasons": {},
-  "decompilerLog": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\reference-sources\\20261208-012748-0f02f58b\\logs\\LoopedQueue.ilspy.log",
-  "rawProject": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\reference-sources\\20261208-012748-0f02f58b\\exports\\LoopedQueue\\LoopedQueue.csproj",
-  "limitations": [
-    "Dummy declarations and address annotations are reference material; behavior remains unrecovered.",
-    "ILSpy can rename identifiers that are illegal in C# and reconstruct syntax from metadata.",
-    "Forced exports may repeat wrappers. Projects are navigation material, not certified compilable.",
-    "netstandard2.1 is an IDE reference choice, not the original compiler target."
-  ],
-  "role": "declaration",
+  "defaultSolutionBuild": true,
   "originalCounts": {
     "types": 4,
     "methods": 18,
     "fields": 6
-  }
+  },
+  "recoveryStatus": "managed-verified",
+  "methodDetails": "evidence/looped-queue-recovery.json",
+  "coverage": {
+    "wholeAssemblyImplementationComplete": true,
+    "originalTypes": 4,
+    "originalMethodDeclarations": 18,
+    "concreteMethodBodies": 18,
+    "abstractMethodDeclarations": 0,
+    "authoredTypes": 1,
+    "compilerGeneratedNamedTypes": 2,
+    "moduleDefinitions": 1
+  },
+  "limitations": [
+    "Static original native evidence; original runtime code was not executed.",
+    "Reconstructed source tested using dependency fixtures; external DLL implementations are referenced, not reconstructed.",
+    "Core framework target is netstandard2.1; original compiler helper parameter names were stripped."
+  ]
 }

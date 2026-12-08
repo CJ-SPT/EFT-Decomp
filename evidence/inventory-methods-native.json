@@ -1,0 +1,2472 @@
+{
+  "schemaVersion": 1,
+  "scope": "Fifteen bounded main-game inventory bodies, independently paired to original metadata and native code; static reconstruction only.",
+  "binary": {
+    "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+    "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3",
+    "sizeBytes": 129803232
+  },
+  "metadata": {
+    "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+    "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0",
+    "sizeBytes": 26858220
+  },
+  "registration": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\registration-feasibility.json",
+    "sha256": "57d34abe93209b6654abae2fbfd5c4804dadf968c9c3191e3953dd099ffd11cc",
+    "sizeBytes": 63458
+  },
+  "tool": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_inventory_methods.py",
+    "sha256": "fe7d0e33219ab847b5a248c4449145f3926e9047747822939d83c4e06f3459fd",
+    "sizeBytes": 19258
+  },
+  "sourceInputs": [
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
+      "sha256": "173bbdfa15b389ef4ac6375a476c68115abd338a390ca2b357982f01234a638d",
+      "sizeBytes": 2359
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm\\GlobalMetadataFileInternals.h",
+      "sha256": "1a7a412c07ced3970aaaa067ca1b74de4563efc9c9faec4d0e1e833d8078c7ef",
+      "sizeBytes": 10774
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_type_contracts.py",
+      "sha256": "e86caec0a280c492feab04ecee6153c995bc03673e0d7118d7f79d13c6eb7235",
+      "sizeBytes": 37495
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_metadata107.py",
+      "sha256": "e78f11bfc91f0953bf21d9eef02ee29e75f1415884fee910b35a2dbcc964249d",
+      "sizeBytes": 23121
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_registration.py",
+      "sha256": "51764729135a1c3a272e3adbee81d0c9243bee5fc9015e0d1a9da842e0b6fd6c",
+      "sizeBytes": 18592
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_runtime_startup.py",
+      "sha256": "b43b645c2ff40f529ff0d3248c02236fa17fc43d31aff6a694b714fc305f1e93",
+      "sizeBytes": 22186
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\BepInEx\\core\\Iced.dll",
+      "sha256": "f058c01321b4cdfc9b9151879e88e59571c8d0ba176fbcf95bc936a8f3d073ed",
+      "sizeBytes": 1896448
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\inventory-methods\\native\\decode_iced.ps1",
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5",
+      "sizeBytes": 1724
+    }
+  ],
+  "retainedDecoderOutput": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\inventory-methods\\native\\decoded-instructions.json",
+    "sha256": "2eacfc54ecd5d1ab9b2a33903b07051d741bf2602365b0b1a774517fa1267ec5",
+    "sizeBytes": 38885
+  },
+  "methods": [
+    {
+      "originalToken": "0x06003C83",
+      "declaringType": "IntVec2",
+      "declaringTypeDefinitionIndex": 2185,
+      "method": ".ctor",
+      "methodIndex": 15490,
+      "methodFlags": 6278,
+      "returnType": {
+        "index": 71712,
+        "kind": "VOID",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17543,
+        "name": "Void",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [
+        {
+          "name": "x",
+          "type": {
+            "index": 56092,
+            "kind": "I4",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17452,
+            "name": "Int32",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          }
+        },
+        {
+          "name": "y",
+          "type": {
+            "index": 56092,
+            "kind": "I4",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17452,
+            "name": "Int32",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          }
+        }
+      ],
+      "sourceFile": "IntVec2.cs",
+      "body": "X = x;\nY = y;",
+      "interpretation": "Two int32 stores at unboxed offsets 0 and 4; no calls or branches.",
+      "native": {
+        "rva": "0x6C2020",
+        "va": "0x1806C2020",
+        "fileOffset": 7080480,
+        "length": 7,
+        "bytesHex": "891144894104c3",
+        "sha256": "2e79ad6322af6fdf24fd8f55ff45e3ca1bc06cc52ebdf0ed0ce8938dea5122f1",
+        "methodPointerSlot": 15490,
+        "methodPointerFileOffset": 118082272,
+        "boundary": "Entire reviewed leaf from token-selected entry through unconditional RET; independent Iced decode required",
+        "instructions": [
+          {
+            "address": "0x1806C2020",
+            "length": 2,
+            "text": "mov [rcx],edx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1806C2022",
+            "length": 4,
+            "text": "mov [rcx+4],r8d",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1806C2026",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      },
+      "virtualSlots": []
+    },
+    {
+      "originalToken": "0x06011C21",
+      "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+      "declaringTypeDefinitionIndex": 11815,
+      "method": "get_AmmoFactor",
+      "methodIndex": 72736,
+      "methodFlags": 2182,
+      "returnType": {
+        "index": 66583,
+        "kind": "R4",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17500,
+        "name": "Single",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "sourceFile": "EFT/InventoryLogic/AmmoTemplate.cs",
+      "body": "int accuracy = ammoAccr;\nif (accuracy > 0)\n{\n    return 100f / unchecked(accuracy + 100);\n}\nreturn ((float)unchecked(-accuracy) + 100f) / 100f;",
+      "interpretation": "Read ammoAccr once. Positive path adds 100 in int32 before conversion and divides 100f by it. Nonpositive path uses NEG/CMOVS then int32-to-single, adds 100f, divides by 100f. int.MinValue remains negative; Math.Abs(int) would introduce an overflow exception absent from these bytes.",
+      "native": {
+        "rva": "0x10960D0",
+        "va": "0x1810960D0",
+        "fileOffset": 17386192,
+        "length": 135,
+        "bytesHex": "40534883ec208b995401000083fb007e1cf30f10057f9a98058d4364660f6ec80f5bc9f30f5ec14883c4205bc3803dac9f5406007518488d0d1b0e2606e87e5f56fff0830c2400c605929f540601488b0d030e260683b9e4000000007505e8ade754ff8bc3f7d80f48c3660f6ec00f5bc0f30f58051f9a9805f30f5e05179a98054883c4205bc3",
+        "sha256": "a19e0fb88acf4d4e6612bf5a0e1c31066e3c17674c446c39405fe9b3f05831ad",
+        "methodPointerSlot": 72736,
+        "methodPointerFileOffset": 118540240,
+        "boundary": "PE unwind entry exact extent",
+        "instructions": [
+          {
+            "address": "0x1810960D0",
+            "length": 2,
+            "text": "push rbx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810960D2",
+            "length": 4,
+            "text": "sub rsp,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810960D6",
+            "length": 6,
+            "text": "mov ebx,[rcx+154h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810960DC",
+            "length": 3,
+            "text": "cmp ebx,0",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810960DF",
+            "length": 2,
+            "text": "jle short 00000001810960FDh",
+            "flow": "ConditionalBranch",
+            "target": "0x1810960FD"
+          },
+          {
+            "address": "0x1810960E1",
+            "length": 8,
+            "text": "movss xmm0,dword ptr [186A1FB68h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810960E9",
+            "length": 3,
+            "text": "lea eax,[rbx+64h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810960EC",
+            "length": 4,
+            "text": "movd xmm1,eax",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810960F0",
+            "length": 3,
+            "text": "cvtdq2ps xmm1,xmm1",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810960F3",
+            "length": 4,
+            "text": "divss xmm0,xmm1",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810960F7",
+            "length": 4,
+            "text": "add rsp,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810960FB",
+            "length": 1,
+            "text": "pop rbx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810960FC",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          },
+          {
+            "address": "0x1810960FD",
+            "length": 7,
+            "text": "cmp byte ptr [1875E00B0h],0",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181096104",
+            "length": 2,
+            "text": "jne short 000000018109611Eh",
+            "flow": "ConditionalBranch",
+            "target": "0x18109611E"
+          },
+          {
+            "address": "0x181096106",
+            "length": 7,
+            "text": "lea rcx,[1872F6F28h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x18109610D",
+            "length": 5,
+            "text": "call 00000001805FC090h",
+            "flow": "Call",
+            "target": "0x1805FC090"
+          },
+          {
+            "address": "0x181096112",
+            "length": 5,
+            "text": "lock or dword ptr [rsp],0",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181096117",
+            "length": 7,
+            "text": "mov byte ptr [1875E00B0h],1",
+            "flow": "Next"
+          },
+          {
+            "address": "0x18109611E",
+            "length": 7,
+            "text": "mov rcx,[1872F6F28h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181096125",
+            "length": 7,
+            "text": "cmp dword ptr [rcx+0E4h],0",
+            "flow": "Next"
+          },
+          {
+            "address": "0x18109612C",
+            "length": 2,
+            "text": "jne short 0000000181096133h",
+            "flow": "ConditionalBranch",
+            "target": "0x181096133"
+          },
+          {
+            "address": "0x18109612E",
+            "length": 5,
+            "text": "call 00000001805E48E0h",
+            "flow": "Call",
+            "target": "0x1805E48E0"
+          },
+          {
+            "address": "0x181096133",
+            "length": 2,
+            "text": "mov eax,ebx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181096135",
+            "length": 2,
+            "text": "neg eax",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181096137",
+            "length": 3,
+            "text": "cmovs eax,ebx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x18109613A",
+            "length": 4,
+            "text": "movd xmm0,eax",
+            "flow": "Next"
+          },
+          {
+            "address": "0x18109613E",
+            "length": 3,
+            "text": "cvtdq2ps xmm0,xmm0",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181096141",
+            "length": 8,
+            "text": "addss xmm0,dword ptr [186A1FB68h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181096149",
+            "length": 8,
+            "text": "divss xmm0,dword ptr [186A1FB68h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181096151",
+            "length": 4,
+            "text": "add rsp,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181096155",
+            "length": 1,
+            "text": "pop rbx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181096156",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      },
+      "virtualSlots": []
+    },
+    {
+      "originalToken": "0x06011C22",
+      "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+      "declaringTypeDefinitionIndex": 11815,
+      "method": "get_ArmorDamagePortion",
+      "methodIndex": 72737,
+      "methodFlags": 2182,
+      "returnType": {
+        "index": 66583,
+        "kind": "R4",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17500,
+        "name": "Single",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "sourceFile": "EFT/InventoryLogic/AmmoTemplate.cs",
+      "body": "return ArmorDamage / 100f;",
+      "interpretation": "Load signed int32 ArmorDamage, convert to single, divide by native single constant 100f.",
+      "native": {
+        "rva": "0x1096160",
+        "va": "0x181096160",
+        "fileOffset": 17386336,
+        "length": 20,
+        "bytesHex": "660f6e81c80100000f5bc0f30f5e05f5999805c3",
+        "sha256": "025c1f79c3c8fdfe0bf4f9f5608a1eb13ae959ccbaf34f00acbff2a683efba40",
+        "methodPointerSlot": 72737,
+        "methodPointerFileOffset": 118540248,
+        "boundary": "Entire reviewed leaf from token-selected entry through unconditional RET; independent Iced decode required",
+        "instructions": [
+          {
+            "address": "0x181096160",
+            "length": 8,
+            "text": "movd xmm0,dword ptr [rcx+1C8h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181096168",
+            "length": 3,
+            "text": "cvtdq2ps xmm0,xmm0",
+            "flow": "Next"
+          },
+          {
+            "address": "0x18109616B",
+            "length": 8,
+            "text": "divss xmm0,dword ptr [186A1FB68h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181096173",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      },
+      "virtualSlots": []
+    },
+    {
+      "originalToken": "0x06011E37",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "method": "get_TotalWeight",
+      "methodIndex": 73270,
+      "methodFlags": 2502,
+      "returnType": {
+        "index": 66583,
+        "kind": "R4",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17500,
+        "name": "Single",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "sourceFile": "EFT/InventoryLogic/Item.cs",
+      "body": "return Weight * (StackObjectsCount > 0 ? StackObjectsCount : 1);",
+      "interpretation": "Call virtual Weight before reading StackObjectsCount. Multiply the single result by the positive stack count, or by one for zero/negative counts.",
+      "native": {
+        "rva": "0x10C4A30",
+        "va": "0x1810C4A30",
+        "fileOffset": 17577008,
+        "length": 79,
+        "bytesHex": "40534883ec20488b11488bd9488b8288010000488b9290010000ffd0837b24000f28c87e148b4324660f6ec00f5bc0f30f59c14883c4205bc3b801000000660f6ec00f5bc0f30f59c14883c4205bc3",
+        "sha256": "9bc55ff92ac1771f8e97b6cb8c231e7aa7b0770db5485903bd5e0b102b60e3cf",
+        "methodPointerSlot": 73270,
+        "methodPointerFileOffset": 118544512,
+        "boundary": "PE unwind entry exact extent",
+        "instructions": [
+          {
+            "address": "0x1810C4A30",
+            "length": 2,
+            "text": "push rbx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4A32",
+            "length": 4,
+            "text": "sub rsp,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4A36",
+            "length": 3,
+            "text": "mov rdx,[rcx]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4A39",
+            "length": 3,
+            "text": "mov rbx,rcx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4A3C",
+            "length": 7,
+            "text": "mov rax,[rdx+188h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4A43",
+            "length": 7,
+            "text": "mov rdx,[rdx+190h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4A4A",
+            "length": 2,
+            "text": "call rax",
+            "flow": "IndirectCall"
+          },
+          {
+            "address": "0x1810C4A4C",
+            "length": 4,
+            "text": "cmp dword ptr [rbx+24h],0",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4A50",
+            "length": 3,
+            "text": "movaps xmm1,xmm0",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4A53",
+            "length": 2,
+            "text": "jle short 00000001810C4A69h",
+            "flow": "ConditionalBranch",
+            "target": "0x1810C4A69"
+          },
+          {
+            "address": "0x1810C4A55",
+            "length": 3,
+            "text": "mov eax,[rbx+24h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4A58",
+            "length": 4,
+            "text": "movd xmm0,eax",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4A5C",
+            "length": 3,
+            "text": "cvtdq2ps xmm0,xmm0",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4A5F",
+            "length": 4,
+            "text": "mulss xmm0,xmm1",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4A63",
+            "length": 4,
+            "text": "add rsp,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4A67",
+            "length": 1,
+            "text": "pop rbx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4A68",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          },
+          {
+            "address": "0x1810C4A69",
+            "length": 5,
+            "text": "mov eax,1",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4A6E",
+            "length": 4,
+            "text": "movd xmm0,eax",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4A72",
+            "length": 3,
+            "text": "cvtdq2ps xmm0,xmm0",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4A75",
+            "length": 4,
+            "text": "mulss xmm0,xmm1",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4A79",
+            "length": 4,
+            "text": "add rsp,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4A7D",
+            "length": 1,
+            "text": "pop rbx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4A7E",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      },
+      "virtualSlots": [
+        5
+      ]
+    },
+    {
+      "originalToken": "0x06011E38",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "method": "get_Weight",
+      "methodIndex": 73271,
+      "methodFlags": 2500,
+      "returnType": {
+        "index": 66583,
+        "kind": "R4",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17500,
+        "name": "Single",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "sourceFile": "EFT/InventoryLogic/Item.cs",
+      "body": "return Template.Weight;",
+      "interpretation": "One virtual Template call, null failure path, then single load at ItemTemplate +0x28.",
+      "native": {
+        "rva": "0x10C4A80",
+        "va": "0x1810C4A80",
+        "fileOffset": 17577088,
+        "length": 44,
+        "bytesHex": "4883ec28488b11488b8228020000488b9230020000ffd04885c0740af30f1040284883c428c3e805f250ffcc",
+        "sha256": "7b34052e212922f5374f93e192412a2b982e8b182829c5c7e914cee2934895e9",
+        "methodPointerSlot": 73271,
+        "methodPointerFileOffset": 118544520,
+        "boundary": "PE unwind entry exact extent",
+        "instructions": [
+          {
+            "address": "0x1810C4A80",
+            "length": 4,
+            "text": "sub rsp,28h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4A84",
+            "length": 3,
+            "text": "mov rdx,[rcx]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4A87",
+            "length": 7,
+            "text": "mov rax,[rdx+228h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4A8E",
+            "length": 7,
+            "text": "mov rdx,[rdx+230h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4A95",
+            "length": 2,
+            "text": "call rax",
+            "flow": "IndirectCall"
+          },
+          {
+            "address": "0x1810C4A97",
+            "length": 3,
+            "text": "test rax,rax",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4A9A",
+            "length": 2,
+            "text": "je short 00000001810C4AA6h",
+            "flow": "ConditionalBranch",
+            "target": "0x1810C4AA6"
+          },
+          {
+            "address": "0x1810C4A9C",
+            "length": 5,
+            "text": "movss xmm0,dword ptr [rax+28h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4AA1",
+            "length": 4,
+            "text": "add rsp,28h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4AA5",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          },
+          {
+            "address": "0x1810C4AA6",
+            "length": 5,
+            "text": "call 00000001805D3CB0h",
+            "flow": "Call",
+            "target": "0x1805D3CB0"
+          },
+          {
+            "address": "0x1810C4AAB",
+            "length": 1,
+            "text": "int 3",
+            "flow": "Interrupt"
+          }
+        ]
+      },
+      "virtualSlots": [
+        15
+      ]
+    },
+    {
+      "originalToken": "0x06011E41",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "method": "get_NotShownInSlot",
+      "methodIndex": 73280,
+      "methodFlags": 2182,
+      "returnType": {
+        "index": 41695,
+        "kind": "BOOLEAN",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17388,
+        "name": "Boolean",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "sourceFile": "EFT/InventoryLogic/Item.cs",
+      "body": "return Template.NotShownInSlot;",
+      "interpretation": "One virtual Template call, null failure path, then byte load at ItemTemplate +0x88.",
+      "native": {
+        "rva": "0x10C4C30",
+        "va": "0x1810C4C30",
+        "fileOffset": 17577520,
+        "length": 46,
+        "bytesHex": "4883ec28488b11488b8228020000488b9230020000ffd04885c0740c0fb680880000004883c428c3e853f050ffcc",
+        "sha256": "cdefbb92eb499b92524a2de6b13c8ae9aa9594642dca093ca85075f285032c67",
+        "methodPointerSlot": 73280,
+        "methodPointerFileOffset": 118544592,
+        "boundary": "PE unwind entry exact extent",
+        "instructions": [
+          {
+            "address": "0x1810C4C30",
+            "length": 4,
+            "text": "sub rsp,28h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4C34",
+            "length": 3,
+            "text": "mov rdx,[rcx]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4C37",
+            "length": 7,
+            "text": "mov rax,[rdx+228h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4C3E",
+            "length": 7,
+            "text": "mov rdx,[rdx+230h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4C45",
+            "length": 2,
+            "text": "call rax",
+            "flow": "IndirectCall"
+          },
+          {
+            "address": "0x1810C4C47",
+            "length": 3,
+            "text": "test rax,rax",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4C4A",
+            "length": 2,
+            "text": "je short 00000001810C4C58h",
+            "flow": "ConditionalBranch",
+            "target": "0x1810C4C58"
+          },
+          {
+            "address": "0x1810C4C4C",
+            "length": 7,
+            "text": "movzx eax,byte ptr [rax+88h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4C53",
+            "length": 4,
+            "text": "add rsp,28h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4C57",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          },
+          {
+            "address": "0x1810C4C58",
+            "length": 5,
+            "text": "call 00000001805D3CB0h",
+            "flow": "Call",
+            "target": "0x1805D3CB0"
+          },
+          {
+            "address": "0x1810C4C5D",
+            "length": 1,
+            "text": "int 3",
+            "flow": "Interrupt"
+          }
+        ]
+      },
+      "virtualSlots": [
+        15
+      ]
+    },
+    {
+      "originalToken": "0x06011E42",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "method": "get_ShownInSlot",
+      "methodIndex": 73281,
+      "methodFlags": 2182,
+      "returnType": {
+        "index": 41695,
+        "kind": "BOOLEAN",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17388,
+        "name": "Boolean",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "sourceFile": "EFT/InventoryLogic/Item.cs",
+      "body": "return !Template.NotShownInSlot;",
+      "interpretation": "One virtual Template call, null failure path, then CMP byte 0 / SETE at ItemTemplate +0x88.",
+      "native": {
+        "rva": "0x10C4C60",
+        "va": "0x1810C4C60",
+        "fileOffset": 17577568,
+        "length": 49,
+        "bytesHex": "4883ec28488b11488b8228020000488b9230020000ffd04885c0740f80b888000000000f94c04883c428c3e820f050ffcc",
+        "sha256": "0fd5e5d72aa55f3e2631b37d25d29fec5b4628030f7b6729b0ac55d2de285c8d",
+        "methodPointerSlot": 73281,
+        "methodPointerFileOffset": 118544600,
+        "boundary": "PE unwind entry exact extent",
+        "instructions": [
+          {
+            "address": "0x1810C4C60",
+            "length": 4,
+            "text": "sub rsp,28h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4C64",
+            "length": 3,
+            "text": "mov rdx,[rcx]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4C67",
+            "length": 7,
+            "text": "mov rax,[rdx+228h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4C6E",
+            "length": 7,
+            "text": "mov rdx,[rdx+230h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4C75",
+            "length": 2,
+            "text": "call rax",
+            "flow": "IndirectCall"
+          },
+          {
+            "address": "0x1810C4C77",
+            "length": 3,
+            "text": "test rax,rax",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4C7A",
+            "length": 2,
+            "text": "je short 00000001810C4C8Bh",
+            "flow": "ConditionalBranch",
+            "target": "0x1810C4C8B"
+          },
+          {
+            "address": "0x1810C4C7C",
+            "length": 7,
+            "text": "cmp byte ptr [rax+88h],0",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4C83",
+            "length": 3,
+            "text": "sete al",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4C86",
+            "length": 4,
+            "text": "add rsp,28h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4C8A",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          },
+          {
+            "address": "0x1810C4C8B",
+            "length": 5,
+            "text": "call 00000001805D3CB0h",
+            "flow": "Call",
+            "target": "0x1805D3CB0"
+          },
+          {
+            "address": "0x1810C4C90",
+            "length": 1,
+            "text": "int 3",
+            "flow": "Interrupt"
+          }
+        ]
+      },
+      "virtualSlots": [
+        15
+      ]
+    },
+    {
+      "originalToken": "0x06011E52",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "method": "get_DiscardLimit",
+      "methodIndex": 73297,
+      "methodFlags": 2502,
+      "returnType": {
+        "index": 27764,
+        "kind": "GENERICINST",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "definition": {
+          "index": 60632,
+          "kind": "VALUETYPE",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 17477,
+          "name": "Nullable`1",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        },
+        "arguments": [
+          {
+            "index": 56092,
+            "kind": "I4",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17452,
+            "name": "Int32",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          }
+        ]
+      },
+      "parameters": [],
+      "sourceFile": "EFT/InventoryLogic/Item.cs",
+      "body": "return DiscardLimit__BackingField;",
+      "interpretation": "Return the full eight-byte Nullable<int> field at Item +0x10.",
+      "native": {
+        "rva": "0x747140",
+        "va": "0x180747140",
+        "fileOffset": 7625536,
+        "length": 5,
+        "bytesHex": "488b4110c3",
+        "sha256": "01b97d2da374096b4359dfb781da44ea9eb61ba0541de9f2d557cfad9adef8d3",
+        "methodPointerSlot": 73297,
+        "methodPointerFileOffset": 118544728,
+        "boundary": "Entire reviewed leaf from token-selected entry through unconditional RET; independent Iced decode required",
+        "instructions": [
+          {
+            "address": "0x180747140",
+            "length": 4,
+            "text": "mov rax,[rcx+10h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x180747144",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      },
+      "virtualSlots": []
+    },
+    {
+      "originalToken": "0x06011E57",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "method": "CalculateCellSize",
+      "methodIndex": 73302,
+      "methodFlags": 454,
+      "returnType": {
+        "index": 56182,
+        "kind": "VALUETYPE",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 2185,
+        "name": "IntVec2",
+        "namespace": "",
+        "image": "Assembly-CSharp.dll"
+      },
+      "parameters": [],
+      "sourceFile": "EFT/InventoryLogic/Item.cs",
+      "body": "return new IntVec2(Width, Height);",
+      "interpretation": "Call virtual Width then virtual Height once each, pack low/high int32 halves into the returned IntVec2.",
+      "native": {
+        "rva": "0x10C64E0",
+        "va": "0x1810C64E0",
+        "fileOffset": 17583840,
+        "length": 69,
+        "bytesHex": "40534883ec20488b11488bd9488b8208020000488b9210020000ffd0488b13488bcb89442430488b8218020000488b9220020000ffd089442434488b4424304883c4205bc3",
+        "sha256": "1860463e394894ee5ba2f51034f261d3b37329148e47cdb459b54b2b953e2084",
+        "methodPointerSlot": 73302,
+        "methodPointerFileOffset": 118544768,
+        "boundary": "PE unwind entry exact extent",
+        "instructions": [
+          {
+            "address": "0x1810C64E0",
+            "length": 2,
+            "text": "push rbx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C64E2",
+            "length": 4,
+            "text": "sub rsp,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C64E6",
+            "length": 3,
+            "text": "mov rdx,[rcx]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C64E9",
+            "length": 3,
+            "text": "mov rbx,rcx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C64EC",
+            "length": 7,
+            "text": "mov rax,[rdx+208h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C64F3",
+            "length": 7,
+            "text": "mov rdx,[rdx+210h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C64FA",
+            "length": 2,
+            "text": "call rax",
+            "flow": "IndirectCall"
+          },
+          {
+            "address": "0x1810C64FC",
+            "length": 3,
+            "text": "mov rdx,[rbx]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C64FF",
+            "length": 3,
+            "text": "mov rcx,rbx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6502",
+            "length": 4,
+            "text": "mov [rsp+30h],eax",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6506",
+            "length": 7,
+            "text": "mov rax,[rdx+218h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C650D",
+            "length": 7,
+            "text": "mov rdx,[rdx+220h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6514",
+            "length": 2,
+            "text": "call rax",
+            "flow": "IndirectCall"
+          },
+          {
+            "address": "0x1810C6516",
+            "length": 4,
+            "text": "mov [rsp+34h],eax",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C651A",
+            "length": 5,
+            "text": "mov rax,[rsp+30h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C651F",
+            "length": 4,
+            "text": "add rsp,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6523",
+            "length": 1,
+            "text": "pop rbx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6524",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      },
+      "virtualSlots": [
+        13,
+        14
+      ]
+    },
+    {
+      "originalToken": "0x06011E58",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "method": "CalculateRotatedSize",
+      "methodIndex": 73303,
+      "methodFlags": 134,
+      "returnType": {
+        "index": 56182,
+        "kind": "VALUETYPE",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 2185,
+        "name": "IntVec2",
+        "namespace": "",
+        "image": "Assembly-CSharp.dll"
+      },
+      "parameters": [
+        {
+          "name": "rotation",
+          "type": {
+            "index": 56637,
+            "kind": "VALUETYPE",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 2186,
+            "name": "ItemRotation",
+            "namespace": "",
+            "image": "Assembly-CSharp.dll"
+          }
+        }
+      ],
+      "sourceFile": "EFT/InventoryLogic/Item.cs",
+      "body": "IntVec2 size = CalculateCellSize();\nreturn rotation == ItemRotation.Horizontal ? size : new IntVec2(size.Y, size.X);",
+      "interpretation": "Call virtual CalculateCellSize exactly once. Zero rotation preserves the pair; every nonzero rotation swaps its halves, including values outside the named enum literals.",
+      "native": {
+        "rva": "0x10C6530",
+        "va": "0x1810C6530",
+        "fileOffset": 17583920,
+        "length": 82,
+        "bytesHex": "40534883ec208bda488b11488b82f8010000488b9200020000ffd085db75198bc848c1e82089442434894c2430488b4424304883c4205bc3488bc848c1e920894c243089442434488b4424304883c4205bc3",
+        "sha256": "b5a3359d99feb811f3987b9459c8d6cd893a10d716067e5ba7f2220379a35e66",
+        "methodPointerSlot": 73303,
+        "methodPointerFileOffset": 118544776,
+        "boundary": "PE unwind entry exact extent",
+        "instructions": [
+          {
+            "address": "0x1810C6530",
+            "length": 2,
+            "text": "push rbx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6532",
+            "length": 4,
+            "text": "sub rsp,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6536",
+            "length": 2,
+            "text": "mov ebx,edx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6538",
+            "length": 3,
+            "text": "mov rdx,[rcx]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C653B",
+            "length": 7,
+            "text": "mov rax,[rdx+1F8h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6542",
+            "length": 7,
+            "text": "mov rdx,[rdx+200h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6549",
+            "length": 2,
+            "text": "call rax",
+            "flow": "IndirectCall"
+          },
+          {
+            "address": "0x1810C654B",
+            "length": 2,
+            "text": "test ebx,ebx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C654D",
+            "length": 2,
+            "text": "jne short 00000001810C6568h",
+            "flow": "ConditionalBranch",
+            "target": "0x1810C6568"
+          },
+          {
+            "address": "0x1810C654F",
+            "length": 2,
+            "text": "mov ecx,eax",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6551",
+            "length": 4,
+            "text": "shr rax,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6555",
+            "length": 4,
+            "text": "mov [rsp+34h],eax",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6559",
+            "length": 4,
+            "text": "mov [rsp+30h],ecx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C655D",
+            "length": 5,
+            "text": "mov rax,[rsp+30h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6562",
+            "length": 4,
+            "text": "add rsp,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6566",
+            "length": 1,
+            "text": "pop rbx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6567",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          },
+          {
+            "address": "0x1810C6568",
+            "length": 3,
+            "text": "mov rcx,rax",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C656B",
+            "length": 4,
+            "text": "shr rcx,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C656F",
+            "length": 4,
+            "text": "mov [rsp+30h],ecx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6573",
+            "length": 4,
+            "text": "mov [rsp+34h],eax",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6577",
+            "length": 5,
+            "text": "mov rax,[rsp+30h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C657C",
+            "length": 4,
+            "text": "add rsp,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6580",
+            "length": 1,
+            "text": "pop rbx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6581",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      },
+      "virtualSlots": [
+        12
+      ]
+    },
+    {
+      "originalToken": "0x06011E5C",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "method": "get_Width",
+      "methodIndex": 73307,
+      "methodFlags": 2502,
+      "returnType": {
+        "index": 56092,
+        "kind": "I4",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17452,
+        "name": "Int32",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "sourceFile": "EFT/InventoryLogic/Item.cs",
+      "body": "return Template.Width;",
+      "interpretation": "One virtual Template call, null failure path, then signed int32 load at ItemTemplate +0x3C.",
+      "native": {
+        "rva": "0x10C67E0",
+        "va": "0x1810C67E0",
+        "fileOffset": 17584608,
+        "length": 42,
+        "bytesHex": "4883ec28488b11488b8228020000488b9230020000ffd04885c074088b403c4883c428c3e8a7d450ffcc",
+        "sha256": "177695629512e5b5b43a8ebc9f1f6c4f2bb19cc588b26ffe9e8efba31ce47f01",
+        "methodPointerSlot": 73307,
+        "methodPointerFileOffset": 118544808,
+        "boundary": "PE unwind entry exact extent",
+        "instructions": [
+          {
+            "address": "0x1810C67E0",
+            "length": 4,
+            "text": "sub rsp,28h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C67E4",
+            "length": 3,
+            "text": "mov rdx,[rcx]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C67E7",
+            "length": 7,
+            "text": "mov rax,[rdx+228h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C67EE",
+            "length": 7,
+            "text": "mov rdx,[rdx+230h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C67F5",
+            "length": 2,
+            "text": "call rax",
+            "flow": "IndirectCall"
+          },
+          {
+            "address": "0x1810C67F7",
+            "length": 3,
+            "text": "test rax,rax",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C67FA",
+            "length": 2,
+            "text": "je short 00000001810C6804h",
+            "flow": "ConditionalBranch",
+            "target": "0x1810C6804"
+          },
+          {
+            "address": "0x1810C67FC",
+            "length": 3,
+            "text": "mov eax,[rax+3Ch]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C67FF",
+            "length": 4,
+            "text": "add rsp,28h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6803",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          },
+          {
+            "address": "0x1810C6804",
+            "length": 5,
+            "text": "call 00000001805D3CB0h",
+            "flow": "Call",
+            "target": "0x1805D3CB0"
+          },
+          {
+            "address": "0x1810C6809",
+            "length": 1,
+            "text": "int 3",
+            "flow": "Interrupt"
+          }
+        ]
+      },
+      "virtualSlots": [
+        15
+      ]
+    },
+    {
+      "originalToken": "0x06011E5D",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "method": "get_Height",
+      "methodIndex": 73308,
+      "methodFlags": 2502,
+      "returnType": {
+        "index": 56092,
+        "kind": "I4",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17452,
+        "name": "Int32",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "sourceFile": "EFT/InventoryLogic/Item.cs",
+      "body": "return Template.Height;",
+      "interpretation": "One virtual Template call, null failure path, then signed int32 load at ItemTemplate +0x40.",
+      "native": {
+        "rva": "0x10C6810",
+        "va": "0x1810C6810",
+        "fileOffset": 17584656,
+        "length": 42,
+        "bytesHex": "4883ec28488b11488b8228020000488b9230020000ffd04885c074088b40404883c428c3e877d450ffcc",
+        "sha256": "0c0e47bf32627c119de8d4bb365936792026c3a825e8912105864141c762fc95",
+        "methodPointerSlot": 73308,
+        "methodPointerFileOffset": 118544816,
+        "boundary": "PE unwind entry exact extent",
+        "instructions": [
+          {
+            "address": "0x1810C6810",
+            "length": 4,
+            "text": "sub rsp,28h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6814",
+            "length": 3,
+            "text": "mov rdx,[rcx]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6817",
+            "length": 7,
+            "text": "mov rax,[rdx+228h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C681E",
+            "length": 7,
+            "text": "mov rdx,[rdx+230h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6825",
+            "length": 2,
+            "text": "call rax",
+            "flow": "IndirectCall"
+          },
+          {
+            "address": "0x1810C6827",
+            "length": 3,
+            "text": "test rax,rax",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C682A",
+            "length": 2,
+            "text": "je short 00000001810C6834h",
+            "flow": "ConditionalBranch",
+            "target": "0x1810C6834"
+          },
+          {
+            "address": "0x1810C682C",
+            "length": 3,
+            "text": "mov eax,[rax+40h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C682F",
+            "length": 4,
+            "text": "add rsp,28h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6833",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          },
+          {
+            "address": "0x1810C6834",
+            "length": 5,
+            "text": "call 00000001805D3CB0h",
+            "flow": "Call",
+            "target": "0x1805D3CB0"
+          },
+          {
+            "address": "0x1810C6839",
+            "length": 1,
+            "text": "int 3",
+            "flow": "Interrupt"
+          }
+        ]
+      },
+      "virtualSlots": [
+        15
+      ]
+    },
+    {
+      "originalToken": "0x06011E62",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "method": "get_Template",
+      "methodIndex": 73313,
+      "methodFlags": 2502,
+      "returnType": {
+        "index": 56652,
+        "kind": "CLASS",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": false,
+        "typeDefinitionIndex": 11955,
+        "name": "ItemTemplate",
+        "namespace": "EFT.InventoryLogic",
+        "image": "Assembly-CSharp.dll"
+      },
+      "parameters": [],
+      "sourceFile": "EFT/InventoryLogic/Item.cs",
+      "body": "return Template__BackingField;",
+      "interpretation": "Return the ItemTemplate reference at Item +0x60.",
+      "native": {
+        "rva": "0x7227C0",
+        "va": "0x1807227C0",
+        "fileOffset": 7475648,
+        "length": 5,
+        "bytesHex": "488b4160c3",
+        "sha256": "ca3aab76b94acd7081ad378320443ef2f9a4c3551ec59cde6a86c27d7062522a",
+        "methodPointerSlot": 73313,
+        "methodPointerFileOffset": 118544856,
+        "boundary": "Entire reviewed leaf from token-selected entry through unconditional RET; independent Iced decode required",
+        "instructions": [
+          {
+            "address": "0x1807227C0",
+            "length": 4,
+            "text": "mov rax,[rcx+60h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1807227C4",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      },
+      "virtualSlots": []
+    },
+    {
+      "originalToken": "0x06011E67",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "method": "get_SpawnedInSession",
+      "methodIndex": 73318,
+      "methodFlags": 2502,
+      "returnType": {
+        "index": 41695,
+        "kind": "BOOLEAN",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17388,
+        "name": "Boolean",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "sourceFile": "EFT/InventoryLogic/Item.cs",
+      "body": "return SpawnedInSession__BackingField;",
+      "interpretation": "Return the Boolean byte at Item +0x68.",
+      "native": {
+        "rva": "0x714AA0",
+        "va": "0x180714AA0",
+        "fileOffset": 7419040,
+        "length": 5,
+        "bytesHex": "0fb64168c3",
+        "sha256": "46659b97ad030186e12fee137bc5d09a6cc17300a4f33225c4c8ecbd03ee9e81",
+        "methodPointerSlot": 73318,
+        "methodPointerFileOffset": 118544896,
+        "boundary": "Entire reviewed leaf from token-selected entry through unconditional RET; independent Iced decode required",
+        "instructions": [
+          {
+            "address": "0x180714AA0",
+            "length": 4,
+            "text": "movzx eax,byte ptr [rcx+68h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x180714AA4",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      },
+      "virtualSlots": []
+    },
+    {
+      "originalToken": "0x06011E6B",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "method": "get_LimitedDiscard",
+      "methodIndex": 73322,
+      "methodFlags": 2182,
+      "returnType": {
+        "index": 41695,
+        "kind": "BOOLEAN",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17388,
+        "name": "Boolean",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "sourceFile": "EFT/InventoryLogic/Item.cs",
+      "body": "return Undiscardable || (!SpawnedInSession && DiscardLimit.HasValue);",
+      "interpretation": "Virtual Undiscardable true returns true immediately. Otherwise virtual SpawnedInSession true returns false immediately. Otherwise tail-call virtual DiscardLimit; returned low byte is Nullable<int>.HasValue. The metadata usage names the exact closed HasValue helper.",
+      "native": {
+        "rva": "0x10C6AB0",
+        "va": "0x1810C6AB0",
+        "fileOffset": 17585328,
+        "length": 138,
+        "bytesHex": "40534883ec20803d3ef1510600488bd97518488d0d0f991f06e8c25553fff0830c2400c60521f1510601488b13488bcb488b8298020000488b92a0020000ffd084c07408b0014883c4205bc3488b13488bcb488b8258020000488b9260020000ffd084c0740832c04883c4205bc3488b13488bcb488b82e8010000488b92f00100004883c4205b48ffe0",
+        "sha256": "ba58cbc0cf0620e8b3417bff8c4f49eef67df41cecd927b43f48d56ce539a055",
+        "methodPointerSlot": 73322,
+        "methodPointerFileOffset": 118544928,
+        "boundary": "PE unwind entry exact extent",
+        "instructions": [
+          {
+            "address": "0x1810C6AB0",
+            "length": 2,
+            "text": "push rbx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6AB2",
+            "length": 4,
+            "text": "sub rsp,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6AB6",
+            "length": 7,
+            "text": "cmp byte ptr [1875E5BFBh],0",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6ABD",
+            "length": 3,
+            "text": "mov rbx,rcx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6AC0",
+            "length": 2,
+            "text": "jne short 00000001810C6ADAh",
+            "flow": "ConditionalBranch",
+            "target": "0x1810C6ADA"
+          },
+          {
+            "address": "0x1810C6AC2",
+            "length": 7,
+            "text": "lea rcx,[1872C03D8h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6AC9",
+            "length": 5,
+            "text": "call 00000001805FC090h",
+            "flow": "Call",
+            "target": "0x1805FC090"
+          },
+          {
+            "address": "0x1810C6ACE",
+            "length": 5,
+            "text": "lock or dword ptr [rsp],0",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6AD3",
+            "length": 7,
+            "text": "mov byte ptr [1875E5BFBh],1",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6ADA",
+            "length": 3,
+            "text": "mov rdx,[rbx]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6ADD",
+            "length": 3,
+            "text": "mov rcx,rbx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6AE0",
+            "length": 7,
+            "text": "mov rax,[rdx+298h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6AE7",
+            "length": 7,
+            "text": "mov rdx,[rdx+2A0h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6AEE",
+            "length": 2,
+            "text": "call rax",
+            "flow": "IndirectCall"
+          },
+          {
+            "address": "0x1810C6AF0",
+            "length": 2,
+            "text": "test al,al",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6AF2",
+            "length": 2,
+            "text": "je short 00000001810C6AFCh",
+            "flow": "ConditionalBranch",
+            "target": "0x1810C6AFC"
+          },
+          {
+            "address": "0x1810C6AF4",
+            "length": 2,
+            "text": "mov al,1",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6AF6",
+            "length": 4,
+            "text": "add rsp,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6AFA",
+            "length": 1,
+            "text": "pop rbx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6AFB",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          },
+          {
+            "address": "0x1810C6AFC",
+            "length": 3,
+            "text": "mov rdx,[rbx]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6AFF",
+            "length": 3,
+            "text": "mov rcx,rbx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6B02",
+            "length": 7,
+            "text": "mov rax,[rdx+258h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6B09",
+            "length": 7,
+            "text": "mov rdx,[rdx+260h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6B10",
+            "length": 2,
+            "text": "call rax",
+            "flow": "IndirectCall"
+          },
+          {
+            "address": "0x1810C6B12",
+            "length": 2,
+            "text": "test al,al",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6B14",
+            "length": 2,
+            "text": "je short 00000001810C6B1Eh",
+            "flow": "ConditionalBranch",
+            "target": "0x1810C6B1E"
+          },
+          {
+            "address": "0x1810C6B16",
+            "length": 2,
+            "text": "xor al,al",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6B18",
+            "length": 4,
+            "text": "add rsp,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6B1C",
+            "length": 1,
+            "text": "pop rbx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6B1D",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          },
+          {
+            "address": "0x1810C6B1E",
+            "length": 3,
+            "text": "mov rdx,[rbx]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6B21",
+            "length": 3,
+            "text": "mov rcx,rbx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6B24",
+            "length": 7,
+            "text": "mov rax,[rdx+1E8h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6B2B",
+            "length": 7,
+            "text": "mov rdx,[rdx+1F0h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6B32",
+            "length": 4,
+            "text": "add rsp,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6B36",
+            "length": 1,
+            "text": "pop rbx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C6B37",
+            "length": 3,
+            "text": "jmp rax",
+            "flow": "IndirectBranch"
+          }
+        ]
+      },
+      "virtualSlots": [
+        22,
+        18,
+        11
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "declaringType": "IntVec2",
+      "ownerTypeDefinitionIndex": 2185,
+      "fieldIndex": 12678,
+      "originalToken": "0x04003187",
+      "originalName": "X",
+      "sourceName": "X",
+      "type": {
+        "index": 56097,
+        "kind": "I4",
+        "attrs": "0x0006",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17452,
+        "name": "Int32",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "nativeRegisteredOffset": 16,
+      "nativeInstanceOffset": 0,
+      "fieldOffsetEntryFileOffset": 95269168,
+      "fieldOffsetArrayVA": "0x185ADD130"
+    },
+    {
+      "declaringType": "IntVec2",
+      "ownerTypeDefinitionIndex": 2185,
+      "fieldIndex": 12679,
+      "originalToken": "0x04003188",
+      "originalName": "Y",
+      "sourceName": "Y",
+      "type": {
+        "index": 56097,
+        "kind": "I4",
+        "attrs": "0x0006",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17452,
+        "name": "Int32",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "nativeRegisteredOffset": 20,
+      "nativeInstanceOffset": 4,
+      "fieldOffsetEntryFileOffset": 95269172,
+      "fieldOffsetArrayVA": "0x185ADD130"
+    },
+    {
+      "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+      "ownerTypeDefinitionIndex": 11815,
+      "fieldIndex": 63133,
+      "originalToken": "0x0400F69E",
+      "originalName": "ammoAccr",
+      "sourceName": "ammoAccr",
+      "type": {
+        "index": 56097,
+        "kind": "I4",
+        "attrs": "0x0006",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17452,
+        "name": "Int32",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "nativeRegisteredOffset": 340,
+      "nativeInstanceOffset": 340,
+      "fieldOffsetEntryFileOffset": 95511188,
+      "fieldOffsetArrayVA": "0x185B18280"
+    },
+    {
+      "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+      "ownerTypeDefinitionIndex": 11815,
+      "fieldIndex": 63159,
+      "originalToken": "0x0400F6B8",
+      "originalName": "ArmorDamage",
+      "sourceName": "ArmorDamage",
+      "type": {
+        "index": 56097,
+        "kind": "I4",
+        "attrs": "0x0006",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17452,
+        "name": "Int32",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "nativeRegisteredOffset": 456,
+      "nativeInstanceOffset": 456,
+      "fieldOffsetEntryFileOffset": 95511292,
+      "fieldOffsetArrayVA": "0x185B18280"
+    },
+    {
+      "declaringType": "EFT.InventoryLogic.ItemTemplate",
+      "ownerTypeDefinitionIndex": 11955,
+      "fieldIndex": 63427,
+      "originalToken": "0x0400F7C4",
+      "originalName": "Weight",
+      "sourceName": "Weight",
+      "type": {
+        "index": 66588,
+        "kind": "R4",
+        "attrs": "0x0006",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17500,
+        "name": "Single",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "nativeRegisteredOffset": 40,
+      "nativeInstanceOffset": 40,
+      "fieldOffsetEntryFileOffset": 95509516,
+      "fieldOffsetArrayVA": "0x185B17C00"
+    },
+    {
+      "declaringType": "EFT.InventoryLogic.ItemTemplate",
+      "ownerTypeDefinitionIndex": 11955,
+      "fieldIndex": 63432,
+      "originalToken": "0x0400F7C9",
+      "originalName": "Width",
+      "sourceName": "Width",
+      "type": {
+        "index": 56097,
+        "kind": "I4",
+        "attrs": "0x0006",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17452,
+        "name": "Int32",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "nativeRegisteredOffset": 60,
+      "nativeInstanceOffset": 60,
+      "fieldOffsetEntryFileOffset": 95509536,
+      "fieldOffsetArrayVA": "0x185B17C00"
+    },
+    {
+      "declaringType": "EFT.InventoryLogic.ItemTemplate",
+      "ownerTypeDefinitionIndex": 11955,
+      "fieldIndex": 63433,
+      "originalToken": "0x0400F7CA",
+      "originalName": "Height",
+      "sourceName": "Height",
+      "type": {
+        "index": 56097,
+        "kind": "I4",
+        "attrs": "0x0006",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17452,
+        "name": "Int32",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "nativeRegisteredOffset": 64,
+      "nativeInstanceOffset": 64,
+      "fieldOffsetEntryFileOffset": 95509540,
+      "fieldOffsetArrayVA": "0x185B17C00"
+    },
+    {
+      "declaringType": "EFT.InventoryLogic.ItemTemplate",
+      "ownerTypeDefinitionIndex": 11955,
+      "fieldIndex": 63447,
+      "originalToken": "0x0400F7D8",
+      "originalName": "NotShownInSlot",
+      "sourceName": "NotShownInSlot",
+      "type": {
+        "index": 41700,
+        "kind": "BOOLEAN",
+        "attrs": "0x0006",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17388,
+        "name": "Boolean",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "nativeRegisteredOffset": 136,
+      "nativeInstanceOffset": 136,
+      "fieldOffsetEntryFileOffset": 95509596,
+      "fieldOffsetArrayVA": "0x185B17C00"
+    },
+    {
+      "declaringType": "EFT.InventoryLogic.Item",
+      "ownerTypeDefinitionIndex": 11966,
+      "fieldIndex": 63491,
+      "originalToken": "0x0400F804",
+      "originalName": "StackObjectsCount",
+      "sourceName": "StackObjectsCount",
+      "type": {
+        "index": 56097,
+        "kind": "I4",
+        "attrs": "0x0006",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17452,
+        "name": "Int32",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "nativeRegisteredOffset": 36,
+      "nativeInstanceOffset": 36,
+      "fieldOffsetEntryFileOffset": 95508960,
+      "fieldOffsetArrayVA": "0x185B179D0"
+    },
+    {
+      "declaringType": "EFT.InventoryLogic.Item",
+      "ownerTypeDefinitionIndex": 11966,
+      "fieldIndex": 63487,
+      "originalToken": "0x0400F800",
+      "originalName": "<DiscardLimit>k__BackingField",
+      "sourceName": "DiscardLimit__BackingField",
+      "type": {
+        "index": 27769,
+        "kind": "GENERICINST",
+        "attrs": "0x0021",
+        "byref": false,
+        "valuetype": true,
+        "definition": {
+          "index": 60632,
+          "kind": "VALUETYPE",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 17477,
+          "name": "Nullable`1",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        },
+        "arguments": [
+          {
+            "index": 56092,
+            "kind": "I4",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17452,
+            "name": "Int32",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          }
+        ]
+      },
+      "nativeRegisteredOffset": 16,
+      "nativeInstanceOffset": 16,
+      "fieldOffsetEntryFileOffset": 95508944,
+      "fieldOffsetArrayVA": "0x185B179D0"
+    },
+    {
+      "declaringType": "EFT.InventoryLogic.Item",
+      "ownerTypeDefinitionIndex": 11966,
+      "fieldIndex": 63500,
+      "originalToken": "0x0400F80D",
+      "originalName": "<Template>k__BackingField",
+      "sourceName": "Template__BackingField",
+      "type": {
+        "index": 56655,
+        "kind": "CLASS",
+        "attrs": "0x0021",
+        "byref": false,
+        "valuetype": false,
+        "typeDefinitionIndex": 11955,
+        "name": "ItemTemplate",
+        "namespace": "EFT.InventoryLogic",
+        "image": "Assembly-CSharp.dll"
+      },
+      "nativeRegisteredOffset": 96,
+      "nativeInstanceOffset": 96,
+      "fieldOffsetEntryFileOffset": 95508996,
+      "fieldOffsetArrayVA": "0x185B179D0"
+    },
+    {
+      "declaringType": "EFT.InventoryLogic.Item",
+      "ownerTypeDefinitionIndex": 11966,
+      "fieldIndex": 63501,
+      "originalToken": "0x0400F80E",
+      "originalName": "<SpawnedInSession>k__BackingField",
+      "sourceName": "SpawnedInSession__BackingField",
+      "type": {
+        "index": 41696,
+        "kind": "BOOLEAN",
+        "attrs": "0x0001",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17388,
+        "name": "Boolean",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "nativeRegisteredOffset": 104,
+      "nativeInstanceOffset": 104,
+      "fieldOffsetEntryFileOffset": 95509000,
+      "fieldOffsetArrayVA": "0x185B179D0"
+    }
+  ],
+  "virtualSlots": [
+    {
+      "slot": 5,
+      "methodIndex": 73271,
+      "originalToken": "0x06011E38",
+      "method": "get_Weight",
+      "encodedIndex": "0x60023C6F",
+      "metadataFileOffset": 17772880,
+      "observedFunctionPointerDisplacement": 392,
+      "observedMethodInfoDisplacement": 400
+    },
+    {
+      "slot": 11,
+      "methodIndex": 73297,
+      "originalToken": "0x06011E52",
+      "method": "get_DiscardLimit",
+      "encodedIndex": "0x60023CA3",
+      "metadataFileOffset": 17772904,
+      "observedFunctionPointerDisplacement": 488,
+      "observedMethodInfoDisplacement": 496
+    },
+    {
+      "slot": 12,
+      "methodIndex": 73302,
+      "originalToken": "0x06011E57",
+      "method": "CalculateCellSize",
+      "encodedIndex": "0x60023CAD",
+      "metadataFileOffset": 17772908,
+      "observedFunctionPointerDisplacement": 504,
+      "observedMethodInfoDisplacement": 512
+    },
+    {
+      "slot": 13,
+      "methodIndex": 73307,
+      "originalToken": "0x06011E5C",
+      "method": "get_Width",
+      "encodedIndex": "0x60023CB7",
+      "metadataFileOffset": 17772912,
+      "observedFunctionPointerDisplacement": 520,
+      "observedMethodInfoDisplacement": 528
+    },
+    {
+      "slot": 14,
+      "methodIndex": 73308,
+      "originalToken": "0x06011E5D",
+      "method": "get_Height",
+      "encodedIndex": "0x60023CB9",
+      "metadataFileOffset": 17772916,
+      "observedFunctionPointerDisplacement": 536,
+      "observedMethodInfoDisplacement": 544
+    },
+    {
+      "slot": 15,
+      "methodIndex": 73313,
+      "originalToken": "0x06011E62",
+      "method": "get_Template",
+      "encodedIndex": "0x60023CC3",
+      "metadataFileOffset": 17772920,
+      "observedFunctionPointerDisplacement": 552,
+      "observedMethodInfoDisplacement": 560
+    },
+    {
+      "slot": 18,
+      "methodIndex": 73318,
+      "originalToken": "0x06011E67",
+      "method": "get_SpawnedInSession",
+      "encodedIndex": "0x60023CCD",
+      "metadataFileOffset": 17772932,
+      "observedFunctionPointerDisplacement": 600,
+      "observedMethodInfoDisplacement": 608
+    },
+    {
+      "slot": 22,
+      "methodIndex": 73323,
+      "originalToken": "0x06011E6C",
+      "method": "get_Undiscardable",
+      "encodedIndex": "0x60023CD7",
+      "metadataFileOffset": 17772948,
+      "observedFunctionPointerDisplacement": 664,
+      "observedMethodInfoDisplacement": 672
+    }
+  ],
+  "virtualLayoutBasis": "The observed 0x138+16*slot function / +8 MethodInfo pairs agree with original encoded Item vtable methods and every selected indirect call; not assumed from the installed Unity revision.",
+  "intVec2Layout": "Registered offsets 16 and 20 include the boxed Il2CppObject header. The unboxed value receiver and original source FieldOffset declarations use 0 and 4; native ctor stores exactly those offsets.",
+  "nullableHasValue": {
+    "usageVA": "0x1872C03D8",
+    "usageFileOffset": 120313304,
+    "encodedUsage": "0xC004C90D",
+    "methodSpecIndex": 156806,
+    "methodDefinitionIndex": 106391,
+    "originalToken": "0x06000952",
+    "helperMappings": [
+      {
+        "genericMappingIndex": 137536,
+        "methodSpecIndex": 156806,
+        "methodDefinitionIndex": 106391,
+        "classInstantiationIndex": 5,
+        "typeArgument": {
+          "index": 56092,
+          "kind": "I4",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 17452,
+          "name": "Int32",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        },
+        "nativeVA": "0x180C80F80",
+        "nativeFileOffset": 13105536,
+        "bytesHex": "0fb601c3",
+        "sha256": "71c0405477e9b016af8095527739f4723b022296edb39d8ee373a7752af787bd"
+      }
+    ],
+    "meaning": "Exact closed Nullable<int>.HasValue helper reads byte [RCX] and returns. LimitedDiscard tail-returns the same low byte from DiscardLimit."
+  },
+  "singleConstant100": {
+    "va": "0x186A1FB68",
+    "fileOffset": 111270760,
+    "bytesHex": "0000c842",
+    "value": 100
+  },
+  "limitations": [
+    "Original native code and game were not executed. Focused managed checks validate reconstructed source separately.",
+    "Metadata setup, GC/native ABI and standard-library class-initialization boilerplate are native-runtime mechanics, not reproduced as explicit game C# statements. In AmmoFactor the nonpositive path resolves System.Math (encoded usage 0x2001CB09 at VA 0x1872F6F28) before the inlined arithmetic; the authored arithmetic preserves its observed wrapping integer behavior.",
+    "The declaring classes remain partial; constructors, setters and unrelated methods remain explicitly unrecovered.",
+    "Null failure helper identity follows the native null-check pattern; managed source uses its ordinary NullReferenceException semantics. No claim is made about native exception stack layout.",
+    "Floating-point parity assumes ordinary round-to-nearest single-precision operations; alternate native MXCSR modes and concurrent field races are not modeled."
+  ],
+  "ammoFactorClassInitializationUsage": {
+    "va": "0x1872F6F28",
+    "fileOffset": 120537384,
+    "encodedUsage": "0x2001CB09",
+    "type": {
+      "index": 58756,
+      "kind": "CLASS",
+      "attrs": "0x0000",
+      "byref": false,
+      "valuetype": false,
+      "typeDefinitionIndex": 17463,
+      "name": "Math",
+      "namespace": "System",
+      "image": "mscorlib.dll"
+    }
+  },
+  "itemRotationLiterals": [
+    {
+      "name": "Horizontal",
+      "originalToken": "0x0400318A",
+      "value": 0,
+      "metadataFileOffset": 1069187,
+      "bytesHex": "00"
+    },
+    {
+      "name": "Vertical",
+      "originalToken": "0x0400318B",
+      "value": 1,
+      "metadataFileOffset": 1069188,
+      "bytesHex": "02"
+    }
+  ],
+  "intVec2RegisteredSize": {
+    "va": "0x185B87578",
+    "fileOffset": 95966584,
+    "instanceSize": 24,
+    "nativeSize": 8,
+    "bytesHex": "18000000080000000000000000000000"
+  }
+}

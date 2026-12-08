@@ -21,12 +21,7 @@ internal static class Program
 
     private static void Main(string[] args)
     {
-        if (args.Length == 3 && args[0] == "--prepare-references")
-        {
-            PrepareReferences(args[1], args[2]);
-            return;
-        }
-        if (args.Length != 5) throw new ArgumentException("Usage: VerifyAnimationTypes <original DummyDll> <rebuilt dll> <native contract json> <scratch out directory> <report json>; or --prepare-references <DummyDll directory> <out directory>");
+        if (args.Length != 5) throw new ArgumentException("Usage: VerifyAnimationTypes <original DummyDll> <rebuilt dll> <native contract json> <scratch out directory> <report json>");
         string original = Path.GetFullPath(args[0]), candidate = Path.GetFullPath(args[1]);
         string nativeContract = Path.GetFullPath(args[2]);
         string scratch = Path.GetFullPath(args[3]), report = Path.GetFullPath(args[4]);
@@ -57,6 +52,35 @@ internal static class Program
         var readonlyParameter = b.MainModule.Types.Single(t => t.Name == "IAnimator").Methods.Single(m => m.Name == "GetStateName").Parameters.Single();
         Check(readonlyParameter.IsIn && readonlyParameter.CustomAttributes.Any(a => a.AttributeType.Name == "IsReadOnlyAttribute")
             && readonlyParameter.ParameterType is RequiredModifierType modifier && modifier.ModifierType.FullName == "System.Runtime.InteropServices.InAttribute", "C# readonly byref interface signature.");
+        string referenceProof = Path.Combine(Root(), "out", "animation-reference-inputs", "reference-provenance.json");
+        using var references = JsonDocument.Parse(File.ReadAllText(referenceProof));
+        var referenceValidation = new List<object>();
+        foreach (var row in references.RootElement.GetProperty("references").EnumerateArray())
+        {
+            foreach (string key in new[] { "source", "derived" })
+            {
+                var file = row.GetProperty(key);
+                Check(Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(file.GetProperty("path").GetString()))).ToLowerInvariant() == file.GetProperty("sha256").GetString(), "Reference proof hash: " + key);
+            }
+            string sourcePath = row.GetProperty("source").GetProperty("path").GetString();
+            string derivedPath = row.GetProperty("derived").GetProperty("path").GetString();
+            using var sourceDll = Read(sourcePath);
+            using var derivedDll = Read(derivedPath);
+            var sourceShape = ReferenceShape(sourceDll);
+            var derivedShape = ReferenceShape(derivedDll);
+            Check(sourceShape.Count == derivedShape.Count, "Derived DLL semantic record count.");
+            foreach (var record in sourceShape)
+                Check(derivedShape.TryGetValue(record.Key, out var actual) && record.Value == actual, "Derived DLL changed API/body: " + sourceDll.Name.Name + ":" + record.Key + "\nsource=" + record.Value + "\nderived=" + actual);
+            string[] bcl = { "System.Private.CoreLib", "mscorlib", "System", "System.Core", "System.Runtime" };
+            var expectedReferences = sourceDll.MainModule.AssemblyReferences.Select(r => bcl.Contains(r.Name)
+                ? "netstandard, Version=2.1.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51" : r.FullName);
+            Check(expectedReferences.SequenceEqual(derivedDll.MainModule.AssemblyReferences.Select(r => r.FullName)), "Derived DLL scope transform must be exactly the declared BCL retarget.");
+            string shapeHash = Convert.ToHexString(SHA256.HashData(System.Text.Encoding.UTF8.GetBytes(JsonSerializer.Serialize(sourceShape)))).ToLowerInvariant();
+            referenceValidation.Add(new { assembly = sourceDll.Name.FullName, source = Identity(sourcePath), derived = Identity(derivedPath),
+                semanticRecordCount = sourceShape.Count, originalSemanticSha256 = shapeHash, derivedSemanticSha256 = shapeHash,
+                typeCount = AllTypes(sourceDll.MainModule.Types).Count(), methodCount = AllTypes(sourceDll.MainModule.Types).Sum(t => t.Methods.Count),
+                identityPreserved = true, apiPreserved = true, bodyIlPreserved = true, onlyBclAssemblyReferenceScopesRetargeted = true });
+        }
         int contractChecks = checks;
         VerifyManaged(candidate, Path.GetDirectoryName(original), scratch);
         var files = Directory.EnumerateFiles(Path.Combine(Root(), "src", "AnimationSystem.Types"), "*.cs", SearchOption.AllDirectories)
@@ -65,7 +89,10 @@ internal static class Program
         File.WriteAllText(report, JsonSerializer.Serialize(new {
             schemaVersion = 1, assembly = "AnimationSystem.Types", status = "passed",
             original = Identity(original), rebuilt = Identity(candidate), nativeContract = Identity(nativeContract), sourceFiles = files.Select(Identity).ToArray(),
-            verifierInputs = new[] { Identity(typeof(Program).Assembly.Location), Identity(typeof(AssemblyDefinition).Assembly.Location) },
+            derivedReferenceProof = Identity(referenceProof), derivedReferenceInputs = references.RootElement.Clone(),
+            derivedReferenceValidation = referenceValidation,
+            verifierInputs = new[] { Identity(typeof(Program).Assembly.Location), Identity(typeof(AssemblyDefinition).Assembly.Location),
+                Identity(Path.Combine(Root(), "tools", "verify-animation-types", "Program.cs")), Identity(Path.Combine(Root(), "tools", "verify-animation-types", "VerifyAnimationTypes.csproj")) },
             contractRecords = originalContract.Count, contractChecks, managedChecks = checks - contractChecks, totalChecks = checks,
             typeCount = a.MainModule.Types.Count, methodCount = a.MainModule.Types.Sum(t => t.Methods.Count),
             fieldCount = a.MainModule.Types.Sum(t => t.Fields.Count), abstractMethods = 67, reconstructedBodies = 5,
@@ -89,40 +116,17 @@ internal static class Program
     {
         var resolver = new DefaultAssemblyResolver();
         resolver.AddSearchDirectory(Path.GetDirectoryName(path));
+        resolver.AddSearchDirectory(Path.GetFullPath(Path.Combine(Root(), "../../IL2CPP Dump/DummyDll")));
         resolver.AddSearchDirectory(Path.GetDirectoryName(typeof(object).Assembly.Location));
         return AssemblyDefinition.ReadAssembly(path, new ReaderParameters { AssemblyResolver = resolver });
     }
     private static object Identity(string path) => new { path = Path.GetFullPath(path), sha256 = Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(path))).ToLowerInvariant(), sizeBytes = new FileInfo(path).Length };
 
-    private static void PrepareReferences(string input, string output)
-    {
-        output = Path.GetFullPath(output); GuardOutput(output); Directory.CreateDirectory(output);
-        var rows = new List<object>();
-        foreach (string name in new[] { "UnityEngine.AnimationModule", "UnityEngine.CoreModule", "Il2CppDummyDll" })
-        {
-            string path = Path.Combine(input, name + ".dll"), dest = Path.Combine(output, name + ".dll");
-            using var assembly = Read(path);
-            var changes = new List<string>();
-            foreach (var r in assembly.MainModule.AssemblyReferences)
-                if (new[] { "System.Private.CoreLib", "mscorlib", "System", "System.Core", "System.Runtime" }.Contains(r.Name))
-                {
-                    changes.Add(r.FullName);
-                    r.Name = "netstandard"; r.Version = new Version(2, 1, 0, 0);
-                    r.PublicKeyToken = Convert.FromHexString("cc7b13ffcd2ddd51"); r.Culture = "";
-                }
-            assembly.Write(dest);
-            rows.Add(new { source = Identity(path), derived = Identity(dest), retargetedBclScopes = changes,
-                referenceKind = "derived metadata-only API compile input; DummyDll bodies are not implementations" });
-        }
-        File.WriteAllText(Path.Combine(output, "reference-provenance.json"), JsonSerializer.Serialize(rows, Json) + "\n");
-        Console.WriteLine("ANIMATION_REFERENCES_OK DLLs=3");
-    }
-
     private static string Scope(TypeReference t)
     {
         if (t is TypeSpecification s) return Scope(s.ElementType);
         string n = t.Scope?.Name ?? "";
-        return new[] { "mscorlib", "System.Private.CoreLib", "netstandard", "System.Runtime" }.Contains(n) ? "framework" : n;
+        return new[] { "mscorlib", "System.Private.CoreLib", "netstandard", "System.Runtime", "System", "System.Core" }.Contains(n) ? "framework" : n;
     }
     private static string Type(TypeReference t) => t == null ? "" : t is RequiredModifierType m && m.ModifierType.FullName == "System.Runtime.InteropServices.InAttribute" ? Type(m.ElementType) : t.FullName + "@" + Scope(t);
     private static string Argument(CustomAttributeArgument a) => Type(a.Type) + ":" + (a.Value is CustomAttributeArgument[] list ? "[" + string.Join(",", list.Select(Argument)) + "]" : a.Value is TypeReference t ? Type(t) : a.Value?.ToString() ?? "null");
@@ -133,11 +137,42 @@ internal static class Program
     private static string Generics(IEnumerable<GenericParameter> ps) => string.Join("|", ps.Select(p => p.Name + ":" + (int)p.Attributes + ":" +
         string.Join(",", p.Constraints.Select(c => Type(c.ConstraintType) + Attributes(c)).OrderBy(x => x)) + Attributes(p)));
     private static string Signature(MethodReference m) => m == null ? "" : m.Name + "`" + m.GenericParameters.Count + "(" + string.Join(",", m.Parameters.Select(p => Type(p.ParameterType))) + ")->" + Type(m.ReturnType);
+    private static IEnumerable<TypeDefinition> AllTypes(IEnumerable<TypeDefinition> types)
+    {
+        foreach (var type in types)
+        {
+            yield return type;
+            foreach (var child in AllTypes(type.NestedTypes)) yield return child;
+        }
+    }
+    private static string RawAttributes(Mono.Cecil.ICustomAttributeProvider p) => string.Join("|", p.CustomAttributes
+        .Select(a => a.Constructor.FullName + ":" + Convert.ToHexString(a.GetBlob())).OrderBy(x => x));
+    private static SortedDictionary<string, string> ReferenceShape(AssemblyDefinition a)
+    {
+        var rows = Contract(a);
+        rows["raw-assembly-attributes"] = RawAttributes(a);
+        rows["raw-module-attributes"] = RawAttributes(a.MainModule);
+        foreach (var t in AllTypes(a.MainModule.Types))
+        {
+            rows["raw-attributes:type:" + t.FullName] = RawAttributes(t);
+            foreach (var f in t.Fields) rows["raw-attributes:field:" + f.FullName] = RawAttributes(f) + ":initial=" + Convert.ToHexString(f.InitialValue);
+            foreach (var p in t.Properties) rows["raw-attributes:property:" + p.FullName] = RawAttributes(p);
+            foreach (var e in t.Events) rows["raw-attributes:event:" + e.FullName] = RawAttributes(e);
+            foreach (var m in t.Methods)
+            {
+                rows["raw-attributes:method:" + m.FullName] = RawAttributes(m) + ":return=" + RawAttributes(m.MethodReturnType) + ":params=" + string.Join("|", m.Parameters.Select(RawAttributes));
+                rows["body:" + m.FullName] = m.HasBody ? m.Body.InitLocals + ":" + m.Body.MaxStackSize + ":" +
+                    string.Join("|", m.Body.Variables.Select(v => v.VariableType.FullName)) + ":" + string.Join("|", m.Body.Instructions.Select(i => i.ToString())) + ":" +
+                    string.Join("|", m.Body.ExceptionHandlers.Select(e => e.HandlerType + ":" + e.TryStart?.Offset + ":" + e.TryEnd?.Offset + ":" + e.HandlerStart?.Offset + ":" + e.HandlerEnd?.Offset + ":" + e.FilterStart?.Offset + ":" + e.CatchType?.FullName)) : "no managed body";
+            }
+        }
+        return rows;
+    }
     private static SortedDictionary<string, string> Contract(AssemblyDefinition a)
     {
         var rows = new SortedDictionary<string, string>();
         rows["assembly"] = a.Name.Name + ":" + a.Name.Version + ":" + Attributes(a);
-        foreach (var t in a.MainModule.Types)
+        foreach (var t in AllTypes(a.MainModule.Types))
         {
             string key = t.FullName;
             rows["type:" + key] = (int)t.Attributes + ":" + Type(t.BaseType) + ":pack=" + t.PackingSize + ":size=" + t.ClassSize + ":" +
@@ -190,7 +225,11 @@ internal static class Program
                 Check(Convert.ToInt32(parameter.GetField("type").GetValue(value)) == kind, "Unrecognized enum values must remain unchanged.");
             }
         var state = assembly.GetType("AnimatorStateInfoWrapper", true);
-        int[] bits = { 0, unchecked((int)0x80000000), 0x3f800000, unchecked((int)0xbf800000), 0x7f800000, unchecked((int)0xff800000), 0x7fc12345, 1, 0x7f7fffff };
+        foreach (var row in new[] { ("fullPathHash", 0), ("normalizedTime", 4), ("loop", 8), ("shortNameHash", 12), ("nameHash", 16), ("length", 20), ("speed", 24) })
+            Check(System.Runtime.InteropServices.Marshal.OffsetOf(state, row.Item1).ToInt32() == row.Item2, "Native field offset contract: " + row.Item1);
+        Check(System.Runtime.InteropServices.Marshal.SizeOf(state) == 28, "Native state payload size.");
+        Check(System.Runtime.InteropServices.Marshal.SizeOf(parameter) == 8, "Native parameter payload size.");
+        int[] bits = { 0, unchecked((int)0x80000000), 0x3f800000, unchecked((int)0xbf800000), 0x7f800000, unchecked((int)0xff800000), 0x7fc12345, unchecked((int)0xffc12345), 0x7f800001, 1, 0x7f7fffff };
         foreach (int bit in bits)
             foreach (bool loop in new[] { false, true })
             {

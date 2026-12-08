@@ -2,7 +2,7 @@
 
 **Readable managed C# reconstruction of Escape from Tarkov's IL2CPP game code, for understanding and modding.**
 
-[Explore the source](src/) · [Roadmap & coverage](docs/REIMPLEMENTATION_PLAN.md) · [DLL dependencies](docs/DLL_DEPENDENCIES.md)
+[Explore the source](src/) · [Roadmap & coverage](docs/REIMPLEMENTATION_PLAN.md) · [DLL dependencies](docs/DLL_DEPENDENCIES.md) · [Contributing](docs/CONTRIBUTING.md)
 
 ## The project
 
@@ -28,7 +28,7 @@ pwsh .\tools\Test-ManagedSources.ps1
 
 The default solution build includes reviewed projects and their verification tools. Other game projects remain available for source work as their bodies and declarations are recovered.
 
-Full dependency navigation and artifact-backed audits use locally extracted reference DLLs and matching client artifacts. See the [DLL dependency guide](docs/DLL_DEPENDENCIES.md) for their layout and purpose. Binaries and generated output are excluded from this repository.
+DLL-dependent builds, full API navigation and artifact-backed audits use locally extracted reference DLLs and matching client artifacts. Set up the layout in the [DLL dependency guide](docs/DLL_DEPENDENCIES.md) before building. Binaries and generated output are excluded from this repository.
 
 ## Find your way around
 

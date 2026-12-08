@@ -1,0 +1,5605 @@
+{
+  "schemaVersion": 1,
+  "evidenceKind": "ordinary offline shell/Python PE + metadata reads; installed Iced decode",
+  "sourceInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+      "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3",
+      "sizeBytes": 129803232
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+      "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0",
+      "sizeBytes": 26858220
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\registration-feasibility.json",
+      "sha256": "57d34abe93209b6654abae2fbfd5c4804dadf968c9c3191e3953dd099ffd11cc",
+      "sizeBytes": 63458
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\BepInEx\\core\\Iced.dll",
+      "sha256": "f058c01321b4cdfc9b9151879e88e59571c8d0ba176fbcf95bc936a8f3d073ed",
+      "sizeBytes": 1896448
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-runtime-metadata.h",
+      "sha256": "09ea593ea3ef24a18ea63b92539dd3da0012ff8e988059a7c513b020b35d630b",
+      "sizeBytes": 4191
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-class-internals.h",
+      "sha256": "199634e996c4a65856b8bd232f0c5209f05c51be83274b5d511ccc3fe5231fef",
+      "sizeBytes": 23078
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
+      "sha256": "173bbdfa15b389ef4ac6375a476c68115abd338a390ca2b357982f01234a638d",
+      "sizeBytes": 2359
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm\\GlobalMetadata.cpp",
+      "sha256": "903b8b4c24cf3499b32b082e6a1ae6369e40e6afc33861d0669f0f3711fc7df8",
+      "sizeBytes": 85355
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm\\Field.cpp",
+      "sha256": "e664b3f4e48a3990456879174be913b9a078e956bd4c6feed923a155da17d6cf",
+      "sizeBytes": 12250
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm-utils\\BlobReader.cpp",
+      "sha256": "a0b64251e2ff1136f3fadc3cb2819858f4d6eccc5edf132ac92115bf4b3d0033",
+      "sizeBytes": 7319
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\utils\\MemoryRead.cpp",
+      "sha256": "a5aa927b0583f3851875cc569ce80f6cd8a6cd58293f1833c4ac8c3817a75706",
+      "sizeBytes": 1766
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm\\MetadataDeserialization.cpp",
+      "sha256": "fae1455c1f4441d60fcadb18c7ad63e1b0d2647e6c394a2770831386f2ff1009",
+      "sizeBytes": 8877
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm\\GlobalMetadataFileInternals.h",
+      "sha256": "1a7a412c07ced3970aaaa067ca1b74de4563efc9c9faec4d0e1e833d8078c7ef",
+      "sizeBytes": 10774
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-metadata.h",
+      "sha256": "490425d72fb6ee00078a7c1b9ca75b60104144066e8618eb7083d7917324866e",
+      "sizeBytes": 4213
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\metadata\\CustomAttributeDataReader.cpp",
+      "sha256": "b4e7b3dfa6331e5b9580f0766a47b6938df2774c706fc46dd2556121649bd9e1",
+      "sizeBytes": 13259
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_animation_types.py",
+      "sha256": "c2fa846a8d7afb0dca28f04e0900eabc7f3a5fc5149389f3577c5f178e110796",
+      "sizeBytes": 10784
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_registration.py",
+      "sha256": "51764729135a1c3a272e3adbee81d0c9243bee5fc9015e0d1a9da842e0b6fd6c",
+      "sizeBytes": 18592
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_runtime_startup.py",
+      "sha256": "b43b645c2ff40f529ff0d3248c02236fa17fc43d31aff6a694b714fc305f1e93",
+      "sizeBytes": 22186
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_metadata107.py",
+      "sha256": "e78f11bfc91f0953bf21d9eef02ee29e75f1415884fee910b35a2dbcc964249d",
+      "sizeBytes": 23121
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_type_contracts.py",
+      "sha256": "e86caec0a280c492feab04ecee6153c995bc03673e0d7118d7f79d13c6eb7235",
+      "sizeBytes": 37495
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_assembly_graph.py",
+      "sha256": "3235a2dc1b723a41e9e58d4e7640ff05f1f140c3b9cc4d2c4de67250d646feb5",
+      "sizeBytes": 25958
+    }
+  ],
+  "assembly": "AnimationSystem.Types",
+  "summary": {
+    "types": 8,
+    "methods": 72,
+    "fields": 10,
+    "properties": 12,
+    "events": 4,
+    "abstractMethods": 67,
+    "runtimeMethods": 0,
+    "pinvokeMethods": 0,
+    "concreteMethods": 5,
+    "businessConcreteMethods": 3,
+    "compilerAttributeConstructors": 2,
+    "genericMethods": 2
+  },
+  "contract": {
+    "assemblyImage": {
+      "nameIndex": 4238629,
+      "assemblyIndex": 133,
+      "typeStart": 32977,
+      "typeCount": 8,
+      "exportedTypeStart": -1,
+      "exportedTypeCount": 0,
+      "entryPointIndex": -1,
+      "token": 1,
+      "customAttributeStart": 87755,
+      "customAttributeCount": 15,
+      "name": "AnimationSystem.Types.dll",
+      "methodCount": 72
+    },
+    "assemblyIdentity": {
+      "assemblyIndex": 133,
+      "imageIndex": 133,
+      "name": "AnimationSystem.Types",
+      "culture": "",
+      "version": "0.0.0.0",
+      "token": "0x20000001",
+      "moduleToken": "0x00000001",
+      "flags": "0x00000000",
+      "hashAlgorithm": 32772,
+      "hashLength": 0,
+      "publicKeyTokenRaw": "0000000000000000",
+      "publicKeyData": {
+        "stringPoolIndex": 4238626,
+        "boundedPrefix32Bytes": "000000416e696d6174696f6e53797374656d2e54797065732e646c6c00416e69",
+        "scope": "opaque prefix; binary public-key blob length/meaning not decoded"
+      },
+      "referenceStart": 804,
+      "referenceCount": 3,
+      "references": [
+        {
+          "assemblyIndex": 1,
+          "name": "mscorlib"
+        },
+        {
+          "assemblyIndex": 43,
+          "name": "UnityEngine.AnimationModule"
+        },
+        {
+          "assemblyIndex": 7,
+          "name": "UnityEngine.CoreModule"
+        }
+      ],
+      "metadataFileOffset": 5620008,
+      "raw68Bytes": "85000000010000200100000024030000030000000cad40001000000022ad4000048000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "types": [
+      {
+        "typeDefinitionIndex": 32977,
+        "nameIndex": 40,
+        "namespaceIndex": 16,
+        "byvalTypeIndex": 38171,
+        "declaringTypeIndex": -1,
+        "parentIndex": -1,
+        "genericContainerIndex": -1,
+        "flags": 0,
+        "fieldStart": -1,
+        "methodStart": -1,
+        "eventStart": -1,
+        "propertyStart": -1,
+        "nestedTypesStart": -1,
+        "interfacesStart": -1,
+        "vtableStart": 366378,
+        "interfaceOffsetsStart": -1,
+        "method_count": 0,
+        "property_count": 0,
+        "field_count": 0,
+        "event_count": 0,
+        "nested_type_count": 0,
+        "vtable_count": 0,
+        "interfaces_count": 0,
+        "interface_offsets_count": 0,
+        "bitfield": 3072,
+        "token": 33554433,
+        "name": "<Module>",
+        "namespace": "",
+        "imageIndex": 133,
+        "fields": [],
+        "methods": [],
+        "parentType": null,
+        "interfaces": [],
+        "genericParameters": [],
+        "nativeDefinitionSizes": {
+          "instance_size": 1,
+          "native_size": -1,
+          "static_fields_size": 0,
+          "thread_static_fields_size": 0
+        },
+        "properties": [],
+        "events": []
+      },
+      {
+        "typeDefinitionIndex": 32978,
+        "nameIndex": 11463,
+        "namespaceIndex": 11481,
+        "byvalTypeIndex": 49306,
+        "declaringTypeIndex": -1,
+        "parentIndex": 40099,
+        "genericContainerIndex": -1,
+        "flags": 1048832,
+        "fieldStart": -1,
+        "methodStart": 213668,
+        "eventStart": -1,
+        "propertyStart": -1,
+        "nestedTypesStart": -1,
+        "interfacesStart": -1,
+        "vtableStart": 366378,
+        "interfaceOffsetsStart": -1,
+        "method_count": 1,
+        "property_count": 0,
+        "field_count": 0,
+        "event_count": 0,
+        "nested_type_count": 0,
+        "vtable_count": 7,
+        "interfaces_count": 0,
+        "interface_offsets_count": 0,
+        "bitfield": 3072,
+        "token": 33554434,
+        "name": "EmbeddedAttribute",
+        "namespace": "Microsoft.CodeAnalysis",
+        "imageIndex": 133,
+        "fields": [],
+        "methods": [
+          {
+            "nameIndex": 91,
+            "declaringType": 32978,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": -1,
+            "genericContainerIndex": -1,
+            "token": 100663297,
+            "flags": 6278,
+            "iflags": 0,
+            "slot": 65535,
+            "parameterCount": 0,
+            "name": ".ctor",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [],
+            "genericParameters": [],
+            "moduleNativeRVA": "0x6C2000"
+          }
+        ],
+        "parentType": {
+          "index": 40099,
+          "kind": "CLASS",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": false,
+          "typeDefinitionIndex": 17582,
+          "name": "Attribute",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        },
+        "interfaces": [],
+        "genericParameters": [],
+        "nativeDefinitionSizes": {
+          "instance_size": 16,
+          "native_size": -1,
+          "static_fields_size": 0,
+          "thread_static_fields_size": 0
+        },
+        "properties": [],
+        "events": []
+      },
+      {
+        "typeDefinitionIndex": 32979,
+        "nameIndex": 11589,
+        "namespaceIndex": 11525,
+        "byvalTypeIndex": 63989,
+        "declaringTypeIndex": -1,
+        "parentIndex": 40099,
+        "genericContainerIndex": -1,
+        "flags": 1048832,
+        "fieldStart": 156074,
+        "methodStart": 213669,
+        "eventStart": -1,
+        "propertyStart": -1,
+        "nestedTypesStart": -1,
+        "interfacesStart": -1,
+        "vtableStart": 366385,
+        "interfaceOffsetsStart": -1,
+        "method_count": 1,
+        "property_count": 0,
+        "field_count": 1,
+        "event_count": 0,
+        "nested_type_count": 0,
+        "vtable_count": 7,
+        "interfaces_count": 0,
+        "interface_offsets_count": 0,
+        "bitfield": 3072,
+        "token": 33554435,
+        "name": "RefSafetyRulesAttribute",
+        "namespace": "System.Runtime.CompilerServices",
+        "imageIndex": 133,
+        "fields": [
+          {
+            "nameIndex": 11613,
+            "typeIndex": 56105,
+            "token": 67108865,
+            "name": "Version",
+            "type": {
+              "index": 56105,
+              "kind": "I4",
+              "attrs": "0x0026",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17452,
+              "name": "Int32",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "nativeOffset": 16
+          }
+        ],
+        "methods": [
+          {
+            "nameIndex": 91,
+            "declaringType": 32979,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205866,
+            "genericContainerIndex": -1,
+            "token": 100663298,
+            "flags": 6278,
+            "iflags": 0,
+            "slot": 65535,
+            "parameterCount": 1,
+            "name": ".ctor",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 16,
+                "token": 134217728,
+                "typeIndex": 56092,
+                "name": "",
+                "type": {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": "0x6C2010"
+          }
+        ],
+        "parentType": {
+          "index": 40099,
+          "kind": "CLASS",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": false,
+          "typeDefinitionIndex": 17582,
+          "name": "Attribute",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        },
+        "interfaces": [],
+        "genericParameters": [],
+        "nativeDefinitionSizes": {
+          "instance_size": 24,
+          "native_size": -1,
+          "static_fields_size": 0,
+          "thread_static_fields_size": 0
+        },
+        "properties": [],
+        "events": []
+      },
+      {
+        "typeDefinitionIndex": 32980,
+        "nameIndex": 4238655,
+        "namespaceIndex": 16,
+        "byvalTypeIndex": 39489,
+        "declaringTypeIndex": -1,
+        "parentIndex": 71269,
+        "genericContainerIndex": -1,
+        "flags": 1048841,
+        "fieldStart": 156075,
+        "methodStart": 213670,
+        "eventStart": -1,
+        "propertyStart": -1,
+        "nestedTypesStart": -1,
+        "interfacesStart": -1,
+        "vtableStart": 366392,
+        "interfaceOffsetsStart": -1,
+        "method_count": 1,
+        "property_count": 0,
+        "field_count": 2,
+        "event_count": 0,
+        "nested_type_count": 0,
+        "vtable_count": 4,
+        "interfaces_count": 0,
+        "interface_offsets_count": 0,
+        "bitfield": 3089,
+        "token": 33554436,
+        "name": "AnimatorParameterInfo",
+        "namespace": "",
+        "imageIndex": 133,
+        "fields": [
+          {
+            "nameIndex": 386149,
+            "typeIndex": 56105,
+            "token": 67108866,
+            "name": "nameHash",
+            "type": {
+              "index": 56105,
+              "kind": "I4",
+              "attrs": "0x0026",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17452,
+              "name": "Int32",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "nativeOffset": 16
+          },
+          {
+            "nameIndex": 1786,
+            "typeIndex": 39466,
+            "token": 67108867,
+            "name": "type",
+            "type": {
+              "index": 39466,
+              "kind": "VALUETYPE",
+              "attrs": "0x0026",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 30808,
+              "name": "AnimatorControllerParameterType",
+              "namespace": "UnityEngine",
+              "image": "UnityEngine.AnimationModule.dll"
+            },
+            "nativeOffset": 20
+          }
+        ],
+        "methods": [
+          {
+            "nameIndex": 91,
+            "declaringType": 32980,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205867,
+            "genericContainerIndex": -1,
+            "token": 100663299,
+            "flags": 6278,
+            "iflags": 0,
+            "slot": 65535,
+            "parameterCount": 2,
+            "name": ".ctor",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 386149,
+                "token": 134217729,
+                "typeIndex": 56092,
+                "name": "nameHash",
+                "type": {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              },
+              {
+                "nameIndex": 1786,
+                "token": 134217730,
+                "typeIndex": 39462,
+                "name": "type",
+                "type": {
+                  "index": 39462,
+                  "kind": "VALUETYPE",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 30808,
+                  "name": "AnimatorControllerParameterType",
+                  "namespace": "UnityEngine",
+                  "image": "UnityEngine.AnimationModule.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": "0x6C2020"
+          }
+        ],
+        "parentType": {
+          "index": 71269,
+          "kind": "CLASS",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": false,
+          "typeDefinitionIndex": 17680,
+          "name": "ValueType",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        },
+        "interfaces": [],
+        "genericParameters": [],
+        "nativeDefinitionSizes": {
+          "instance_size": 24,
+          "native_size": 8,
+          "static_fields_size": 0,
+          "thread_static_fields_size": 0
+        },
+        "properties": [],
+        "events": []
+      },
+      {
+        "typeDefinitionIndex": 32981,
+        "nameIndex": 4238677,
+        "namespaceIndex": 16,
+        "byvalTypeIndex": 39503,
+        "declaringTypeIndex": -1,
+        "parentIndex": 71269,
+        "genericContainerIndex": -1,
+        "flags": 1048841,
+        "fieldStart": 156077,
+        "methodStart": 213671,
+        "eventStart": -1,
+        "propertyStart": -1,
+        "nestedTypesStart": -1,
+        "interfacesStart": -1,
+        "vtableStart": 366396,
+        "interfaceOffsetsStart": -1,
+        "method_count": 2,
+        "property_count": 0,
+        "field_count": 7,
+        "event_count": 0,
+        "nested_type_count": 0,
+        "vtable_count": 4,
+        "interfaces_count": 0,
+        "interface_offsets_count": 0,
+        "bitfield": 3073,
+        "token": 33554437,
+        "name": "AnimatorStateInfoWrapper",
+        "namespace": "",
+        "imageIndex": 133,
+        "fields": [
+          {
+            "nameIndex": 4059783,
+            "typeIndex": 56105,
+            "token": 67108868,
+            "name": "fullPathHash",
+            "type": {
+              "index": 56105,
+              "kind": "I4",
+              "attrs": "0x0026",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17452,
+              "name": "Int32",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "nativeOffset": 16
+          },
+          {
+            "nameIndex": 668921,
+            "typeIndex": 66596,
+            "token": 67108869,
+            "name": "normalizedTime",
+            "type": {
+              "index": 66596,
+              "kind": "R4",
+              "attrs": "0x0026",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17500,
+              "name": "Single",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "nativeOffset": 20
+          },
+          {
+            "nameIndex": 467207,
+            "typeIndex": 41709,
+            "token": 67108870,
+            "name": "loop",
+            "type": {
+              "index": 41709,
+              "kind": "BOOLEAN",
+              "attrs": "0x0026",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17388,
+              "name": "Boolean",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "nativeOffset": 24
+          },
+          {
+            "nameIndex": 1143507,
+            "typeIndex": 56105,
+            "token": 67108871,
+            "name": "shortNameHash",
+            "type": {
+              "index": 56105,
+              "kind": "I4",
+              "attrs": "0x0026",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17452,
+              "name": "Int32",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "nativeOffset": 28
+          },
+          {
+            "nameIndex": 386149,
+            "typeIndex": 56105,
+            "token": 67108872,
+            "name": "nameHash",
+            "type": {
+              "index": 56105,
+              "kind": "I4",
+              "attrs": "0x0026",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17452,
+              "name": "Int32",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "nativeOffset": 32
+          },
+          {
+            "nameIndex": 68170,
+            "typeIndex": 66596,
+            "token": 67108873,
+            "name": "length",
+            "type": {
+              "index": 66596,
+              "kind": "R4",
+              "attrs": "0x0026",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17500,
+              "name": "Single",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "nativeOffset": 36
+          },
+          {
+            "nameIndex": 16784,
+            "typeIndex": 66596,
+            "token": 67108874,
+            "name": "speed",
+            "type": {
+              "index": 66596,
+              "kind": "R4",
+              "attrs": "0x0026",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17500,
+              "name": "Single",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "nativeOffset": 40
+          }
+        ],
+        "methods": [
+          {
+            "nameIndex": 91,
+            "declaringType": 32981,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205869,
+            "genericContainerIndex": -1,
+            "token": 100663300,
+            "flags": 6278,
+            "iflags": 0,
+            "slot": 65535,
+            "parameterCount": 7,
+            "name": ".ctor",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 4059783,
+                "token": 134217731,
+                "typeIndex": 56092,
+                "name": "fullPathHash",
+                "type": {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              },
+              {
+                "nameIndex": 668921,
+                "token": 134217732,
+                "typeIndex": 66583,
+                "name": "normalizedTime",
+                "type": {
+                  "index": 66583,
+                  "kind": "R4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17500,
+                  "name": "Single",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              },
+              {
+                "nameIndex": 467207,
+                "token": 134217733,
+                "typeIndex": 41695,
+                "name": "loop",
+                "type": {
+                  "index": 41695,
+                  "kind": "BOOLEAN",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17388,
+                  "name": "Boolean",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              },
+              {
+                "nameIndex": 1143507,
+                "token": 134217734,
+                "typeIndex": 56092,
+                "name": "shortNameHash",
+                "type": {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              },
+              {
+                "nameIndex": 386149,
+                "token": 134217735,
+                "typeIndex": 56092,
+                "name": "nameHash",
+                "type": {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              },
+              {
+                "nameIndex": 68170,
+                "token": 134217736,
+                "typeIndex": 66583,
+                "name": "length",
+                "type": {
+                  "index": 66583,
+                  "kind": "R4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17500,
+                  "name": "Single",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              },
+              {
+                "nameIndex": 16784,
+                "token": 134217737,
+                "typeIndex": 66583,
+                "name": "speed",
+                "type": {
+                  "index": 66583,
+                  "kind": "R4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17500,
+                  "name": "Single",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": "0x6C2030"
+          },
+          {
+            "nameIndex": 3996954,
+            "declaringType": 32981,
+            "returnType": 41695,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205876,
+            "genericContainerIndex": -1,
+            "token": 100663301,
+            "flags": 134,
+            "iflags": 0,
+            "slot": 65535,
+            "parameterCount": 1,
+            "name": "IsName",
+            "return": {
+              "index": 41695,
+              "kind": "BOOLEAN",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17388,
+              "name": "Boolean",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 12241,
+                "token": 134217738,
+                "typeIndex": 67908,
+                "name": "name",
+                "type": {
+                  "index": 67908,
+                  "kind": "STRING",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "typeDefinitionIndex": 17339,
+                  "name": "String",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": "0x6C2060"
+          }
+        ],
+        "parentType": {
+          "index": 71269,
+          "kind": "CLASS",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": false,
+          "typeDefinitionIndex": 17680,
+          "name": "ValueType",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        },
+        "interfaces": [],
+        "genericParameters": [],
+        "nativeDefinitionSizes": {
+          "instance_size": 44,
+          "native_size": 28,
+          "static_fields_size": 0,
+          "thread_static_fields_size": 0
+        },
+        "properties": [],
+        "events": []
+      },
+      {
+        "typeDefinitionIndex": 32982,
+        "nameIndex": 4238702,
+        "namespaceIndex": 16,
+        "byvalTypeIndex": 55241,
+        "declaringTypeIndex": -1,
+        "parentIndex": -1,
+        "genericContainerIndex": -1,
+        "flags": 1048737,
+        "fieldStart": -1,
+        "methodStart": -1,
+        "eventStart": -1,
+        "propertyStart": -1,
+        "nestedTypesStart": -1,
+        "interfacesStart": -1,
+        "vtableStart": -1,
+        "interfaceOffsetsStart": -1,
+        "method_count": 0,
+        "property_count": 0,
+        "field_count": 0,
+        "event_count": 0,
+        "nested_type_count": 0,
+        "vtable_count": 0,
+        "interfaces_count": 0,
+        "interface_offsets_count": 0,
+        "bitfield": 3072,
+        "token": 33554438,
+        "name": "IStateBehaviour",
+        "namespace": "",
+        "imageIndex": 133,
+        "fields": [],
+        "methods": [],
+        "parentType": null,
+        "interfaces": [],
+        "genericParameters": [],
+        "nativeDefinitionSizes": {
+          "instance_size": 0,
+          "native_size": -1,
+          "static_fields_size": 0,
+          "thread_static_fields_size": 0
+        },
+        "properties": [],
+        "events": []
+      },
+      {
+        "typeDefinitionIndex": 32983,
+        "nameIndex": 4238718,
+        "namespaceIndex": 16,
+        "byvalTypeIndex": 53390,
+        "declaringTypeIndex": -1,
+        "parentIndex": -1,
+        "genericContainerIndex": -1,
+        "flags": 1048737,
+        "fieldStart": -1,
+        "methodStart": 213673,
+        "eventStart": -1,
+        "propertyStart": 36916,
+        "nestedTypesStart": -1,
+        "interfacesStart": 12604,
+        "vtableStart": -1,
+        "interfaceOffsetsStart": -1,
+        "method_count": 59,
+        "property_count": 12,
+        "field_count": 0,
+        "event_count": 0,
+        "nested_type_count": 0,
+        "vtable_count": 0,
+        "interfaces_count": 1,
+        "interface_offsets_count": 0,
+        "bitfield": 3072,
+        "token": 33554439,
+        "name": "IAnimator",
+        "namespace": "",
+        "imageIndex": 133,
+        "fields": [],
+        "methods": [
+          {
+            "nameIndex": 87150,
+            "declaringType": 32983,
+            "returnType": 67908,
+            "returnParameterToken": 134217728,
+            "parameterStart": -1,
+            "genericContainerIndex": -1,
+            "token": 100663302,
+            "flags": 3526,
+            "iflags": 0,
+            "slot": 0,
+            "parameterCount": 0,
+            "name": "get_name",
+            "return": {
+              "index": 67908,
+              "kind": "STRING",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "typeDefinitionIndex": 17339,
+              "name": "String",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 9333,
+            "declaringType": 32983,
+            "returnType": 41695,
+            "returnParameterToken": 134217728,
+            "parameterStart": -1,
+            "genericContainerIndex": -1,
+            "token": 100663303,
+            "flags": 3526,
+            "iflags": 0,
+            "slot": 1,
+            "parameterCount": 0,
+            "name": "get_enabled",
+            "return": {
+              "index": 41695,
+              "kind": "BOOLEAN",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17388,
+              "name": "Boolean",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 367574,
+            "declaringType": 32983,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205877,
+            "genericContainerIndex": -1,
+            "token": 100663304,
+            "flags": 3526,
+            "iflags": 0,
+            "slot": 2,
+            "parameterCount": 1,
+            "name": "set_enabled",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 97,
+                "token": 134217739,
+                "typeIndex": 41695,
+                "name": "value",
+                "type": {
+                  "index": 41695,
+                  "kind": "BOOLEAN",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17388,
+                  "name": "Boolean",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 806975,
+            "declaringType": 32983,
+            "returnType": 65059,
+            "returnParameterToken": 134217728,
+            "parameterStart": -1,
+            "genericContainerIndex": -1,
+            "token": 100663305,
+            "flags": 3526,
+            "iflags": 0,
+            "slot": 3,
+            "parameterCount": 0,
+            "name": "get_runtimeAnimatorController",
+            "return": {
+              "index": 65059,
+              "kind": "CLASS",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "typeDefinitionIndex": 30829,
+              "name": "RuntimeAnimatorController",
+              "namespace": "UnityEngine",
+              "image": "UnityEngine.AnimationModule.dll"
+            },
+            "parameters": [],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807005,
+            "declaringType": 32983,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205878,
+            "genericContainerIndex": -1,
+            "token": 100663306,
+            "flags": 3526,
+            "iflags": 0,
+            "slot": 4,
+            "parameterCount": 1,
+            "name": "set_runtimeAnimatorController",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 97,
+                "token": 134217740,
+                "typeIndex": 65059,
+                "name": "value",
+                "type": {
+                  "index": 65059,
+                  "kind": "CLASS",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "typeDefinitionIndex": 30829,
+                  "name": "RuntimeAnimatorController",
+                  "namespace": "UnityEngine",
+                  "image": "UnityEngine.AnimationModule.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807035,
+            "declaringType": 32983,
+            "returnType": 39516,
+            "returnParameterToken": 134217728,
+            "parameterStart": -1,
+            "genericContainerIndex": -1,
+            "token": 100663307,
+            "flags": 3526,
+            "iflags": 0,
+            "slot": 5,
+            "parameterCount": 0,
+            "name": "get_updateMode",
+            "return": {
+              "index": 39516,
+              "kind": "VALUETYPE",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 30811,
+              "name": "AnimatorUpdateMode",
+              "namespace": "UnityEngine",
+              "image": "UnityEngine.AnimationModule.dll"
+            },
+            "parameters": [],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807050,
+            "declaringType": 32983,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205879,
+            "genericContainerIndex": -1,
+            "token": 100663308,
+            "flags": 3526,
+            "iflags": 0,
+            "slot": 6,
+            "parameterCount": 1,
+            "name": "set_updateMode",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 97,
+                "token": 134217741,
+                "typeIndex": 39516,
+                "name": "value",
+                "type": {
+                  "index": 39516,
+                  "kind": "VALUETYPE",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 30811,
+                  "name": "AnimatorUpdateMode",
+                  "namespace": "UnityEngine",
+                  "image": "UnityEngine.AnimationModule.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807065,
+            "declaringType": 32983,
+            "returnType": 39474,
+            "returnParameterToken": 134217728,
+            "parameterStart": -1,
+            "genericContainerIndex": -1,
+            "token": 100663309,
+            "flags": 3526,
+            "iflags": 0,
+            "slot": 7,
+            "parameterCount": 0,
+            "name": "get_cullingMode",
+            "return": {
+              "index": 39474,
+              "kind": "VALUETYPE",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 30810,
+              "name": "AnimatorCullingMode",
+              "namespace": "UnityEngine",
+              "image": "UnityEngine.AnimationModule.dll"
+            },
+            "parameters": [],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807081,
+            "declaringType": 32983,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205880,
+            "genericContainerIndex": -1,
+            "token": 100663310,
+            "flags": 3526,
+            "iflags": 0,
+            "slot": 8,
+            "parameterCount": 1,
+            "name": "set_cullingMode",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 97,
+                "token": 134217742,
+                "typeIndex": 39474,
+                "name": "value",
+                "type": {
+                  "index": 39474,
+                  "kind": "VALUETYPE",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 30810,
+                  "name": "AnimatorCullingMode",
+                  "namespace": "UnityEngine",
+                  "image": "UnityEngine.AnimationModule.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807097,
+            "declaringType": 32983,
+            "returnType": 56092,
+            "returnParameterToken": 134217728,
+            "parameterStart": -1,
+            "genericContainerIndex": -1,
+            "token": 100663311,
+            "flags": 3526,
+            "iflags": 0,
+            "slot": 9,
+            "parameterCount": 0,
+            "name": "get_layerCount",
+            "return": {
+              "index": 56092,
+              "kind": "I4",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17452,
+              "name": "Int32",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807112,
+            "declaringType": 32983,
+            "returnType": 66583,
+            "returnParameterToken": 134217728,
+            "parameterStart": -1,
+            "genericContainerIndex": -1,
+            "token": 100663312,
+            "flags": 3526,
+            "iflags": 0,
+            "slot": 10,
+            "parameterCount": 0,
+            "name": "get_speed",
+            "return": {
+              "index": 66583,
+              "kind": "R4",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17500,
+              "name": "Single",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807122,
+            "declaringType": 32983,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205881,
+            "genericContainerIndex": -1,
+            "token": 100663313,
+            "flags": 3526,
+            "iflags": 0,
+            "slot": 11,
+            "parameterCount": 1,
+            "name": "set_speed",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 97,
+                "token": 134217743,
+                "typeIndex": 66583,
+                "name": "value",
+                "type": {
+                  "index": 66583,
+                  "kind": "R4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17500,
+                  "name": "Single",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807211,
+            "declaringType": 32983,
+            "returnType": 56092,
+            "returnParameterToken": 134217728,
+            "parameterStart": -1,
+            "genericContainerIndex": -1,
+            "token": 100663314,
+            "flags": 3526,
+            "iflags": 0,
+            "slot": 12,
+            "parameterCount": 0,
+            "name": "get_parameterCount",
+            "return": {
+              "index": 56092,
+              "kind": "I4",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17452,
+              "name": "Int32",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807230,
+            "declaringType": 32983,
+            "returnType": 71377,
+            "returnParameterToken": 134217728,
+            "parameterStart": -1,
+            "genericContainerIndex": -1,
+            "token": 100663315,
+            "flags": 3526,
+            "iflags": 0,
+            "slot": 13,
+            "parameterCount": 0,
+            "name": "get_deltaPosition",
+            "return": {
+              "index": 71377,
+              "kind": "VALUETYPE",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 23569,
+              "name": "Vector3",
+              "namespace": "UnityEngine",
+              "image": "UnityEngine.CoreModule.dll"
+            },
+            "parameters": [],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807248,
+            "declaringType": 32983,
+            "returnType": 63262,
+            "returnParameterToken": 134217728,
+            "parameterStart": -1,
+            "genericContainerIndex": -1,
+            "token": 100663316,
+            "flags": 3526,
+            "iflags": 0,
+            "slot": 14,
+            "parameterCount": 0,
+            "name": "get_deltaRotation",
+            "return": {
+              "index": 63262,
+              "kind": "VALUETYPE",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 23570,
+              "name": "Quaternion",
+              "namespace": "UnityEngine",
+              "image": "UnityEngine.CoreModule.dll"
+            },
+            "parameters": [],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807466,
+            "declaringType": 32983,
+            "returnType": 40459,
+            "returnParameterToken": 134217728,
+            "parameterStart": -1,
+            "genericContainerIndex": -1,
+            "token": 100663317,
+            "flags": 3526,
+            "iflags": 0,
+            "slot": 15,
+            "parameterCount": 0,
+            "name": "get_avatar",
+            "return": {
+              "index": 40459,
+              "kind": "CLASS",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "typeDefinitionIndex": 30820,
+              "name": "Avatar",
+              "namespace": "UnityEngine",
+              "image": "UnityEngine.AnimationModule.dll"
+            },
+            "parameters": [],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807477,
+            "declaringType": 32983,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205882,
+            "genericContainerIndex": -1,
+            "token": 100663318,
+            "flags": 3526,
+            "iflags": 0,
+            "slot": 16,
+            "parameterCount": 1,
+            "name": "set_avatar",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 97,
+                "token": 134217744,
+                "typeIndex": 40459,
+                "name": "value",
+                "type": {
+                  "index": 40459,
+                  "kind": "CLASS",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "typeDefinitionIndex": 30820,
+                  "name": "Avatar",
+                  "namespace": "UnityEngine",
+                  "image": "UnityEngine.AnimationModule.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 803026,
+            "declaringType": 32983,
+            "returnType": 39489,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205883,
+            "genericContainerIndex": -1,
+            "token": 100663319,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 17,
+            "parameterCount": 1,
+            "name": "GetParameter",
+            "return": {
+              "index": 39489,
+              "kind": "VALUETYPE",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 32980,
+              "name": "AnimatorParameterInfo",
+              "namespace": "",
+              "image": "AnimationSystem.Types.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 803011,
+                "token": 134217745,
+                "typeIndex": 56092,
+                "name": "parameterIndex",
+                "type": {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807132,
+            "declaringType": 32983,
+            "returnType": 56092,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205884,
+            "genericContainerIndex": -1,
+            "token": 100663320,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 18,
+            "parameterCount": 1,
+            "name": "GetParameterNameHash",
+            "return": {
+              "index": 56092,
+              "kind": "I4",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17452,
+              "name": "Int32",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 803011,
+                "token": 134217746,
+                "typeIndex": 56092,
+                "name": "parameterIndex",
+                "type": {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807153,
+            "declaringType": 32983,
+            "returnType": 39462,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205885,
+            "genericContainerIndex": -1,
+            "token": 100663321,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 19,
+            "parameterCount": 1,
+            "name": "GetParameterType",
+            "return": {
+              "index": 39462,
+              "kind": "VALUETYPE",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 30808,
+              "name": "AnimatorControllerParameterType",
+              "namespace": "UnityEngine",
+              "image": "UnityEngine.AnimationModule.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 803011,
+                "token": 134217747,
+                "typeIndex": 56092,
+                "name": "parameterIndex",
+                "type": {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 808212,
+            "declaringType": 32983,
+            "returnType": 41695,
+            "returnParameterToken": 134217728,
+            "parameterStart": -1,
+            "genericContainerIndex": -1,
+            "token": 100663322,
+            "flags": 3526,
+            "iflags": 0,
+            "slot": 20,
+            "parameterCount": 0,
+            "name": "get_keepAnimatorControllerStateOnDisable",
+            "return": {
+              "index": 41695,
+              "kind": "BOOLEAN",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17388,
+              "name": "Boolean",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 808253,
+            "declaringType": 32983,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205886,
+            "genericContainerIndex": -1,
+            "token": 100663323,
+            "flags": 3526,
+            "iflags": 0,
+            "slot": 21,
+            "parameterCount": 1,
+            "name": "set_keepAnimatorControllerStateOnDisable",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 97,
+                "token": 134217748,
+                "typeIndex": 41695,
+                "name": "value",
+                "type": {
+                  "index": 41695,
+                  "kind": "BOOLEAN",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17388,
+                  "name": "Boolean",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807502,
+            "declaringType": 32983,
+            "returnType": 56092,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205887,
+            "genericContainerIndex": -1,
+            "token": 100663324,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 22,
+            "parameterCount": 1,
+            "name": "StringToHash",
+            "return": {
+              "index": 56092,
+              "kind": "I4",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17452,
+              "name": "Int32",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 807488,
+                "token": 134217749,
+                "typeIndex": 67908,
+                "name": "parameterName",
+                "type": {
+                  "index": 67908,
+                  "kind": "STRING",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "typeDefinitionIndex": 17339,
+                  "name": "String",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807533,
+            "declaringType": 32983,
+            "returnType": 41695,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205888,
+            "genericContainerIndex": -1,
+            "token": 100663325,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 23,
+            "parameterCount": 1,
+            "name": "IsParameterControlledByCurve",
+            "return": {
+              "index": 41695,
+              "kind": "BOOLEAN",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17388,
+              "name": "Boolean",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 807515,
+                "token": 134217750,
+                "typeIndex": 56092,
+                "name": "parameterNameHash",
+                "type": {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807562,
+            "declaringType": 32983,
+            "returnType": 67908,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205889,
+            "genericContainerIndex": -1,
+            "token": 100663326,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 24,
+            "parameterCount": 1,
+            "name": "GetParameterName",
+            "return": {
+              "index": 67908,
+              "kind": "STRING",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "typeDefinitionIndex": 17339,
+              "name": "String",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 376981,
+                "token": 134217751,
+                "typeIndex": 56092,
+                "name": "hash",
+                "type": {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 160588,
+            "declaringType": 32983,
+            "returnType": 67908,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205890,
+            "genericContainerIndex": -1,
+            "token": 100663327,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 25,
+            "parameterCount": 1,
+            "name": "GetStateName",
+            "return": {
+              "index": 67908,
+              "kind": "STRING",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "typeDefinitionIndex": 17339,
+              "name": "String",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 402764,
+                "token": 134217752,
+                "typeIndex": 33531,
+                "name": "stateInfo",
+                "type": {
+                  "index": 33531,
+                  "kind": "VALUETYPE",
+                  "attrs": "0x0001",
+                  "byref": true,
+                  "valuetype": false,
+                  "typeDefinitionIndex": 32981,
+                  "name": "AnimatorStateInfoWrapper",
+                  "namespace": "",
+                  "image": "AnimationSystem.Types.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807595,
+            "declaringType": 32983,
+            "returnType": 41695,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205891,
+            "genericContainerIndex": -1,
+            "token": 100663328,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 26,
+            "parameterCount": 1,
+            "name": "IsInTransition",
+            "return": {
+              "index": 41695,
+              "kind": "BOOLEAN",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17388,
+              "name": "Boolean",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 376232,
+                "token": 134217753,
+                "typeIndex": 56092,
+                "name": "layerIndex",
+                "type": {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807697,
+            "declaringType": 32983,
+            "returnType": 39503,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205892,
+            "genericContainerIndex": -1,
+            "token": 100663329,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 27,
+            "parameterCount": 1,
+            "name": "GetNextAnimatorStateInfo",
+            "return": {
+              "index": 39503,
+              "kind": "VALUETYPE",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 32981,
+              "name": "AnimatorStateInfoWrapper",
+              "namespace": "",
+              "image": "AnimationSystem.Types.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 376232,
+                "token": 134217754,
+                "typeIndex": 56092,
+                "name": "layerIndex",
+                "type": {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807722,
+            "declaringType": 32983,
+            "returnType": 39503,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205893,
+            "genericContainerIndex": -1,
+            "token": 100663330,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 28,
+            "parameterCount": 1,
+            "name": "GetCurrentAnimatorStateInfo",
+            "return": {
+              "index": 39503,
+              "kind": "VALUETYPE",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 32981,
+              "name": "AnimatorStateInfoWrapper",
+              "namespace": "",
+              "image": "AnimationSystem.Types.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 376232,
+                "token": 134217755,
+                "typeIndex": 56092,
+                "name": "layerIndex",
+                "type": {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807858,
+            "declaringType": 32983,
+            "returnType": 35343,
+            "returnParameterToken": 134217728,
+            "parameterStart": -1,
+            "genericContainerIndex": 5357,
+            "token": 100663331,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 29,
+            "parameterCount": 0,
+            "name": "GetBehaviours",
+            "return": {
+              "index": 35343,
+              "kind": "SZARRAY",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "element": {
+                "index": 1421,
+                "kind": "MVAR",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "genericParameterIndex": 7856,
+                "genericParameter": {
+                  "name": "T",
+                  "ordinal": 0,
+                  "flags": 0,
+                  "ownerContainerIndex": 5357
+                }
+              }
+            },
+            "parameters": [],
+            "genericParameters": [
+              {
+                "genericParameterIndex": 7856,
+                "ownerIndex": 5357,
+                "nameIndex": 40413,
+                "constraintsStart": 4894,
+                "constraintsCount": 1,
+                "num": 0,
+                "flags": 0,
+                "name": "T",
+                "constraints": [
+                  {
+                    "index": 55241,
+                    "kind": "CLASS",
+                    "attrs": "0x0000",
+                    "byref": false,
+                    "valuetype": false,
+                    "typeDefinitionIndex": 32982,
+                    "name": "IStateBehaviour",
+                    "namespace": "",
+                    "image": "AnimationSystem.Types.dll"
+                  }
+                ]
+              }
+            ],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807884,
+            "declaringType": 32983,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205894,
+            "genericContainerIndex": 5358,
+            "token": 100663332,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 30,
+            "parameterCount": 1,
+            "name": "GetBehavioursNonAlloc",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 807872,
+                "token": 134217756,
+                "typeIndex": 24152,
+                "name": "resultsList",
+                "type": {
+                  "index": 24152,
+                  "kind": "GENERICINST",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "definition": {
+                    "index": 57839,
+                    "kind": "CLASS",
+                    "attrs": "0x0000",
+                    "byref": false,
+                    "valuetype": false,
+                    "typeDefinitionIndex": 18795,
+                    "name": "List`1",
+                    "namespace": "System.Collections.Generic",
+                    "image": "mscorlib.dll"
+                  },
+                  "arguments": [
+                    {
+                      "index": 1422,
+                      "kind": "MVAR",
+                      "attrs": "0x0000",
+                      "byref": false,
+                      "valuetype": false,
+                      "genericParameterIndex": 7857,
+                      "genericParameter": {
+                        "name": "T",
+                        "ordinal": 0,
+                        "flags": 0,
+                        "ownerContainerIndex": 5358
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "genericParameters": [
+              {
+                "genericParameterIndex": 7857,
+                "ownerIndex": 5358,
+                "nameIndex": 40413,
+                "constraintsStart": 4895,
+                "constraintsCount": 1,
+                "num": 0,
+                "flags": 0,
+                "name": "T",
+                "constraints": [
+                  {
+                    "index": 55241,
+                    "kind": "CLASS",
+                    "attrs": "0x0000",
+                    "byref": false,
+                    "valuetype": false,
+                    "typeDefinitionIndex": 32982,
+                    "name": "IStateBehaviour",
+                    "namespace": "",
+                    "image": "AnimationSystem.Types.dll"
+                  }
+                ]
+              }
+            ],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 376723,
+            "declaringType": 32983,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205895,
+            "genericContainerIndex": -1,
+            "token": 100663333,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 31,
+            "parameterCount": 2,
+            "name": "SetLayerWeight",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 376232,
+                "token": 134217757,
+                "typeIndex": 56092,
+                "name": "layerIndex",
+                "type": {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              },
+              {
+                "nameIndex": 137459,
+                "token": 134217758,
+                "typeIndex": 66583,
+                "name": "weight",
+                "type": {
+                  "index": 66583,
+                  "kind": "R4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17500,
+                  "name": "Single",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 377027,
+            "declaringType": 32983,
+            "returnType": 66583,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205897,
+            "genericContainerIndex": -1,
+            "token": 100663334,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 32,
+            "parameterCount": 1,
+            "name": "GetLayerWeight",
+            "return": {
+              "index": 66583,
+              "kind": "R4",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17500,
+              "name": "Single",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 376232,
+                "token": 134217759,
+                "typeIndex": 56092,
+                "name": "layerIndex",
+                "type": {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807906,
+            "declaringType": 32983,
+            "returnType": 56092,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205898,
+            "genericContainerIndex": -1,
+            "token": 100663335,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 33,
+            "parameterCount": 1,
+            "name": "GetLayerIndex",
+            "return": {
+              "index": 56092,
+              "kind": "I4",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17452,
+              "name": "Int32",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 376746,
+                "token": 134217760,
+                "typeIndex": 67908,
+                "name": "layerName",
+                "type": {
+                  "index": 67908,
+                  "kind": "STRING",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "typeDefinitionIndex": 17339,
+                  "name": "String",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807920,
+            "declaringType": 32983,
+            "returnType": 67908,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205899,
+            "genericContainerIndex": -1,
+            "token": 100663336,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 34,
+            "parameterCount": 1,
+            "name": "GetLayerName",
+            "return": {
+              "index": 67908,
+              "kind": "STRING",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "typeDefinitionIndex": 17339,
+              "name": "String",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 376232,
+                "token": 134217761,
+                "typeIndex": 56092,
+                "name": "layerIndex",
+                "type": {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807933,
+            "declaringType": 32983,
+            "returnType": 66583,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205900,
+            "genericContainerIndex": -1,
+            "token": 100663337,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 35,
+            "parameterCount": 1,
+            "name": "GetCurrentTransitionStartOffset",
+            "return": {
+              "index": 66583,
+              "kind": "R4",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17500,
+              "name": "Single",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 376232,
+                "token": 134217762,
+                "typeIndex": 56092,
+                "name": "layerIndex",
+                "type": {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807669,
+            "declaringType": 32983,
+            "returnType": 66583,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205901,
+            "genericContainerIndex": -1,
+            "token": 100663338,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 36,
+            "parameterCount": 1,
+            "name": "GetTransitionNormalizedTime",
+            "return": {
+              "index": 66583,
+              "kind": "R4",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17500,
+              "name": "Single",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 376232,
+                "token": 134217763,
+                "typeIndex": 56092,
+                "name": "layerIndex",
+                "type": {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807965,
+            "declaringType": 32983,
+            "returnType": 66583,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205902,
+            "genericContainerIndex": -1,
+            "token": 100663339,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 37,
+            "parameterCount": 1,
+            "name": "GetFloat",
+            "return": {
+              "index": 66583,
+              "kind": "R4",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17500,
+              "name": "Single",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 807515,
+                "token": 134217764,
+                "typeIndex": 56092,
+                "name": "parameterNameHash",
+                "type": {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807965,
+            "declaringType": 32983,
+            "returnType": 66583,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205903,
+            "genericContainerIndex": -1,
+            "token": 100663340,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 38,
+            "parameterCount": 1,
+            "name": "GetFloat",
+            "return": {
+              "index": 66583,
+              "kind": "R4",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17500,
+              "name": "Single",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 807488,
+                "token": 134217765,
+                "typeIndex": 67908,
+                "name": "parameterName",
+                "type": {
+                  "index": 67908,
+                  "kind": "STRING",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "typeDefinitionIndex": 17339,
+                  "name": "String",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807974,
+            "declaringType": 32983,
+            "returnType": 56092,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205904,
+            "genericContainerIndex": -1,
+            "token": 100663341,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 39,
+            "parameterCount": 1,
+            "name": "GetInteger",
+            "return": {
+              "index": 56092,
+              "kind": "I4",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17452,
+              "name": "Int32",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 807515,
+                "token": 134217766,
+                "typeIndex": 56092,
+                "name": "parameterNameHash",
+                "type": {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807974,
+            "declaringType": 32983,
+            "returnType": 56092,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205905,
+            "genericContainerIndex": -1,
+            "token": 100663342,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 40,
+            "parameterCount": 1,
+            "name": "GetInteger",
+            "return": {
+              "index": 56092,
+              "kind": "I4",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17452,
+              "name": "Int32",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 807488,
+                "token": 134217767,
+                "typeIndex": 67908,
+                "name": "parameterName",
+                "type": {
+                  "index": 67908,
+                  "kind": "STRING",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "typeDefinitionIndex": 17339,
+                  "name": "String",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 42033,
+            "declaringType": 32983,
+            "returnType": 41695,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205906,
+            "genericContainerIndex": -1,
+            "token": 100663343,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 41,
+            "parameterCount": 1,
+            "name": "GetBool",
+            "return": {
+              "index": 41695,
+              "kind": "BOOLEAN",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17388,
+              "name": "Boolean",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 807515,
+                "token": 134217768,
+                "typeIndex": 56092,
+                "name": "parameterNameHash",
+                "type": {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 42033,
+            "declaringType": 32983,
+            "returnType": 41695,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205907,
+            "genericContainerIndex": -1,
+            "token": 100663344,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 42,
+            "parameterCount": 1,
+            "name": "GetBool",
+            "return": {
+              "index": 41695,
+              "kind": "BOOLEAN",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17388,
+              "name": "Boolean",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 807488,
+                "token": 134217769,
+                "typeIndex": 67908,
+                "name": "parameterName",
+                "type": {
+                  "index": 67908,
+                  "kind": "STRING",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "typeDefinitionIndex": 17339,
+                  "name": "String",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 522436,
+            "declaringType": 32983,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205908,
+            "genericContainerIndex": -1,
+            "token": 100663345,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 43,
+            "parameterCount": 2,
+            "name": "SetBool",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 807985,
+                "token": 134217770,
+                "typeIndex": 67908,
+                "name": "valueName",
+                "type": {
+                  "index": 67908,
+                  "kind": "STRING",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "typeDefinitionIndex": 17339,
+                  "name": "String",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              },
+              {
+                "nameIndex": 97,
+                "token": 134217771,
+                "typeIndex": 41695,
+                "name": "value",
+                "type": {
+                  "index": 41695,
+                  "kind": "BOOLEAN",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17388,
+                  "name": "Boolean",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 522436,
+            "declaringType": 32983,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205910,
+            "genericContainerIndex": -1,
+            "token": 100663346,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 44,
+            "parameterCount": 2,
+            "name": "SetBool",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 807995,
+                "token": 134217772,
+                "typeIndex": 56092,
+                "name": "valueNameHash",
+                "type": {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              },
+              {
+                "nameIndex": 97,
+                "token": 134217773,
+                "typeIndex": 41695,
+                "name": "value",
+                "type": {
+                  "index": 41695,
+                  "kind": "BOOLEAN",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17388,
+                  "name": "Boolean",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 808009,
+            "declaringType": 32983,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205912,
+            "genericContainerIndex": -1,
+            "token": 100663347,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 45,
+            "parameterCount": 2,
+            "name": "SetInteger",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 807995,
+                "token": 134217774,
+                "typeIndex": 56092,
+                "name": "valueNameHash",
+                "type": {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              },
+              {
+                "nameIndex": 97,
+                "token": 134217775,
+                "typeIndex": 56092,
+                "name": "value",
+                "type": {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 808009,
+            "declaringType": 32983,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205914,
+            "genericContainerIndex": -1,
+            "token": 100663348,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 46,
+            "parameterCount": 2,
+            "name": "SetInteger",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 807985,
+                "token": 134217776,
+                "typeIndex": 67908,
+                "name": "valueName",
+                "type": {
+                  "index": 67908,
+                  "kind": "STRING",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "typeDefinitionIndex": 17339,
+                  "name": "String",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              },
+              {
+                "nameIndex": 97,
+                "token": 134217777,
+                "typeIndex": 56092,
+                "name": "value",
+                "type": {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 808020,
+            "declaringType": 32983,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205916,
+            "genericContainerIndex": -1,
+            "token": 100663349,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 47,
+            "parameterCount": 2,
+            "name": "SetFloat",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 807995,
+                "token": 134217778,
+                "typeIndex": 56092,
+                "name": "valueNameHash",
+                "type": {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              },
+              {
+                "nameIndex": 97,
+                "token": 134217779,
+                "typeIndex": 66583,
+                "name": "value",
+                "type": {
+                  "index": 66583,
+                  "kind": "R4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17500,
+                  "name": "Single",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 808020,
+            "declaringType": 32983,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205918,
+            "genericContainerIndex": -1,
+            "token": 100663350,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 48,
+            "parameterCount": 2,
+            "name": "SetFloat",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 807985,
+                "token": 134217780,
+                "typeIndex": 67908,
+                "name": "valueName",
+                "type": {
+                  "index": 67908,
+                  "kind": "STRING",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "typeDefinitionIndex": 17339,
+                  "name": "String",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              },
+              {
+                "nameIndex": 97,
+                "token": 134217781,
+                "typeIndex": 66583,
+                "name": "value",
+                "type": {
+                  "index": 66583,
+                  "kind": "R4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17500,
+                  "name": "Single",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 808029,
+            "declaringType": 32983,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205920,
+            "genericContainerIndex": -1,
+            "token": 100663351,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 49,
+            "parameterCount": 1,
+            "name": "SetTrigger",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 808052,
+                "token": 134217782,
+                "typeIndex": 56092,
+                "name": "triggerNameHash",
+                "type": {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 808029,
+            "declaringType": 32983,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205921,
+            "genericContainerIndex": -1,
+            "token": 100663352,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 50,
+            "parameterCount": 1,
+            "name": "SetTrigger",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 808040,
+                "token": 134217783,
+                "typeIndex": 67908,
+                "name": "triggerName",
+                "type": {
+                  "index": 67908,
+                  "kind": "STRING",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "typeDefinitionIndex": 17339,
+                  "name": "String",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 808068,
+            "declaringType": 32983,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205922,
+            "genericContainerIndex": -1,
+            "token": 100663353,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 51,
+            "parameterCount": 1,
+            "name": "ResetTrigger",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 808052,
+                "token": 134217784,
+                "typeIndex": 56092,
+                "name": "triggerNameHash",
+                "type": {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 808068,
+            "declaringType": 32983,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205923,
+            "genericContainerIndex": -1,
+            "token": 100663354,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 52,
+            "parameterCount": 1,
+            "name": "ResetTrigger",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 808040,
+                "token": 134217785,
+                "typeIndex": 67908,
+                "name": "triggerName",
+                "type": {
+                  "index": 67908,
+                  "kind": "STRING",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "typeDefinitionIndex": 17339,
+                  "name": "String",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 11642,
+            "declaringType": 32983,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205924,
+            "genericContainerIndex": -1,
+            "token": 100663355,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 53,
+            "parameterCount": 1,
+            "name": "Update",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 517,
+                "token": 134217786,
+                "typeIndex": 66583,
+                "name": "dt",
+                "type": {
+                  "index": 66583,
+                  "kind": "R4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17500,
+                  "name": "Single",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 467135,
+            "declaringType": 32983,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205925,
+            "genericContainerIndex": -1,
+            "token": 100663356,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 54,
+            "parameterCount": 3,
+            "name": "Play",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 808081,
+                "token": 134217787,
+                "typeIndex": 67908,
+                "name": "stateName",
+                "type": {
+                  "index": 67908,
+                  "kind": "STRING",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "typeDefinitionIndex": 17339,
+                  "name": "String",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              },
+              {
+                "nameIndex": 47371,
+                "token": 134217788,
+                "typeIndex": 56092,
+                "name": "layer",
+                "type": {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              },
+              {
+                "nameIndex": 668921,
+                "token": 134217789,
+                "typeIndex": 66583,
+                "name": "normalizedTime",
+                "type": {
+                  "index": 66583,
+                  "kind": "R4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17500,
+                  "name": "Single",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 467135,
+            "declaringType": 32983,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205928,
+            "genericContainerIndex": -1,
+            "token": 100663357,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 55,
+            "parameterCount": 3,
+            "name": "Play",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 808091,
+                "token": 134217790,
+                "typeIndex": 56092,
+                "name": "stateNameHash",
+                "type": {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              },
+              {
+                "nameIndex": 47371,
+                "token": 134217791,
+                "typeIndex": 56092,
+                "name": "layer",
+                "type": {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              },
+              {
+                "nameIndex": 668921,
+                "token": 134217792,
+                "typeIndex": 66583,
+                "name": "normalizedTime",
+                "type": {
+                  "index": 66583,
+                  "kind": "R4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17500,
+                  "name": "Single",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 808105,
+            "declaringType": 32983,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": -1,
+            "genericContainerIndex": -1,
+            "token": 100663358,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 56,
+            "parameterCount": 0,
+            "name": "RebindBones",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 19086,
+            "declaringType": 32983,
+            "returnType": 41695,
+            "returnParameterToken": 134217728,
+            "parameterStart": -1,
+            "genericContainerIndex": -1,
+            "token": 100663359,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 57,
+            "parameterCount": 0,
+            "name": "Reset",
+            "return": {
+              "index": 41695,
+              "kind": "BOOLEAN",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17388,
+              "name": "Boolean",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 376643,
+            "declaringType": 32983,
+            "returnType": 41695,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205931,
+            "genericContainerIndex": -1,
+            "token": 100663360,
+            "flags": 1478,
+            "iflags": 0,
+            "slot": 58,
+            "parameterCount": 1,
+            "name": "HasParameter",
+            "return": {
+              "index": 41695,
+              "kind": "BOOLEAN",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17388,
+              "name": "Boolean",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 376629,
+                "token": 134217793,
+                "typeIndex": 56092,
+                "name": "parameterHash",
+                "type": {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          }
+        ],
+        "parentType": null,
+        "interfaces": [
+          {
+            "index": 53396,
+            "kind": "CLASS",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": false,
+            "typeDefinitionIndex": 32984,
+            "name": "IAnimatorNotificator",
+            "namespace": "",
+            "image": "AnimationSystem.Types.dll"
+          }
+        ],
+        "genericParameters": [],
+        "nativeDefinitionSizes": {
+          "instance_size": 0,
+          "native_size": -1,
+          "static_fields_size": 0,
+          "thread_static_fields_size": 0
+        },
+        "properties": [
+          {
+            "nameIndex": 12241,
+            "get": 0,
+            "set": -1,
+            "attrs": 0,
+            "token": 385875969,
+            "name": "name"
+          },
+          {
+            "nameIndex": 9345,
+            "get": 1,
+            "set": 2,
+            "attrs": 0,
+            "token": 385875970,
+            "name": "enabled"
+          },
+          {
+            "nameIndex": 808869,
+            "get": 3,
+            "set": 4,
+            "attrs": 0,
+            "token": 385875971,
+            "name": "runtimeAnimatorController"
+          },
+          {
+            "nameIndex": 808895,
+            "get": 5,
+            "set": 6,
+            "attrs": 0,
+            "token": 385875972,
+            "name": "updateMode"
+          },
+          {
+            "nameIndex": 467877,
+            "get": 7,
+            "set": 8,
+            "attrs": 0,
+            "token": 385875973,
+            "name": "cullingMode"
+          },
+          {
+            "nameIndex": 808906,
+            "get": 9,
+            "set": -1,
+            "attrs": 0,
+            "token": 385875974,
+            "name": "layerCount"
+          },
+          {
+            "nameIndex": 16784,
+            "get": 10,
+            "set": 11,
+            "attrs": 0,
+            "token": 385875975,
+            "name": "speed"
+          },
+          {
+            "nameIndex": 808917,
+            "get": 12,
+            "set": -1,
+            "attrs": 0,
+            "token": 385875976,
+            "name": "parameterCount"
+          },
+          {
+            "nameIndex": 808932,
+            "get": 13,
+            "set": -1,
+            "attrs": 0,
+            "token": 385875977,
+            "name": "deltaPosition"
+          },
+          {
+            "nameIndex": 404429,
+            "get": 14,
+            "set": -1,
+            "attrs": 0,
+            "token": 385875978,
+            "name": "deltaRotation"
+          },
+          {
+            "nameIndex": 808946,
+            "get": 15,
+            "set": 16,
+            "attrs": 0,
+            "token": 385875979,
+            "name": "avatar"
+          },
+          {
+            "nameIndex": 808953,
+            "get": 20,
+            "set": 21,
+            "attrs": 0,
+            "token": 385875980,
+            "name": "keepAnimatorControllerStateOnDisable"
+          }
+        ],
+        "events": []
+      },
+      {
+        "typeDefinitionIndex": 32984,
+        "nameIndex": 4238728,
+        "namespaceIndex": 16,
+        "byvalTypeIndex": 53396,
+        "declaringTypeIndex": -1,
+        "parentIndex": -1,
+        "genericContainerIndex": -1,
+        "flags": 1048737,
+        "fieldStart": -1,
+        "methodStart": 213732,
+        "eventStart": 1760,
+        "propertyStart": -1,
+        "nestedTypesStart": -1,
+        "interfacesStart": -1,
+        "vtableStart": -1,
+        "interfaceOffsetsStart": -1,
+        "method_count": 8,
+        "property_count": 0,
+        "field_count": 0,
+        "event_count": 4,
+        "nested_type_count": 0,
+        "vtable_count": 0,
+        "interfaces_count": 0,
+        "interface_offsets_count": 0,
+        "bitfield": 3072,
+        "token": 33554440,
+        "name": "IAnimatorNotificator",
+        "namespace": "",
+        "imageIndex": 133,
+        "fields": [],
+        "methods": [
+          {
+            "nameIndex": 807266,
+            "declaringType": 32984,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205932,
+            "genericContainerIndex": -1,
+            "token": 100663361,
+            "flags": 3526,
+            "iflags": 0,
+            "slot": 0,
+            "parameterCount": 1,
+            "name": "add_OnBoolValueChanged",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 97,
+                "token": 134217794,
+                "typeIndex": 10301,
+                "name": "value",
+                "type": {
+                  "index": 10301,
+                  "kind": "GENERICINST",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "definition": {
+                    "index": 38792,
+                    "kind": "CLASS",
+                    "attrs": "0x0000",
+                    "byref": false,
+                    "valuetype": false,
+                    "typeDefinitionIndex": 17352,
+                    "name": "Action`2",
+                    "namespace": "System",
+                    "image": "mscorlib.dll"
+                  },
+                  "arguments": [
+                    {
+                      "index": 56092,
+                      "kind": "I4",
+                      "attrs": "0x0000",
+                      "byref": false,
+                      "valuetype": true,
+                      "typeDefinitionIndex": 17452,
+                      "name": "Int32",
+                      "namespace": "System",
+                      "image": "mscorlib.dll"
+                    },
+                    {
+                      "index": 41695,
+                      "kind": "BOOLEAN",
+                      "attrs": "0x0000",
+                      "byref": false,
+                      "valuetype": true,
+                      "typeDefinitionIndex": 17388,
+                      "name": "Boolean",
+                      "namespace": "System",
+                      "image": "mscorlib.dll"
+                    }
+                  ]
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807289,
+            "declaringType": 32984,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205933,
+            "genericContainerIndex": -1,
+            "token": 100663362,
+            "flags": 3526,
+            "iflags": 0,
+            "slot": 1,
+            "parameterCount": 1,
+            "name": "remove_OnBoolValueChanged",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 97,
+                "token": 134217795,
+                "typeIndex": 10301,
+                "name": "value",
+                "type": {
+                  "index": 10301,
+                  "kind": "GENERICINST",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "definition": {
+                    "index": 38792,
+                    "kind": "CLASS",
+                    "attrs": "0x0000",
+                    "byref": false,
+                    "valuetype": false,
+                    "typeDefinitionIndex": 17352,
+                    "name": "Action`2",
+                    "namespace": "System",
+                    "image": "mscorlib.dll"
+                  },
+                  "arguments": [
+                    {
+                      "index": 56092,
+                      "kind": "I4",
+                      "attrs": "0x0000",
+                      "byref": false,
+                      "valuetype": true,
+                      "typeDefinitionIndex": 17452,
+                      "name": "Int32",
+                      "namespace": "System",
+                      "image": "mscorlib.dll"
+                    },
+                    {
+                      "index": 41695,
+                      "kind": "BOOLEAN",
+                      "attrs": "0x0000",
+                      "byref": false,
+                      "valuetype": true,
+                      "typeDefinitionIndex": 17388,
+                      "name": "Boolean",
+                      "namespace": "System",
+                      "image": "mscorlib.dll"
+                    }
+                  ]
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807315,
+            "declaringType": 32984,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205934,
+            "genericContainerIndex": -1,
+            "token": 100663363,
+            "flags": 3526,
+            "iflags": 0,
+            "slot": 2,
+            "parameterCount": 1,
+            "name": "add_OnIntegerValueChanged",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 97,
+                "token": 134217796,
+                "typeIndex": 10308,
+                "name": "value",
+                "type": {
+                  "index": 10308,
+                  "kind": "GENERICINST",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "definition": {
+                    "index": 38792,
+                    "kind": "CLASS",
+                    "attrs": "0x0000",
+                    "byref": false,
+                    "valuetype": false,
+                    "typeDefinitionIndex": 17352,
+                    "name": "Action`2",
+                    "namespace": "System",
+                    "image": "mscorlib.dll"
+                  },
+                  "arguments": [
+                    {
+                      "index": 56092,
+                      "kind": "I4",
+                      "attrs": "0x0000",
+                      "byref": false,
+                      "valuetype": true,
+                      "typeDefinitionIndex": 17452,
+                      "name": "Int32",
+                      "namespace": "System",
+                      "image": "mscorlib.dll"
+                    },
+                    {
+                      "index": 56092,
+                      "kind": "I4",
+                      "attrs": "0x0000",
+                      "byref": false,
+                      "valuetype": true,
+                      "typeDefinitionIndex": 17452,
+                      "name": "Int32",
+                      "namespace": "System",
+                      "image": "mscorlib.dll"
+                    }
+                  ]
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807341,
+            "declaringType": 32984,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205935,
+            "genericContainerIndex": -1,
+            "token": 100663364,
+            "flags": 3526,
+            "iflags": 0,
+            "slot": 3,
+            "parameterCount": 1,
+            "name": "remove_OnIntegerValueChanged",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 97,
+                "token": 134217797,
+                "typeIndex": 10308,
+                "name": "value",
+                "type": {
+                  "index": 10308,
+                  "kind": "GENERICINST",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "definition": {
+                    "index": 38792,
+                    "kind": "CLASS",
+                    "attrs": "0x0000",
+                    "byref": false,
+                    "valuetype": false,
+                    "typeDefinitionIndex": 17352,
+                    "name": "Action`2",
+                    "namespace": "System",
+                    "image": "mscorlib.dll"
+                  },
+                  "arguments": [
+                    {
+                      "index": 56092,
+                      "kind": "I4",
+                      "attrs": "0x0000",
+                      "byref": false,
+                      "valuetype": true,
+                      "typeDefinitionIndex": 17452,
+                      "name": "Int32",
+                      "namespace": "System",
+                      "image": "mscorlib.dll"
+                    },
+                    {
+                      "index": 56092,
+                      "kind": "I4",
+                      "attrs": "0x0000",
+                      "byref": false,
+                      "valuetype": true,
+                      "typeDefinitionIndex": 17452,
+                      "name": "Int32",
+                      "namespace": "System",
+                      "image": "mscorlib.dll"
+                    }
+                  ]
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807370,
+            "declaringType": 32984,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205936,
+            "genericContainerIndex": -1,
+            "token": 100663365,
+            "flags": 3526,
+            "iflags": 0,
+            "slot": 4,
+            "parameterCount": 1,
+            "name": "add_OnFloatValueChanged",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 97,
+                "token": 134217798,
+                "typeIndex": 10315,
+                "name": "value",
+                "type": {
+                  "index": 10315,
+                  "kind": "GENERICINST",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "definition": {
+                    "index": 38792,
+                    "kind": "CLASS",
+                    "attrs": "0x0000",
+                    "byref": false,
+                    "valuetype": false,
+                    "typeDefinitionIndex": 17352,
+                    "name": "Action`2",
+                    "namespace": "System",
+                    "image": "mscorlib.dll"
+                  },
+                  "arguments": [
+                    {
+                      "index": 56092,
+                      "kind": "I4",
+                      "attrs": "0x0000",
+                      "byref": false,
+                      "valuetype": true,
+                      "typeDefinitionIndex": 17452,
+                      "name": "Int32",
+                      "namespace": "System",
+                      "image": "mscorlib.dll"
+                    },
+                    {
+                      "index": 66583,
+                      "kind": "R4",
+                      "attrs": "0x0000",
+                      "byref": false,
+                      "valuetype": true,
+                      "typeDefinitionIndex": 17500,
+                      "name": "Single",
+                      "namespace": "System",
+                      "image": "mscorlib.dll"
+                    }
+                  ]
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807394,
+            "declaringType": 32984,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205937,
+            "genericContainerIndex": -1,
+            "token": 100663366,
+            "flags": 3526,
+            "iflags": 0,
+            "slot": 5,
+            "parameterCount": 1,
+            "name": "remove_OnFloatValueChanged",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 97,
+                "token": 134217799,
+                "typeIndex": 10315,
+                "name": "value",
+                "type": {
+                  "index": 10315,
+                  "kind": "GENERICINST",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "definition": {
+                    "index": 38792,
+                    "kind": "CLASS",
+                    "attrs": "0x0000",
+                    "byref": false,
+                    "valuetype": false,
+                    "typeDefinitionIndex": 17352,
+                    "name": "Action`2",
+                    "namespace": "System",
+                    "image": "mscorlib.dll"
+                  },
+                  "arguments": [
+                    {
+                      "index": 56092,
+                      "kind": "I4",
+                      "attrs": "0x0000",
+                      "byref": false,
+                      "valuetype": true,
+                      "typeDefinitionIndex": 17452,
+                      "name": "Int32",
+                      "namespace": "System",
+                      "image": "mscorlib.dll"
+                    },
+                    {
+                      "index": 66583,
+                      "kind": "R4",
+                      "attrs": "0x0000",
+                      "byref": false,
+                      "valuetype": true,
+                      "typeDefinitionIndex": 17500,
+                      "name": "Single",
+                      "namespace": "System",
+                      "image": "mscorlib.dll"
+                    }
+                  ]
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807421,
+            "declaringType": 32984,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205938,
+            "genericContainerIndex": -1,
+            "token": 100663367,
+            "flags": 3526,
+            "iflags": 0,
+            "slot": 6,
+            "parameterCount": 1,
+            "name": "add_OnTriggerChanged",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 97,
+                "token": 134217800,
+                "typeIndex": 10301,
+                "name": "value",
+                "type": {
+                  "index": 10301,
+                  "kind": "GENERICINST",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "definition": {
+                    "index": 38792,
+                    "kind": "CLASS",
+                    "attrs": "0x0000",
+                    "byref": false,
+                    "valuetype": false,
+                    "typeDefinitionIndex": 17352,
+                    "name": "Action`2",
+                    "namespace": "System",
+                    "image": "mscorlib.dll"
+                  },
+                  "arguments": [
+                    {
+                      "index": 56092,
+                      "kind": "I4",
+                      "attrs": "0x0000",
+                      "byref": false,
+                      "valuetype": true,
+                      "typeDefinitionIndex": 17452,
+                      "name": "Int32",
+                      "namespace": "System",
+                      "image": "mscorlib.dll"
+                    },
+                    {
+                      "index": 41695,
+                      "kind": "BOOLEAN",
+                      "attrs": "0x0000",
+                      "byref": false,
+                      "valuetype": true,
+                      "typeDefinitionIndex": 17388,
+                      "name": "Boolean",
+                      "namespace": "System",
+                      "image": "mscorlib.dll"
+                    }
+                  ]
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          },
+          {
+            "nameIndex": 807442,
+            "declaringType": 32984,
+            "returnType": 71712,
+            "returnParameterToken": 134217728,
+            "parameterStart": 205939,
+            "genericContainerIndex": -1,
+            "token": 100663368,
+            "flags": 3526,
+            "iflags": 0,
+            "slot": 7,
+            "parameterCount": 1,
+            "name": "remove_OnTriggerChanged",
+            "return": {
+              "index": 71712,
+              "kind": "VOID",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": true,
+              "typeDefinitionIndex": 17543,
+              "name": "Void",
+              "namespace": "System",
+              "image": "mscorlib.dll"
+            },
+            "parameters": [
+              {
+                "nameIndex": 97,
+                "token": 134217801,
+                "typeIndex": 10301,
+                "name": "value",
+                "type": {
+                  "index": 10301,
+                  "kind": "GENERICINST",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "definition": {
+                    "index": 38792,
+                    "kind": "CLASS",
+                    "attrs": "0x0000",
+                    "byref": false,
+                    "valuetype": false,
+                    "typeDefinitionIndex": 17352,
+                    "name": "Action`2",
+                    "namespace": "System",
+                    "image": "mscorlib.dll"
+                  },
+                  "arguments": [
+                    {
+                      "index": 56092,
+                      "kind": "I4",
+                      "attrs": "0x0000",
+                      "byref": false,
+                      "valuetype": true,
+                      "typeDefinitionIndex": 17452,
+                      "name": "Int32",
+                      "namespace": "System",
+                      "image": "mscorlib.dll"
+                    },
+                    {
+                      "index": 41695,
+                      "kind": "BOOLEAN",
+                      "attrs": "0x0000",
+                      "byref": false,
+                      "valuetype": true,
+                      "typeDefinitionIndex": 17388,
+                      "name": "Boolean",
+                      "namespace": "System",
+                      "image": "mscorlib.dll"
+                    }
+                  ]
+                }
+              }
+            ],
+            "genericParameters": [],
+            "moduleNativeRVA": null
+          }
+        ],
+        "parentType": null,
+        "interfaces": [],
+        "genericParameters": [],
+        "nativeDefinitionSizes": {
+          "instance_size": 0,
+          "native_size": -1,
+          "static_fields_size": 0,
+          "thread_static_fields_size": 0
+        },
+        "properties": [],
+        "events": [
+          {
+            "nameIndex": 808639,
+            "typeIndex": 10301,
+            "add": 0,
+            "remove": 1,
+            "raise": -1,
+            "token": 335544321,
+            "name": "OnBoolValueChanged",
+            "type": {
+              "index": 10301,
+              "kind": "GENERICINST",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "definition": {
+                "index": 38792,
+                "kind": "CLASS",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "typeDefinitionIndex": 17352,
+                "name": "Action`2",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              },
+              "arguments": [
+                {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                },
+                {
+                  "index": 41695,
+                  "kind": "BOOLEAN",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17388,
+                  "name": "Boolean",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              ]
+            }
+          },
+          {
+            "nameIndex": 808658,
+            "typeIndex": 10308,
+            "add": 2,
+            "remove": 3,
+            "raise": -1,
+            "token": 335544322,
+            "name": "OnIntegerValueChanged",
+            "type": {
+              "index": 10308,
+              "kind": "GENERICINST",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "definition": {
+                "index": 38792,
+                "kind": "CLASS",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "typeDefinitionIndex": 17352,
+                "name": "Action`2",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              },
+              "arguments": [
+                {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                },
+                {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              ]
+            }
+          },
+          {
+            "nameIndex": 808680,
+            "typeIndex": 10315,
+            "add": 4,
+            "remove": 5,
+            "raise": -1,
+            "token": 335544323,
+            "name": "OnFloatValueChanged",
+            "type": {
+              "index": 10315,
+              "kind": "GENERICINST",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "definition": {
+                "index": 38792,
+                "kind": "CLASS",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "typeDefinitionIndex": 17352,
+                "name": "Action`2",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              },
+              "arguments": [
+                {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                },
+                {
+                  "index": 66583,
+                  "kind": "R4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17500,
+                  "name": "Single",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              ]
+            }
+          },
+          {
+            "nameIndex": 808700,
+            "typeIndex": 10301,
+            "add": 6,
+            "remove": 7,
+            "raise": -1,
+            "token": 335544324,
+            "name": "OnTriggerChanged",
+            "type": {
+              "index": 10301,
+              "kind": "GENERICINST",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "definition": {
+                "index": 38792,
+                "kind": "CLASS",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "typeDefinitionIndex": 17352,
+                "name": "Action`2",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              },
+              "arguments": [
+                {
+                  "index": 56092,
+                  "kind": "I4",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17452,
+                  "name": "Int32",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                },
+                {
+                  "index": 41695,
+                  "kind": "BOOLEAN",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17388,
+                  "name": "Boolean",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "customAttributes": [
+      {
+        "rangeIndex": 87755,
+        "ownerToken": "0x00000001",
+        "metadataFileOffset": 14722054,
+        "rawBytes": "014b8506600100000816",
+        "attributes": [
+          {
+            "encodedConstructorIndex": "0x6006854B",
+            "methodIndex": 213669,
+            "attributeNamespace": "System.Runtime.CompilerServices",
+            "attributeName": "RefSafetyRulesAttribute",
+            "constructorArguments": [
+              {
+                "kind": "I4",
+                "value": 11
+              }
+            ],
+            "fields": [],
+            "properties": []
+          }
+        ]
+      },
+      {
+        "rangeIndex": 87756,
+        "ownerToken": "0x02000002",
+        "metadataFileOffset": 14722064,
+        "rawBytes": "02b572036049850660000000000000",
+        "attributes": [
+          {
+            "encodedConstructorIndex": "0x600372B5",
+            "methodIndex": 112986,
+            "attributeNamespace": "System.Runtime.CompilerServices",
+            "attributeName": "CompilerGeneratedAttribute",
+            "constructorArguments": [],
+            "fields": [],
+            "properties": []
+          },
+          {
+            "encodedConstructorIndex": "0x60068549",
+            "methodIndex": 213668,
+            "attributeNamespace": "Microsoft.CodeAnalysis",
+            "attributeName": "EmbeddedAttribute",
+            "constructorArguments": [],
+            "fields": [],
+            "properties": []
+          }
+        ]
+      },
+      {
+        "rangeIndex": 87757,
+        "ownerToken": "0x02000003",
+        "metadataFileOffset": 14722079,
+        "rawBytes": "03b5720360498506608735036000000000000001000255c001396204020000020002",
+        "attributes": [
+          {
+            "encodedConstructorIndex": "0x600372B5",
+            "methodIndex": 112986,
+            "attributeNamespace": "System.Runtime.CompilerServices",
+            "attributeName": "CompilerGeneratedAttribute",
+            "constructorArguments": [],
+            "fields": [],
+            "properties": []
+          },
+          {
+            "encodedConstructorIndex": "0x60068549",
+            "methodIndex": 213668,
+            "attributeNamespace": "Microsoft.CodeAnalysis",
+            "attributeName": "EmbeddedAttribute",
+            "constructorArguments": [],
+            "fields": [],
+            "properties": []
+          },
+          {
+            "encodedConstructorIndex": "0x60033587",
+            "methodIndex": 105155,
+            "attributeNamespace": "System",
+            "attributeName": "AttributeUsageAttribute",
+            "constructorArguments": [
+              {
+                "kind": "ENUM",
+                "enumType": {
+                  "index": 40113,
+                  "kind": "VALUETYPE",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 17383,
+                  "name": "AttributeTargets",
+                  "namespace": "System",
+                  "image": "mscorlib.dll"
+                },
+                "value": 2
+              }
+            ],
+            "fields": [],
+            "properties": [
+              {
+                "memberIndex": 0,
+                "memberName": "AllowMultiple",
+                "kind": "BOOLEAN",
+                "value": 0
+              },
+              {
+                "memberIndex": 1,
+                "memberName": "Inherited",
+                "kind": "BOOLEAN",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "rangeIndex": 87758,
+        "ownerToken": "0x02000004",
+        "metadataFileOffset": 14722113,
+        "rawBytes": "0101730360000000",
+        "attributes": [
+          {
+            "encodedConstructorIndex": "0x60037301",
+            "methodIndex": 113024,
+            "attributeNamespace": "System.Runtime.CompilerServices",
+            "attributeName": "IsReadOnlyAttribute",
+            "constructorArguments": [],
+            "fields": [],
+            "properties": []
+          }
+        ]
+      },
+      {
+        "rangeIndex": 87759,
+        "ownerToken": "0x02000005",
+        "metadataFileOffset": 14722121,
+        "rawBytes": "0101730360000000",
+        "attributes": [
+          {
+            "encodedConstructorIndex": "0x60037301",
+            "methodIndex": 113024,
+            "attributeNamespace": "System.Runtime.CompilerServices",
+            "attributeName": "IsReadOnlyAttribute",
+            "constructorArguments": [],
+            "fields": [],
+            "properties": []
+          }
+        ]
+      },
+      {
+        "rangeIndex": 87760,
+        "ownerToken": "0x06000041",
+        "metadataFileOffset": 14722129,
+        "rawBytes": "01b5720360000000",
+        "attributes": [
+          {
+            "encodedConstructorIndex": "0x600372B5",
+            "methodIndex": 112986,
+            "attributeNamespace": "System.Runtime.CompilerServices",
+            "attributeName": "CompilerGeneratedAttribute",
+            "constructorArguments": [],
+            "fields": [],
+            "properties": []
+          }
+        ]
+      },
+      {
+        "rangeIndex": 87761,
+        "ownerToken": "0x06000042",
+        "metadataFileOffset": 14722137,
+        "rawBytes": "01b5720360000000",
+        "attributes": [
+          {
+            "encodedConstructorIndex": "0x600372B5",
+            "methodIndex": 112986,
+            "attributeNamespace": "System.Runtime.CompilerServices",
+            "attributeName": "CompilerGeneratedAttribute",
+            "constructorArguments": [],
+            "fields": [],
+            "properties": []
+          }
+        ]
+      },
+      {
+        "rangeIndex": 87762,
+        "ownerToken": "0x06000043",
+        "metadataFileOffset": 14722145,
+        "rawBytes": "01b5720360000000",
+        "attributes": [
+          {
+            "encodedConstructorIndex": "0x600372B5",
+            "methodIndex": 112986,
+            "attributeNamespace": "System.Runtime.CompilerServices",
+            "attributeName": "CompilerGeneratedAttribute",
+            "constructorArguments": [],
+            "fields": [],
+            "properties": []
+          }
+        ]
+      },
+      {
+        "rangeIndex": 87763,
+        "ownerToken": "0x06000044",
+        "metadataFileOffset": 14722153,
+        "rawBytes": "01b5720360000000",
+        "attributes": [
+          {
+            "encodedConstructorIndex": "0x600372B5",
+            "methodIndex": 112986,
+            "attributeNamespace": "System.Runtime.CompilerServices",
+            "attributeName": "CompilerGeneratedAttribute",
+            "constructorArguments": [],
+            "fields": [],
+            "properties": []
+          }
+        ]
+      },
+      {
+        "rangeIndex": 87764,
+        "ownerToken": "0x06000045",
+        "metadataFileOffset": 14722161,
+        "rawBytes": "01b5720360000000",
+        "attributes": [
+          {
+            "encodedConstructorIndex": "0x600372B5",
+            "methodIndex": 112986,
+            "attributeNamespace": "System.Runtime.CompilerServices",
+            "attributeName": "CompilerGeneratedAttribute",
+            "constructorArguments": [],
+            "fields": [],
+            "properties": []
+          }
+        ]
+      },
+      {
+        "rangeIndex": 87765,
+        "ownerToken": "0x06000046",
+        "metadataFileOffset": 14722169,
+        "rawBytes": "01b5720360000000",
+        "attributes": [
+          {
+            "encodedConstructorIndex": "0x600372B5",
+            "methodIndex": 112986,
+            "attributeNamespace": "System.Runtime.CompilerServices",
+            "attributeName": "CompilerGeneratedAttribute",
+            "constructorArguments": [],
+            "fields": [],
+            "properties": []
+          }
+        ]
+      },
+      {
+        "rangeIndex": 87766,
+        "ownerToken": "0x06000047",
+        "metadataFileOffset": 14722177,
+        "rawBytes": "01b5720360000000",
+        "attributes": [
+          {
+            "encodedConstructorIndex": "0x600372B5",
+            "methodIndex": 112986,
+            "attributeNamespace": "System.Runtime.CompilerServices",
+            "attributeName": "CompilerGeneratedAttribute",
+            "constructorArguments": [],
+            "fields": [],
+            "properties": []
+          }
+        ]
+      },
+      {
+        "rangeIndex": 87767,
+        "ownerToken": "0x06000048",
+        "metadataFileOffset": 14722185,
+        "rawBytes": "01b5720360000000",
+        "attributes": [
+          {
+            "encodedConstructorIndex": "0x600372B5",
+            "methodIndex": 112986,
+            "attributeNamespace": "System.Runtime.CompilerServices",
+            "attributeName": "CompilerGeneratedAttribute",
+            "constructorArguments": [],
+            "fields": [],
+            "properties": []
+          }
+        ]
+      },
+      {
+        "rangeIndex": 87768,
+        "ownerToken": "0x08000018",
+        "metadataFileOffset": 14722193,
+        "rawBytes": "0101730360000000",
+        "attributes": [
+          {
+            "encodedConstructorIndex": "0x60037301",
+            "methodIndex": 113024,
+            "attributeNamespace": "System.Runtime.CompilerServices",
+            "attributeName": "IsReadOnlyAttribute",
+            "constructorArguments": [],
+            "fields": [],
+            "properties": []
+          }
+        ]
+      },
+      {
+        "rangeIndex": 87769,
+        "ownerToken": "0x20000001",
+        "metadataFileOffset": 14722201,
+        "rawBytes": "03fb730360057303603d850360010000081000000102010001000055c0025c9a04",
+        "attributes": [
+          {
+            "encodedConstructorIndex": "0x600373FB",
+            "methodIndex": 113149,
+            "attributeNamespace": "System.Runtime.CompilerServices",
+            "attributeName": "CompilationRelaxationsAttribute",
+            "constructorArguments": [
+              {
+                "kind": "I4",
+                "value": 8
+              }
+            ],
+            "fields": [],
+            "properties": []
+          },
+          {
+            "encodedConstructorIndex": "0x60037305",
+            "methodIndex": 113026,
+            "attributeNamespace": "System.Runtime.CompilerServices",
+            "attributeName": "RuntimeCompatibilityAttribute",
+            "constructorArguments": [],
+            "fields": [],
+            "properties": [
+              {
+                "memberIndex": 0,
+                "memberName": "WrapNonExceptionThrows",
+                "kind": "BOOLEAN",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "encodedConstructorIndex": "0x6003853D",
+            "methodIndex": 115358,
+            "attributeNamespace": "System.Diagnostics",
+            "attributeName": "DebuggableAttribute",
+            "constructorArguments": [
+              {
+                "kind": "ENUM",
+                "enumType": {
+                  "index": 77389,
+                  "kind": "VALUETYPE",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "typeDefinitionIndex": 18666,
+                  "name": "DebuggingModes",
+                  "namespace": "",
+                  "image": "mscorlib.dll",
+                  "declaringType": {
+                    "index": 46293,
+                    "kind": "CLASS",
+                    "attrs": "0x0000",
+                    "byref": false,
+                    "valuetype": false,
+                    "typeDefinitionIndex": 18667,
+                    "name": "DebuggableAttribute",
+                    "namespace": "System.Diagnostics",
+                    "image": "mscorlib.dll"
+                  }
+                },
+                "value": 2
+              }
+            ],
+            "fields": [],
+            "properties": []
+          }
+        ]
+      }
+    ]
+  },
+  "nativeBodies": [
+    {
+      "originalToken": "0x06000001",
+      "nativeRVA": "0x6C2000",
+      "fileOffset": 7080448,
+      "lengthBytes": 3,
+      "bytesHex": "c20000",
+      "sha256": "b6cbececf1b07e74f37d57710c68c31f0b92cb08d51093252b321b07542e177b",
+      "boundaryEvidence": "leaf instruction sequence through RET; next bytes are INT3 padding",
+      "instructions": [
+        {
+          "address": "0x1806C2000",
+          "length": 3,
+          "text": "ret 0",
+          "flow": "Return",
+          "mnemonic": "Ret",
+          "op0Kind": "Immediate16",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000002",
+      "nativeRVA": "0x6C2010",
+      "fileOffset": 7080464,
+      "lengthBytes": 4,
+      "bytesHex": "895110c3",
+      "sha256": "3118e42787a6f4545e3111ffd4f059154e0a2d5899f7b46c609eb89fb299f2b4",
+      "boundaryEvidence": "leaf instruction sequence through RET; next bytes are INT3 padding",
+      "instructions": [
+        {
+          "address": "0x1806C2010",
+          "length": 3,
+          "text": "mov [rcx+10h],edx",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "EDX"
+        },
+        {
+          "address": "0x1806C2013",
+          "length": 1,
+          "text": "ret",
+          "flow": "Return",
+          "mnemonic": "Ret",
+          "op0Kind": "Register",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000003",
+      "nativeRVA": "0x6C2020",
+      "fileOffset": 7080480,
+      "lengthBytes": 7,
+      "bytesHex": "891144894104c3",
+      "sha256": "2e79ad6322af6fdf24fd8f55ff45e3ca1bc06cc52ebdf0ed0ce8938dea5122f1",
+      "boundaryEvidence": "leaf instruction sequence through RET; next bytes are INT3 padding",
+      "instructions": [
+        {
+          "address": "0x1806C2020",
+          "length": 2,
+          "text": "mov [rcx],edx",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "EDX"
+        },
+        {
+          "address": "0x1806C2022",
+          "length": 4,
+          "text": "mov [rcx+4],r8d",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "R8D"
+        },
+        {
+          "address": "0x1806C2026",
+          "length": 1,
+          "text": "ret",
+          "flow": "Return",
+          "mnemonic": "Ret",
+          "op0Kind": "Register",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000004",
+      "nativeRVA": "0x6C2030",
+      "fileOffset": 7080496,
+      "lengthBytes": 48,
+      "bytesHex": "8b442428f30f10442438f30f104c244089410c8b442430894110f30f115104f30f114114f30f114918891144884908c3",
+      "sha256": "a2008020fea0c6bccee19029052ab974517f47de5ddca5a6e42eda94111ac51b",
+      "boundaryEvidence": "leaf instruction sequence through RET; next bytes are INT3 padding",
+      "instructions": [
+        {
+          "address": "0x1806C2030",
+          "length": 4,
+          "text": "mov eax,[rsp+28h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "EAX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": "0x1806C2034",
+          "length": 6,
+          "text": "movss xmm0,dword ptr [rsp+38h]",
+          "flow": "Next",
+          "mnemonic": "Movss",
+          "op0Kind": "Register",
+          "op0Register": "XMM0",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": "0x1806C203A",
+          "length": 6,
+          "text": "movss xmm1,dword ptr [rsp+40h]",
+          "flow": "Next",
+          "mnemonic": "Movss",
+          "op0Kind": "Register",
+          "op0Register": "XMM1",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": "0x1806C2040",
+          "length": 3,
+          "text": "mov [rcx+0Ch],eax",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "EAX"
+        },
+        {
+          "address": "0x1806C2043",
+          "length": 4,
+          "text": "mov eax,[rsp+30h]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "EAX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": "0x1806C2047",
+          "length": 3,
+          "text": "mov [rcx+10h],eax",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "EAX"
+        },
+        {
+          "address": "0x1806C204A",
+          "length": 5,
+          "text": "movss dword ptr [rcx+4],xmm2",
+          "flow": "Next",
+          "mnemonic": "Movss",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "XMM2"
+        },
+        {
+          "address": "0x1806C204F",
+          "length": 5,
+          "text": "movss dword ptr [rcx+14h],xmm0",
+          "flow": "Next",
+          "mnemonic": "Movss",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "XMM0"
+        },
+        {
+          "address": "0x1806C2054",
+          "length": 5,
+          "text": "movss dword ptr [rcx+18h],xmm1",
+          "flow": "Next",
+          "mnemonic": "Movss",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "XMM1"
+        },
+        {
+          "address": "0x1806C2059",
+          "length": 2,
+          "text": "mov [rcx],edx",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "EDX"
+        },
+        {
+          "address": "0x1806C205B",
+          "length": 4,
+          "text": "mov [rcx+8],r9b",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "R9L"
+        },
+        {
+          "address": "0x1806C205F",
+          "length": 1,
+          "text": "ret",
+          "flow": "Return",
+          "mnemonic": "Ret",
+          "op0Kind": "Register",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000005",
+      "nativeRVA": "0x6C2060",
+      "fileOffset": 7080544,
+      "lengthBytes": 51,
+      "bytesHex": "40534883ec20488bc2488bd9488bc833d2e84a35db043b0374113b430c740c3b43100f94c04883c4205bc3b0014883c4205bc3",
+      "sha256": "d571d8ddb162c7c35b2575d540b1a5e06d3f2c4f8e0f0f555093273525efa175",
+      "boundaryEvidence": "exact PE unwind range",
+      "instructions": [
+        {
+          "address": "0x1806C2060",
+          "length": 2,
+          "text": "push rbx",
+          "flow": "Next",
+          "mnemonic": "Push",
+          "op0Kind": "Register",
+          "op0Register": "RBX",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": "0x1806C2062",
+          "length": 4,
+          "text": "sub rsp,20h",
+          "flow": "Next",
+          "mnemonic": "Sub",
+          "op0Kind": "Register",
+          "op0Register": "RSP",
+          "op1Kind": "Immediate8to64",
+          "op1Register": "None"
+        },
+        {
+          "address": "0x1806C2066",
+          "length": 3,
+          "text": "mov rax,rdx",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RAX",
+          "op1Kind": "Register",
+          "op1Register": "RDX"
+        },
+        {
+          "address": "0x1806C2069",
+          "length": 3,
+          "text": "mov rbx,rcx",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RBX",
+          "op1Kind": "Register",
+          "op1Register": "RCX"
+        },
+        {
+          "address": "0x1806C206C",
+          "length": 3,
+          "text": "mov rcx,rax",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RCX",
+          "op1Kind": "Register",
+          "op1Register": "RAX"
+        },
+        {
+          "address": "0x1806C206F",
+          "length": 2,
+          "text": "xor edx,edx",
+          "flow": "Next",
+          "mnemonic": "Xor",
+          "op0Kind": "Register",
+          "op0Register": "EDX",
+          "op1Kind": "Register",
+          "op1Register": "EDX"
+        },
+        {
+          "address": "0x1806C2071",
+          "length": 5,
+          "text": "call 00000001854755C0h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6531012032
+        },
+        {
+          "address": "0x1806C2076",
+          "length": 2,
+          "text": "cmp eax,[rbx]",
+          "flow": "Next",
+          "mnemonic": "Cmp",
+          "op0Kind": "Register",
+          "op0Register": "EAX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": "0x1806C2078",
+          "length": 2,
+          "text": "je short 00000001806C208Bh",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Je",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6449537163
+        },
+        {
+          "address": "0x1806C207A",
+          "length": 3,
+          "text": "cmp eax,[rbx+0Ch]",
+          "flow": "Next",
+          "mnemonic": "Cmp",
+          "op0Kind": "Register",
+          "op0Register": "EAX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": "0x1806C207D",
+          "length": 2,
+          "text": "je short 00000001806C208Bh",
+          "flow": "ConditionalBranch",
+          "mnemonic": "Je",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6449537163
+        },
+        {
+          "address": "0x1806C207F",
+          "length": 3,
+          "text": "cmp eax,[rbx+10h]",
+          "flow": "Next",
+          "mnemonic": "Cmp",
+          "op0Kind": "Register",
+          "op0Register": "EAX",
+          "op1Kind": "Memory",
+          "op1Register": "None"
+        },
+        {
+          "address": "0x1806C2082",
+          "length": 3,
+          "text": "sete al",
+          "flow": "Next",
+          "mnemonic": "Sete",
+          "op0Kind": "Register",
+          "op0Register": "AL",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": "0x1806C2085",
+          "length": 4,
+          "text": "add rsp,20h",
+          "flow": "Next",
+          "mnemonic": "Add",
+          "op0Kind": "Register",
+          "op0Register": "RSP",
+          "op1Kind": "Immediate8to64",
+          "op1Register": "None"
+        },
+        {
+          "address": "0x1806C2089",
+          "length": 1,
+          "text": "pop rbx",
+          "flow": "Next",
+          "mnemonic": "Pop",
+          "op0Kind": "Register",
+          "op0Register": "RBX",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": "0x1806C208A",
+          "length": 1,
+          "text": "ret",
+          "flow": "Return",
+          "mnemonic": "Ret",
+          "op0Kind": "Register",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": "0x1806C208B",
+          "length": 2,
+          "text": "mov al,1",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "AL",
+          "op1Kind": "Immediate8",
+          "op1Register": "None"
+        },
+        {
+          "address": "0x1806C208D",
+          "length": 4,
+          "text": "add rsp,20h",
+          "flow": "Next",
+          "mnemonic": "Add",
+          "op0Kind": "Register",
+          "op0Register": "RSP",
+          "op1Kind": "Immediate8to64",
+          "op1Register": "None"
+        },
+        {
+          "address": "0x1806C2091",
+          "length": 1,
+          "text": "pop rbx",
+          "flow": "Next",
+          "mnemonic": "Pop",
+          "op0Kind": "Register",
+          "op0Register": "RBX",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        },
+        {
+          "address": "0x1806C2092",
+          "length": 1,
+          "text": "ret",
+          "flow": "Return",
+          "mnemonic": "Ret",
+          "op0Kind": "Register",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None"
+        }
+      ]
+    }
+  ],
+  "hashDependency": {
+    "assembly": "UnityEngine.AnimationModule.dll",
+    "type": "UnityEngine.Animator",
+    "method": "StringToHash",
+    "originalToken": "0x060000B2",
+    "nativeRVA": "0x54755C0",
+    "pairing": "IsName direct call target equals original module methodPointers[token RID-1]"
+  },
+  "reconstruction": {
+    "constructors": "direct assignment of each argument; no validation or arithmetic",
+    "IsName": "hash = Animator.StringToHash(name); fullPathHash == hash || shortNameHash == hash || nameHash == hash",
+    "compilerConstructors": "EmbeddedAttribute has no field effects; RefSafetyRulesAttribute stores Version"
+  },
+  "limitations": [
+    "Interface declarations contain no original behavior to recover.",
+    "UnityEngine.Animator.StringToHash remains an external DLL dependency; no engine hash implementation is inferred or executed.",
+    "Managed tests can prove dispatch and comparison against a test-only hash substitute, not Unity runtime behavior."
+  ]
+}

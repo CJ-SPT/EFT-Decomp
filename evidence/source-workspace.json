@@ -5,18 +5,18 @@
   "inputs": [
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\GameAssembly.sln",
-      "sha256": "265d1fc84ef3365a60f0b2725e160ed4117c191ce2a5b392f66189a4f7d74d99",
-      "bytes": 52505
+      "sha256": "76726bc2a73b01e1eba52883ac5611cb7a114651b52e7bf59dc5c7839fdc12b8",
+      "bytes": 58405
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\manifest.json",
-      "sha256": "deffc9ee9c0f4c85785249a96cca02ba423a73069d7dc9e3a28355315d1f615e",
-      "bytes": 225059
+      "sha256": "efed0068b95100ddb58435a6e9e515ee7f458a350c86d01739f867e255ea4149",
+      "bytes": 229877
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\.generation-ledger.json",
-      "sha256": "2f99f247649b4c664af1c413ea862e0a7e657067b89be811f3a2f41240e4c675",
-      "bytes": 1480034
+      "sha256": "9693cf29a5301a6b256bc55da064910ef3b5e6d3bd0f9dc012758de0f3fc2299",
+      "bytes": 1476966
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\config\\source-scope.json",
@@ -30,48 +30,48 @@
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\member-ledger.json",
-      "sha256": "64083a3e52a6a225fe4f336588d4cbe044af553f3bac4a0912cef1177dfa6492",
-      "bytes": 100706
+      "sha256": "522ef0012d37d6370ef3b276c7fb6c71ce0970b8f27b103a0ac5947e0b0d4c03",
+      "bytes": 222469
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\check_source_workspace.py",
-      "sha256": "84dcc187882e0f9c0106786f1ac54249a28b9ae9b2815c8bae43f6b9b7edc760",
-      "bytes": 28745
+      "sha256": "be6c7c1f553d3ca032733417828cfd1f4ea51d441c37a4f6fcac6261e517ed21",
+      "bytes": 33288
     }
   ],
   "summary": {
     "originalAssemblies": 157,
     "gameSourceProjects": 39,
     "dllDependencies": 118,
-    "reviewedProjects": 5,
-    "mixedProjects": 1,
-    "declarationProjects": 33,
-    "unrecoveredProjects": 34,
-    "verifierProjects": 5,
-    "trackedGeneratedFiles": 11525,
-    "trackedGeneratedBytes": 102665383,
-    "protectedMixedFiles": 4,
+    "reviewedProjects": 7,
+    "mixedProjects": 2,
+    "declarationProjects": 30,
+    "unrecoveredProjects": 32,
+    "verifierProjects": 9,
+    "trackedGeneratedFiles": 11500,
+    "trackedGeneratedBytes": 102600649,
+    "protectedMixedFiles": 6,
     "duplicateOldSourceFiles": 0,
     "sourceTypes": 19306,
     "sourceMethods": 115600,
     "sourceFields": 99086,
-    "explicitUnrecoveredMethods": 109578,
-    "preservedDeclarationMethods": 5973,
-    "reviewedMixedMethods": 20,
-    "primaryMarkerOccurrences": 109507,
-    "auxiliaryMarkerOccurrences": 71,
-    "methodsWithPrimaryMarkerView": 109507,
-    "methodsWithAuxiliaryMarkerView": 71,
-    "auxiliaryOnlyMethodViews": 71,
+    "explicitUnrecoveredMethods": 109530,
+    "preservedDeclarationMethods": 5906,
+    "reviewedMixedMethods": 45,
+    "primaryMarkerOccurrences": 109463,
+    "auxiliaryMarkerOccurrences": 67,
+    "methodsWithPrimaryMarkerView": 109463,
+    "methodsWithAuxiliaryMarkerView": 67,
+    "auxiliaryOnlyMethodViews": 67,
     "duplicatePrimaryMarkerViews": 0,
     "duplicateAuxiliaryMarkerViews": 0,
-    "declarationCSharpFiles": 11310,
-    "csharpTypeDeclarations": 19184,
+    "declarationCSharpFiles": 11298,
+    "csharpTypeDeclarations": 19174,
     "ilOnlyTypeDeclarations": 51,
-    "implicitModuleTypes": 34,
-    "reviewedAssemblyMethodDeclarations": 29,
-    "reviewedAssemblyConcreteBodies": 22,
-    "reviewedAssemblyAbstractDeclarations": 7
+    "implicitModuleTypes": 32,
+    "reviewedAssemblyMethodDeclarations": 119,
+    "reviewedAssemblyConcreteBodies": 45,
+    "reviewedAssemblyAbstractDeclarations": 74
   },
   "currentOriginalProjects": {
     "Assembly-CSharp": {
@@ -86,8 +86,8 @@
     },
     "AnimationSystem.Types": {
       "projectPath": "src/AnimationSystem.Types/AnimationSystem.Types.csproj",
-      "role": "declaration",
-      "defaultSolutionBuild": false
+      "role": "reviewed",
+      "defaultSolutionBuild": true
     },
     "Assembly-CSharp-firstpass": {
       "projectPath": "src/Assembly-CSharp-firstpass/Assembly-CSharp-firstpass.csproj",
@@ -201,8 +201,8 @@
     },
     "LoopedQueue": {
       "projectPath": "src/LoopedQueue/LoopedQueue.csproj",
-      "role": "declaration",
-      "defaultSolutionBuild": false
+      "role": "reviewed",
+      "defaultSolutionBuild": true
     },
     "NetworkPackets": {
       "projectPath": "src/NetworkPackets/NetworkPackets.csproj",
@@ -216,7 +216,7 @@
     },
     "NewAssembly": {
       "projectPath": "src/NewAssembly/NewAssembly.csproj",
-      "role": "declaration",
+      "role": "mixed",
       "defaultSolutionBuild": false
     },
     "ObjectCulling": {
@@ -287,27 +287,20 @@
     },
     {
       "assembly": "AnimationSystem.Types",
-      "role": "declaration",
-      "explicitUnrecoveredMethods": 5,
-      "preservedDeclarationMethods": 67,
-      "reviewedMixedMethods": 0,
-      "primaryMarkerOccurrences": 3,
-      "auxiliaryMarkerOccurrences": 2,
-      "methodsWithPrimaryMarkerView": 3,
-      "methodsWithAuxiliaryMarkerView": 2,
-      "auxiliaryOnlyMethodViews": 2,
-      "duplicatePrimaryMarkerViews": 0,
-      "duplicateAuxiliaryMarkerViews": 0
+      "role": "reviewed",
+      "methodDeclarations": 72,
+      "concreteBodies": 5,
+      "abstractDeclarations": 67
     },
     {
       "assembly": "Assembly-CSharp",
       "role": "mixed",
-      "explicitUnrecoveredMethods": 99040,
+      "explicitUnrecoveredMethods": 99025,
       "preservedDeclarationMethods": 4946,
-      "reviewedMixedMethods": 20,
-      "primaryMarkerOccurrences": 99034,
+      "reviewedMixedMethods": 35,
+      "primaryMarkerOccurrences": 99019,
       "auxiliaryMarkerOccurrences": 6,
-      "methodsWithPrimaryMarkerView": 99034,
+      "methodsWithPrimaryMarkerView": 99019,
       "methodsWithAuxiliaryMarkerView": 6,
       "auxiliaryOnlyMethodViews": 6,
       "duplicatePrimaryMarkerViews": 0,
@@ -602,17 +595,10 @@
     },
     {
       "assembly": "LoopedQueue",
-      "role": "declaration",
-      "explicitUnrecoveredMethods": 18,
-      "preservedDeclarationMethods": 0,
-      "reviewedMixedMethods": 0,
-      "primaryMarkerOccurrences": 16,
-      "auxiliaryMarkerOccurrences": 2,
-      "methodsWithPrimaryMarkerView": 16,
-      "methodsWithAuxiliaryMarkerView": 2,
-      "auxiliaryOnlyMethodViews": 2,
-      "duplicatePrimaryMarkerViews": 0,
-      "duplicateAuxiliaryMarkerViews": 0
+      "role": "reviewed",
+      "methodDeclarations": 18,
+      "concreteBodies": 18,
+      "abstractDeclarations": 0
     },
     {
       "assembly": "NetworkPackets",
@@ -644,13 +630,13 @@
     },
     {
       "assembly": "NewAssembly",
-      "role": "declaration",
-      "explicitUnrecoveredMethods": 26,
+      "role": "mixed",
+      "explicitUnrecoveredMethods": 16,
       "preservedDeclarationMethods": 5,
-      "reviewedMixedMethods": 0,
-      "primaryMarkerOccurrences": 24,
+      "reviewedMixedMethods": 10,
+      "primaryMarkerOccurrences": 14,
       "auxiliaryMarkerOccurrences": 2,
-      "methodsWithPrimaryMarkerView": 24,
+      "methodsWithPrimaryMarkerView": 14,
       "methodsWithAuxiliaryMarkerView": 2,
       "auxiliaryOnlyMethodViews": 2,
       "duplicatePrimaryMarkerViews": 0,
@@ -1965,6 +1951,120 @@
       }
     }
   ],
+  "derivedCompileReferenceProofs": [
+    {
+      "provenance": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\reference-provenance.json",
+        "sha256": "dc16cc60c6d5259d50be1052ae6dcd8be6c14e7efd3e56f542395cf154ecf0eb",
+        "bytes": 3132
+      },
+      "verifier": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify_reference_derivation.ps1",
+        "sha256": "a55dc978a580d959524a289580871cd8e685f7a1b52be8e6906acaeac02439d4",
+        "bytes": 2659
+      },
+      "references": {
+        "UnityEngine.AnimationModule": {
+          "source": {
+            "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.AnimationModule.dll",
+            "sha256": "69e7c291641a0c24223b31d9d99bf0572ea7c5202a1c8330ea6738ad3ab7cf54",
+            "sizeBytes": 84480
+          },
+          "derived": {
+            "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\UnityEngine.AnimationModule.dll",
+            "sha256": "53555dcc879276ab1754e89dd5ac78af1cca040b9b8aea2fee61c98763788fa9",
+            "sizeBytes": 84480
+          },
+          "retargetedBclScopes": [
+            "mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+            "mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+          ],
+          "referenceKind": "derived metadata-only API compile input; DummyDll bodies are not implementations"
+        },
+        "UnityEngine.CoreModule": {
+          "source": {
+            "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.CoreModule.dll",
+            "sha256": "a122f983d2e52a2a9c2ed2c30aabdf307680974a3fc27cc5b615165fa1bcf9b9",
+            "sizeBytes": 1260544
+          },
+          "derived": {
+            "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\UnityEngine.CoreModule.dll",
+            "sha256": "df73cc3973fdd37924aa3032fbe23ad8d69b7e902e53b55ca47d0c74e279e1c7",
+            "sizeBytes": 1260544
+          },
+          "retargetedBclScopes": [
+            "mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+            "mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+            "System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=null"
+          ],
+          "referenceKind": "derived metadata-only API compile input; DummyDll bodies are not implementations"
+        },
+        "Il2CppDummyDll": {
+          "source": {
+            "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Il2CppDummyDll.dll",
+            "sha256": "fffc96de4efbb3194876808d582ed4aa286826e3bf06392ab41375343930d390",
+            "sizeBytes": 4096
+          },
+          "derived": {
+            "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\Il2CppDummyDll.dll",
+            "sha256": "91961d0d474d649d1ef8c7a58591f31213e3652322f1f468f17e57f8c26509e9",
+            "sizeBytes": 4096
+          },
+          "retargetedBclScopes": [
+            "mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+          ],
+          "referenceKind": "derived metadata-only API compile input; DummyDll bodies are not implementations"
+        }
+      },
+      "verification": [
+        {
+          "assembly": "UnityEngine.AnimationModule",
+          "identity": "UnityEngine.AnimationModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+          "status": "matched-exact-scope-only-rewrite",
+          "expectedDerivedSha256": "53555dcc879276ab1754e89dd5ac78af1cca040b9b8aea2fee61c98763788fa9",
+          "unchangedTypeCount": 58,
+          "unchangedMethodCount": 404,
+          "unchangedFieldCount": 217,
+          "scopeChanges": [
+            "mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+            "mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+          ]
+        },
+        {
+          "assembly": "UnityEngine.CoreModule",
+          "identity": "UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+          "status": "matched-exact-scope-only-rewrite",
+          "expectedDerivedSha256": "df73cc3973fdd37924aa3032fbe23ad8d69b7e902e53b55ca47d0c74e279e1c7",
+          "unchangedTypeCount": 971,
+          "unchangedMethodCount": 5739,
+          "unchangedFieldCount": 3138,
+          "scopeChanges": [
+            "mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+            "mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e",
+            "System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=null"
+          ]
+        },
+        {
+          "assembly": "Il2CppDummyDll",
+          "identity": "Il2CppDummyDll, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+          "status": "matched-exact-scope-only-rewrite",
+          "expectedDerivedSha256": "91961d0d474d649d1ef8c7a58591f31213e3652322f1f468f17e57f8c26509e9",
+          "unchangedTypeCount": 6,
+          "unchangedMethodCount": 5,
+          "unchangedFieldCount": 10,
+          "scopeChanges": [
+            "mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+          ]
+        }
+      ],
+      "originalIdentityCountAdded": 0,
+      "implementationVerified": false
+    }
+  ],
   "allOriginalMetadataTotals": {
     "types": 33116,
     "methods": 213984,
@@ -1986,8 +2086,8 @@
       "relativePath": "EFT/InventoryLogic/AmmoTemplate.cs",
       "currentSource": {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\Assembly-CSharp\\EFT\\InventoryLogic\\AmmoTemplate.cs",
-        "sha256": "ad74a1960533029cd81e6ceb5ff73f624c3421e7a7d6c784833bf15185801942",
-        "bytes": 26095
+        "sha256": "446c9efbc30070c606f03aa8f489b0d7ebb8b5ebfaa77c4dda7c7b0419f8ae00",
+        "bytes": 26290
       }
     },
     {
@@ -1995,8 +2095,8 @@
       "relativePath": "EFT/InventoryLogic/Item.cs",
       "currentSource": {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\Assembly-CSharp\\EFT\\InventoryLogic\\Item.cs",
-        "sha256": "7f9eaa7257ec972d3cb4635389ff215c3a8a1352676a8ca4e6ea2956d45de56c",
-        "bytes": 49861
+        "sha256": "e3fc46e8a2f3f745d7eebefdfdea5a7b52455066e2fbacc75787c8c1a4407778",
+        "bytes": 50412
       }
     },
     {
@@ -2016,63 +2116,98 @@
         "sha256": "e7d2435696540bc4b3251047204490a2dcd640abb7a4cb9c13a436bc2c9f6315",
         "bytes": 81037
       }
+    },
+    {
+      "assembly": "Assembly-CSharp",
+      "relativePath": "IntVec2.cs",
+      "currentSource": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\Assembly-CSharp\\IntVec2.cs",
+        "sha256": "32b7856678b5e7161ad72913355d15b1b9ba602972437172e91c7b9e66f759d1",
+        "bytes": 6284
+      }
+    },
+    {
+      "assembly": "NewAssembly",
+      "relativePath": "TypesDictionary.cs",
+      "currentSource": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\TypesDictionary.cs",
+        "sha256": "e6cbd0731abb8810ce5063151428172cea795acbaf9d93321f26fcdf3aca5525",
+        "bytes": 2733
+      }
     }
   ],
   "reviewedSourceCoverage": {
     "originalMetadataImages": 157,
-    "reviewedReimplementedAssemblies": 5,
-    "coveredOriginalTypeDefinitions": 37,
-    "authoredSourceTypeDefinitions": 22,
-    "compilerGeneratedNamedTypeDefinitions": 10,
-    "compilerModuleDefinitions": 5,
-    "coveredOriginalMethodDefinitions": 49,
-    "authoredBusinessMethodDefinitions": 32,
-    "compilerGeneratedConstructorDefinitions": 10,
-    "coveredOriginalFields": 285,
+    "reviewedReimplementedAssemblies": 7,
+    "coveredOriginalTypeDefinitions": 49,
+    "authoredSourceTypeDefinitions": 28,
+    "compilerGeneratedNamedTypeDefinitions": 14,
+    "compilerModuleDefinitions": 7,
+    "coveredOriginalMethodDefinitions": 164,
+    "authoredBusinessMethodDefinitions": 76,
+    "compilerGeneratedConstructorDefinitions": 14,
+    "coveredOriginalFields": 301,
     "frameworkDependenciesReimplemented": false,
     "wholeGameImplementationComplete": false,
-    "coveredConcreteMethodDefinitions": 42,
-    "coveredAbstractMethodDefinitions": 7,
-    "authoredAbstractInterfaceMethodDefinitions": 7,
-    "fullyReviewedAssemblyMethodDefinitions": 29,
-    "fullyReviewedAssemblyConcreteMethodDefinitions": 22,
-    "partiallyReviewedAssemblies": 1,
-    "partialTypeDefinitionsWithReviewedMethods": 4,
-    "partialReviewedConcreteMethodDefinitions": 20,
+    "coveredConcreteMethodDefinitions": 90,
+    "coveredAbstractMethodDefinitions": 74,
+    "authoredAbstractInterfaceMethodDefinitions": 74,
+    "fullyReviewedAssemblyMethodDefinitions": 119,
+    "fullyReviewedAssemblyConcreteMethodDefinitions": 45,
+    "partiallyReviewedAssemblies": 2,
+    "partialTypeDefinitionsWithReviewedMethods": 5,
+    "partialReviewedConcreteMethodDefinitions": 45,
     "externalDllDependencies": 118,
     "externalDllImplementationsReconstructed": 0,
     "selectedGameSourceAssemblies": 39,
-    "remainingGameSourceAssembliesNotFullyReviewed": 34,
-    "gameSourceAssembliesWithoutReviewedMembers": 33,
-    "allMetadataImagesNotFullyReviewedAsSource": 152,
-    "allMetadataImagesWithoutReviewedSourceMembers": 151,
+    "remainingGameSourceAssembliesNotFullyReviewed": 32,
+    "gameSourceAssembliesWithoutReviewedMembers": 30,
+    "allMetadataImagesNotFullyReviewedAsSource": 150,
+    "allMetadataImagesWithoutReviewedSourceMembers": 148,
     "sourceMetadataMethodDefinitions": 115600,
-    "externalDllMetadataMethodDefinitions": 98384
+    "externalDllMetadataMethodDefinitions": 98384,
+    "reviewedConcreteMethodsInMixedAssemblies": 45,
+    "partialMainMethodDefinitions": 35,
+    "fullyReviewedMixedTypeDefinitions": 1,
+    "fullyReviewedMixedTypeFields": 1,
+    "allFullyReviewedOriginalTypeDefinitions": 50
   },
   "defaultBuildIncludesUnrecoveredOrMixedProjects": false,
   "defaultBuildProjectPaths": [
+    "src/AnimationSystem.Types/AnimationSystem.Types.csproj",
     "src/ItemComponent.Types/ItemComponent.Types.csproj",
     "src/ItemTemplate.Types/ItemTemplate.Types.csproj",
+    "src/LoopedQueue/LoopedQueue.csproj",
     "src/PlayerEnums/PlayerEnums.csproj",
     "src/PoolTools/PoolTools.csproj",
     "src/bsg.system.buffers/bsg.system.buffers.csproj",
+    "tools/verify-animation-types/VerifyAnimationTypes.csproj",
     "tools/verify-buffers/VerifyBuffers.csproj",
+    "tools/verify-inventory-methods/VerifyInventoryMethods.csproj",
     "tools/verify-item-types/VerifyItemTypes.csproj",
+    "tools/verify-looped-queue/VerifyLoopedQueue.csproj",
     "tools/verify-player-enums/VerifyPlayerEnums.csproj",
     "tools/verify-pool-tools/VerifyPoolTools.csproj",
-    "tools/verify-simple-methods/VerifySimpleMethods.csproj"
+    "tools/verify-simple-methods/VerifySimpleMethods.csproj",
+    "tools/verify-types-dictionary/VerifyTypesDictionary.csproj"
   ],
   "defaultBuildDependencyClosure": [
+    "src/AnimationSystem.Types/AnimationSystem.Types.csproj",
     "src/ItemComponent.Types/ItemComponent.Types.csproj",
     "src/ItemTemplate.Types/ItemTemplate.Types.csproj",
+    "src/LoopedQueue/LoopedQueue.csproj",
     "src/PlayerEnums/PlayerEnums.csproj",
     "src/PoolTools/PoolTools.csproj",
     "src/bsg.system.buffers/bsg.system.buffers.csproj",
+    "tools/verify-animation-types/VerifyAnimationTypes.csproj",
     "tools/verify-buffers/VerifyBuffers.csproj",
+    "tools/verify-inventory-methods/VerifyInventoryMethods.csproj",
     "tools/verify-item-types/VerifyItemTypes.csproj",
+    "tools/verify-looped-queue/VerifyLoopedQueue.csproj",
     "tools/verify-player-enums/VerifyPlayerEnums.csproj",
     "tools/verify-pool-tools/VerifyPoolTools.csproj",
-    "tools/verify-simple-methods/VerifySimpleMethods.csproj"
+    "tools/verify-simple-methods/VerifySimpleMethods.csproj",
+    "tools/verify-types-dictionary/VerifyTypesDictionary.csproj"
   ],
   "limitations": [
     "An explicitly unrecovered body is a declaration reference, not recovered game logic.",

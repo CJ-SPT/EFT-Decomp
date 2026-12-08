@@ -4,16 +4,16 @@
     <TargetFramework>netstandard2.1</TargetFramework>
     <AssemblyName>AnimationSystem.Types</AssemblyName>
     <RootNamespace />
+    <GameAssemblyRoot>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)../../'))</GameAssemblyRoot>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
     <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
     <LangVersion>11</LangVersion>
-    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <EnableDefaultNoneItems>false</EnableDefaultNoneItems>
     <ImplicitUsings>disable</ImplicitUsings>
     <Nullable>disable</Nullable>
     <IsPackable>false</IsPackable>
-    <Description>Managed game source; unresolved bodies are explicitly marked. Excluded from default build until reviewed.</Description>
+    <Description>Reconstructed original AnimationSystem.Types contracts and five concrete native bodies; engine APIs remain DLL dependencies.</Description>
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="**/*.cs" Exclude="bin/**;obj/**;_ExplicitMembers/**" />
@@ -21,16 +21,28 @@
   </ItemGroup>
   <ItemGroup>
     <Reference Include="Il2CppDummyDll">
-      <HintPath>../../../../IL2CPP Dump/DummyDll/Il2CppDummyDll.dll</HintPath>
+      <HintPath>../../out/animation-reference-inputs/Il2CppDummyDll.dll</HintPath>
+      <OriginalHintPath>../../../../IL2CPP Dump/DummyDll/Il2CppDummyDll.dll</OriginalHintPath>
+      <ReferenceProvenance>../../out/animation-reference-inputs/reference-provenance.json</ReferenceProvenance>
+      <ReferenceProof>../../evidence/animation-types-validation.json</ReferenceProof>
       <Private>false</Private>
     </Reference>
     <Reference Include="UnityEngine.AnimationModule">
-      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.AnimationModule.dll</HintPath>
+      <HintPath>../../out/animation-reference-inputs/UnityEngine.AnimationModule.dll</HintPath>
+      <OriginalHintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.AnimationModule.dll</OriginalHintPath>
+      <ReferenceProvenance>../../out/animation-reference-inputs/reference-provenance.json</ReferenceProvenance>
+      <ReferenceProof>../../evidence/animation-types-validation.json</ReferenceProof>
       <Private>false</Private>
     </Reference>
     <Reference Include="UnityEngine.CoreModule">
-      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.CoreModule.dll</HintPath>
+      <HintPath>../../out/animation-reference-inputs/UnityEngine.CoreModule.dll</HintPath>
+      <OriginalHintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.CoreModule.dll</OriginalHintPath>
+      <ReferenceProvenance>../../out/animation-reference-inputs/reference-provenance.json</ReferenceProvenance>
+      <ReferenceProof>../../evidence/animation-types-validation.json</ReferenceProof>
       <Private>false</Private>
     </Reference>
   </ItemGroup>
+  <Target Name="PrepareAnimationReferenceInputs" BeforeTargets="ResolveAssemblyReferences">
+    <Exec Command="pwsh -NoProfile -File &quot;$(GameAssemblyRoot)tools/Prepare-AnimationReferences.ps1&quot;" />
+  </Target>
 </Project>

@@ -416,7 +416,14 @@ public class AmmoTemplate : StackableItemTemplate, IExplosiveAmmoTemplate, IItem
 		[Address(RVA = "0x10960D0", Offset = "0x1094AD0", VA = "0x1810960D0")]
 		get
 		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06011C21 token=0x6011C21 RVA=0x10960D0");
+			// Reimplemented token=0x06011C21 nativeRVA=0x10960D0.
+			// Evidence: evidence/inventory-methods-native.json.
+			int accuracy = ammoAccr;
+			if (accuracy > 0)
+			{
+			    return 100f / unchecked(accuracy + 100);
+			}
+			return ((float)unchecked(-accuracy) + 100f) / 100f;
 		}
 	}
 
@@ -427,7 +434,9 @@ public class AmmoTemplate : StackableItemTemplate, IExplosiveAmmoTemplate, IItem
 		[Address(RVA = "0x1096160", Offset = "0x1094B60", VA = "0x181096160")]
 		get
 		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06011C22 token=0x6011C22 RVA=0x1096160");
+			// Reimplemented token=0x06011C22 nativeRVA=0x1096160.
+			// Evidence: evidence/inventory-methods-native.json.
+			return ArmorDamage / 100f;
 		}
 	}
 

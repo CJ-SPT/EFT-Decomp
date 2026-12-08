@@ -1,0 +1,2157 @@
+{
+  "schemaVersion": 1,
+  "scope": "Static LoopedQueue original declarations and generic-native registration; no original code execution.",
+  "binary": {
+    "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+    "bytes": 129803232,
+    "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+  },
+  "metadata": {
+    "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+    "bytes": 26858220,
+    "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+  },
+  "registration": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\registration-feasibility.json",
+    "bytes": 63458,
+    "sha256": "57d34abe93209b6654abae2fbfd5c4804dadf968c9c3191e3953dd099ffd11cc"
+  },
+  "readerInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_looped_queue.py",
+      "bytes": 9500,
+      "sha256": "502f36dcf1256d273e00453c256604fc9df69a4dadb140d815c889202c9154f4"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
+      "bytes": 2359,
+      "sha256": "173bbdfa15b389ef4ac6375a476c68115abd338a390ca2b357982f01234a638d"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm\\GlobalMetadata.cpp",
+      "bytes": 85355,
+      "sha256": "903b8b4c24cf3499b32b082e6a1ae6369e40e6afc33861d0669f0f3711fc7df8"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\looped-queue\\native\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\BepInEx\\core\\Iced.dll",
+      "bytes": 1896448,
+      "sha256": "f058c01321b4cdfc9b9151879e88e59571c8d0ba176fbcf95bc936a8f3d073ed"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_buffers_recovery.py",
+      "bytes": 16306,
+      "sha256": "4a5718837982f0d682179c2302fb8893469b3656b24752b642e440992cc7ffb0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_pool_tools_behavior.py",
+      "bytes": 16926,
+      "sha256": "58ecc063ba8f206bd326da380c2cbfe3b00037fab67738aa17bfd139d3e0e23d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_runtime_startup.py",
+      "bytes": 22186,
+      "sha256": "b43b645c2ff40f529ff0d3248c02236fa17fc43d31aff6a694b714fc305f1e93"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_type_contracts.py",
+      "bytes": 37495,
+      "sha256": "e86caec0a280c492feab04ecee6153c995bc03673e0d7118d7f79d13c6eb7235"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_metadata107.py",
+      "bytes": 23121,
+      "sha256": "e78f11bfc91f0953bf21d9eef02ee29e75f1415884fee910b35a2dbcc964249d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_registration.py",
+      "bytes": 18592,
+      "sha256": "51764729135a1c3a272e3adbee81d0c9243bee5fc9015e0d1a9da842e0b6fd6c"
+    }
+  ],
+  "assemblyImage": {
+    "nameIndex": 4240257,
+    "assemblyIndex": 139,
+    "typeStart": 33020,
+    "typeCount": 4,
+    "exportedTypeStart": -1,
+    "exportedTypeCount": 0,
+    "entryPointIndex": -1,
+    "token": 1,
+    "customAttributeStart": 87836,
+    "customAttributeCount": 8,
+    "name": "LoopedQueue.dll",
+    "methodCount": 18
+  },
+  "assemblyIdentity": {
+    "assemblyIndex": 139,
+    "imageIndex": 139,
+    "token": "0x20000001",
+    "moduleToken": "0x00000001",
+    "name": "LoopedQueue",
+    "culture": "",
+    "publicKey": "",
+    "hashAlgorithm": 32772,
+    "hashLength": 0,
+    "flags": "0x00000000",
+    "version": "0.0.0.0",
+    "publicKeyTokenRaw": "0000000000000000",
+    "references": [
+      {
+        "assemblyIndex": 1,
+        "name": "mscorlib"
+      },
+      {
+        "assemblyIndex": 131,
+        "name": "bsg.microsoft.extensions.objectpool"
+      },
+      {
+        "assemblyIndex": 7,
+        "name": "UnityEngine.CoreModule"
+      }
+    ],
+    "metadataFileOffset": 5620416,
+    "raw68Bytes": "8b0000000100002001000000330300000300000072b34000100000007eb34000048000000000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "declarations": [
+    {
+      "typeDefinitionIndex": 33020,
+      "nameIndex": 40,
+      "namespaceIndex": 16,
+      "byvalTypeIndex": 38200,
+      "declaringTypeIndex": -1,
+      "parentIndex": -1,
+      "genericContainerIndex": -1,
+      "flags": 0,
+      "fieldStart": -1,
+      "methodStart": -1,
+      "eventStart": -1,
+      "propertyStart": -1,
+      "nestedTypesStart": -1,
+      "interfacesStart": -1,
+      "vtableStart": 366574,
+      "interfaceOffsetsStart": -1,
+      "method_count": 0,
+      "property_count": 0,
+      "field_count": 0,
+      "event_count": 0,
+      "nested_type_count": 0,
+      "vtable_count": 0,
+      "interfaces_count": 0,
+      "interface_offsets_count": 0,
+      "bitfield": 3072,
+      "token": 33554433,
+      "name": "<Module>",
+      "namespace": "",
+      "imageIndex": 139,
+      "fields": [],
+      "methods": []
+    },
+    {
+      "typeDefinitionIndex": 33021,
+      "nameIndex": 11463,
+      "namespaceIndex": 11481,
+      "byvalTypeIndex": 49331,
+      "declaringTypeIndex": -1,
+      "parentIndex": 40099,
+      "genericContainerIndex": -1,
+      "flags": 1048832,
+      "fieldStart": -1,
+      "methodStart": 213831,
+      "eventStart": -1,
+      "propertyStart": -1,
+      "nestedTypesStart": -1,
+      "interfacesStart": -1,
+      "vtableStart": 366574,
+      "interfaceOffsetsStart": -1,
+      "method_count": 1,
+      "property_count": 0,
+      "field_count": 0,
+      "event_count": 0,
+      "nested_type_count": 0,
+      "vtable_count": 7,
+      "interfaces_count": 0,
+      "interface_offsets_count": 0,
+      "bitfield": 3072,
+      "token": 33554434,
+      "name": "EmbeddedAttribute",
+      "namespace": "Microsoft.CodeAnalysis",
+      "imageIndex": 139,
+      "fields": [],
+      "methods": [
+        {
+          "methodIndex": 213831,
+          "nameIndex": 91,
+          "declaringType": 33021,
+          "returnType": 71712,
+          "returnParameterToken": 134217728,
+          "parameterStart": -1,
+          "genericContainerIndex": -1,
+          "token": 100663297,
+          "flags": 6278,
+          "iflags": 0,
+          "slot": 65535,
+          "parameterCount": 0,
+          "name": ".ctor",
+          "tokenHex": "0x06000001",
+          "returnTypeContract": {
+            "index": 71712,
+            "kind": "VOID",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17543,
+            "name": "Void",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          },
+          "parameters": []
+        }
+      ]
+    },
+    {
+      "typeDefinitionIndex": 33022,
+      "nameIndex": 11589,
+      "namespaceIndex": 11525,
+      "byvalTypeIndex": 64014,
+      "declaringTypeIndex": -1,
+      "parentIndex": 40099,
+      "genericContainerIndex": -1,
+      "flags": 1048832,
+      "fieldStart": 156130,
+      "methodStart": 213832,
+      "eventStart": -1,
+      "propertyStart": -1,
+      "nestedTypesStart": -1,
+      "interfacesStart": -1,
+      "vtableStart": 366581,
+      "interfaceOffsetsStart": -1,
+      "method_count": 1,
+      "property_count": 0,
+      "field_count": 1,
+      "event_count": 0,
+      "nested_type_count": 0,
+      "vtable_count": 7,
+      "interfaces_count": 0,
+      "interface_offsets_count": 0,
+      "bitfield": 3072,
+      "token": 33554435,
+      "name": "RefSafetyRulesAttribute",
+      "namespace": "System.Runtime.CompilerServices",
+      "imageIndex": 139,
+      "fields": [
+        {
+          "fieldIndex": 156130,
+          "nameIndex": 11613,
+          "typeIndex": 56105,
+          "token": 67108865,
+          "name": "Version",
+          "typeContract": {
+            "index": 56105,
+            "kind": "I4",
+            "attrs": "0x0026",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17452,
+            "name": "Int32",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          }
+        }
+      ],
+      "methods": [
+        {
+          "methodIndex": 213832,
+          "nameIndex": 91,
+          "declaringType": 33022,
+          "returnType": 71712,
+          "returnParameterToken": 134217728,
+          "parameterStart": 206016,
+          "genericContainerIndex": -1,
+          "token": 100663298,
+          "flags": 6278,
+          "iflags": 0,
+          "slot": 65535,
+          "parameterCount": 1,
+          "name": ".ctor",
+          "tokenHex": "0x06000002",
+          "returnTypeContract": {
+            "index": 71712,
+            "kind": "VOID",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17543,
+            "name": "Void",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          },
+          "parameters": [
+            {
+              "nameIndex": 16,
+              "token": 134217728,
+              "typeIndex": 56092,
+              "name": "",
+              "typeContract": {
+                "index": 56092,
+                "kind": "I4",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 17452,
+                "name": "Int32",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "typeDefinitionIndex": 33023,
+      "nameIndex": 4240273,
+      "namespaceIndex": 16,
+      "byvalTypeIndex": 58233,
+      "declaringTypeIndex": -1,
+      "parentIndex": 60673,
+      "genericContainerIndex": 5361,
+      "flags": 1048577,
+      "fieldStart": 156131,
+      "methodStart": 213833,
+      "eventStart": -1,
+      "propertyStart": 36938,
+      "nestedTypesStart": -1,
+      "interfacesStart": 12612,
+      "vtableStart": 366588,
+      "interfaceOffsetsStart": 35268,
+      "method_count": 16,
+      "property_count": 3,
+      "field_count": 5,
+      "event_count": 0,
+      "nested_type_count": 0,
+      "vtable_count": 10,
+      "interfaces_count": 1,
+      "interface_offsets_count": 1,
+      "bitfield": 3072,
+      "token": 33554436,
+      "name": "LoopedQueue`1",
+      "namespace": "",
+      "imageIndex": 139,
+      "fields": [
+        {
+          "fieldIndex": 156131,
+          "nameIndex": 471543,
+          "typeIndex": 28020,
+          "token": 67108866,
+          "name": "_pool",
+          "typeContract": {
+            "index": 28020,
+            "kind": "GENERICINST",
+            "attrs": "0x0001",
+            "byref": false,
+            "valuetype": false,
+            "definition": {
+              "index": 60745,
+              "kind": "CLASS",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "typeDefinitionIndex": 32963,
+              "name": "ObjectPool`1",
+              "namespace": "Microsoft.Extensions.ObjectPool",
+              "image": "bsg.microsoft.extensions.objectpool.dll"
+            },
+            "arguments": [
+              {
+                "index": 35506,
+                "kind": "SZARRAY",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "element": {
+                  "index": 3937,
+                  "kind": "VAR",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "genericParameterIndex": 7860
+                }
+              }
+            ]
+          }
+        },
+        {
+          "fieldIndex": 156132,
+          "nameIndex": 622810,
+          "typeIndex": 35507,
+          "token": 67108867,
+          "name": "_array",
+          "typeContract": {
+            "index": 35507,
+            "kind": "SZARRAY",
+            "attrs": "0x0001",
+            "byref": false,
+            "valuetype": false,
+            "element": {
+              "index": 3937,
+              "kind": "VAR",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "genericParameterIndex": 7860
+            }
+          }
+        },
+        {
+          "fieldIndex": 156133,
+          "nameIndex": 417804,
+          "typeIndex": 56093,
+          "token": 67108868,
+          "name": "_head",
+          "typeContract": {
+            "index": 56093,
+            "kind": "I4",
+            "attrs": "0x0001",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17452,
+            "name": "Int32",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          }
+        },
+        {
+          "fieldIndex": 156134,
+          "nameIndex": 853962,
+          "typeIndex": 56093,
+          "token": 67108869,
+          "name": "_tail",
+          "typeContract": {
+            "index": 56093,
+            "kind": "I4",
+            "attrs": "0x0001",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17452,
+            "name": "Int32",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          }
+        },
+        {
+          "fieldIndex": 156135,
+          "nameIndex": 612340,
+          "typeIndex": 56093,
+          "token": 67108870,
+          "name": "<Size>k__BackingField",
+          "typeContract": {
+            "index": 56093,
+            "kind": "I4",
+            "attrs": "0x0001",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17452,
+            "name": "Int32",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          }
+        }
+      ],
+      "methods": [
+        {
+          "methodIndex": 213833,
+          "nameIndex": 612250,
+          "declaringType": 33023,
+          "returnType": 56092,
+          "returnParameterToken": 134217728,
+          "parameterStart": -1,
+          "genericContainerIndex": -1,
+          "token": 100663299,
+          "flags": 2182,
+          "iflags": 0,
+          "slot": 65535,
+          "parameterCount": 0,
+          "name": "get_Size",
+          "tokenHex": "0x06000003",
+          "returnTypeContract": {
+            "index": 56092,
+            "kind": "I4",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17452,
+            "name": "Int32",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          },
+          "parameters": []
+        },
+        {
+          "methodIndex": 213834,
+          "nameIndex": 612259,
+          "declaringType": 33023,
+          "returnType": 71712,
+          "returnParameterToken": 134217728,
+          "parameterStart": 206017,
+          "genericContainerIndex": -1,
+          "token": 100663300,
+          "flags": 2177,
+          "iflags": 0,
+          "slot": 65535,
+          "parameterCount": 1,
+          "name": "set_Size",
+          "tokenHex": "0x06000004",
+          "returnTypeContract": {
+            "index": 71712,
+            "kind": "VOID",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17543,
+            "name": "Void",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          },
+          "parameters": [
+            {
+              "nameIndex": 97,
+              "token": 134217729,
+              "typeIndex": 56092,
+              "name": "value",
+              "typeContract": {
+                "index": 56092,
+                "kind": "I4",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 17452,
+                "name": "Int32",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              }
+            }
+          ]
+        },
+        {
+          "methodIndex": 213835,
+          "nameIndex": 4240287,
+          "declaringType": 33023,
+          "returnType": 56092,
+          "returnParameterToken": 134217728,
+          "parameterStart": -1,
+          "genericContainerIndex": -1,
+          "token": 100663301,
+          "flags": 2182,
+          "iflags": 0,
+          "slot": 65535,
+          "parameterCount": 0,
+          "name": "get_ReservedSize",
+          "tokenHex": "0x06000005",
+          "returnTypeContract": {
+            "index": 56092,
+            "kind": "I4",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17452,
+            "name": "Int32",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          },
+          "parameters": []
+        },
+        {
+          "methodIndex": 213836,
+          "nameIndex": 91,
+          "declaringType": 33023,
+          "returnType": 71712,
+          "returnParameterToken": 134217728,
+          "parameterStart": 206018,
+          "genericContainerIndex": -1,
+          "token": 100663302,
+          "flags": 6278,
+          "iflags": 0,
+          "slot": 65535,
+          "parameterCount": 1,
+          "name": ".ctor",
+          "tokenHex": "0x06000006",
+          "returnTypeContract": {
+            "index": 71712,
+            "kind": "VOID",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17543,
+            "name": "Void",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          },
+          "parameters": [
+            {
+              "nameIndex": 68170,
+              "token": 134217730,
+              "typeIndex": 56092,
+              "name": "length",
+              "typeContract": {
+                "index": 56092,
+                "kind": "I4",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 17452,
+                "name": "Int32",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              }
+            }
+          ]
+        },
+        {
+          "methodIndex": 213837,
+          "nameIndex": 91,
+          "declaringType": 33023,
+          "returnType": 71712,
+          "returnParameterToken": 134217728,
+          "parameterStart": 206019,
+          "genericContainerIndex": -1,
+          "token": 100663303,
+          "flags": 6278,
+          "iflags": 0,
+          "slot": 65535,
+          "parameterCount": 1,
+          "name": ".ctor",
+          "tokenHex": "0x06000007",
+          "returnTypeContract": {
+            "index": 71712,
+            "kind": "VOID",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17543,
+            "name": "Void",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          },
+          "parameters": [
+            {
+              "nameIndex": 479274,
+              "token": 134217731,
+              "typeIndex": 28019,
+              "name": "pool",
+              "typeContract": {
+                "index": 28019,
+                "kind": "GENERICINST",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "definition": {
+                  "index": 60745,
+                  "kind": "CLASS",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "typeDefinitionIndex": 32963,
+                  "name": "ObjectPool`1",
+                  "namespace": "Microsoft.Extensions.ObjectPool",
+                  "image": "bsg.microsoft.extensions.objectpool.dll"
+                },
+                "arguments": [
+                  {
+                    "index": 35506,
+                    "kind": "SZARRAY",
+                    "attrs": "0x0000",
+                    "byref": false,
+                    "valuetype": false,
+                    "element": {
+                      "index": 3937,
+                      "kind": "VAR",
+                      "attrs": "0x0000",
+                      "byref": false,
+                      "valuetype": false,
+                      "genericParameterIndex": 7860
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "methodIndex": 213838,
+          "nameIndex": 91,
+          "declaringType": 33023,
+          "returnType": 71712,
+          "returnParameterToken": 134217728,
+          "parameterStart": 206020,
+          "genericContainerIndex": -1,
+          "token": 100663304,
+          "flags": 6278,
+          "iflags": 0,
+          "slot": 65535,
+          "parameterCount": 1,
+          "name": ".ctor",
+          "tokenHex": "0x06000008",
+          "returnTypeContract": {
+            "index": 71712,
+            "kind": "VOID",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17543,
+            "name": "Void",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          },
+          "parameters": [
+            {
+              "nameIndex": 52714,
+              "token": 134217732,
+              "typeIndex": 21528,
+              "name": "list",
+              "typeContract": {
+                "index": 21528,
+                "kind": "GENERICINST",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "definition": {
+                  "index": 54466,
+                  "kind": "CLASS",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "typeDefinitionIndex": 18787,
+                  "name": "IList`1",
+                  "namespace": "System.Collections.Generic",
+                  "image": "mscorlib.dll"
+                },
+                "arguments": [
+                  {
+                    "index": 3937,
+                    "kind": "VAR",
+                    "attrs": "0x0000",
+                    "byref": false,
+                    "valuetype": false,
+                    "genericParameterIndex": 7860
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "methodIndex": 213839,
+          "nameIndex": 44344,
+          "declaringType": 33023,
+          "returnType": 71712,
+          "returnParameterToken": 134217728,
+          "parameterStart": -1,
+          "genericContainerIndex": -1,
+          "token": 100663305,
+          "flags": 454,
+          "iflags": 0,
+          "slot": 5,
+          "parameterCount": 0,
+          "name": "Dispose",
+          "tokenHex": "0x06000009",
+          "returnTypeContract": {
+            "index": 71712,
+            "kind": "VOID",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17543,
+            "name": "Void",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          },
+          "parameters": []
+        },
+        {
+          "methodIndex": 213840,
+          "nameIndex": 105684,
+          "declaringType": 33023,
+          "returnType": 71712,
+          "returnParameterToken": 134217728,
+          "parameterStart": 206021,
+          "genericContainerIndex": -1,
+          "token": 100663306,
+          "flags": 454,
+          "iflags": 0,
+          "slot": 6,
+          "parameterCount": 1,
+          "name": "Enqueue",
+          "tokenHex": "0x0600000A",
+          "returnTypeContract": {
+            "index": 71712,
+            "kind": "VOID",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17543,
+            "name": "Void",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          },
+          "parameters": [
+            {
+              "nameIndex": 392564,
+              "token": 134217733,
+              "typeIndex": 3937,
+              "name": "packet",
+              "typeContract": {
+                "index": 3937,
+                "kind": "VAR",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "genericParameterIndex": 7860
+              }
+            }
+          ]
+        },
+        {
+          "methodIndex": 213841,
+          "nameIndex": 105692,
+          "declaringType": 33023,
+          "returnType": 3937,
+          "returnParameterToken": 134217728,
+          "parameterStart": -1,
+          "genericContainerIndex": -1,
+          "token": 100663307,
+          "flags": 454,
+          "iflags": 0,
+          "slot": 7,
+          "parameterCount": 0,
+          "name": "Dequeue",
+          "tokenHex": "0x0600000B",
+          "returnTypeContract": {
+            "index": 3937,
+            "kind": "VAR",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": false,
+            "genericParameterIndex": 7860
+          },
+          "parameters": []
+        },
+        {
+          "methodIndex": 213842,
+          "nameIndex": 156138,
+          "declaringType": 33023,
+          "returnType": 3937,
+          "returnParameterToken": 134217728,
+          "parameterStart": -1,
+          "genericContainerIndex": -1,
+          "token": 100663308,
+          "flags": 134,
+          "iflags": 0,
+          "slot": 65535,
+          "parameterCount": 0,
+          "name": "Peek",
+          "tokenHex": "0x0600000C",
+          "returnTypeContract": {
+            "index": 3937,
+            "kind": "VAR",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": false,
+            "genericParameterIndex": 7860
+          },
+          "parameters": []
+        },
+        {
+          "methodIndex": 213843,
+          "nameIndex": 4240304,
+          "declaringType": 33023,
+          "returnType": 3937,
+          "returnParameterToken": 134217728,
+          "parameterStart": -1,
+          "genericContainerIndex": -1,
+          "token": 100663309,
+          "flags": 134,
+          "iflags": 0,
+          "slot": 65535,
+          "parameterCount": 0,
+          "name": "PeekBack",
+          "tokenHex": "0x0600000D",
+          "returnTypeContract": {
+            "index": 3937,
+            "kind": "VAR",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": false,
+            "genericParameterIndex": 7860
+          },
+          "parameters": []
+        },
+        {
+          "methodIndex": 213844,
+          "nameIndex": 4240313,
+          "declaringType": 33023,
+          "returnType": 41695,
+          "returnParameterToken": 134217728,
+          "parameterStart": 206022,
+          "genericContainerIndex": -1,
+          "token": 100663310,
+          "flags": 134,
+          "iflags": 0,
+          "slot": 65535,
+          "parameterCount": 1,
+          "name": "TryPeekBack",
+          "tokenHex": "0x0600000E",
+          "returnTypeContract": {
+            "index": 41695,
+            "kind": "BOOLEAN",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17388,
+            "name": "Boolean",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          },
+          "parameters": [
+            {
+              "nameIndex": 97,
+              "token": 134217734,
+              "typeIndex": 32508,
+              "name": "value",
+              "typeContract": {
+                "index": 32508,
+                "kind": "VAR",
+                "attrs": "0x0002",
+                "byref": true,
+                "valuetype": false,
+                "genericParameterIndex": 7860
+              }
+            }
+          ]
+        },
+        {
+          "methodIndex": 213845,
+          "nameIndex": 4218790,
+          "declaringType": 33023,
+          "returnType": 71712,
+          "returnParameterToken": 134217728,
+          "parameterStart": 206023,
+          "genericContainerIndex": -1,
+          "token": 100663311,
+          "flags": 454,
+          "iflags": 0,
+          "slot": 8,
+          "parameterCount": 1,
+          "name": "RemoveValues",
+          "tokenHex": "0x0600000F",
+          "returnTypeContract": {
+            "index": 71712,
+            "kind": "VOID",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17543,
+            "name": "Void",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          },
+          "parameters": [
+            {
+              "nameIndex": 1803,
+              "token": 134217735,
+              "typeIndex": 56092,
+              "name": "count",
+              "typeContract": {
+                "index": 56092,
+                "kind": "I4",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 17452,
+                "name": "Int32",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              }
+            }
+          ]
+        },
+        {
+          "methodIndex": 213846,
+          "nameIndex": 22338,
+          "declaringType": 33023,
+          "returnType": 71712,
+          "returnParameterToken": 134217728,
+          "parameterStart": -1,
+          "genericContainerIndex": -1,
+          "token": 100663312,
+          "flags": 454,
+          "iflags": 0,
+          "slot": 9,
+          "parameterCount": 0,
+          "name": "Clear",
+          "tokenHex": "0x06000010",
+          "returnTypeContract": {
+            "index": 71712,
+            "kind": "VOID",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17543,
+            "name": "Void",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          },
+          "parameters": []
+        },
+        {
+          "methodIndex": 213847,
+          "nameIndex": 289926,
+          "declaringType": 33023,
+          "returnType": 3937,
+          "returnParameterToken": 134217728,
+          "parameterStart": 206024,
+          "genericContainerIndex": -1,
+          "token": 100663313,
+          "flags": 2182,
+          "iflags": 0,
+          "slot": 65535,
+          "parameterCount": 1,
+          "name": "get_Item",
+          "tokenHex": "0x06000011",
+          "returnTypeContract": {
+            "index": 3937,
+            "kind": "VAR",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": false,
+            "genericParameterIndex": 7860
+          },
+          "parameters": [
+            {
+              "nameIndex": 34219,
+              "token": 134217736,
+              "typeIndex": 56092,
+              "name": "index",
+              "typeContract": {
+                "index": 56092,
+                "kind": "I4",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 17452,
+                "name": "Int32",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              }
+            }
+          ]
+        },
+        {
+          "methodIndex": 213848,
+          "nameIndex": 323322,
+          "declaringType": 33023,
+          "returnType": 71712,
+          "returnParameterToken": 134217728,
+          "parameterStart": 206025,
+          "genericContainerIndex": -1,
+          "token": 100663314,
+          "flags": 2182,
+          "iflags": 0,
+          "slot": 65535,
+          "parameterCount": 2,
+          "name": "set_Item",
+          "tokenHex": "0x06000012",
+          "returnTypeContract": {
+            "index": 71712,
+            "kind": "VOID",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17543,
+            "name": "Void",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          },
+          "parameters": [
+            {
+              "nameIndex": 34219,
+              "token": 134217737,
+              "typeIndex": 56092,
+              "name": "index",
+              "typeContract": {
+                "index": 56092,
+                "kind": "I4",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 17452,
+                "name": "Int32",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              }
+            },
+            {
+              "nameIndex": 97,
+              "token": 134217738,
+              "typeIndex": 3937,
+              "name": "value",
+              "typeContract": {
+                "index": 3937,
+                "kind": "VAR",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "genericParameterIndex": 7860
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "nativeBodies": [
+    {
+      "va": "0x1806C2000",
+      "rva": "0x6C2000",
+      "fileOffset": 7080448,
+      "endExclusive": "0x1806C2003",
+      "sha256": "b6cbececf1b07e74f37d57710c68c31f0b92cb08d51093252b321b07542e177b",
+      "ownerEntryVA": "0x1806C2000",
+      "methodIndices": [
+        213831
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x1806C2010",
+      "rva": "0x6C2010",
+      "fileOffset": 7080464,
+      "endExclusive": "0x1806C2014",
+      "sha256": "3118e42787a6f4545e3111ffd4f059154e0a2d5899f7b46c609eb89fb299f2b4",
+      "ownerEntryVA": "0x1806C2010",
+      "methodIndices": [
+        213832
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18075EB90",
+      "rva": "0x75EB90",
+      "fileOffset": 7722384,
+      "endExclusive": "0x18075EB94",
+      "sha256": "f9ab56c764100f6de974a6afa5ca5ea00146ab6bd602328393ec5e4228c34b90",
+      "ownerEntryVA": "0x18075EB90",
+      "methodIndices": [
+        213833
+      ],
+      "mappingCount": 4
+    },
+    {
+      "va": "0x18075EBA0",
+      "rva": "0x75EBA0",
+      "fileOffset": 7722400,
+      "endExclusive": "0x18075EBA4",
+      "sha256": "1cb932b932d3f105267412a55db472ff87ca8d7bca2b5c5e44414a7d435b3b3d",
+      "ownerEntryVA": "0x18075EBA0",
+      "methodIndices": [
+        213834
+      ],
+      "mappingCount": 4
+    },
+    {
+      "va": "0x180A98AD0",
+      "rva": "0xA98AD0",
+      "fileOffset": 11105488,
+      "endExclusive": "0x180A98AEB",
+      "sha256": "aee3bca815bc1e0a6122b77b4a6ab7aefe8decf33dbf55701396aada5e027fb0",
+      "ownerEntryVA": "0x180A98AD0",
+      "methodIndices": [
+        213835
+      ],
+      "mappingCount": 4
+    },
+    {
+      "va": "0x18361D3E0",
+      "rva": "0x361D3E0",
+      "fileOffset": 56737248,
+      "endExclusive": "0x18361D460",
+      "sha256": "c6032c829e39c03fb6465a6822a5c44ded78fb4981637d352d28f247dc5743a9",
+      "ownerEntryVA": "0x18361D3E0",
+      "methodIndices": [
+        213836
+      ],
+      "mappingCount": 3
+    },
+    {
+      "va": "0x18361D460",
+      "rva": "0x361D460",
+      "fileOffset": 56737376,
+      "endExclusive": "0x18361D553",
+      "sha256": "879e26b42533c1087309ceb1c3a8c5892d61fc41ba5f4c6951c4d70e92804c66",
+      "ownerEntryVA": "0x18361D460",
+      "methodIndices": [
+        213837
+      ],
+      "mappingCount": 3
+    },
+    {
+      "va": "0x18361D560",
+      "rva": "0x361D560",
+      "fileOffset": 56737632,
+      "endExclusive": "0x18361D82F",
+      "sha256": "5129079a31ac0169ca649cfd04e1ed4379c357315849496f7b0ee1af62e7aa64",
+      "ownerEntryVA": "0x18361D560",
+      "methodIndices": [
+        213838
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361D830",
+      "rva": "0x361D830",
+      "fileOffset": 56738352,
+      "endExclusive": "0x18361D914",
+      "sha256": "d5c15dd192d4fec65f9a68a337bd3d5cf9a30933e615e42e00c6b3a8c0f1dc08",
+      "ownerEntryVA": "0x18361D830",
+      "methodIndices": [
+        213839
+      ],
+      "mappingCount": 4
+    },
+    {
+      "va": "0x18361D920",
+      "rva": "0x361D920",
+      "fileOffset": 56738592,
+      "endExclusive": "0x18361DA6C",
+      "sha256": "fa2304f9bf11241a89c92d3fd783dfff96acd934b4ac4e0c68aca6c623c29bfc",
+      "ownerEntryVA": "0x18361D920",
+      "methodIndices": [
+        213840
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361DA70",
+      "rva": "0x361DA70",
+      "fileOffset": 56738928,
+      "endExclusive": "0x18361DA95",
+      "sha256": "a9be1b1acd2d04a15027f1999d39ed149fdb7bca997a6b5b17db55784d3237e7",
+      "ownerEntryVA": "0x18361DA70",
+      "methodIndices": [
+        213841
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361DBF0",
+      "rva": "0x361DBF0",
+      "fileOffset": 56739312,
+      "endExclusive": "0x18361DC79",
+      "sha256": "36bd0df400317f5d60cc466e0d0492a1262fb1e7e1b39f1f2029c8f0fc375a06",
+      "ownerEntryVA": "0x18361DBF0",
+      "methodIndices": [
+        213842
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361DC80",
+      "rva": "0x361DC80",
+      "fileOffset": 56739456,
+      "endExclusive": "0x18361DD1E",
+      "sha256": "7152c54a1f79dbb177783b7282f79b185237239ce65740722f56c807eba5e63b",
+      "ownerEntryVA": "0x18361DC80",
+      "methodIndices": [
+        213843
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361DD20",
+      "rva": "0x361DD20",
+      "fileOffset": 56739616,
+      "endExclusive": "0x18361DE08",
+      "sha256": "108e2c275c9c2c2382b27bff37439ab5474e1d44ee97898b957a79f4b2e89e91",
+      "ownerEntryVA": "0x18361DD20",
+      "methodIndices": [
+        213844
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361DE10",
+      "rva": "0x361DE10",
+      "fileOffset": 56739856,
+      "endExclusive": "0x18361DEEA",
+      "sha256": "c0747119f1c69759e9922141ca880ca237b1c536e03b85242de16b5f2eb3de40",
+      "ownerEntryVA": "0x18361DE10",
+      "methodIndices": [
+        213845
+      ],
+      "mappingCount": 3
+    },
+    {
+      "va": "0x18361DEF0",
+      "rva": "0x361DEF0",
+      "fileOffset": 56740080,
+      "endExclusive": "0x18361DF57",
+      "sha256": "43496ac18528b66b8c1c76a8043229dae501b146e5a9154beb8924729ba7877b",
+      "ownerEntryVA": "0x18361DEF0",
+      "methodIndices": [
+        213846
+      ],
+      "mappingCount": 3
+    },
+    {
+      "va": "0x18361DF60",
+      "rva": "0x361DF60",
+      "fileOffset": 56740192,
+      "endExclusive": "0x18361DFF6",
+      "sha256": "b88ee2ba4479af11d5fba512a8753f6807e6f531bc5db0f23bada5eac4aada9e",
+      "ownerEntryVA": "0x18361DF60",
+      "methodIndices": [
+        213847
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361E000",
+      "rva": "0x361E000",
+      "fileOffset": 56740352,
+      "endExclusive": "0x18361E0F5",
+      "sha256": "96c95563f3ee5c8d86464b0cf6f6cc5bdfa333fc12542065fa4dedb383947054",
+      "ownerEntryVA": "0x18361E000",
+      "methodIndices": [
+        213848
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361E100",
+      "rva": "0x361E100",
+      "fileOffset": 56740608,
+      "endExclusive": "0x18361E410",
+      "sha256": "847e1c293be243001e5ca02179589aeb0b8da7114c71672a308df0a55b758f49",
+      "ownerEntryVA": "0x18361E100",
+      "methodIndices": [
+        213838
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361E410",
+      "rva": "0x361E410",
+      "fileOffset": 56741392,
+      "endExclusive": "0x18361E4D1",
+      "sha256": "3fdbbdc0fca905b739f1403d34631a875e1f179c95109e193fc81a74e8ee286e",
+      "ownerEntryVA": "0x18361E410",
+      "methodIndices": [
+        213840
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361E4E0",
+      "rva": "0x361E4E0",
+      "fileOffset": 56741600,
+      "endExclusive": "0x18361E57D",
+      "sha256": "6730feca2fe89f6a1dddb116e7e80a55f88fac5b2b99c29c3a75158643f47f3a",
+      "ownerEntryVA": "0x18361E4E0",
+      "methodIndices": [
+        213841
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361E580",
+      "rva": "0x361E580",
+      "fileOffset": 56741760,
+      "endExclusive": "0x18361E5B3",
+      "sha256": "f69455e75898fe99f3364e83edf586f1f4aa22ef54476a6ac0f4b9a8ad0efa90",
+      "ownerEntryVA": "0x18361E580",
+      "methodIndices": [
+        213842
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361E5F0",
+      "rva": "0x361E5F0",
+      "fileOffset": 56741872,
+      "endExclusive": "0x18361E633",
+      "sha256": "e17d972cbeb63dfc67a60754f613b532fdac59ad3e4ca9171a6c4c00fa895368",
+      "ownerEntryVA": "0x18361E5F0",
+      "methodIndices": [
+        213843
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361E670",
+      "rva": "0x361E670",
+      "fileOffset": 56742000,
+      "endExclusive": "0x18361E704",
+      "sha256": "8586985b431ff05cee6618c746aa4d41cfccbf7cc0df54d8dda82bbf0292959f",
+      "ownerEntryVA": "0x18361E670",
+      "methodIndices": [
+        213844
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361E710",
+      "rva": "0x361E710",
+      "fileOffset": 56742160,
+      "endExclusive": "0x18361E74C",
+      "sha256": "a20434745d804dd94efd20ba100f7cbe231665a2d07dfd40101129eba373a2da",
+      "ownerEntryVA": "0x18361E710",
+      "methodIndices": [
+        213847
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361E790",
+      "rva": "0x361E790",
+      "fileOffset": 56742288,
+      "endExclusive": "0x18361E7C8",
+      "sha256": "5ad68578d35a8fd054fc97591b2aa39f6086f234df17120a98c147a313e40843",
+      "ownerEntryVA": "0x18361E790",
+      "methodIndices": [
+        213848
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361E800",
+      "rva": "0x361E800",
+      "fileOffset": 56742400,
+      "endExclusive": "0x18361E89B",
+      "sha256": "0681974c4f5140fb09426aacb2d353d1d1950ba582c17c0b10c75323268886b3",
+      "ownerEntryVA": "0x18361E800",
+      "methodIndices": [
+        213836
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361E8A0",
+      "rva": "0x361E8A0",
+      "fileOffset": 56742560,
+      "endExclusive": "0x18361E9AE",
+      "sha256": "665be093518c9c5132c38ab4a58ebf6a4d760e81b588a67e078bccd165a5905e",
+      "ownerEntryVA": "0x18361E8A0",
+      "methodIndices": [
+        213837
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361E9B0",
+      "rva": "0x361E9B0",
+      "fileOffset": 56742832,
+      "endExclusive": "0x18361ED05",
+      "sha256": "75761f6b8cfca74c609feecf754a2efd00e8a5599ab68c6d2ad76139f2b729ff",
+      "ownerEntryVA": "0x18361E9B0",
+      "methodIndices": [
+        213838
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361ED10",
+      "rva": "0x361ED10",
+      "fileOffset": 56743696,
+      "endExclusive": "0x18361EF37",
+      "sha256": "3157d4da14593376b55e982e4aa2d693cbcb50f9f77d18f7db68049a43e37aa9",
+      "ownerEntryVA": "0x18361ED10",
+      "methodIndices": [
+        213840
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361EF40",
+      "rva": "0x361EF40",
+      "fileOffset": 56744256,
+      "endExclusive": "0x18361F1AB",
+      "sha256": "c986421db466ca40587039c3fb249e194561c1332bdfb9bfbee2f5413b3322f7",
+      "ownerEntryVA": "0x18361EF40",
+      "methodIndices": [
+        213841
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361F1B0",
+      "rva": "0x361F1B0",
+      "fileOffset": 56744880,
+      "endExclusive": "0x18361F2B7",
+      "sha256": "2c9e0bdc3357ff43596027d6b1d99bd163f4a048251ca25e0626d681edb99c23",
+      "ownerEntryVA": "0x18361F1B0",
+      "methodIndices": [
+        213842
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361F2C0",
+      "rva": "0x361F2C0",
+      "fileOffset": 56745152,
+      "endExclusive": "0x18361F3D8",
+      "sha256": "3a3db042d7fc67efcb9415fe1c5cc462ad8f232c31ba21a2276e2dd40d981a95",
+      "ownerEntryVA": "0x18361F2C0",
+      "methodIndices": [
+        213843
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361F3E0",
+      "rva": "0x361F3E0",
+      "fileOffset": 56745440,
+      "endExclusive": "0x18361F524",
+      "sha256": "e7f52f65e9049c96253dc6be0978511e34a6950afa21c8e1e3c0896e7c633d21",
+      "ownerEntryVA": "0x18361F3E0",
+      "methodIndices": [
+        213844
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361F530",
+      "rva": "0x361F530",
+      "fileOffset": 56745776,
+      "endExclusive": "0x18361F658",
+      "sha256": "6906967b2b2138ee38196bc61fb0c2ce14b59eb212afe3452871d744e4b6bcc6",
+      "ownerEntryVA": "0x18361F530",
+      "methodIndices": [
+        213845
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361F660",
+      "rva": "0x361F660",
+      "fileOffset": 56746080,
+      "endExclusive": "0x18361F717",
+      "sha256": "8198c274dc4f8aeaf42e20a4a81fba29cf2127ea6ad0c76ce87f8431a5ecd0f4",
+      "ownerEntryVA": "0x18361F660",
+      "methodIndices": [
+        213846
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361F720",
+      "rva": "0x361F720",
+      "fileOffset": 56746272,
+      "endExclusive": "0x18361F842",
+      "sha256": "97ca4b09995f809258daa43c54d0f39e466f840cda62e950cae94acd334b3e7d",
+      "ownerEntryVA": "0x18361F720",
+      "methodIndices": [
+        213847
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361F850",
+      "rva": "0x361F850",
+      "fileOffset": 56746576,
+      "endExclusive": "0x18361FA0D",
+      "sha256": "96800e7cea9612ca9f891f7aa9daf373ece6facd0596303dcdd20db23a9731b0",
+      "ownerEntryVA": "0x18361F850",
+      "methodIndices": [
+        213848
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361FA10",
+      "rva": "0x361FA10",
+      "fileOffset": 56747024,
+      "endExclusive": "0x18361FCDB",
+      "sha256": "d1cb7a6cb40eaf0ace083daad5c11297deea21a1967d53b712b478cebba14442",
+      "ownerEntryVA": "0x18361FA10",
+      "methodIndices": [
+        213838
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361FCE0",
+      "rva": "0x361FCE0",
+      "fileOffset": 56747744,
+      "endExclusive": "0x18361FE1E",
+      "sha256": "e69fdd04d28f2c6d3f482e8f60c6fdc454be256b35bc74be266e701cdf2f7aa2",
+      "ownerEntryVA": "0x18361FCE0",
+      "methodIndices": [
+        213840
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361FE20",
+      "rva": "0x361FE20",
+      "fileOffset": 56748064,
+      "endExclusive": "0x18361FF1C",
+      "sha256": "d49f13e53dcd84937e6fa977d795198fddd947bcf22f58df11159d5f209c6564",
+      "ownerEntryVA": "0x18361FE20",
+      "methodIndices": [
+        213841
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361FF60",
+      "rva": "0x361FF60",
+      "fileOffset": 56748384,
+      "endExclusive": "0x18361FFB0",
+      "sha256": "868687f700d6eae06a6db8cbbe018bb178d847dac781ad2349597c04adcaa1e0",
+      "ownerEntryVA": "0x18361FF60",
+      "methodIndices": [
+        213842
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361FFF0",
+      "rva": "0x361FFF0",
+      "fileOffset": 56748528,
+      "endExclusive": "0x183620052",
+      "sha256": "bf95de5175fae41743afdaf335fdff726281cfceb8ab72cfacc196fda8372057",
+      "ownerEntryVA": "0x18361FFF0",
+      "methodIndices": [
+        213843
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x183620090",
+      "rva": "0x3620090",
+      "fileOffset": 56748688,
+      "endExclusive": "0x183620144",
+      "sha256": "06cd31798ae5a9548c47c1c5792e3637fed1b15dc8a4a2d06136ea127cae346e",
+      "ownerEntryVA": "0x183620090",
+      "methodIndices": [
+        213844
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x183620150",
+      "rva": "0x3620150",
+      "fileOffset": 56748880,
+      "endExclusive": "0x1836201AB",
+      "sha256": "5507067bd428d19962ac2746c783c200ec821d5104f7b617844e7db8e640b01b",
+      "ownerEntryVA": "0x183620150",
+      "methodIndices": [
+        213847
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x1836201F0",
+      "rva": "0x36201F0",
+      "fileOffset": 56749040,
+      "endExclusive": "0x18362029E",
+      "sha256": "c953cac1cfff3386d853c573891db9f0260b81d922ad6621f33b8cfb57cc2812",
+      "ownerEntryVA": "0x1836201F0",
+      "methodIndices": [
+        213848
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361DBA9",
+      "rva": "0x361DBA9",
+      "fileOffset": 56739241,
+      "endExclusive": "0x18361DBD6",
+      "sha256": "1bc4d1455bb1a83901d3b2e39cc188f643062b76686073f5db8223943087d721",
+      "ownerEntryVA": "0x18361DA70",
+      "methodIndices": [
+        213841
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361DA95",
+      "rva": "0x361DA95",
+      "fileOffset": 56738965,
+      "endExclusive": "0x18361DBA9",
+      "sha256": "6033b27a39b3cac172dca175fe83dc66bba0e0d49ec034069c33a6fd111f46da",
+      "ownerEntryVA": "0x18361DA70",
+      "methodIndices": [
+        213841
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361E5E2",
+      "rva": "0x361E5E2",
+      "fileOffset": 56741858,
+      "endExclusive": "0x18361E5EE",
+      "sha256": "89c1e62620fbaf6c16e6b672ada7c02dcacebfba2ae3723cd21439df6e89f88e",
+      "ownerEntryVA": "0x18361E580",
+      "methodIndices": [
+        213842
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361E5B3",
+      "rva": "0x361E5B3",
+      "fileOffset": 56741811,
+      "endExclusive": "0x18361E5E2",
+      "sha256": "02f46be3d72e0eaf10fe65f5cf52918cf664958e8da5f483a2d618e051a0fdfb",
+      "ownerEntryVA": "0x18361E580",
+      "methodIndices": [
+        213842
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361E662",
+      "rva": "0x361E662",
+      "fileOffset": 56741986,
+      "endExclusive": "0x18361E66E",
+      "sha256": "a28dd83fc81402fd43a5f22191f6a2f3ba1accead29ce168c7f01b84b9815ea9",
+      "ownerEntryVA": "0x18361E5F0",
+      "methodIndices": [
+        213843
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361E633",
+      "rva": "0x361E633",
+      "fileOffset": 56741939,
+      "endExclusive": "0x18361E662",
+      "sha256": "8e0b2a979956583222b54987df8a76ff706f151862520147e2e4f1e089c8ebc0",
+      "ownerEntryVA": "0x18361E5F0",
+      "methodIndices": [
+        213843
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361E77B",
+      "rva": "0x361E77B",
+      "fileOffset": 56742267,
+      "endExclusive": "0x18361E787",
+      "sha256": "37a028986b8309108b876de5d4edeaa3b4e8e702fd77b804e5440fbfb79c9806",
+      "ownerEntryVA": "0x18361E710",
+      "methodIndices": [
+        213847
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361E74C",
+      "rva": "0x361E74C",
+      "fileOffset": 56742220,
+      "endExclusive": "0x18361E77B",
+      "sha256": "58d525613d4e820c7c46066d87e79a49e49a5f25b4fb6dbc29498baf05fdb9f2",
+      "ownerEntryVA": "0x18361E710",
+      "methodIndices": [
+        213847
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361E7F7",
+      "rva": "0x361E7F7",
+      "fileOffset": 56742391,
+      "endExclusive": "0x18361E7FD",
+      "sha256": "2d5b2a3e1b58c2a6877e3a61a73c9e1cde6431cdebd2c22f45b95d5785640ca1",
+      "ownerEntryVA": "0x18361E790",
+      "methodIndices": [
+        213848
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361E7C8",
+      "rva": "0x361E7C8",
+      "fileOffset": 56742344,
+      "endExclusive": "0x18361E7F7",
+      "sha256": "391f186fd904d2c8fa85abad6927cf0741dc7b69bab8a73c7a4899a3306ddc73",
+      "ownerEntryVA": "0x18361E790",
+      "methodIndices": [
+        213848
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361FF4B",
+      "rva": "0x361FF4B",
+      "fileOffset": 56748363,
+      "endExclusive": "0x18361FF57",
+      "sha256": "9b71af8757882b5b449e0b8ea15c008a4fbe2dcacbbeb0108c16d313a5a06afe",
+      "ownerEntryVA": "0x18361FE20",
+      "methodIndices": [
+        213841
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361FF1C",
+      "rva": "0x361FF1C",
+      "fileOffset": 56748316,
+      "endExclusive": "0x18361FF4B",
+      "sha256": "6637ec83c7ff0ae60d714e38fd5f17b86afbda14ae22a7bee7fa125cfc998ab8",
+      "ownerEntryVA": "0x18361FE20",
+      "methodIndices": [
+        213841
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361FFDF",
+      "rva": "0x361FFDF",
+      "fileOffset": 56748511,
+      "endExclusive": "0x18361FFEB",
+      "sha256": "4cad396a2ec826bf81fb32e37ab0b0cb325b44e0690402b9ba76d2329282a632",
+      "ownerEntryVA": "0x18361FF60",
+      "methodIndices": [
+        213842
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361FFB0",
+      "rva": "0x361FFB0",
+      "fileOffset": 56748464,
+      "endExclusive": "0x18361FFDF",
+      "sha256": "8a5ed12681e4dbe037fdebd34fec38abea5cd15dc76dbf27c2269a0859222778",
+      "ownerEntryVA": "0x18361FF60",
+      "methodIndices": [
+        213842
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x183620081",
+      "rva": "0x3620081",
+      "fileOffset": 56748673,
+      "endExclusive": "0x18362008D",
+      "sha256": "e60d58da76d79041cbfb659f0bf330258307c2de868fec35fc6248c673cac078",
+      "ownerEntryVA": "0x18361FFF0",
+      "methodIndices": [
+        213843
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x183620052",
+      "rva": "0x3620052",
+      "fileOffset": 56748626,
+      "endExclusive": "0x183620081",
+      "sha256": "36e1eead5a20407290b85f3429d732882cf327542502c208772ad1428e3cb48c",
+      "ownerEntryVA": "0x18361FFF0",
+      "methodIndices": [
+        213843
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x1836201DA",
+      "rva": "0x36201DA",
+      "fileOffset": 56749018,
+      "endExclusive": "0x1836201E6",
+      "sha256": "80af139e1ea26e757b055cdfd5bea4b85fe4bccf6e5b7e361a51b9043f4a31b3",
+      "ownerEntryVA": "0x183620150",
+      "methodIndices": [
+        213847
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x1836201AB",
+      "rva": "0x36201AB",
+      "fileOffset": 56748971,
+      "endExclusive": "0x1836201DA",
+      "sha256": "a54c45225eaaa3ca77985086c411a249b831c49c98c8eea9078e50786d3c0a70",
+      "ownerEntryVA": "0x183620150",
+      "methodIndices": [
+        213847
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x1836202CD",
+      "rva": "0x36202CD",
+      "fileOffset": 56749261,
+      "endExclusive": "0x1836202D9",
+      "sha256": "0ab63baf7fd2cd478e790cc43fcbeb039690c9211bf502204176880de2b9f192",
+      "ownerEntryVA": "0x1836201F0",
+      "methodIndices": [
+        213848
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18362029E",
+      "rva": "0x362029E",
+      "fileOffset": 56749214,
+      "endExclusive": "0x1836202CD",
+      "sha256": "0d02d02d954b356ddff82baffcce63391b69140e776c05ab45a3954f96f15356",
+      "ownerEntryVA": "0x1836201F0",
+      "methodIndices": [
+        213848
+      ],
+      "mappingCount": 1
+    },
+    {
+      "va": "0x18361DBD6",
+      "rva": "0x361DBD6",
+      "fileOffset": 56739286,
+      "endExclusive": "0x18361DBE2",
+      "sha256": "07572b127d288571f6adbbee9779e2cfd6549bcc2dd070223dcf96d7be4edb66",
+      "ownerEntryVA": "0x18361DA70",
+      "methodIndices": [
+        213841
+      ],
+      "mappingCount": 1
+    }
+  ],
+  "retainedNativeAnalysis": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\looped-queue\\native\\bodies.json",
+    "bytes": 1061648,
+    "sha256": "a5c197bd5243466b1bc97558dd098e32f0b418bb3533a2f9aaac181f5b769eae"
+  },
+  "directManagedCallBindings": [
+    {
+      "va": "0x1847B26C0",
+      "rva": "0x47B26C0",
+      "image": "mscorlib.dll",
+      "type": "System.IndexOutOfRangeException",
+      "method": ".ctor",
+      "methodIndex": 106098,
+      "parameters": []
+    },
+    {
+      "va": "0x1847B5D30",
+      "rva": "0x47B5D30",
+      "image": "mscorlib.dll",
+      "type": "System.InvalidOperationException",
+      "method": ".ctor",
+      "methodIndex": 106205,
+      "parameters": []
+    },
+    {
+      "va": "0x1847E2FB0",
+      "rva": "0x47E2FB0",
+      "image": "mscorlib.dll",
+      "type": "System.OutOfMemoryException",
+      "method": ".ctor",
+      "methodIndex": 107436,
+      "parameters": [
+        {
+          "nameIndex": 313542,
+          "token": 134223134,
+          "typeIndex": 67908,
+          "name": "message",
+          "typeContract": {
+            "index": 67908,
+            "kind": "STRING",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": false,
+            "typeDefinitionIndex": 17339,
+            "name": "String",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          }
+        }
+      ]
+    },
+    {
+      "va": "0x1847E77E0",
+      "rva": "0x47E77E0",
+      "image": "mscorlib.dll",
+      "type": "System.Array",
+      "method": "Clear",
+      "methodIndex": 107578,
+      "parameters": [
+        {
+          "nameIndex": 41900,
+          "token": 134223423,
+          "typeIndex": 39761,
+          "name": "array",
+          "typeContract": {
+            "index": 39761,
+            "kind": "CLASS",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": false,
+            "typeDefinitionIndex": 17569,
+            "name": "Array",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          }
+        },
+        {
+          "nameIndex": 34219,
+          "token": 134223424,
+          "typeIndex": 56092,
+          "name": "index",
+          "typeContract": {
+            "index": 56092,
+            "kind": "I4",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17452,
+            "name": "Int32",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          }
+        },
+        {
+          "nameIndex": 68170,
+          "token": 134223425,
+          "typeIndex": 56092,
+          "name": "length",
+          "typeContract": {
+            "index": 56092,
+            "kind": "I4",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17452,
+            "name": "Int32",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          }
+        }
+      ]
+    },
+    {
+      "va": "0x1847B5D30",
+      "rva": "0x47B5D30",
+      "image": "System.dll",
+      "type": "System.Net.ProtocolViolationException",
+      "method": ".ctor",
+      "methodIndex": 145961,
+      "parameters": []
+    },
+    {
+      "va": "0x1854A29B0",
+      "rva": "0x54A29B0",
+      "image": "UnityEngine.CoreModule.dll",
+      "type": "UnityEngine.Debug",
+      "method": "LogError",
+      "methodIndex": 149834,
+      "parameters": [
+        {
+          "nameIndex": 313542,
+          "token": 134218967,
+          "typeIndex": 60673,
+          "name": "message",
+          "typeContract": {
+            "index": 60673,
+            "kind": "OBJECT",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": false,
+            "typeDefinitionIndex": 17654,
+            "name": "Object",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          }
+        }
+      ]
+    }
+  ],
+  "selectedUsageSlots": [
+    {
+      "va": "0x1872F7060",
+      "encoded": "0x2001689D",
+      "usageKind": 1,
+      "decodedIndex": 46158,
+      "type": {
+        "index": 46158,
+        "kind": "CLASS",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": false,
+        "typeDefinitionIndex": 23415,
+        "name": "Debug",
+        "namespace": "UnityEngine",
+        "image": "UnityEngine.CoreModule.dll"
+      }
+    },
+    {
+      "va": "0x187316E28",
+      "encoded": "0xA0002E29",
+      "usageKind": 5,
+      "decodedIndex": 5908,
+      "literal": "Can't enqueue data"
+    },
+    {
+      "va": "0x1872BCEC8",
+      "encoded": "0x2001DE91",
+      "usageKind": 1,
+      "decodedIndex": 61256,
+      "type": {
+        "index": 61256,
+        "kind": "CLASS",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": false,
+        "typeDefinitionIndex": 17562,
+        "name": "OutOfMemoryException",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      }
+    },
+    {
+      "va": "0x1872F6F58",
+      "encoded": "0x2001B455",
+      "usageKind": 1,
+      "decodedIndex": 55850,
+      "type": {
+        "index": 55850,
+        "kind": "CLASS",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": false,
+        "typeDefinitionIndex": 17449,
+        "name": "IndexOutOfRangeException",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      }
+    },
+    {
+      "va": "0x18732F790",
+      "encoded": "0x2001B86F",
+      "usageKind": 1,
+      "decodedIndex": 56375,
+      "type": {
+        "index": 56375,
+        "kind": "CLASS",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": false,
+        "typeDefinitionIndex": 17455,
+        "name": "InvalidOperationException",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      }
+    }
+  ],
+  "status": "native inspection pending behavioral review",
+  "summary": {
+    "types": 4,
+    "methods": 18,
+    "fields": 6,
+    "genericMappings": 64,
+    "nativeEntryBodies": 46,
+    "nativeFragmentRanges": 67
+  }
+}

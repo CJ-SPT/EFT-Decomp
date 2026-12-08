@@ -1,6 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
-// Original Token/Address/FieldOffset attributes are retained for navigation.
+// Reconstructed from original AnimationSystem.Types metadata and native bytes.
+// Evidence: evidence/animation-types-contract.json. Unity APIs remain DLL dependencies.
 
 using System;
 using Il2CppDummyDll;
@@ -21,6 +20,8 @@ public readonly struct AnimatorParameterInfo
 	[Address(RVA = "0x6C2020", Offset = "0x6C0A20", VA = "0x1806C2020")]
 	public AnimatorParameterInfo(int nameHash, AnimatorControllerParameterType type)
 	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000003 token=0x6000003 RVA=0x6C2020");
+		// Original token 0x06000003, RVA 0x6C2020: two direct stores.
+		this.nameHash = nameHash;
+		this.type = type;
 	}
 }

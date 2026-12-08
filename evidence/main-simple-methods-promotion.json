@@ -9,13 +9,13 @@
   "sourceFiles": [
     {
       "path": "src/Assembly-CSharp/EFT/InventoryLogic/Item.cs",
-      "sha256": "7f9eaa7257ec972d3cb4635389ff215c3a8a1352676a8ca4e6ea2956d45de56c",
-      "sizeBytes": 49861
+      "sha256": "e3fc46e8a2f3f745d7eebefdfdea5a7b52455066e2fbacc75787c8c1a4407778",
+      "sizeBytes": 50412
     },
     {
       "path": "src/Assembly-CSharp/EFT/InventoryLogic/AmmoTemplate.cs",
-      "sha256": "ad74a1960533029cd81e6ceb5ff73f624c3421e7a7d6c784833bf15185801942",
-      "sizeBytes": 26095
+      "sha256": "446c9efbc30070c606f03aa8f489b0d7ebb8b5ebfaa77c4dda7c7b0419f8ae00",
+      "sizeBytes": 26290
     },
     {
       "path": "src/Assembly-CSharp/EFT/InventoryLogic/Weapon.cs",
@@ -330,7 +330,7 @@
       "getter field remains unchanged"
     ],
     "log": {
-      "path": "out/simple-method-promotion/verification/managed-release.log",
+      "path": "out/simple-method-promotion/verification/managed-release-current.log",
       "sha256": "1a1b0cdede3251ceb27456d2461b747c7b2798fe6f56625e1ca116847a5f935f",
       "sizeBytes": 55
     }
@@ -342,10 +342,10 @@
     "unityOrNativePlayerRun": false
   },
   "limitations": [
-    "Only20methodbodiesarepromoted; theirfourdeclaringtypesandMainassemblyarenotfullyimplemented.",
+    "This report verifies the original twenty bodies; inventory-methods-promotion.json adds fifteen. The five affected types and the Main assembly remain partial.",
     "Verificationusesactualsourceextractedstatementsinisolatedharnessclasses;minimalMagazine/Vector3shapesaretestscaffolding,notrecovereddependencyimplementations.",
     "Originalnativebodyevidenceisstatic;originalruntimebehaviorwasnotobserved.",
-    "Allunselectedsource/declarationtextisbyte-preservedapartfromthefourmixed-sourcecommentheaders;originalToken/Address/FieldOffsetattributesremain."
+    "The original twenty-body transition byte-preserved unselected text apart from mixed-source headers; archived prior proof retains that baseline. Later inventory promotion changes additional selected bodies in Item/AmmoTemplate and adds IntVec2; the original twenty bodies remain unchanged."
   ],
   "verificationInputs": [
     {
@@ -371,7 +371,7 @@
   ],
   "isolatedVerifierAssembly": {
     "path": "out/managed/VerifySimpleMethods/Release/net9.0/GameAssembly.SimpleMethods.Verification.dll",
-    "sha256": "e997dd5d6ca1d079230b69674170d133622a6c1e74eff34a74eaf3e81a588a85",
+    "sha256": "6dae4a864a132e709f97fac632586c8b4eb6a349f5538d135dbba83f0561525a",
     "sizeBytes": 10752
   },
   "extractedActualBodies": {
@@ -389,14 +389,70 @@
   "currentCodeStatus": {
     "path": "src/Assembly-CSharp/.source-status.json",
     "role": "mixed",
-    "reviewedMemberCount": 20,
-    "unrecoveredExplicitBodies": 99040,
+    "reviewedMemberCount": 35,
+    "unrecoveredExplicitBodies": 99025,
     "preservedDeclarations": 4946,
     "protectedFiles": [
       "EFT/InventoryLogic/AmmoTemplate.cs",
       "EFT/InventoryLogic/Item.cs",
       "EFT/InventoryLogic/ItemTemplate.cs",
-      "EFT/InventoryLogic/Weapon.cs"
+      "EFT/InventoryLogic/Weapon.cs",
+      "IntVec2.cs"
     ]
-  }
+  },
+  "sourceRevisionHistory": [
+    {
+      "reason": "Fifteen additional inventory/IntVec2 bodies were promoted; original twenty statements and their native evidence stay unchanged.",
+      "previousReport": {
+        "path": "out/inventory-methods/promotion-history/main-simple-methods-promotion-before-inventory.json",
+        "sha256": "659f0b320c7ad38212fa0bd8bd521a6dc2acc4da614cb82a023ac4807fae4a65",
+        "sizeBytes": 15117
+      },
+      "previousSourceFiles": [
+        {
+          "path": "src/Assembly-CSharp/EFT/InventoryLogic/Item.cs",
+          "sha256": "7f9eaa7257ec972d3cb4635389ff215c3a8a1352676a8ca4e6ea2956d45de56c",
+          "sizeBytes": 49861
+        },
+        {
+          "path": "src/Assembly-CSharp/EFT/InventoryLogic/AmmoTemplate.cs",
+          "sha256": "ad74a1960533029cd81e6ceb5ff73f624c3421e7a7d6c784833bf15185801942",
+          "sizeBytes": 26095
+        },
+        {
+          "path": "src/Assembly-CSharp/EFT/InventoryLogic/Weapon.cs",
+          "sha256": "e7d2435696540bc4b3251047204490a2dcd640abb7a4cb9c13a436bc2c9f6315",
+          "sizeBytes": 81037
+        },
+        {
+          "path": "src/Assembly-CSharp/EFT/InventoryLogic/ItemTemplate.cs",
+          "sha256": "cfc5665f40b04103ed74708c1113adfe4917dc6fa96fe4d6322984f88fe25fd0",
+          "sizeBytes": 21378
+        }
+      ],
+      "previousVerification": {
+        "status": "passed",
+        "kind": "Actual promoted source statements compiled and executed in isolated harnesses; whole Main classes/project not compiled.",
+        "configuration": "Release",
+        "command": "dotnet run --project tools/verify-simple-methods/VerifySimpleMethods.csproj --configuration Release -- \"E:\\SPT 5.0.x\\Development\\GameAssembly\"",
+        "marker": "MAIN_SIMPLE_METHODS_OK methods=20 cases=67 checks=128",
+        "methods": 20,
+        "cases": 67,
+        "checks": 128,
+        "exitCode": 0,
+        "coverage": [
+          "signed CMP/SETLE int32 boundaries",
+          "float NaN payload/infinities/negative-zero bit preservation",
+          "string and array reference identity",
+          "boolean and null constants",
+          "getter field remains unchanged"
+        ],
+        "log": {
+          "path": "out/simple-method-promotion/verification/managed-release.log",
+          "sha256": "1a1b0cdede3251ceb27456d2461b747c7b2798fe6f56625e1ca116847a5f935f",
+          "sizeBytes": 55
+        }
+      }
+    }
+  ]
 }

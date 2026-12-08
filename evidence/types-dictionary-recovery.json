@@ -1,0 +1,621 @@
+{
+  "schemaVersion": 1,
+  "assembly": "NewAssembly",
+  "scope": "TypesDictionary<T> only; DataProvider and the remainder of NewAssembly remain unresolved.",
+  "evidenceKind": "Offline original native/metadata inspection and reconstructed managed execution; no original methods executed.",
+  "binary": {
+    "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+    "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3",
+    "sizeBytes": 129803232
+  },
+  "metadata": {
+    "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+    "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0",
+    "sizeBytes": 26858220
+  },
+  "registration": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\registration-feasibility.json",
+    "sha256": "57d34abe93209b6654abae2fbfd5c4804dadf968c9c3191e3953dd099ffd11cc",
+    "sizeBytes": 63458
+  },
+  "typeDefinitionIndex": 32972,
+  "originalTypeToken": "0x02000004",
+  "originalCounts": {
+    "types": 1,
+    "methods": 10,
+    "fields": 1
+  },
+  "reviewedMethods": [
+    {
+      "originalToken": "0x06000003",
+      "dummyToken": "0x06000003",
+      "methodIndex": 213639,
+      "method": "get_Values",
+      "sourceFile": "TypesDictionary.cs",
+      "status": "managed-verified",
+      "behavior": "Return the underlying dictionary's live ValueCollection.",
+      "nativeEntryPoints": [
+        "0x1831561B0",
+        "0x183AAF9C0"
+      ],
+      "keyInstructions": [
+        {
+          "address": 6503987680,
+          "length": 5,
+          "text": "jmp near ptr 00000001840BF970h",
+          "flow": "UnconditionalBranch",
+          "mnemonic": "Jmp",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6510344560,
+          "fileOffset": 61531104,
+          "bytesHex": "e98bff6000"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000004",
+      "dummyToken": "0x06000004",
+      "methodIndex": 213640,
+      "method": "ContainsType",
+      "sourceFile": "TypesDictionary.cs",
+      "status": "managed-verified",
+      "behavior": "Dictionary.ContainsKey: FindEntry >= 0.",
+      "nativeEntryPoints": [
+        "0x183AAF9F0",
+        "0x183AAFBB0"
+      ],
+      "keyInstructions": [
+        {
+          "address": 6503987742,
+          "length": 5,
+          "text": "call 0000000184295ED0h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6512271056,
+          "fileOffset": 61531166,
+          "bytesHex": "e8ad647e00"
+        },
+        {
+          "address": 6503987747,
+          "length": 3,
+          "text": "shr eax,1Fh",
+          "flow": "Next",
+          "mnemonic": "Shr",
+          "op0Kind": "Register",
+          "op0Register": "EAX",
+          "op1Kind": "Immediate8",
+          "op1Register": "None",
+          "fileOffset": 61531171,
+          "bytesHex": "c1e81f"
+        },
+        {
+          "address": 6503987750,
+          "length": 2,
+          "text": "xor al,1",
+          "flow": "Next",
+          "mnemonic": "Xor",
+          "op0Kind": "Register",
+          "op0Register": "AL",
+          "op1Kind": "Immediate8",
+          "op1Register": "None",
+          "fileOffset": 61531174,
+          "bytesHex": "3401"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000005",
+      "dummyToken": "0x06000005",
+      "methodIndex": 213641,
+      "method": "Add",
+      "sourceFile": "TypesDictionary.cs",
+      "status": "managed-verified",
+      "behavior": "Insert explicit key and converted GT value with duplicate-key throwing behavior.",
+      "nativeEntryPoints": [
+        "0x182D76720",
+        "0x182D76C60"
+      ],
+      "keyInstructions": [
+        {
+          "address": 6490122132,
+          "length": 3,
+          "text": "mov r9b,2",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "R9L",
+          "op1Kind": "Immediate8",
+          "op1Register": "None",
+          "fileOffset": 47665556,
+          "bytesHex": "41b102"
+        },
+        {
+          "address": 6490122160,
+          "length": 5,
+          "text": "call 0000000184306530h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6512731440,
+          "fileOffset": 47665584,
+          "bytesHex": "e87bfd5801"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000006",
+      "dummyToken": "0x06000006",
+      "methodIndex": 213642,
+      "method": "Add",
+      "sourceFile": "TypesDictionary.cs",
+      "status": "managed-verified",
+      "behavior": "Insert under typeof(GT), obtained from the generic method's type handle; not the object's runtime type.",
+      "nativeEntryPoints": [
+        "0x182D76A70"
+      ],
+      "keyInstructions": [
+        {
+          "address": 6490123089,
+          "length": 2,
+          "text": "mov dl,1",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "DL",
+          "op1Kind": "Immediate8",
+          "op1Register": "None",
+          "fileOffset": 47666513,
+          "bytesHex": "b201"
+        },
+        {
+          "address": 6490123094,
+          "length": 5,
+          "text": "call 00000001805D6E80h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6448574080,
+          "fileOffset": 47666518,
+          "bytesHex": "e8250386fd"
+        },
+        {
+          "address": 6490123103,
+          "length": 5,
+          "text": "call 00000001806497D0h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6449043408,
+          "fileOffset": 47666527,
+          "bytesHex": "e86c2c8dfd"
+        },
+        {
+          "address": 6490123324,
+          "length": 2,
+          "text": "call rax",
+          "flow": "IndirectCall",
+          "mnemonic": "Call",
+          "op0Kind": "Register",
+          "op0Register": "RAX",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "fileOffset": 47666748,
+          "bytesHex": "ffd0"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000007",
+      "dummyToken": "0x06000007",
+      "methodIndex": 213643,
+      "method": "Get",
+      "sourceFile": "TypesDictionary.cs",
+      "status": "managed-verified",
+      "behavior": "TryGetValue(typeof(GT)); cast a found value, return default(GT) when missing.",
+      "nativeEntryPoints": [
+        "0x182D767F0",
+        "0x182D76E00"
+      ],
+      "keyInstructions": [
+        {
+          "address": 6490122333,
+          "length": 5,
+          "text": "call 00000001805D6E80h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6448574080,
+          "fileOffset": 47665757,
+          "bytesHex": "e81e0686fd"
+        },
+        {
+          "address": 6490122342,
+          "length": 5,
+          "text": "call 00000001806497D0h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6449043408,
+          "fileOffset": 47665766,
+          "bytesHex": "e8652f8dfd"
+        },
+        {
+          "address": 6490122387,
+          "length": 5,
+          "text": "call 0000000184307640h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6512735808,
+          "fileOffset": 47665811,
+          "bytesHex": "e8a80d5901"
+        },
+        {
+          "address": 6490122396,
+          "length": 2,
+          "text": "xor eax,eax",
+          "flow": "Next",
+          "mnemonic": "Xor",
+          "op0Kind": "Register",
+          "op0Register": "EAX",
+          "op1Kind": "Register",
+          "op1Register": "EAX",
+          "fileOffset": 47665820,
+          "bytesHex": "33c0"
+        },
+        {
+          "address": 6490124189,
+          "length": 5,
+          "text": "call 00000001806BBB50h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6449511248,
+          "fileOffset": 47667613,
+          "bytesHex": "e8ae4b94fd"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000008",
+      "dummyToken": "0x06000008",
+      "methodIndex": 213644,
+      "method": "Get",
+      "sourceFile": "TypesDictionary.cs",
+      "status": "managed-verified",
+      "behavior": "TryGetValue(explicit key); cast a found value, return default(GT) when missing.",
+      "nativeEntryPoints": [
+        "0x182D76950",
+        "0x182D77050"
+      ],
+      "keyInstructions": [
+        {
+          "address": 6490122663,
+          "length": 5,
+          "text": "call 0000000184307640h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6512735808,
+          "fileOffset": 47666087,
+          "bytesHex": "e8940c5901"
+        },
+        {
+          "address": 6490122672,
+          "length": 2,
+          "text": "xor eax,eax",
+          "flow": "Next",
+          "mnemonic": "Xor",
+          "op0Kind": "Register",
+          "op0Register": "EAX",
+          "op1Kind": "Register",
+          "op1Register": "EAX",
+          "fileOffset": 47666096,
+          "bytesHex": "33c0"
+        },
+        {
+          "address": 6490124709,
+          "length": 5,
+          "text": "call 00000001806BBB50h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6449511248,
+          "fileOffset": 47668133,
+          "bytesHex": "e8a64994fd"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000009",
+      "dummyToken": "0x06000009",
+      "methodIndex": 213645,
+      "method": "Remove",
+      "sourceFile": "TypesDictionary.cs",
+      "status": "managed-verified",
+      "behavior": "Remove the supplied Type key and return Dictionary.Remove's Boolean result.",
+      "nativeEntryPoints": [
+        "0x183AAFA40",
+        "0x183AAFC00"
+      ],
+      "keyInstructions": [
+        {
+          "address": 6503987808,
+          "length": 5,
+          "text": "jmp near ptr 0000000184307170h",
+          "flow": "UnconditionalBranch",
+          "mnemonic": "Jmp",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6512734576,
+          "fileOffset": 61531232,
+          "bytesHex": "e90b778500"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x0600000A",
+      "dummyToken": "0x0600000A",
+      "methodIndex": 213646,
+      "method": "Remove",
+      "sourceFile": "TypesDictionary.cs",
+      "status": "managed-verified",
+      "behavior": "Call element.GetType, remove that runtime Type key; value identity/equality is not consulted.",
+      "nativeEntryPoints": [
+        "0x183AAFA70",
+        "0x183AAFC50"
+      ],
+      "keyInstructions": [
+        {
+          "address": 6503987841,
+          "length": 3,
+          "text": "test rdx,rdx",
+          "flow": "Next",
+          "mnemonic": "Test",
+          "op0Kind": "Register",
+          "op0Register": "RDX",
+          "op1Kind": "Register",
+          "op1Register": "RDX",
+          "fileOffset": 61531265,
+          "bytesHex": "4885d2"
+        },
+        {
+          "address": 6503987846,
+          "length": 3,
+          "text": "mov rcx,[rdx]",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Register",
+          "op0Register": "RCX",
+          "op1Kind": "Memory",
+          "op1Register": "None",
+          "fileOffset": 61531270,
+          "bytesHex": "488b0a"
+        },
+        {
+          "address": 6503987853,
+          "length": 5,
+          "text": "call 00000001806497D0h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6449043408,
+          "fileOffset": 61531277,
+          "bytesHex": "e83e9db9fc"
+        },
+        {
+          "address": 6503987894,
+          "length": 5,
+          "text": "jmp near ptr 0000000184307170h",
+          "flow": "UnconditionalBranch",
+          "mnemonic": "Jmp",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6512734576,
+          "fileOffset": 61531318,
+          "bytesHex": "e9b5768500"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x0600000B",
+      "dummyToken": "0x0600000B",
+      "methodIndex": 213647,
+      "method": "Clear",
+      "sourceFile": "TypesDictionary.cs",
+      "status": "managed-verified",
+      "behavior": "Clear the existing dictionary instance.",
+      "nativeEntryPoints": [
+        "0x18375F4D0",
+        "0x183AAFAD0"
+      ],
+      "keyInstructions": [
+        {
+          "address": 6503987952,
+          "length": 5,
+          "text": "jmp near ptr 00000001840BFE00h",
+          "flow": "UnconditionalBranch",
+          "mnemonic": "Jmp",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6510345728,
+          "fileOffset": 61531376,
+          "bytesHex": "e90b036100"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x0600000C",
+      "dummyToken": "0x0600000C",
+      "methodIndex": 213648,
+      "method": ".ctor",
+      "sourceFile": "TypesDictionary.cs",
+      "status": "managed-verified",
+      "behavior": "Allocate a default Dictionary<Type,T> and store it in the readonly field.",
+      "nativeEntryPoints": [
+        "0x183AAFB00",
+        "0x183AAFD40"
+      ],
+      "keyInstructions": [
+        {
+          "address": 6503988004,
+          "length": 5,
+          "text": "call 0000000180661C30h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6449142832,
+          "fileOffset": 61531428,
+          "bytesHex": "e80721bbfc"
+        },
+        {
+          "address": 6503988030,
+          "length": 5,
+          "text": "call 000000018428AA00h",
+          "flow": "Call",
+          "mnemonic": "Call",
+          "op0Kind": "NearBranch64",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "None",
+          "nearTarget": 6512224768,
+          "fileOffset": 61531454,
+          "bytesHex": "e8bdae7d00"
+        },
+        {
+          "address": 6503988042,
+          "length": 4,
+          "text": "mov [rsi+10h],rbx",
+          "flow": "Next",
+          "mnemonic": "Mov",
+          "op0Kind": "Memory",
+          "op0Register": "None",
+          "op1Kind": "Register",
+          "op1Register": "RBX",
+          "fileOffset": 61531466,
+          "bytesHex": "48895e10"
+        }
+      ]
+    }
+  ],
+  "runtimeTypeHandleConversion": [
+    {
+      "methodIndex": 107066,
+      "token": "0x06000BF5",
+      "nativeVA": "0x1847D9000"
+    }
+  ],
+  "nativeEvidence": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\types-dictionary\\native-evidence.json",
+    "sha256": "76d56cc78a25fa0107891e63eefd06e1e0534cb6bd7c713c9b0a36e2539f1a0d",
+    "sizeBytes": 1985817
+  },
+  "source": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\TypesDictionary.cs",
+    "sha256": "e6cbd0731abb8810ce5063151428172cea795acbaf9d93321f26fcdf3aca5525",
+    "sizeBytes": 2733
+  },
+  "compiledTypeContract": "flags, parent, interfaces, class generic constraints, field, property, method signatures and flags matched",
+  "contractEvidence": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\types-dictionary\\validation\\contracts.json",
+    "sha256": "e7a7e99cc71e49bfea99b5f975bdfdb8dd5fceadbb52944d58afdc94b8b76e00",
+    "sizeBytes": 87218
+  },
+  "managedVerification": {
+    "checks": 57,
+    "log": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\types-dictionary\\validation\\managed.log",
+      "sha256": "a333443c19c91de270cf2283bc1c5c5030240680fc8c326d147678c4f2554542",
+      "sizeBytes": 42
+    },
+    "assembly": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyTypesDictionary\\Release\\net9.0\\GameAssembly.TypesDictionary.Verification.dll",
+      "sha256": "e30944683806a3ff8a480b4034343e6c2cd5f954274ebec5d66b67faec7fb43d",
+      "sizeBytes": 17920
+    }
+  },
+  "sourceInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\TypesDictionary.cs",
+      "sha256": "e6cbd0731abb8810ce5063151428172cea795acbaf9d93321f26fcdf3aca5525",
+      "sizeBytes": 2733
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-types-dictionary\\VerifyTypesDictionary.csproj",
+      "sha256": "48de393c6952503ed0d99e2456d9370ced6eb51c135206fc19ab897d26d1ac9a",
+      "sizeBytes": 1036
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-types-dictionary\\Program.cs",
+      "sha256": "c27893aeb816ec077c17955c46e80b0e3c189a9d4998e45e764d11e130831824",
+      "sizeBytes": 9570
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify_types_dictionary_recovery.py",
+      "sha256": "1a5115ba0f6687c859b7e575ada9c457e84303407658f8626772988997b409a2",
+      "sizeBytes": 7539
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_types_dictionary.py",
+      "sha256": "b58b4d4b93314130b04fe273febaa6b515b41ab30b6a1360ad32cb57db0a8fa0",
+      "sizeBytes": 6915
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+      "sha256": "215adb8ba61f1cf72e7839cb2e16af834bfe1b28d8aef0d694d8e459d189e9ac",
+      "sizeBytes": 502
+    }
+  ],
+  "limitations": [
+    "Native instructions are statically reviewed; the installed game's runtime behavior is not executed.",
+    "Generic reference and fully shared native bodies are paired by registration. SDK dictionary and cast behavior implement the corresponding managed operations.",
+    "The verifier compiles the actual selected source type in isolation; it does not execute unresolved DataProvider methods.",
+    "The annotation helper is a derived metadata-only DLL reference; its framework scope normalization is independently verified by the reference preparer audit."
+  ]
+}
