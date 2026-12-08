@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "recordedClientDate": "2026-12-08",
+  "timeZone": "America/New_York",
+  "evidenceKind": "Ordinary offline PE/Iced inspection, arithmetic/string interpretation, historical isolated-probe output, and a later read-only service query; not REA Evidence.",
+  "target": {
+    "path": "E:\\SPT 5.0.x\\UnityPlayer.dll",
+    "sha256": "97a6594681f5684a8daee3916cf69fd337e47c5cbf9646eca23389fb338d6107",
+    "sizeBytes": 34720224
+  },
+  "reader": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_engine_startup.py",
+    "sha256": "a89145cb04006f132285bad1006e0e61f6c9d767f6ee51ba5200c7e75d8e8f03",
+    "sizeBytes": 11788
+  },
+  "supportingReaders": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_runtime_startup.py",
+      "sha256": "b43b645c2ff40f529ff0d3248c02236fa17fc43d31aff6a694b714fc305f1e93",
+      "sizeBytes": 22186
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_registration.py",
+      "sha256": "51764729135a1c3a272e3adbee81d0c9243bee5fc9015e0d1a9da842e0b6fd6c",
+      "sizeBytes": 18592
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\BepInEx\\core\\Iced.dll",
+      "sha256": "f058c01321b4cdfc9b9151879e88e59571c8d0ba176fbcf95bc936a8f3d073ed",
+      "sizeBytes": 1896448
+    }
+  ],
+  "probeResult": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\installed-player-probe\\20261208-001441-9cb72759\\result.json",
+    "sha256": "1ab78f58f653e18453020ff70d8836729bed7b99af31ed21b69cf77dadc8ca7d",
+    "sizeBytes": 8084
+  },
+  "runtimeObservation": {
+    "installedPlayerExitCode": 35,
+    "installedPlayerLogBytes": 0,
+    "installedPlayerPipelineMarker": false,
+    "controlExitCode": 0,
+    "controlBehavioralMarker": true,
+    "stdoutMatchesControl": true,
+    "serviceObservation": {
+      "Name": "BEService",
+      "Status": "Stopped"
+    },
+    "serviceObservationRecord": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\engine-startup\\final\\service-observation.json",
+      "sha256": "780c7a64b006d040b82a47a407a0ef9febb9cf4a68b582e8c830387702b15ad8",
+      "sizeBytes": 253
+    }
+  },
+  "staticObservation": {
+    "serviceName": "BEService",
+    "imports": {
+      "0x181A8D010": "ADVAPI32.dll!OpenServiceA",
+      "0x181A8D018": "ADVAPI32.dll!OpenSCManagerA",
+      "0x181A8D028": "ADVAPI32.dll!CloseServiceHandle",
+      "0x181A8D0A8": "ADVAPI32.dll!QueryServiceStatusEx",
+      "0x181A8D760": "KERNEL32.dll!TerminateProcess",
+      "0x181A8D770": "KERNEL32.dll!GetCurrentProcess"
+    },
+    "decodedLiterals": [
+      {
+        "address": "0x181CDCA60",
+        "length": 9,
+        "rawBytesHex": "0b7370758f9cbea7d40049362310fdead7c4b1",
+        "rawBytesSha256": "b4c3334b16c34d25745a2fe679e6fc324c7a2247b94ef3900bfe5d8fda0d3270",
+        "decode": "byte[i] XOR byte[i + length + 1] for i in 0..length-1",
+        "text": "BEService"
+      },
+      {
+        "address": "0x181CDC920",
+        "length": 60,
+        "rawBytesHex": "1c584272918ff7b0debef91d112056496f63d394a5df87e7e41c2d2156472f8f9db7b7c5eeaa1311341e5f772593ffbfc0d5e7e5007a2246536189c60049362310fdead7c4b19e8b7865523f2c1906f3e0cdbaa794816e5b4835220ffce9d6c3b09d8a7764513e2b1805f2dfccb9a693806d5a4734210efbe8",
+        "rawBytesSha256": "d2eb1dc2741ef73ef78ff39149aaef782be7a6498bd76dbd0e1a51fbe5e3b9ce",
+        "decode": "byte[i] XOR byte[i + length + 1] for i in 0..length-1",
+        "text": "Unable to retrieve the service status due to a system error."
+      },
+      {
+        "address": "0x181CDC9A0",
+        "length": 45,
+        "rawBytesHex": "1d5e46308f8fa6b1d8ecee1c45105e586d6ab699a89ad4f1f318322b50026b938ca5e3def2fe57012957586c2b0049362310fdead7c4b19e8b7865523f2c1906f3e0cdbaa794816e5b4835220ffce9d6c3b09d8a7764513e2b1805",
+        "rawBytesSha256": "94233a83b334a89e9a8d6d5cc52e269c5baebeaa6dcd9381ce097b877e88ab02",
+        "decode": "byte[i] XOR byte[i + length + 1] for i in 0..length-1",
+        "text": "The required BattlEye service does not exist."
+      },
+      {
+        "address": "0x181CDCA00",
+        "length": 45,
+        "rawBytesHex": "1d5e46308f8fa6b1d8ecee1c45105e586d6ab699a89ad4f1f318322b5002668fc9b8acc4bdf8020a3f57457f2b0049362310fdead7c4b19e8b7865523f2c1906f3e0cdbaa794816e5b4835220ffce9d6c3b09d8a7764513e2b1805",
+        "rawBytesSha256": "2f49112a8ba540e7d606e25c26c728df14663abc4ee3dd56dcda1736f7efa127",
+        "decode": "byte[i] XOR byte[i + length + 1] for i in 0..length-1",
+        "text": "The required BattlEye service is not running."
+      },
+      {
+        "address": "0x181CDD5F0",
+        "length": 16,
+        "rawBytesHex": "0e574e75bc99a4a1dcfce7014b3653400049362310fdead7c4b19e8b7865523f2c",
+        "rawBytesSha256": "42e5f926bed0be62729cb12cf20a37f6fb6dfec7b50a9175e9ddb445fa09db83",
+        "decode": "byte[i] XOR byte[i + length + 1] for i in 0..length-1",
+        "text": "GameAssembly.dll"
+      }
+    ],
+    "querySequence": "OpenSCManagerA(NULL,NULL,SC_MANAGER_CONNECT), OpenServiceA(...,BEService,SERVICE_QUERY_STATUS), QueryServiceStatusEx(...,SC_STATUS_PROCESS_INFO,...).",
+    "serviceStateBranch": {
+      "instructionAddress": "0x18104E338",
+      "condition": "SERVICE_STATUS_PROCESS.dwCurrentState != 4",
+      "writeAddress": "0x18104E33F",
+      "write": "dword[serviceGateObject+0x10] = 3",
+      "sdkHeader": {
+        "path": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.22621.0\\um\\winsvc.h",
+        "sha256": "8108fe3f099960014f36d1b2da425a8382e9d839de3477eb06f181289a0685c8",
+        "sizeBytes": 59863
+      },
+      "sdkConstantDeclarations": [
+        {
+          "line": 130,
+          "text": "#define SERVICE_RUNNING                        0x00000004"
+        }
+      ]
+    },
+    "modeExitCodes": [
+      {
+        "state": 1,
+        "ecxHex": "0x41C61E13",
+        "edxHex": "0x41C64E6D",
+        "r8dHex": "0xFFFFCFC7",
+        "decodedExitCode": 33,
+        "expression": "((ecx - r8d) modulo 2^32) XOR edx"
+      },
+      {
+        "state": 2,
+        "ecxHex": "0x41C61E16",
+        "edxHex": "0x41C64E6D",
+        "r8dHex": "0xFFFFCFC7",
+        "decodedExitCode": 34,
+        "expression": "((ecx - r8d) modulo 2^32) XOR edx"
+      },
+      {
+        "state": 3,
+        "ecxHex": "0x41C61E15",
+        "edxHex": "0x41C64E6D",
+        "r8dHex": "0xFFFFCFC7",
+        "decodedExitCode": 35,
+        "expression": "((ecx - r8d) modulo 2^32) XOR edx"
+      }
+    ],
+    "quitBehavior": "Mode 3 computes code 35. If helper 0x18125BC50 returns NULL, 0x18104C9A6 calls CRT exit with ECX=35. Otherwise it sets quit flags at object+0x174 and exit code at object+0x178.",
+    "earlyMainCallOrder": [
+      {
+        "address": "0x18104D677",
+        "target": "0x18104E200"
+      },
+      {
+        "address": "0x18104D67F",
+        "target": "0x181046EB0"
+      },
+      {
+        "address": "0x18104D687",
+        "target": "0x18104C8E0"
+      },
+      {
+        "address": "0x18104D6DE",
+        "target": "0x18104A320"
+      }
+    ],
+    "earlyMainCondition": "The service gate runs when global qword[0x181FDF9C8] is nonzero. Static analysis does not observe its value during the failed process.",
+    "mainWrapper": "UnityMain calls 0x18104CED0, saves EAX, then calls GetCurrentProcess/TerminateProcess with that saved code.",
+    "gameAssemblyLoadChecks": {
+      "loadWrapper": "0x180E6ECA0",
+      "checkCallRvas": [
+        "0xE6ECD0",
+        "0xE6ECF0"
+      ],
+      "scope": "Separate post-load checks inside the custom engine. They have not been established as the source of exit 35."
+    }
+  },
+  "assessment": {
+    "status": "strongly-supported-service-gate-diagnosis-without-runtime-trace",
+    "conclusion": "The installed engine contains an early BattlEye service-status gate whose stopped-service branch computes the observed exit code 35. BEService was stopped at the later read-only query. This provides a concrete explanation consistent with the failed engine-only probe, before GameAssembly loading in the guarded main path.",
+    "compatibilityConsequence": "The failed run does not establish whether the generated DLL/metadata pair can satisfy the engine's later scripting API and data contracts. Export mismatches must remain separate static evidence.",
+    "causalityLimit": "No branch/instruction trace or in-process service-state capture was recorded for the failed launch; this inspection does not prove that this was the executed exit site or exclude another route producing 35."
+  },
+  "decodedScope": [
+    {
+      "name": "UnityMain",
+      "begin": "0x18104F1B0",
+      "endExclusive": "0x18104F1D6",
+      "bytes": 38,
+      "instructionCount": 12
+    },
+    {
+      "name": "mainBody",
+      "begin": "0x18104CED0",
+      "endExclusive": "0x18104E1E2",
+      "bytes": 4882,
+      "instructionCount": 1145
+    },
+    {
+      "name": "queryService",
+      "begin": "0x18104E200",
+      "endExclusive": "0x18104E373",
+      "bytes": 371,
+      "instructionCount": 87
+    },
+    {
+      "name": "emitServiceDiagnostic",
+      "begin": "0x181046EB0",
+      "endExclusive": "0x18104700B",
+      "bytes": 347,
+      "instructionCount": 74
+    },
+    {
+      "name": "translateServiceStatusToQuit",
+      "begin": "0x18104C8E0",
+      "endExclusive": "0x18104C9AC",
+      "bytes": 204,
+      "instructionCount": 54
+    },
+    {
+      "name": "encodedIntegerDecoder",
+      "begin": "0x18104E5A0",
+      "endExclusive": "0x18104E630",
+      "bytes": 144,
+      "instructionCount": 43
+    },
+    {
+      "name": "gameAssemblyLoadWrapper",
+      "begin": "0x180E6ECA0",
+      "endExclusive": "0x180E6ED1E",
+      "bytes": 126,
+      "instructionCount": 42
+    },
+    {
+      "name": "gameAssemblyPrevalidation",
+      "begin": "0x18104A320",
+      "endExclusive": "0x18104A5C7",
+      "bytes": 679,
+      "instructionCount": 175
+    }
+  ],
+  "retainedDetails": {
+    "instructions": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\engine-startup\\final\\decoded-instructions.json",
+      "sha256": "a8334e1a8250e063d149bb404a669fad4b7faed4f874f34a82a752299e9f4c1f",
+      "sizeBytes": 303674
+    },
+    "decoderHelper": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\engine-startup\\final\\decode_iced.ps1",
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5",
+      "sizeBytes": 1724
+    }
+  },
+  "executionBoundary": {
+    "originalEngineExecutedByThisTool": false,
+    "originalGameExecuted": false,
+    "serviceModified": false,
+    "binaryModified": false,
+    "targetCodeExecutedByThisTool": false,
+    "localServiceStateRead": true
+  },
+  "limitations": [
+    "Selected .pdata fragments were combined using reviewed contiguous ranges; no whole-engine decompilation was performed.",
+    "Names assigned to unexported functions describe observed operations, not recovered symbols.",
+    "Service status was read after the probe, not atomically with its failure.",
+    "No loader, service, configuration, or staged binaries were changed; no new runtime probe was launched."
+  ]
+}

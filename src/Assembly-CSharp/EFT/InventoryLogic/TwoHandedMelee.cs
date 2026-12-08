@@ -1,0 +1,19 @@
+// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
+// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// Original Token/Address/FieldOffset attributes are retained for navigation.
+
+using System;
+using Il2CppDummyDll;
+
+namespace EFT.InventoryLogic;
+
+[Token(Token = "0x2002F69")]
+public sealed class TwoHandedMelee : Knife
+{
+	[Token(Token = "0x60121F8")]
+	[Address(RVA = "0x10EC5C0", Offset = "0x10EAFC0", VA = "0x1810EC5C0")]
+	public TwoHandedMelee(string id, TwoHandedMeleeTemplate template)
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060121F8 token=0x60121F8 RVA=0x10EC5C0");
+	}
+}

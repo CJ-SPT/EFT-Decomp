@@ -1,0 +1,1856 @@
+{
+  "schemaVersion": 1,
+  "evidenceKind": "Derived comparison of retained REA exports plus ordinary shell byte search and isolated probe execution.",
+  "reader": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_engine_contracts.py",
+    "bytes": 6483,
+    "sha256": "b12120976bc0a5547b9aab79ed65e235d15f660368944f30b10161b86ae53c9b"
+  },
+  "sources": [
+    {
+      "role": "gameAssembly",
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\rea-native-exports.json",
+      "bytes": 34205,
+      "sha256": "bf226616b6b05c8f9dc52aa6bad8ad53fa3d462f5ee00432e69d9a1d4ff0dd3e",
+      "evidenceId": "ev_3f60d5ec7f32353bcc636e29c635582124970530cd8e89c39387d18cf84e8ba1"
+    },
+    {
+      "role": "probeAssembly",
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\rea-probe-exports.json",
+      "bytes": 36029,
+      "sha256": "1dfc3cac862ebee874f4f483929e635b55a3eab4a505191ed103769b0ab0ff27",
+      "evidenceId": "ev_69968f49e4d222118b9fc9bbb7bad6315744fee2c17ea707c50d035034aa5d04"
+    },
+    {
+      "role": "gamePlayer",
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\rea-game-player-exports.json",
+      "bytes": 2311,
+      "sha256": "437a08f51e64adcf3c8e003e7ffd63fe2dd26b4472af2f9cda64e9005321721c",
+      "evidenceId": "ev_14e566142ee80a65692dc8815387fe0b9143e65515ddce88b4cdd366dcf7b239"
+    },
+    {
+      "role": "editorPlayer",
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\rea-editor-player-exports.json",
+      "bytes": 2676,
+      "sha256": "896c764461dd163aa9c374ed7aae8710242df41de6a027b145cf83cd0b38b07f",
+      "evidenceId": "ev_13bb85a6540ab85acbb1cfca0782e3833d5a657d13fc8f2226b07b7ac1f92206"
+    }
+  ],
+  "targets": {
+    "gameAssembly": {
+      "bytes": 129803232,
+      "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+      "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+    },
+    "probeAssembly": {
+      "bytes": 9839104,
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\probe\\20261208-000318-c4584d8d\\player\\GameAssembly.dll",
+      "sha256": "53cfc0c8d238eedf4a44f281d3574aeee6df507cae5af0914acf37ad4555143d"
+    },
+    "gamePlayer": {
+      "bytes": 34720224,
+      "path": "E:\\SPT 5.0.x\\UnityPlayer.dll",
+      "sha256": "97a6594681f5684a8daee3916cf69fd337e47c5cbf9646eca23389fb338d6107"
+    },
+    "editorPlayer": {
+      "bytes": 37364144,
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\probe\\20261208-000318-c4584d8d\\player\\UnityPlayer.dll",
+      "sha256": "f257507b66b6fa6a3496d4e57203c019e868cfcb0ac8957d6c7c64f3bfcf4ba6"
+    }
+  },
+  "exportComparison": {
+    "gameCount": 246,
+    "probeCount": 364,
+    "commonNames": [
+      "DllCanUnloadNow",
+      "DllGetActivationFactory"
+    ],
+    "missingOriginalExportNames": [
+      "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"
+    ],
+    "newProbeExportNames": [
+      "il2cpp_add_internal_call",
+      "il2cpp_alloc",
+      "il2cpp_allocation_granularity",
+      "il2cpp_array_class_get",
+      "il2cpp_array_element_size",
+      "il2cpp_array_get_byte_length",
+      "il2cpp_array_length",
+      "il2cpp_array_new",
+      "il2cpp_array_new_full",
+      "il2cpp_array_new_specific",
+      "il2cpp_array_object_header_size",
+      "il2cpp_assembly_get_image",
+      "il2cpp_bounded_array_class_get",
+      "il2cpp_capture_memory_snapshot",
+      "il2cpp_class_array_element_size",
+      "il2cpp_class_enum_basetype",
+      "il2cpp_class_for_each",
+      "il2cpp_class_from_il2cpp_type",
+      "il2cpp_class_from_name",
+      "il2cpp_class_from_system_type",
+      "il2cpp_class_from_type",
+      "il2cpp_class_get_assemblyname",
+      "il2cpp_class_get_data_size",
+      "il2cpp_class_get_declaring_type",
+      "il2cpp_class_get_element_class",
+      "il2cpp_class_get_events",
+      "il2cpp_class_get_field_from_name",
+      "il2cpp_class_get_fields",
+      "il2cpp_class_get_flags",
+      "il2cpp_class_get_image",
+      "il2cpp_class_get_interfaces",
+      "il2cpp_class_get_method_from_name",
+      "il2cpp_class_get_methods",
+      "il2cpp_class_get_name",
+      "il2cpp_class_get_namespace",
+      "il2cpp_class_get_nested_types",
+      "il2cpp_class_get_parent",
+      "il2cpp_class_get_properties",
+      "il2cpp_class_get_property_from_name",
+      "il2cpp_class_get_rank",
+      "il2cpp_class_get_static_field_data",
+      "il2cpp_class_get_type",
+      "il2cpp_class_get_type_token",
+      "il2cpp_class_get_userdata_offset",
+      "il2cpp_class_has_attribute",
+      "il2cpp_class_has_parent",
+      "il2cpp_class_has_references",
+      "il2cpp_class_instance_size",
+      "il2cpp_class_is_abstract",
+      "il2cpp_class_is_assignable_from",
+      "il2cpp_class_is_blittable",
+      "il2cpp_class_is_enum",
+      "il2cpp_class_is_generic",
+      "il2cpp_class_is_inflated",
+      "il2cpp_class_is_inited",
+      "il2cpp_class_is_interface",
+      "il2cpp_class_is_subclass_of",
+      "il2cpp_class_is_valuetype",
+      "il2cpp_class_num_fields",
+      "il2cpp_class_set_userdata",
+      "il2cpp_class_value_size",
+      "il2cpp_current_thread_get_frame_at",
+      "il2cpp_current_thread_get_stack_depth",
+      "il2cpp_current_thread_get_top_frame",
+      "il2cpp_current_thread_walk_frame_stack",
+      "il2cpp_custom_attrs_construct",
+      "il2cpp_custom_attrs_free",
+      "il2cpp_custom_attrs_from_class",
+      "il2cpp_custom_attrs_from_field",
+      "il2cpp_custom_attrs_from_method",
+      "il2cpp_custom_attrs_get_attr",
+      "il2cpp_custom_attrs_has_attr",
+      "il2cpp_debug_foreach_method",
+      "il2cpp_debug_get_method_info",
+      "il2cpp_debugger_set_agent_options",
+      "il2cpp_domain_assembly_open",
+      "il2cpp_domain_get",
+      "il2cpp_domain_get_assemblies",
+      "il2cpp_exception_from_name_msg",
+      "il2cpp_field_get_flags",
+      "il2cpp_field_get_from_reflection",
+      "il2cpp_field_get_name",
+      "il2cpp_field_get_object",
+      "il2cpp_field_get_offset",
+      "il2cpp_field_get_parent",
+      "il2cpp_field_get_type",
+      "il2cpp_field_get_value",
+      "il2cpp_field_get_value_object",
+      "il2cpp_field_has_attribute",
+      "il2cpp_field_is_literal",
+      "il2cpp_field_set_value",
+      "il2cpp_field_set_value_object",
+      "il2cpp_field_static_get_value",
+      "il2cpp_field_static_set_value",
+      "il2cpp_format_exception",
+      "il2cpp_format_stack_trace",
+      "il2cpp_free",
+      "il2cpp_free_captured_memory_snapshot",
+      "il2cpp_gc_alloc_fixed",
+      "il2cpp_gc_collect",
+      "il2cpp_gc_collect_a_little",
+      "il2cpp_gc_disable",
+      "il2cpp_gc_enable",
+      "il2cpp_gc_foreach_heap",
+      "il2cpp_gc_free_fixed",
+      "il2cpp_gc_get_heap_size",
+      "il2cpp_gc_get_max_time_slice_ns",
+      "il2cpp_gc_get_used_size",
+      "il2cpp_gc_has_strict_wbarriers",
+      "il2cpp_gc_is_disabled",
+      "il2cpp_gc_is_heap_ptr",
+      "il2cpp_gc_is_incremental",
+      "il2cpp_gc_set_external_allocation_tracker",
+      "il2cpp_gc_set_external_wbarrier_tracker",
+      "il2cpp_gc_set_max_time_slice_ns",
+      "il2cpp_gc_set_mode",
+      "il2cpp_gc_start_incremental_collection",
+      "il2cpp_gc_wbarrier_set_field",
+      "il2cpp_gchandle_foreach_get_target",
+      "il2cpp_gchandle_free",
+      "il2cpp_gchandle_get_target",
+      "il2cpp_gchandle_new",
+      "il2cpp_gchandle_new_weakref",
+      "il2cpp_get_corlib",
+      "il2cpp_get_exception_argument_null",
+      "il2cpp_image_get_assembly",
+      "il2cpp_image_get_class",
+      "il2cpp_image_get_class_count",
+      "il2cpp_image_get_entry_point",
+      "il2cpp_image_get_filename",
+      "il2cpp_image_get_name",
+      "il2cpp_init",
+      "il2cpp_init_utf16",
+      "il2cpp_is_debugger_attached",
+      "il2cpp_is_vm_thread",
+      "il2cpp_memory_pool_get_region_size",
+      "il2cpp_memory_pool_set_region_size",
+      "il2cpp_method_get_class",
+      "il2cpp_method_get_declaring_type",
+      "il2cpp_method_get_flags",
+      "il2cpp_method_get_from_reflection",
+      "il2cpp_method_get_name",
+      "il2cpp_method_get_object",
+      "il2cpp_method_get_param",
+      "il2cpp_method_get_param_count",
+      "il2cpp_method_get_param_name",
+      "il2cpp_method_get_return_type",
+      "il2cpp_method_get_token",
+      "il2cpp_method_has_attribute",
+      "il2cpp_method_is_generic",
+      "il2cpp_method_is_inflated",
+      "il2cpp_method_is_instance",
+      "il2cpp_monitor_enter",
+      "il2cpp_monitor_exit",
+      "il2cpp_monitor_pulse",
+      "il2cpp_monitor_pulse_all",
+      "il2cpp_monitor_try_enter",
+      "il2cpp_monitor_try_wait",
+      "il2cpp_monitor_wait",
+      "il2cpp_native_stack_trace",
+      "il2cpp_object_get_class",
+      "il2cpp_object_get_size",
+      "il2cpp_object_get_virtual_method",
+      "il2cpp_object_header_size",
+      "il2cpp_object_new",
+      "il2cpp_object_unbox",
+      "il2cpp_offset_of_array_bounds_in_array_object_header",
+      "il2cpp_offset_of_array_length_in_array_object_header",
+      "il2cpp_override_stack_backtrace",
+      "il2cpp_profiler_install",
+      "il2cpp_profiler_install_allocation",
+      "il2cpp_profiler_install_enter_leave",
+      "il2cpp_profiler_install_fileio",
+      "il2cpp_profiler_install_gc",
+      "il2cpp_profiler_install_thread",
+      "il2cpp_profiler_set_events",
+      "il2cpp_property_get_flags",
+      "il2cpp_property_get_get_method",
+      "il2cpp_property_get_name",
+      "il2cpp_property_get_parent",
+      "il2cpp_property_get_set_method",
+      "il2cpp_raise_exception",
+      "il2cpp_register_debugger_agent_transport",
+      "il2cpp_register_log_callback",
+      "il2cpp_resolve_icall",
+      "il2cpp_runtime_class_init",
+      "il2cpp_runtime_invoke",
+      "il2cpp_runtime_invoke_convert_args",
+      "il2cpp_runtime_object_init",
+      "il2cpp_runtime_object_init_exception",
+      "il2cpp_runtime_unhandled_exception_policy_set",
+      "il2cpp_set_commandline_arguments",
+      "il2cpp_set_commandline_arguments_utf16",
+      "il2cpp_set_config",
+      "il2cpp_set_config_dir",
+      "il2cpp_set_config_utf16",
+      "il2cpp_set_data_dir",
+      "il2cpp_set_default_thread_affinity",
+      "il2cpp_set_find_plugin_callback",
+      "il2cpp_set_memory_callbacks",
+      "il2cpp_set_temp_dir",
+      "il2cpp_shutdown",
+      "il2cpp_start_gc_world",
+      "il2cpp_stats_dump_to_file",
+      "il2cpp_stats_get_value",
+      "il2cpp_stop_gc_world",
+      "il2cpp_string_chars",
+      "il2cpp_string_intern",
+      "il2cpp_string_is_interned",
+      "il2cpp_string_length",
+      "il2cpp_string_new",
+      "il2cpp_string_new_len",
+      "il2cpp_string_new_utf16",
+      "il2cpp_string_new_wrapper",
+      "il2cpp_thread_attach",
+      "il2cpp_thread_current",
+      "il2cpp_thread_detach",
+      "il2cpp_thread_get_frame_at",
+      "il2cpp_thread_get_stack_depth",
+      "il2cpp_thread_get_top_frame",
+      "il2cpp_thread_walk_frame_stack",
+      "il2cpp_type_equals",
+      "il2cpp_type_get_assembly_qualified_name",
+      "il2cpp_type_get_attrs",
+      "il2cpp_type_get_class_or_element_class",
+      "il2cpp_type_get_name",
+      "il2cpp_type_get_name_chunked",
+      "il2cpp_type_get_object",
+      "il2cpp_type_get_reflection_name",
+      "il2cpp_type_get_type",
+      "il2cpp_type_is_byref",
+      "il2cpp_type_is_pointer_type",
+      "il2cpp_type_is_static",
+      "il2cpp_unhandled_exception",
+      "il2cpp_unity_install_unitytls_interface",
+      "il2cpp_unity_liveness_allocate_struct",
+      "il2cpp_unity_liveness_calculation_from_root",
+      "il2cpp_unity_liveness_calculation_from_statics",
+      "il2cpp_unity_liveness_finalize",
+      "il2cpp_unity_liveness_free_struct",
+      "il2cpp_unity_set_android_network_up_state_func",
+      "il2cpp_value_box",
+      "jinfo_get_method",
+      "mini_get_interp_callbacks",
+      "mini_jit_info_table_find",
+      "mono_arch_clear_breakpoint",
+      "mono_arch_context_get_int_reg",
+      "mono_arch_context_set_int_reg",
+      "mono_arch_set_breakpoint",
+      "mono_arch_setup_resume_sighandler_ctx",
+      "mono_arch_skip_breakpoint",
+      "mono_arch_skip_single_step",
+      "mono_arch_start_single_stepping",
+      "mono_arch_stop_single_stepping",
+      "mono_array_element_size",
+      "mono_array_length",
+      "mono_class_get_byref_type",
+      "mono_class_get_checked",
+      "mono_class_get_context",
+      "mono_class_get_element_class",
+      "mono_class_get_flags",
+      "mono_class_get_image",
+      "mono_class_get_interfaces",
+      "mono_class_get_methods",
+      "mono_class_get_name",
+      "mono_class_get_namespace",
+      "mono_class_get_nested_types",
+      "mono_class_get_parent",
+      "mono_class_get_properties",
+      "mono_class_get_rank",
+      "mono_class_get_type",
+      "mono_class_get_type_token",
+      "mono_class_has_parent",
+      "mono_class_instance_size",
+      "mono_class_is_enum",
+      "mono_class_is_valuetype",
+      "mono_class_num_fields",
+      "mono_class_num_methods",
+      "mono_class_num_properties",
+      "mono_class_value_size",
+      "mono_debug_find_method",
+      "mono_debug_free_locals",
+      "mono_debug_il_offset_from_address",
+      "mono_debug_lookup_locals",
+      "mono_domain_foreach",
+      "mono_domain_get",
+      "mono_domain_get_assemblies_iter",
+      "mono_domain_get_corlib",
+      "mono_domain_is_unloading",
+      "mono_environment_exitcode_get",
+      "mono_environment_exitcode_set",
+      "mono_field_get_name",
+      "mono_field_get_offset",
+      "mono_field_get_parent",
+      "mono_field_get_type",
+      "mono_field_set_value",
+      "mono_find_prev_seq_point_for_native_offset",
+      "mono_free_method_signatures",
+      "mono_gc_register_root",
+      "mono_get_byte_class",
+      "mono_get_lmf_addr",
+      "mono_get_root_domain",
+      "mono_get_runtime_build_info",
+      "mono_get_string_class",
+      "mono_image_get_assembly",
+      "mono_image_get_entry_point",
+      "mono_image_get_filename",
+      "mono_image_get_guid",
+      "mono_image_get_name",
+      "mono_image_is_dynamic",
+      "mono_jit_find_compiled_method_with_jit_info",
+      "mono_jit_info_get_method",
+      "mono_jit_info_table_find",
+      "mono_marshal_method_from_wrapper",
+      "mono_metadata_free_mh",
+      "mono_metadata_generic_class_is_valuetype",
+      "mono_method_full_name",
+      "mono_method_get_class",
+      "mono_method_get_context",
+      "mono_method_get_declaring_generic_method",
+      "mono_method_get_flags",
+      "mono_method_get_generic_container",
+      "mono_method_get_header_checked",
+      "mono_method_get_name",
+      "mono_method_get_param_names",
+      "mono_method_get_token",
+      "mono_method_is_generic",
+      "mono_method_is_inflated",
+      "mono_object_get_type",
+      "mono_object_unbox_internal",
+      "mono_property_get_get_method",
+      "mono_property_get_name",
+      "mono_property_get_parent",
+      "mono_property_get_set_method",
+      "mono_restore_context",
+      "mono_runtime_is_shutting_down",
+      "mono_runtime_quit",
+      "mono_set_is_debugger_attached",
+      "mono_set_lmf",
+      "mono_string_chars",
+      "mono_string_free",
+      "mono_string_length",
+      "mono_string_new",
+      "mono_thread_attach",
+      "mono_thread_current",
+      "mono_thread_detach",
+      "mono_thread_get_main",
+      "mono_thread_set_name",
+      "mono_thread_state_init_from_current",
+      "mono_thread_state_init_from_monoctx",
+      "mono_thread_suspend_all_other_threads",
+      "mono_type_full_name",
+      "mono_type_generic_inst_is_valuetype",
+      "mono_type_get_attrs",
+      "mono_type_get_class",
+      "mono_type_get_name_full",
+      "mono_type_get_type",
+      "mono_type_is_byref",
+      "mono_type_is_generic_parameter",
+      "mono_type_is_reference",
+      "mono_type_is_struct",
+      "mono_type_size"
+    ],
+    "gameLiteralIl2cppApiNames": [],
+    "gameExportNamesFoundAsTerminatedAsciiInInstalledPlayer": [
+      {
+        "name": "A9d9LOybQ2n9nYuV9dKFcCYyV9SaQ8UAce6PhSnLE9Qz0swL8BeGWTvdlPoM5yuR",
+        "firstFileOffset": 30303792
+      },
+      {
+        "name": "BHO0GjWVH5ZFtkMGR2oYrWVpLTMTIogskANuHU4dKlNE7UWBHQyEzsbUVzoXGcms",
+        "firstFileOffset": 30305120
+      },
+      {
+        "name": "BauV4v7blzHjYpbavGU3lA8C1OTW38ol7NqJ0YtsYetXpL7Z3IzDNIKgc23qMkhn",
+        "firstFileOffset": 30294336
+      },
+      {
+        "name": "BePrpAXCCbVSDeTKg8tahzPb8C6yFl2Lrz2Bpl8Wr3ZddvlCgxEx9tQgzNtXDy6q",
+        "firstFileOffset": 30283360
+      },
+      {
+        "name": "C2AepNfE077fM8Tg1kySQ7fY7gKhGgqjjSGjLn8ucCzuu9Xr2j90176KXMhjc88U",
+        "firstFileOffset": 30305728
+      },
+      {
+        "name": "CY9Oen3TKsvgoH3jcLzTokCrFjQwaTnmbwPmOw8Io9wEykQHthnF3F0xwSj5HHS1",
+        "firstFileOffset": 30304304
+      },
+      {
+        "name": "CZ24IJtB4c9RkKqff5wZbRrONxJIiInd5HFm3VafmEX3KtVFkfHxasXZInqk9Vtv",
+        "firstFileOffset": 30290176
+      },
+      {
+        "name": "Cn6GYQXZ5zrDxRJf2ALmjqhaj0TaTnS4sszHWykIirXGebotI7cev2Irg5x87XfS",
+        "firstFileOffset": 30292640
+      },
+      {
+        "name": "CozPWkFa5jaioW5z7KGRqBqEJVAVyFGrkmNpXRZBxrHmDwGC5TVOGGNg84faTTMA",
+        "firstFileOffset": 30306928
+      },
+      {
+        "name": "CvJcjYgwqWkLDqvnDZbbtoHxA3nGQIGy1w2yZi52NfhX8RYzq2RjgFUtYmLqKJPR",
+        "firstFileOffset": 30307568
+      },
+      {
+        "name": "Cyr9N114gn1SkO5VdmgSdk4XnGKpGwgHlfOQyR8b75B0gsFOvTXNQipxEEVhrLxU",
+        "firstFileOffset": 30299136
+      },
+      {
+        "name": "D8FyX8Je0H9NFOTkeyHz4xo85BaNtbBO2Vcy4c1WeW8t6CG9JaKUB8BlUGCw86VY",
+        "firstFileOffset": 30284896
+      },
+      {
+        "name": "DAFAqTv5VKeQBJtFMgB41V0xu6mbAwneL6yVOmYoevAEDt98VUcGMvAXJhgtGuFy",
+        "firstFileOffset": 30283104
+      },
+      {
+        "name": "DWWc5CodwLSkam6JLV2bxBH5PIlKwX59jkkssEHzlNMBtdwz2cF0ueIhp0wwrNRJ",
+        "firstFileOffset": 30301568
+      },
+      {
+        "name": "DvsuwEGu5R2UFjkh74ZpyNuExGJgSEYudGlCw9diee4EfIEVzI1xfEL6aX7Z4zLB",
+        "firstFileOffset": 30301184
+      },
+      {
+        "name": "DyswuqJKR48zJCDPGNM1BMP20Wl6HloxHd0doWK5hysWJ2SiNo80nqN6TzGIfMdF",
+        "firstFileOffset": 30281392
+      },
+      {
+        "name": "E0hftVDhbOdaAh9DaLM0xPU4XdOl26hpaWdVJrauFqBmbNacViS7XTr4fmrqgspe",
+        "firstFileOffset": 30304176
+      },
+      {
+        "name": "E4o8I5GW3zkSocLzbUKKV4iwD5xOFm88MmOxv1a8nueY5yj5l1yXAULPV2FMI2qQ",
+        "firstFileOffset": 30309376
+      },
+      {
+        "name": "EM3RiARZLe8EkDsvHLbbYiodAFX0UeMTB62OlyC8FncnDPyR3KWGca3CyZrMN1eG",
+        "firstFileOffset": 30286480
+      },
+      {
+        "name": "ENr2cX4EblnifHZVcqLrhPq3ZRvy4YKpKfnMNjFNIJWDCfTa2RiS12l4wyduCGJn",
+        "firstFileOffset": 30297984
+      },
+      {
+        "name": "EZFfJMVWWu4nJD7QH4iC37ErVJpAdAuBkCs3c1A8RjDeohH1X1vMJnqMuouaxuTw",
+        "firstFileOffset": 30281088
+      },
+      {
+        "name": "EjWlMRkWDWK2ULAdVOqOmfxUSsprDOVhEnuPdVgkGjJAAG2CpGdnPTdEWbDuB3tZ",
+        "firstFileOffset": 30306240
+      },
+      {
+        "name": "F2Vn2rM9zOUUUouby1gdpTwzSzbcMfvSr2xCS9W8d2QwS8CDkvMgUxE2FwEDqKxt",
+        "firstFileOffset": 30288912
+      },
+      {
+        "name": "F6j1NDnk2ApNPFbk8G7uCxoOFMFwTiZx2BMTH8gtJSM9uEnOpP2faDSnSFwb70BT",
+        "firstFileOffset": 30288784
+      },
+      {
+        "name": "F8Hatni2U8TI3WBT8uFmQ1yR3tppfkkc9J2EITQPJp72jNbJ6twhawHTKZga82XK",
+        "firstFileOffset": 30298112
+      },
+      {
+        "name": "FUxaWDIqOWBn55WHDnkVxTzlKJtBgKeRXNFxlLVT3xrmWJdoPYVBqEp1umzmkgkd",
+        "firstFileOffset": 30290560
+      },
+      {
+        "name": "FdMqeBmDtoyi1hIi4nitqHDpjW9tDdKuH33YTpgNb7McOvYkHEg2SdqeKxgrC39p",
+        "firstFileOffset": 30293296
+      },
+      {
+        "name": "FzniGyJ6EbRfIm7B5Xr8j86zLlWbNZz8uJUrRpww7NuW5Q495XRkUnnNDYGuMIsO",
+        "firstFileOffset": 30283872
+      },
+      {
+        "name": "GSV9CQUPB5aGOjD5rXf0ioogvgX2TbUzuPkn55GpccTYnR9uvLcYCCFxEONw215z",
+        "firstFileOffset": 30284000
+      },
+      {
+        "name": "GUREQnPeFTo7NMtP9bPjEA3uiFZc4hYUdKmrL6akdC7BOcWdgKsLhSUm0xvlxNkx",
+        "firstFileOffset": 30290944
+      },
+      {
+        "name": "Gq4GforBJ41XTj3XD2wekxI9u9Qhgw8UODBrBcC2iBZInlDzMwcuAfqoR4mfIjvn",
+        "firstFileOffset": 30304688
+      },
+      {
+        "name": "HQC2wmCjsON3cB1WKU0lwPfpYwOD6w7HVuNsTCGbStjzx66DEn9oXai8Lnd9I9n5",
+        "firstFileOffset": 30296768
+      },
+      {
+        "name": "HQgYN0Cer6kxeNWCsgajrmQO2AX5zqI1bQLyZW0q4Vd4jej9QcvLYrIBaC5ndHPa",
+        "firstFileOffset": 30305424
+      },
+      {
+        "name": "HS8biQLpVfu93ebnp8ZOT2VNIHr3LZSNOhIUyFtpiF2BmOm332VU48QV7uCLzSN6",
+        "firstFileOffset": 30307056
+      },
+      {
+        "name": "HXuw22EYfogI6pjqh5dn7A1x9lG2rmhz4e7IrihkXIyKy8spOBSX5bCn57xRvMG3",
+        "firstFileOffset": 30299904
+      },
+      {
+        "name": "HeJeA00ZcaoYqYc1s0Euihw9qmUHLS1ooudZzXoHEwsJkqk4wykyg4rGSJXofsnu",
+        "firstFileOffset": 30310976
+      },
+      {
+        "name": "HsEa9MikvHep04wZwRjz0BEGHM0M0H0SbUqZ88sITy1UDjy2E2IsEzYlX8DxWGuX",
+        "firstFileOffset": 30302704
+      },
+      {
+        "name": "I3zVlmtAhVeAzqNEIGhO3NpgKFdtcVmf5bDO5EQKOqhLxzBOVN1Z06fcNskPj9xv",
+        "firstFileOffset": 30284768
+      },
+      {
+        "name": "ICf1sJisvPYAylzQflPGFqoVUAD1BDPfB0uoD9MXHYK8D5itC9l9KCXynuh1fr02",
+        "firstFileOffset": 30308336
+      },
+      {
+        "name": "IK1GMzBUdRTcu2t8ddtsmykqz3uYqc0FvWh9amGnWoXFHKM0gIEbsUtrzKgSfNDb",
+        "firstFileOffset": 30281520
+      },
+      {
+        "name": "IeK8nTyPgFrs5AKX8ZW86RLENZowiYki8wyJV06XgBVnV7ijWstNhat7CgvxFcGs",
+        "firstFileOffset": 30293472
+      },
+      {
+        "name": "IeomuEFubBtXLQW7aOW2pcJQquvqBOzESOGy9yDyROeqGp4jSkkSvJnMFH59ip3w",
+        "firstFileOffset": 30285456
+      },
+      {
+        "name": "IvsKCOeUTJCm3s4kXhfERB0E2M5fGt5P1GzcP9b1yiELvMF9cswEYEHoFXRZT8oA",
+        "firstFileOffset": 30299776
+      },
+      {
+        "name": "J9MkJ0ppwEVzmLoZKS7TS1XR5NB4jjQ9LvJ6WaSb8Mg6ESiPG3X7oYJYm4p5yvgm",
+        "firstFileOffset": 30289472
+      },
+      {
+        "name": "JTa0bOqhoC0TYfLMmWRtreOeLddCikhH6cVKcGxoWyM1oZsjoUkF6xsLe6o8LX9d",
+        "firstFileOffset": 30301744
+      },
+      {
+        "name": "JYJCGgci7ZKtV2ZoydqY31MpQeEpcF11HCDtpJHrNHDMfDcpIsn0iZAYmtVBLWfB",
+        "firstFileOffset": 30293776
+      },
+      {
+        "name": "JghRXIchnYCcGP12Ak8SxSTUmORGzGDSgnTqYoP6k1a8IfB5vkJxbEH7wxFj1GSR",
+        "firstFileOffset": 30296896
+      },
+      {
+        "name": "JxUQrZVaTvcWAZ5B3oOfee0wtlch0UCZbVcp4bblQNYkorEYDWWsRmdLHxxfWOk8",
+        "firstFileOffset": 30287376
+      },
+      {
+        "name": "K1BIqwh89RTPTP5Se3hKwYToszOa771NLetN2Xg2yGHnkIM3PDfEPA62inq1Shac",
+        "firstFileOffset": 30286736
+      },
+      {
+        "name": "K3Sq2Uulpv7DRwqnfzN48xBky8LFrsFGmMARBxG1NWmZ77dVpUNPBJatBI14jZ37",
+        "firstFileOffset": 30295904
+      },
+      {
+        "name": "KE8XHuXJa0z40q1XvRINZZ38u9OjTvaWQ2WoeXxWXgtlmc3AI3EidZ41KaCIPO0P",
+        "firstFileOffset": 30296512
+      },
+      {
+        "name": "KHfb9Qm8QqBsuUZCEdDPW0JTAvo4gZnWcSnK7IoitkIe1sLaWeWJzUJ08wLNCr11",
+        "firstFileOffset": 30299520
+      },
+      {
+        "name": "KOT34G89i1WJOaQfqbHuwmTAb0sKFoBRWw59a0EkrCBZe9c01iiKri0E4s2enxE4",
+        "firstFileOffset": 30291248
+      },
+      {
+        "name": "KUzrAzw1BB29CnyaGeVsZNBtyNc9lJIWnnEcjVYqC3aYLpyhXyQfu1oetg2WxwQ2",
+        "firstFileOffset": 30290688
+      },
+      {
+        "name": "KY64BJENmeQnHUE8stpxgzslV6w9gYrdDPNFd3ZsOvOWrTcchi0TSLNrGViEmFHx",
+        "firstFileOffset": 30305856
+      },
+      {
+        "name": "KeC9OPtW5H3bg4L862Gv9OyPct0MjytGwIjhPynTh0DAjgCy1AvNsPhcQX7vZRMH",
+        "firstFileOffset": 30300672
+      },
+      {
+        "name": "KkiAhASxkC89pNrz6stwDACyLFuuUWy6GcFsXwllQahymvhiKwnySQ9pSTYLfyMx",
+        "firstFileOffset": 30280400
+      },
+      {
+        "name": "KwlescsEqdd2DL5hLzBWkOJzUiB1blKvleYR0jbGOIYsYQXEapwHwsHcXVujKBCe",
+        "firstFileOffset": 30292816
+      },
+      {
+        "name": "KwngNH1xyKQCJTcxn7i79InL5eb9F4Wndedh6rp6bk34TvMd5fjYxxXjjLkIF11E",
+        "firstFileOffset": 30302832
+      },
+      {
+        "name": "L47Ea6ambHbF9QQchh5XvM1MsfGcbzmfGuPsaOZenu1XxWc4IZLKPytgdum5z7kL",
+        "firstFileOffset": 30291856
+      },
+      {
+        "name": "MIYJBFlIhEfSCoVjt2hjdPR6urrRqoA9xrnYoXFKovrF6bfk5xLlat4f02oknDr3",
+        "firstFileOffset": 30278992
+      },
+      {
+        "name": "Mgvcq4J49wPc2zo7bljDBYQ7ePIQeQksuiJvhTv99vcwp0GIyxQqLoF5zy8Kw2Zt",
+        "firstFileOffset": 30307312
+      },
+      {
+        "name": "MhsNyM02BiB7KPPrkMxLQCSbaY3iGcZb9FrlSiXG0uVWquqQdrMqNhUrzqMKTSvy",
+        "firstFileOffset": 30295472
+      },
+      {
+        "name": "N4tr3IQJnzo6vNPYGtMEBZvbhRFiTIDhWUb8xfvtmotem8PPZXR0ebH6JskldIZP",
+        "firstFileOffset": 30278384
+      },
+      {
+        "name": "NBjbHt14dC6QEw6JkPssD7vkBngMNaFkpgAat8uvVPPZ074A0JPq4uQXg9Jtnpqc",
+        "firstFileOffset": 30294640
+      },
+      {
+        "name": "NWGomMMwJdUH1NorzgNFL3v0QqMo1McKyeBPCqOf8T7URl8aD7v1BtA1APH6axF7",
+        "firstFileOffset": 30303136
+      },
+      {
+        "name": "NZB6DraEWbRyMRgGYXx7on0rZn5iHR14rXgY3lQl8oJRSgMppYeIbgwH9khpw17f",
+        "firstFileOffset": 30310464
+      },
+      {
+        "name": "NiVoluxYt1hC14RdNiXuzxRVEYbTIU1IuHH7mfC2oQSXkuAqbpVjqIpxAaTwtNqJ",
+        "firstFileOffset": 30285968
+      },
+      {
+        "name": "OaSm0d8oHXuPIyCyvzZpMQnsoY3ifkoRNhSfvUnDk0gsZV78zhnW0OCfWA8bkZjx",
+        "firstFileOffset": 30311760
+      },
+      {
+        "name": "PDyFP5A6Sl5ZOs2JC7dzV8ZQq47vgQBjszgp7gyaPngmB8E0SLfHXCS0NSpV7eZb",
+        "firstFileOffset": 30302960
+      },
+      {
+        "name": "PMT1h85zD6SUUF3c3u178Hu2bv8rUvgjYr8P9k4jnApW23Ga1gK2NJypr1ZVaNOi",
+        "firstFileOffset": 30305984
+      },
+      {
+        "name": "PRJt46loO0MB4FIqrPsWXcbMcj3SMPQRCxfBeRP9iiDjUgZeq0TtJaXUQ6rVdCL8",
+        "firstFileOffset": 30298240
+      },
+      {
+        "name": "PWY0bsdKa5UfV1mnEWypvSUWVUU2VWNNG3iS3rNo0n7tdEdvRbBL701ebcerIlZn",
+        "firstFileOffset": 30289648
+      },
+      {
+        "name": "PazPOo7Vk0V3ssgGguOt9Lcm6jK8Jk3yPLjXEZ5BhpwMAXzmBAnQqEum8mTEN9ma",
+        "firstFileOffset": 30294992
+      },
+      {
+        "name": "Q6WNeelt4qNH4yeuMexcaZdMTQOPF0gAkBeOGiAg3nCTPq5jj5I4yqv92j4yAFYe",
+        "firstFileOffset": 30290304
+      },
+      {
+        "name": "RBre6JVS3VqmkMmB5ZqGOZeMLgp3FMSY2p8GQ8ZP85WPtYjYvA9tIwsbwOD0t2nr",
+        "firstFileOffset": 30296032
+      },
+      {
+        "name": "RGv2Hr867knfjrr17lm20L21y3JiGhHH8uOAy34qRCGpe6KDhwZu0uCoNDENRZA0",
+        "firstFileOffset": 30305248
+      },
+      {
+        "name": "RNn7EMSHtV0SGRVrfoKZ01S185NevZhjqOvJZ566l7Zr9mu3okDBdbZ84w9J8NmE",
+        "firstFileOffset": 30296640
+      },
+      {
+        "name": "RW7tHNqOEzr8YrD4SAgyLNnBjbADEdXbesmpNq1lHX4eHwIHhA3zDe8mIGjFnXjA",
+        "firstFileOffset": 30304560
+      },
+      {
+        "name": "RgdOvs0qXpm0qGdUWVuE1w7kiBEOHpjrFFxeE8HxMZRAogMMjFe6WGkDj3G4YlSH",
+        "firstFileOffset": 30286864
+      },
+      {
+        "name": "Ru9ufUoRaZd7pnAcOX9EZyc5luKt9pA2ChaivXZjKY2rf0IWUjv9fF3BrdiVk5SV",
+        "firstFileOffset": 30282032
+      },
+      {
+        "name": "SIE2r4TncanGFiSv9oaZl4yYGYmYFQQQfhKr4r9lSaPIxGmJFPkrDIX7jQwCR4Rw",
+        "firstFileOffset": 30302048
+      },
+      {
+        "name": "SJ5DHodSzSUIsIaiZ7zOUnFp3SxhvjiKVg5s7dDNd1D4Z07T1R6cnayNdQJY15xq",
+        "firstFileOffset": 30306112
+      },
+      {
+        "name": "SJAOoEORCRtMgkTzom1EZrUWfxdI1SyjJEbwrSuf7UnzbeX8oB4jtPZJYOJ0BgZT",
+        "firstFileOffset": 30279520
+      },
+      {
+        "name": "SoRHVu71GgG7KPTZqDRSHYmLC0JAfXijUVOt2efWKMEmovQU1rCL5VDcbgf4UHVT",
+        "firstFileOffset": 30281648
+      },
+      {
+        "name": "Sp5y159vofyxAHwvNtd1eMrop6GYG5bcuhxv7HPsYNirDEG0kI9gwuZp8Qj4ykYs",
+        "firstFileOffset": 30282288
+      },
+      {
+        "name": "StZRmlUxW6uFiunfvFYMEFUHINSKmm7RFagYRF2MjW9wHvVjjzC18nUwIsiJDjlJ",
+        "firstFileOffset": 30307824
+      },
+      {
+        "name": "SyLOWOun8FYcCeS3wyvaqlh8CeAwmPEclJT3WglqdqTbbuQLvgOpVRMQqNmSo8bt",
+        "firstFileOffset": 30282592
+      },
+      {
+        "name": "TX4oVTE5ZxJpQTpCoTLzwHDtBMOEX8uTQmMOdN6IGKGJup2zROzsYRAutLWie9h1",
+        "firstFileOffset": 30300928
+      },
+      {
+        "name": "UAu8dmg57dVJCdKb7hAmJTmGITZGSHVeiRPiIvjLENH7sMwStNCKRBDjoYztxKnA",
+        "firstFileOffset": 30280832
+      },
+      {
+        "name": "UGFr9srQCmzXgFHXWy7XgBiGsSUMgP7foiqW4K0ArioLuriAs7SIPdsCy98qIPKX",
+        "firstFileOffset": 30284512
+      },
+      {
+        "name": "UIQ98SV70RltS0yZcXQkMBoI5pBIcnnOCCKH2EXRX3GytrnkyiXgSBYCthdSqm5N",
+        "firstFileOffset": 30301312
+      },
+      {
+        "name": "UeeIWF9sehEetnuS2pdczge3wWS3tvrjf9hJElpn8C00Cui53YF3hjXX9llaWf9T",
+        "firstFileOffset": 30281904
+      },
+      {
+        "name": "UgWoSv1UqF05NMSjo4lW2CBv8ASd2b3fni5FDkzBH5ZZbtBQyTHCl39APAqrNX1o",
+        "firstFileOffset": 30290816
+      },
+      {
+        "name": "UmUOXQH1mDyBqPibRoNd8kiYRARGN6ybDZrbG0bXp5foYMv1pwyIbgaTd67w8anq",
+        "firstFileOffset": 30287504
+      },
+      {
+        "name": "V0i9SavSTaYbaCHVx07UnY5R91zf2S4LUozgKJyF2ZeM12tqlGmJNvLf4B90Lq0a",
+        "firstFileOffset": 30306672
+      },
+      {
+        "name": "VE3dzcddbEfbCBQgSW5tYnNuZaAoKYXAsJHjiTNeGpJMNTTyRpCKR1IQ1InzMZDn",
+        "firstFileOffset": 30291072
+      },
+      {
+        "name": "VMQ9jlunvcCWN79THNhi1OQ0nOoRw5i5qw8QC1k4TeIktA1ZTJZRXTep6ZVF7N0z",
+        "firstFileOffset": 30284384
+      },
+      {
+        "name": "VgkKMQBB8trmFqYjc0s60NdUneze5jpOyOjfXfcjvq1UTuBsEajmp3YrdzxIqwGZ",
+        "firstFileOffset": 30278512
+      },
+      {
+        "name": "VqutpckCq4V0EWCW2rEj83JYuOrVPVKJL2zJ8sl6Uo6jxzo77FJVWKgaRG9KUzXF",
+        "firstFileOffset": 30300288
+      },
+      {
+        "name": "X3wyhy7eWzhJnSOOFrouK8sOJyVYFXdC54bdO1EXA2t6wkbtQ9Qzyhx8KSYTMjI8",
+        "firstFileOffset": 30297152
+      },
+      {
+        "name": "XQKhK4E0wKs4L0cxPBTFVLXPD9HmP4AA64kiOV5p5yfPHLpPueKiRpdv24OLxrkC",
+        "firstFileOffset": 30288528
+      },
+      {
+        "name": "XSVtzF8YF8lvx9knbpRTsbTSbOh6XfQ0BcPwRS0cuyukOeBmjIAwfwi59drUxcaz",
+        "firstFileOffset": 30293904
+      },
+      {
+        "name": "XVBx65pmu6GXsGtEsPVevoq4zM4uyaiGyM2fGHE4tC57Y3FJQfaHDmQSFH7ub5Xu",
+        "firstFileOffset": 30294816
+      },
+      {
+        "name": "XVIL5PeRgzkqGkxEY6zSLEIPwtQcFTXUcyO852CxaG6wR4y2VHJYYNWCm3pM8blx",
+        "firstFileOffset": 30283744
+      },
+      {
+        "name": "XgjpRMvAAD5TI9WiFqEUtNtImnJG0wu9fMLgcnSaaM47kGQSidJrOL3tXKcDcYJd",
+        "firstFileOffset": 30304816
+      },
+      {
+        "name": "XngoRzViNYJ2EFpaeZ2Kd0pIVYDZwNJ1hkSAnIhensue3F4MLzP0908h8IC266Wa",
+        "firstFileOffset": 30285152
+      },
+      {
+        "name": "XwnRiscrzmlUozViUxHi7nhlr7ZrfAXicwQdJSeix5resJ8IALUqBddTpczlDVm8",
+        "firstFileOffset": 30295168
+      },
+      {
+        "name": "Y4FgBEe5oeY43HSMJy4JcrNzDAynIRCVrNDqzgeQl4zF1vFkeoB5rcDQrfMbg1wG",
+        "firstFileOffset": 30293168
+      },
+      {
+        "name": "Y9REsXQbM8VyR8zqWxvaHjU1xy1vi9TE8ShTnELpPvrJHzJKgAX8LAqYp0g45u2M",
+        "firstFileOffset": 30311456
+      },
+      {
+        "name": "YwnZaA6ly5h5taxhjYIYvGn8rLrW9kbd0Vn1i0UAuqnaOITbT7V587yBioHyjkln",
+        "firstFileOffset": 30281776
+      },
+      {
+        "name": "ZCdgldNPEkVTDzcNbxNleR16mPIYHALwAheWeBQTnPhzCGi5lQ89RHrsKh3FEZie",
+        "firstFileOffset": 30281264
+      },
+      {
+        "name": "ZIhuwU0IP4fSP4KkxUSs8SrWrkGmvfILAiYLng4qznDvDHSGzJ9I47KqqvcmnNmJ",
+        "firstFileOffset": 30286096
+      },
+      {
+        "name": "ZM9hozx0MlDRGx9m1IAWUfTsqTpzwtjaLzw5wO5UcMoWUc0ks5R4SzZ33Q1Ej8Ds",
+        "firstFileOffset": 30307952
+      },
+      {
+        "name": "ZPB1T4Yo7HqtkqB6LfMj1xOtYYz0jq9dxNBUiWjn1ya7UT59p6gS5wELbic5E7fR",
+        "firstFileOffset": 30292512
+      },
+      {
+        "name": "ZhGVQUVhdBlJxvjPE5OgIncLl5UyPr4loMAYRDUoJzyXJkJoNVfEnWUWf5JVaxBV",
+        "firstFileOffset": 30294160
+      },
+      {
+        "name": "aCyHqU99HghdG6umzWc6KICUj03bsWSN0Tz7hvlEGePJMa70Rr4O1woCaOxA17RV",
+        "firstFileOffset": 30306368
+      },
+      {
+        "name": "aPj1aPHmInh9egergkCSo9d49r76a2FmcKghr3j4QSaxn7jZanH2vzsbLo2TSLmP",
+        "firstFileOffset": 30291680
+      },
+      {
+        "name": "aS8I0lnfI18QQqsYskyCrQF9d6ai2URq8R8U7KCqWgASDgS7bsJ52yKtn8E4lemY",
+        "firstFileOffset": 30308464
+      },
+      {
+        "name": "aW03uYhpne6aBg7hyYafboqD6dNj3CcfpAaoDWrH9ycQVMojPftz75sXFx6rk8wV",
+        "firstFileOffset": 30282720
+      },
+      {
+        "name": "akiXlJZjCHG25LjFsLU3qlieOKoWSRfKnaUHckY4hmy4WH5ZGcOzNLQYbeiLudAU",
+        "firstFileOffset": 30303312
+      },
+      {
+        "name": "b0IDgLyLWc3Va38mUoXjIb58WruC0XDHDPHEQzsfqYFVYOuAMKy0m8sa5KQYr5U9",
+        "firstFileOffset": 30301056
+      },
+      {
+        "name": "b1VagSNLHDgMlJSuYEDYjNitinTgZ9wbcrO41nc7CR1EZPL6OMCQEHLySB239GVH",
+        "firstFileOffset": 30282848
+      },
+      {
+        "name": "bJMBy9JTTPjSPnUPlLw6dfAE6ClihLwp4E97kpgsxlk0X4JlxmR22ZX6iiE6YBLh",
+        "firstFileOffset": 30297632
+      },
+      {
+        "name": "bKuoUJBkwhzaD0f02YP9xQEVh4ecsMa8IYiRNAyvBgVMGRUGFW7uo8jvfIg0Ey1T",
+        "firstFileOffset": 30287760
+      },
+      {
+        "name": "bZf6kx8MlykL7tkbAlHqDQijA33BCDpCURoQj79umIH7yLPmx4I7RN3vR6FqDGjR",
+        "firstFileOffset": 30285584
+      },
+      {
+        "name": "byfJSdwBkgO5TMZHs4H8vmMk4ruoXinnKUJMAw7DmWTIJ3umYKJEaelZW4OASiOc",
+        "firstFileOffset": 30280656
+      },
+      {
+        "name": "c7sNnUIDxMitIO1SLgFH17Uq9kCp3dDHoeQUgAmSanTuEtZOrib4yfrfmbOdrsJu",
+        "firstFileOffset": 30308720
+      },
+      {
+        "name": "cCggae0nNQUh06In3fgALormJDcPWBLdj5Ur6TkofDrcOSc6iNKd1cQYk4HHblAl",
+        "firstFileOffset": 30308080
+      },
+      {
+        "name": "cMxvC4uv4GFYgMEwAr6JksE1xTZp15ZMgZTUbpbKLQLhKkNzL77Ck5BUiF7TffD9",
+        "firstFileOffset": 30295776
+      },
+      {
+        "name": "cOpLGoE5ZvwLrE1iUnhccNwsiwMK7KPbtRbmd9DIJ0Uex8JEFD3okYYzr7DjM38o",
+        "firstFileOffset": 30299648
+      },
+      {
+        "name": "dCt5NPV6aKIScytW6AHeNypF67jbF8wgSEM0EnlPOct8YJ88uQ32viOPnY8PFTBb",
+        "firstFileOffset": 30296160
+      },
+      {
+        "name": "dNY0gSv6YjKJVsa2NgK49cyFZ1cxRE29UcRfGKlVOmygsoGUzE4kWLZapsaoQ7ot",
+        "firstFileOffset": 30278640
+      },
+      {
+        "name": "dQ84mrrk41vi6pH1AfGj0Hlgp6gclMm3cf78ThT0vAjaQI14wPh6OrvGE2Pqkp8s",
+        "firstFileOffset": 30308208
+      },
+      {
+        "name": "dcDmh8LKghQDtdmpxlTyIanZdpJeHJgryTvj25bMUNrKaF6PHJo3PnYdZNi2yHcG",
+        "firstFileOffset": 30280528
+      },
+      {
+        "name": "dfula75GxH5Sxm9slhW3Np9exi7vIvwUdyB1R4k7BeYCxlRN259gRxqYfqX2aJ7b",
+        "firstFileOffset": 30279168
+      },
+      {
+        "name": "dqviQWXOetZWbKtgsPfelai3KjqDOvkgtQ5sk0SQMC3Z9idvMgw6ZEGdiCIGFt9S",
+        "firstFileOffset": 30298752
+      },
+      {
+        "name": "dw8AygE0m0Yce4aef0qrIZaxYH7K2PYoRZjBN4Dj1Hwkr8Pj52riU6RowLM0i38H",
+        "firstFileOffset": 30287632
+      },
+      {
+        "name": "dwdtjbygOVcADaVUAPO855P9siwqyU3OYZngAnQij3CLryV75yESG0xiQdabOhS3",
+        "firstFileOffset": 30282416
+      },
+      {
+        "name": "e5uUj9qXn71cPG5bY2FcknF8u45LCNIAgjvtV1DkprTYPiXM7Eg6QQx2zwzoePvK",
+        "firstFileOffset": 30286992
+      },
+      {
+        "name": "eDYRyn50GLirTTEdxIN1w3gZf4MSJIzPMvw5f9CFsR3UxRXKN35mlhDlw8LDLmq7",
+        "firstFileOffset": 30288144
+      },
+      {
+        "name": "eif12QFQN0EoY73uDid3GRtFGr05ndbRqEzpeYONLH2cbLJzZYCyEZvxZKuL0JDJ",
+        "firstFileOffset": 30304432
+      },
+      {
+        "name": "fRO1sK88Y2zybq8a3rn0EtD2LTNtVzYlbFERuA6eCU9dLdlO8xYeyQzWnVpI7Omy",
+        "firstFileOffset": 30300032
+      },
+      {
+        "name": "feJ44YDKBGvBVOECLWBnHQHEPqlzvj756uxUgQb0i1o7lkNe7ArmfI9AHepOMeps",
+        "firstFileOffset": 30282976
+      },
+      {
+        "name": "fmqVcAlYCB1yTtZhIi4vGv8zMtmiJI4M9eGPMHnUuyglDnwLL2rCvEEVo0jSoco4",
+        "firstFileOffset": 30306800
+      },
+      {
+        "name": "fvVULuqbHVvhy5bD4bdtARm3u1OxKFXhbjnLRWxpTImQNtWZE9B72Cyyi1AUP2Bc",
+        "firstFileOffset": 30285024
+      },
+      {
+        "name": "gBCPRymCztIq51pAkIGGPPUJPXLftI1dpbFfofYhJE44A2AntQP51veBQ2a4Xhj0",
+        "firstFileOffset": 30287888
+      },
+      {
+        "name": "gLMi2t8XvzESxaH44fH7JVZUwSM6U1StJ72gmH5f8JGmD6WtMyxr0kvwW1WjQccD",
+        "firstFileOffset": 30280224
+      },
+      {
+        "name": "gOkKq39yoChA7sV47eTLnrfGIaH2ojbWb3zDK5m9I2htqEhcxcTUVVkZJNbpwhjf",
+        "firstFileOffset": 30279872
+      },
+      {
+        "name": "gW6i2ONrZ8bcVyHCMhcp4nNsT3ECDKPgP8revnStXXQYStrWiV9YveX3jOy8klXp",
+        "firstFileOffset": 30303920
+      },
+      {
+        "name": "guGeaowvoeUiSdR5b54XJD0c0qm461UvHQSVVAOhwBzLxhOAWZfvRJlODDoTbCzx",
+        "firstFileOffset": 30299264
+      },
+      {
+        "name": "h5N5xPgsHETRSvxPG1yWXduESstBlo7mc1Zo3VuC7rTk2mLBnw7kAWpfLjmfwOgt",
+        "firstFileOffset": 30304944
+      },
+      {
+        "name": "h9K5VmCFL6ZWZWZab0lnHDhtcHhZ9aCli7BkPoij5PWjfFQ5UWmohaWP2r2ofNFL",
+        "firstFileOffset": 30311104
+      },
+      {
+        "name": "hLfD8gLk3WGNnAWPuX8VbJjiXLHeWjBROzk2owQkG1bLIN1Wp8SEtYsKC6PxJHxT",
+        "firstFileOffset": 30308848
+      },
+      {
+        "name": "hR1qeD2Dlnd4jlUYoRdI4sVhY29mBS0PyZYRUyh3cfVDJ8mGmRcWCLX05UCmEPcD",
+        "firstFileOffset": 30285712
+      },
+      {
+        "name": "hTDvOb5B7yCTgs3Bg41H8nqYj2jSrlksClQqPSQKl59AcW6ZIgALCCT5COlW2njV",
+        "firstFileOffset": 30298880
+      },
+      {
+        "name": "hkAdmsv4aGTnJL8MqDshQFM8SVbM1lt36J524hqXcKwCJCHXORGagZKMIBuBqScZ",
+        "firstFileOffset": 30283488
+      },
+      {
+        "name": "i58GzhlK9sNPJ126uYBW6xhBKuVhz46PGEaYhsPjPitqwhlYevAobZcVXH6evekf",
+        "firstFileOffset": 30298368
+      },
+      {
+        "name": "iOlzekNWSupriaTp5kwTZ4PF1Wn4AKg9txUfeU0IvFSmNISgkQ6Btl8p8PIs6Svh",
+        "firstFileOffset": 30309856
+      },
+      {
+        "name": "iRS8rH1SRiPlpWF6ndhJlWyJhPH8fIfS3MIVyUPEA1oTSydACIQh7MNxti0Ma3Mj",
+        "firstFileOffset": 30308592
+      },
+      {
+        "name": "iWhZKsMNgm8aNiISLP2SMt3kAJYTdAYgqEH68WP7lABZiv40MyOR8oC036ybD3JQ",
+        "firstFileOffset": 30310592
+      },
+      {
+        "name": "ilO8ViLq6YBIBGQlAuCNvqcPhMVAgr72hWsmHS1UtTj26SxJJMBPhuQ4i81jwkjP",
+        "firstFileOffset": 30279344
+      },
+      {
+        "name": "imwCuAXEOriWxu6CUEGJrlc4gfVxnbPyzxID3DZTheqghILImBO59oX8kCwpOAqM",
+        "firstFileOffset": 30290432
+      },
+      {
+        "name": "ivml9CkHmBfghknqQ33uIVIzcjG74cQN7fN3zW0Ay2qlCD91PMJSrXOzXWiZ5nMj",
+        "firstFileOffset": 30294464
+      },
+      {
+        "name": "j28QQ3S4FDJxFii1T12LusSQ0YqUgu2NnNEPNJ9BvQMnPQ0UWW2FzJi2jrZ1M8Xl",
+        "firstFileOffset": 30288656
+      },
+      {
+        "name": "jLl88q9wrZXgFz3OhCHh8562jWSqrkxkgtNLGbwfMQGMPz2eV8pzuYApOtYmHSeh",
+        "firstFileOffset": 30284128
+      },
+      {
+        "name": "jUkLDFSfroo2GkuUBKL6sXPHgzWUMd8TWvucEBcrHjHTxLdAFKu6kcDxfNEeS7Cn",
+        "firstFileOffset": 30310160
+      },
+      {
+        "name": "jZSy7UUYUa4s5MdvAEHMlBfsfERDePgN7Lxbl7nN0u7t0tMA85RndiqTTzsCdrTe",
+        "firstFileOffset": 30300160
+      },
+      {
+        "name": "jcwC7RVN4F1LgSEBilc5Gu5DGfffSgvnzRNuYwCSPol4Tqj5S8rAH301h362MQ4X",
+        "firstFileOffset": 30309680
+      },
+      {
+        "name": "jwRTZ30rZkDfVuRoj9rR94RgNO5SVVMhFTk3iWTFGyBBUzkfRUBxKitrPLgl8iGe",
+        "firstFileOffset": 30307440
+      },
+      {
+        "name": "kCOxxJ7yfhJPawCygbfQNnEF2kIgx84fB6H5cAme5GgdHYlaGnxJhJu97iEna1ah",
+        "firstFileOffset": 30288272
+      },
+      {
+        "name": "kDodZGvQZaUggB8e8IKkLv71LI7459deG90dJil91RUhZo2GkAoCq0G1GwCqJBUZ",
+        "firstFileOffset": 30288400
+      },
+      {
+        "name": "ki58kQaG19nKoHJ5h416J01kpVaZ8Jtn8d8SP2IxkjOp6zlr2o1CAqivqUTyQlIs",
+        "firstFileOffset": 30289344
+      },
+      {
+        "name": "kpRqr0FQoDrRJ2q7IF5lPXr391sEv12xCKtuBWMFa7JosKZI3Ug7oghy7XqAHbvw",
+        "firstFileOffset": 30309200
+      },
+      {
+        "name": "kt1ELYTORtxQtKsTnpLVbZXkCR34VBdBh3MFA1yq7ohjLgB6K3p2VpxwGQb34Y3p",
+        "firstFileOffset": 30292208
+      },
+      {
+        "name": "l0raQgRinEfgikyqnn7kOsWh8suCWZHuHHoTlGhI9yWLTEDxdencV2k4djbyVovy",
+        "firstFileOffset": 30283616
+      },
+      {
+        "name": "lCaHWDsTp1zKerQx9lRYeDUK06NQpFk5LrTwJAl0ykMDSdK5hLQucM7URAR00MDU",
+        "firstFileOffset": 30296336
+      },
+      {
+        "name": "ljq5MNWxnqwdn0Vx5ujlVI0aBVYaG4S8Vom3Fbn5tcymfQRL3Y0Id8aPtqE1ZW1s",
+        "firstFileOffset": 30299008
+      },
+      {
+        "name": "lq8UqOlluXxumC2sdhUTOOPizEgymHMNjK8xK8ZFFVhFXOdFXpoY7LDJK0vVHW9W",
+        "firstFileOffset": 30310032
+      },
+      {
+        "name": "mRVuXZXGSXwUGkPp40n67T1qlLCPfoirGt0lUJZWMjilDnLX2n8fS0dFZEilxiBD",
+        "firstFileOffset": 30285280
+      },
+      {
+        "name": "mRsiVBnOBufGdjWR4SmarQra6R10zdZfCdIit3cuXrCCPlRYq3axrerJzsmdJxpy",
+        "firstFileOffset": 30303664
+      },
+      {
+        "name": "mm7urebZ1sUyeyGrekvofuIIgLHPHSMwNxgQGeA9lt4SMOStaCNHGqe4OznQGvri",
+        "firstFileOffset": 30287248
+      },
+      {
+        "name": "muJ8oU3mIHF7mGmbKtti6zzkZYy4LJ2MIBv9RklIeF9iHvp1X7QowB005yiAv8K8",
+        "firstFileOffset": 30284640
+      },
+      {
+        "name": "mwOIVEsIOWnik7F60CUScPoRBgB2A14An6lWB4NxiX9FB81SrbFw64EJi6hOczhW",
+        "firstFileOffset": 30300800
+      },
+      {
+        "name": "n6Jz8Wsv1uYWSNJvq6u1mkQ2Gp8UZEviv13PHb8XL3aAAKN3hPM8EbcfpQ2SYIGw",
+        "firstFileOffset": 30292336
+      },
+      {
+        "name": "nFglZsq9Itziq6kFwwobTbIT166067JJRtC2F1Knuuy1NvhjD9SwTAEp7wu3vzdL",
+        "firstFileOffset": 30310336
+      },
+      {
+        "name": "nNyuVK4PZaGebfJ0SnGOyaoqC2gO3897BKRKq9E0EQvbGXQFr653G6Npyh12DpV0",
+        "firstFileOffset": 30297456
+      },
+      {
+        "name": "nVTgx6yv4jxogTySfYqX0xrwLIKMGPrezzGm8RbtDvp7iGmfY3kWt213ExFYwWZo",
+        "firstFileOffset": 30307696
+      },
+      {
+        "name": "nqz81QcrWgul1kt8ZroSlU3HCsEwxRuuCPtqaKTAxGmEfe6eGieOgkAFx1FJmQ3f",
+        "firstFileOffset": 30311584
+      },
+      {
+        "name": "oLZTL4wd4YpWOrmKvr8nJSmimQ0nJ7eR7eZRzXjEi1p7wdw7fz3z9bUIzRG5eiD7",
+        "firstFileOffset": 30278816
+      },
+      {
+        "name": "oRAVyCCM8YS5mpn6xgmeekwQoF4T5Zo3zgPKlKu1k0L2TH79LD6qyivgvUH3HSQj",
+        "firstFileOffset": 30280960
+      },
+      {
+        "name": "ohJ1SEumjjziVBTrRykTvbQPcdQ1mwQPyTb54lMnQoCXATtKtXJjaf2pB3ZPXD9X",
+        "firstFileOffset": 30289824
+      },
+      {
+        "name": "ou3uuXFtzOz4QIe7n5XpPuVf3TwNAfPrx52tlg2vdg6A6ooA9uGCoVT7JXAKA12t",
+        "firstFileOffset": 30294032
+      },
+      {
+        "name": "p4wXhDgzySCgGZJALRtSK1ULkx4RZUiM9BFY6EPPOKANMQwtf8xD1fOBkVMTIzJO",
+        "firstFileOffset": 30304048
+      },
+      {
+        "name": "pz8exEIbZ0UvR5VQHnepAIy1VaVBFnXh8wD0vlsITLBWxyKEF6cFNg8UbgtxTgFL",
+        "firstFileOffset": 30295648
+      },
+      {
+        "name": "q4XlnXE5EeJ15KRb29V53DwfRdYcUkE6JcH3hy8JRVyYp5bIBCdYPQnZISDk9Ckt",
+        "firstFileOffset": 30297808
+      },
+      {
+        "name": "qcD112syfiawcaQU6I1rDo83yF6wEsSCFwcQFLLscnbMxhZFQUGRTf0eeJCw653W",
+        "firstFileOffset": 30289040
+      },
+      {
+        "name": "qjcMixiG2VGfevVbJetAYoZ4OCHMjEO15Ef1blZ1syrHiUFC2IqwWy5fui7QZFwx",
+        "firstFileOffset": 30279696
+      },
+      {
+        "name": "qmpMw2XKgIyT6AB4zuYjlYWbWy2CtKmvBBZkkMKeS9PolxeqfelzKNuFAo07avrG",
+        "firstFileOffset": 30300416
+      },
+      {
+        "name": "rGAxIBBRoYhloZA9LNt0FynGuNho5GDXtso0gZbeoCcOBMStpw1eL015t3d4tmVR",
+        "firstFileOffset": 30302224
+      },
+      {
+        "name": "rU6t6LelEcHGSUmgmVko7gRLPV3ATGeOjtNYji9Ugx297bpLly6gwETpcvNlRNC8",
+        "firstFileOffset": 30297024
+      },
+      {
+        "name": "rY9Yp3B8gXokHHKjTVZYB6yZgKArRtL9DrqTOdGvGTxGJic4wFNXSJryAjSODjrX",
+        "firstFileOffset": 30309024
+      },
+      {
+        "name": "rjuJcaci282E5ySPReK0FGb7cAhOEJse5D2MMJhVplVjiYbeyQQBBPXYhxGL3yNt",
+        "firstFileOffset": 30293600
+      },
+      {
+        "name": "rtWVtbJQyDH3BXZWU3nxaMLJUjFgrzM8zJG5cH0mkEgC0ykqgBnSJLdSSnbkGDy9",
+        "firstFileOffset": 30301872
+      },
+      {
+        "name": "rzKbv5kLqWBhepPTLWhgVyO7Ferrl4f3bcq8GNf1PDe4idKnYFipusL5UMGqN2Aw",
+        "firstFileOffset": 30299392
+      },
+      {
+        "name": "s69OaxcDs1JbUdpFcLElYLzhbIpPC3OqjpCAWy3kXisYZsv9eQ2YD9XUH2MChway",
+        "firstFileOffset": 30292032
+      },
+      {
+        "name": "s8ie1dYbjsgXe1eCj7ceDSORCobJvKXK8o4y9g6aGzeTSoR6DE5ybgLNuBMNcpQJ",
+        "firstFileOffset": 30298496
+      },
+      {
+        "name": "sDrGg87q0B3Vp5sUC9XWg9QDIHu1dSdWa399plAAMSSDeYbvdsTn0ADwXY7IOfni",
+        "firstFileOffset": 30286224
+      },
+      {
+        "name": "sPOtQK9NXB4SOvrzxBhGhNdXGcD6cVlqtuKRFRMg9cM7nPtpAywkcc1SL1XOhcKc",
+        "firstFileOffset": 30297280
+      },
+      {
+        "name": "sQuWFqYTPKGn9uA3ux9Td7TQAXXdcS0z16eFuAyNdbfuBCWM4JqbS42y7NvRCVR6",
+        "firstFileOffset": 30307184
+      },
+      {
+        "name": "scrFKqUXTUBliHZyuLwoyWUYgtU5WMdwSj2jfIPYuxP0mix2zBNz8dhJsDyrFYah",
+        "firstFileOffset": 30300544
+      },
+      {
+        "name": "su25LJ2WMpMcwJfS4Y9JPzmCBsHmWgUbRvshTWSQDfCvnYJTYu9Enmc6izEsbQaF",
+        "firstFileOffset": 30302400
+      },
+      {
+        "name": "t9fElH0AsnZFuw4b7opQuRCpFKlHgERU0chDoEWo4LnyG4DnnfwseYePHZ8LvsuY",
+        "firstFileOffset": 30283232
+      },
+      {
+        "name": "tEmXHxedLHzG33ij2cua1dWEE67D8VNJx3lhXktum0dt6SJgGoHYNQ3tSSsKzLfZ",
+        "firstFileOffset": 30306544
+      },
+      {
+        "name": "tsvxcyMGpUpGiWEYqXpx47cUikxw0NnwgdG0SV7rzZvebbsn7h6prsfApLp1aqQM",
+        "firstFileOffset": 30305600
+      },
+      {
+        "name": "txGuwdeZKkFYGsHZQCaUPemXb7Va65zwdsgmC1jjMnmsf8tNnMFbOrXskSszre2P",
+        "firstFileOffset": 30285840
+      },
+      {
+        "name": "u1UiLLUZ95Gl1ecfP8gPVhhbcRdcxNEs1VAqLVoaOZRdRq8Z3twEW44qTSg4ISBw",
+        "firstFileOffset": 30310720
+      },
+      {
+        "name": "udS2TRIbtzUb6d2S8q0EQHR8s6YHs2PMTsPp1gZScS6btbWljRmm4Rr1vTJW3aTA",
+        "firstFileOffset": 30295344
+      },
+      {
+        "name": "ugVv6tEqJwjyrnyUF9YV8Z6JAMlAo1WGFKe7cQyTXDODrefKzndOrBkJkm5thebS",
+        "firstFileOffset": 30286352
+      },
+      {
+        "name": "ulEhmrR0704bFUZuWXI03BW7nJ0rPe8Ogh34vAJCBFbpK25GnX9ww126yH3NAzl3",
+        "firstFileOffset": 30282160
+      },
+      {
+        "name": "vA6GlMq7yuW3DQsmgsN8HMTzVD3yBofK5jyolrAvnjHv3DySdniVbxcXRGUSS1Fk",
+        "firstFileOffset": 30287120
+      },
+      {
+        "name": "vfXseRfAHwd3U4wbYBSxf1ANFBeS8A738Hz9lTWkcRd4e6Ta50pVPhYIPjWNMxCh",
+        "firstFileOffset": 30291376
+      },
+      {
+        "name": "vk5nExZePIuyXFJISeWhkln0S1tc6jHPp6F3bFGIakghWAVjKo4ILu6o6eFNdXiG",
+        "firstFileOffset": 30291504
+      },
+      {
+        "name": "wI1Q79ov6IopnvFrPAQUWaSzG8M5ipwguplZqiIQGlVk0K0SdlQFpjaAZBk8wsnR",
+        "firstFileOffset": 30289216
+      },
+      {
+        "name": "wougNWE3Ufa6zeuVSoidraF60jG2OuC6xvND52lhZCUR381PyumuJyeASyqDpLoz",
+        "firstFileOffset": 30310848
+      },
+      {
+        "name": "wuzd2rub2UdvkVpe2FFlAqbpTJ4646MBSb36fekfRR2aSYPYy7x1L7Pktjtsxyh5",
+        "firstFileOffset": 30280048
+      },
+      {
+        "name": "x6O50LChWZVeWosgOzpPdQ7Mt5G8cnKeVOC03a84KHMXZMbXVb64XVRV8cL5fEeJ",
+        "firstFileOffset": 30303488
+      },
+      {
+        "name": "xFb3wjleUz6kV0jWwxVN25l37dywf4tCvdB50G1jELlBz3Q0TnHzvF8Hti6sUY8Z",
+        "firstFileOffset": 30288016
+      },
+      {
+        "name": "xSQyWnrCy4hM0rKeu61WYd93HW4fZ16ngTZgazSW74jBk5mGkpZOKQpzSW0atmMG",
+        "firstFileOffset": 30292992
+      },
+      {
+        "name": "xlfbyodkTLxA0uBeVBCOYkH2L8MDwxAveywTtiH7XndZxkZAAA1gzL1qNnAALKYw",
+        "firstFileOffset": 30309552
+      },
+      {
+        "name": "xpcoKOjjicFKfbKUhg6ksgQAcAqwh0vNiGVnMjgpANxaEtwwoGEH44nvJLmjyXbs",
+        "firstFileOffset": 30286608
+      },
+      {
+        "name": "yG1pp16Ha9wT50pObrj3Ag5bOioUAeAK725Wz74HlpgTefGC2zR9dbnwLZLhMmg5",
+        "firstFileOffset": 30301440
+      },
+      {
+        "name": "yNamVrifgCFsyunU3OFs57Zr2y7nmkI3MzkbzQtD0jt2si0ufes3nVmFXStxu426",
+        "firstFileOffset": 30284256
+      },
+      {
+        "name": "yUTbzXxFW7dgJ2ptTfHzWHOs1WEaw7znoOuQ9slFzewdcVQIOG5R5Ka6gBkNswiZ",
+        "firstFileOffset": 30290000
+      },
+      {
+        "name": "zGYZ6QDdacHeN58nGeg1OzJ2MreIDs8rSFomA1aWb2x9IG9yCzh7jZ4e66mOM4JR",
+        "firstFileOffset": 30298624
+      },
+      {
+        "name": "zLvaq88ifsfJ60oMTYxBgpYEsw8usAOXf60MDIC0w1z4hC9rk2JnsIyoW1S49OZP",
+        "firstFileOffset": 30302576
+      },
+      {
+        "name": "zNN1vOvWScr1Q7oH0lemXnehlVsyv4dsjlPB1ZJfBzGfS594cvx3IsXqJGQKw6BX",
+        "firstFileOffset": 30311280
+      }
+    ],
+    "stringSearchBoundary": "Whole installed UnityPlayer.dll; exact NUL-terminated ASCII substrings only.",
+    "interpretation": "The unadapted generated DLL does not reproduce the original named-export surface. Name occurrences alone do not prove an executed lookup, signature or mapping."
+  },
+  "playerEntryExports": {
+    "gamePlayer": [
+      {
+        "address": "0x18104f1b0",
+        "forwarder": null,
+        "name": "UnityMain",
+        "ordinal": 1
+      },
+      {
+        "address": "0x18104f1b0",
+        "forwarder": null,
+        "name": "UnityMain2",
+        "ordinal": 2
+      }
+    ],
+    "editorPlayer": [
+      {
+        "address": "0x18120b040",
+        "forwarder": null,
+        "name": "UnityMain",
+        "ordinal": 1
+      },
+      {
+        "address": "0x18120b040",
+        "forwarder": null,
+        "name": "UnityMain2",
+        "ordinal": 2
+      }
+    ]
+  },
+  "engineExperiment": {
+    "source": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\installed-player-probe\\20261208-001441-9cb72759\\result.json",
+      "bytes": 8084,
+      "sha256": "1ab78f58f653e18453020ff70d8836729bed7b99af31ed21b69cf77dadc8ca7d"
+    },
+    "result": {
+      "schemaVersion": 1,
+      "evidenceKind": "Ordinary PowerShell execution of isolated reconstructed probe; not REA Evidence.",
+      "hypothesis": "The existing installed Unity player can run the generated probe DLL/metadata pair without a loader adapter.",
+      "expectedSuccess": "Exit code 0 plus pipeline and 65678-case behavioral success markers.",
+      "stoppingCondition": "Owned process exits or exceeds 30 seconds; timeout is followed by termination.",
+      "sourceResult": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\probe\\20261208-000318-c4584d8d\\result.json",
+        "bytes": 26986,
+        "sha256": "3000ad84633091a86fb49e73826a95cf926bd7437cf854b459e078eef952987a"
+      },
+      "runner": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\Test-InstalledPlayerProbe.ps1",
+        "bytes": 7467,
+        "sha256": "f8a80b6ea569d96e73061eb6ae35dee2f87bc5446ba8caddb2b5e680e0e6da4d"
+      },
+      "cases": [
+        {
+          "name": "editor-player-control",
+          "status": "passed",
+          "processId": 18624,
+          "exitCode": 0,
+          "exitCodeHex": "0x00000000",
+          "elapsedSeconds": 0.268,
+          "pipelineMarker": true,
+          "behavioralSliceMarker": true,
+          "inputs": [
+            {
+              "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\installed-player-probe\\20261208-001441-9cb72759\\editor-player-control\\player\\PipelineProbe.exe",
+              "bytes": 667648,
+              "sha256": "fb169d360b66e7e32c84414bfd139beff26206a7b7e12c44e1ee58006b525739"
+            },
+            {
+              "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\installed-player-probe\\20261208-001441-9cb72759\\editor-player-control\\player\\UnityPlayer.dll",
+              "bytes": 37364144,
+              "sha256": "f257507b66b6fa6a3496d4e57203c019e868cfcb0ac8957d6c7c64f3bfcf4ba6"
+            },
+            {
+              "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\installed-player-probe\\20261208-001441-9cb72759\\editor-player-control\\player\\baselib.dll",
+              "bytes": 239528,
+              "sha256": "c66c58b5a44891e0a997f746e942423f0128bc5526bf82c7c9bc79828fe2ecee"
+            },
+            {
+              "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\installed-player-probe\\20261208-001441-9cb72759\\editor-player-control\\player\\GameAssembly.dll",
+              "bytes": 9839104,
+              "sha256": "53cfc0c8d238eedf4a44f281d3574aeee6df507cae5af0914acf37ad4555143d"
+            },
+            {
+              "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\installed-player-probe\\20261208-001441-9cb72759\\editor-player-control\\player\\PipelineProbe_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+              "bytes": 2393876,
+              "sha256": "5c75e0651264b9fd26bd7cb3821ad7d2c09fbbf95aa30e3d51b6bee2e6084b80"
+            }
+          ],
+          "log": {
+            "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\installed-player-probe\\20261208-001441-9cb72759\\editor-player-control\\Player.log",
+            "bytes": 1922,
+            "sha256": "ba410be4af709b6f7894e36befecdbe75d8eacd9ff4a5b50caa7e55be7a87bc7"
+          },
+          "stdout": {
+            "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\installed-player-probe\\20261208-001441-9cb72759\\editor-player-control\\stdout.log",
+            "bytes": 1824,
+            "sha256": "bbdea4c79173e74741161e06331aab234362d29b36abbbc95841d8f5fd58ef93"
+          },
+          "stderr": {
+            "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\installed-player-probe\\20261208-001441-9cb72759\\editor-player-control\\stderr.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "logTail": [
+            "UnloadTime: 0.361500 ms",
+            "PLAYER_ENUMS_PROBE_OK cases=65678 assembly=PlayerEnums",
+            "UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)",
+            "UnityEngine.Logger:Log(LogType, Object)",
+            "UnityEngine.Debug:Log(Object)",
+            "ClientReimplementation.Probe.PlayerEnumsBehavioralProbe:Verify()",
+            "ClientReimplementation.Probe.PipelineProbe:VerifyNativeExecution()",
+            "",
+            "PIPELINE_PROBE_OK value=42 backend=IL2CPP",
+            "UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)",
+            "UnityEngine.Logger:Log(LogType, Object)",
+            "UnityEngine.Debug:Log(Object)",
+            "ClientReimplementation.Probe.PipelineProbe:VerifyNativeExecution()",
+            "",
+            "[Physics::Module] Cleanup current backend.",
+            "[Physics::Module] Id: 0xf2b8ea05",
+            "Input System module state changed to: ShutdownInProgress.",
+            "Input Polling Thread exited.",
+            "Input System module state changed to: Shutdown.",
+            "CodeReloadManager destroyed"
+          ],
+          "processTerminated": true
+        },
+        {
+          "name": "installed-player",
+          "status": "failed",
+          "processId": 21764,
+          "exitCode": 35,
+          "exitCodeHex": "0x00000023",
+          "elapsedSeconds": 0.166,
+          "pipelineMarker": false,
+          "behavioralSliceMarker": false,
+          "inputs": [
+            {
+              "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\installed-player-probe\\20261208-001441-9cb72759\\installed-player\\player\\PipelineProbe.exe",
+              "bytes": 667648,
+              "sha256": "fb169d360b66e7e32c84414bfd139beff26206a7b7e12c44e1ee58006b525739"
+            },
+            {
+              "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\installed-player-probe\\20261208-001441-9cb72759\\installed-player\\player\\UnityPlayer.dll",
+              "bytes": 34720224,
+              "sha256": "97a6594681f5684a8daee3916cf69fd337e47c5cbf9646eca23389fb338d6107"
+            },
+            {
+              "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\installed-player-probe\\20261208-001441-9cb72759\\installed-player\\player\\baselib.dll",
+              "bytes": 238560,
+              "sha256": "0145eb0eeb7b6d6102775206b9cf96a0030e397ca12f266ce6f23effad64c043"
+            },
+            {
+              "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\installed-player-probe\\20261208-001441-9cb72759\\installed-player\\player\\GameAssembly.dll",
+              "bytes": 9839104,
+              "sha256": "53cfc0c8d238eedf4a44f281d3574aeee6df507cae5af0914acf37ad4555143d"
+            },
+            {
+              "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\installed-player-probe\\20261208-001441-9cb72759\\installed-player\\player\\PipelineProbe_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+              "bytes": 2393876,
+              "sha256": "5c75e0651264b9fd26bd7cb3821ad7d2c09fbbf95aa30e3d51b6bee2e6084b80"
+            }
+          ],
+          "log": {
+            "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\installed-player-probe\\20261208-001441-9cb72759\\installed-player\\Player.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "stdout": {
+            "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\installed-player-probe\\20261208-001441-9cb72759\\installed-player\\stdout.log",
+            "bytes": 1824,
+            "sha256": "bbdea4c79173e74741161e06331aab234362d29b36abbbc95841d8f5fd58ef93"
+          },
+          "stderr": {
+            "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\installed-player-probe\\20261208-001441-9cb72759\\installed-player\\stderr.log",
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "logTail": null,
+          "processTerminated": true
+        }
+      ],
+      "originalGameAssetsCopied": false,
+      "originalGameExecutableLaunched": false,
+      "nativeModLoaderCopied": false,
+      "limitations": [
+        "This is an engine-only probe. It does not run original game assets, backend or SPT/BepInEx.",
+        "A failure does not by itself identify whether export naming, native ABI, data versions or loader transformations caused it.",
+        "Success would establish only this small probe running with the selected existing engine; full client compatibility remains open."
+      ]
+    }
+  },
+  "startupDiagnosis": {
+    "source": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\engine-startup.json",
+      "bytes": 11281,
+      "sha256": "afad70952d0e219b7876c3d17c10093f60282b42e507f8d760876ac804e738ef"
+    },
+    "assessment": {
+      "status": "strongly-supported-service-gate-diagnosis-without-runtime-trace",
+      "conclusion": "The installed engine contains an early BattlEye service-status gate whose stopped-service branch computes the observed exit code 35. BEService was stopped at the later read-only query. This provides a concrete explanation consistent with the failed engine-only probe, before GameAssembly loading in the guarded main path.",
+      "compatibilityConsequence": "The failed run does not establish whether the generated DLL/metadata pair can satisfy the engine's later scripting API and data contracts. Export mismatches must remain separate static evidence.",
+      "causalityLimit": "No branch/instruction trace or in-process service-state capture was recorded for the failed launch; this inspection does not prove that this was the executed exit site or exclude another route producing 35."
+    }
+  },
+  "assessment": {
+    "unadaptedProbeWithInstalledPlayerPassed": false,
+    "scriptingInitializationReached": "unproven; an early service gate is strongly supported",
+    "failureCause": "The installed engine contains an early BattlEye service-status gate whose stopped-service branch computes the observed exit code 35. BEService was stopped at the later read-only query. This provides a concrete explanation consistent with the failed engine-only probe, before GameAssembly loading in the guarded main path.",
+    "causalityLimit": "No branch/instruction trace or in-process service-state capture was recorded for the failed launch; this inspection does not prove that this was the executed exit site or exclude another route producing 35.",
+    "requiredNextWork": [
+      "Resolve the installed player's export/API mapping with calling signatures and relevant runtime layouts.",
+      "Account for the pre-scripting startup gate in the intended staged SPT environment; this early exit cannot assess the generated DLL/metadata pair.",
+      "Account for the installed loader's build-specific interception and metadata/native transformations.",
+      "Retarget and regenerate SPT/BepInEx consumers against a coherent candidate build, then verify staged startup."
+    ]
+  },
+  "limitations": [
+    "No original game assets or game executable were run. Only a reconstructed probe was executed in new out/ directories.",
+    "No version.dll/SPT/BepInEx loader was included in the engine-only experiment.",
+    "A passing control and failed cross-engine probe do not rule out an adapted rebuilt client.",
+    "Export-name comparison and raw string occurrences do not establish callable ABI equivalence."
+  ]
+}

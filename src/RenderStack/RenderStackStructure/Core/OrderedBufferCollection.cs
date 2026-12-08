@@ -1,0 +1,214 @@
+// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
+// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// Original Token/Address/FieldOffset attributes are retained for navigation.
+
+using System;
+using System.Collections.Generic;
+using System.Runtime.CompilerServices;
+using Il2CppDummyDll;
+using UnityEngine.Rendering;
+
+namespace RenderStackStructure.Core;
+
+[Token(Token = "0x20003B4")]
+public class OrderedBufferCollection
+{
+	[Token(Token = "0x20003B5")]
+	private class Container : IComparable<Container>
+	{
+		[Token(Token = "0x40018A6")]
+		[FieldOffset(Offset = "0x10")]
+		private readonly int _order;
+
+		[Token(Token = "0x40018A7")]
+		[FieldOffset(Offset = "0x18")]
+		[CompilerGenerated]
+		private readonly InjectionPoint Point__BackingField;
+
+		[Token(Token = "0x40018A8")]
+		[FieldOffset(Offset = "0x20")]
+		[CompilerGenerated]
+		private readonly CommandBuffer Buffer__BackingField;
+
+		[Token(Token = "0x17000924")]
+		public InjectionPoint Point
+		{
+			[Token(Token = "0x60018DE")]
+			[Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0")]
+			[CompilerGenerated]
+			get
+			{
+				throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018DE token=0x60018DE RVA=0x765DD0");
+			}
+		}
+
+		[Token(Token = "0x17000925")]
+		public CommandBuffer Buffer
+		{
+			[Token(Token = "0x60018DF")]
+			[Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
+			[CompilerGenerated]
+			get
+			{
+				throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018DF token=0x60018DF RVA=0x710A10");
+			}
+		}
+
+		[Token(Token = "0x60018E0")]
+		[Address(RVA = "0x4A7AA70", Offset = "0x4A79470", VA = "0x184A7AA70")]
+		public Container(InjectionPoint point, CommandBuffer buffer, int order)
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018E0 token=0x60018E0 RVA=0x4A7AA70");
+		}
+
+		[Token(Token = "0x60018E1")]
+		[Address(RVA = "0x4A7AB30", Offset = "0x4A79530", VA = "0x184A7AB30", Slot = "4")]
+		public int CompareTo(Container other)
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018E1 token=0x60018E1 RVA=0x4A7AB30");
+		}
+	}
+
+	[Token(Token = "0x20003B6")]
+	[CompilerGenerated]
+	private sealed class _003C_003Ec__DisplayClass10_0
+	{
+		[Token(Token = "0x40018A9")]
+		[FieldOffset(Offset = "0x10")]
+		public InjectionPoint point;
+
+		[Token(Token = "0x40018AA")]
+		[FieldOffset(Offset = "0x18")]
+		public CommandBuffer buffer;
+
+		[Token(Token = "0x60018E2")]
+		[Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
+		public _003C_003Ec__DisplayClass10_0()
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018E2 token=0x60018E2 RVA=0x6C2000");
+		}
+
+		[Token(Token = "0x60018E3")]
+		[Address(RVA = "0x4A7AB60", Offset = "0x4A79560", VA = "0x184A7AB60")]
+		internal bool _003CRemoveCommandBuffer_003Eb__0(Container container)
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018E3 token=0x60018E3 RVA=0x4A7AB60");
+		}
+	}
+
+	[Token(Token = "0x20003B7")]
+	[CompilerGenerated]
+	private sealed class _003C_003Ec__DisplayClass9_0
+	{
+		[Token(Token = "0x40018AB")]
+		[FieldOffset(Offset = "0x10")]
+		public InjectionPoint point;
+
+		[Token(Token = "0x40018AC")]
+		[FieldOffset(Offset = "0x18")]
+		public CommandBuffer buffer;
+
+		[Token(Token = "0x60018E4")]
+		[Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
+		public _003C_003Ec__DisplayClass9_0()
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018E4 token=0x60018E4 RVA=0x6C2000");
+		}
+
+		[Token(Token = "0x60018E5")]
+		[Address(RVA = "0x4A7ACB0", Offset = "0x4A796B0", VA = "0x184A7ACB0")]
+		internal bool _003CAddCommandBuffer_003Eb__0(Container container)
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018E5 token=0x60018E5 RVA=0x4A7ACB0");
+		}
+	}
+
+	[Token(Token = "0x40018A1")]
+	[FieldOffset(Offset = "0x10")]
+	private readonly ICameraHandle _camera;
+
+	[Token(Token = "0x40018A2")]
+	[FieldOffset(Offset = "0x18")]
+	private readonly CameraEvent _cameraEvent;
+
+	[Token(Token = "0x40018A3")]
+	[FieldOffset(Offset = "0x20")]
+	private readonly Dictionary<InjectionPoint, int> _pointWeights;
+
+	[Token(Token = "0x40018A4")]
+	[FieldOffset(Offset = "0x28")]
+	private readonly List<Container> _containers;
+
+	[Token(Token = "0x40018A5")]
+	[FieldOffset(Offset = "0x30")]
+	[CompilerGenerated]
+	private int Order__BackingField;
+
+	[Token(Token = "0x17000923")]
+	public int Order
+	{
+		[Token(Token = "0x60018D5")]
+		[Address(RVA = "0x7C63F0", Offset = "0x7C4DF0", VA = "0x1807C63F0")]
+		[CompilerGenerated]
+		get
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018D5 token=0x60018D5 RVA=0x7C63F0");
+		}
+		[Token(Token = "0x60018D6")]
+		[Address(RVA = "0x7C6400", Offset = "0x7C4E00", VA = "0x1807C6400")]
+		[CompilerGenerated]
+		private set
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018D6 token=0x60018D6 RVA=0x7C6400");
+		}
+	}
+
+	[Token(Token = "0x60018D7")]
+	[Address(RVA = "0x4A79BF0", Offset = "0x4A785F0", VA = "0x184A79BF0")]
+	public OrderedBufferCollection(ICameraHandle camera, InjectionEventData data, int order)
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018D7 token=0x60018D7 RVA=0x4A79BF0");
+	}
+
+	[Token(Token = "0x60018D8")]
+	[Address(RVA = "0x4A79FD0", Offset = "0x4A789D0", VA = "0x184A79FD0")]
+	public void AddCommandBuffer(InjectionPoint point, CommandBuffer buffer)
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018D8 token=0x60018D8 RVA=0x4A79FD0");
+	}
+
+	[Token(Token = "0x60018D9")]
+	[Address(RVA = "0x4A7A300", Offset = "0x4A78D00", VA = "0x184A7A300")]
+	public void RemoveCommandBuffer(InjectionPoint point, CommandBuffer buffer)
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018D9 token=0x60018D9 RVA=0x4A7A300");
+	}
+
+	[Token(Token = "0x60018DA")]
+	[Address(RVA = "0x4A7A4F0", Offset = "0x4A78EF0", VA = "0x184A7A4F0")]
+	public void Clear()
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018DA token=0x60018DA RVA=0x4A7A4F0");
+	}
+
+	[Token(Token = "0x60018DB")]
+	[Address(RVA = "0x4A7A590", Offset = "0x4A78F90", VA = "0x184A7A590")]
+	public int GetWeight(InjectionPoint point)
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018DB token=0x60018DB RVA=0x4A7A590");
+	}
+
+	[Token(Token = "0x60018DC")]
+	[Address(RVA = "0x4A7A5F0", Offset = "0x4A78FF0", VA = "0x184A7A5F0")]
+	private void RemoveBuffers()
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018DC token=0x60018DC RVA=0x4A7A5F0");
+	}
+
+	[Token(Token = "0x60018DD")]
+	[Address(RVA = "0x4A7A830", Offset = "0x4A79230", VA = "0x184A7A830")]
+	private void AddBuffers()
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018DD token=0x60018DD RVA=0x4A7A830");
+	}
+}

@@ -1,0 +1,2085 @@
+{
+  "schemaVersion": 3,
+  "status": "passed",
+  "scope": "Game source projects plus external compile-time DLL references; no declaration build or original game execution.",
+  "inputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\GameAssembly.sln",
+      "sha256": "265d1fc84ef3365a60f0b2725e160ed4117c191ce2a5b392f66189a4f7d74d99",
+      "bytes": 52505
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\manifest.json",
+      "sha256": "deffc9ee9c0f4c85785249a96cca02ba423a73069d7dc9e3a28355315d1f615e",
+      "bytes": 225059
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\.generation-ledger.json",
+      "sha256": "2f99f247649b4c664af1c413ea862e0a7e657067b89be811f3a2f41240e4c675",
+      "bytes": 1480034
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\config\\source-scope.json",
+      "sha256": "99448a4bc731b583e6bbdea9c4549c52e3f8b9113990bf02f16cf1a826abc051",
+      "bytes": 6624
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\assembly-graph.json",
+      "sha256": "26e30c6a36efeec732ea710021e794023e2b41f8e239be2dfc7de56f7784d251",
+      "bytes": 722283
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\member-ledger.json",
+      "sha256": "64083a3e52a6a225fe4f336588d4cbe044af553f3bac4a0912cef1177dfa6492",
+      "bytes": 100706
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\check_source_workspace.py",
+      "sha256": "84dcc187882e0f9c0106786f1ac54249a28b9ae9b2815c8bae43f6b9b7edc760",
+      "bytes": 28745
+    }
+  ],
+  "summary": {
+    "originalAssemblies": 157,
+    "gameSourceProjects": 39,
+    "dllDependencies": 118,
+    "reviewedProjects": 5,
+    "mixedProjects": 1,
+    "declarationProjects": 33,
+    "unrecoveredProjects": 34,
+    "verifierProjects": 5,
+    "trackedGeneratedFiles": 11525,
+    "trackedGeneratedBytes": 102665383,
+    "protectedMixedFiles": 4,
+    "duplicateOldSourceFiles": 0,
+    "sourceTypes": 19306,
+    "sourceMethods": 115600,
+    "sourceFields": 99086,
+    "explicitUnrecoveredMethods": 109578,
+    "preservedDeclarationMethods": 5973,
+    "reviewedMixedMethods": 20,
+    "primaryMarkerOccurrences": 109507,
+    "auxiliaryMarkerOccurrences": 71,
+    "methodsWithPrimaryMarkerView": 109507,
+    "methodsWithAuxiliaryMarkerView": 71,
+    "auxiliaryOnlyMethodViews": 71,
+    "duplicatePrimaryMarkerViews": 0,
+    "duplicateAuxiliaryMarkerViews": 0,
+    "declarationCSharpFiles": 11310,
+    "csharpTypeDeclarations": 19184,
+    "ilOnlyTypeDeclarations": 51,
+    "implicitModuleTypes": 34,
+    "reviewedAssemblyMethodDeclarations": 29,
+    "reviewedAssemblyConcreteBodies": 22,
+    "reviewedAssemblyAbstractDeclarations": 7
+  },
+  "currentOriginalProjects": {
+    "Assembly-CSharp": {
+      "projectPath": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "role": "mixed",
+      "defaultSolutionBuild": false
+    },
+    "AnimationSystem.Recording": {
+      "projectPath": "src/AnimationSystem.Recording/AnimationSystem.Recording.csproj",
+      "role": "declaration",
+      "defaultSolutionBuild": false
+    },
+    "AnimationSystem.Types": {
+      "projectPath": "src/AnimationSystem.Types/AnimationSystem.Types.csproj",
+      "role": "declaration",
+      "defaultSolutionBuild": false
+    },
+    "Assembly-CSharp-firstpass": {
+      "projectPath": "src/Assembly-CSharp-firstpass/Assembly-CSharp-firstpass.csproj",
+      "role": "declaration",
+      "defaultSolutionBuild": false
+    },
+    "BitPacking": {
+      "projectPath": "src/BitPacking/BitPacking.csproj",
+      "role": "declaration",
+      "defaultSolutionBuild": false
+    },
+    "bsg.console.core": {
+      "projectPath": "src/bsg.console.core/bsg.console.core.csproj",
+      "role": "declaration",
+      "defaultSolutionBuild": false
+    },
+    "BSG.GameSettings": {
+      "projectPath": "src/BSG.GameSettings/BSG.GameSettings.csproj",
+      "role": "declaration",
+      "defaultSolutionBuild": false
+    },
+    "bsg.system.buffers": {
+      "projectPath": "src/bsg.system.buffers/bsg.system.buffers.csproj",
+      "role": "reviewed",
+      "defaultSolutionBuild": true
+    },
+    "BSG.Unity.Wires": {
+      "projectPath": "src/BSG.Unity.Wires/BSG.Unity.Wires.csproj",
+      "role": "declaration",
+      "defaultSolutionBuild": false
+    },
+    "Comfort": {
+      "projectPath": "src/Comfort/Comfort.csproj",
+      "role": "declaration",
+      "defaultSolutionBuild": false
+    },
+    "Comfort.Unity": {
+      "projectPath": "src/Comfort.Unity/Comfort.Unity.csproj",
+      "role": "declaration",
+      "defaultSolutionBuild": false
+    },
+    "CommonExtensions": {
+      "projectPath": "src/CommonExtensions/CommonExtensions.csproj",
+      "role": "declaration",
+      "defaultSolutionBuild": false
+    },
+    "CoreServices": {
+      "projectPath": "src/CoreServices/CoreServices.csproj",
+      "role": "declaration",
+      "defaultSolutionBuild": false
+    },
+    "DependencyManager": {
+      "projectPath": "src/DependencyManager/DependencyManager.csproj",
+      "role": "declaration",
+      "defaultSolutionBuild": false
+    },
+    "Diz.Binding": {
+      "projectPath": "src/Diz.Binding/Diz.Binding.csproj",
+      "role": "declaration",
+      "defaultSolutionBuild": false
+    },
+    "Diz.Jobs": {
+      "projectPath": "src/Diz.Jobs/Diz.Jobs.csproj",
+      "role": "declaration",
+      "defaultSolutionBuild": false
+    },
+    "Diz.Resources": {
+      "projectPath": "src/Diz.Resources/Diz.Resources.csproj",
+      "role": "declaration",
+      "defaultSolutionBuild": false
+    },
+    "EFT-Logging": {
+      "projectPath": "src/EFT-Logging/EFT-Logging.csproj",
+      "role": "declaration",
+      "defaultSolutionBuild": false
+    },
+    "FastAnimatorController.PlayableAnimator": {
+      "projectPath": "src/FastAnimatorController.PlayableAnimator/FastAnimatorController.PlayableAnimator.csproj",
+      "role": "declaration",
+      "defaultSolutionBuild": false
+    },
+    "FilesChecker": {
+      "projectPath": "src/FilesChecker/FilesChecker.csproj",
+      "role": "declaration",
+      "defaultSolutionBuild": false
+    },
+    "GlobalEvents": {
+      "projectPath": "src/GlobalEvents/GlobalEvents.csproj",
+      "role": "declaration",
+      "defaultSolutionBuild": false
+    },
+    "Interpolation": {
+      "projectPath": "src/Interpolation/Interpolation.csproj",
+      "role": "declaration",
+      "defaultSolutionBuild": false
+    },
+    "ItemComponent.Types": {
+      "projectPath": "src/ItemComponent.Types/ItemComponent.Types.csproj",
+      "role": "reviewed",
+      "defaultSolutionBuild": true
+    },
+    "ItemTemplate.Types": {
+      "projectPath": "src/ItemTemplate.Types/ItemTemplate.Types.csproj",
+      "role": "reviewed",
+      "defaultSolutionBuild": true
+    },
+    "LibraryLoaderUtility": {
+      "projectPath": "src/LibraryLoaderUtility/LibraryLoaderUtility.csproj",
+      "role": "declaration",
+      "defaultSolutionBuild": false
+    },
+    "LoopedQueue": {
+      "projectPath": "src/LoopedQueue/LoopedQueue.csproj",
+      "role": "declaration",
+      "defaultSolutionBuild": false
+    },
+    "NetworkPackets": {
+      "projectPath": "src/NetworkPackets/NetworkPackets.csproj",
+      "role": "declaration",
+      "defaultSolutionBuild": false
+    },
+    "NetworkPackets.Serialization": {
+      "projectPath": "src/NetworkPackets.Serialization/NetworkPackets.Serialization.csproj",
+      "role": "declaration",
+      "defaultSolutionBuild": false
+    },
+    "NewAssembly": {
+      "projectPath": "src/NewAssembly/NewAssembly.csproj",
+      "role": "declaration",
+      "defaultSolutionBuild": false
+    },
+    "ObjectCulling": {
+      "projectPath": "src/ObjectCulling/ObjectCulling.csproj",
+      "role": "declaration",
+      "defaultSolutionBuild": false
+    },
+    "PlayerEnums": {
+      "projectPath": "src/PlayerEnums/PlayerEnums.csproj",
+      "role": "reviewed",
+      "defaultSolutionBuild": true
+    },
+    "PoolTools": {
+      "projectPath": "src/PoolTools/PoolTools.csproj",
+      "role": "reviewed",
+      "defaultSolutionBuild": true
+    },
+    "ProfilingTools": {
+      "projectPath": "src/ProfilingTools/ProfilingTools.csproj",
+      "role": "declaration",
+      "defaultSolutionBuild": false
+    },
+    "RenderStack": {
+      "projectPath": "src/RenderStack/RenderStack.csproj",
+      "role": "declaration",
+      "defaultSolutionBuild": false
+    },
+    "RootMotionTable": {
+      "projectPath": "src/RootMotionTable/RootMotionTable.csproj",
+      "role": "declaration",
+      "defaultSolutionBuild": false
+    },
+    "UnityAsyncOperationsExtensions": {
+      "projectPath": "src/UnityAsyncOperationsExtensions/UnityAsyncOperationsExtensions.csproj",
+      "role": "declaration",
+      "defaultSolutionBuild": false
+    },
+    "UnityProfilerWrapper": {
+      "projectPath": "src/UnityProfilerWrapper/UnityProfilerWrapper.csproj",
+      "role": "declaration",
+      "defaultSolutionBuild": false
+    },
+    "Utils": {
+      "projectPath": "src/Utils/Utils.csproj",
+      "role": "declaration",
+      "defaultSolutionBuild": false
+    },
+    "where-allocations": {
+      "projectPath": "src/where-allocations/where-allocations.csproj",
+      "role": "declaration",
+      "defaultSolutionBuild": false
+    }
+  },
+  "perAssemblyMethodStates": [
+    {
+      "assembly": "AnimationSystem.Recording",
+      "role": "declaration",
+      "explicitUnrecoveredMethods": 0,
+      "preservedDeclarationMethods": 0,
+      "reviewedMixedMethods": 0,
+      "primaryMarkerOccurrences": 0,
+      "auxiliaryMarkerOccurrences": 0,
+      "methodsWithPrimaryMarkerView": 0,
+      "methodsWithAuxiliaryMarkerView": 0,
+      "auxiliaryOnlyMethodViews": 0,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    },
+    {
+      "assembly": "AnimationSystem.Types",
+      "role": "declaration",
+      "explicitUnrecoveredMethods": 5,
+      "preservedDeclarationMethods": 67,
+      "reviewedMixedMethods": 0,
+      "primaryMarkerOccurrences": 3,
+      "auxiliaryMarkerOccurrences": 2,
+      "methodsWithPrimaryMarkerView": 3,
+      "methodsWithAuxiliaryMarkerView": 2,
+      "auxiliaryOnlyMethodViews": 2,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    },
+    {
+      "assembly": "Assembly-CSharp",
+      "role": "mixed",
+      "explicitUnrecoveredMethods": 99040,
+      "preservedDeclarationMethods": 4946,
+      "reviewedMixedMethods": 20,
+      "primaryMarkerOccurrences": 99034,
+      "auxiliaryMarkerOccurrences": 6,
+      "methodsWithPrimaryMarkerView": 99034,
+      "methodsWithAuxiliaryMarkerView": 6,
+      "auxiliaryOnlyMethodViews": 6,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    },
+    {
+      "assembly": "Assembly-CSharp-firstpass",
+      "role": "declaration",
+      "explicitUnrecoveredMethods": 467,
+      "preservedDeclarationMethods": 84,
+      "reviewedMixedMethods": 0,
+      "primaryMarkerOccurrences": 465,
+      "auxiliaryMarkerOccurrences": 2,
+      "methodsWithPrimaryMarkerView": 465,
+      "methodsWithAuxiliaryMarkerView": 2,
+      "auxiliaryOnlyMethodViews": 2,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    },
+    {
+      "assembly": "BitPacking",
+      "role": "declaration",
+      "explicitUnrecoveredMethods": 244,
+      "preservedDeclarationMethods": 109,
+      "reviewedMixedMethods": 0,
+      "primaryMarkerOccurrences": 241,
+      "auxiliaryMarkerOccurrences": 3,
+      "methodsWithPrimaryMarkerView": 241,
+      "methodsWithAuxiliaryMarkerView": 3,
+      "auxiliaryOnlyMethodViews": 3,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    },
+    {
+      "assembly": "bsg.console.core",
+      "role": "declaration",
+      "explicitUnrecoveredMethods": 273,
+      "preservedDeclarationMethods": 26,
+      "reviewedMixedMethods": 0,
+      "primaryMarkerOccurrences": 271,
+      "auxiliaryMarkerOccurrences": 2,
+      "methodsWithPrimaryMarkerView": 271,
+      "methodsWithAuxiliaryMarkerView": 2,
+      "auxiliaryOnlyMethodViews": 2,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    },
+    {
+      "assembly": "BSG.GameSettings",
+      "role": "declaration",
+      "explicitUnrecoveredMethods": 159,
+      "preservedDeclarationMethods": 42,
+      "reviewedMixedMethods": 0,
+      "primaryMarkerOccurrences": 157,
+      "auxiliaryMarkerOccurrences": 2,
+      "methodsWithPrimaryMarkerView": 157,
+      "methodsWithAuxiliaryMarkerView": 2,
+      "auxiliaryOnlyMethodViews": 2,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    },
+    {
+      "assembly": "bsg.system.buffers",
+      "role": "reviewed",
+      "methodDeclarations": 4,
+      "concreteBodies": 4,
+      "abstractDeclarations": 0
+    },
+    {
+      "assembly": "BSG.Unity.Wires",
+      "role": "declaration",
+      "explicitUnrecoveredMethods": 29,
+      "preservedDeclarationMethods": 0,
+      "reviewedMixedMethods": 0,
+      "primaryMarkerOccurrences": 27,
+      "auxiliaryMarkerOccurrences": 2,
+      "methodsWithPrimaryMarkerView": 27,
+      "methodsWithAuxiliaryMarkerView": 2,
+      "auxiliaryOnlyMethodViews": 2,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    },
+    {
+      "assembly": "Comfort",
+      "role": "declaration",
+      "explicitUnrecoveredMethods": 138,
+      "preservedDeclarationMethods": 66,
+      "reviewedMixedMethods": 0,
+      "primaryMarkerOccurrences": 138,
+      "auxiliaryMarkerOccurrences": 0,
+      "methodsWithPrimaryMarkerView": 138,
+      "methodsWithAuxiliaryMarkerView": 0,
+      "auxiliaryOnlyMethodViews": 0,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    },
+    {
+      "assembly": "Comfort.Unity",
+      "role": "declaration",
+      "explicitUnrecoveredMethods": 998,
+      "preservedDeclarationMethods": 176,
+      "reviewedMixedMethods": 0,
+      "primaryMarkerOccurrences": 998,
+      "auxiliaryMarkerOccurrences": 0,
+      "methodsWithPrimaryMarkerView": 998,
+      "methodsWithAuxiliaryMarkerView": 0,
+      "auxiliaryOnlyMethodViews": 0,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    },
+    {
+      "assembly": "CommonExtensions",
+      "role": "declaration",
+      "explicitUnrecoveredMethods": 73,
+      "preservedDeclarationMethods": 0,
+      "reviewedMixedMethods": 0,
+      "primaryMarkerOccurrences": 71,
+      "auxiliaryMarkerOccurrences": 2,
+      "methodsWithPrimaryMarkerView": 71,
+      "methodsWithAuxiliaryMarkerView": 2,
+      "auxiliaryOnlyMethodViews": 2,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    },
+    {
+      "assembly": "CoreServices",
+      "role": "declaration",
+      "explicitUnrecoveredMethods": 84,
+      "preservedDeclarationMethods": 0,
+      "reviewedMixedMethods": 0,
+      "primaryMarkerOccurrences": 82,
+      "auxiliaryMarkerOccurrences": 2,
+      "methodsWithPrimaryMarkerView": 82,
+      "methodsWithAuxiliaryMarkerView": 2,
+      "auxiliaryOnlyMethodViews": 2,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    },
+    {
+      "assembly": "DependencyManager",
+      "role": "declaration",
+      "explicitUnrecoveredMethods": 80,
+      "preservedDeclarationMethods": 9,
+      "reviewedMixedMethods": 0,
+      "primaryMarkerOccurrences": 78,
+      "auxiliaryMarkerOccurrences": 2,
+      "methodsWithPrimaryMarkerView": 78,
+      "methodsWithAuxiliaryMarkerView": 2,
+      "auxiliaryOnlyMethodViews": 2,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    },
+    {
+      "assembly": "Diz.Binding",
+      "role": "declaration",
+      "explicitUnrecoveredMethods": 292,
+      "preservedDeclarationMethods": 33,
+      "reviewedMixedMethods": 0,
+      "primaryMarkerOccurrences": 290,
+      "auxiliaryMarkerOccurrences": 2,
+      "methodsWithPrimaryMarkerView": 290,
+      "methodsWithAuxiliaryMarkerView": 2,
+      "auxiliaryOnlyMethodViews": 2,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    },
+    {
+      "assembly": "Diz.Jobs",
+      "role": "declaration",
+      "explicitUnrecoveredMethods": 114,
+      "preservedDeclarationMethods": 9,
+      "reviewedMixedMethods": 0,
+      "primaryMarkerOccurrences": 112,
+      "auxiliaryMarkerOccurrences": 2,
+      "methodsWithPrimaryMarkerView": 112,
+      "methodsWithAuxiliaryMarkerView": 2,
+      "auxiliaryOnlyMethodViews": 2,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    },
+    {
+      "assembly": "Diz.Resources",
+      "role": "declaration",
+      "explicitUnrecoveredMethods": 43,
+      "preservedDeclarationMethods": 6,
+      "reviewedMixedMethods": 0,
+      "primaryMarkerOccurrences": 41,
+      "auxiliaryMarkerOccurrences": 2,
+      "methodsWithPrimaryMarkerView": 41,
+      "methodsWithAuxiliaryMarkerView": 2,
+      "auxiliaryOnlyMethodViews": 2,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    },
+    {
+      "assembly": "EFT-Logging",
+      "role": "declaration",
+      "explicitUnrecoveredMethods": 108,
+      "preservedDeclarationMethods": 0,
+      "reviewedMixedMethods": 0,
+      "primaryMarkerOccurrences": 103,
+      "auxiliaryMarkerOccurrences": 5,
+      "methodsWithPrimaryMarkerView": 103,
+      "methodsWithAuxiliaryMarkerView": 5,
+      "auxiliaryOnlyMethodViews": 5,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    },
+    {
+      "assembly": "FastAnimatorController.PlayableAnimator",
+      "role": "declaration",
+      "explicitUnrecoveredMethods": 43,
+      "preservedDeclarationMethods": 25,
+      "reviewedMixedMethods": 0,
+      "primaryMarkerOccurrences": 41,
+      "auxiliaryMarkerOccurrences": 2,
+      "methodsWithPrimaryMarkerView": 41,
+      "methodsWithAuxiliaryMarkerView": 2,
+      "auxiliaryOnlyMethodViews": 2,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    },
+    {
+      "assembly": "FilesChecker",
+      "role": "declaration",
+      "explicitUnrecoveredMethods": 93,
+      "preservedDeclarationMethods": 6,
+      "reviewedMixedMethods": 0,
+      "primaryMarkerOccurrences": 91,
+      "auxiliaryMarkerOccurrences": 2,
+      "methodsWithPrimaryMarkerView": 91,
+      "methodsWithAuxiliaryMarkerView": 2,
+      "auxiliaryOnlyMethodViews": 2,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    },
+    {
+      "assembly": "GlobalEvents",
+      "role": "declaration",
+      "explicitUnrecoveredMethods": 51,
+      "preservedDeclarationMethods": 9,
+      "reviewedMixedMethods": 0,
+      "primaryMarkerOccurrences": 49,
+      "auxiliaryMarkerOccurrences": 2,
+      "methodsWithPrimaryMarkerView": 49,
+      "methodsWithAuxiliaryMarkerView": 2,
+      "auxiliaryOnlyMethodViews": 2,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    },
+    {
+      "assembly": "Interpolation",
+      "role": "declaration",
+      "explicitUnrecoveredMethods": 80,
+      "preservedDeclarationMethods": 16,
+      "reviewedMixedMethods": 0,
+      "primaryMarkerOccurrences": 78,
+      "auxiliaryMarkerOccurrences": 2,
+      "methodsWithPrimaryMarkerView": 78,
+      "methodsWithAuxiliaryMarkerView": 2,
+      "auxiliaryOnlyMethodViews": 2,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    },
+    {
+      "assembly": "ItemComponent.Types",
+      "role": "reviewed",
+      "methodDeclarations": 11,
+      "concreteBodies": 4,
+      "abstractDeclarations": 7
+    },
+    {
+      "assembly": "ItemTemplate.Types",
+      "role": "reviewed",
+      "methodDeclarations": 2,
+      "concreteBodies": 2,
+      "abstractDeclarations": 0
+    },
+    {
+      "assembly": "LibraryLoaderUtility",
+      "role": "declaration",
+      "explicitUnrecoveredMethods": 14,
+      "preservedDeclarationMethods": 3,
+      "reviewedMixedMethods": 0,
+      "primaryMarkerOccurrences": 12,
+      "auxiliaryMarkerOccurrences": 2,
+      "methodsWithPrimaryMarkerView": 12,
+      "methodsWithAuxiliaryMarkerView": 2,
+      "auxiliaryOnlyMethodViews": 2,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    },
+    {
+      "assembly": "LoopedQueue",
+      "role": "declaration",
+      "explicitUnrecoveredMethods": 18,
+      "preservedDeclarationMethods": 0,
+      "reviewedMixedMethods": 0,
+      "primaryMarkerOccurrences": 16,
+      "auxiliaryMarkerOccurrences": 2,
+      "methodsWithPrimaryMarkerView": 16,
+      "methodsWithAuxiliaryMarkerView": 2,
+      "auxiliaryOnlyMethodViews": 2,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    },
+    {
+      "assembly": "NetworkPackets",
+      "role": "declaration",
+      "explicitUnrecoveredMethods": 47,
+      "preservedDeclarationMethods": 0,
+      "reviewedMixedMethods": 0,
+      "primaryMarkerOccurrences": 45,
+      "auxiliaryMarkerOccurrences": 2,
+      "methodsWithPrimaryMarkerView": 45,
+      "methodsWithAuxiliaryMarkerView": 2,
+      "auxiliaryOnlyMethodViews": 2,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    },
+    {
+      "assembly": "NetworkPackets.Serialization",
+      "role": "declaration",
+      "explicitUnrecoveredMethods": 28,
+      "preservedDeclarationMethods": 0,
+      "reviewedMixedMethods": 0,
+      "primaryMarkerOccurrences": 26,
+      "auxiliaryMarkerOccurrences": 2,
+      "methodsWithPrimaryMarkerView": 26,
+      "methodsWithAuxiliaryMarkerView": 2,
+      "auxiliaryOnlyMethodViews": 2,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    },
+    {
+      "assembly": "NewAssembly",
+      "role": "declaration",
+      "explicitUnrecoveredMethods": 26,
+      "preservedDeclarationMethods": 5,
+      "reviewedMixedMethods": 0,
+      "primaryMarkerOccurrences": 24,
+      "auxiliaryMarkerOccurrences": 2,
+      "methodsWithPrimaryMarkerView": 24,
+      "methodsWithAuxiliaryMarkerView": 2,
+      "auxiliaryOnlyMethodViews": 2,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    },
+    {
+      "assembly": "ObjectCulling",
+      "role": "declaration",
+      "explicitUnrecoveredMethods": 44,
+      "preservedDeclarationMethods": 19,
+      "reviewedMixedMethods": 0,
+      "primaryMarkerOccurrences": 42,
+      "auxiliaryMarkerOccurrences": 2,
+      "methodsWithPrimaryMarkerView": 42,
+      "methodsWithAuxiliaryMarkerView": 2,
+      "auxiliaryOnlyMethodViews": 2,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    },
+    {
+      "assembly": "PlayerEnums",
+      "role": "reviewed",
+      "methodDeclarations": 3,
+      "concreteBodies": 3,
+      "abstractDeclarations": 0
+    },
+    {
+      "assembly": "PoolTools",
+      "role": "reviewed",
+      "methodDeclarations": 9,
+      "concreteBodies": 9,
+      "abstractDeclarations": 0
+    },
+    {
+      "assembly": "ProfilingTools",
+      "role": "declaration",
+      "explicitUnrecoveredMethods": 69,
+      "preservedDeclarationMethods": 0,
+      "reviewedMixedMethods": 0,
+      "primaryMarkerOccurrences": 67,
+      "auxiliaryMarkerOccurrences": 2,
+      "methodsWithPrimaryMarkerView": 67,
+      "methodsWithAuxiliaryMarkerView": 2,
+      "auxiliaryOnlyMethodViews": 2,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    },
+    {
+      "assembly": "RenderStack",
+      "role": "declaration",
+      "explicitUnrecoveredMethods": 6596,
+      "preservedDeclarationMethods": 303,
+      "reviewedMixedMethods": 0,
+      "primaryMarkerOccurrences": 6593,
+      "auxiliaryMarkerOccurrences": 3,
+      "methodsWithPrimaryMarkerView": 6593,
+      "methodsWithAuxiliaryMarkerView": 3,
+      "auxiliaryOnlyMethodViews": 3,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    },
+    {
+      "assembly": "RootMotionTable",
+      "role": "declaration",
+      "explicitUnrecoveredMethods": 120,
+      "preservedDeclarationMethods": 13,
+      "reviewedMixedMethods": 0,
+      "primaryMarkerOccurrences": 118,
+      "auxiliaryMarkerOccurrences": 2,
+      "methodsWithPrimaryMarkerView": 118,
+      "methodsWithAuxiliaryMarkerView": 2,
+      "auxiliaryOnlyMethodViews": 2,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    },
+    {
+      "assembly": "UnityAsyncOperationsExtensions",
+      "role": "declaration",
+      "explicitUnrecoveredMethods": 11,
+      "preservedDeclarationMethods": 0,
+      "reviewedMixedMethods": 0,
+      "primaryMarkerOccurrences": 9,
+      "auxiliaryMarkerOccurrences": 2,
+      "methodsWithPrimaryMarkerView": 9,
+      "methodsWithAuxiliaryMarkerView": 2,
+      "auxiliaryOnlyMethodViews": 2,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    },
+    {
+      "assembly": "UnityProfilerWrapper",
+      "role": "declaration",
+      "explicitUnrecoveredMethods": 26,
+      "preservedDeclarationMethods": 0,
+      "reviewedMixedMethods": 0,
+      "primaryMarkerOccurrences": 24,
+      "auxiliaryMarkerOccurrences": 2,
+      "methodsWithPrimaryMarkerView": 24,
+      "methodsWithAuxiliaryMarkerView": 2,
+      "auxiliaryOnlyMethodViews": 2,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    },
+    {
+      "assembly": "Utils",
+      "role": "declaration",
+      "explicitUnrecoveredMethods": 154,
+      "preservedDeclarationMethods": 1,
+      "reviewedMixedMethods": 0,
+      "primaryMarkerOccurrences": 152,
+      "auxiliaryMarkerOccurrences": 2,
+      "methodsWithPrimaryMarkerView": 152,
+      "methodsWithAuxiliaryMarkerView": 2,
+      "auxiliaryOnlyMethodViews": 2,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    },
+    {
+      "assembly": "where-allocations",
+      "role": "declaration",
+      "explicitUnrecoveredMethods": 11,
+      "preservedDeclarationMethods": 0,
+      "reviewedMixedMethods": 0,
+      "primaryMarkerOccurrences": 9,
+      "auxiliaryMarkerOccurrences": 2,
+      "methodsWithPrimaryMarkerView": 9,
+      "methodsWithAuxiliaryMarkerView": 2,
+      "auxiliaryOnlyMethodViews": 2,
+      "duplicatePrimaryMarkerViews": 0,
+      "duplicateAuxiliaryMarkerViews": 0
+    }
+  ],
+  "externalDllReferences": [
+    {
+      "assembly": "Cinemachine",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Cinemachine.dll",
+        "sha256": "4b49aba52882f4b25e30076c61b0acd2cf86e9601bb21ad5f1e4bad6747dddb5",
+        "bytes": 342528
+      }
+    },
+    {
+      "assembly": "Coffee.SoftMaskForUGUI",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Coffee.SoftMaskForUGUI.dll",
+        "sha256": "57666ae3d8f3504036aac74913c2bcea92d14a611855450d7b472476424a3d07",
+        "bytes": 84480
+      }
+    },
+    {
+      "assembly": "Coffee.SoftMaskForUGUI.R",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Coffee.SoftMaskForUGUI.R.dll",
+        "sha256": "36f328f057bdad868f39a682aeb2e0e5b5d683e207bf14f0e74a13ae28b7f25c",
+        "bytes": 2048
+      }
+    },
+    {
+      "assembly": "DOTween",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "1.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\DOTween.dll",
+        "sha256": "ccdceb561a8489b3512aa01684427f76fac2e5a5326ca2ee69f4c9204832759b",
+        "bytes": 195072
+      }
+    },
+    {
+      "assembly": "DOTween.Modules",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\DOTween.Modules.dll",
+        "sha256": "10033c64f084dea2ea73cb419762e608f5a9d5b2ee97c9a86feb487a7b29507a",
+        "bytes": 47104
+      }
+    },
+    {
+      "assembly": "DissonanceVoip",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\DissonanceVoip.dll",
+        "sha256": "fa5aaaaa267edd3825eaaaa14fd73745a2f992b8eeeae8688d683f7804271ff7",
+        "bytes": 358400
+      }
+    },
+    {
+      "assembly": "JBooth.MicroSplat.Core",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\JBooth.MicroSplat.Core.dll",
+        "sha256": "81f24be830163ebd85e902e7b5dae786bb6f564e768ead3c98df566486301684",
+        "bytes": 46592
+      }
+    },
+    {
+      "assembly": "Meta.XR.Audio",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Meta.XR.Audio.dll",
+        "sha256": "309986f18f4d91c835188914e91ab176ae567ac0d009599d627cc0319d121d33",
+        "bytes": 159744
+      }
+    },
+    {
+      "assembly": "Microsoft.Bcl.TimeProvider",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "8.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Microsoft.Bcl.TimeProvider.dll",
+        "sha256": "3294a523aef6f92ce4f5a00a2f29937d2046e2be4fb8a5197ad43446b71c17e5",
+        "bytes": 4608
+      }
+    },
+    {
+      "assembly": "Microsoft.CSharp",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "4.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Microsoft.CSharp.dll",
+        "sha256": "0446534b4ab03efc541813c2764ca7fa2393cb22d0ce398e7242d61bcb3ed454",
+        "bytes": 363520
+      }
+    },
+    {
+      "assembly": "Microsoft.Extensions.DependencyInjection",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "9.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Microsoft.Extensions.DependencyInjection.dll",
+        "sha256": "cca23f9dd7dc49a52530cf6e6419faf5c1ce4d29d2a3ec2c6c802afa8fa2ab92",
+        "bytes": 74752
+      }
+    },
+    {
+      "assembly": "Microsoft.Extensions.DependencyInjection.Abstractions",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "8.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+        "sha256": "741a081129544cd5911dc3a84e90413258e73acd2817a239af36df7ed90bf0e3",
+        "bytes": 20992
+      }
+    },
+    {
+      "assembly": "Microsoft.Extensions.Logging",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "8.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Microsoft.Extensions.Logging.dll",
+        "sha256": "12ce284b4f94b7b809e416647a3707b752b0717eab9a362598ef6e74af20a467",
+        "bytes": 29184
+      }
+    },
+    {
+      "assembly": "Microsoft.Extensions.Logging.Abstractions",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "8.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Microsoft.Extensions.Logging.Abstractions.dll",
+        "sha256": "9d766dbe661e9843062f0b627bb2641186a47c5082fdf9a00f4ca8c7dbc9e7e7",
+        "bytes": 19968
+      }
+    },
+    {
+      "assembly": "Microsoft.Extensions.Options",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "9.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Microsoft.Extensions.Options.dll",
+        "sha256": "7c13eaabf7ea97c5454f3a3419314f711d280702909496793e8df49faee5568c",
+        "bytes": 17920
+      }
+    },
+    {
+      "assembly": "Microsoft.Extensions.Primitives",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "9.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Microsoft.Extensions.Primitives.dll",
+        "sha256": "b2740d3189f33d822e8148b53d69fc3d1273a1d3204cdd96b13dd0c02dc8551b",
+        "bytes": 7168
+      }
+    },
+    {
+      "assembly": "Mono.Security",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "4.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Mono.Security.dll",
+        "sha256": "b28efe7e4c6f4c7bcebadbae7064c855e679ec609b3ce62764857c8a93e2582e",
+        "bytes": 138752
+      }
+    },
+    {
+      "assembly": "Newtonsoft.Json",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "13.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Newtonsoft.Json.dll",
+        "sha256": "497e235974fbf29eb761de03de3c435db6c8f727f56b066d8d2a04ab1bb4671c",
+        "bytes": 838144
+      }
+    },
+    {
+      "assembly": "PerfectCulling.Core",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\PerfectCulling.Core.dll",
+        "sha256": "2440ce97c215ef8f8ab24bfec28f5d6239444ea412b986dc96fe75da31ee5d1e",
+        "bytes": 36352
+      }
+    },
+    {
+      "assembly": "PerfectCulling.Runtime",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\PerfectCulling.Runtime.dll",
+        "sha256": "99c586f3e66a28ba5b01c1548caa231b78a65ab6633fc565c27731694265531b",
+        "bytes": 141824
+      }
+    },
+    {
+      "assembly": "PerfectCulling.Shared",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\PerfectCulling.Shared.dll",
+        "sha256": "40dfb53c22253f222ed776341e2b1e9bc9508ededd2156e0cdf0e8579f2147d7",
+        "bytes": 13312
+      }
+    },
+    {
+      "assembly": "Sirenix.OdinInspector.Attributes",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "1.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Sirenix.OdinInspector.Attributes.dll",
+        "sha256": "e2ae2d11c5faf02d3edff419a982f0f8f9557171cacde39013ac24dace36fc4e",
+        "bytes": 243200
+      }
+    },
+    {
+      "assembly": "Sirenix.Serialization",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "1.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Sirenix.Serialization.dll",
+        "sha256": "8e014643efce22c00b9f893bc9124cdd4f270a9c0f7f6542390caed3e4ab0abc",
+        "bytes": 312832
+      }
+    },
+    {
+      "assembly": "Sirenix.Serialization.Config",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "1.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Sirenix.Serialization.Config.dll",
+        "sha256": "46b103a650147439d53f1477a7d5fb6b014b79d7e9823059e883a3ded1e0e0f2",
+        "bytes": 14336
+      }
+    },
+    {
+      "assembly": "Sirenix.Utilities",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "1.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Sirenix.Utilities.dll",
+        "sha256": "6496d33d5f6eb4813b1bb2dc083f4fe4f4a412655d70898519d9fbe0fb2d40e0",
+        "bytes": 161792
+      }
+    },
+    {
+      "assembly": "System",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "4.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\System.dll",
+        "sha256": "233617a80b34b9e7439befe64a4bdfb4e0e51e2a65e07fd3ba5b8218e50c8ba3",
+        "bytes": 1251840
+      }
+    },
+    {
+      "assembly": "System.Configuration",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "4.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\System.Configuration.dll",
+        "sha256": "92582ad3fe4d2d2f57feea926ac4b3a2caefd3f9676b8aef92cf781299e8bd01",
+        "bytes": 5632
+      }
+    },
+    {
+      "assembly": "System.Core",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "4.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\System.Core.dll",
+        "sha256": "4c77c198c81bd9041ee785c40bc1580caf83592d144e16355f6173f80f291de7",
+        "bytes": 621056
+      }
+    },
+    {
+      "assembly": "System.Data",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "4.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\System.Data.dll",
+        "sha256": "24a1ccf446f1d9bc39a6095413b5ba75a4c3a3f3eb9f3abb183036bb449a723d",
+        "bytes": 579072
+      }
+    },
+    {
+      "assembly": "System.Diagnostics.DiagnosticSource",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "8.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\System.Diagnostics.DiagnosticSource.dll",
+        "sha256": "e6fe778328352fa41f3db3689f56e35d8ba98c4581a34f49b6f0237ef3c78f52",
+        "bytes": 33280
+      }
+    },
+    {
+      "assembly": "System.Drawing",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "4.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\System.Drawing.dll",
+        "sha256": "439a2958d5f90f99d698638b159eade735efab57ff6a7fe89c85aa20673035bf",
+        "bytes": 23552
+      }
+    },
+    {
+      "assembly": "System.Globalization",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "4.0.10.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\System.Globalization.dll",
+        "sha256": "3d917910980f3b1eff4bab8a40c06c055291f30fd44a9b20474d97faad067513",
+        "bytes": 2048
+      }
+    },
+    {
+      "assembly": "System.IO.Hashing",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "8.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\System.IO.Hashing.dll",
+        "sha256": "7a6bffe4b2b32fd985ad1413c4b4bf1e998624fa3161f7c6730a234a6cb02645",
+        "bytes": 14848
+      }
+    },
+    {
+      "assembly": "System.Numerics",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "4.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\System.Numerics.dll",
+        "sha256": "68ddd54ce3df6f5c8390e41245548f671abac42456e35857543ae04a47db83a0",
+        "bytes": 30720
+      }
+    },
+    {
+      "assembly": "System.Runtime.CompilerServices.Unsafe",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "6.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\System.Runtime.CompilerServices.Unsafe.dll",
+        "sha256": "7e9da106632482108a29bac1e99dfb8d7036b2c3b390a032e42edb1617d40cdf",
+        "bytes": 3072
+      }
+    },
+    {
+      "assembly": "System.Runtime.Serialization",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "4.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\System.Runtime.Serialization.dll",
+        "sha256": "79623ba6930ec5c232ef74ecced9f755543896aab9192cd2f18c700ecec6d84c",
+        "bytes": 4096
+      }
+    },
+    {
+      "assembly": "System.Text.Encodings.Web",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "8.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\System.Text.Encodings.Web.dll",
+        "sha256": "b4b34a89ad2c476390e77a89a110c0c6c698a9d1089468ed643a9f7014f6ebfc",
+        "bytes": 30208
+      }
+    },
+    {
+      "assembly": "System.Text.Json",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "8.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\System.Text.Json.dll",
+        "sha256": "fc4a9241158177fd13df5d1298dcfb453f89d9847c85fbc8dfb2bb8714d5ec42",
+        "bytes": 338944
+      }
+    },
+    {
+      "assembly": "System.Threading.Channels",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "8.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\System.Threading.Channels.dll",
+        "sha256": "997f4914270881311855f2076754ad17965e07c5f674f2a240bec50274c3e034",
+        "bytes": 28672
+      }
+    },
+    {
+      "assembly": "System.Xml",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "4.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\System.Xml.dll",
+        "sha256": "9b2f0e5c23d1a37c2e2de966d74628b5a0947f6f91396f0f8e63167453cfd3ad",
+        "bytes": 1275392
+      }
+    },
+    {
+      "assembly": "System.Xml.Linq",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "4.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\System.Xml.Linq.dll",
+        "sha256": "ecc5f6319e41d9b1e8804c145a6b9534b9ce68234c057fa6e93cdd98c150547e",
+        "bytes": 41472
+      }
+    },
+    {
+      "assembly": "Unity.AI.Navigation",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Unity.AI.Navigation.dll",
+        "sha256": "cedf35ef862f397dc3467120b11887e4dc4d41422faf6be94390b463b77df491",
+        "bytes": 32256
+      }
+    },
+    {
+      "assembly": "Unity.Burst",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Unity.Burst.dll",
+        "sha256": "62df69a64d4f1f82d1653311ba02d675cc8d122d33381b0bf4333087f48a4a60",
+        "bytes": 677888
+      }
+    },
+    {
+      "assembly": "Unity.Burst.Unsafe",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "4.0.5.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Unity.Burst.Unsafe.dll",
+        "sha256": "eb83f930f37915d895afc6f9a6869c1917f4816cd11cdbeba9fc300b837f663e",
+        "bytes": 5632
+      }
+    },
+    {
+      "assembly": "Unity.Collections",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Unity.Collections.dll",
+        "sha256": "da0c740f2fea123b0daa208ee7ed3652c0ab790d9d2210de4d9f0dfe41e23912",
+        "bytes": 589312
+      }
+    },
+    {
+      "assembly": "Unity.Collections.LowLevel.ILSupport",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Unity.Collections.LowLevel.ILSupport.dll",
+        "sha256": "9f4685e2861fefdbc66beb47e3066925a7f1b13dc2e0eb8a0bfa65da644bb624",
+        "bytes": 4096
+      }
+    },
+    {
+      "assembly": "Unity.InternalAPIEngineBridge.004",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Unity.InternalAPIEngineBridge.004.dll",
+        "sha256": "ffb952aeecadc6ff650fef9afad518319e578a2ae00fc8dc09b82fa3b0625471",
+        "bytes": 3072
+      }
+    },
+    {
+      "assembly": "Unity.MemoryProfiler",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Unity.MemoryProfiler.dll",
+        "sha256": "476234e231a7188ffea5955ca535c78c8b84c4e048d45fe19bda8dde37a3c535",
+        "bytes": 4096
+      }
+    },
+    {
+      "assembly": "Unity.ScriptableBuildPipeline",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Unity.ScriptableBuildPipeline.dll",
+        "sha256": "640abb632e62ec52dfbd450e1911e01b2ced1d5d49e6ede07a121c8504ec7e2e",
+        "bytes": 7680
+      }
+    },
+    {
+      "assembly": "Unity.Scripting",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Unity.Scripting.dll",
+        "sha256": "3602d491a869d4296c3d8ee72c84f397baffd1d3e3c0be4ae1dea7952514a67c",
+        "bytes": 65024
+      }
+    },
+    {
+      "assembly": "Unity.TextMeshPro",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Unity.TextMeshPro.dll",
+        "sha256": "56ef3194ee9d1a6896d9612ad8ad1e4f1e2f9a0920eea4563e2f7bf94c6bffdc",
+        "bytes": 405504
+      }
+    },
+    {
+      "assembly": "Unity.Timeline",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "1.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Unity.Timeline.dll",
+        "sha256": "f62e62a75fc364504ec391bee737e9f87908955036d39af0cc8df9c6be2330f7",
+        "bytes": 179200
+      }
+    },
+    {
+      "assembly": "UnityEngine",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.dll",
+        "sha256": "e5f7e8273be3698439b388e3b3a7de00948e43dcc88293719cff9849f2f7bacd",
+        "bytes": 2560
+      }
+    },
+    {
+      "assembly": "UnityEngine.AIModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.AIModule.dll",
+        "sha256": "b4f8fe9b7c57f93e798eef18dee23ba6b4a765e265af036201f374e5dd18fa49",
+        "bytes": 29696
+      }
+    },
+    {
+      "assembly": "UnityEngine.AccessibilityModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.AccessibilityModule.dll",
+        "sha256": "84637f6cc78d83c16649e85592f8ff7942eaba42f53884931ee230430120e8f6",
+        "bytes": 33280
+      }
+    },
+    {
+      "assembly": "UnityEngine.AdaptivePerformanceModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.AdaptivePerformanceModule.dll",
+        "sha256": "96ac7a0e66ee4663583ce6f54df24269e26a8aa89f74aae6f898c5148d7dc3c5",
+        "bytes": 136704
+      }
+    },
+    {
+      "assembly": "UnityEngine.AndroidJNIModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.AndroidJNIModule.dll",
+        "sha256": "12bd27bc641d348649792ce12f97ea5b76a8480c52b0da1170c15a2e89c11df7",
+        "bytes": 58880
+      }
+    },
+    {
+      "assembly": "UnityEngine.AnimationModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.AnimationModule.dll",
+        "sha256": "69e7c291641a0c24223b31d9d99bf0572ea7c5202a1c8330ea6738ad3ab7cf54",
+        "bytes": 84480
+      }
+    },
+    {
+      "assembly": "UnityEngine.AssetBundleModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.AssetBundleModule.dll",
+        "sha256": "333ce443cbd594d0e9e1f1be9fb81872f2d0ef915ae35c08780eddc6a965cd8e",
+        "bytes": 10752
+      }
+    },
+    {
+      "assembly": "UnityEngine.AudioModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.AudioModule.dll",
+        "sha256": "f8a4a1e42bc30eb00c759e59ed9738de2fffe389640da3000f9ecd8dec9c8ca4",
+        "bytes": 62976
+      }
+    },
+    {
+      "assembly": "UnityEngine.ClothModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.ClothModule.dll",
+        "sha256": "4a21eba0d53e50835c7cf88a16106f3667a49b3c3a9355578d7e7d62349551e8",
+        "bytes": 3584
+      }
+    },
+    {
+      "assembly": "UnityEngine.ContentLoadModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.ContentLoadModule.dll",
+        "sha256": "1ab9fe6df61178511c7d4ac1e56e09826bf2d1fc3eb146ee0c174b603cda8112",
+        "bytes": 3072
+      }
+    },
+    {
+      "assembly": "UnityEngine.CoreModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.CoreModule.dll",
+        "sha256": "a122f983d2e52a2a9c2ed2c30aabdf307680974a3fc27cc5b615165fa1bcf9b9",
+        "bytes": 1260544
+      }
+    },
+    {
+      "assembly": "UnityEngine.DirectorModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.DirectorModule.dll",
+        "sha256": "f185e8578ec91c2e92bac91a6ac30bb549766d0b54ddf892d9a357717cd62b6f",
+        "bytes": 16896
+      }
+    },
+    {
+      "assembly": "UnityEngine.GridModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.GridModule.dll",
+        "sha256": "a0e81cb7cad7956bb850f7fdeb3de93a365a478519ffdb025ae4777128253c5e",
+        "bytes": 3072
+      }
+    },
+    {
+      "assembly": "UnityEngine.HierarchyCoreModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.HierarchyCoreModule.dll",
+        "sha256": "e19544b88185fe82d47cf17fc834ddcea4105d10938eba695d54b3f2b24aae17",
+        "bytes": 34304
+      }
+    },
+    {
+      "assembly": "UnityEngine.IMGUIModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.IMGUIModule.dll",
+        "sha256": "f4f8fe3f87cabc971e3c518a32b7681ea1dae9ee4f0de188c528169587f7dda0",
+        "bytes": 151040
+      }
+    },
+    {
+      "assembly": "UnityEngine.ImageConversionModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.ImageConversionModule.dll",
+        "sha256": "916c4d2d79b00b7aa273e944cf98bc1dc4edf5421a5dc85cb823a2b9eec944a5",
+        "bytes": 4096
+      }
+    },
+    {
+      "assembly": "UnityEngine.InputForUIModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.InputForUIModule.dll",
+        "sha256": "1fb8a5c3e16c2e1fdd96a792aa2428bab5dcb65123f7116bf33b1d30706b0148",
+        "bytes": 53248
+      }
+    },
+    {
+      "assembly": "UnityEngine.InputLegacyModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.InputLegacyModule.dll",
+        "sha256": "431fadf0ded4bc2a237fe0f5737ec7ad42b98347378d1bd16f2cc565bbac89be",
+        "bytes": 20992
+      }
+    },
+    {
+      "assembly": "UnityEngine.InputModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.InputModule.dll",
+        "sha256": "53da299a6fd5cd1a9049909bc822226fbf928d1312bfc191ee6fbd08a2778c68",
+        "bytes": 5632
+      }
+    },
+    {
+      "assembly": "UnityEngine.JSONSerializeModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.JSONSerializeModule.dll",
+        "sha256": "42a9dee66e7cb1ae0ee0fc6759ba9c8404fd90ddff145a66d8f5326c6b3a45ac",
+        "bytes": 4608
+      }
+    },
+    {
+      "assembly": "UnityEngine.MarshallingModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.MarshallingModule.dll",
+        "sha256": "5667ea21655c8c558b8e9bc7b76f2066c0a418d70b8400fcb3fb68879e05e876",
+        "bytes": 8192
+      }
+    },
+    {
+      "assembly": "UnityEngine.MathematicsModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.MathematicsModule.dll",
+        "sha256": "a61be51340470865287e82aa1a9fa1ecfc38723cd78fb8f184bdb39e91c19e73",
+        "bytes": 55808
+      }
+    },
+    {
+      "assembly": "UnityEngine.ParticleSystemModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.ParticleSystemModule.dll",
+        "sha256": "17fcecadbeb3f58395f15b32a04ca32db7d3a733472d8443c2ddec58c504c54c",
+        "bytes": 39424
+      }
+    },
+    {
+      "assembly": "UnityEngine.Physics2DModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.Physics2DModule.dll",
+        "sha256": "245fdc4c746d4435ac21e14c84755cdd84d39e286fb58634547f374c7b859179",
+        "bytes": 26624
+      }
+    },
+    {
+      "assembly": "UnityEngine.PhysicsCore2DModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.PhysicsCore2DModule.dll",
+        "sha256": "7ac0960c73ab08354a39d305083c7236d180db4e92fe61ace0069b3f9cf1e47e",
+        "bytes": 117248
+      }
+    },
+    {
+      "assembly": "UnityEngine.PhysicsModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.PhysicsModule.dll",
+        "sha256": "042aee72f7a6500444ce471f0a1f0a1997bc1b40561c66fcded7ca2633540f64",
+        "bytes": 113664
+      }
+    },
+    {
+      "assembly": "UnityEngine.PropertiesModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.PropertiesModule.dll",
+        "sha256": "f11b4bae3875e86883748f0e9150958ef35eb7250b52f796f6ba8ce5afe21c13",
+        "bytes": 97792
+      }
+    },
+    {
+      "assembly": "UnityEngine.ScreenCaptureModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.ScreenCaptureModule.dll",
+        "sha256": "11299aee36e877c41858d27db56181fbc843102af69b0586fe5d41e56ea3a734",
+        "bytes": 4096
+      }
+    },
+    {
+      "assembly": "UnityEngine.ScriptingModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.ScriptingModule.dll",
+        "sha256": "a922ed243a4e3cf30435b4f3f0ebbba27b02ee9475cb179ec99e2c832724b4a0",
+        "bytes": 3072
+      }
+    },
+    {
+      "assembly": "UnityEngine.SharedInternalsModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.SharedInternalsModule.dll",
+        "sha256": "fd3a2965c20880d8f13762bdab5f488df794c5bab3d390e3d055bcb906240f37",
+        "bytes": 14336
+      }
+    },
+    {
+      "assembly": "UnityEngine.SpriteShapeModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.SpriteShapeModule.dll",
+        "sha256": "998511346f4280848fe566662362a06d86ea8cfc12fb9d5279fa0d79e50369d5",
+        "bytes": 3072
+      }
+    },
+    {
+      "assembly": "UnityEngine.StreamingModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.StreamingModule.dll",
+        "sha256": "1dab0e2beced0afbb455602529c6cbed205e44c05c693a1701c48a1dd19e7358",
+        "bytes": 3584
+      }
+    },
+    {
+      "assembly": "UnityEngine.SubsystemsModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.SubsystemsModule.dll",
+        "sha256": "ee2e49a02888b8a07dbf508c96dd79a8ec117e76bbd81a457a4a23fca229e4d2",
+        "bytes": 13312
+      }
+    },
+    {
+      "assembly": "UnityEngine.TerrainModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.TerrainModule.dll",
+        "sha256": "2cac9479f7feca3102d2b24f0726a9a9efe54c0ba0a7dd48c34e1cf0404ade50",
+        "bytes": 41472
+      }
+    },
+    {
+      "assembly": "UnityEngine.TerrainPhysicsModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.TerrainPhysicsModule.dll",
+        "sha256": "22913183df546ebebbbe0cd16b3ccb1d6a9c393226b81ae5e6f010b8a1ea6caa",
+        "bytes": 3584
+      }
+    },
+    {
+      "assembly": "UnityEngine.TextCoreFontEngineModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.TextCoreFontEngineModule.dll",
+        "sha256": "d2efbce96db3ddd5944026c8c89d7ab3ad14ef9524e72a1682fa7cd4f7e6944b",
+        "bytes": 50176
+      }
+    },
+    {
+      "assembly": "UnityEngine.TextCoreTextEngineModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.TextCoreTextEngineModule.dll",
+        "sha256": "a5038acd9090952f26f2be9a15a1378bf2fe08743bf7633f4474cb407456203f",
+        "bytes": 260096
+      }
+    },
+    {
+      "assembly": "UnityEngine.TextRenderingModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.TextRenderingModule.dll",
+        "sha256": "8bb86274603f7f4bb25c6ffc20ecdae5529160e9f5489b3f44ce48700a7696fc",
+        "bytes": 19968
+      }
+    },
+    {
+      "assembly": "UnityEngine.TilemapModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.TilemapModule.dll",
+        "sha256": "4b3cf634eae4cdcc6effd5fc69e848b7f21ec9765aebb70e165d475d306cfd5c",
+        "bytes": 24064
+      }
+    },
+    {
+      "assembly": "UnityEngine.UI",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "1.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.UI.dll",
+        "sha256": "ada15529b6c6d5520ee21eab4bfa44dde71ccf17e5e30657d45d39405c7deab0",
+        "bytes": 371712
+      }
+    },
+    {
+      "assembly": "UnityEngine.UIElementsModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.UIElementsModule.dll",
+        "sha256": "188476f0cf9123c902586032329e4480ee1767007cf95a4fd1ef295c81373cb1",
+        "bytes": 2066944
+      }
+    },
+    {
+      "assembly": "UnityEngine.UIModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.UIModule.dll",
+        "sha256": "be4bd5f1a6c6d7aaeb154e1adb5a64c8c65756d620f438b54f0c9b6a494e1d19",
+        "bytes": 35328
+      }
+    },
+    {
+      "assembly": "UnityEngine.UnityAnalyticsCommonModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.UnityAnalyticsCommonModule.dll",
+        "sha256": "cef17a146bc80a35ac93de324e1e6eef2a742fe94e672a8756ee44159f2d27f2",
+        "bytes": 18944
+      }
+    },
+    {
+      "assembly": "UnityEngine.UnityAnalyticsModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.UnityAnalyticsModule.dll",
+        "sha256": "0ee0e328832322fb71330d14d248f21e922e16418973c0a8a20424f3dc4284d8",
+        "bytes": 7168
+      }
+    },
+    {
+      "assembly": "UnityEngine.UnityConsentModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.UnityConsentModule.dll",
+        "sha256": "2460eff201b06fb486b2645d2260883e27afe0e99557645cafa5ca9882faed16",
+        "bytes": 4096
+      }
+    },
+    {
+      "assembly": "UnityEngine.UnityWebRequestAssetBundleModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.UnityWebRequestAssetBundleModule.dll",
+        "sha256": "be34fbf3aba7e29fbf1a71068e2dd67df8f2da9303858b65360b6ee1b3d501d6",
+        "bytes": 5120
+      }
+    },
+    {
+      "assembly": "UnityEngine.UnityWebRequestModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.UnityWebRequestModule.dll",
+        "sha256": "c2ef88b1d7bcea4eedd81f0738763cf92a408b473eb7890b9c80b9016826d6f8",
+        "bytes": 32256
+      }
+    },
+    {
+      "assembly": "UnityEngine.UnityWebRequestTextureModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.UnityWebRequestTextureModule.dll",
+        "sha256": "da5a14aa3195a56da4f65e45a4974bfd645fbc0f8378035b2cf560cc0ae5e1ff",
+        "bytes": 6656
+      }
+    },
+    {
+      "assembly": "UnityEngine.VFXModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.VFXModule.dll",
+        "sha256": "fc707f31211025cbb4793d18514cd25b31028c62633301d715ca334d880520a4",
+        "bytes": 11264
+      }
+    },
+    {
+      "assembly": "UnityEngine.VehiclesModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.VehiclesModule.dll",
+        "sha256": "2b74b7ac8818ace91a1e1faf15b849aa4c07f95070b7a3ca9e3e2a548d6e59b2",
+        "bytes": 6656
+      }
+    },
+    {
+      "assembly": "UnityEngine.VideoModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.VideoModule.dll",
+        "sha256": "b1cdaa3a40065244d5bc21193c709d2afea645a666c0b018f70cf4dcd44b72a1",
+        "bytes": 22528
+      }
+    },
+    {
+      "assembly": "UnityEngine.WindModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.WindModule.dll",
+        "sha256": "38a0a5c927d39f73d250656db6d6e0b4df6e2e7b1a3140eef9f2426859559322",
+        "bytes": 5120
+      }
+    },
+    {
+      "assembly": "UnityEngine.XRModule",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.XRModule.dll",
+        "sha256": "ddcf0ae17f837e61cc2020edeadb749a0ba424bb2942ae0f438a41d96b499fb6",
+        "bytes": 26624
+      }
+    },
+    {
+      "assembly": "Utf8StringInterpolation",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "1.3.1.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Utf8StringInterpolation.dll",
+        "sha256": "01fb574150af7fc8353d9109803e49a2a208f9b9d55776e9f5419dc9ebc85dc8",
+        "bytes": 24064
+      }
+    },
+    {
+      "assembly": "Vuplex.WebView",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Vuplex.WebView.dll",
+        "sha256": "17b7b10dfae5125fe3144e667bd49635d0ade327f861b16f89e94b488eec52f7",
+        "bytes": 567808
+      }
+    },
+    {
+      "assembly": "Vuplex.WebViewDemos",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Vuplex.WebViewDemos.dll",
+        "sha256": "2092d73522096b01a419c118e87b665ea706ff7627bd4e53336391862a2b0cd9",
+        "bytes": 28160
+      }
+    },
+    {
+      "assembly": "ZLogger",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "2.5.10.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\ZLogger.dll",
+        "sha256": "3942cea6331930a978de6f641f224f0f5abf920ee4aa852b37b3127b3c4ceca0",
+        "bytes": 177152
+      }
+    },
+    {
+      "assembly": "__Generated",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\__Generated",
+        "sha256": "eaf72c81a31edeecb9808af7c1e94ffd912d7ee247a8078d322f05d3c83cc564",
+        "bytes": 3584
+      }
+    },
+    {
+      "assembly": "bsg.componentace.compression.libs.zlib",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "1.0.3.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\bsg.componentace.compression.libs.zlib.dll",
+        "sha256": "de19ffecf6aec0d23fe761d77f654808c53ff11dc0c1d35fb5e6a886ffb01a90",
+        "bytes": 51200
+      }
+    },
+    {
+      "assembly": "bsg.microsoft.extensions.objectpool",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\bsg.microsoft.extensions.objectpool.dll",
+        "sha256": "c64a9327795a64a604f1118c6b7967fc00d942eeacfe8b15ab1f5830bb868758",
+        "bytes": 9216
+      }
+    },
+    {
+      "assembly": "com.nvidia.reflex.Runtime",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\com.nvidia.reflex.Runtime.dll",
+        "sha256": "e1294ebb6147fc411ad623ae6751def2784acabe72ca5f236680c8f48d5918c6",
+        "bytes": 24576
+      }
+    },
+    {
+      "assembly": "com.rlabrecque.steamworks.net",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\com.rlabrecque.steamworks.net.dll",
+        "sha256": "b82d07b87d305b254ba28950eda84befd11decfb10eeb1a27aa159c9496bd25a",
+        "bytes": 764416
+      }
+    },
+    {
+      "assembly": "kcp",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\kcp.dll",
+        "sha256": "6a9edfdda5c504e85b15cf14de121ada3bb8dd9041ec24943fb19becb90569f5",
+        "bytes": 32768
+      }
+    },
+    {
+      "assembly": "mscorlib",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "4.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\mscorlib.dll",
+        "sha256": "34ee0ae93fc7796ea8e0f5f585561d2e03d67c1e098914bc3dddb11b47c052c2",
+        "bytes": 2716160
+      }
+    },
+    {
+      "assembly": "uLipSync.Runtime",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "0.0.0.0",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\uLipSync.Runtime.dll",
+        "sha256": "c8e0487ca5ff294906b27fca8dc67860d431f008f7fc11de2877a818e222993a",
+        "bytes": 85504
+      }
+    },
+    {
+      "assembly": "websocket-sharp",
+      "referenceKind": "metadata-only/API compile input",
+      "originalAssemblyVersion": "1.0.2.35012",
+      "currentDll": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\websocket-sharp.dll",
+        "sha256": "3150a9c115ff275bb27cc2384a1e7c49a2d2271f59d5108f6871ac272d791d78",
+        "bytes": 274944
+      }
+    }
+  ],
+  "allOriginalMetadataTotals": {
+    "types": 33116,
+    "methods": 213984,
+    "fields": 156187
+  },
+  "sourceMetadataTotals": {
+    "types": 19306,
+    "methods": 115600,
+    "fields": 99086
+  },
+  "dllMetadataTotals": {
+    "types": 13810,
+    "methods": 98384,
+    "fields": 57101
+  },
+  "protectedMixedSources": [
+    {
+      "assembly": "Assembly-CSharp",
+      "relativePath": "EFT/InventoryLogic/AmmoTemplate.cs",
+      "currentSource": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\Assembly-CSharp\\EFT\\InventoryLogic\\AmmoTemplate.cs",
+        "sha256": "ad74a1960533029cd81e6ceb5ff73f624c3421e7a7d6c784833bf15185801942",
+        "bytes": 26095
+      }
+    },
+    {
+      "assembly": "Assembly-CSharp",
+      "relativePath": "EFT/InventoryLogic/Item.cs",
+      "currentSource": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\Assembly-CSharp\\EFT\\InventoryLogic\\Item.cs",
+        "sha256": "7f9eaa7257ec972d3cb4635389ff215c3a8a1352676a8ca4e6ea2956d45de56c",
+        "bytes": 49861
+      }
+    },
+    {
+      "assembly": "Assembly-CSharp",
+      "relativePath": "EFT/InventoryLogic/ItemTemplate.cs",
+      "currentSource": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\Assembly-CSharp\\EFT\\InventoryLogic\\ItemTemplate.cs",
+        "sha256": "cfc5665f40b04103ed74708c1113adfe4917dc6fa96fe4d6322984f88fe25fd0",
+        "bytes": 21378
+      }
+    },
+    {
+      "assembly": "Assembly-CSharp",
+      "relativePath": "EFT/InventoryLogic/Weapon.cs",
+      "currentSource": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\Assembly-CSharp\\EFT\\InventoryLogic\\Weapon.cs",
+        "sha256": "e7d2435696540bc4b3251047204490a2dcd640abb7a4cb9c13a436bc2c9f6315",
+        "bytes": 81037
+      }
+    }
+  ],
+  "reviewedSourceCoverage": {
+    "originalMetadataImages": 157,
+    "reviewedReimplementedAssemblies": 5,
+    "coveredOriginalTypeDefinitions": 37,
+    "authoredSourceTypeDefinitions": 22,
+    "compilerGeneratedNamedTypeDefinitions": 10,
+    "compilerModuleDefinitions": 5,
+    "coveredOriginalMethodDefinitions": 49,
+    "authoredBusinessMethodDefinitions": 32,
+    "compilerGeneratedConstructorDefinitions": 10,
+    "coveredOriginalFields": 285,
+    "frameworkDependenciesReimplemented": false,
+    "wholeGameImplementationComplete": false,
+    "coveredConcreteMethodDefinitions": 42,
+    "coveredAbstractMethodDefinitions": 7,
+    "authoredAbstractInterfaceMethodDefinitions": 7,
+    "fullyReviewedAssemblyMethodDefinitions": 29,
+    "fullyReviewedAssemblyConcreteMethodDefinitions": 22,
+    "partiallyReviewedAssemblies": 1,
+    "partialTypeDefinitionsWithReviewedMethods": 4,
+    "partialReviewedConcreteMethodDefinitions": 20,
+    "externalDllDependencies": 118,
+    "externalDllImplementationsReconstructed": 0,
+    "selectedGameSourceAssemblies": 39,
+    "remainingGameSourceAssembliesNotFullyReviewed": 34,
+    "gameSourceAssembliesWithoutReviewedMembers": 33,
+    "allMetadataImagesNotFullyReviewedAsSource": 152,
+    "allMetadataImagesWithoutReviewedSourceMembers": 151,
+    "sourceMetadataMethodDefinitions": 115600,
+    "externalDllMetadataMethodDefinitions": 98384
+  },
+  "defaultBuildIncludesUnrecoveredOrMixedProjects": false,
+  "defaultBuildProjectPaths": [
+    "src/ItemComponent.Types/ItemComponent.Types.csproj",
+    "src/ItemTemplate.Types/ItemTemplate.Types.csproj",
+    "src/PlayerEnums/PlayerEnums.csproj",
+    "src/PoolTools/PoolTools.csproj",
+    "src/bsg.system.buffers/bsg.system.buffers.csproj",
+    "tools/verify-buffers/VerifyBuffers.csproj",
+    "tools/verify-item-types/VerifyItemTypes.csproj",
+    "tools/verify-player-enums/VerifyPlayerEnums.csproj",
+    "tools/verify-pool-tools/VerifyPoolTools.csproj",
+    "tools/verify-simple-methods/VerifySimpleMethods.csproj"
+  ],
+  "defaultBuildDependencyClosure": [
+    "src/ItemComponent.Types/ItemComponent.Types.csproj",
+    "src/ItemTemplate.Types/ItemTemplate.Types.csproj",
+    "src/PlayerEnums/PlayerEnums.csproj",
+    "src/PoolTools/PoolTools.csproj",
+    "src/bsg.system.buffers/bsg.system.buffers.csproj",
+    "tools/verify-buffers/VerifyBuffers.csproj",
+    "tools/verify-item-types/VerifyItemTypes.csproj",
+    "tools/verify-player-enums/VerifyPlayerEnums.csproj",
+    "tools/verify-pool-tools/VerifyPoolTools.csproj",
+    "tools/verify-simple-methods/VerifySimpleMethods.csproj"
+  ],
+  "limitations": [
+    "An explicitly unrecovered body is a declaration reference, not recovered game logic.",
+    "Preserved abstract/runtime/PInvoke declarations are method declarations, not reconstructed implementations.",
+    "Generator ownership hashes protect publication boundaries; reviewed and mixed protected files are intentionally outside generator ownership.",
+    "Field/property/event inventory counts identify the original metadata surface; this audit does not prove every declaration semantic or original behavior.",
+    "Primary/auxiliary marker views may repeat the same original method and never increase original or recovered member counts.",
+    "Mixed reviewed member bodies have their own evidence/status and do not make their enclosing type or assembly fully recovered."
+  ]
+}

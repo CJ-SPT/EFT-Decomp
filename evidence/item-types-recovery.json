@@ -1,0 +1,2132 @@
+{
+  "schemaVersion": 1,
+  "recordedClientDate": "2026-12-08",
+  "timeZone": "America/New_York",
+  "scope": "Managed inventory component/template code recovery for human readers and mod authors; no game build or runtime qualification.",
+  "evidenceKind": "Ordinary offline metadata/native/Cecil inspection and reconstructed managed execution; not REA Evidence.",
+  "nativeBinary": {
+    "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+    "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3",
+    "sizeBytes": 129803232
+  },
+  "metadata": {
+    "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+    "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0",
+    "sizeBytes": 26858220
+  },
+  "registration": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\registration-feasibility.json",
+    "sha256": "57d34abe93209b6654abae2fbfd5c4804dadf968c9c3191e3953dd099ffd11cc",
+    "sizeBytes": 63458
+  },
+  "readerInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_item_types.py",
+      "sha256": "4b76489e96714c6a69d0f4d020ac3aa34b086ff1824f03e6de1943cc90622ea9",
+      "sizeBytes": 18877
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_assembly_graph.py",
+      "sha256": "3235a2dc1b723a41e9e58d4e7640ff05f1f140c3b9cc4d2c4de67250d646feb5",
+      "sizeBytes": 25958
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_type_contracts.py",
+      "sha256": "e86caec0a280c492feab04ecee6153c995bc03673e0d7118d7f79d13c6eb7235",
+      "sizeBytes": 37495
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_metadata107.py",
+      "sha256": "e78f11bfc91f0953bf21d9eef02ee29e75f1415884fee910b35a2dbcc964249d",
+      "sizeBytes": 23121
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_registration.py",
+      "sha256": "51764729135a1c3a272e3adbee81d0c9243bee5fc9015e0d1a9da842e0b6fd6c",
+      "sizeBytes": 18592
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_runtime_startup.py",
+      "sha256": "b43b645c2ff40f529ff0d3248c02236fa17fc43d31aff6a694b714fc305f1e93",
+      "sizeBytes": 22186
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
+      "sha256": "173bbdfa15b389ef4ac6375a476c68115abd338a390ca2b357982f01234a638d",
+      "sizeBytes": 2359
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\BepInEx\\core\\Iced.dll",
+      "sha256": "f058c01321b4cdfc9b9151879e88e59571c8d0ba176fbcf95bc936a8f3d073ed",
+      "sizeBytes": 1896448
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Mono.Cecil.dll",
+      "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf",
+      "sizeBytes": 361472
+    }
+  ],
+  "originalAssemblies": [
+    {
+      "assemblyImage": {
+        "nameIndex": 4243257,
+        "assemblyIndex": 154,
+        "typeStart": 33097,
+        "typeCount": 4,
+        "exportedTypeStart": -1,
+        "exportedTypeCount": 0,
+        "entryPointIndex": -1,
+        "token": 1,
+        "customAttributeStart": 87952,
+        "customAttributeCount": 4,
+        "name": "ItemTemplate.Types.dll",
+        "methodCount": 2
+      },
+      "assemblyIdentity": {
+        "assemblyIndex": 154,
+        "imageIndex": 154,
+        "name": "ItemTemplate.Types",
+        "culture": "",
+        "version": "0.0.0.0",
+        "token": "0x20000001",
+        "moduleToken": "0x00000001",
+        "flags": "0x00000000",
+        "hashAlgorithm": 32772,
+        "hashLength": 0,
+        "publicKeyTokenRaw": "0000000000000000",
+        "publicKeyData": {
+          "stringPoolIndex": 4243254,
+          "boundedPrefix32Bytes": "0000004974656d54656d706c6174652e54797065732e646c6c00494974656d54",
+          "scope": "opaque prefix; binary public-key blob length/meaning not decoded"
+        },
+        "referenceStart": 853,
+        "referenceCount": 1,
+        "references": [
+          {
+            "assemblyIndex": 1,
+            "name": "mscorlib"
+          }
+        ],
+        "metadataFileOffset": 5621436,
+        "raw68Bytes": "9a0000000100002001000000550300000100000023bf40001000000036bf4000048000000000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "types": [
+        {
+          "typeDefinitionIndex": 33097,
+          "nameIndex": 40,
+          "namespaceIndex": 16,
+          "byvalTypeIndex": 38197,
+          "declaringTypeIndex": -1,
+          "parentIndex": -1,
+          "genericContainerIndex": -1,
+          "flags": 0,
+          "fieldStart": -1,
+          "methodStart": -1,
+          "eventStart": -1,
+          "propertyStart": -1,
+          "nestedTypesStart": -1,
+          "interfacesStart": -1,
+          "vtableStart": 366953,
+          "interfaceOffsetsStart": -1,
+          "method_count": 0,
+          "property_count": 0,
+          "field_count": 0,
+          "event_count": 0,
+          "nested_type_count": 0,
+          "vtable_count": 0,
+          "interfaces_count": 0,
+          "interface_offsets_count": 0,
+          "bitfield": 3072,
+          "token": 33554433,
+          "name": "<Module>",
+          "namespace": "",
+          "imageIndex": 154,
+          "interfaces": [],
+          "genericParameters": [],
+          "fields": [],
+          "properties": [],
+          "methods": []
+        },
+        {
+          "typeDefinitionIndex": 33098,
+          "nameIndex": 11463,
+          "namespaceIndex": 11481,
+          "byvalTypeIndex": 49328,
+          "declaringTypeIndex": -1,
+          "parentIndex": 40099,
+          "genericContainerIndex": -1,
+          "flags": 1048832,
+          "fieldStart": -1,
+          "methodStart": 213979,
+          "eventStart": -1,
+          "propertyStart": -1,
+          "nestedTypesStart": -1,
+          "interfacesStart": -1,
+          "vtableStart": 366953,
+          "interfaceOffsetsStart": -1,
+          "method_count": 1,
+          "property_count": 0,
+          "field_count": 0,
+          "event_count": 0,
+          "nested_type_count": 0,
+          "vtable_count": 7,
+          "interfaces_count": 0,
+          "interface_offsets_count": 0,
+          "bitfield": 3072,
+          "token": 33554434,
+          "name": "EmbeddedAttribute",
+          "namespace": "Microsoft.CodeAnalysis",
+          "imageIndex": 154,
+          "interfaces": [],
+          "genericParameters": [],
+          "fields": [],
+          "properties": [],
+          "methods": [
+            {
+              "methodIndex": 213979,
+              "nameIndex": 91,
+              "declaringType": 33098,
+              "returnType": 71712,
+              "returnParameterToken": 134217728,
+              "parameterStart": -1,
+              "genericContainerIndex": -1,
+              "token": 100663297,
+              "flags": 6278,
+              "iflags": 0,
+              "slot": 65535,
+              "parameterCount": 0,
+              "name": ".ctor",
+              "return": {
+                "index": 71712,
+                "kind": "VOID",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 17543,
+                "name": "Void",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              },
+              "parameters": [],
+              "genericParameters": [],
+              "moduleNativeRVA": "0x6C2000",
+              "genericNativeMappings": []
+            }
+          ]
+        },
+        {
+          "typeDefinitionIndex": 33099,
+          "nameIndex": 11589,
+          "namespaceIndex": 11525,
+          "byvalTypeIndex": 64011,
+          "declaringTypeIndex": -1,
+          "parentIndex": 40099,
+          "genericContainerIndex": -1,
+          "flags": 1048832,
+          "fieldStart": 156178,
+          "methodStart": 213980,
+          "eventStart": -1,
+          "propertyStart": -1,
+          "nestedTypesStart": -1,
+          "interfacesStart": -1,
+          "vtableStart": 366960,
+          "interfaceOffsetsStart": -1,
+          "method_count": 1,
+          "property_count": 0,
+          "field_count": 1,
+          "event_count": 0,
+          "nested_type_count": 0,
+          "vtable_count": 7,
+          "interfaces_count": 0,
+          "interface_offsets_count": 0,
+          "bitfield": 3072,
+          "token": 33554435,
+          "name": "RefSafetyRulesAttribute",
+          "namespace": "System.Runtime.CompilerServices",
+          "imageIndex": 154,
+          "interfaces": [],
+          "genericParameters": [],
+          "fields": [
+            {
+              "nameIndex": 11613,
+              "typeIndex": 56105,
+              "token": 67108865,
+              "name": "Version",
+              "type": {
+                "index": 56105,
+                "kind": "I4",
+                "attrs": "0x0026",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 17452,
+                "name": "Int32",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              }
+            }
+          ],
+          "properties": [],
+          "methods": [
+            {
+              "methodIndex": 213980,
+              "nameIndex": 91,
+              "declaringType": 33099,
+              "returnType": 71712,
+              "returnParameterToken": 134217728,
+              "parameterStart": 206165,
+              "genericContainerIndex": -1,
+              "token": 100663298,
+              "flags": 6278,
+              "iflags": 0,
+              "slot": 65535,
+              "parameterCount": 1,
+              "name": ".ctor",
+              "return": {
+                "index": 71712,
+                "kind": "VOID",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 17543,
+                "name": "Void",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              },
+              "parameters": [
+                {
+                  "nameIndex": 16,
+                  "token": 134217728,
+                  "typeIndex": 56092,
+                  "name": "",
+                  "type": {
+                    "index": 56092,
+                    "kind": "I4",
+                    "attrs": "0x0000",
+                    "byref": false,
+                    "valuetype": true,
+                    "typeDefinitionIndex": 17452,
+                    "name": "Int32",
+                    "namespace": "System",
+                    "image": "mscorlib.dll"
+                  }
+                }
+              ],
+              "genericParameters": [],
+              "moduleNativeRVA": "0x6C2010",
+              "genericNativeMappings": []
+            }
+          ]
+        },
+        {
+          "typeDefinitionIndex": 33100,
+          "nameIndex": 4243280,
+          "namespaceIndex": 1618501,
+          "byvalTypeIndex": 54330,
+          "declaringTypeIndex": -1,
+          "parentIndex": -1,
+          "genericContainerIndex": -1,
+          "flags": 1048737,
+          "fieldStart": -1,
+          "methodStart": -1,
+          "eventStart": -1,
+          "propertyStart": -1,
+          "nestedTypesStart": -1,
+          "interfacesStart": -1,
+          "vtableStart": -1,
+          "interfaceOffsetsStart": -1,
+          "method_count": 0,
+          "property_count": 0,
+          "field_count": 0,
+          "event_count": 0,
+          "nested_type_count": 0,
+          "vtable_count": 0,
+          "interfaces_count": 0,
+          "interface_offsets_count": 0,
+          "bitfield": 3072,
+          "token": 33554436,
+          "name": "IItemTemplate",
+          "namespace": "EFT.InventoryLogic",
+          "imageIndex": 154,
+          "interfaces": [],
+          "genericParameters": [],
+          "fields": [],
+          "properties": [],
+          "methods": []
+        }
+      ],
+      "customAttributes": [
+        {
+          "rangeIndex": 87952,
+          "ownerToken": "0x00000001",
+          "metadataFileOffset": 14727616,
+          "rawBytes": "01b98706600100000816",
+          "attributes": [
+            {
+              "encodedConstructorIndex": "0x600687B9",
+              "methodIndex": 213980,
+              "attributeNamespace": "System.Runtime.CompilerServices",
+              "attributeName": "RefSafetyRulesAttribute",
+              "constructorArguments": [
+                {
+                  "kind": "I4",
+                  "value": 11
+                }
+              ],
+              "fields": [],
+              "properties": []
+            }
+          ]
+        },
+        {
+          "rangeIndex": 87953,
+          "ownerToken": "0x02000002",
+          "metadataFileOffset": 14727626,
+          "rawBytes": "02b5720360b7870660000000000000",
+          "attributes": [
+            {
+              "encodedConstructorIndex": "0x600372B5",
+              "methodIndex": 112986,
+              "attributeNamespace": "System.Runtime.CompilerServices",
+              "attributeName": "CompilerGeneratedAttribute",
+              "constructorArguments": [],
+              "fields": [],
+              "properties": []
+            },
+            {
+              "encodedConstructorIndex": "0x600687B7",
+              "methodIndex": 213979,
+              "attributeNamespace": "Microsoft.CodeAnalysis",
+              "attributeName": "EmbeddedAttribute",
+              "constructorArguments": [],
+              "fields": [],
+              "properties": []
+            }
+          ]
+        },
+        {
+          "rangeIndex": 87954,
+          "ownerToken": "0x02000003",
+          "metadataFileOffset": 14727641,
+          "rawBytes": "03b5720360b78706608735036000000000000001000255c001396204020000020002",
+          "attributes": [
+            {
+              "encodedConstructorIndex": "0x600372B5",
+              "methodIndex": 112986,
+              "attributeNamespace": "System.Runtime.CompilerServices",
+              "attributeName": "CompilerGeneratedAttribute",
+              "constructorArguments": [],
+              "fields": [],
+              "properties": []
+            },
+            {
+              "encodedConstructorIndex": "0x600687B7",
+              "methodIndex": 213979,
+              "attributeNamespace": "Microsoft.CodeAnalysis",
+              "attributeName": "EmbeddedAttribute",
+              "constructorArguments": [],
+              "fields": [],
+              "properties": []
+            },
+            {
+              "encodedConstructorIndex": "0x60033587",
+              "methodIndex": 105155,
+              "attributeNamespace": "System",
+              "attributeName": "AttributeUsageAttribute",
+              "constructorArguments": [
+                {
+                  "kind": "ENUM",
+                  "enumType": {
+                    "index": 40113,
+                    "kind": "VALUETYPE",
+                    "attrs": "0x0000",
+                    "byref": false,
+                    "valuetype": true,
+                    "typeDefinitionIndex": 17383,
+                    "name": "AttributeTargets",
+                    "namespace": "System",
+                    "image": "mscorlib.dll"
+                  },
+                  "value": 2
+                }
+              ],
+              "fields": [],
+              "properties": [
+                {
+                  "memberIndex": 0,
+                  "memberName": "AllowMultiple",
+                  "kind": "BOOLEAN",
+                  "value": 0
+                },
+                {
+                  "memberIndex": 1,
+                  "memberName": "Inherited",
+                  "kind": "BOOLEAN",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rangeIndex": 87955,
+          "ownerToken": "0x20000001",
+          "metadataFileOffset": 14727675,
+          "rawBytes": "03fb730360057303603d850360010000081000000102010001000055c0025c9a04",
+          "attributes": [
+            {
+              "encodedConstructorIndex": "0x600373FB",
+              "methodIndex": 113149,
+              "attributeNamespace": "System.Runtime.CompilerServices",
+              "attributeName": "CompilationRelaxationsAttribute",
+              "constructorArguments": [
+                {
+                  "kind": "I4",
+                  "value": 8
+                }
+              ],
+              "fields": [],
+              "properties": []
+            },
+            {
+              "encodedConstructorIndex": "0x60037305",
+              "methodIndex": 113026,
+              "attributeNamespace": "System.Runtime.CompilerServices",
+              "attributeName": "RuntimeCompatibilityAttribute",
+              "constructorArguments": [],
+              "fields": [],
+              "properties": [
+                {
+                  "memberIndex": 0,
+                  "memberName": "WrapNonExceptionThrows",
+                  "kind": "BOOLEAN",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "encodedConstructorIndex": "0x6003853D",
+              "methodIndex": 115358,
+              "attributeNamespace": "System.Diagnostics",
+              "attributeName": "DebuggableAttribute",
+              "constructorArguments": [
+                {
+                  "kind": "ENUM",
+                  "enumType": {
+                    "index": 77389,
+                    "kind": "VALUETYPE",
+                    "attrs": "0x0000",
+                    "byref": false,
+                    "valuetype": true,
+                    "typeDefinitionIndex": 18666,
+                    "name": "DebuggingModes",
+                    "namespace": "",
+                    "image": "mscorlib.dll",
+                    "declaringType": {
+                      "index": 46293,
+                      "kind": "CLASS",
+                      "attrs": "0x0000",
+                      "byref": false,
+                      "valuetype": false,
+                      "typeDefinitionIndex": 18667,
+                      "name": "DebuggableAttribute",
+                      "namespace": "System.Diagnostics",
+                      "image": "mscorlib.dll"
+                    }
+                  },
+                  "value": 2
+                }
+              ],
+              "fields": [],
+              "properties": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "assemblyImage": {
+        "nameIndex": 4242811,
+        "assemblyIndex": 151,
+        "typeStart": 33080,
+        "typeCount": 10,
+        "exportedTypeStart": -1,
+        "exportedTypeCount": 0,
+        "entryPointIndex": -1,
+        "token": 1,
+        "customAttributeStart": 87941,
+        "customAttributeCount": 4,
+        "name": "ItemComponent.Types.dll",
+        "methodCount": 11
+      },
+      "assemblyIdentity": {
+        "assemblyIndex": 151,
+        "imageIndex": 151,
+        "name": "ItemComponent.Types",
+        "culture": "",
+        "version": "0.0.0.0",
+        "token": "0x20000001",
+        "moduleToken": "0x00000001",
+        "flags": "0x00000000",
+        "hashAlgorithm": 32772,
+        "hashLength": 0,
+        "publicKeyTokenRaw": "0000000000000000",
+        "publicKeyData": {
+          "stringPoolIndex": 4242808,
+          "boundedPrefix32Bytes": "0000004974656d436f6d706f6e656e742e54797065732e646c6c00494974656d",
+          "scope": "opaque prefix; binary public-key blob length/meaning not decoded"
+        },
+        "referenceStart": 845,
+        "referenceCount": 2,
+        "references": [
+          {
+            "assemblyIndex": 1,
+            "name": "mscorlib"
+          },
+          {
+            "assemblyIndex": 154,
+            "name": "ItemTemplate.Types"
+          }
+        ],
+        "metadataFileOffset": 5621232,
+        "raw68Bytes": "9700000001000020010000004d0300000200000064bd40001000000078bd4000048000000000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "types": [
+        {
+          "typeDefinitionIndex": 33080,
+          "nameIndex": 40,
+          "namespaceIndex": 16,
+          "byvalTypeIndex": 38196,
+          "declaringTypeIndex": -1,
+          "parentIndex": -1,
+          "genericContainerIndex": -1,
+          "flags": 0,
+          "fieldStart": -1,
+          "methodStart": -1,
+          "eventStart": -1,
+          "propertyStart": -1,
+          "nestedTypesStart": -1,
+          "interfacesStart": -1,
+          "vtableStart": 366909,
+          "interfaceOffsetsStart": -1,
+          "method_count": 0,
+          "property_count": 0,
+          "field_count": 0,
+          "event_count": 0,
+          "nested_type_count": 0,
+          "vtable_count": 0,
+          "interfaces_count": 0,
+          "interface_offsets_count": 0,
+          "bitfield": 3072,
+          "token": 33554433,
+          "name": "<Module>",
+          "namespace": "",
+          "imageIndex": 151,
+          "interfaces": [],
+          "genericParameters": [],
+          "fields": [],
+          "properties": [],
+          "methods": []
+        },
+        {
+          "typeDefinitionIndex": 33081,
+          "nameIndex": 11463,
+          "namespaceIndex": 11481,
+          "byvalTypeIndex": 49327,
+          "declaringTypeIndex": -1,
+          "parentIndex": 40099,
+          "genericContainerIndex": -1,
+          "flags": 1048832,
+          "fieldStart": -1,
+          "methodStart": 213964,
+          "eventStart": -1,
+          "propertyStart": -1,
+          "nestedTypesStart": -1,
+          "interfacesStart": -1,
+          "vtableStart": 366909,
+          "interfaceOffsetsStart": -1,
+          "method_count": 1,
+          "property_count": 0,
+          "field_count": 0,
+          "event_count": 0,
+          "nested_type_count": 0,
+          "vtable_count": 7,
+          "interfaces_count": 0,
+          "interface_offsets_count": 0,
+          "bitfield": 3072,
+          "token": 33554434,
+          "name": "EmbeddedAttribute",
+          "namespace": "Microsoft.CodeAnalysis",
+          "imageIndex": 151,
+          "interfaces": [],
+          "genericParameters": [],
+          "fields": [],
+          "properties": [],
+          "methods": [
+            {
+              "methodIndex": 213964,
+              "nameIndex": 91,
+              "declaringType": 33081,
+              "returnType": 71712,
+              "returnParameterToken": 134217728,
+              "parameterStart": -1,
+              "genericContainerIndex": -1,
+              "token": 100663297,
+              "flags": 6278,
+              "iflags": 0,
+              "slot": 65535,
+              "parameterCount": 0,
+              "name": ".ctor",
+              "return": {
+                "index": 71712,
+                "kind": "VOID",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 17543,
+                "name": "Void",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              },
+              "parameters": [],
+              "genericParameters": [],
+              "moduleNativeRVA": "0x6C2000",
+              "genericNativeMappings": []
+            }
+          ]
+        },
+        {
+          "typeDefinitionIndex": 33082,
+          "nameIndex": 11589,
+          "namespaceIndex": 11525,
+          "byvalTypeIndex": 64010,
+          "declaringTypeIndex": -1,
+          "parentIndex": 40099,
+          "genericContainerIndex": -1,
+          "flags": 1048832,
+          "fieldStart": 156175,
+          "methodStart": 213965,
+          "eventStart": -1,
+          "propertyStart": -1,
+          "nestedTypesStart": -1,
+          "interfacesStart": -1,
+          "vtableStart": 366916,
+          "interfaceOffsetsStart": -1,
+          "method_count": 1,
+          "property_count": 0,
+          "field_count": 1,
+          "event_count": 0,
+          "nested_type_count": 0,
+          "vtable_count": 7,
+          "interfaces_count": 0,
+          "interface_offsets_count": 0,
+          "bitfield": 3072,
+          "token": 33554435,
+          "name": "RefSafetyRulesAttribute",
+          "namespace": "System.Runtime.CompilerServices",
+          "imageIndex": 151,
+          "interfaces": [],
+          "genericParameters": [],
+          "fields": [
+            {
+              "nameIndex": 11613,
+              "typeIndex": 56105,
+              "token": 67108865,
+              "name": "Version",
+              "type": {
+                "index": 56105,
+                "kind": "I4",
+                "attrs": "0x0026",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 17452,
+                "name": "Int32",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              }
+            }
+          ],
+          "properties": [],
+          "methods": [
+            {
+              "methodIndex": 213965,
+              "nameIndex": 91,
+              "declaringType": 33082,
+              "returnType": 71712,
+              "returnParameterToken": 134217728,
+              "parameterStart": 206160,
+              "genericContainerIndex": -1,
+              "token": 100663298,
+              "flags": 6278,
+              "iflags": 0,
+              "slot": 65535,
+              "parameterCount": 1,
+              "name": ".ctor",
+              "return": {
+                "index": 71712,
+                "kind": "VOID",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 17543,
+                "name": "Void",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              },
+              "parameters": [
+                {
+                  "nameIndex": 16,
+                  "token": 134217728,
+                  "typeIndex": 56092,
+                  "name": "",
+                  "type": {
+                    "index": 56092,
+                    "kind": "I4",
+                    "attrs": "0x0000",
+                    "byref": false,
+                    "valuetype": true,
+                    "typeDefinitionIndex": 17452,
+                    "name": "Int32",
+                    "namespace": "System",
+                    "image": "mscorlib.dll"
+                  }
+                }
+              ],
+              "genericParameters": [],
+              "moduleNativeRVA": "0x6C2010",
+              "genericNativeMappings": []
+            }
+          ]
+        },
+        {
+          "typeDefinitionIndex": 33083,
+          "nameIndex": 4242835,
+          "namespaceIndex": 1618501,
+          "byvalTypeIndex": 54310,
+          "declaringTypeIndex": -1,
+          "parentIndex": -1,
+          "genericContainerIndex": -1,
+          "flags": 1048737,
+          "fieldStart": -1,
+          "methodStart": 213966,
+          "eventStart": -1,
+          "propertyStart": 36949,
+          "nestedTypesStart": -1,
+          "interfacesStart": -1,
+          "vtableStart": -1,
+          "interfaceOffsetsStart": -1,
+          "method_count": 1,
+          "property_count": 1,
+          "field_count": 0,
+          "event_count": 0,
+          "nested_type_count": 0,
+          "vtable_count": 0,
+          "interfaces_count": 0,
+          "interface_offsets_count": 0,
+          "bitfield": 3072,
+          "token": 33554436,
+          "name": "IItemComponent",
+          "namespace": "EFT.InventoryLogic",
+          "imageIndex": 151,
+          "interfaces": [],
+          "genericParameters": [],
+          "fields": [],
+          "properties": [
+            {
+              "nameIndex": 1622281,
+              "get": 0,
+              "set": -1,
+              "attrs": 0,
+              "token": 385875969,
+              "name": "Serialized"
+            }
+          ],
+          "methods": [
+            {
+              "methodIndex": 213966,
+              "nameIndex": 1621672,
+              "declaringType": 33083,
+              "returnType": 41695,
+              "returnParameterToken": 134217728,
+              "parameterStart": -1,
+              "genericContainerIndex": -1,
+              "token": 100663299,
+              "flags": 3526,
+              "iflags": 0,
+              "slot": 0,
+              "parameterCount": 0,
+              "name": "get_Serialized",
+              "return": {
+                "index": 41695,
+                "kind": "BOOLEAN",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 17388,
+                "name": "Boolean",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              },
+              "parameters": [],
+              "genericParameters": [],
+              "moduleNativeRVA": null,
+              "genericNativeMappings": []
+            }
+          ]
+        },
+        {
+          "typeDefinitionIndex": 33084,
+          "nameIndex": 4242850,
+          "namespaceIndex": 1618501,
+          "byvalTypeIndex": 54966,
+          "declaringTypeIndex": -1,
+          "parentIndex": -1,
+          "genericContainerIndex": -1,
+          "flags": 1048737,
+          "fieldStart": -1,
+          "methodStart": -1,
+          "eventStart": -1,
+          "propertyStart": -1,
+          "nestedTypesStart": -1,
+          "interfacesStart": 12615,
+          "vtableStart": -1,
+          "interfaceOffsetsStart": -1,
+          "method_count": 0,
+          "property_count": 0,
+          "field_count": 0,
+          "event_count": 0,
+          "nested_type_count": 0,
+          "vtable_count": 0,
+          "interfaces_count": 1,
+          "interface_offsets_count": 0,
+          "bitfield": 3072,
+          "token": 33554437,
+          "name": "IReadonlyItemComponent",
+          "namespace": "EFT.InventoryLogic",
+          "imageIndex": 151,
+          "interfaces": [
+            {
+              "index": 54310,
+              "kind": "CLASS",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "typeDefinitionIndex": 33083,
+              "name": "IItemComponent",
+              "namespace": "EFT.InventoryLogic",
+              "image": "ItemComponent.Types.dll"
+            }
+          ],
+          "genericParameters": [],
+          "fields": [],
+          "properties": [],
+          "methods": []
+        },
+        {
+          "typeDefinitionIndex": 33085,
+          "nameIndex": 4242873,
+          "namespaceIndex": 1618501,
+          "byvalTypeIndex": 55360,
+          "declaringTypeIndex": -1,
+          "parentIndex": -1,
+          "genericContainerIndex": -1,
+          "flags": 1048737,
+          "fieldStart": -1,
+          "methodStart": 213967,
+          "eventStart": -1,
+          "propertyStart": 36950,
+          "nestedTypesStart": -1,
+          "interfacesStart": 12616,
+          "vtableStart": -1,
+          "interfaceOffsetsStart": -1,
+          "method_count": 3,
+          "property_count": 1,
+          "field_count": 0,
+          "event_count": 0,
+          "nested_type_count": 0,
+          "vtable_count": 0,
+          "interfaces_count": 1,
+          "interface_offsets_count": 0,
+          "bitfield": 3072,
+          "token": 33554438,
+          "name": "ITogglableComponent",
+          "namespace": "EFT.InventoryLogic",
+          "imageIndex": 151,
+          "interfaces": [
+            {
+              "index": 54310,
+              "kind": "CLASS",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "typeDefinitionIndex": 33083,
+              "name": "IItemComponent",
+              "namespace": "EFT.InventoryLogic",
+              "image": "ItemComponent.Types.dll"
+            }
+          ],
+          "genericParameters": [],
+          "fields": [],
+          "properties": [
+            {
+              "nameIndex": 403611,
+              "get": 0,
+              "set": -1,
+              "attrs": 0,
+              "token": 385875970,
+              "name": "On"
+            }
+          ],
+          "methods": [
+            {
+              "methodIndex": 213967,
+              "nameIndex": 444852,
+              "declaringType": 33085,
+              "returnType": 41695,
+              "returnParameterToken": 134217728,
+              "parameterStart": -1,
+              "genericContainerIndex": -1,
+              "token": 100663300,
+              "flags": 3526,
+              "iflags": 0,
+              "slot": 0,
+              "parameterCount": 0,
+              "name": "get_On",
+              "return": {
+                "index": 41695,
+                "kind": "BOOLEAN",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 17388,
+                "name": "Boolean",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              },
+              "parameters": [],
+              "genericParameters": [],
+              "moduleNativeRVA": null,
+              "genericNativeMappings": []
+            },
+            {
+              "methodIndex": 213968,
+              "nameIndex": 592012,
+              "declaringType": 33085,
+              "returnType": 71712,
+              "returnParameterToken": 134217728,
+              "parameterStart": -1,
+              "genericContainerIndex": -1,
+              "token": 100663301,
+              "flags": 1478,
+              "iflags": 0,
+              "slot": 1,
+              "parameterCount": 0,
+              "name": "Toggle",
+              "return": {
+                "index": 71712,
+                "kind": "VOID",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 17543,
+                "name": "Void",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              },
+              "parameters": [],
+              "genericParameters": [],
+              "moduleNativeRVA": null,
+              "genericNativeMappings": []
+            },
+            {
+              "methodIndex": 213969,
+              "nameIndex": 1630790,
+              "declaringType": 33085,
+              "returnType": 71712,
+              "returnParameterToken": 134217728,
+              "parameterStart": -1,
+              "genericContainerIndex": -1,
+              "token": 100663302,
+              "flags": 1478,
+              "iflags": 0,
+              "slot": 2,
+              "parameterCount": 0,
+              "name": "ToggleSilent",
+              "return": {
+                "index": 71712,
+                "kind": "VOID",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 17543,
+                "name": "Void",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              },
+              "parameters": [],
+              "genericParameters": [],
+              "moduleNativeRVA": null,
+              "genericNativeMappings": []
+            }
+          ]
+        },
+        {
+          "typeDefinitionIndex": 33086,
+          "nameIndex": 4242893,
+          "namespaceIndex": 1618501,
+          "byvalTypeIndex": 55361,
+          "declaringTypeIndex": -1,
+          "parentIndex": -1,
+          "genericContainerIndex": -1,
+          "flags": 1048737,
+          "fieldStart": -1,
+          "methodStart": 213970,
+          "eventStart": -1,
+          "propertyStart": 36951,
+          "nestedTypesStart": -1,
+          "interfacesStart": 12617,
+          "vtableStart": -1,
+          "interfaceOffsetsStart": -1,
+          "method_count": 1,
+          "property_count": 1,
+          "field_count": 0,
+          "event_count": 0,
+          "nested_type_count": 0,
+          "vtable_count": 0,
+          "interfaces_count": 1,
+          "interface_offsets_count": 0,
+          "bitfield": 3072,
+          "token": 33554439,
+          "name": "ITogglableComponentContainer",
+          "namespace": "EFT.InventoryLogic",
+          "imageIndex": 151,
+          "interfaces": [
+            {
+              "index": 54310,
+              "kind": "CLASS",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "typeDefinitionIndex": 33083,
+              "name": "IItemComponent",
+              "namespace": "EFT.InventoryLogic",
+              "image": "ItemComponent.Types.dll"
+            }
+          ],
+          "genericParameters": [],
+          "fields": [],
+          "properties": [
+            {
+              "nameIndex": 1622536,
+              "get": 0,
+              "set": -1,
+              "attrs": 0,
+              "token": 385875971,
+              "name": "Togglable"
+            }
+          ],
+          "methods": [
+            {
+              "methodIndex": 213970,
+              "nameIndex": 1627305,
+              "declaringType": 33086,
+              "returnType": 55360,
+              "returnParameterToken": 134217728,
+              "parameterStart": -1,
+              "genericContainerIndex": -1,
+              "token": 100663303,
+              "flags": 3526,
+              "iflags": 0,
+              "slot": 0,
+              "parameterCount": 0,
+              "name": "get_Togglable",
+              "return": {
+                "index": 55360,
+                "kind": "CLASS",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "typeDefinitionIndex": 33085,
+                "name": "ITogglableComponent",
+                "namespace": "EFT.InventoryLogic",
+                "image": "ItemComponent.Types.dll"
+              },
+              "parameters": [],
+              "genericParameters": [],
+              "moduleNativeRVA": null,
+              "genericNativeMappings": []
+            }
+          ]
+        },
+        {
+          "typeDefinitionIndex": 33087,
+          "nameIndex": 4242922,
+          "namespaceIndex": 1618501,
+          "byvalTypeIndex": 55362,
+          "declaringTypeIndex": -1,
+          "parentIndex": -1,
+          "genericContainerIndex": 5404,
+          "flags": 1048737,
+          "fieldStart": -1,
+          "methodStart": 213971,
+          "eventStart": -1,
+          "propertyStart": 36952,
+          "nestedTypesStart": -1,
+          "interfacesStart": 12618,
+          "vtableStart": -1,
+          "interfaceOffsetsStart": -1,
+          "method_count": 1,
+          "property_count": 1,
+          "field_count": 0,
+          "event_count": 0,
+          "nested_type_count": 0,
+          "vtable_count": 0,
+          "interfaces_count": 2,
+          "interface_offsets_count": 0,
+          "bitfield": 3072,
+          "token": 33554440,
+          "name": "ITogglableComponentContainer`1",
+          "namespace": "EFT.InventoryLogic",
+          "imageIndex": 151,
+          "interfaces": [
+            {
+              "index": 55361,
+              "kind": "CLASS",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "typeDefinitionIndex": 33086,
+              "name": "ITogglableComponentContainer",
+              "namespace": "EFT.InventoryLogic",
+              "image": "ItemComponent.Types.dll"
+            },
+            {
+              "index": 54310,
+              "kind": "CLASS",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "typeDefinitionIndex": 33083,
+              "name": "IItemComponent",
+              "namespace": "EFT.InventoryLogic",
+              "image": "ItemComponent.Types.dll"
+            }
+          ],
+          "genericParameters": [
+            {
+              "genericParameterIndex": 7905,
+              "ownerIndex": 5404,
+              "nameIndex": 4242953,
+              "constraintsStart": 4899,
+              "constraintsCount": 1,
+              "num": 0,
+              "flags": 0,
+              "name": "TITogglableComponent",
+              "constraints": [
+                {
+                  "index": 55360,
+                  "kind": "CLASS",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "typeDefinitionIndex": 33085,
+                  "name": "ITogglableComponent",
+                  "namespace": "EFT.InventoryLogic",
+                  "image": "ItemComponent.Types.dll"
+                }
+              ]
+            }
+          ],
+          "fields": [],
+          "properties": [
+            {
+              "nameIndex": 1622536,
+              "get": 0,
+              "set": -1,
+              "attrs": 0,
+              "token": 385875972,
+              "name": "Togglable"
+            }
+          ],
+          "methods": [
+            {
+              "methodIndex": 213971,
+              "nameIndex": 1627305,
+              "declaringType": 33087,
+              "returnType": 3812,
+              "returnParameterToken": 134217728,
+              "parameterStart": -1,
+              "genericContainerIndex": -1,
+              "token": 100663304,
+              "flags": 3526,
+              "iflags": 0,
+              "slot": 0,
+              "parameterCount": 0,
+              "name": "get_Togglable",
+              "return": {
+                "index": 3812,
+                "kind": "VAR",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "genericParameterIndex": 7905,
+                "genericParameter": {
+                  "name": "TITogglableComponent",
+                  "ordinal": 0,
+                  "flags": 0,
+                  "ownerContainerIndex": 5404
+                }
+              },
+              "parameters": [],
+              "genericParameters": [],
+              "moduleNativeRVA": null,
+              "genericNativeMappings": [
+                {
+                  "methodSpecIndex": 99990,
+                  "genericMethodTableIndex": 85082,
+                  "genericMethodPointerIndex": 0,
+                  "invokerIndex": -1,
+                  "adjustorThunkIndex": -1,
+                  "classArguments": [
+                    {
+                      "index": 73321,
+                      "kind": "VALUETYPE",
+                      "attrs": "0x0000",
+                      "byref": false,
+                      "valuetype": false,
+                      "typeDefinitionIndex": 33105,
+                      "name": "__Il2CppFullySharedGenericType",
+                      "namespace": "Unity.IL2CPP.Metadata",
+                      "image": "__Generated"
+                    }
+                  ],
+                  "methodArguments": [],
+                  "nativeVA": null,
+                  "nativeRVA": null,
+                  "state": "no-native-body",
+                  "fileOffset": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "typeDefinitionIndex": 33088,
+          "nameIndex": 4242974,
+          "namespaceIndex": 1618501,
+          "byvalTypeIndex": 63867,
+          "declaringTypeIndex": -1,
+          "parentIndex": 60673,
+          "genericContainerIndex": 5405,
+          "flags": 1048577,
+          "fieldStart": 156176,
+          "methodStart": 213972,
+          "eventStart": -1,
+          "propertyStart": 36953,
+          "nestedTypesStart": -1,
+          "interfacesStart": 12620,
+          "vtableStart": 366923,
+          "interfaceOffsetsStart": 35279,
+          "method_count": 2,
+          "property_count": 1,
+          "field_count": 1,
+          "event_count": 0,
+          "nested_type_count": 0,
+          "vtable_count": 5,
+          "interfaces_count": 2,
+          "interface_offsets_count": 2,
+          "bitfield": 3072,
+          "token": 33554441,
+          "name": "ReadonlyItemComponent`1",
+          "namespace": "EFT.InventoryLogic",
+          "imageIndex": 151,
+          "interfaces": [
+            {
+              "index": 54966,
+              "kind": "CLASS",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "typeDefinitionIndex": 33084,
+              "name": "IReadonlyItemComponent",
+              "namespace": "EFT.InventoryLogic",
+              "image": "ItemComponent.Types.dll"
+            },
+            {
+              "index": 54310,
+              "kind": "CLASS",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "typeDefinitionIndex": 33083,
+              "name": "IItemComponent",
+              "namespace": "EFT.InventoryLogic",
+              "image": "ItemComponent.Types.dll"
+            }
+          ],
+          "genericParameters": [
+            {
+              "genericParameterIndex": 7906,
+              "ownerIndex": 5405,
+              "nameIndex": 4242998,
+              "constraintsStart": 4900,
+              "constraintsCount": 1,
+              "num": 0,
+              "flags": 0,
+              "name": "TItemTemplate",
+              "constraints": [
+                {
+                  "index": 54330,
+                  "kind": "CLASS",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "typeDefinitionIndex": 33100,
+                  "name": "IItemTemplate",
+                  "namespace": "EFT.InventoryLogic",
+                  "image": "ItemTemplate.Types.dll"
+                }
+              ]
+            }
+          ],
+          "fields": [
+            {
+              "nameIndex": 392382,
+              "typeIndex": 4089,
+              "token": 67108866,
+              "name": "Template",
+              "type": {
+                "index": 4089,
+                "kind": "VAR",
+                "attrs": "0x0026",
+                "byref": false,
+                "valuetype": false,
+                "genericParameterIndex": 7906,
+                "genericParameter": {
+                  "name": "TItemTemplate",
+                  "ordinal": 0,
+                  "flags": 0,
+                  "ownerContainerIndex": 5405
+                }
+              }
+            }
+          ],
+          "properties": [
+            {
+              "nameIndex": 1622281,
+              "get": 0,
+              "set": -1,
+              "attrs": 0,
+              "token": 385875973,
+              "name": "Serialized"
+            }
+          ],
+          "methods": [
+            {
+              "methodIndex": 213972,
+              "nameIndex": 1621672,
+              "declaringType": 33088,
+              "returnType": 41695,
+              "returnParameterToken": 134217728,
+              "parameterStart": -1,
+              "genericContainerIndex": -1,
+              "token": 100663305,
+              "flags": 2534,
+              "iflags": 0,
+              "slot": 4,
+              "parameterCount": 0,
+              "name": "get_Serialized",
+              "return": {
+                "index": 41695,
+                "kind": "BOOLEAN",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 17388,
+                "name": "Boolean",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              },
+              "parameters": [],
+              "genericParameters": [],
+              "moduleNativeRVA": null,
+              "genericNativeMappings": [
+                {
+                  "methodSpecIndex": 189976,
+                  "genericMethodTableIndex": 168118,
+                  "genericMethodPointerIndex": 167489,
+                  "invokerIndex": 21902,
+                  "adjustorThunkIndex": -1,
+                  "classArguments": [
+                    {
+                      "index": 73313,
+                      "kind": "CLASS",
+                      "attrs": "0x0000",
+                      "byref": false,
+                      "valuetype": false,
+                      "typeDefinitionIndex": 33107,
+                      "name": "__Canon",
+                      "namespace": "System",
+                      "image": "__Generated"
+                    }
+                  ],
+                  "methodArguments": [],
+                  "nativeVA": "0x180746A10",
+                  "nativeRVA": "0x746A10",
+                  "state": "file-backed-native-body",
+                  "fileOffset": 7623696
+                },
+                {
+                  "methodSpecIndex": 189978,
+                  "genericMethodTableIndex": 168120,
+                  "genericMethodPointerIndex": 167491,
+                  "invokerIndex": 21902,
+                  "adjustorThunkIndex": -1,
+                  "classArguments": [
+                    {
+                      "index": 73321,
+                      "kind": "VALUETYPE",
+                      "attrs": "0x0000",
+                      "byref": false,
+                      "valuetype": false,
+                      "typeDefinitionIndex": 33105,
+                      "name": "__Il2CppFullySharedGenericType",
+                      "namespace": "Unity.IL2CPP.Metadata",
+                      "image": "__Generated"
+                    }
+                  ],
+                  "methodArguments": [],
+                  "nativeVA": "0x180746A10",
+                  "nativeRVA": "0x746A10",
+                  "state": "file-backed-native-body",
+                  "fileOffset": 7623696
+                }
+              ]
+            },
+            {
+              "methodIndex": 213973,
+              "nameIndex": 91,
+              "declaringType": 33088,
+              "returnType": 71712,
+              "returnParameterToken": 134217728,
+              "parameterStart": 206161,
+              "genericContainerIndex": -1,
+              "token": 100663306,
+              "flags": 6278,
+              "iflags": 0,
+              "slot": 65535,
+              "parameterCount": 1,
+              "name": ".ctor",
+              "return": {
+                "index": 71712,
+                "kind": "VOID",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 17543,
+                "name": "Void",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              },
+              "parameters": [
+                {
+                  "nameIndex": 361606,
+                  "token": 134217729,
+                  "typeIndex": 4088,
+                  "name": "template",
+                  "type": {
+                    "index": 4088,
+                    "kind": "VAR",
+                    "attrs": "0x0000",
+                    "byref": false,
+                    "valuetype": false,
+                    "genericParameterIndex": 7906,
+                    "genericParameter": {
+                      "name": "TItemTemplate",
+                      "ordinal": 0,
+                      "flags": 0,
+                      "ownerContainerIndex": 5405
+                    }
+                  }
+                }
+              ],
+              "genericParameters": [],
+              "moduleNativeRVA": null,
+              "genericNativeMappings": [
+                {
+                  "methodSpecIndex": 189975,
+                  "genericMethodTableIndex": 168117,
+                  "genericMethodPointerIndex": 167488,
+                  "invokerIndex": 17371,
+                  "adjustorThunkIndex": -1,
+                  "classArguments": [
+                    {
+                      "index": 73313,
+                      "kind": "CLASS",
+                      "attrs": "0x0000",
+                      "byref": false,
+                      "valuetype": false,
+                      "typeDefinitionIndex": 33107,
+                      "name": "__Canon",
+                      "namespace": "System",
+                      "image": "__Generated"
+                    }
+                  ],
+                  "methodArguments": [],
+                  "nativeVA": "0x180700780",
+                  "nativeRVA": "0x700780",
+                  "state": "file-backed-native-body",
+                  "fileOffset": 7336320
+                },
+                {
+                  "methodSpecIndex": 189977,
+                  "genericMethodTableIndex": 168119,
+                  "genericMethodPointerIndex": 167490,
+                  "invokerIndex": 18208,
+                  "adjustorThunkIndex": -1,
+                  "classArguments": [
+                    {
+                      "index": 73321,
+                      "kind": "VALUETYPE",
+                      "attrs": "0x0000",
+                      "byref": false,
+                      "valuetype": false,
+                      "typeDefinitionIndex": 33105,
+                      "name": "__Il2CppFullySharedGenericType",
+                      "namespace": "Unity.IL2CPP.Metadata",
+                      "image": "__Generated"
+                    }
+                  ],
+                  "methodArguments": [],
+                  "nativeVA": "0x1838B3FB0",
+                  "nativeRVA": "0x38B3FB0",
+                  "state": "file-backed-native-body",
+                  "fileOffset": 59451824
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "typeDefinitionIndex": 33089,
+          "nameIndex": 4243012,
+          "namespaceIndex": 1618501,
+          "byvalTypeIndex": 54991,
+          "declaringTypeIndex": -1,
+          "parentIndex": -1,
+          "genericContainerIndex": -1,
+          "flags": 1048737,
+          "fieldStart": -1,
+          "methodStart": 213974,
+          "eventStart": -1,
+          "propertyStart": 36954,
+          "nestedTypesStart": -1,
+          "interfacesStart": 12622,
+          "vtableStart": -1,
+          "interfaceOffsetsStart": -1,
+          "method_count": 1,
+          "property_count": 1,
+          "field_count": 0,
+          "event_count": 0,
+          "nested_type_count": 0,
+          "vtable_count": 0,
+          "interfaces_count": 1,
+          "interface_offsets_count": 0,
+          "bitfield": 3072,
+          "token": 33554442,
+          "name": "IRelativeComponent",
+          "namespace": "EFT.InventoryLogic",
+          "imageIndex": 151,
+          "interfaces": [
+            {
+              "index": 54310,
+              "kind": "CLASS",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "typeDefinitionIndex": 33083,
+              "name": "IItemComponent",
+              "namespace": "EFT.InventoryLogic",
+              "image": "ItemComponent.Types.dll"
+            }
+          ],
+          "genericParameters": [],
+          "fields": [],
+          "properties": [
+            {
+              "nameIndex": 1624642,
+              "get": 0,
+              "set": -1,
+              "attrs": 0,
+              "token": 385875974,
+              "name": "RelativeValue"
+            }
+          ],
+          "methods": [
+            {
+              "methodIndex": 213974,
+              "nameIndex": 1624624,
+              "declaringType": 33089,
+              "returnType": 66583,
+              "returnParameterToken": 134217728,
+              "parameterStart": -1,
+              "genericContainerIndex": -1,
+              "token": 100663307,
+              "flags": 3526,
+              "iflags": 0,
+              "slot": 0,
+              "parameterCount": 0,
+              "name": "get_RelativeValue",
+              "return": {
+                "index": 66583,
+                "kind": "R4",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 17500,
+                "name": "Single",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              },
+              "parameters": [],
+              "genericParameters": [],
+              "moduleNativeRVA": null,
+              "genericNativeMappings": []
+            }
+          ]
+        }
+      ],
+      "customAttributes": [
+        {
+          "rangeIndex": 87941,
+          "ownerToken": "0x00000001",
+          "metadataFileOffset": 14727323,
+          "rawBytes": "019b8706600100000816",
+          "attributes": [
+            {
+              "encodedConstructorIndex": "0x6006879B",
+              "methodIndex": 213965,
+              "attributeNamespace": "System.Runtime.CompilerServices",
+              "attributeName": "RefSafetyRulesAttribute",
+              "constructorArguments": [
+                {
+                  "kind": "I4",
+                  "value": 11
+                }
+              ],
+              "fields": [],
+              "properties": []
+            }
+          ]
+        },
+        {
+          "rangeIndex": 87942,
+          "ownerToken": "0x02000002",
+          "metadataFileOffset": 14727333,
+          "rawBytes": "02b572036099870660000000000000",
+          "attributes": [
+            {
+              "encodedConstructorIndex": "0x600372B5",
+              "methodIndex": 112986,
+              "attributeNamespace": "System.Runtime.CompilerServices",
+              "attributeName": "CompilerGeneratedAttribute",
+              "constructorArguments": [],
+              "fields": [],
+              "properties": []
+            },
+            {
+              "encodedConstructorIndex": "0x60068799",
+              "methodIndex": 213964,
+              "attributeNamespace": "Microsoft.CodeAnalysis",
+              "attributeName": "EmbeddedAttribute",
+              "constructorArguments": [],
+              "fields": [],
+              "properties": []
+            }
+          ]
+        },
+        {
+          "rangeIndex": 87943,
+          "ownerToken": "0x02000003",
+          "metadataFileOffset": 14727348,
+          "rawBytes": "03b5720360998706608735036000000000000001000255c001396204020000020002",
+          "attributes": [
+            {
+              "encodedConstructorIndex": "0x600372B5",
+              "methodIndex": 112986,
+              "attributeNamespace": "System.Runtime.CompilerServices",
+              "attributeName": "CompilerGeneratedAttribute",
+              "constructorArguments": [],
+              "fields": [],
+              "properties": []
+            },
+            {
+              "encodedConstructorIndex": "0x60068799",
+              "methodIndex": 213964,
+              "attributeNamespace": "Microsoft.CodeAnalysis",
+              "attributeName": "EmbeddedAttribute",
+              "constructorArguments": [],
+              "fields": [],
+              "properties": []
+            },
+            {
+              "encodedConstructorIndex": "0x60033587",
+              "methodIndex": 105155,
+              "attributeNamespace": "System",
+              "attributeName": "AttributeUsageAttribute",
+              "constructorArguments": [
+                {
+                  "kind": "ENUM",
+                  "enumType": {
+                    "index": 40113,
+                    "kind": "VALUETYPE",
+                    "attrs": "0x0000",
+                    "byref": false,
+                    "valuetype": true,
+                    "typeDefinitionIndex": 17383,
+                    "name": "AttributeTargets",
+                    "namespace": "System",
+                    "image": "mscorlib.dll"
+                  },
+                  "value": 2
+                }
+              ],
+              "fields": [],
+              "properties": [
+                {
+                  "memberIndex": 0,
+                  "memberName": "AllowMultiple",
+                  "kind": "BOOLEAN",
+                  "value": 0
+                },
+                {
+                  "memberIndex": 1,
+                  "memberName": "Inherited",
+                  "kind": "BOOLEAN",
+                  "value": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rangeIndex": 87944,
+          "ownerToken": "0x20000001",
+          "metadataFileOffset": 14727382,
+          "rawBytes": "03fb730360057303603d850360010000081000000102010001000055c0025c9a04",
+          "attributes": [
+            {
+              "encodedConstructorIndex": "0x600373FB",
+              "methodIndex": 113149,
+              "attributeNamespace": "System.Runtime.CompilerServices",
+              "attributeName": "CompilationRelaxationsAttribute",
+              "constructorArguments": [
+                {
+                  "kind": "I4",
+                  "value": 8
+                }
+              ],
+              "fields": [],
+              "properties": []
+            },
+            {
+              "encodedConstructorIndex": "0x60037305",
+              "methodIndex": 113026,
+              "attributeNamespace": "System.Runtime.CompilerServices",
+              "attributeName": "RuntimeCompatibilityAttribute",
+              "constructorArguments": [],
+              "fields": [],
+              "properties": [
+                {
+                  "memberIndex": 0,
+                  "memberName": "WrapNonExceptionThrows",
+                  "kind": "BOOLEAN",
+                  "value": 1
+                }
+              ]
+            },
+            {
+              "encodedConstructorIndex": "0x6003853D",
+              "methodIndex": 115358,
+              "attributeNamespace": "System.Diagnostics",
+              "attributeName": "DebuggableAttribute",
+              "constructorArguments": [
+                {
+                  "kind": "ENUM",
+                  "enumType": {
+                    "index": 77389,
+                    "kind": "VALUETYPE",
+                    "attrs": "0x0000",
+                    "byref": false,
+                    "valuetype": true,
+                    "typeDefinitionIndex": 18666,
+                    "name": "DebuggingModes",
+                    "namespace": "",
+                    "image": "mscorlib.dll",
+                    "declaringType": {
+                      "index": 46293,
+                      "kind": "CLASS",
+                      "attrs": "0x0000",
+                      "byref": false,
+                      "valuetype": false,
+                      "typeDefinitionIndex": 18667,
+                      "name": "DebuggableAttribute",
+                      "namespace": "System.Diagnostics",
+                      "image": "mscorlib.dll"
+                    }
+                  },
+                  "value": 2
+                }
+              ],
+              "fields": [],
+              "properties": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "nativeBodies": [
+    {
+      "va": "0x180746A10",
+      "rva": "0x746A10",
+      "endExclusive": "0x180746A13",
+      "fileOffset": 7623696,
+      "bytes": 3,
+      "bytesHex": "b001c3",
+      "sha256": "e18aacce29affcdddaa5f641ac1ec12552e0fe9d066e6408941b1792818b8619"
+    },
+    {
+      "va": "0x180700780",
+      "rva": "0x700780",
+      "endExclusive": "0x1807007D2",
+      "fileOffset": 7336320,
+      "bytes": 82,
+      "bytesHex": "833d3917ee06004889511074444c8d411049c1e80c488d0d64baf4064181e0ffff1f00418bc048c1e8064183e03f488d14c10f0d0a6666660f1f840000000000488b02488bc84c0fabc1f0480fb10a75efc3",
+      "sha256": "bd9d9a70df27cd5e01799f9872f572f7622140b491e97983de9c20b815d0bcb6"
+    },
+    {
+      "va": "0x1838B3FB0",
+      "rva": "0x38B3FB0",
+      "endExclusive": "0x1838B4064",
+      "fileOffset": 59451824,
+      "bytes": 180,
+      "bytesHex": "4889542410555741564883ec20488d6c242048895d204c8bf148897530498bf04c8bc2488b46204c8b88a8000000498b018bb8fc000000488d470f483bc7770a48b8f0ffffffffffff0f4883e0f0e85d7dddfc482be0488d5528488b4620488d5c2420488b88a8000000488b01488bcb83782800490f4cd04c8bc7e88074e0fc488b4620448bcf4c8bc3488b88a8000000488b5108498bce488b9280000000e8ecf5d1fc488b5d20488b7530488be5415e5f5dc3",
+      "sha256": "7f844b5416020bd173aa558e44a6b067a081e950a3effe1028b0c566a219e534"
+    }
+  ],
+  "behaviorRecovery": [
+    {
+      "member": "EFT.InventoryLogic.ReadonlyItemComponent<TItemTemplate>.Serialized.get",
+      "originalMethodIndex": 213972,
+      "originalToken": "0x06000009",
+      "source": "return true;",
+      "nativeBytes": "B001C3",
+      "basis": "MOV AL,1; RET. The reference and fully shared generic registrations select this same body.",
+      "status": "managed-verified"
+    },
+    {
+      "member": "EFT.InventoryLogic.ReadonlyItemComponent<TItemTemplate>..ctor(TItemTemplate template)",
+      "originalMethodIndex": 213973,
+      "originalToken": "0x0600000A",
+      "source": "Template = template;",
+      "basis": "Reference specialization stores RDX at object+0x10 and performs an optional GC write barrier. Fully shared specialization obtains the generic argument size, copies its representation and assigns the declared field through the generic field helper.",
+      "consequences": [
+        "Null reference templates are retained without validation.",
+        "Reference templates preserve object identity.",
+        "Interface-only generic constraint admits struct templates; they are copied by value.",
+        "The getter returns true independently of template value."
+      ],
+      "status": "managed-verified"
+    }
+  ],
+  "managedVerification": {
+    "status": "passed",
+    "command": "dotnet run --project tools/verify-item-types/VerifyItemTypes.csproj --configuration Release",
+    "exitCode": 0,
+    "checks": 46,
+    "log": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\item-types\\final\\managed-verification.log",
+      "sha256": "932810dce66ca6083f03ac59623dda5d05be5442cfd2020ca8e3718480ff1095",
+      "sizeBytes": 33
+    },
+    "compiledDeclarationComparison": [
+      {
+        "assembly": "ItemTemplate.Types",
+        "typeDefinitions": 4,
+        "methodDefinitions": 2,
+        "typeFlagsParentsInterfacesGenericConstraintsFieldsPropertiesAndMethodSignatures": "matched"
+      },
+      {
+        "assembly": "ItemComponent.Types",
+        "typeDefinitions": 10,
+        "methodDefinitions": 11,
+        "typeFlagsParentsInterfacesGenericConstraintsFieldsPropertiesAndMethodSignatures": "matched"
+      }
+    ],
+    "snapshots": [
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\item-types\\final\\managed\\ItemTemplate.Types.dll",
+        "sha256": "abd7b3a1e6767d3e0427c989725f16bbc757ef64303f2cda675bec95bc6bf909",
+        "sizeBytes": 3584
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\item-types\\final\\managed\\ItemComponent.Types.dll",
+        "sha256": "7d7a5d488d581e9ea1ba7b1589a3a6230bbfece96e5e35e8a63322a992b41089",
+        "sizeBytes": 4608
+      }
+    ],
+    "checksCovered": [
+      "reference identity and mutation visibility",
+      "null reference template accepted",
+      "struct/default struct copying with embedded reference",
+      "true getter via both item interfaces",
+      "unsealed class/non-overridable original getter",
+      "public readonly field",
+      "exact invariant interface-only generic constraints",
+      "invalid generic argument rejected",
+      "empty template marker and interface inheritance/property signatures",
+      "typed/nongeneric container downstream implementation"
+    ],
+    "fixtureBoundary": "Toggle/relative/container implementations exist only inside the verifier as interface-usage fixtures; they are not recovered game bodies.",
+    "frameworkSubstitution": "Original core references are mscorlib. Managed projects use netstandard2.1, with ItemComponent.Types referencing the reconstructed ItemTemplate.Types project. Core framework implementations remain dependencies."
+  },
+  "coverage": [
+    {
+      "assembly": "ItemTemplate.Types",
+      "originalTypes": 4,
+      "originalMethods": 2,
+      "authoredInterfaces": 1,
+      "authoredConcreteMethods": 0,
+      "compilerTypes": 2,
+      "compilerConstructors": 2,
+      "generatedModule": true,
+      "unrecoveredConcreteBodies": 0
+    },
+    {
+      "assembly": "ItemComponent.Types",
+      "originalTypes": 10,
+      "originalMethods": 11,
+      "authoredInterfaces": 6,
+      "authoredClasses": 1,
+      "abstractInterfaceMethods": 7,
+      "authoredConcreteMethods": 2,
+      "compilerTypes": 2,
+      "compilerConstructors": 2,
+      "generatedModule": true,
+      "unrecoveredConcreteBodies": 0
+    }
+  ],
+  "sourceInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\ItemTemplate.Types\\Runtime\\AssemblyContracts.cs",
+      "sha256": "0eedef6d08ce631f5ff66e13cd407bf764737d82539533733f8830fd29baeb0d",
+      "sizeBytes": 456
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\ItemTemplate.Types\\Runtime\\EFT\\InventoryLogic\\IItemTemplate.cs",
+      "sha256": "a67b621f8b1fa3b8e245ad8a35246a7243db73a048ac612a5e5206dd573487ed",
+      "sizeBytes": 225
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\ItemTemplate.Types\\ItemTemplate.Types.csproj",
+      "sha256": "4ccd39a342aff1b313ed63b1101cfb57794580c04a48fa6f6b6fb470bf213a44",
+      "sizeBytes": 444
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\ItemComponent.Types\\Runtime\\AssemblyContracts.cs",
+      "sha256": "0eedef6d08ce631f5ff66e13cd407bf764737d82539533733f8830fd29baeb0d",
+      "sizeBytes": 456
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\ItemComponent.Types\\Runtime\\EFT\\InventoryLogic\\IItemComponent.cs",
+      "sha256": "3a0f7892e760d583423d2c269e07e262e8c25afda8e600a5a26107d5fbef31b1",
+      "sizeBytes": 172
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\ItemComponent.Types\\Runtime\\EFT\\InventoryLogic\\IReadonlyItemComponent.cs",
+      "sha256": "9f054aafebf476ae5a47e7c3b77ee99ac2d2c0c46c9685c93c7903bc0d693a94",
+      "sizeBytes": 164
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\ItemComponent.Types\\Runtime\\EFT\\InventoryLogic\\IRelativeComponent.cs",
+      "sha256": "2b59a38f6814c25b1bf2c8d570f71006835dd019e56af04fd676a1352f427ed7",
+      "sizeBytes": 197
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\ItemComponent.Types\\Runtime\\EFT\\InventoryLogic\\ITogglableComponent.cs",
+      "sha256": "ed9332b17b778b02f2da8a8d7f4bd8b33c278baf23c1bc585f5c6f4af80af4f5",
+      "sizeBytes": 238
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\ItemComponent.Types\\Runtime\\EFT\\InventoryLogic\\ITogglableComponentContainer.cs",
+      "sha256": "00f50c3c13ac43f868d46ce347d21ca7088ff0fcced920991e80b9aa55778d7e",
+      "sizeBytes": 217
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\ItemComponent.Types\\Runtime\\EFT\\InventoryLogic\\ITogglableComponentContainer.Generic.cs",
+      "sha256": "19d947a16da5096d83a06ca26ecc746d46a7472489690715ba6c1ebeddc518cf",
+      "sizeBytes": 435
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\ItemComponent.Types\\Runtime\\EFT\\InventoryLogic\\ReadonlyItemComponent.cs",
+      "sha256": "b1f1162c1678c91050c5a376ea7d3e987ac43de1fc4be48a2bb6128cfef02833",
+      "sizeBytes": 704
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\ItemComponent.Types\\ItemComponent.Types.csproj",
+      "sha256": "a80be89ccfc0dcf8e7637f393be509952b0e534df023671b5919b303d18940e6",
+      "sizeBytes": 1263
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+      "sha256": "215adb8ba61f1cf72e7839cb2e16af834bfe1b28d8aef0d694d8e459d189e9ac",
+      "sizeBytes": 502
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-item-types\\VerifyItemTypes.csproj",
+      "sha256": "c5b09e713bbf9deb137aef1452b574b4ff7e72813aec9f7cc19450cdb13007a7",
+      "sizeBytes": 432
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-item-types\\Program.cs",
+      "sha256": "b0009b8939ac4d0a18c1f800f222e64c276eb60626859d412aa8e67f5278a754",
+      "sizeBytes": 8959
+    }
+  ],
+  "retainedDetails": {
+    "nativeInstructions": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\item-types\\final\\native\\decoded-instructions.json",
+      "sha256": "7620427a8f594c3e5ecc33bdcbca058baf36f2d5bfd6184b2e1a96599e862241",
+      "sizeBytes": 12124
+    },
+    "decoderHelper": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\item-types\\final\\native\\decode_iced.ps1",
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5",
+      "sizeBytes": 1724
+    },
+    "originalAndManagedContracts": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\item-types\\final\\managed-contracts.json",
+      "sha256": "594288f0940a2fef2c1743d1906ccb27bd47de6f0e319c7aec6785fb63ab5dd5",
+      "sizeBytes": 22813
+    },
+    "contractReader": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\item-types\\final\\read-contracts.ps1",
+      "sha256": "5bc89a622d6a92ad4f0d497973755a5f48772c16d9a71a32fd3b738b20d0d373",
+      "sizeBytes": 2156
+    }
+  },
+  "executionBoundary": {
+    "originalGameExecuted": false,
+    "originalNativeMethodsCalled": false,
+    "unityEditorLaunched": false,
+    "nativeGameBuildRun": false,
+    "reconstructedManagedSourceExecuted": true,
+    "originalInputsModified": false
+  },
+  "limitations": [
+    "Native control flow is inspected, not executed. Managed tests validate reconstructed source behavior against the stated native interpretation.",
+    "Compiler-owned module/embedded/ref-safety patterns are emitted by C# 11; their original physical source files remain unknown.",
+    "Generic definition native-size placeholders are not closed-instance layout promises.",
+    "The scope is these two original assemblies; implementations of their interfaces elsewhere in the client remain separate recovery work."
+  ]
+}

@@ -1,0 +1,191 @@
+// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
+// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// Original Token/Address/FieldOffset attributes are retained for navigation.
+
+using System;
+using Il2CppDummyDll;
+using RenderStackStructure.Core;
+using RenderStackStructure.Data;
+using UnityEngine;
+
+namespace RenderStackStructure.ImageEffects.BloomStructure;
+
+[Token(Token = "0x20000C4")]
+[CreateAssetMenu(menuName = "RenderStack/Image Effects/Bloom")]
+public class BloomProfile : ImageEffectProfile<Bloom>
+{
+	[Token(Token = "0x40005FB")]
+	[FieldOffset(Offset = "0x28")]
+	[SerializeField]
+	private BloomScreenBlendMode _screenBlendMode;
+
+	[Token(Token = "0x40005FC")]
+	[FieldOffset(Offset = "0x2C")]
+	[SerializeField]
+	private HDRBloomMode _hdr;
+
+	[Token(Token = "0x40005FD")]
+	[FieldOffset(Offset = "0x30")]
+	[SerializeField]
+	private float _sepBlurSpread;
+
+	[Token(Token = "0x40005FE")]
+	[FieldOffset(Offset = "0x34")]
+	[SerializeField]
+	private float _useSrcAlphaAsMask;
+
+	[Token(Token = "0x40005FF")]
+	[FieldOffset(Offset = "0x38")]
+	[SerializeField]
+	private float _bloomIntensity;
+
+	[Token(Token = "0x4000600")]
+	[FieldOffset(Offset = "0x3C")]
+	[SerializeField]
+	private float _bloomThreshold;
+
+	[Token(Token = "0x4000601")]
+	[FieldOffset(Offset = "0x40")]
+	[SerializeField]
+	[Range(1f, 7f)]
+	private int _bloomBlurIterations;
+
+	[Token(Token = "0x4000602")]
+	[FieldOffset(Offset = "0x48")]
+	[SerializeField]
+	private Shader _separableBlurShader;
+
+	[Token(Token = "0x4000603")]
+	[FieldOffset(Offset = "0x50")]
+	[SerializeField]
+	private Shader _screenBlendShader;
+
+	[Token(Token = "0x4000604")]
+	[FieldOffset(Offset = "0x58")]
+	[SerializeField]
+	private Shader _brightPassFilterShader;
+
+	[Token(Token = "0x17000248")]
+	public BloomScreenBlendMode ScreenBlendMode
+	{
+		[Token(Token = "0x6000547")]
+		[Address(RVA = "0x75EB90", Offset = "0x75D590", VA = "0x18075EB90")]
+		get
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000547 token=0x6000547 RVA=0x75EB90");
+		}
+	}
+
+	[Token(Token = "0x17000249")]
+	public HDRBloomMode Hdr
+	{
+		[Token(Token = "0x6000548")]
+		[Address(RVA = "0x871A50", Offset = "0x870450", VA = "0x180871A50")]
+		get
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000548 token=0x6000548 RVA=0x871A50");
+		}
+	}
+
+	[Token(Token = "0x1700024A")]
+	public float SepBlurSpread
+	{
+		[Token(Token = "0x6000549")]
+		[Address(RVA = "0x8AF510", Offset = "0x8ADF10", VA = "0x1808AF510")]
+		get
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000549 token=0x6000549 RVA=0x8AF510");
+		}
+	}
+
+	[Token(Token = "0x1700024B")]
+	public float UseSrcAlphaAsMask
+	{
+		[Token(Token = "0x600054A")]
+		[Address(RVA = "0xCE5970", Offset = "0xCE4370", VA = "0x180CE5970")]
+		get
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600054A token=0x600054A RVA=0xCE5970");
+		}
+	}
+
+	[Token(Token = "0x1700024C")]
+	public float BloomIntensity
+	{
+		[Token(Token = "0x600054B")]
+		[Address(RVA = "0x715F00", Offset = "0x714900", VA = "0x180715F00")]
+		get
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600054B token=0x600054B RVA=0x715F00");
+		}
+	}
+
+	[Token(Token = "0x1700024D")]
+	public float BloomThreshold
+	{
+		[Token(Token = "0x600054C")]
+		[Address(RVA = "0x715F20", Offset = "0x714920", VA = "0x180715F20")]
+		get
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600054C token=0x600054C RVA=0x715F20");
+		}
+	}
+
+	[Token(Token = "0x1700024E")]
+	public int BloomBlurIterations
+	{
+		[Token(Token = "0x600054D")]
+		[Address(RVA = "0x759E00", Offset = "0x758800", VA = "0x180759E00")]
+		get
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600054D token=0x600054D RVA=0x759E00");
+		}
+	}
+
+	[Token(Token = "0x1700024F")]
+	public Shader SeparableBlurShader
+	{
+		[Token(Token = "0x600054E")]
+		[Address(RVA = "0x718780", Offset = "0x717180", VA = "0x180718780")]
+		get
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600054E token=0x600054E RVA=0x718780");
+		}
+	}
+
+	[Token(Token = "0x17000250")]
+	public Shader ScreenBlendShader
+	{
+		[Token(Token = "0x600054F")]
+		[Address(RVA = "0x7226E0", Offset = "0x7210E0", VA = "0x1807226E0")]
+		get
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600054F token=0x600054F RVA=0x7226E0");
+		}
+	}
+
+	[Token(Token = "0x17000251")]
+	public Shader BrightPassFilterShader
+	{
+		[Token(Token = "0x6000550")]
+		[Address(RVA = "0x722750", Offset = "0x721150", VA = "0x180722750")]
+		get
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000550 token=0x6000550 RVA=0x722750");
+		}
+	}
+
+	[Token(Token = "0x6000551")]
+	[Address(RVA = "0x4AAA000", Offset = "0x4AA8A00", VA = "0x184AAA000", Slot = "6")]
+	protected override Bloom CreateInternal(ImageEffectContext context)
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000551 token=0x6000551 RVA=0x4AAA000");
+	}
+
+	[Token(Token = "0x6000552")]
+	[Address(RVA = "0x4AAA070", Offset = "0x4AA8A70", VA = "0x184AAA070")]
+	public BloomProfile()
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000552 token=0x6000552 RVA=0x4AAA070");
+	}
+}

@@ -1,0 +1,352 @@
+// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
+// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// Original Token/Address/FieldOffset attributes are retained for navigation.
+
+using System;
+using System.Collections.Generic;
+using System.Runtime.CompilerServices;
+using Il2CppDummyDll;
+using RenderStackStructure.Data;
+using RenderStackStructure.Volumes;
+using Unity.Profiling;
+using UnityEngine;
+
+namespace RenderStackStructure.Core;
+
+[Token(Token = "0x20003C1")]
+public class RenderStack : ICameraRegistry, IDisposable
+{
+	[Token(Token = "0x20003C2")]
+	[CompilerGenerated]
+	private sealed class _003C_003Ec__DisplayClass47_0
+	{
+		[Token(Token = "0x40018D1")]
+		[FieldOffset(Offset = "0x10")]
+		public CameraInfo cameraInfo;
+
+		[Token(Token = "0x6001946")]
+		[Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
+		public _003C_003Ec__DisplayClass47_0()
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001946 token=0x6001946 RVA=0x6C2000");
+		}
+
+		[Token(Token = "0x6001947")]
+		[Address(RVA = "0x4A81820", Offset = "0x4A80220", VA = "0x184A81820")]
+		internal bool _003CFindDefaultSettings_003Eb__0(CameraOutputSettingsPair pair)
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001947 token=0x6001947 RVA=0x4A81820");
+		}
+	}
+
+	[Token(Token = "0x40018CA")]
+	[FieldOffset(Offset = "0x0")]
+	private static readonly ProfilerMarker EarlyUpdateMarker;
+
+	[Token(Token = "0x40018CB")]
+	[FieldOffset(Offset = "0x8")]
+	private static readonly ProfilerMarker LateUpdateMarker;
+
+	[Token(Token = "0x40018CC")]
+	[FieldOffset(Offset = "0x10")]
+	private readonly Profile _profile;
+
+	[Token(Token = "0x40018CD")]
+	[FieldOffset(Offset = "0x18")]
+	private readonly FeatureSet _features;
+
+	[Token(Token = "0x40018CE")]
+	[FieldOffset(Offset = "0x20")]
+	private RenderStackVolumeSystem _volumeSystem;
+
+	[Token(Token = "0x40018CF")]
+	[FieldOffset(Offset = "0x28")]
+	private readonly List<CameraRenderer> _renderers;
+
+	[Token(Token = "0x40018D0")]
+	[FieldOffset(Offset = "0x30")]
+	[CompilerGenerated]
+	private Action m_CamerasChanged;
+
+	[Token(Token = "0x1700092D")]
+	public static string FeatureSetName
+	{
+		[Token(Token = "0x6001921")]
+		[Address(RVA = "0x4A7E5A0", Offset = "0x4A7CFA0", VA = "0x184A7E5A0")]
+		get
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001921 token=0x6001921 RVA=0x4A7E5A0");
+		}
+	}
+
+	[Token(Token = "0x1700092E")]
+	public static string RenderersName
+	{
+		[Token(Token = "0x6001922")]
+		[Address(RVA = "0x4A7E5E0", Offset = "0x4A7CFE0", VA = "0x184A7E5E0")]
+		get
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001922 token=0x6001922 RVA=0x4A7E5E0");
+		}
+	}
+
+	[Token(Token = "0x1700092F")]
+	public Profile Profile
+	{
+		[Token(Token = "0x6001923")]
+		[Address(RVA = "0x747140", Offset = "0x745B40", VA = "0x180747140")]
+		get
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001923 token=0x6001923 RVA=0x747140");
+		}
+	}
+
+	[Token(Token = "0x17000930")]
+	public IReadOnlyList<CameraRenderer> Renderers
+	{
+		[Token(Token = "0x6001924")]
+		[Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
+		get
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001924 token=0x6001924 RVA=0x7246A0");
+		}
+	}
+
+	[Token(Token = "0x17000931")]
+	public RenderStackVolumeSystem VolumeSystem
+	{
+		[Token(Token = "0x6001925")]
+		[Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
+		get
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001925 token=0x6001925 RVA=0x710A10");
+		}
+	}
+
+	[Token(Token = "0x1400001E")]
+	public event Action CamerasChanged
+	{
+		[Token(Token = "0x6001926")]
+		[Address(RVA = "0x4A7E620", Offset = "0x4A7D020", VA = "0x184A7E620")]
+		[CompilerGenerated]
+		add
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001926 token=0x6001926 RVA=0x4A7E620");
+		}
+		[Token(Token = "0x6001927")]
+		[Address(RVA = "0x4A7E710", Offset = "0x4A7D110", VA = "0x184A7E710")]
+		[CompilerGenerated]
+		remove
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001927 token=0x6001927 RVA=0x4A7E710");
+		}
+	}
+
+	[Token(Token = "0x6001928")]
+	[Address(RVA = "0x4A7E800", Offset = "0x4A7D200", VA = "0x184A7E800")]
+	public RenderStack(Profile profile)
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001928 token=0x6001928 RVA=0x4A7E800");
+	}
+
+	[Token(Token = "0x6001929")]
+	[Address(RVA = "0x4A7E810", Offset = "0x4A7D210", VA = "0x184A7E810")]
+	public RenderStack(Profile profile, RenderStackVolumeSystem volumeSystem)
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001929 token=0x6001929 RVA=0x4A7E810");
+	}
+
+	[Token(Token = "0x600192A")]
+	[Address(RVA = "0x4A7EF70", Offset = "0x4A7D970", VA = "0x184A7EF70", Slot = "5")]
+	public void Dispose()
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600192A token=0x600192A RVA=0x4A7EF70");
+	}
+
+	[Token(Token = "0x600192B")]
+	public T GetFeature<T>() where T : class, IFeature
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600192B token=0x600192B RVA=unavailable");
+	}
+
+	[Token(Token = "0x600192C")]
+	[Address(RVA = "0x4A7F2A0", Offset = "0x4A7DCA0", VA = "0x184A7F2A0")]
+	public CameraRenderer FindRenderer(RenderStackStructure.Data.CameraType cameraType)
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600192C token=0x600192C RVA=0x4A7F2A0");
+	}
+
+	[Token(Token = "0x600192D")]
+	public TImageEffect GetImageEffect<TImageEffect>(RenderStackStructure.Data.CameraType cameraType) where TImageEffect : class, IImageEffect
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600192D token=0x600192D RVA=unavailable");
+	}
+
+	[Token(Token = "0x600192E")]
+	[Address(RVA = "0x4A7F530", Offset = "0x4A7DF30", VA = "0x184A7F530")]
+	public IImageEffect GetImageEffect(RenderStackStructure.Data.CameraType cameraType, Type imageEffectType)
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600192E token=0x600192E RVA=0x4A7F530");
+	}
+
+	[Token(Token = "0x600192F")]
+	[Address(RVA = "0x4A7F570", Offset = "0x4A7DF70", VA = "0x184A7F570")]
+	public bool TryGetCameraType(Camera camera, out RenderStackStructure.Data.CameraType cameraType)
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600192F token=0x600192F RVA=0x4A7F570");
+	}
+
+	[Token(Token = "0x6001930")]
+	[Address(RVA = "0x4A7F730", Offset = "0x4A7E130", VA = "0x184A7F730", Slot = "4")]
+	public void RegisterCamera(CameraInfo cameraInfo)
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001930 token=0x6001930 RVA=0x4A7F730");
+	}
+
+	[Token(Token = "0x6001931")]
+	[Address(RVA = "0x4A7FB20", Offset = "0x4A7E520", VA = "0x184A7FB20")]
+	public bool UnregisterCamera(RenderStackStructure.Data.CameraType cameraType)
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001931 token=0x6001931 RVA=0x4A7FB20");
+	}
+
+	[Token(Token = "0x6001932")]
+	[Address(RVA = "0x4A7FBC0", Offset = "0x4A7E5C0", VA = "0x184A7FBC0")]
+	public void ApplySettings(RenderStackStructure.Data.CameraType cameraType, CameraOutputSettings settings)
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001932 token=0x6001932 RVA=0x4A7FBC0");
+	}
+
+	[Token(Token = "0x6001933")]
+	[Address(RVA = "0x4A7FD50", Offset = "0x4A7E750", VA = "0x184A7FD50")]
+	public void SetAntialiasing(AntialiasingSettings settings)
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001933 token=0x6001933 RVA=0x4A7FD50");
+	}
+
+	[Token(Token = "0x6001934")]
+	[Address(RVA = "0x4A7FF70", Offset = "0x4A7E970", VA = "0x184A7FF70")]
+	public void SetAntialiasingForTargetCamera(RenderStackStructure.Data.CameraType cameraType, AntialiasingSettings settings)
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001934 token=0x6001934 RVA=0x4A7FF70");
+	}
+
+	[Token(Token = "0x6001935")]
+	[Address(RVA = "0x4A7FFA0", Offset = "0x4A7E9A0", VA = "0x184A7FFA0")]
+	public void SetUpscaler(UpscalerSettings settings)
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001935 token=0x6001935 RVA=0x4A7FFA0");
+	}
+
+	[Token(Token = "0x6001936")]
+	[Address(RVA = "0x4A801C0", Offset = "0x4A7EBC0", VA = "0x184A801C0")]
+	public void SetUpscalerForTargetCamera(RenderStackStructure.Data.CameraType cameraType, UpscalerSettings settings)
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001936 token=0x6001936 RVA=0x4A801C0");
+	}
+
+	[Token(Token = "0x6001937")]
+	[Address(RVA = "0x4A801F0", Offset = "0x4A7EBF0", VA = "0x184A801F0")]
+	public void SetTemporalShaderKeywordsForTargetCamera(RenderStackStructure.Data.CameraType cameraType, bool taaEnabled, bool dlssEnabled)
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001937 token=0x6001937 RVA=0x4A801F0");
+	}
+
+	[Token(Token = "0x6001938")]
+	[Address(RVA = "0x4A80270", Offset = "0x4A7EC70", VA = "0x184A80270")]
+	private void RegisterFeatureRenderers(FeatureContext context, CameraRenderer cameraRenderer)
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001938 token=0x6001938 RVA=0x4A80270");
+	}
+
+	[Token(Token = "0x6001939")]
+	[Address(RVA = "0x4A805E0", Offset = "0x4A7EFE0", VA = "0x184A805E0")]
+	private void RegisterImageEffects(ImageEffectContext context, CameraRenderer cameraRenderer)
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001939 token=0x6001939 RVA=0x4A805E0");
+	}
+
+	[Token(Token = "0x600193A")]
+	[Address(RVA = "0x4A80890", Offset = "0x4A7F290", VA = "0x184A80890")]
+	public void EarlyUpdate()
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600193A token=0x600193A RVA=0x4A80890");
+	}
+
+	[Token(Token = "0x600193B")]
+	[Address(RVA = "0x4A809A0", Offset = "0x4A7F3A0", VA = "0x184A809A0")]
+	public void LateUpdate()
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600193B token=0x600193B RVA=0x4A809A0");
+	}
+
+	[Token(Token = "0x600193C")]
+	[Address(RVA = "0x4A80AC0", Offset = "0x4A7F4C0", VA = "0x184A80AC0")]
+	private void OnVolumeSystemDisposed()
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600193C token=0x600193C RVA=0x4A80AC0");
+	}
+
+	[Token(Token = "0x600193D")]
+	[Address(RVA = "0x4A80BB0", Offset = "0x4A7F5B0", VA = "0x184A80BB0")]
+	internal void FlushObjects()
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600193D token=0x600193D RVA=0x4A80BB0");
+	}
+
+	[Token(Token = "0x600193E")]
+	[Address(RVA = "0x4A80BD0", Offset = "0x4A7F5D0", VA = "0x184A80BD0")]
+	internal void SubscribeCameraEvents()
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600193E token=0x600193E RVA=0x4A80BD0");
+	}
+
+	[Token(Token = "0x600193F")]
+	[Address(RVA = "0x4A80FC0", Offset = "0x4A7F9C0", VA = "0x184A80FC0")]
+	internal void UnsubscribeCameraEvents()
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600193F token=0x600193F RVA=0x4A80FC0");
+	}
+
+	[Token(Token = "0x6001940")]
+	[Address(RVA = "0x4A813B0", Offset = "0x4A7FDB0", VA = "0x184A813B0")]
+	private void OnCameraPreCull(Camera camera)
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001940 token=0x6001940 RVA=0x4A813B0");
+	}
+
+	[Token(Token = "0x6001941")]
+	[Address(RVA = "0x4A813E0", Offset = "0x4A7FDE0", VA = "0x184A813E0")]
+	private void OnCameraPreRender(Camera camera)
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001941 token=0x6001941 RVA=0x4A813E0");
+	}
+
+	[Token(Token = "0x6001942")]
+	[Address(RVA = "0x4A81410", Offset = "0x4A7FE10", VA = "0x184A81410")]
+	private void OnCameraPostRender(Camera camera)
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001942 token=0x6001942 RVA=0x4A81410");
+	}
+
+	[Token(Token = "0x6001943")]
+	[Address(RVA = "0x4A81510", Offset = "0x4A7FF10", VA = "0x184A81510")]
+	private CameraRenderer FindRenderer(Camera camera)
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001943 token=0x6001943 RVA=0x4A81510");
+	}
+
+	[Token(Token = "0x6001944")]
+	[Address(RVA = "0x4A815E0", Offset = "0x4A7FFE0", VA = "0x184A815E0")]
+	private CameraOutputSettings FindDefaultSettings(CameraInfo cameraInfo)
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001944 token=0x6001944 RVA=0x4A815E0");
+	}
+
+	[Token(Token = "0x6001945")]
+	[Address(RVA = "0x4A81770", Offset = "0x4A80170", VA = "0x184A81770")]
+	static RenderStack()
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001945 token=0x6001945 RVA=0x4A81770");
+	}
+}

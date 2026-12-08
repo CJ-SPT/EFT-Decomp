@@ -1,0 +1,44 @@
+<!-- GAME SOURCE: unresolved bodies are marked; default build includes reviewed projects. -->
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>NetworkPackets.Serialization</AssemblyName>
+    <RootNamespace />
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <LangVersion>11</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <EnableDefaultNoneItems>false</EnableDefaultNoneItems>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <IsPackable>false</IsPackable>
+    <Description>Managed game source; unresolved bodies are explicitly marked. Excluded from default build until reviewed.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="**/*.cs" Exclude="bin/**;obj/**;_ExplicitMembers/**" />
+    <None Include="**/*.il;_ExplicitMembers/**/*.cs;.source-status.json;.unrecovered-methods.json;.type-reference-map.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="BitPacking">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/BitPacking.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Il2CppDummyDll">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/Il2CppDummyDll.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="NetworkPackets">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/NetworkPackets.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="PlayerEnums">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/PlayerEnums.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

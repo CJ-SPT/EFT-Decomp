@@ -1,0 +1,166 @@
+// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
+// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// Original Token/Address/FieldOffset attributes are retained for navigation.
+
+using System;
+using Il2CppDummyDll;
+using RenderStackStructure.Core;
+using RenderStackStructure.Data;
+using UnityEngine;
+
+namespace RenderStackStructure.ImageEffects.FastBloomStructure;
+
+[Token(Token = "0x2000092")]
+[CreateAssetMenu(menuName = "RenderStack/Image Effects/Fast Bloom")]
+public class FastBloomProfile : ImageEffectProfile<FastBloom>
+{
+	[Token(Token = "0x2000093")]
+	public enum Resolution
+	{
+		[Token(Token = "0x400046A")]
+		Low,
+		[Token(Token = "0x400046B")]
+		High
+	}
+
+	[Token(Token = "0x2000094")]
+	public enum BlurType
+	{
+		[Token(Token = "0x400046D")]
+		Standard,
+		[Token(Token = "0x400046E")]
+		Sgx
+	}
+
+	[Token(Token = "0x4000462")]
+	[FieldOffset(Offset = "0x28")]
+	[SerializeField]
+	private Shader _shader;
+
+	[Token(Token = "0x4000463")]
+	[FieldOffset(Offset = "0x30")]
+	[Space]
+	[SerializeField]
+	[Range(0f, 1.5f)]
+	private float _threshold;
+
+	[Token(Token = "0x4000464")]
+	[FieldOffset(Offset = "0x34")]
+	[SerializeField]
+	[Range(0f, 2.5f)]
+	private float _intensity;
+
+	[Token(Token = "0x4000465")]
+	[FieldOffset(Offset = "0x38")]
+	[SerializeField]
+	[Range(0.25f, 5.5f)]
+	private float _blurSize;
+
+	[Token(Token = "0x4000466")]
+	[FieldOffset(Offset = "0x3C")]
+	[Space]
+	[SerializeField]
+	private Resolution _resolution;
+
+	[Token(Token = "0x4000467")]
+	[FieldOffset(Offset = "0x40")]
+	[SerializeField]
+	[Range(1f, 4f)]
+	private int _blurIterations;
+
+	[Token(Token = "0x4000468")]
+	[FieldOffset(Offset = "0x44")]
+	[SerializeField]
+	private BlurType _blurType;
+
+	[Token(Token = "0x170001A6")]
+	public Shader Shader
+	{
+		[Token(Token = "0x60003D4")]
+		[Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
+		get
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003D4 token=0x60003D4 RVA=0x7246A0");
+		}
+	}
+
+	[Token(Token = "0x170001A7")]
+	public float Threshold
+	{
+		[Token(Token = "0x60003D5")]
+		[Address(RVA = "0x8AF510", Offset = "0x8ADF10", VA = "0x1808AF510")]
+		get
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003D5 token=0x60003D5 RVA=0x8AF510");
+		}
+	}
+
+	[Token(Token = "0x170001A8")]
+	public float Intensity
+	{
+		[Token(Token = "0x60003D6")]
+		[Address(RVA = "0xCE5970", Offset = "0xCE4370", VA = "0x180CE5970")]
+		get
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003D6 token=0x60003D6 RVA=0xCE5970");
+		}
+	}
+
+	[Token(Token = "0x170001A9")]
+	public float BlurSize
+	{
+		[Token(Token = "0x60003D7")]
+		[Address(RVA = "0x715F00", Offset = "0x714900", VA = "0x180715F00")]
+		get
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003D7 token=0x60003D7 RVA=0x715F00");
+		}
+	}
+
+	[Token(Token = "0x170001AA")]
+	public Resolution GetResolution
+	{
+		[Token(Token = "0x60003D8")]
+		[Address(RVA = "0x871A80", Offset = "0x870480", VA = "0x180871A80")]
+		get
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003D8 token=0x60003D8 RVA=0x871A80");
+		}
+	}
+
+	[Token(Token = "0x170001AB")]
+	public int BlurIterations
+	{
+		[Token(Token = "0x60003D9")]
+		[Address(RVA = "0x759E00", Offset = "0x758800", VA = "0x180759E00")]
+		get
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003D9 token=0x60003D9 RVA=0x759E00");
+		}
+	}
+
+	[Token(Token = "0x170001AC")]
+	public BlurType Blur
+	{
+		[Token(Token = "0x60003DA")]
+		[Address(RVA = "0x954BF0", Offset = "0x9535F0", VA = "0x180954BF0")]
+		get
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003DA token=0x60003DA RVA=0x954BF0");
+		}
+	}
+
+	[Token(Token = "0x60003DB")]
+	[Address(RVA = "0x4A24690", Offset = "0x4A23090", VA = "0x184A24690", Slot = "6")]
+	protected override FastBloom CreateInternal(ImageEffectContext context)
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003DB token=0x60003DB RVA=0x4A24690");
+	}
+
+	[Token(Token = "0x60003DC")]
+	[Address(RVA = "0x4A24830", Offset = "0x4A23230", VA = "0x184A24830")]
+	public FastBloomProfile()
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003DC token=0x60003DC RVA=0x4A24830");
+	}
+}

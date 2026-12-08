@@ -1,0 +1,142 @@
+// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
+// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// Original Token/Address/FieldOffset attributes are retained for navigation.
+
+using System;
+using Il2CppDummyDll;
+using UnityEngine;
+
+namespace RenderStackStructure.PbrSkyStructure;
+
+[Serializable]
+[Token(Token = "0x2000197")]
+public class DayParameters
+{
+	[Token(Token = "0x4000C3A")]
+	[FieldOffset(Offset = "0x10")]
+	[Tooltip("Color of the light that hits the atmosphere at day.\nInterpolates from left (day) to right (night).")]
+	[SerializeField]
+	private Gradient _skyColor;
+
+	[Token(Token = "0x4000C3B")]
+	[FieldOffset(Offset = "0x18")]
+	[Tooltip("Color of the light that hits the ground at day.\nInterpolates from left (day) to right (night).")]
+	[SerializeField]
+	private Gradient _lightColor;
+
+	[Token(Token = "0x4000C3C")]
+	[FieldOffset(Offset = "0x20")]
+	[Tooltip("Color of the ambient light at day.\nInterpolates from left (day) to right (night).")]
+	[SerializeField]
+	private Gradient _ambientColor;
+
+	[Token(Token = "0x4000C3D")]
+	[FieldOffset(Offset = "0x28")]
+	[Tooltip("Intensity of the light source.")]
+	[SerializeField]
+	[Min(0f)]
+	private float _lightIntensity;
+
+	[Token(Token = "0x4000C3E")]
+	[FieldOffset(Offset = "0x2C")]
+	[Tooltip("Opacity of the shadows dropped by the light source.")]
+	[SerializeField]
+	[Range(0f, 1f)]
+	private float _shadowStrength;
+
+	[Token(Token = "0x4000C3F")]
+	[FieldOffset(Offset = "0x30")]
+	[Tooltip("Brightness multiplier of the color gradients at day.")]
+	[SerializeField]
+	[Range(0f, 1f)]
+	private float _colorMultiplier;
+
+	[Token(Token = "0x4000C40")]
+	[FieldOffset(Offset = "0x34")]
+	[SerializeField]
+	private float _minimumSunHeight;
+
+	[Token(Token = "0x170004A5")]
+	public Gradient SkyColor
+	{
+		[Token(Token = "0x6000B1A")]
+		[Address(RVA = "0x747140", Offset = "0x745B40", VA = "0x180747140")]
+		get
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000B1A token=0x6000B1A RVA=0x747140");
+		}
+	}
+
+	[Token(Token = "0x170004A6")]
+	public Gradient LightColor
+	{
+		[Token(Token = "0x6000B1B")]
+		[Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0")]
+		get
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000B1B token=0x6000B1B RVA=0x765DD0");
+		}
+	}
+
+	[Token(Token = "0x170004A7")]
+	public Gradient AmbientColor
+	{
+		[Token(Token = "0x6000B1C")]
+		[Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
+		get
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000B1C token=0x6000B1C RVA=0x710A10");
+		}
+	}
+
+	[Token(Token = "0x170004A8")]
+	public float LightIntensity
+	{
+		[Token(Token = "0x6000B1D")]
+		[Address(RVA = "0x8BCB50", Offset = "0x8BB550", VA = "0x1808BCB50")]
+		get
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000B1D token=0x6000B1D RVA=0x8BCB50");
+		}
+	}
+
+	[Token(Token = "0x170004A9")]
+	public float ShadowStrength
+	{
+		[Token(Token = "0x6000B1E")]
+		[Address(RVA = "0x8E9200", Offset = "0x8E7C00", VA = "0x1808E9200")]
+		get
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000B1E token=0x6000B1E RVA=0x8E9200");
+		}
+	}
+
+	[Token(Token = "0x170004AA")]
+	public float ColorMultiplier
+	{
+		[Token(Token = "0x6000B1F")]
+		[Address(RVA = "0x8AF510", Offset = "0x8ADF10", VA = "0x1808AF510")]
+		get
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000B1F token=0x6000B1F RVA=0x8AF510");
+		}
+	}
+
+	[Token(Token = "0x170004AB")]
+	public float MinimumSunHeight
+	{
+		[Token(Token = "0x6000B20")]
+		[Address(RVA = "0xCE5970", Offset = "0xCE4370", VA = "0x180CE5970")]
+		get
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000B20 token=0x6000B20 RVA=0xCE5970");
+		}
+	}
+
+	[Token(Token = "0x6000B21")]
+	[Address(RVA = "0x4B0A5E0", Offset = "0x4B08FE0", VA = "0x184B0A5E0")]
+	public DayParameters()
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000B21 token=0x6000B21 RVA=0x4B0A5E0");
+	}
+}

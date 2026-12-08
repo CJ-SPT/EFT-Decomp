@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>PlayerEnums</AssemblyName>
+    <RootNamespace></RootNamespace>
+    <AssemblyVersion>0.0.0.0</AssemblyVersion>
+    <FileVersion>0.0.0.0</FileVersion>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Preserve the recovered type declaration order where the C# compiler permits it. -->
+    <Compile Include="Runtime/CollidersHelper.cs" />
+    <Compile Include="Runtime/EBodyPart.cs" />
+    <Compile Include="Runtime/EBodyPartColliderType.cs" />
+    <Compile Include="Runtime/EArmorPlateCollider.cs" />
+    <Compile Include="Runtime/EInteraction.cs" />
+    <Compile Include="Runtime/EInteractionStatus.cs" />
+    <Compile Include="Runtime/EPhraseTrigger.cs" />
+    <Compile Include="Runtime/ETagStatus.cs" />
+    <Compile Include="Runtime/ETagFilter.cs" />
+    <Compile Include="Runtime/PlayerConstants.cs" />
+    <Compile Include="Runtime/EFT/EDamageType.cs" />
+    <Compile Include="Runtime/AssemblyContracts.cs" />
+    <None Include="Runtime/csc.rsp;Runtime/link.xml;Runtime/PlayerEnums.asmdef;Runtime/CompilerGeneratedContracts.json;package.json" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,460 @@
+{
+  "generator": "GameAssembly.SourceDeclarations",
+  "assembly": "Assembly-CSharp",
+  "status": "partially-reviewed",
+  "projectPath": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+  "defaultSolutionBuild": false,
+  "input": {
+    "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Assembly-CSharp.dll",
+    "size": 23149568,
+    "sha256": "29e3f21aa97c809e8c1495eae91b5b9aecf0807fed611b5a3b1134c4eb939406"
+  },
+  "rewritten": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\reference-sources\\20261208-005808-0540c6f2\\rewritten\\Assembly-CSharp.dll",
+    "size": 38736896,
+    "sha256": "6f4f7bbf4def997f2aa9366d5b923d837e364572ddd79b5f26377eb928b28ef2"
+  },
+  "counts": {
+    "types": 17192,
+    "fields": 88798,
+    "methods": 104006,
+    "properties": 16223,
+    "events": 1320,
+    "rewrittenBodies": 99060,
+    "preservedDeclarations": 4946,
+    "verifiedMarkerBodies": 99060,
+    "estimatedUserStringHeapBytes": 15089327
+  },
+  "nativeInventoryCounts": {
+    "types": 17192,
+    "methods": 104006,
+    "fields": 88798,
+    "compilerAttributeMethods": 2,
+    "bodyCandidateMethods": 99058,
+    "abstractMethods": 4539,
+    "pinvokeMethods": 23,
+    "runtimeMethods": 384,
+    "genericTypeDefinitions": 794,
+    "genericMethodDefinitions": 637
+  },
+  "coverage": {
+    "sourceTypeDeclarations": 17191,
+    "csharpTypeDeclarations": 17159,
+    "ilOnlyTypeDeclarations": 32,
+    "ilOnlyTypes": [
+      {
+        "name": "AreaLight/Data/<_InvertedShadowPlanes>e__FixedBuffer",
+        "originalToken": "0x2000D15",
+        "file": "_MetadataOnlyIL/AreaLight/Data/__InvertedShadowPlanes_e__FixedBuffer.il",
+        "reason": "Compiler/data-only type hidden by C# decompiler"
+      },
+      {
+        "name": "AreaLight/Data/<_ShadowPlanes>e__FixedBuffer",
+        "originalToken": "0x2000D16",
+        "file": "_MetadataOnlyIL/AreaLight/Data/__ShadowPlanes_e__FixedBuffer.il",
+        "reason": "Compiler/data-only type hidden by C# decompiler"
+      },
+      {
+        "name": "TubeLight/Data/<_InvertedShadowPlanes>e__FixedBuffer",
+        "originalToken": "0x2000D22",
+        "file": "_MetadataOnlyIL/TubeLight/Data/__InvertedShadowPlanes_e__FixedBuffer.il",
+        "reason": "Compiler/data-only type hidden by C# decompiler"
+      },
+      {
+        "name": "TubeLight/Data/<_ShadowPlanes>e__FixedBuffer",
+        "originalToken": "0x2000D23",
+        "file": "_MetadataOnlyIL/TubeLight/Data/__ShadowPlanes_e__FixedBuffer.il",
+        "reason": "Compiler/data-only type hidden by C# decompiler"
+      },
+      {
+        "name": "Systems.Effects.GPUCullingManager/HiZOcclusionCullingPerFrameCB/<_FrustumPlanes>e__FixedBuffer",
+        "originalToken": "0x2000F9D",
+        "file": "_MetadataOnlyIL/Systems/Effects/GPUCullingManager/HiZOcclusionCullingPerFrameCB/__FrustumPlanes_e__FixedBuffer.il",
+        "reason": "Compiler/data-only type hidden by C# decompiler"
+      },
+      {
+        "name": "<PrivateImplementationDetails>",
+        "originalToken": "0x200430D",
+        "file": "_MetadataOnlyIL/_PrivateImplementationDetails_.il",
+        "reason": "Compiler/data-only type hidden by C# decompiler"
+      },
+      {
+        "name": "<PrivateImplementationDetails>/__StaticArrayInitTypeSize=12",
+        "originalToken": "0x200430E",
+        "file": "_MetadataOnlyIL/_PrivateImplementationDetails_/__StaticArrayInitTypeSize_12.il",
+        "reason": "Compiler/data-only type hidden by C# decompiler"
+      },
+      {
+        "name": "<PrivateImplementationDetails>/__StaticArrayInitTypeSize=14",
+        "originalToken": "0x200430F",
+        "file": "_MetadataOnlyIL/_PrivateImplementationDetails_/__StaticArrayInitTypeSize_14.il",
+        "reason": "Compiler/data-only type hidden by C# decompiler"
+      },
+      {
+        "name": "<PrivateImplementationDetails>/__StaticArrayInitTypeSize=16",
+        "originalToken": "0x2004310",
+        "file": "_MetadataOnlyIL/_PrivateImplementationDetails_/__StaticArrayInitTypeSize_16.il",
+        "reason": "Compiler/data-only type hidden by C# decompiler"
+      },
+      {
+        "name": "<PrivateImplementationDetails>/__StaticArrayInitTypeSize=18",
+        "originalToken": "0x2004311",
+        "file": "_MetadataOnlyIL/_PrivateImplementationDetails_/__StaticArrayInitTypeSize_18.il",
+        "reason": "Compiler/data-only type hidden by C# decompiler"
+      },
+      {
+        "name": "<PrivateImplementationDetails>/__StaticArrayInitTypeSize=20",
+        "originalToken": "0x2004312",
+        "file": "_MetadataOnlyIL/_PrivateImplementationDetails_/__StaticArrayInitTypeSize_20.il",
+        "reason": "Compiler/data-only type hidden by C# decompiler"
+      },
+      {
+        "name": "<PrivateImplementationDetails>/__StaticArrayInitTypeSize=24",
+        "originalToken": "0x2004313",
+        "file": "_MetadataOnlyIL/_PrivateImplementationDetails_/__StaticArrayInitTypeSize_24.il",
+        "reason": "Compiler/data-only type hidden by C# decompiler"
+      },
+      {
+        "name": "<PrivateImplementationDetails>/__StaticArrayInitTypeSize=26",
+        "originalToken": "0x2004314",
+        "file": "_MetadataOnlyIL/_PrivateImplementationDetails_/__StaticArrayInitTypeSize_26.il",
+        "reason": "Compiler/data-only type hidden by C# decompiler"
+      },
+      {
+        "name": "<PrivateImplementationDetails>/__StaticArrayInitTypeSize=28",
+        "originalToken": "0x2004315",
+        "file": "_MetadataOnlyIL/_PrivateImplementationDetails_/__StaticArrayInitTypeSize_28.il",
+        "reason": "Compiler/data-only type hidden by C# decompiler"
+      },
+      {
+        "name": "<PrivateImplementationDetails>/__StaticArrayInitTypeSize=32",
+        "originalToken": "0x2004316",
+        "file": "_MetadataOnlyIL/_PrivateImplementationDetails_/__StaticArrayInitTypeSize_32.il",
+        "reason": "Compiler/data-only type hidden by C# decompiler"
+      },
+      {
+        "name": "<PrivateImplementationDetails>/__StaticArrayInitTypeSize=36",
+        "originalToken": "0x2004317",
+        "file": "_MetadataOnlyIL/_PrivateImplementationDetails_/__StaticArrayInitTypeSize_36.il",
+        "reason": "Compiler/data-only type hidden by C# decompiler"
+      },
+      {
+        "name": "<PrivateImplementationDetails>/__StaticArrayInitTypeSize=40",
+        "originalToken": "0x2004318",
+        "file": "_MetadataOnlyIL/_PrivateImplementationDetails_/__StaticArrayInitTypeSize_40.il",
+        "reason": "Compiler/data-only type hidden by C# decompiler"
+      },
+      {
+        "name": "<PrivateImplementationDetails>/__StaticArrayInitTypeSize=44",
+        "originalToken": "0x2004319",
+        "file": "_MetadataOnlyIL/_PrivateImplementationDetails_/__StaticArrayInitTypeSize_44.il",
+        "reason": "Compiler/data-only type hidden by C# decompiler"
+      },
+      {
+        "name": "<PrivateImplementationDetails>/__StaticArrayInitTypeSize=48",
+        "originalToken": "0x200431A",
+        "file": "_MetadataOnlyIL/_PrivateImplementationDetails_/__StaticArrayInitTypeSize_48.il",
+        "reason": "Compiler/data-only type hidden by C# decompiler"
+      },
+      {
+        "name": "<PrivateImplementationDetails>/__StaticArrayInitTypeSize=60",
+        "originalToken": "0x200431B",
+        "file": "_MetadataOnlyIL/_PrivateImplementationDetails_/__StaticArrayInitTypeSize_60.il",
+        "reason": "Compiler/data-only type hidden by C# decompiler"
+      },
+      {
+        "name": "<PrivateImplementationDetails>/__StaticArrayInitTypeSize=64",
+        "originalToken": "0x200431C",
+        "file": "_MetadataOnlyIL/_PrivateImplementationDetails_/__StaticArrayInitTypeSize_64.il",
+        "reason": "Compiler/data-only type hidden by C# decompiler"
+      },
+      {
+        "name": "<PrivateImplementationDetails>/__StaticArrayInitTypeSize=72",
+        "originalToken": "0x200431D",
+        "file": "_MetadataOnlyIL/_PrivateImplementationDetails_/__StaticArrayInitTypeSize_72.il",
+        "reason": "Compiler/data-only type hidden by C# decompiler"
+      },
+      {
+        "name": "<PrivateImplementationDetails>/__StaticArrayInitTypeSize=116",
+        "originalToken": "0x200431E",
+        "file": "_MetadataOnlyIL/_PrivateImplementationDetails_/__StaticArrayInitTypeSize_116.il",
+        "reason": "Compiler/data-only type hidden by C# decompiler"
+      },
+      {
+        "name": "<PrivateImplementationDetails>/__StaticArrayInitTypeSize=124",
+        "originalToken": "0x200431F",
+        "file": "_MetadataOnlyIL/_PrivateImplementationDetails_/__StaticArrayInitTypeSize_124.il",
+        "reason": "Compiler/data-only type hidden by C# decompiler"
+      },
+      {
+        "name": "<PrivateImplementationDetails>/__StaticArrayInitTypeSize=128",
+        "originalToken": "0x2004320",
+        "file": "_MetadataOnlyIL/_PrivateImplementationDetails_/__StaticArrayInitTypeSize_128.il",
+        "reason": "Compiler/data-only type hidden by C# decompiler"
+      },
+      {
+        "name": "<PrivateImplementationDetails>/__StaticArrayInitTypeSize=132",
+        "originalToken": "0x2004321",
+        "file": "_MetadataOnlyIL/_PrivateImplementationDetails_/__StaticArrayInitTypeSize_132.il",
+        "reason": "Compiler/data-only type hidden by C# decompiler"
+      },
+      {
+        "name": "<PrivateImplementationDetails>/__StaticArrayInitTypeSize=144",
+        "originalToken": "0x2004322",
+        "file": "_MetadataOnlyIL/_PrivateImplementationDetails_/__StaticArrayInitTypeSize_144.il",
+        "reason": "Compiler/data-only type hidden by C# decompiler"
+      },
+      {
+        "name": "<PrivateImplementationDetails>/__StaticArrayInitTypeSize=176",
+        "originalToken": "0x2004323",
+        "file": "_MetadataOnlyIL/_PrivateImplementationDetails_/__StaticArrayInitTypeSize_176.il",
+        "reason": "Compiler/data-only type hidden by C# decompiler"
+      },
+      {
+        "name": "<PrivateImplementationDetails>/__StaticArrayInitTypeSize=512",
+        "originalToken": "0x2004324",
+        "file": "_MetadataOnlyIL/_PrivateImplementationDetails_/__StaticArrayInitTypeSize_512.il",
+        "reason": "Compiler/data-only type hidden by C# decompiler"
+      },
+      {
+        "name": "<PrivateImplementationDetails>/__StaticArrayInitTypeSize=1024",
+        "originalToken": "0x2004325",
+        "file": "_MetadataOnlyIL/_PrivateImplementationDetails_/__StaticArrayInitTypeSize_1024.il",
+        "reason": "Compiler/data-only type hidden by C# decompiler"
+      },
+      {
+        "name": "<PrivateImplementationDetails>/__StaticArrayInitTypeSize=16384",
+        "originalToken": "0x2004326",
+        "file": "_MetadataOnlyIL/_PrivateImplementationDetails_/__StaticArrayInitTypeSize_16384.il",
+        "reason": "Compiler/data-only type hidden by C# decompiler"
+      },
+      {
+        "name": "<PrivateImplementationDetails>/__StaticArrayInitTypeSize=294912",
+        "originalToken": "0x2004327",
+        "file": "_MetadataOnlyIL/_PrivateImplementationDetails_/__StaticArrayInitTypeSize_294912.il",
+        "reason": "Compiler/data-only type hidden by C# decompiler"
+      }
+    ],
+    "metadataModuleTypeOmitted": 1,
+    "verifiedUnrecoveredMethodMarkers": 99040,
+    "forcedTypeExports": [
+      "Microsoft.CodeAnalysis.EmbeddedAttribute",
+      "System.Runtime.CompilerServices.IsUnmanagedAttribute",
+      "System.Runtime.CompilerServices.NullableAttribute",
+      "System.Runtime.CompilerServices.RefSafetyRulesAttribute"
+    ],
+    "forcedMemberExports": [
+      "0x06019644"
+    ],
+    "duplicateMarkerOccurrences": 0,
+    "reviewedMemberCount": 20
+  },
+  "preservedReasons": {
+    "abstract-or-interface": 4539,
+    "runtime-or-delegate": 384,
+    "pinvoke": 23
+  },
+  "decompilerLog": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\reference-sources\\20261208-012748-0f02f58b\\logs\\Assembly-CSharp.ilspy.log",
+  "rawProject": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\reference-sources\\20261208-012748-0f02f58b\\exports\\Assembly-CSharp\\Assembly-CSharp.csproj",
+  "limitations": [
+    "Dummy declarations and address annotations are reference material; behavior remains unrecovered.",
+    "ILSpy can rename identifiers that are illegal in C# and reconstruct syntax from metadata.",
+    "Forced exports may repeat wrappers. Projects are navigation material, not certified compilable.",
+    "netstandard2.1 is an IDE reference choice, not the original compiler target."
+  ],
+  "role": "mixed",
+  "originalCounts": {
+    "types": 17192,
+    "methods": 104006,
+    "fields": 88798
+  },
+  "recoveryStatus": "partially-reviewed",
+  "protectedFiles": [
+    "EFT/InventoryLogic/AmmoTemplate.cs",
+    "EFT/InventoryLogic/Item.cs",
+    "EFT/InventoryLogic/ItemTemplate.cs",
+    "EFT/InventoryLogic/Weapon.cs"
+  ],
+  "reviewedMembers": {
+    "0x06011E53": {
+      "dummyToken": "0x06011E53",
+      "sourceFile": "EFT/InventoryLogic/Item.cs",
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06011E63": {
+      "dummyToken": "0x06011E63",
+      "sourceFile": "EFT/InventoryLogic/Item.cs",
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06011E64": {
+      "dummyToken": "0x06011E64",
+      "sourceFile": "EFT/InventoryLogic/Item.cs",
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06011E6A": {
+      "dummyToken": "0x06011E6A",
+      "sourceFile": "EFT/InventoryLogic/Item.cs",
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06011E6C": {
+      "dummyToken": "0x06011E6C",
+      "sourceFile": "EFT/InventoryLogic/Item.cs",
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06011E76": {
+      "dummyToken": "0x06011E76",
+      "sourceFile": "EFT/InventoryLogic/Item.cs",
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06011C23": {
+      "dummyToken": "0x06011C23",
+      "sourceFile": "EFT/InventoryLogic/AmmoTemplate.cs",
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06011C24": {
+      "dummyToken": "0x06011C24",
+      "sourceFile": "EFT/InventoryLogic/AmmoTemplate.cs",
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06011C25": {
+      "dummyToken": "0x06011C25",
+      "sourceFile": "EFT/InventoryLogic/AmmoTemplate.cs",
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06011C26": {
+      "dummyToken": "0x06011C26",
+      "sourceFile": "EFT/InventoryLogic/AmmoTemplate.cs",
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06011C27": {
+      "dummyToken": "0x06011C27",
+      "sourceFile": "EFT/InventoryLogic/AmmoTemplate.cs",
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06011C28": {
+      "dummyToken": "0x06011C28",
+      "sourceFile": "EFT/InventoryLogic/AmmoTemplate.cs",
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06011C29": {
+      "dummyToken": "0x06011C29",
+      "sourceFile": "EFT/InventoryLogic/AmmoTemplate.cs",
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06011C2A": {
+      "dummyToken": "0x06011C2A",
+      "sourceFile": "EFT/InventoryLogic/AmmoTemplate.cs",
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06011C2F": {
+      "dummyToken": "0x06011C2F",
+      "sourceFile": "EFT/InventoryLogic/AmmoTemplate.cs",
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06012266": {
+      "dummyToken": "0x06012266",
+      "sourceFile": "EFT/InventoryLogic/Weapon.cs",
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06012276": {
+      "dummyToken": "0x06012276",
+      "sourceFile": "EFT/InventoryLogic/Weapon.cs",
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x0601227E": {
+      "dummyToken": "0x0601227E",
+      "sourceFile": "EFT/InventoryLogic/Weapon.cs",
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06011E10": {
+      "dummyToken": "0x06011E10",
+      "sourceFile": "EFT/InventoryLogic/ItemTemplate.cs",
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06011E12": {
+      "dummyToken": "0x06011E12",
+      "sourceFile": "EFT/InventoryLogic/ItemTemplate.cs",
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "status": "managed-verified"
+    }
+  }
+}

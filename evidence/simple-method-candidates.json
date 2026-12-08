@@ -1,0 +1,1821 @@
+{
+  "schemaVersion": 1,
+  "scope": "Actual main-game leaf method body recovery; read-only proposals for later source promotion",
+  "binary": {
+    "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+    "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3",
+    "sizeBytes": 129803232
+  },
+  "metadata": {
+    "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+    "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0",
+    "sizeBytes": 26858220
+  },
+  "registration": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\registration-feasibility.json",
+    "sha256": "57d34abe93209b6654abae2fbfd5c4804dadf968c9c3191e3953dd099ffd11cc",
+    "sizeBytes": 63458
+  },
+  "sourceInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_simple_methods.py",
+      "sha256": "94cea62a777a1d7e989dd10ea154b532d1cf4d6ee9d1b377df201b2fa51c9a67",
+      "sizeBytes": 13702
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_type_contracts.py",
+      "sha256": "e86caec0a280c492feab04ecee6153c995bc03673e0d7118d7f79d13c6eb7235",
+      "sizeBytes": 37495
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_registration.py",
+      "sha256": "51764729135a1c3a272e3adbee81d0c9243bee5fc9015e0d1a9da842e0b6fd6c",
+      "sizeBytes": 18592
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_metadata107.py",
+      "sha256": "e78f11bfc91f0953bf21d9eef02ee29e75f1415884fee910b35a2dbcc964249d",
+      "sizeBytes": 23121
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_runtime_startup.py",
+      "sha256": "b43b645c2ff40f529ff0d3248c02236fa17fc43d31aff6a694b714fc305f1e93",
+      "sizeBytes": 22186
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
+      "sha256": "173bbdfa15b389ef4ac6375a476c68115abd338a390ca2b357982f01234a638d",
+      "sizeBytes": 2359
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\BepInEx\\core\\Iced.dll",
+      "sha256": "f058c01321b4cdfc9b9151879e88e59571c8d0ba176fbcf95bc936a8f3d073ed",
+      "sizeBytes": 1896448
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\simple-method-candidates\\native\\decode_iced.ps1",
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5",
+      "sizeBytes": 1724
+    }
+  ],
+  "retainedDecoderOutput": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\simple-method-candidates\\native\\decoded-instructions.json",
+    "sha256": "8e44275aabd54b34f1e2bbc48b68e10170c35ad4e5e9c82769c4e58fee9425e3",
+    "sizeBytes": 6284
+  },
+  "selected": [
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "method": "get_IsEmptyStack",
+      "methodIndex": 73298,
+      "originalToken": "0x06011E53",
+      "methodFlags": 2182,
+      "returnType": {
+        "index": 41695,
+        "kind": "BOOLEAN",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17388,
+        "name": "Boolean",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "native": {
+        "rva": "0x10C4F60",
+        "va": "0x1810C4F60",
+        "fileOffset": 17578336,
+        "length": 8,
+        "bytesHex": "837924000f9ec0c3",
+        "sha256": "93c028b8c733ebb29aee96535bd0fa80953b01229c476babbea13c12d11985ee",
+        "methodPointerSlot": 73298,
+        "methodPointerFileOffset": 118544736,
+        "bodyBoundaryBasis": "Exact straight-line opcode whitelist begins at the token-selected entry and terminates with unconditional RET; no branch/call or omitted prologue.",
+        "instructions": [
+          {
+            "address": "0x1810C4F60",
+            "length": 4,
+            "text": "cmp dword ptr [rcx+24h],0",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4F64",
+            "length": 3,
+            "text": "setle al",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810C4F67",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      },
+      "pattern": {
+        "kind": "signed-zero-predicate",
+        "offset": 36,
+        "storage": "I4",
+        "length": 8
+      },
+      "field": {
+        "ownerTypeDefinitionIndex": 11966,
+        "declaringType": "EFT.InventoryLogic.Item",
+        "fieldIndex": 63491,
+        "token": "0x0400F804",
+        "name": "StackObjectsCount",
+        "type": {
+          "index": 56097,
+          "kind": "I4",
+          "attrs": "0x0006",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 17452,
+          "name": "Int32",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        },
+        "nativeOffset": 36,
+        "fieldOffsetEntryFileOffset": 95508960,
+        "fieldOffsetArrayVA": "0x185B179D0"
+      },
+      "csharpBodyProposal": "{ return StackObjectsCount <= 0; }",
+      "promotionConstraints": [],
+      "status": "native-reviewed-body-proposal; source not promoted or behavior-executed"
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "method": "get_IsContainer",
+      "methodIndex": 73314,
+      "originalToken": "0x06011E63",
+      "methodFlags": 2502,
+      "returnType": {
+        "index": 41695,
+        "kind": "BOOLEAN",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17388,
+        "name": "Boolean",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "native": {
+        "rva": "0x6C3680",
+        "va": "0x1806C3680",
+        "fileOffset": 7086208,
+        "length": 3,
+        "bytesHex": "32c0c3",
+        "sha256": "01cb47d078b4841b8408ec4fe278efa83115c6f6e101972987507d2b2b57dcf0",
+        "methodPointerSlot": 73314,
+        "methodPointerFileOffset": 118544864,
+        "bodyBoundaryBasis": "Exact straight-line opcode whitelist begins at the token-selected entry and terminates with unconditional RET; no branch/call or omitted prologue.",
+        "instructions": [
+          {
+            "address": "0x1806C3680",
+            "length": 2,
+            "text": "xor al,al",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1806C3682",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      },
+      "pattern": {
+        "kind": "constant",
+        "value": 0,
+        "storage": "BOOLEAN",
+        "length": 3
+      },
+      "field": null,
+      "csharpBodyProposal": "{ return false; }",
+      "promotionConstraints": [],
+      "status": "native-reviewed-body-proposal; source not promoted or behavior-executed"
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "method": "get_CanBePickedUp",
+      "methodIndex": 73315,
+      "originalToken": "0x06011E64",
+      "methodFlags": 2502,
+      "returnType": {
+        "index": 41695,
+        "kind": "BOOLEAN",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17388,
+        "name": "Boolean",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "native": {
+        "rva": "0x746A10",
+        "va": "0x180746A10",
+        "fileOffset": 7623696,
+        "length": 3,
+        "bytesHex": "b001c3",
+        "sha256": "e18aacce29affcdddaa5f641ac1ec12552e0fe9d066e6408941b1792818b8619",
+        "methodPointerSlot": 73315,
+        "methodPointerFileOffset": 118544872,
+        "bodyBoundaryBasis": "Exact straight-line opcode whitelist begins at the token-selected entry and terminates with unconditional RET; no branch/call or omitted prologue.",
+        "instructions": [
+          {
+            "address": "0x180746A10",
+            "length": 2,
+            "text": "mov al,1",
+            "flow": "Next"
+          },
+          {
+            "address": "0x180746A12",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      },
+      "pattern": {
+        "kind": "constant",
+        "value": 1,
+        "storage": "BOOLEAN",
+        "length": 3
+      },
+      "field": null,
+      "csharpBodyProposal": "{ return true; }",
+      "promotionConstraints": [],
+      "status": "native-reviewed-body-proposal; source not promoted or behavior-executed"
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "method": "get_ImportantForCheckSpawnedInSession",
+      "methodIndex": 73321,
+      "originalToken": "0x06011E6A",
+      "methodFlags": 2502,
+      "returnType": {
+        "index": 41695,
+        "kind": "BOOLEAN",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17388,
+        "name": "Boolean",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "native": {
+        "rva": "0x746A10",
+        "va": "0x180746A10",
+        "fileOffset": 7623696,
+        "length": 3,
+        "bytesHex": "b001c3",
+        "sha256": "e18aacce29affcdddaa5f641ac1ec12552e0fe9d066e6408941b1792818b8619",
+        "methodPointerSlot": 73321,
+        "methodPointerFileOffset": 118544920,
+        "bodyBoundaryBasis": "Exact straight-line opcode whitelist begins at the token-selected entry and terminates with unconditional RET; no branch/call or omitted prologue.",
+        "instructions": [
+          {
+            "address": "0x180746A10",
+            "length": 2,
+            "text": "mov al,1",
+            "flow": "Next"
+          },
+          {
+            "address": "0x180746A12",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      },
+      "pattern": {
+        "kind": "constant",
+        "value": 1,
+        "storage": "BOOLEAN",
+        "length": 3
+      },
+      "field": null,
+      "csharpBodyProposal": "{ return true; }",
+      "promotionConstraints": [],
+      "status": "native-reviewed-body-proposal; source not promoted or behavior-executed"
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "method": "get_Undiscardable",
+      "methodIndex": 73323,
+      "originalToken": "0x06011E6C",
+      "methodFlags": 2502,
+      "returnType": {
+        "index": 41695,
+        "kind": "BOOLEAN",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17388,
+        "name": "Boolean",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "native": {
+        "rva": "0x6C3680",
+        "va": "0x1806C3680",
+        "fileOffset": 7086208,
+        "length": 3,
+        "bytesHex": "32c0c3",
+        "sha256": "01cb47d078b4841b8408ec4fe278efa83115c6f6e101972987507d2b2b57dcf0",
+        "methodPointerSlot": 73323,
+        "methodPointerFileOffset": 118544936,
+        "bodyBoundaryBasis": "Exact straight-line opcode whitelist begins at the token-selected entry and terminates with unconditional RET; no branch/call or omitted prologue.",
+        "instructions": [
+          {
+            "address": "0x1806C3680",
+            "length": 2,
+            "text": "xor al,al",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1806C3682",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      },
+      "pattern": {
+        "kind": "constant",
+        "value": 0,
+        "storage": "BOOLEAN",
+        "length": 3
+      },
+      "field": null,
+      "csharpBodyProposal": "{ return false; }",
+      "promotionConstraints": [],
+      "status": "native-reviewed-body-proposal; source not promoted or behavior-executed"
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "method": "GetCurrentMagazine",
+      "methodIndex": 73333,
+      "originalToken": "0x06011E76",
+      "methodFlags": 454,
+      "returnType": {
+        "index": 58351,
+        "kind": "CLASS",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": false,
+        "typeDefinitionIndex": 12001,
+        "name": "Magazine",
+        "namespace": "EFT.InventoryLogic",
+        "image": "Assembly-CSharp.dll"
+      },
+      "parameters": [],
+      "native": {
+        "rva": "0x6C36F0",
+        "va": "0x1806C36F0",
+        "fileOffset": 7086320,
+        "length": 3,
+        "bytesHex": "33c0c3",
+        "sha256": "4bc724f3b1d0caf4fe369c18cba3102e6c4ea057f63fe1587e3973134a7f755e",
+        "methodPointerSlot": 73333,
+        "methodPointerFileOffset": 118545016,
+        "bodyBoundaryBasis": "Exact straight-line opcode whitelist begins at the token-selected entry and terminates with unconditional RET; no branch/call or omitted prologue.",
+        "instructions": [
+          {
+            "address": "0x1806C36F0",
+            "length": 2,
+            "text": "xor eax,eax",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1806C36F2",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      },
+      "pattern": {
+        "kind": "constant",
+        "value": 0,
+        "storage": "integer-or-reference",
+        "length": 3
+      },
+      "field": null,
+      "csharpBodyProposal": "{ return null; }",
+      "promotionConstraints": [],
+      "status": "native-reviewed-body-proposal; source not promoted or behavior-executed"
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+      "declaringTypeDefinitionIndex": 11815,
+      "method": "EFT.InventoryLogic.IExplosiveAmmoTemplate.get_FuzeArmTimeSec",
+      "methodIndex": 72738,
+      "originalToken": "0x06011C23",
+      "methodFlags": 2529,
+      "returnType": {
+        "index": 66583,
+        "kind": "R4",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17500,
+        "name": "Single",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "native": {
+        "rva": "0x1096180",
+        "va": "0x181096180",
+        "fileOffset": 17386368,
+        "length": 9,
+        "bytesHex": "f30f1081e0010000c3",
+        "sha256": "61b057041cea339b0559efc70615ce6203a24c6694340e6073481787dfdc478f",
+        "methodPointerSlot": 72738,
+        "methodPointerFileOffset": 118540256,
+        "bodyBoundaryBasis": "Exact straight-line opcode whitelist begins at the token-selected entry and terminates with unconditional RET; no branch/call or omitted prologue.",
+        "instructions": [
+          {
+            "address": "0x181096180",
+            "length": 8,
+            "text": "movss xmm0,dword ptr [rcx+1E0h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181096188",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      },
+      "pattern": {
+        "kind": "field-getter",
+        "offset": 480,
+        "storage": "R4",
+        "length": 9
+      },
+      "field": {
+        "ownerTypeDefinitionIndex": 11815,
+        "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+        "fieldIndex": 63163,
+        "token": "0x0400F6BC",
+        "name": "FuzeArmTimeSec",
+        "type": {
+          "index": 66588,
+          "kind": "R4",
+          "attrs": "0x0006",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 17500,
+          "name": "Single",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        },
+        "nativeOffset": 480,
+        "fieldOffsetEntryFileOffset": 95511308,
+        "fieldOffsetArrayVA": "0x185B18280"
+      },
+      "csharpBodyProposal": "{ return FuzeArmTimeSec; }",
+      "promotionConstraints": [],
+      "status": "native-reviewed-body-proposal; source not promoted or behavior-executed"
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+      "declaringTypeDefinitionIndex": 11815,
+      "method": "EFT.InventoryLogic.IExplosiveAmmoTemplate.get_MinExplosionDistance",
+      "methodIndex": 72739,
+      "originalToken": "0x06011C24",
+      "methodFlags": 2529,
+      "returnType": {
+        "index": 66583,
+        "kind": "R4",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17500,
+        "name": "Single",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "native": {
+        "rva": "0x1096190",
+        "va": "0x181096190",
+        "fileOffset": 17386384,
+        "length": 9,
+        "bytesHex": "f30f1081e4010000c3",
+        "sha256": "7ad48333a5535dd55cad6dfb43ab2977c80bc88fe90bfeefbfe274724eedc01d",
+        "methodPointerSlot": 72739,
+        "methodPointerFileOffset": 118540264,
+        "bodyBoundaryBasis": "Exact straight-line opcode whitelist begins at the token-selected entry and terminates with unconditional RET; no branch/call or omitted prologue.",
+        "instructions": [
+          {
+            "address": "0x181096190",
+            "length": 8,
+            "text": "movss xmm0,dword ptr [rcx+1E4h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181096198",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      },
+      "pattern": {
+        "kind": "field-getter",
+        "offset": 484,
+        "storage": "R4",
+        "length": 9
+      },
+      "field": {
+        "ownerTypeDefinitionIndex": 11815,
+        "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+        "fieldIndex": 63164,
+        "token": "0x0400F6BD",
+        "name": "MinExplosionDistance",
+        "type": {
+          "index": 66588,
+          "kind": "R4",
+          "attrs": "0x0006",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 17500,
+          "name": "Single",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        },
+        "nativeOffset": 484,
+        "fieldOffsetEntryFileOffset": 95511312,
+        "fieldOffsetArrayVA": "0x185B18280"
+      },
+      "csharpBodyProposal": "{ return MinExplosionDistance; }",
+      "promotionConstraints": [],
+      "status": "native-reviewed-body-proposal; source not promoted or behavior-executed"
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+      "declaringTypeDefinitionIndex": 11815,
+      "method": "EFT.InventoryLogic.IExplosiveAmmoTemplate.get_MaxExplosionDistance",
+      "methodIndex": 72740,
+      "originalToken": "0x06011C25",
+      "methodFlags": 2529,
+      "returnType": {
+        "index": 66583,
+        "kind": "R4",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17500,
+        "name": "Single",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "native": {
+        "rva": "0x10961A0",
+        "va": "0x1810961A0",
+        "fileOffset": 17386400,
+        "length": 9,
+        "bytesHex": "f30f1081e8010000c3",
+        "sha256": "abe692c66a88f50453b77c9e4a7650769f21414e2f48c5eb2a605196ab1bab69",
+        "methodPointerSlot": 72740,
+        "methodPointerFileOffset": 118540272,
+        "bodyBoundaryBasis": "Exact straight-line opcode whitelist begins at the token-selected entry and terminates with unconditional RET; no branch/call or omitted prologue.",
+        "instructions": [
+          {
+            "address": "0x1810961A0",
+            "length": 8,
+            "text": "movss xmm0,dword ptr [rcx+1E8h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810961A8",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      },
+      "pattern": {
+        "kind": "field-getter",
+        "offset": 488,
+        "storage": "R4",
+        "length": 9
+      },
+      "field": {
+        "ownerTypeDefinitionIndex": 11815,
+        "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+        "fieldIndex": 63165,
+        "token": "0x0400F6BE",
+        "name": "MaxExplosionDistance",
+        "type": {
+          "index": 66588,
+          "kind": "R4",
+          "attrs": "0x0006",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 17500,
+          "name": "Single",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        },
+        "nativeOffset": 488,
+        "fieldOffsetEntryFileOffset": 95511316,
+        "fieldOffsetArrayVA": "0x185B18280"
+      },
+      "csharpBodyProposal": "{ return MaxExplosionDistance; }",
+      "promotionConstraints": [],
+      "status": "native-reviewed-body-proposal; source not promoted or behavior-executed"
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+      "declaringTypeDefinitionIndex": 11815,
+      "method": "EFT.InventoryLogic.IExplosiveAmmoTemplate.get_FragmentsCount",
+      "methodIndex": 72741,
+      "originalToken": "0x06011C26",
+      "methodFlags": 2529,
+      "returnType": {
+        "index": 56092,
+        "kind": "I4",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17452,
+        "name": "Int32",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "native": {
+        "rva": "0x10961B0",
+        "va": "0x1810961B0",
+        "fileOffset": 17386416,
+        "length": 7,
+        "bytesHex": "8b81ec010000c3",
+        "sha256": "2669ac3fe924244b9ff4f23f541349f6e088f6fef092ab85bf1ae7374e6f325d",
+        "methodPointerSlot": 72741,
+        "methodPointerFileOffset": 118540280,
+        "bodyBoundaryBasis": "Exact straight-line opcode whitelist begins at the token-selected entry and terminates with unconditional RET; no branch/call or omitted prologue.",
+        "instructions": [
+          {
+            "address": "0x1810961B0",
+            "length": 6,
+            "text": "mov eax,[rcx+1ECh]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810961B6",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      },
+      "pattern": {
+        "kind": "field-getter",
+        "offset": 492,
+        "storage": "I4",
+        "length": 7
+      },
+      "field": {
+        "ownerTypeDefinitionIndex": 11815,
+        "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+        "fieldIndex": 63166,
+        "token": "0x0400F6BF",
+        "name": "FragmentsCount",
+        "type": {
+          "index": 56097,
+          "kind": "I4",
+          "attrs": "0x0006",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 17452,
+          "name": "Int32",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        },
+        "nativeOffset": 492,
+        "fieldOffsetEntryFileOffset": 95511320,
+        "fieldOffsetArrayVA": "0x185B18280"
+      },
+      "csharpBodyProposal": "{ return FragmentsCount; }",
+      "promotionConstraints": [],
+      "status": "native-reviewed-body-proposal; source not promoted or behavior-executed"
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+      "declaringTypeDefinitionIndex": 11815,
+      "method": "EFT.InventoryLogic.IExplosiveAmmoTemplate.get_FragmentType",
+      "methodIndex": 72742,
+      "originalToken": "0x06011C27",
+      "methodFlags": 2529,
+      "returnType": {
+        "index": 67908,
+        "kind": "STRING",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": false,
+        "typeDefinitionIndex": 17339,
+        "name": "String",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "native": {
+        "rva": "0x809DD0",
+        "va": "0x180809DD0",
+        "fileOffset": 8423376,
+        "length": 8,
+        "bytesHex": "488b81f0010000c3",
+        "sha256": "c93b8fa27136dd17e16f3bcf44f8ff519d3affc2ed7021786a9f467c29935ae2",
+        "methodPointerSlot": 72742,
+        "methodPointerFileOffset": 118540288,
+        "bodyBoundaryBasis": "Exact straight-line opcode whitelist begins at the token-selected entry and terminates with unconditional RET; no branch/call or omitted prologue.",
+        "instructions": [
+          {
+            "address": "0x180809DD0",
+            "length": 7,
+            "text": "mov rax,[rcx+1F0h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x180809DD7",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      },
+      "pattern": {
+        "kind": "field-getter",
+        "offset": 496,
+        "storage": "reference",
+        "length": 8
+      },
+      "field": {
+        "ownerTypeDefinitionIndex": 11815,
+        "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+        "fieldIndex": 63167,
+        "token": "0x0400F6C0",
+        "name": "FragmentType",
+        "type": {
+          "index": 67913,
+          "kind": "STRING",
+          "attrs": "0x0006",
+          "byref": false,
+          "valuetype": false,
+          "typeDefinitionIndex": 17339,
+          "name": "String",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        },
+        "nativeOffset": 496,
+        "fieldOffsetEntryFileOffset": 95511324,
+        "fieldOffsetArrayVA": "0x185B18280"
+      },
+      "csharpBodyProposal": "{ return FragmentType; }",
+      "promotionConstraints": [],
+      "status": "native-reviewed-body-proposal; source not promoted or behavior-executed"
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+      "declaringTypeDefinitionIndex": 11815,
+      "method": "EFT.InventoryLogic.IExplosiveAmmoTemplate.get_ExplosionType",
+      "methodIndex": 72743,
+      "originalToken": "0x06011C28",
+      "methodFlags": 2529,
+      "returnType": {
+        "index": 67908,
+        "kind": "STRING",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": false,
+        "typeDefinitionIndex": 17339,
+        "name": "String",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "native": {
+        "rva": "0x809E40",
+        "va": "0x180809E40",
+        "fileOffset": 8423488,
+        "length": 8,
+        "bytesHex": "488b81f8010000c3",
+        "sha256": "1b35233ea2c535e9b95e55c628c7106b3b6af3712eac407ea464b5352971104b",
+        "methodPointerSlot": 72743,
+        "methodPointerFileOffset": 118540296,
+        "bodyBoundaryBasis": "Exact straight-line opcode whitelist begins at the token-selected entry and terminates with unconditional RET; no branch/call or omitted prologue.",
+        "instructions": [
+          {
+            "address": "0x180809E40",
+            "length": 7,
+            "text": "mov rax,[rcx+1F8h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x180809E47",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      },
+      "pattern": {
+        "kind": "field-getter",
+        "offset": 504,
+        "storage": "reference",
+        "length": 8
+      },
+      "field": {
+        "ownerTypeDefinitionIndex": 11815,
+        "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+        "fieldIndex": 63168,
+        "token": "0x0400F6C1",
+        "name": "ExplosionType",
+        "type": {
+          "index": 67913,
+          "kind": "STRING",
+          "attrs": "0x0006",
+          "byref": false,
+          "valuetype": false,
+          "typeDefinitionIndex": 17339,
+          "name": "String",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        },
+        "nativeOffset": 504,
+        "fieldOffsetEntryFileOffset": 95511328,
+        "fieldOffsetArrayVA": "0x185B18280"
+      },
+      "csharpBodyProposal": "{ return ExplosionType; }",
+      "promotionConstraints": [],
+      "status": "native-reviewed-body-proposal; source not promoted or behavior-executed"
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+      "declaringTypeDefinitionIndex": 11815,
+      "method": "EFT.InventoryLogic.IExplosiveAmmoTemplate.get_ExplosionStrength",
+      "methodIndex": 72744,
+      "originalToken": "0x06011C29",
+      "methodFlags": 2529,
+      "returnType": {
+        "index": 66583,
+        "kind": "R4",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17500,
+        "name": "Single",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "native": {
+        "rva": "0x10961C0",
+        "va": "0x1810961C0",
+        "fileOffset": 17386432,
+        "length": 9,
+        "bytesHex": "f30f108104020000c3",
+        "sha256": "751341ab0a5baa77786949abc280cde2eba07ba040c7dddda8ca3b3eae9aad04",
+        "methodPointerSlot": 72744,
+        "methodPointerFileOffset": 118540304,
+        "bodyBoundaryBasis": "Exact straight-line opcode whitelist begins at the token-selected entry and terminates with unconditional RET; no branch/call or omitted prologue.",
+        "instructions": [
+          {
+            "address": "0x1810961C0",
+            "length": 8,
+            "text": "movss xmm0,dword ptr [rcx+204h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1810961C8",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      },
+      "pattern": {
+        "kind": "field-getter",
+        "offset": 516,
+        "storage": "R4",
+        "length": 9
+      },
+      "field": {
+        "ownerTypeDefinitionIndex": 11815,
+        "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+        "fieldIndex": 63170,
+        "token": "0x0400F6C3",
+        "name": "ExplosionStrength",
+        "type": {
+          "index": 66588,
+          "kind": "R4",
+          "attrs": "0x0006",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 17500,
+          "name": "Single",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        },
+        "nativeOffset": 516,
+        "fieldOffsetEntryFileOffset": 95511336,
+        "fieldOffsetArrayVA": "0x185B18280"
+      },
+      "csharpBodyProposal": "{ return ExplosionStrength; }",
+      "promotionConstraints": [],
+      "status": "native-reviewed-body-proposal; source not promoted or behavior-executed"
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+      "declaringTypeDefinitionIndex": 11815,
+      "method": "EFT.InventoryLogic.IExplosiveAmmoTemplate.get_ShowHitEffectOnExplode",
+      "methodIndex": 72745,
+      "originalToken": "0x06011C2A",
+      "methodFlags": 2529,
+      "returnType": {
+        "index": 41695,
+        "kind": "BOOLEAN",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17388,
+        "name": "Boolean",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "native": {
+        "rva": "0xB80B80",
+        "va": "0x180B80B80",
+        "fileOffset": 12055936,
+        "length": 8,
+        "bytesHex": "0fb68100020000c3",
+        "sha256": "47103cbd0b91701995a78f6889ddd795543c3742692a7e80fad9b8b6ad3e9aaf",
+        "methodPointerSlot": 72745,
+        "methodPointerFileOffset": 118540312,
+        "bodyBoundaryBasis": "Exact straight-line opcode whitelist begins at the token-selected entry and terminates with unconditional RET; no branch/call or omitted prologue.",
+        "instructions": [
+          {
+            "address": "0x180B80B80",
+            "length": 7,
+            "text": "movzx eax,byte ptr [rcx+200h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x180B80B87",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      },
+      "pattern": {
+        "kind": "field-getter",
+        "offset": 512,
+        "storage": "U1",
+        "length": 8
+      },
+      "field": {
+        "ownerTypeDefinitionIndex": 11815,
+        "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+        "fieldIndex": 63169,
+        "token": "0x0400F6C2",
+        "name": "ShowHitEffectOnExplode",
+        "type": {
+          "index": 41700,
+          "kind": "BOOLEAN",
+          "attrs": "0x0006",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 17388,
+          "name": "Boolean",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        },
+        "nativeOffset": 512,
+        "fieldOffsetEntryFileOffset": 95511332,
+        "fieldOffsetArrayVA": "0x185B18280"
+      },
+      "csharpBodyProposal": "{ return ShowHitEffectOnExplode; }",
+      "promotionConstraints": [],
+      "status": "native-reviewed-body-proposal; source not promoted or behavior-executed"
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+      "declaringTypeDefinitionIndex": 11815,
+      "method": "get_AirDropTemplateId",
+      "methodIndex": 72750,
+      "originalToken": "0x06011C2F",
+      "methodFlags": 2182,
+      "returnType": {
+        "index": 67908,
+        "kind": "STRING",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": false,
+        "typeDefinitionIndex": 17339,
+        "name": "String",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "native": {
+        "rva": "0x80A460",
+        "va": "0x18080A460",
+        "fileOffset": 8425056,
+        "length": 8,
+        "bytesHex": "488b8168020000c3",
+        "sha256": "fe12b2a2b30a39a2cac2f3a9c15eab8495e8a7438b5945d8b2c6ef15c424595f",
+        "methodPointerSlot": 72750,
+        "methodPointerFileOffset": 118540352,
+        "bodyBoundaryBasis": "Exact straight-line opcode whitelist begins at the token-selected entry and terminates with unconditional RET; no branch/call or omitted prologue.",
+        "instructions": [
+          {
+            "address": "0x18080A460",
+            "length": 7,
+            "text": "mov rax,[rcx+268h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x18080A467",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      },
+      "pattern": {
+        "kind": "field-getter",
+        "offset": 616,
+        "storage": "reference",
+        "length": 8
+      },
+      "field": {
+        "ownerTypeDefinitionIndex": 11815,
+        "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+        "fieldIndex": 63189,
+        "token": "0x0400F6D6",
+        "name": "airDropTemplateId",
+        "type": {
+          "index": 67913,
+          "kind": "STRING",
+          "attrs": "0x0006",
+          "byref": false,
+          "valuetype": false,
+          "typeDefinitionIndex": 17339,
+          "name": "String",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        },
+        "nativeOffset": 616,
+        "fieldOffsetEntryFileOffset": 95511412,
+        "fieldOffsetArrayVA": "0x185B18280"
+      },
+      "csharpBodyProposal": "{ return airDropTemplateId; }",
+      "promotionConstraints": [],
+      "status": "native-reviewed-body-proposal; source not promoted or behavior-executed"
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Weapon",
+      "declaringTypeDefinitionIndex": 12148,
+      "method": "get_OpticCalibrationPointsForAll",
+      "methodIndex": 74341,
+      "originalToken": "0x06012266",
+      "methodFlags": 2182,
+      "returnType": {
+        "index": 37433,
+        "kind": "SZARRAY",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": false,
+        "element": {
+          "index": 71377,
+          "kind": "VALUETYPE",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 23569,
+          "name": "Vector3",
+          "namespace": "UnityEngine",
+          "image": "UnityEngine.CoreModule.dll"
+        }
+      },
+      "parameters": [],
+      "native": {
+        "rva": "0x722C30",
+        "va": "0x180722C30",
+        "fileOffset": 7476784,
+        "length": 8,
+        "bytesHex": "488b81b8000000c3",
+        "sha256": "346cba25b453e2bfc40daf3906e7fd110bab20343fbc26559f57f4353a6be89f",
+        "methodPointerSlot": 74341,
+        "methodPointerFileOffset": 118553080,
+        "bodyBoundaryBasis": "Exact straight-line opcode whitelist begins at the token-selected entry and terminates with unconditional RET; no branch/call or omitted prologue.",
+        "instructions": [
+          {
+            "address": "0x180722C30",
+            "length": 7,
+            "text": "mov rax,[rcx+0B8h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x180722C37",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      },
+      "pattern": {
+        "kind": "field-getter",
+        "offset": 184,
+        "storage": "reference",
+        "length": 8
+      },
+      "field": {
+        "ownerTypeDefinitionIndex": 12148,
+        "declaringType": "EFT.InventoryLogic.Weapon",
+        "fieldIndex": 64026,
+        "token": "0x0400FA1B",
+        "name": "_opticCalibrationPoints",
+        "type": {
+          "index": 37434,
+          "kind": "SZARRAY",
+          "attrs": "0x0001",
+          "byref": false,
+          "valuetype": false,
+          "element": {
+            "index": 71377,
+            "kind": "VALUETYPE",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 23569,
+            "name": "Vector3",
+            "namespace": "UnityEngine",
+            "image": "UnityEngine.CoreModule.dll"
+          }
+        },
+        "nativeOffset": 184,
+        "fieldOffsetEntryFileOffset": 95616888,
+        "fieldOffsetArrayVA": "0x185B31F50"
+      },
+      "csharpBodyProposal": "{ return _opticCalibrationPoints; }",
+      "promotionConstraints": [],
+      "status": "native-reviewed-body-proposal; source not promoted or behavior-executed"
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Weapon",
+      "declaringTypeDefinitionIndex": 12148,
+      "method": "EFT.InventoryLogic.IWeapon.get_IsUnderbarrelWeapon",
+      "methodIndex": 74357,
+      "originalToken": "0x06012276",
+      "methodFlags": 2529,
+      "returnType": {
+        "index": 41695,
+        "kind": "BOOLEAN",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17388,
+        "name": "Boolean",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "native": {
+        "rva": "0x6C3680",
+        "va": "0x1806C3680",
+        "fileOffset": 7086208,
+        "length": 3,
+        "bytesHex": "32c0c3",
+        "sha256": "01cb47d078b4841b8408ec4fe278efa83115c6f6e101972987507d2b2b57dcf0",
+        "methodPointerSlot": 74357,
+        "methodPointerFileOffset": 118553208,
+        "bodyBoundaryBasis": "Exact straight-line opcode whitelist begins at the token-selected entry and terminates with unconditional RET; no branch/call or omitted prologue.",
+        "instructions": [
+          {
+            "address": "0x1806C3680",
+            "length": 2,
+            "text": "xor al,al",
+            "flow": "Next"
+          },
+          {
+            "address": "0x1806C3682",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      },
+      "pattern": {
+        "kind": "constant",
+        "value": 0,
+        "storage": "BOOLEAN",
+        "length": 3
+      },
+      "field": null,
+      "csharpBodyProposal": "{ return false; }",
+      "promotionConstraints": [],
+      "status": "native-reviewed-body-proposal; source not promoted or behavior-executed"
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Weapon",
+      "declaringTypeDefinitionIndex": 12148,
+      "method": "get_CanLoadAmmo",
+      "methodIndex": 74365,
+      "originalToken": "0x0601227E",
+      "methodFlags": 2502,
+      "returnType": {
+        "index": 41695,
+        "kind": "BOOLEAN",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17388,
+        "name": "Boolean",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "native": {
+        "rva": "0x746A10",
+        "va": "0x180746A10",
+        "fileOffset": 7623696,
+        "length": 3,
+        "bytesHex": "b001c3",
+        "sha256": "e18aacce29affcdddaa5f641ac1ec12552e0fe9d066e6408941b1792818b8619",
+        "methodPointerSlot": 74365,
+        "methodPointerFileOffset": 118553272,
+        "bodyBoundaryBasis": "Exact straight-line opcode whitelist begins at the token-selected entry and terminates with unconditional RET; no branch/call or omitted prologue.",
+        "instructions": [
+          {
+            "address": "0x180746A10",
+            "length": 2,
+            "text": "mov al,1",
+            "flow": "Next"
+          },
+          {
+            "address": "0x180746A12",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      },
+      "pattern": {
+        "kind": "constant",
+        "value": 1,
+        "storage": "BOOLEAN",
+        "length": 3
+      },
+      "field": null,
+      "csharpBodyProposal": "{ return true; }",
+      "promotionConstraints": [],
+      "status": "native-reviewed-body-proposal; source not promoted or behavior-executed"
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.ItemTemplate",
+      "declaringTypeDefinitionIndex": 11955,
+      "method": "EFT.InventoryLogic.IUnlootableComponentTemplate.get_SlotName",
+      "methodIndex": 73231,
+      "originalToken": "0x06011E10",
+      "methodFlags": 2529,
+      "returnType": {
+        "index": 67908,
+        "kind": "STRING",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": false,
+        "typeDefinitionIndex": 17339,
+        "name": "String",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "native": {
+        "rva": "0x702D70",
+        "va": "0x180702D70",
+        "fileOffset": 7346032,
+        "length": 8,
+        "bytesHex": "488b81d0000000c3",
+        "sha256": "9170aa794f3dcc7d2c0c0aea0d6ed6f670f6a0993345a7118fe30988d5280f15",
+        "methodPointerSlot": 73231,
+        "methodPointerFileOffset": 118544200,
+        "bodyBoundaryBasis": "Exact straight-line opcode whitelist begins at the token-selected entry and terminates with unconditional RET; no branch/call or omitted prologue.",
+        "instructions": [
+          {
+            "address": "0x180702D70",
+            "length": 7,
+            "text": "mov rax,[rcx+0D0h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x180702D77",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      },
+      "pattern": {
+        "kind": "field-getter",
+        "offset": 208,
+        "storage": "reference",
+        "length": 8
+      },
+      "field": {
+        "ownerTypeDefinitionIndex": 11955,
+        "declaringType": "EFT.InventoryLogic.ItemTemplate",
+        "fieldIndex": 63468,
+        "token": "0x0400F7ED",
+        "name": "UnlootableFromSlot",
+        "type": {
+          "index": 67913,
+          "kind": "STRING",
+          "attrs": "0x0006",
+          "byref": false,
+          "valuetype": false,
+          "typeDefinitionIndex": 17339,
+          "name": "String",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        },
+        "nativeOffset": 208,
+        "fieldOffsetEntryFileOffset": 95509680,
+        "fieldOffsetArrayVA": "0x185B17C00"
+      },
+      "csharpBodyProposal": "{ return UnlootableFromSlot; }",
+      "promotionConstraints": [],
+      "status": "native-reviewed-body-proposal; source not promoted or behavior-executed"
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.ItemTemplate",
+      "declaringTypeDefinitionIndex": 11955,
+      "method": "EFT.InventoryLogic.IAnimationVariantsComponentTemplate.get_AnimationVariantsNumber",
+      "methodIndex": 73233,
+      "originalToken": "0x06011E12",
+      "methodFlags": 2529,
+      "returnType": {
+        "index": 56092,
+        "kind": "I4",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17452,
+        "name": "Int32",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "native": {
+        "rva": "0x729970",
+        "va": "0x180729970",
+        "fileOffset": 7504752,
+        "length": 7,
+        "bytesHex": "8b81b8000000c3",
+        "sha256": "ef0b605862af9160bd381e1b35099dc8320180c4021b7833923764bc65c4a83f",
+        "methodPointerSlot": 73233,
+        "methodPointerFileOffset": 118544216,
+        "bodyBoundaryBasis": "Exact straight-line opcode whitelist begins at the token-selected entry and terminates with unconditional RET; no branch/call or omitted prologue.",
+        "instructions": [
+          {
+            "address": "0x180729970",
+            "length": 6,
+            "text": "mov eax,[rcx+0B8h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x180729976",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      },
+      "pattern": {
+        "kind": "field-getter",
+        "offset": 184,
+        "storage": "I4",
+        "length": 7
+      },
+      "field": {
+        "ownerTypeDefinitionIndex": 11955,
+        "declaringType": "EFT.InventoryLogic.ItemTemplate",
+        "fieldIndex": 63458,
+        "token": "0x0400F7E3",
+        "name": "AnimationVariantsNumber",
+        "type": {
+          "index": 56097,
+          "kind": "I4",
+          "attrs": "0x0006",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 17452,
+          "name": "Int32",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        },
+        "nativeOffset": 184,
+        "fieldOffsetEntryFileOffset": 95509640,
+        "fieldOffsetArrayVA": "0x185B17C00"
+      },
+      "csharpBodyProposal": "{ return AnimationVariantsNumber; }",
+      "promotionConstraints": [],
+      "status": "native-reviewed-body-proposal; source not promoted or behavior-executed"
+    }
+  ],
+  "deferredCompilerFieldExamples": [
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "method": "get_Id",
+      "methodIndex": 73306,
+      "originalToken": "0x06011E5B",
+      "methodFlags": 2182,
+      "returnType": {
+        "index": 67908,
+        "kind": "STRING",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": false,
+        "typeDefinitionIndex": 17339,
+        "name": "String",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "native": {
+        "rva": "0x78C440",
+        "va": "0x18078C440",
+        "fileOffset": 7908928,
+        "length": 5,
+        "bytesHex": "488b4130c3",
+        "sha256": "efbd103662ccda4c0f468ab461257f1b371879ef59acc4189da3ceb1394859cc",
+        "methodPointerSlot": 73306,
+        "methodPointerFileOffset": 118544800,
+        "bodyBoundaryBasis": "Exact straight-line opcode whitelist begins at the token-selected entry and terminates with unconditional RET; no branch/call or omitted prologue."
+      },
+      "pattern": {
+        "kind": "field-getter",
+        "offset": 48,
+        "storage": "reference",
+        "length": 5
+      },
+      "field": {
+        "ownerTypeDefinitionIndex": 11966,
+        "declaringType": "EFT.InventoryLogic.Item",
+        "fieldIndex": 63494,
+        "token": "0x0400F807",
+        "name": "<Id>k__BackingField",
+        "type": {
+          "index": 67917,
+          "kind": "STRING",
+          "attrs": "0x0021",
+          "byref": false,
+          "valuetype": false,
+          "typeDefinitionIndex": 17339,
+          "name": "String",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        },
+        "nativeOffset": 48,
+        "fieldOffsetEntryFileOffset": 95508972,
+        "fieldOffsetArrayVA": "0x185B179D0"
+      },
+      "csharpBodyProposal": null,
+      "promotionConstraints": [
+        "Compiler-owned backing-field identifier cannot be written directly in ordinary C#; preserve the corresponding property and unrecovered constructor/setter behavior."
+      ],
+      "status": "native-reviewed-body-proposal; source not promoted or behavior-executed"
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "method": "get_CurrentAddress",
+      "methodIndex": 73309,
+      "originalToken": "0x06011E5E",
+      "methodFlags": 2182,
+      "returnType": {
+        "index": 56528,
+        "kind": "CLASS",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": false,
+        "typeDefinitionIndex": 12366,
+        "name": "ItemAddress",
+        "namespace": "EFT.InventoryLogic",
+        "image": "Assembly-CSharp.dll"
+      },
+      "parameters": [],
+      "native": {
+        "rva": "0x7226E0",
+        "va": "0x1807226E0",
+        "fileOffset": 7475424,
+        "length": 5,
+        "bytesHex": "488b4150c3",
+        "sha256": "348f66ab6477e09117e6c12cb0678a98b055b77b3de62353f9326ab99e0c27f9",
+        "methodPointerSlot": 73309,
+        "methodPointerFileOffset": 118544824,
+        "bodyBoundaryBasis": "Exact straight-line opcode whitelist begins at the token-selected entry and terminates with unconditional RET; no branch/call or omitted prologue."
+      },
+      "pattern": {
+        "kind": "field-getter",
+        "offset": 80,
+        "storage": "reference",
+        "length": 5
+      },
+      "field": {
+        "ownerTypeDefinitionIndex": 11966,
+        "declaringType": "EFT.InventoryLogic.Item",
+        "fieldIndex": 63498,
+        "token": "0x0400F80B",
+        "name": "<CurrentAddress>k__BackingField",
+        "type": {
+          "index": 56529,
+          "kind": "CLASS",
+          "attrs": "0x0001",
+          "byref": false,
+          "valuetype": false,
+          "typeDefinitionIndex": 12366,
+          "name": "ItemAddress",
+          "namespace": "EFT.InventoryLogic",
+          "image": "Assembly-CSharp.dll"
+        },
+        "nativeOffset": 80,
+        "fieldOffsetEntryFileOffset": 95508988,
+        "fieldOffsetArrayVA": "0x185B179D0"
+      },
+      "csharpBodyProposal": null,
+      "promotionConstraints": [
+        "Compiler-owned backing-field identifier cannot be written directly in ordinary C#; preserve the corresponding property and unrecovered constructor/setter behavior."
+      ],
+      "status": "native-reviewed-body-proposal; source not promoted or behavior-executed"
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "method": "get_Template",
+      "methodIndex": 73313,
+      "originalToken": "0x06011E62",
+      "methodFlags": 2502,
+      "returnType": {
+        "index": 56652,
+        "kind": "CLASS",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": false,
+        "typeDefinitionIndex": 11955,
+        "name": "ItemTemplate",
+        "namespace": "EFT.InventoryLogic",
+        "image": "Assembly-CSharp.dll"
+      },
+      "parameters": [],
+      "native": {
+        "rva": "0x7227C0",
+        "va": "0x1807227C0",
+        "fileOffset": 7475648,
+        "length": 5,
+        "bytesHex": "488b4160c3",
+        "sha256": "ca3aab76b94acd7081ad378320443ef2f9a4c3551ec59cde6a86c27d7062522a",
+        "methodPointerSlot": 73313,
+        "methodPointerFileOffset": 118544856,
+        "bodyBoundaryBasis": "Exact straight-line opcode whitelist begins at the token-selected entry and terminates with unconditional RET; no branch/call or omitted prologue."
+      },
+      "pattern": {
+        "kind": "field-getter",
+        "offset": 96,
+        "storage": "reference",
+        "length": 5
+      },
+      "field": {
+        "ownerTypeDefinitionIndex": 11966,
+        "declaringType": "EFT.InventoryLogic.Item",
+        "fieldIndex": 63500,
+        "token": "0x0400F80D",
+        "name": "<Template>k__BackingField",
+        "type": {
+          "index": 56655,
+          "kind": "CLASS",
+          "attrs": "0x0021",
+          "byref": false,
+          "valuetype": false,
+          "typeDefinitionIndex": 11955,
+          "name": "ItemTemplate",
+          "namespace": "EFT.InventoryLogic",
+          "image": "Assembly-CSharp.dll"
+        },
+        "nativeOffset": 96,
+        "fieldOffsetEntryFileOffset": 95508996,
+        "fieldOffsetArrayVA": "0x185B179D0"
+      },
+      "csharpBodyProposal": null,
+      "promotionConstraints": [
+        "Compiler-owned backing-field identifier cannot be written directly in ordinary C#; preserve the corresponding property and unrecovered constructor/setter behavior."
+      ],
+      "status": "native-reviewed-body-proposal; source not promoted or behavior-executed"
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "method": "get_SpawnedInSession",
+      "methodIndex": 73318,
+      "originalToken": "0x06011E67",
+      "methodFlags": 2502,
+      "returnType": {
+        "index": 41695,
+        "kind": "BOOLEAN",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17388,
+        "name": "Boolean",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "native": {
+        "rva": "0x714AA0",
+        "va": "0x180714AA0",
+        "fileOffset": 7419040,
+        "length": 5,
+        "bytesHex": "0fb64168c3",
+        "sha256": "46659b97ad030186e12fee137bc5d09a6cc17300a4f33225c4c8ecbd03ee9e81",
+        "methodPointerSlot": 73318,
+        "methodPointerFileOffset": 118544896,
+        "bodyBoundaryBasis": "Exact straight-line opcode whitelist begins at the token-selected entry and terminates with unconditional RET; no branch/call or omitted prologue."
+      },
+      "pattern": {
+        "kind": "field-getter",
+        "offset": 104,
+        "storage": "U1",
+        "length": 5
+      },
+      "field": {
+        "ownerTypeDefinitionIndex": 11966,
+        "declaringType": "EFT.InventoryLogic.Item",
+        "fieldIndex": 63501,
+        "token": "0x0400F80E",
+        "name": "<SpawnedInSession>k__BackingField",
+        "type": {
+          "index": 41696,
+          "kind": "BOOLEAN",
+          "attrs": "0x0001",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 17388,
+          "name": "Boolean",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        },
+        "nativeOffset": 104,
+        "fieldOffsetEntryFileOffset": 95509000,
+        "fieldOffsetArrayVA": "0x185B179D0"
+      },
+      "csharpBodyProposal": null,
+      "promotionConstraints": [
+        "Compiler-owned backing-field identifier cannot be written directly in ordinary C#; preserve the corresponding property and unrecovered constructor/setter behavior."
+      ],
+      "status": "native-reviewed-body-proposal; source not promoted or behavior-executed"
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "method": "set_SpawnedInSession",
+      "methodIndex": 73319,
+      "originalToken": "0x06011E68",
+      "methodFlags": 2502,
+      "returnType": {
+        "index": 71712,
+        "kind": "VOID",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17543,
+        "name": "Void",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [
+        {
+          "nameIndex": 97,
+          "token": 134273701,
+          "typeIndex": 41695,
+          "name": "value",
+          "type": {
+            "index": 41695,
+            "kind": "BOOLEAN",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17388,
+            "name": "Boolean",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          }
+        }
+      ],
+      "native": {
+        "rva": "0x10C6AA0",
+        "va": "0x1810C6AA0",
+        "fileOffset": 17585312,
+        "length": 4,
+        "bytesHex": "885168c3",
+        "sha256": "748e99aaf8e70c9ad89d020763f8169998410c5e93a606e3a2cd1809461023bb",
+        "methodPointerSlot": 73319,
+        "methodPointerFileOffset": 118544904,
+        "bodyBoundaryBasis": "Exact straight-line opcode whitelist begins at the token-selected entry and terminates with unconditional RET; no branch/call or omitted prologue."
+      },
+      "pattern": {
+        "kind": "field-setter",
+        "offset": 104,
+        "storage": "U1",
+        "length": 4
+      },
+      "field": {
+        "ownerTypeDefinitionIndex": 11966,
+        "declaringType": "EFT.InventoryLogic.Item",
+        "fieldIndex": 63501,
+        "token": "0x0400F80E",
+        "name": "<SpawnedInSession>k__BackingField",
+        "type": {
+          "index": 41696,
+          "kind": "BOOLEAN",
+          "attrs": "0x0001",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 17388,
+          "name": "Boolean",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        },
+        "nativeOffset": 104,
+        "fieldOffsetEntryFileOffset": 95509000,
+        "fieldOffsetArrayVA": "0x185B179D0"
+      },
+      "csharpBodyProposal": null,
+      "promotionConstraints": [
+        "Compiler-owned backing-field identifier cannot be written directly in ordinary C#; preserve the corresponding property and unrecovered constructor/setter behavior."
+      ],
+      "status": "native-reviewed-body-proposal; source not promoted or behavior-executed"
+    }
+  ],
+  "summary": {
+    "scannedOrdinaryInstanceMethods": 2068,
+    "eligibleBodyProposals": 253,
+    "selectedBodyProposals": 20,
+    "deferredFieldBodies": 116
+  },
+  "limitations": [
+    "Only EFT.InventoryLogic non-generic ordinary instance types were scanned; this is not a whole-game negative search.",
+    "Native opcode semantics and metadata/field pairing establish static body proposals, not observations of original execution.",
+    "A method body does not implement its declaring type or dependency closure; existing unrecovered APIs and constructors must be preserved when promoting it.",
+    "Shared native addresses may serve many methods; each candidate is independently identified by its original metadata token/module slot.",
+    "No source files, game files, generated reference project, Unity build, native player, or service state was changed."
+  ]
+}

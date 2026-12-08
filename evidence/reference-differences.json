@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "evidenceKind": "Ordinary Python static byte comparison; not REA Evidence.",
+  "native": {
+    "current": {
+      "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+      "bytes": 129803232,
+      "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+    },
+    "backup": {
+      "path": "E:\\SPT 5.0.x\\GameAssembly.dll.spt-bak",
+      "bytes": 129803232,
+      "sha256": "0cdfb3136e75ec3b4a137bf0cd53ec96c842b0e9c4fed369ff0e98ae07a1bbb1"
+    },
+    "headersIdentical": true,
+    "sections": [
+      {
+        "name": ".text",
+        "rva": 4096,
+        "virtualSize": 7079268,
+        "rawOffset": 1024,
+        "rawSize": 7079424,
+        "flags": 1610612768,
+        "differentByteCount": 7079268,
+        "virtualPayloadByteCount": 7079268,
+        "everyVirtualPayloadByteDiffers": true,
+        "currentSha256": "5bf2b3dc7819b7c3c6bc63f05a5f8a8135612dabee9f8989eb62f181bec4ac90",
+        "backupSha256": "d794176ee58cc1b73308189723f378171e67255c28359e123e8e227a2b18c64a"
+      },
+      {
+        "name": "il2cpp",
+        "rva": 7086080,
+        "virtualSize": 88053116,
+        "rawOffset": 7080448,
+        "rawSize": 88053248,
+        "flags": 1610612768,
+        "differentByteCount": 88053116,
+        "virtualPayloadByteCount": 88053116,
+        "everyVirtualPayloadByteDiffers": true,
+        "currentSha256": "610d918a7f4df28dfdac04894c678c9836af362b51348bbd977b27203accbc37",
+        "backupSha256": "9d372e9d9967b46bee0d298ec638f3ad50b4cf6cc5893124c69ca8913b5b4004"
+      },
+      {
+        "name": ".rdata",
+        "rva": 95141888,
+        "virtualSize": 22651268,
+        "rawOffset": 95133696,
+        "rawSize": 22651392,
+        "flags": 1073741888,
+        "differentByteCount": 0,
+        "virtualPayloadByteCount": 22651268,
+        "everyVirtualPayloadByteDiffers": false,
+        "currentSha256": "8599e7e3616da59785e2ee221a0648701a9fe87ca09c2c445c442804ddc9ab96",
+        "backupSha256": "8599e7e3616da59785e2ee221a0648701a9fe87ca09c2c445c442804ddc9ab96"
+      },
+      {
+        "name": ".data",
+        "rva": 117796864,
+        "virtualSize": 8723364,
+        "rawOffset": 117785088,
+        "rawSize": 5798912,
+        "flags": 3221225536,
+        "differentByteCount": 0,
+        "virtualPayloadByteCount": 5798912,
+        "everyVirtualPayloadByteDiffers": false,
+        "currentSha256": "e1691a09acea0f6796d0bc2b7941c6bfd40ff2f20fd3ea0848d3ce3991d86dbb",
+        "backupSha256": "e1691a09acea0f6796d0bc2b7941c6bfd40ff2f20fd3ea0848d3ce3991d86dbb"
+      },
+      {
+        "name": ".pdata",
+        "rva": 126521344,
+        "virtualSize": 4257732,
+        "rawOffset": 123584000,
+        "rawSize": 4257792,
+        "flags": 1073741888,
+        "differentByteCount": 0,
+        "virtualPayloadByteCount": 4257732,
+        "everyVirtualPayloadByteDiffers": false,
+        "currentSha256": "1cfe48f2284ce9e37c66172fe5c09d6d66629b11b585486c5a499e8b1442bc2f",
+        "backupSha256": "1cfe48f2284ce9e37c66172fe5c09d6d66629b11b585486c5a499e8b1442bc2f"
+      },
+      {
+        "name": ".reloc",
+        "rva": 130781184,
+        "virtualSize": 1950744,
+        "rawOffset": 127841792,
+        "rawSize": 1951232,
+        "flags": 1107296320,
+        "differentByteCount": 0,
+        "virtualPayloadByteCount": 1950744,
+        "everyVirtualPayloadByteDiffers": false,
+        "currentSha256": "e6adc5e92367f0ef9b028881cf9a8e4afd750f59cc675c2f68789fe08e786890",
+        "backupSha256": "e6adc5e92367f0ef9b028881cf9a8e4afd750f59cc675c2f68789fe08e786890"
+      }
+    ],
+    "differentByteCount": 95132384,
+    "overlayIdentical": true
+  },
+  "metadata": {
+    "current": {
+      "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+      "bytes": 26858220,
+      "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+    },
+    "backup": {
+      "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat.spt-bak",
+      "bytes": 26858160,
+      "sha256": "79b1361f1444cfd3a7cfacebbf3d4bd06660c5ef48150ffc21527be2d8651ef3"
+    },
+    "lengthDifference": 60,
+    "differentByteCountCommonLength": 26784851,
+    "currentFirst16Hex": "af1bb1fa6b0000003c7c960188f00100",
+    "backupFirst16Hex": "5abd3c9a14c3c328050271f258697b3f"
+  },
+  "limitations": [
+    "Backup names do not establish original/vanilla provenance or identify the producer of transformations.",
+    "Different executable bytes and nonstandard backup metadata are observations, not an identified encryption algorithm.",
+    "Identical table bytes do not establish executable/runtime compatibility; neither reference binary was loaded."
+  ],
+  "reader": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\compare_reference_pair.py",
+    "bytes": 4030,
+    "sha256": "e1a815b81c49c83a142fe8fcdfb9f5dfe4e6de8cd109567812f8fba740eb7bf9"
+  }
+}

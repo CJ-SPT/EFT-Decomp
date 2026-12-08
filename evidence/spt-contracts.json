@@ -1,0 +1,1651 @@
+{
+  "schemaVersion": 1,
+  "recordedClientDate": "2026-12-08",
+  "timeZone": "America/New_York",
+  "evidenceKind": "Ordinary read-only shell/Cecil/Python artifact inspection plus previously recorded logs; not a REA Evidence record.",
+  "scope": "Installed prepatch ABI probes, selected Il2CppInterop hooks/cache behavior, PlayerPrefs native callbacks, and startup declarations. No game or target plugin code executed.",
+  "readers": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\Inspect-SptContracts.ps1",
+      "bytes": 26998,
+      "sha256": "235a6547c87adb858c63d843c4d8d6a381da94075af0e5bc3c4f0ed6d0851540"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_spt_native.py",
+      "bytes": 8100,
+      "sha256": "09a8f960f9107a1f8e39733aeda9ee9da87dccdfd103dda94d10356aa3cd4756"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_metadata107.py",
+      "bytes": 23121,
+      "sha256": "e78f11bfc91f0953bf21d9eef02ee29e75f1415884fee910b35a2dbcc964249d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Mono.Cecil.dll",
+      "bytes": 361472,
+      "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf"
+    }
+  ],
+  "managedInputs": [
+    {
+      "role": "prepatch",
+      "artifact": {
+        "path": "E:\\SPT 5.0.x\\BepInEx\\patchers\\sptushonka-prepatch.dll",
+        "bytes": 16384,
+        "sha256": "ed5c2145ac56abec0d401a8733b2197c0640339cbfb6f69ee4cb84a76661b534"
+      },
+      "assemblyIdentity": "sptushonka-prepatch, Version=5.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "mvid": "aaf4aa61-03ad-42a7-afe7-63cee2462e74"
+    },
+    {
+      "role": "interopRuntime",
+      "artifact": {
+        "path": "E:\\SPT 5.0.x\\BepInEx\\core\\Il2CppInterop.Runtime.dll",
+        "bytes": 399872,
+        "sha256": "df7d0583fd8a50ad3fae41e4d29a0ac9b9b020f2e93a4130f055499de5d0e193"
+      },
+      "assemblyIdentity": "Il2CppInterop.Runtime, Version=1.6.11.0, Culture=neutral, PublicKeyToken=null",
+      "mvid": "763fd94e-7919-419b-add7-ad0d70dd04bf"
+    },
+    {
+      "role": "bepinexIl2cpp",
+      "artifact": {
+        "path": "E:\\SPT 5.0.x\\BepInEx\\core\\BepInEx.Unity.IL2CPP.dll",
+        "bytes": 121856,
+        "sha256": "55cd43bb267f270ed20eea4c54a43e75895650700a2dfccf09f1d5edc067e611"
+      },
+      "assemblyIdentity": "BepInEx.Unity.IL2CPP, Version=6.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "mvid": "c18a0d22-dfbb-46f7-8ae3-4f6c15584f3d"
+    },
+    {
+      "role": "mscorlibProxy",
+      "artifact": {
+        "path": "E:\\SPT 5.0.x\\BepInEx\\interop\\Il2Cppmscorlib.dll",
+        "bytes": 7109632,
+        "sha256": "cd5d05b41c9023de606a5e627d4a9ca562e101b1712e6bc6c43090c85ee40768"
+      },
+      "assemblyIdentity": "Il2Cppmscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "mvid": "18733f1a-cfc5-4d7a-a584-c3f2f05b3036"
+    },
+    {
+      "role": "custom",
+      "artifact": {
+        "path": "E:\\SPT 5.0.x\\BepInEx\\plugins\\sptushonka\\SPTushonka.Custom.dll",
+        "bytes": 35328,
+        "sha256": "9d7c5c37e2dc95d046523a878e6e86f0c0b53b1a19c63cdaa0bc4ea5f897cd81"
+      },
+      "assemblyIdentity": "SPTushonka.Custom, Version=5.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "mvid": "4baa2014-a5cf-4a65-9667-097c06e8529c"
+    }
+  ],
+  "targetReference": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\reconstruction-seed.json",
+    "bytes": 11596,
+    "sha256": "b95e8b4bc11428d2f181d8b58141d473a37f38fa889bc7969d784f6c07b09bc0"
+  },
+  "nativeRegistrationEvidence": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\registration-feasibility.json",
+    "bytes": 63458,
+    "sha256": "57d34abe93209b6654abae2fbfd5c4804dadf968c9c3191e3953dd099ffd11cc"
+  },
+  "requiredSptPlugins": [
+    {
+      "path": "E:\\SPT 5.0.x\\BepInEx\\plugins\\sptushonka\\SPTushonka.Common.dll",
+      "bytes": 24064,
+      "sha256": "96de4bd76ebdc535ea6813acbe9bc41b1bf8861efebfee78d0584528a37f97b9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\BepInEx\\plugins\\sptushonka\\SPTushonka.Reflection.dll",
+      "bytes": 37888,
+      "sha256": "ceb8e738b0febced19a4d86a1d508ebd3f4e758f3ca5bd76aa0f43ab533f2436"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\BepInEx\\plugins\\sptushonka\\SPTushonka.Core.dll",
+      "bytes": 11264,
+      "sha256": "a234a364c4c8ceaa592471486e2af142b9ac7f51a7510812cf4374083a514077"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\BepInEx\\plugins\\sptushonka\\SPTushonka.Custom.dll",
+      "bytes": 35328,
+      "sha256": "9d7c5c37e2dc95d046523a878e6e86f0c0b53b1a19c63cdaa0bc4ea5f897cd81"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\BepInEx\\plugins\\sptushonka\\SPTushonka.SinglePlayer.dll",
+      "bytes": 36352,
+      "sha256": "639f6231ec2bb682e5b261b0b5e03fe0a590008213b4b5b2b285d7d2fcf6a6a4"
+    }
+  ],
+  "retainedDetails": {
+    "managedIl": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\spt-contracts\\managed-il.json",
+      "bytes": 451035,
+      "sha256": "f851b21eee169906ef70144cf0979270538e56b5a6c5b799a7f7587daf4337b8"
+    },
+    "nativeTablesAndTokens": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\spt-contracts\\native.json",
+      "bytes": 333202,
+      "sha256": "272b4e79a7a80aeba6ed4aad5d33c2eb775ae72ba8b7c9b7c3498f7cdd6cfcf7"
+    },
+    "probeResult": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\probe\\20261208-000318-c4584d8d\\result.json",
+      "bytes": 26986,
+      "sha256": "3000ad84633091a86fb49e73826a95cf926bd7437cf854b459e078eef952987a"
+    }
+  },
+  "validation": {
+    "targetHashMatchesReviewedSeed": true,
+    "prepatchTokenMatchesReviewedIl": true,
+    "proxyEqualityTokenMatchesReviewedIl": true,
+    "peExportCrosscheck": {
+      "status": "passed",
+      "entries": 246,
+      "reference": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\rea-native-exports.json",
+        "bytes": 34205,
+        "sha256": "bf226616b6b05c8f9dc52aa6bad8ad53fa3d462f5ee00432e69d9a1d4ff0dd3e"
+      },
+      "fields": [
+        "name",
+        "ordinal",
+        "RVA",
+        "forwarder"
+      ]
+    },
+    "validationScope": "Checks reference identities, selected IL contracts and PE table agreement. No native ABI calls or client startup were executed."
+  },
+  "boot": {
+    "doorstopConfig": {
+      "path": "E:\\SPT 5.0.x\\doorstop_config.ini",
+      "bytes": 1637,
+      "sha256": "7daebb02054747faee66c875a778e0e8d54dad24dd460e1fb69aa31378d9ea8f"
+    },
+    "activeDoorstopSettings": [
+      {
+        "line": 5,
+        "text": "enabled = true"
+      },
+      {
+        "line": 9,
+        "text": "target_assembly = BepInEx\\core\\BepInEx.Unity.IL2CPP.dll"
+      },
+      {
+        "line": 44,
+        "text": "coreclr_path = dotnet\\coreclr.dll"
+      },
+      {
+        "line": 47,
+        "text": "corlib_dir = dotnet"
+      }
+    ],
+    "bepinexConfig": {
+      "path": "E:\\SPT 5.0.x\\BepInEx\\config\\BepInEx.cfg",
+      "bytes": 7580,
+      "sha256": "7f8b77cd1c8f26dc601d7e5eb01c02f46ee3b0bb08765a64e8ca45139d0cd79a"
+    },
+    "activeInteropSettings": [
+      {
+        "line": 15,
+        "text": "DetourProviderType = Default"
+      },
+      {
+        "line": 34,
+        "text": "UpdateInteropAssemblies = true"
+      },
+      {
+        "line": 43,
+        "text": "UnityBaseLibrariesSource = {VERSION}.zip"
+      },
+      {
+        "line": 56,
+        "text": "ScanMethodRefs = true"
+      },
+      {
+        "line": 70,
+        "text": "IL2CPPInteropAssembliesPath = {BepInEx}"
+      },
+      {
+        "line": 77,
+        "text": "PreloadIL2CPPInteropAssemblies = true"
+      },
+      {
+        "line": 87,
+        "text": "GlobalMetadataPath = {GameDataPath}/il2cpp_data/Metadata/global-metadata.dat"
+      }
+    ],
+    "prepatchStartupChecks": [
+      "Checks GetCommandLineArgs().Length > 1; this is a launch-argument heuristic, not proof the launcher supplied the session.",
+      "Requires five named SPTushonka plugin files under BepInEx/plugins/sptushonka.",
+      "Checks mod assembly references against the prepatch SPT version; failure paths report and exit."
+    ]
+  },
+  "prepatchAbi": {
+    "imports": [
+      {
+        "signature": "System.IntPtr SPTushonka.PrePatch.Loader.Il2CppProbe::il2cpp_domain_get()",
+        "module": "GameAssembly",
+        "entryPoint": "il2cpp_domain_get",
+        "attributes": "CallConvWinapi",
+        "returnMarshal": null,
+        "parameterMarshal": []
+      },
+      {
+        "signature": "System.IntPtr* SPTushonka.PrePatch.Loader.Il2CppProbe::il2cpp_domain_get_assemblies(System.IntPtr,System.UInt32&)",
+        "module": "GameAssembly",
+        "entryPoint": "il2cpp_domain_get_assemblies",
+        "attributes": "CallConvWinapi",
+        "returnMarshal": null,
+        "parameterMarshal": [
+          {
+            "name": "domain",
+            "type": "System.IntPtr",
+            "nativeType": null
+          },
+          {
+            "name": "size",
+            "type": "System.UInt32&",
+            "nativeType": null
+          }
+        ]
+      },
+      {
+        "signature": "System.IntPtr SPTushonka.PrePatch.Loader.Il2CppProbe::il2cpp_assembly_get_image(System.IntPtr)",
+        "module": "GameAssembly",
+        "entryPoint": "il2cpp_assembly_get_image",
+        "attributes": "CallConvWinapi",
+        "returnMarshal": null,
+        "parameterMarshal": [
+          {
+            "name": "assembly",
+            "type": "System.IntPtr",
+            "nativeType": null
+          }
+        ]
+      },
+      {
+        "signature": "System.IntPtr SPTushonka.PrePatch.Loader.Il2CppProbe::il2cpp_image_get_name(System.IntPtr)",
+        "module": "GameAssembly",
+        "entryPoint": "il2cpp_image_get_name",
+        "attributes": "CallConvWinapi",
+        "returnMarshal": null,
+        "parameterMarshal": [
+          {
+            "name": "image",
+            "type": "System.IntPtr",
+            "nativeType": null
+          }
+        ]
+      },
+      {
+        "signature": "System.IntPtr SPTushonka.PrePatch.Loader.Il2CppProbe::il2cpp_class_get_methods(System.IntPtr,System.IntPtr&)",
+        "module": "GameAssembly",
+        "entryPoint": "il2cpp_class_get_methods",
+        "attributes": "CallConvWinapi",
+        "returnMarshal": null,
+        "parameterMarshal": [
+          {
+            "name": "klass",
+            "type": "System.IntPtr",
+            "nativeType": null
+          },
+          {
+            "name": "iter",
+            "type": "System.IntPtr&",
+            "nativeType": null
+          }
+        ]
+      },
+      {
+        "signature": "System.UInt32 SPTushonka.PrePatch.Loader.Il2CppProbe::il2cpp_method_get_token(System.IntPtr)",
+        "module": "GameAssembly",
+        "entryPoint": "il2cpp_method_get_token",
+        "attributes": "CallConvWinapi",
+        "returnMarshal": null,
+        "parameterMarshal": [
+          {
+            "name": "method",
+            "type": "System.IntPtr",
+            "nativeType": null
+          }
+        ]
+      },
+      {
+        "signature": "System.IntPtr SPTushonka.PrePatch.Loader.Il2CppProbe::il2cpp_class_from_name(System.IntPtr,System.String,System.String)",
+        "module": "GameAssembly",
+        "entryPoint": "il2cpp_class_from_name",
+        "attributes": "CallConvWinapi",
+        "returnMarshal": null,
+        "parameterMarshal": [
+          {
+            "name": "image",
+            "type": "System.IntPtr",
+            "nativeType": null
+          },
+          {
+            "name": "ns",
+            "type": "System.String",
+            "nativeType": "LPStr"
+          },
+          {
+            "name": "name",
+            "type": "System.String",
+            "nativeType": "LPStr"
+          }
+        ]
+      }
+    ],
+    "initializeMethod": "System.Void SPTushonka.PrePatch.SPTushonkaPrePatcher::Initialize()",
+    "requiredImage": "mscorlib.dll",
+    "requiredNamespace": "System",
+    "requiredClass": "Type",
+    "hardCodedTokenDecimal": 100666354,
+    "hardCodedTokenHex": "0x06000BF2",
+    "tokenInstruction": "IL_0113: ldc.i4 100666354",
+    "tokenLookupMethod": {
+      "signature": "System.IntPtr SPTushonka.PrePatch.Loader.Il2CppProbe::FindMethodByToken(System.IntPtr,System.Int32,System.Int32&)",
+      "token": "0x06000013",
+      "rva": "0x28F0",
+      "hasBody": true,
+      "instructions": [
+        "IL_0000: ldarg.2",
+        "IL_0001: ldc.i4.0",
+        "IL_0002: stind.i4",
+        "IL_0003: ldsfld System.IntPtr System.IntPtr::Zero",
+        "IL_0008: stloc.0",
+        "IL_0009: br.s IL_001c",
+        "IL_000b: ldarg.2",
+        "IL_000c: ldarg.2",
+        "IL_000d: ldind.i4",
+        "IL_000e: ldc.i4.1",
+        "IL_000f: add",
+        "IL_0010: stind.i4",
+        "IL_0011: ldloc.1",
+        "IL_0012: call System.UInt32 SPTushonka.PrePatch.Loader.Il2CppProbe::il2cpp_method_get_token(System.IntPtr)",
+        "IL_0017: ldarg.1",
+        "IL_0018: bne.un.s IL_001c",
+        "IL_001a: ldloc.1",
+        "IL_001b: ret",
+        "IL_001c: ldarg.0",
+        "IL_001d: ldloca.s V_0",
+        "IL_001f: call System.IntPtr SPTushonka.PrePatch.Loader.Il2CppProbe::il2cpp_class_get_methods(System.IntPtr,System.IntPtr&)",
+        "IL_0024: dup",
+        "IL_0025: stloc.1",
+        "IL_0026: ldsfld System.IntPtr System.IntPtr::Zero",
+        "IL_002b: bne.un.s IL_000b",
+        "IL_002d: ldsfld System.IntPtr System.IntPtr::Zero",
+        "IL_0032: ret"
+      ]
+    },
+    "failureBehavior": "Missing System.Type or missing token invokes Environment.Exit(1); a missing mapped GameAssembly only logs an error and returns. A caught probe exception only logs an error.",
+    "misleadingSuccessLabel": "The success log calls the returned MethodInfo pointer op_Equality. Current metadata identifies that token as System.Type.GetHashCode, not op_Equality, and no invocation or native method-pointer dereference is performed by this probe.",
+    "gameMetadata": {
+      "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+      "bytes": 26858220,
+      "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0",
+      "selectedSystemTypeMethods": [
+        {
+          "methodIndex": 107063,
+          "nameIndex": 110,
+          "declaringType": 17524,
+          "returnType": 56092,
+          "returnParameterToken": 134217728,
+          "parameterStart": -1,
+          "genericContainerIndex": -1,
+          "token": 100666354,
+          "flags": 198,
+          "iflags": 0,
+          "slot": 2,
+          "parameterCount": 0,
+          "name": "GetHashCode",
+          "tokenHex": "0x06000BF2",
+          "declaringTypeName": "Type",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        },
+        {
+          "methodIndex": 107078,
+          "nameIndex": 362002,
+          "declaringType": 17524,
+          "returnType": 41695,
+          "returnParameterToken": 134217728,
+          "parameterStart": 84156,
+          "genericContainerIndex": -1,
+          "token": 100666369,
+          "flags": 2198,
+          "iflags": 0,
+          "slot": 65535,
+          "parameterCount": 2,
+          "name": "op_Equality",
+          "tokenHex": "0x06000C01",
+          "declaringTypeName": "Type",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        }
+      ],
+      "prepatchRequiredTokenPresentOnSystemType": true,
+      "installedProxyEqualityTokenPresentOnSystemType": true
+    },
+    "generatedProbeMetadata": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\probe\\20261208-000318-c4584d8d\\player\\PipelineProbe_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+      "bytes": 2393876,
+      "sha256": "5c75e0651264b9fd26bd7cb3821ad7d2c09fbbf95aa30e3d51b6bee2e6084b80",
+      "selectedSystemTypeMethods": [
+        {
+          "methodIndex": 2112,
+          "nameIndex": 2493,
+          "declaringType": 252,
+          "returnType": 5290,
+          "returnParameterToken": 134217728,
+          "parameterStart": -1,
+          "genericContainerIndex": -1,
+          "token": 100665409,
+          "flags": 198,
+          "iflags": 0,
+          "slot": 2,
+          "parameterCount": 0,
+          "name": "GetHashCode",
+          "tokenHex": "0x06000841",
+          "declaringTypeName": "Type",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        },
+        {
+          "methodIndex": 2125,
+          "nameIndex": 9282,
+          "declaringType": 252,
+          "returnType": 3910,
+          "returnParameterToken": 134217728,
+          "parameterStart": 3381,
+          "genericContainerIndex": -1,
+          "token": 100665422,
+          "flags": 2198,
+          "iflags": 0,
+          "slot": 65535,
+          "parameterCount": 2,
+          "name": "op_Equality",
+          "tokenHex": "0x0600084E",
+          "declaringTypeName": "Type",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        }
+      ],
+      "prepatchRequiredTokenPresentOnSystemType": false,
+      "installedProxyEqualityTokenPresentOnSystemType": false
+    },
+    "installedProxyEqualityTokenDecimal": 100666369,
+    "installedProxyEqualityTokenHex": "0x06000C01",
+    "installedProxyEqualityBindingIl": [
+      "IL_126b: ldsfld System.IntPtr Il2CppInterop.Runtime.Il2CppClassPointerStore`1<Il2CppSystem.Type>::NativeClassPtr",
+      "IL_1270: ldc.i4 100666369",
+      "IL_1275: call System.IntPtr Il2CppInterop.Runtime.IL2CPP::GetIl2CppMethodByToken(System.IntPtr,System.Int32)",
+      "IL_127a: stsfld System.IntPtr Il2CppSystem.Type::NativeMethodInfoPtr_op_Equality_Public_Static_Boolean_Type_Type_0"
+    ]
+  },
+  "exportedApiContract": {
+    "gameDll": {
+      "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+      "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3",
+      "namedExports": 246,
+      "standardIl2cppExportNames": 0
+    },
+    "prepatchPInvokeNamesAbsentFromGamePeExports": [
+      "il2cpp_domain_get",
+      "il2cpp_domain_get_assemblies",
+      "il2cpp_assembly_get_image",
+      "il2cpp_image_get_name",
+      "il2cpp_class_get_methods",
+      "il2cpp_method_get_token",
+      "il2cpp_class_from_name"
+    ],
+    "interopRuntimeGameAssemblyPInvokeCount": 192,
+    "interopRuntimeUniqueApiNames": 192,
+    "selectedRuntimeSignatures": [
+      {
+        "signature": "System.Void Il2CppInterop.Runtime.IL2CPP::il2cpp_add_internal_call(System.IntPtr,System.IntPtr)",
+        "module": "GameAssembly",
+        "entryPoint": "il2cpp_add_internal_call",
+        "attributes": "CharSetAnsi, CallConvCdecl",
+        "returnMarshal": null,
+        "parameterMarshal": [
+          {
+            "name": "name",
+            "type": "System.IntPtr",
+            "nativeType": null
+          },
+          {
+            "name": "method",
+            "type": "System.IntPtr",
+            "nativeType": null
+          }
+        ]
+      },
+      {
+        "signature": "System.UInt32 Il2CppInterop.Runtime.IL2CPP::il2cpp_method_get_token(System.IntPtr)",
+        "module": "GameAssembly",
+        "entryPoint": "il2cpp_method_get_token",
+        "attributes": "CharSetAnsi, CallConvCdecl",
+        "returnMarshal": null,
+        "parameterMarshal": [
+          {
+            "name": "method",
+            "type": "System.IntPtr",
+            "nativeType": null
+          }
+        ]
+      },
+      {
+        "signature": "System.IntPtr Il2CppInterop.Runtime.IL2CPP::<il2cpp_resolve_icall>g____PInvoke|65_0(System.Byte*)",
+        "module": "GameAssembly",
+        "entryPoint": "il2cpp_resolve_icall",
+        "attributes": "NoMangle, CallConvWinapi",
+        "returnMarshal": null,
+        "parameterMarshal": [
+          {
+            "name": "__name_native",
+            "type": "System.Byte*",
+            "nativeType": null
+          }
+        ]
+      },
+      {
+        "signature": "System.IntPtr Il2CppInterop.Runtime.IL2CPP::<il2cpp_class_get_methods>g____PInvoke|94_0(System.IntPtr,System.IntPtr*)",
+        "module": "GameAssembly",
+        "entryPoint": "il2cpp_class_get_methods",
+        "attributes": "NoMangle, CallConvWinapi",
+        "returnMarshal": null,
+        "parameterMarshal": [
+          {
+            "name": "__klass_native",
+            "type": "System.IntPtr",
+            "nativeType": null
+          },
+          {
+            "name": "__iter_native",
+            "type": "System.IntPtr*",
+            "nativeType": null
+          }
+        ]
+      },
+      {
+        "signature": "System.IntPtr* Il2CppInterop.Runtime.IL2CPP::<il2cpp_domain_get_assemblies>g____PInvoke|126_0(System.IntPtr,System.UInt32*)",
+        "module": "GameAssembly",
+        "entryPoint": "il2cpp_domain_get_assemblies",
+        "attributes": "NoMangle, CallConvWinapi",
+        "returnMarshal": null,
+        "parameterMarshal": [
+          {
+            "name": "__domain_native",
+            "type": "System.IntPtr",
+            "nativeType": null
+          },
+          {
+            "name": "__size_native",
+            "type": "System.UInt32*",
+            "nativeType": null
+          }
+        ]
+      },
+      {
+        "signature": "System.IntPtr Il2CppInterop.Runtime.IL2CPP::<il2cpp_runtime_invoke>g____PInvoke|204_0(System.IntPtr,System.IntPtr,System.Void**,System.IntPtr*)",
+        "module": "GameAssembly",
+        "entryPoint": "il2cpp_runtime_invoke",
+        "attributes": "NoMangle, CallConvWinapi",
+        "returnMarshal": null,
+        "parameterMarshal": [
+          {
+            "name": "__method_native",
+            "type": "System.IntPtr",
+            "nativeType": null
+          },
+          {
+            "name": "__obj_native",
+            "type": "System.IntPtr",
+            "nativeType": null
+          },
+          {
+            "name": "__param_native",
+            "type": "System.Void**",
+            "nativeType": null
+          },
+          {
+            "name": "__exc_native",
+            "type": "System.IntPtr*",
+            "nativeType": null
+          }
+        ]
+      }
+    ],
+    "generatedProbeNativeDll": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\probe\\20261208-000318-c4584d8d\\player\\GameAssembly.dll",
+      "sha256": "53cfc0c8d238eedf4a44f281d3574aeee6df507cae5af0914acf37ad4555143d",
+      "namedExports": 364,
+      "declaredInteropNamesMissing": [
+        "il2cpp_class_get_bitmap_size",
+        "il2cpp_unity_liveness_calculation_begin",
+        "il2cpp_unity_liveness_calculation_end",
+        "il2cpp_class_get_bitmap",
+        "il2cpp_thread_get_all_attached_threads"
+      ],
+      "missingApiDirectReferences": [
+        {
+          "api": "il2cpp_class_get_bitmap_size",
+          "declaration": "System.UInt32 Il2CppInterop.Runtime.IL2CPP::il2cpp_class_get_bitmap_size(System.IntPtr)",
+          "directManagedReferencesInInteropRuntime": []
+        },
+        {
+          "api": "il2cpp_unity_liveness_calculation_begin",
+          "declaration": "System.IntPtr Il2CppInterop.Runtime.IL2CPP::il2cpp_unity_liveness_calculation_begin(System.IntPtr,System.Int32,System.IntPtr,System.IntPtr,System.IntPtr,System.IntPtr)",
+          "directManagedReferencesInInteropRuntime": []
+        },
+        {
+          "api": "il2cpp_unity_liveness_calculation_end",
+          "declaration": "System.Void Il2CppInterop.Runtime.IL2CPP::il2cpp_unity_liveness_calculation_end(System.IntPtr)",
+          "directManagedReferencesInInteropRuntime": []
+        },
+        {
+          "api": "il2cpp_class_get_bitmap",
+          "declaration": "System.Void Il2CppInterop.Runtime.IL2CPP::<il2cpp_class_get_bitmap>g____PInvoke|122_0(System.IntPtr,System.UInt32*)",
+          "directManagedReferencesInInteropRuntime": [
+            {
+              "caller": "System.Void Il2CppInterop.Runtime.IL2CPP::il2cpp_class_get_bitmap(System.IntPtr,System.UInt32&)",
+              "instruction": "IL_0007: call System.Void Il2CppInterop.Runtime.IL2CPP::<il2cpp_class_get_bitmap>g____PInvoke|122_0(System.IntPtr,System.UInt32*)"
+            }
+          ]
+        },
+        {
+          "api": "il2cpp_thread_get_all_attached_threads",
+          "declaration": "System.Void** Il2CppInterop.Runtime.IL2CPP::<il2cpp_thread_get_all_attached_threads>g____PInvoke|220_0(System.UInt32*)",
+          "directManagedReferencesInInteropRuntime": [
+            {
+              "caller": "System.Void** Il2CppInterop.Runtime.IL2CPP::il2cpp_thread_get_all_attached_threads(System.UInt32&)",
+              "instruction": "IL_0004: call System.Void** Il2CppInterop.Runtime.IL2CPP::<il2cpp_thread_get_all_attached_threads>g____PInvoke|220_0(System.UInt32*)"
+            }
+          ]
+        }
+      ],
+      "missingApiAssessment": "P/Invoke resolution is lazy. These declarations are a conditional API-coverage gap, not proof of startup failure. The bounded direct-IL reference scan covers Il2CppInterop.Runtime only and can include generated wrapper calls; it does not establish plugin usage or runtime reachability."
+    },
+    "interpretation": "The current game PE cannot answer the standard names directly from its export table. Recorded native-loader interception supplies the working environment. A rebuilt DLL must satisfy the API and loader path used by both existing UnityPlayer and CoreCLR callers.",
+    "installedRuntimeApiHeader": {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-api-functions.h",
+      "bytes": 19855,
+      "sha256": "faab014712db9024df2b94312dc872d58ca911299a74d8282484c10a3654bc8e"
+    },
+    "referenceDeclarations": [
+      {
+        "line": 21,
+        "text": "DO_API(Il2CppMethodPointer, il2cpp_resolve_icall, (const char* name));"
+      },
+      {
+        "line": 59,
+        "text": "DO_API(const MethodInfo*, il2cpp_class_get_methods, (Il2CppClass * klass, void* *iter));"
+      },
+      {
+        "line": 94,
+        "text": "DO_API(const Il2CppAssembly**, il2cpp_domain_get_assemblies, (const Il2CppDomain * domain, size_t * size));"
+      },
+      {
+        "line": 179,
+        "text": "DO_API(uint32_t, il2cpp_method_get_token, (const MethodInfo * method));"
+      },
+      {
+        "line": 221,
+        "text": "DO_API(Il2CppObject*, il2cpp_runtime_invoke, (const MethodInfo * method, void *obj, void **params, Il2CppException **exc));"
+      }
+    ],
+    "assemblyCountWidth": "Both installed prepatch and Il2CppInterop declare UInt32& for the domain assembly count. The installed runtime header declares size_t*, which is 64-bit for this Win64 target. Preserve this discrepancy as an ABI check; the custom loader may affect the observed call path. No native call was made to test the actual write width."
+  },
+  "loaderContract": {
+    "artifacts": [
+      {
+        "path": "E:\\SPT 5.0.x\\UnityPlayer.dll",
+        "sha256": "97a6594681f5684a8daee3916cf69fd337e47c5cbf9646eca23389fb338d6107",
+        "bytes": 34720224,
+        "namedExportCount": 2,
+        "importedModules": [
+          "api-ms-win-core-synch-l1-2-0.dll",
+          "dwmapi.dll",
+          "Secur32.dll",
+          "CRYPT32.dll",
+          "DSTORAGE.dll",
+          "KERNEL32.dll",
+          "USER32.dll",
+          "VERSION.dll",
+          "ole32.dll",
+          "SHLWAPI.dll",
+          "SETUPAPI.dll",
+          "GDI32.dll",
+          "api-ms-win-shcore-scaling-l1-1-1.dll",
+          "SHELL32.dll",
+          "OPENGL32.dll",
+          "WINMM.dll",
+          "OLEAUT32.dll",
+          "IMM32.dll",
+          "IPHLPAPI.DLL",
+          "WINHTTP.dll",
+          "bcrypt.dll",
+          "HID.DLL",
+          "api-ms-win-core-winrt-string-l1-1-0.dll",
+          "api-ms-win-core-winrt-l1-1-0.dll",
+          "d3d11.dll",
+          "dxgi.dll",
+          "UIAutomationCore.DLL",
+          "ADVAPI32.dll",
+          "WS2_32.dll",
+          "WINTRUST.dll"
+        ],
+        "getProcAddressImports": [
+          {
+            "name": "GetProcAddress"
+          }
+        ]
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\version.dll",
+        "sha256": "fa1c6e0bd9b16caa61adeee9da94e411f5dbe8225f5226f0e612bdcf3028c603",
+        "bytes": 1088512,
+        "namedExportCount": 17,
+        "importedModules": [
+          "KERNEL32.dll"
+        ],
+        "getProcAddressImports": [
+          {
+            "name": "GetProcAddress"
+          }
+        ]
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\winhttp.dll",
+        "sha256": "0f39399eba05dea9419781187ae2a6b0555afcdf1859f1319b6213be7729013b",
+        "bytes": 26624,
+        "namedExportCount": 87,
+        "importedModules": [
+          "SHELL32.dll",
+          "KERNEL32.dll"
+        ],
+        "getProcAddressImports": [
+          {
+            "name": "GetProcAddress"
+          }
+        ]
+      }
+    ],
+    "versionDllCorroboratingStrings": [
+      {
+        "fileOffset": "0x30FD8",
+        "text": "sptushonka: GameAssembly.dll @ 0x%llX"
+      },
+      {
+        "fileOffset": "0x31100",
+        "text": "unityplayer: build %08X/%08X is not the one the loader carries, decipher pass left alone"
+      },
+      {
+        "fileOffset": "0x31160",
+        "text": "unityplayer: 0x%X and 0x%X are not call sites, decipher pass left alone"
+      },
+      {
+        "fileOffset": "0x311E8",
+        "text": "unityplayer: decipher pass disabled at 0x%X and 0x%X"
+      },
+      {
+        "fileOffset": "0x313C0",
+        "text": "GameAssembly.dll is missing or could not be read"
+      },
+      {
+        "fileOffset": "0x31890",
+        "text": "metadata: stock image, decode stopped and the field order left canonical"
+      },
+      {
+        "fileOffset": "0x319A8",
+        "text": "doorstop: called its hook directly, answered %p"
+      },
+      {
+        "fileOffset": "0x319E0",
+        "text": "doorstop: winhttp.dll is not the build the loader knows, hook not called"
+      },
+      {
+        "fileOffset": "0x31A30",
+        "text": "doorstop: it took il2cpp_init and answered %p"
+      },
+      {
+        "fileOffset": "0x31A60",
+        "text": "doorstop: it did not take il2cpp_init, answered %p"
+      },
+      {
+        "fileOffset": "0x31AC0",
+        "text": "doorstop: the player took il2cpp_init_utf16, routed through %s"
+      },
+      {
+        "fileOffset": "0x31B10",
+        "text": "doorstop: answered its %s lookup with %p"
+      },
+      {
+        "fileOffset": "0x31B60",
+        "text": "doorstop: the player's GetProcAddress slot is %p, holding %p"
+      },
+      {
+        "fileOffset": "0x31BA0",
+        "text": "doorstop: winhttp.dll is not loaded, BepInEx will not start"
+      },
+      {
+        "fileOffset": "0x31C10",
+        "text": "api: no memory near GameAssembly for the guard thunks"
+      },
+      {
+        "fileOffset": "0x31C90",
+        "text": "api: %zu guard thunks built at %p, %zu of them a near jump to the API's body"
+      },
+      {
+        "fileOffset": "0xE1F60",
+        "text": "il2cpp_domain_get"
+      },
+      {
+        "fileOffset": "0xE1F78",
+        "text": "il2cpp_domain_get_assemblies"
+      },
+      {
+        "fileOffset": "0xE2130",
+        "text": "icall: engine names answered through the game's wrappers, resolver at GameAssembly+0x%llX"
+      }
+    ],
+    "log": {
+      "path": "E:\\SPT 5.0.x\\tushonka.log",
+      "bytes": 34845,
+      "sha256": "d627526a02a22a507c1876b7cb6a6aa3a40cdec09fe5a3ac9d56651ca0773e04"
+    },
+    "historicalRuntimeObservations": [
+      {
+        "line": 1,
+        "text": "sptushonka: GameAssembly .text entropy 6.37, decrypted"
+      },
+      {
+        "line": 2,
+        "text": "unityplayer: decipher pass disabled at 0xE6ECD0 and 0xE6ECF0"
+      },
+      {
+        "line": 3,
+        "text": "unityplayer: 9/9 imports hooked"
+      },
+      {
+        "line": 6,
+        "text": "sptushonka: GameAssembly.dll @ 0x7FFF77C80000"
+      },
+      {
+        "line": 7,
+        "text": "icall: engine names answered through the game's wrappers, resolver at GameAssembly+0x5DD390"
+      },
+      {
+        "line": 8,
+        "text": "api: 38 guard thunks built at 00007FFF77C70000, 13 of them a near jump to the API's body"
+      },
+      {
+        "line": 9,
+        "text": "doorstop: the player's GetProcAddress slot is 00007FFFAC8CD258, holding 00007FFFAACD3B20"
+      },
+      {
+        "line": 10,
+        "text": "doorstop: 1/1 imports hooked"
+      },
+      {
+        "line": 11,
+        "text": "metadata: stock image, decode stopped and the field order left canonical"
+      },
+      {
+        "line": 12,
+        "text": "doorstop: answered its il2cpp_init lookup with 00007FFF782E9B30"
+      },
+      {
+        "line": 13,
+        "text": "doorstop: answered its il2cpp_runtime_invoke lookup with 00007FFF782EB950"
+      },
+      {
+        "line": 14,
+        "text": "doorstop: answered its il2cpp_method_get_name lookup with 00007FFF77C70D80"
+      },
+      {
+        "line": 15,
+        "text": "doorstop: called its hook directly, answered 0000000180003ABC"
+      },
+      {
+        "line": 16,
+        "text": "doorstop: it took il2cpp_init and answered 0000000180003ABC"
+      },
+      {
+        "line": 17,
+        "text": "doorstop: the player took il2cpp_init_utf16, routed through Doorstop"
+      },
+      {
+        "line": 18,
+        "text": "coreclr: 1/1 imports hooked"
+      }
+    ],
+    "knownLoggedFixups": [
+      {
+        "artifact": "UnityPlayer.dll",
+        "rvas": [
+          "0xE6ECD0",
+          "0xE6ECF0"
+        ],
+        "role": "The historical loader log says its decipher pass was disabled here."
+      },
+      {
+        "artifact": "GameAssembly.dll",
+        "rvas": [
+          "0x5DD390"
+        ],
+        "role": "The historical loader log names this as the internal-call resolver."
+      }
+    ],
+    "nativeControlFlowCoverage": "Not decompiled. Strings and logs corroborate build-specific checks and initialization hooks, but do not establish all loader address maps, guard preconditions, or safe behavior against a new DLL."
+  },
+  "interopHooks": {
+    "delegateSignatures": [
+      {
+        "type": "Il2CppInterop.Runtime.Injection.Hooks.Class_FromIl2CppType_Hook/MethodDelegate",
+        "signature": "Il2CppInterop.Runtime.Runtime.Il2CppClass* Il2CppInterop.Runtime.Injection.Hooks.Class_FromIl2CppType_Hook/MethodDelegate::Invoke(Il2CppInterop.Runtime.Injection.Hooks.Class_FromIl2CppType_Hook/Il2CppType*,System.Byte)",
+        "unmanagedFunctionPointer": [
+          2
+        ]
+      },
+      {
+        "type": "Il2CppInterop.Runtime.Injection.Hooks.Class_FromName_Hook/MethodDelegate",
+        "signature": "Il2CppInterop.Runtime.Runtime.Il2CppClass* Il2CppInterop.Runtime.Injection.Hooks.Class_FromName_Hook/MethodDelegate::Invoke(Il2CppInterop.Runtime.Runtime.Il2CppImage*,System.IntPtr,System.IntPtr)",
+        "unmanagedFunctionPointer": [
+          2
+        ]
+      },
+      {
+        "type": "Il2CppInterop.Runtime.Injection.Hooks.Class_GetFieldDefaultValue_Hook/MethodDelegate",
+        "signature": "System.Byte* Il2CppInterop.Runtime.Injection.Hooks.Class_GetFieldDefaultValue_Hook/MethodDelegate::Invoke(Il2CppInterop.Runtime.Runtime.Il2CppFieldInfo*,Il2CppInterop.Runtime.Runtime.Il2CppTypeStruct*&)",
+        "unmanagedFunctionPointer": [
+          2
+        ]
+      },
+      {
+        "type": "Il2CppInterop.Runtime.Injection.Hooks.GenericMethod_GetMethod_Hook/MethodDelegate",
+        "signature": "Il2CppInterop.Runtime.Runtime.Il2CppMethodInfo* Il2CppInterop.Runtime.Injection.Hooks.GenericMethod_GetMethod_Hook/MethodDelegate::Invoke(Il2CppInterop.Runtime.Runtime.Il2CppGenericMethod*,System.Byte)",
+        "unmanagedFunctionPointer": [
+          2
+        ]
+      },
+      {
+        "type": "Il2CppInterop.Runtime.Injection.Hooks.GenericMethod_GetMethod_Unity6_Hook/MethodDelegate",
+        "signature": "Il2CppInterop.Runtime.Runtime.Il2CppMethodInfo* Il2CppInterop.Runtime.Injection.Hooks.GenericMethod_GetMethod_Unity6_Hook/MethodDelegate::Invoke(Il2CppInterop.Runtime.Runtime.Il2CppMethodInfo*,Il2CppInterop.Runtime.Runtime.Il2CppGenericInst*,Il2CppInterop.Runtime.Runtime.Il2CppGenericInst*)",
+        "unmanagedFunctionPointer": [
+          2
+        ]
+      },
+      {
+        "type": "Il2CppInterop.Runtime.Injection.Hooks.MetadataCache_GetTypeInfoFromTypeDefinitionIndex_Hook/MethodDelegate",
+        "signature": "Il2CppInterop.Runtime.Runtime.Il2CppClass* Il2CppInterop.Runtime.Injection.Hooks.MetadataCache_GetTypeInfoFromTypeDefinitionIndex_Hook/MethodDelegate::Invoke(System.Int32)",
+        "unmanagedFunctionPointer": [
+          2
+        ]
+      }
+    ],
+    "version107HandlerTypes": [
+      "Il2CppInterop.Runtime.Runtime.VersionSpecific.Class.NativeClassStructHandler_107_0",
+      "Il2CppInterop.Runtime.Runtime.VersionSpecific.Assembly.NativeAssemblyStructHandler_107_0"
+    ],
+    "recordedLog": {
+      "path": "E:\\SPT 5.0.x\\BepInEx\\LogOutput.log",
+      "bytes": 102545,
+      "sha256": "0ea604f54c4560740983c69e060f32b3456c0469679603d51e3c760ffa848fed"
+    },
+    "historicalAbiAndHookObservations": [
+      {
+        "line": 11,
+        "text": "[Info   :SPTushonka PrePatch] abi: GameAssembly.dll @ 0x7FFF77C80000"
+      },
+      {
+        "line": 13,
+        "text": "[Info   :SPTushonka PrePatch] abi: il2cpp domain lists 157 assemblies, System.Type has 179 methods, op_Equality at 0x22BB02D8D58"
+      },
+      {
+        "line": 15,
+        "text": "[Message:  BepInXDX] Chainloader initialized"
+      },
+      {
+        "line": 16,
+        "text": "[Info   :Il2CppInterop] GenericMethod::GetMethod found at GameAssembly+0x641CC0"
+      },
+      {
+        "line": 17,
+        "text": "[Info   :Il2CppInterop] MetadataCache::GetTypeInfoFromTypeDefinitionIndex found at GameAssembly+0x5FC9E0"
+      },
+      {
+        "line": 18,
+        "text": "[Info   :Il2CppInterop] Class::GetDefaultFieldValue found at GameAssembly+0x5FCFA0"
+      },
+      {
+        "line": 19,
+        "text": "[Warning:Il2CppInterop] Class::Init signatures have been exhausted, using a substitute!"
+      },
+      {
+        "line": 20,
+        "text": "[Info   :Il2CppInterop] Class::FromIl2CppType found at GameAssembly+0x5D6E80"
+      },
+      {
+        "line": 21,
+        "text": "[Info   :Il2CppInterop] Class::FromName found at GameAssembly+0x6546C0"
+      },
+      {
+        "line": 22,
+        "text": "[Info   :Il2CppInterop] Registered mono type Il2CppInterop.Runtime.DelegateSupport+Il2CppToMonoDelegateReference in il2cpp domain"
+      },
+      {
+        "line": 23,
+        "text": "[Info   :  BepInXDX] 9 plugins to load"
+      },
+      {
+        "line": 25,
+        "text": "[Info   :Il2CppInterop] Registered mono type ConfigurationManager.ConfigurationManager+ConfigurationManagerBehaviour in il2cpp domain"
+      },
+      {
+        "line": 27,
+        "text": "[Info   :Il2CppInterop] Registered mono type SPTushonka.Reflection.Il2Cpp.MainThread+MainThreadDispatcher in il2cpp domain"
+      },
+      {
+        "line": 42,
+        "text": "[Message:SPTushonka] Core: 12 patch(es) applied"
+      },
+      {
+        "line": 63,
+        "text": "[Message:SPTushonka] Custom: 12 patch(es) applied"
+      },
+      {
+        "line": 72,
+        "text": "[Message:SPTushonka] Debugging: 6 patch(es) applied"
+      },
+      {
+        "line": 99,
+        "text": "[Message:SPTushonka] SinglePlayer: 24 patch(es) applied"
+      },
+      {
+        "line": 101,
+        "text": "[Info   :Il2CppInterop] Registered mono type AudioClipCache in il2cpp domain"
+      },
+      {
+        "line": 102,
+        "text": "[Info   :Il2CppInterop] Registered mono type WTTClientCommonLib.Components.CharacterAudioHandler in il2cpp domain"
+      },
+      {
+        "line": 103,
+        "text": "[Info   :Il2CppInterop] Registered mono type WTTClientCommonLib.Components.HideoutRadioStateTracker in il2cpp domain"
+      },
+      {
+        "line": 104,
+        "text": "[Info   :Il2CppInterop] Registered mono type WTTClientCommonLib.Components.RevertClipComponent in il2cpp domain"
+      },
+      {
+        "line": 105,
+        "text": "[Info   :Il2CppInterop] Registered mono type WTTClientCommonLib.Components.ConditionSalvage in il2cpp domain"
+      },
+      {
+        "line": 106,
+        "text": "[Info   :Il2CppInterop] Registered mono type WTTClientCommonLib.Components.SalvageConditionChecker in il2cpp domain"
+      },
+      {
+        "line": 107,
+        "text": "[Info   :Il2CppInterop] Registered mono type WTTClientCommonLib.Components.LeaveItemAtLocationChecker in il2cpp domain"
+      },
+      {
+        "line": 108,
+        "text": "[Info   :Il2CppInterop] Registered mono type SalvageItemTrigger in il2cpp domain"
+      },
+      {
+        "line": 109,
+        "text": "[Info   :Il2CppInterop] Registered mono type WTTClientCommonLib.Components.SpawnSystemUpdater in il2cpp domain"
+      },
+      {
+        "line": 772,
+        "text": "[Info   :Il2CppInterop] Registered mono type PackNStrap.Core.Templates.CustomContainerTemplateClass in il2cpp domain"
+      },
+      {
+        "line": 773,
+        "text": "[Info   :Il2CppInterop] Registered mono type PackNStrap.Core.Items.CustomContainerItemClass in il2cpp domain"
+      },
+      {
+        "line": 774,
+        "text": "[Info   :Il2CppInterop] Registered mono type PackNStrap.Core.Items.CustomSecureContainerClass in il2cpp domain"
+      },
+      {
+        "line": 775,
+        "text": "[Info   :Il2CppInterop] Registered mono type PackNStrap.Core.Items.CustomBeltItemClass in il2cpp domain"
+      },
+      {
+        "line": 802,
+        "text": "[Info   :Il2CppInterop] Registered mono type WTT_CAG.Client.Content.Thermals.Bodies.CorpseCooling in il2cpp domain"
+      },
+      {
+        "line": 803,
+        "text": "[Info   :Il2CppInterop] Registered mono type WTT_CAG.Client.Content.Thermals.Holosun.HolosunThermalOptic in il2cpp domain"
+      },
+      {
+        "line": 804,
+        "text": "[Info   :Il2CppInterop] Registered mono type WTT_CAG.Client.Content.Thermals.Fusion.FusionThermalHud in il2cpp domain"
+      },
+      {
+        "line": 805,
+        "text": "[Info   :Il2CppInterop] Registered mono type WTT_CAG.Client.Content.Thermals.Fusion.FusionThermalOverlay in il2cpp domain"
+      },
+      {
+        "line": 806,
+        "text": "[Info   :Il2CppInterop] Registered mono type WTT_CAG.Client.Content.Thermals.Fusion.FusionThermalOverlayCamera in il2cpp domain"
+      },
+      {
+        "line": 807,
+        "text": "[Info   :Il2CppInterop] Registered mono type WTT_CAG.Client.Content.Thermals.Fusion.FusionThermalZoneCamera in il2cpp domain"
+      },
+      {
+        "line": 808,
+        "text": "[Info   :Il2CppInterop] Registered mono type WTT_CAG.Client.Content.Thermals.Fusion.FusionThermalController in il2cpp domain"
+      },
+      {
+        "line": 809,
+        "text": "[Info   :Il2CppInterop] Registered mono type WTT_CAG.Client.ThermalUpdater in il2cpp domain"
+      }
+    ],
+    "candidateRequirement": "Resolve and validate class/generic/metadata helper function entries against the rebuilt runtime; old RVAs are reference observations. Exercise injected-class allocation, lookup, defaults, generic dispatch, and garbage-collector ownership with the selected native layouts."
+  },
+  "interopCache": {
+    "existingHashFile": {
+      "path": "E:\\SPT 5.0.x\\BepInEx\\interop\\assembly-hash.txt",
+      "bytes": 32,
+      "sha256": "44450fe7b9c738c460075919035ea11cd8036804e6ac23021bd4f31d8d16ff16"
+    },
+    "storedHashText": "071f5583d3dd3af7c10b08b754ca6fb9",
+    "hashFunction": "System.String BepInEx.Unity.IL2CPP.Il2CppInteropManager::ComputeHash()",
+    "observedHashInputs": [
+      "GameAssembly.dll bytes",
+      "Unity base library filenames and bytes",
+      "Resolved Unity base libraries source string",
+      "Rename-map bytes when present",
+      "Il2CppInterop generator and Cpp2IL assembly versions and MVIDs"
+    ],
+    "metadataIncludedInComputeHash": false,
+    "interpretation": "This installed hash function does not read global-metadata.dat. Its stored digest cannot establish metadata/binary pairing, and a metadata-only change need not force regeneration.",
+    "generatorBehavior": "When generation is required, this method deletes existing interop DLLs in its configured output directory before running Cpp2IL and the generator. Any staged regeneration therefore needs a disposable cache and retained baseline copies."
+  },
+  "playerPrefsCallbacks": {
+    "sourceAssembly": "SPTushonka.Custom.dll",
+    "declaredIcallNames": [
+      "UnityEngine.PlayerPrefs::GetString_Injected",
+      "UnityEngine.PlayerPrefs::TrySetInt_Injected",
+      "UnityEngine.PlayerPrefs::TrySetFloat_Injected",
+      "UnityEngine.PlayerPrefs::TrySetSetString_Injected",
+      "UnityEngine.PlayerPrefs::GetInt_Injected",
+      "UnityEngine.PlayerPrefs::GetFloat_Injected",
+      "UnityEngine.PlayerPrefs::HasKey_Injected",
+      "UnityEngine.PlayerPrefs::DeleteKey_Injected",
+      "UnityEngine.PlayerPrefs::DeleteAll"
+    ],
+    "delegateSignatures": [
+      "System.Boolean SPTushonka.Custom.Patches.SaveRegistryLocallyPatches/SetIntDelegate::Invoke(SPTushonka.Custom.Patches.SaveRegistryLocallyPatches/ManagedSpan&,System.Int32)",
+      "System.Boolean SPTushonka.Custom.Patches.SaveRegistryLocallyPatches/SetFloatDelegate::Invoke(SPTushonka.Custom.Patches.SaveRegistryLocallyPatches/ManagedSpan&,System.Single)",
+      "System.Boolean SPTushonka.Custom.Patches.SaveRegistryLocallyPatches/SetStringDelegate::Invoke(SPTushonka.Custom.Patches.SaveRegistryLocallyPatches/ManagedSpan&,SPTushonka.Custom.Patches.SaveRegistryLocallyPatches/ManagedSpan&)",
+      "System.Int32 SPTushonka.Custom.Patches.SaveRegistryLocallyPatches/GetIntDelegate::Invoke(SPTushonka.Custom.Patches.SaveRegistryLocallyPatches/ManagedSpan&,System.Int32)",
+      "System.Single SPTushonka.Custom.Patches.SaveRegistryLocallyPatches/GetFloatDelegate::Invoke(SPTushonka.Custom.Patches.SaveRegistryLocallyPatches/ManagedSpan&,System.Single)",
+      "System.Void SPTushonka.Custom.Patches.SaveRegistryLocallyPatches/GetStringDelegate::Invoke(SPTushonka.Custom.Patches.SaveRegistryLocallyPatches/ManagedSpan&,SPTushonka.Custom.Patches.SaveRegistryLocallyPatches/ManagedSpan&,SPTushonka.Custom.Patches.SaveRegistryLocallyPatches/ManagedSpan&)",
+      "System.Boolean SPTushonka.Custom.Patches.SaveRegistryLocallyPatches/HasKeyDelegate::Invoke(SPTushonka.Custom.Patches.SaveRegistryLocallyPatches/ManagedSpan&)",
+      "System.Void SPTushonka.Custom.Patches.SaveRegistryLocallyPatches/KeyDelegate::Invoke(SPTushonka.Custom.Patches.SaveRegistryLocallyPatches/ManagedSpan&)",
+      "System.Void SPTushonka.Custom.Patches.SaveRegistryLocallyPatches/VoidDelegate::Invoke()"
+    ],
+    "managedSpanFields": [
+      {
+        "name": "Begin",
+        "type": "System.IntPtr"
+      },
+      {
+        "name": "Length",
+        "type": "System.Int32"
+      }
+    ],
+    "registrationBehavior": "Enable first resolves GetString_Injected and stores an engine delegate. Hook requires a nonzero existing resolution, registers a managed delegate with il2cpp_add_internal_call, then counts the redirect only if il2cpp_resolve_icall returns that exact delegate pointer.",
+    "historicalResult": [
+      {
+        "line": 47,
+        "text": "[Info   :SPTushonka Registry] registry: UnityEngine.PlayerPrefs::GetFloat_Injected is not used by the game, left to the engine"
+      },
+      {
+        "line": 48,
+        "text": "[Info   :SPTushonka Registry] registry: 8 PlayerPrefs icalls redirected to E:\\SPT 5.0.x\\SPT_Runtime\\user\\sptRegistry\\registry.json"
+      }
+    ],
+    "candidateRequirement": "Preserve icall names, string/span argument and return conventions, bool marshaling, callback lifetime, and add/resolve override behavior. Validate persistence with isolated staged settings data."
+  },
+  "startupDeclarations": {
+    "callbacksArtifact": {
+      "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\RuntimeInitializeOnLoads.json",
+      "bytes": 7820,
+      "sha256": "79d923c847bd041d745df09b4fda2b24104947e123e0d9d20cbd68dbd26e2548"
+    },
+    "callbackCount": 46,
+    "callbacks": [
+      {
+        "assemblyName": "Sirenix.Serialization",
+        "nameSpace": "Sirenix.Serialization",
+        "className": "UnitySerializationInitializer",
+        "methodName": "InitializeRuntime",
+        "loadTypes": 1,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "Sirenix.Serialization",
+        "nameSpace": "Sirenix.Serialization.Utilities",
+        "className": "UnityVersion",
+        "methodName": "EnsureLoaded",
+        "loadTypes": 1,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "Sirenix.Utilities",
+        "nameSpace": "Sirenix.Utilities",
+        "className": "UnityVersion",
+        "methodName": "EnsureLoaded",
+        "loadTypes": 1,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "Assembly-CSharp",
+        "nameSpace": "",
+        "className": "SteamManager",
+        "methodName": "InitOnPlayMode",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "Assembly-CSharp",
+        "nameSpace": "EFT.Rendering.Clouds",
+        "className": "CloudLayer",
+        "methodName": "Init",
+        "loadTypes": 0,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "Assembly-CSharp",
+        "nameSpace": "EFT.PerfectCullingIntegration",
+        "className": "PerfectCullingIntegrationBootstrap",
+        "methodName": "Register",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "Assembly-CSharp",
+        "nameSpace": "",
+        "className": "__JobReflectionRegistrationOutput__1221673671587648887",
+        "methodName": "EarlyInit",
+        "loadTypes": 2,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "Cinemachine",
+        "nameSpace": "Cinemachine",
+        "className": "CinemachineStoryboard",
+        "methodName": "InitializeModule",
+        "loadTypes": 0,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "Cinemachine",
+        "nameSpace": "Cinemachine",
+        "className": "CinemachineCore",
+        "methodName": "InitializeModule",
+        "loadTypes": 0,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "Cinemachine",
+        "nameSpace": "Cinemachine",
+        "className": "UpdateTracker",
+        "methodName": "InitializeModule",
+        "loadTypes": 0,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "Cinemachine",
+        "nameSpace": "Cinemachine",
+        "className": "CinemachineImpulseManager",
+        "methodName": "InitializeModule",
+        "loadTypes": 0,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "Coffee.SoftMaskForUGUI",
+        "nameSpace": "Coffee.UISoftMaskInternal",
+        "className": "FrameCache",
+        "methodName": "Clear",
+        "loadTypes": 1,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "Coffee.SoftMaskForUGUI",
+        "nameSpace": "Coffee.UISoftMaskInternal",
+        "className": "UIExtraCallbacks",
+        "methodName": "InitializeOnLoad",
+        "loadTypes": 1,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "Coffee.SoftMaskForUGUI",
+        "nameSpace": "Coffee.UISoftMask",
+        "className": "SoftMaskUtils",
+        "methodName": "InitializeOnLoadMethod",
+        "loadTypes": 1,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "Coffee.SoftMaskForUGUI",
+        "nameSpace": "Coffee.UISoftMask",
+        "className": "TmpProxy",
+        "methodName": "InitializeOnLoad",
+        "loadTypes": 1,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "com.rlabrecque.steamworks.net",
+        "nameSpace": "Steamworks",
+        "className": "CallbackDispatcher",
+        "methodName": "InitOnPlayMode",
+        "loadTypes": 4,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "CoreServices",
+        "nameSpace": "CustomPlayerLoopSystem",
+        "className": "CustomPlayerLoopSystemsInjector",
+        "methodName": "Injection",
+        "loadTypes": 0,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "Meta.XR.Audio",
+        "nameSpace": "",
+        "className": "MetaXRAcousticSettings",
+        "methodName": "OnBeforeSceneLoadRuntimeMethod",
+        "loadTypes": 1,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "Meta.XR.Audio",
+        "nameSpace": "",
+        "className": "MetaXRAudioRoomAcousticProperties",
+        "methodName": "CheckSceneHasRoom",
+        "loadTypes": 0,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "Meta.XR.Audio",
+        "nameSpace": "",
+        "className": "MetaXRAudioSource",
+        "methodName": "OnBeforeSceneLoadRuntimeMethod",
+        "loadTypes": 1,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "Newtonsoft.Json.UnityConverters",
+        "nameSpace": "Newtonsoft.Json.UnityConverters",
+        "className": "UnityConverterInitializer",
+        "methodName": "Init",
+        "loadTypes": 1,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "RenderStack",
+        "nameSpace": "RenderStackStructure.CloudsStructure.CloudSystem.CloudLayer",
+        "className": "CloudLayer",
+        "methodName": "Init",
+        "loadTypes": 0,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "RenderStack",
+        "nameSpace": "",
+        "className": "__JobReflectionRegistrationOutput__6529779363617292523",
+        "methodName": "EarlyInit",
+        "loadTypes": 2,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "RenderStack",
+        "nameSpace": "",
+        "className": "$BurstDirectCallInitializer",
+        "methodName": "Initialize",
+        "loadTypes": 2,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "uLipSync.Runtime",
+        "nameSpace": "",
+        "className": "$BurstDirectCallInitializer",
+        "methodName": "Initialize",
+        "loadTypes": 2,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "Unity.AI.Navigation",
+        "nameSpace": "Unity.AI.Navigation",
+        "className": "NavMeshLink",
+        "methodName": "ClearTrackedList",
+        "loadTypes": 1,
+        "isUnityClass": true
+      },
+      {
+        "assemblyName": "Unity.AI.Navigation",
+        "nameSpace": "Unity.AI.Navigation",
+        "className": "NavMeshModifier",
+        "methodName": "ClearNavMeshModifiers",
+        "loadTypes": 1,
+        "isUnityClass": true
+      },
+      {
+        "assemblyName": "Unity.AI.Navigation",
+        "nameSpace": "Unity.AI.Navigation",
+        "className": "NavMeshModifierVolume",
+        "methodName": "ClearNavMeshModifiers",
+        "loadTypes": 1,
+        "isUnityClass": true
+      },
+      {
+        "assemblyName": "Unity.AI.Navigation",
+        "nameSpace": "Unity.AI.Navigation",
+        "className": "NavMeshSurface",
+        "methodName": "ClearNavMeshSurfaces",
+        "loadTypes": 1,
+        "isUnityClass": true
+      },
+      {
+        "assemblyName": "Unity.Burst",
+        "nameSpace": "",
+        "className": "$BurstDirectCallInitializer",
+        "methodName": "Initialize",
+        "loadTypes": 2,
+        "isUnityClass": true
+      },
+      {
+        "assemblyName": "Unity.Collections",
+        "nameSpace": "",
+        "className": "__JobReflectionRegistrationOutput__1652832624114795843",
+        "methodName": "EarlyInit",
+        "loadTypes": 2,
+        "isUnityClass": true
+      },
+      {
+        "assemblyName": "Unity.Collections",
+        "nameSpace": "",
+        "className": "$BurstDirectCallInitializer",
+        "methodName": "Initialize",
+        "loadTypes": 2,
+        "isUnityClass": true
+      },
+      {
+        "assemblyName": "Unity.MemoryProfiler",
+        "nameSpace": "Unity.MemoryProfiler",
+        "className": "MetadataInjector",
+        "methodName": "PlayerInitMetadata",
+        "loadTypes": 3,
+        "isUnityClass": true
+      },
+      {
+        "assemblyName": "Unity.PathTracing.Runtime",
+        "nameSpace": "",
+        "className": "__JobReflectionRegistrationOutput__4373703915155920805",
+        "methodName": "EarlyInit",
+        "loadTypes": 2,
+        "isUnityClass": true
+      },
+      {
+        "assemblyName": "Unity.RenderPipelines.Core.Runtime",
+        "nameSpace": "UnityEngine.Experimental.Rendering",
+        "className": "XRSystem",
+        "methodName": "XRSystemInit",
+        "loadTypes": 3,
+        "isUnityClass": true
+      },
+      {
+        "assemblyName": "Unity.RenderPipelines.Core.Runtime",
+        "nameSpace": "UnityEngine.Rendering",
+        "className": "DebugUpdater",
+        "methodName": "RuntimeInit",
+        "loadTypes": 0,
+        "isUnityClass": true
+      },
+      {
+        "assemblyName": "Unity.RenderPipelines.GPUDriven.Runtime",
+        "nameSpace": "",
+        "className": "__JobReflectionRegistrationOutput__15867191014387474753",
+        "methodName": "EarlyInit",
+        "loadTypes": 2,
+        "isUnityClass": true
+      },
+      {
+        "assemblyName": "Unity.RenderPipelines.GPUDriven.Runtime",
+        "nameSpace": "",
+        "className": "$BurstDirectCallInitializer",
+        "methodName": "Initialize",
+        "loadTypes": 2,
+        "isUnityClass": true
+      },
+      {
+        "assemblyName": "Unity.UnifiedRayTracing.Runtime",
+        "nameSpace": "",
+        "className": "__JobReflectionRegistrationOutput__1874814860780562806",
+        "methodName": "EarlyInit",
+        "loadTypes": 2,
+        "isUnityClass": true
+      },
+      {
+        "assemblyName": "Vuplex.WebView",
+        "nameSpace": "Vuplex.WebView",
+        "className": "StandaloneWebPlugin",
+        "methodName": "_registerPlugin",
+        "loadTypes": 1,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "Vuplex.WebView",
+        "nameSpace": "Vuplex.WebView",
+        "className": "StandaloneWebView",
+        "methodName": "_initializePlugin",
+        "loadTypes": 3,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "Vuplex.WebView",
+        "nameSpace": "Vuplex.WebView.Internal",
+        "className": "BaseWebView",
+        "methodName": "_staticInit",
+        "loadTypes": 1,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "Vuplex.WebView",
+        "nameSpace": "Vuplex.WebView.Internal",
+        "className": "ThreadDispatcher",
+        "methodName": "_initialize",
+        "loadTypes": 1,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "Vuplex.WebView",
+        "nameSpace": "Vuplex.WebView.Internal",
+        "className": "WebPluginFactory",
+        "methodName": "_beforeSceneLoad",
+        "loadTypes": 1,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "Vuplex.WebView",
+        "nameSpace": "Vuplex.WebView.Internal",
+        "className": "MacWebKitWebPluginRegistrant",
+        "methodName": "_registerPlugin",
+        "loadTypes": 1,
+        "isUnityClass": false
+      },
+      {
+        "assemblyName": "ZLogger.Unity",
+        "nameSpace": "ZLogger.Unity",
+        "className": "LogTypeMapper",
+        "methodName": "Init",
+        "loadTypes": 4,
+        "isUnityClass": false
+      }
+    ],
+    "scriptingAssembliesArtifact": {
+      "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\ScriptingAssemblies.json",
+      "bytes": 6612,
+      "sha256": "f11862468b3df368182d7b322f3230cf17666b427cdb82ba5adc26d9ba41189c"
+    },
+    "declaredScriptingAssemblyCount": 195,
+    "burstArtifact": [
+      {
+        "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\Plugins\\x86_64\\lib_burst_generated.dll",
+        "sha256": "ec64d9c3a602508b6ab9836f49ebcc6e00bf614fe966d68db952fa879ce0d69f",
+        "namedExportCount": 571
+      }
+    ],
+    "requirement": "Preserve callback assembly/type/method identities and matching Burst/job reflection registration. These JSON declarations are separate inventories and are not proof the methods execute correctly."
+  },
+  "findings": [
+    {
+      "id": "spt-prepatch-token-label",
+      "status": "observed-static-mismatch",
+      "conclusion": "The prepatch ABI success label op_Equality names a different current metadata method (GetHashCode); validate the true proxy token and invocation separately."
+    },
+    {
+      "id": "spt-generated-metadata-token-drift",
+      "status": "observed-on-isolated-probe",
+      "conclusion": "The generated probe metadata has neither installed SPT token on System.Type. A replacement build using regenerated metadata needs an explicit integration/token strategy."
+    },
+    {
+      "id": "spt-api-loader-interposition",
+      "status": "static-tables-plus-historical-logs",
+      "conclusion": "Current GameAssembly standard API lookup depends on the native loader environment; exported API-name presence alone is insufficient."
+    },
+    {
+      "id": "spt-cache-excludes-metadata",
+      "status": "observed-managed-il",
+      "conclusion": "Interop cache validity must be checked against explicit DLL+metadata hashes; this installed MD5 input set omits metadata."
+    },
+    {
+      "id": "spt-native-count-width",
+      "status": "unvalidated-abi-discrepancy",
+      "conclusion": "Managed UInt32& assembly-count declarations and reference-runtime size_t* differ in width; confirm the effective loader path and memory-write contract before staging."
+    }
+  ],
+  "stagedValidation": [
+    "Freeze candidate DLL+metadata, UnityPlayer, version.dll, winhttp.dll, BepInEx core, plugin and interop cache hashes in an isolated client copy with separate user data.",
+    "Review loader build guards and native API/icall mapping against the candidate; require coherent Doorstop/CoreCLR startup rather than reusing old RVA mappings without proof.",
+    "Verify actual MethodInfo name/signature/token/native-entry binding for System.Type.op_Equality, then invoke it on equal and unequal type inputs; test the prepatch gate independently.",
+    "Regenerate or explicitly validate interop proxies for the exact candidate pair using a disposable output cache; re-check every plugin dependency and token binding.",
+    "Check injected type allocation/lookups/generic methods/default fields/GC, PlayerPrefs managed callbacks, runtime initialization list, Burst registration and native plugin loading.",
+    "Only then evaluate menu/profile and offline-raid startup scenarios using retained logs and isolated persistent data."
+  ],
+  "limitations": [
+    "Static managed IL and PE declarations do not prove native function behavior or calling compatibility.",
+    "Historical logs record a previous launch, not execution during this inspection.",
+    "The native loader implementation and complete API/function fixup map remain unreviewed.",
+    "Dummy and interop assemblies provide declarations or proxy behavior; their bodies are not recovered gameplay source.",
+    "The probe token comparison applies to the isolated probe; a future full-client managed build can have different ordering and stripping.",
+    "No game launch, target plugin execution, configuration mutation, cache regeneration, or binary deployment was performed."
+  ]
+}

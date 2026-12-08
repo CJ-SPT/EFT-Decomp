@@ -1,0 +1,1854 @@
+{
+  "schemaVersion": 1,
+  "evidenceKind": "Ordinary shell static PE inspection; not REA Evidence",
+  "binary": {
+    "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+    "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3",
+    "sizeBytes": 129803232,
+    "imageBase": "0x180000000"
+  },
+  "inputs": {
+    "typeDefinitionsCount": 33116,
+    "imagesCount": 157
+  },
+  "metadataRegistrationCandidates": [
+    {
+      "va": "0x18675F070",
+      "rva": "0x675F070",
+      "fileOffset": 108384368,
+      "fields": {
+        "genericClasses": {
+          "count": 35908,
+          "pointer": "0x185DA0CD0",
+          "fileOffset": 98168016,
+          "extentBytes": 287264
+        },
+        "genericInsts": {
+          "count": 26870,
+          "pointer": "0x185E2CBA0",
+          "fileOffset": 98741152,
+          "extentBytes": 214960
+        },
+        "genericMethodTable": {
+          "count": 237273,
+          "pointer": "0x1863C02E0",
+          "fileOffset": 104588000,
+          "extentBytes": 3796368
+        },
+        "types": {
+          "count": 105156,
+          "pointer": "0x1867A0FF0",
+          "fileOffset": 108654576,
+          "extentBytes": 841248
+        },
+        "methodSpecs": {
+          "count": 299660,
+          "pointer": "0x185E84600",
+          "fileOffset": 99100160,
+          "extentBytes": 3595920
+        },
+        "fieldOffsets": {
+          "count": 33116,
+          "pointer": "0x187166F90",
+          "fileOffset": 118899088,
+          "extentBytes": 264928
+        },
+        "typeDefinitionsSizes": {
+          "count": 33116,
+          "pointer": "0x1871A7A70",
+          "fileOffset": 119164016,
+          "extentBytes": 264928
+        },
+        "metadataUsages": {
+          "count": 0,
+          "pointer": "0x0",
+          "fileOffset": null,
+          "extentBytes": 0
+        }
+      },
+      "fileBackedTypePointers": 105156
+    }
+  ],
+  "anchorModules": [
+    {
+      "name": "Assembly-CSharp.dll",
+      "va": "0x185C979E0",
+      "rva": "0x5C979E0",
+      "fileOffset": 97081824,
+      "methodPointerCount": 104006,
+      "methodPointers": "0x1870814D0",
+      "nonnullFileBackedMethodPointers": 94532,
+      "invokerIndices": "0x185C97AA0"
+    },
+    {
+      "name": "mscorlib.dll",
+      "va": "0x1868F85B0",
+      "rva": "0x68F85B0",
+      "fileOffset": 110060976,
+      "methodPointerCount": 13820,
+      "methodPointers": "0x18750E120",
+      "nonnullFileBackedMethodPointers": 11791,
+      "invokerIndices": "0x1868F8680"
+    },
+    {
+      "name": "PlayerEnums.dll",
+      "va": "0x18691B280",
+      "rva": "0x691B280",
+      "fileOffset": 110203520,
+      "methodPointerCount": 3,
+      "methodPointers": "0x1875344F8",
+      "nonnullFileBackedMethodPointers": 3,
+      "invokerIndices": "0x18691B318"
+    }
+  ],
+  "codeRegistrationCandidates": [
+    {
+      "va": "0x185BFC160",
+      "rva": "0x5BFC160",
+      "fileOffset": 96444768,
+      "fields": {
+        "reversePInvokeWrappers": {
+          "count": 80,
+          "pointer": "0x185C39EB0",
+          "fileOffset": 96698032,
+          "extentBytes": 640
+        },
+        "genericMethodPointers": {
+          "count": 236490,
+          "pointer": "0x1861F2490",
+          "fileOffset": 102696080,
+          "extentBytes": 1891920
+        },
+        "invokerPointers": {
+          "count": 31639,
+          "pointer": "0x185BFC1F0",
+          "fileOffset": 96444912,
+          "extentBytes": 253112
+        },
+        "unresolvedVirtualCallPointers": {
+          "count": 9003,
+          "pointer": "0x185C3A130",
+          "fileOffset": 96698672,
+          "extentBytes": 72024
+        },
+        "interopData": {
+          "count": 1681,
+          "pointer": "0x187058360",
+          "fileOffset": 117790048,
+          "extentBytes": 94136
+        },
+        "windowsRuntimeFactoryTable": {
+          "count": 0,
+          "pointer": "0x0",
+          "fileOffset": null,
+          "extentBytes": 0
+        },
+        "codeGenModules": {
+          "count": 157,
+          "pointer": "0x187057E70",
+          "fileOffset": 117788784,
+          "extentBytes": 1256
+        }
+      },
+      "modules": [
+        {
+          "name": "AnimationSystem.Recording.dll",
+          "va": "0x185C96DC0",
+          "rva": "0x5C96DC0",
+          "fileOffset": 97078720,
+          "methodPointerCount": 0,
+          "methodPointers": "0x0",
+          "nonnullFileBackedMethodPointers": 0,
+          "invokerIndices": "0x0"
+        },
+        {
+          "name": "AnimationSystem.Types.dll",
+          "va": "0x185C96E70",
+          "rva": "0x5C96E70",
+          "fileOffset": 97078896,
+          "methodPointerCount": 72,
+          "methodPointers": "0x18706F350",
+          "nonnullFileBackedMethodPointers": 5,
+          "invokerIndices": "0x185C96F00"
+        },
+        {
+          "name": "Assembly-CSharp-firstpass.dll",
+          "va": "0x185C97040",
+          "rva": "0x5C97040",
+          "fileOffset": 97079360,
+          "methodPointerCount": 551,
+          "methodPointers": "0x18706F5E0",
+          "nonnullFileBackedMethodPointers": 543,
+          "invokerIndices": "0x185C97120"
+        },
+        {
+          "name": "Assembly-CSharp.dll",
+          "va": "0x185C979E0",
+          "rva": "0x5C979E0",
+          "fileOffset": 97081824,
+          "methodPointerCount": 104006,
+          "methodPointers": "0x1870814D0",
+          "nonnullFileBackedMethodPointers": 94532,
+          "invokerIndices": "0x185C97AA0"
+        },
+        {
+          "name": "BSG.GameSettings.dll",
+          "va": "0x185D30130",
+          "rva": "0x5D30130",
+          "fileOffset": 97706288,
+          "methodPointerCount": 201,
+          "methodPointers": "0x18714E1E0",
+          "nonnullFileBackedMethodPointers": 35,
+          "invokerIndices": "0x185D301D0"
+        },
+        {
+          "name": "BSG.Unity.Wires.dll",
+          "va": "0x185D326A0",
+          "rva": "0x5D326A0",
+          "fileOffset": 97715872,
+          "methodPointerCount": 29,
+          "methodPointers": "0x18714EA80",
+          "nonnullFileBackedMethodPointers": 29,
+          "invokerIndices": "0x185D32730"
+        },
+        {
+          "name": "BitPacking.dll",
+          "va": "0x185D2DF00",
+          "rva": "0x5D2DF00",
+          "fileOffset": 97697536,
+          "methodPointerCount": 353,
+          "methodPointers": "0x18714C700",
+          "nonnullFileBackedMethodPointers": 194,
+          "invokerIndices": "0x185D2DFA0"
+        },
+        {
+          "name": "Cinemachine.dll",
+          "va": "0x185D327C0",
+          "rva": "0x5D327C0",
+          "fileOffset": 97716160,
+          "methodPointerCount": 1385,
+          "methodPointers": "0x18714EB70",
+          "nonnullFileBackedMethodPointers": 1318,
+          "invokerIndices": "0x185D32860"
+        },
+        {
+          "name": "Coffee.SoftMaskForUGUI.dll",
+          "va": "0x185D34050",
+          "rva": "0x5D34050",
+          "fileOffset": 97722448,
+          "methodPointerCount": 445,
+          "methodPointers": "0x187151D60",
+          "nonnullFileBackedMethodPointers": 379,
+          "invokerIndices": "0x185D34250"
+        },
+        {
+          "name": "Coffee.SoftMaskForUGUI.R.dll",
+          "va": "0x185D33FA0",
+          "rva": "0x5D33FA0",
+          "fileOffset": 97722272,
+          "methodPointerCount": 0,
+          "methodPointers": "0x0",
+          "nonnullFileBackedMethodPointers": 0,
+          "invokerIndices": "0x0"
+        },
+        {
+          "name": "Comfort.dll",
+          "va": "0x185D3AA90",
+          "rva": "0x5D3AA90",
+          "fileOffset": 97749648,
+          "methodPointerCount": 204,
+          "methodPointers": "0x18715CCA0",
+          "nonnullFileBackedMethodPointers": 70,
+          "invokerIndices": "0x185D3ABC0"
+        },
+        {
+          "name": "Comfort.Unity.dll",
+          "va": "0x185D38990",
+          "rva": "0x5D38990",
+          "fileOffset": 97741200,
+          "methodPointerCount": 1174,
+          "methodPointers": "0x18715A740",
+          "nonnullFileBackedMethodPointers": 895,
+          "invokerIndices": "0x185D38A30"
+        },
+        {
+          "name": "CommonExtensions.dll",
+          "va": "0x185D3B560",
+          "rva": "0x5D3B560",
+          "fileOffset": 97752416,
+          "methodPointerCount": 73,
+          "methodPointers": "0x18715D300",
+          "nonnullFileBackedMethodPointers": 47,
+          "invokerIndices": "0x185D3BA50"
+        },
+        {
+          "name": "CoreServices.dll",
+          "va": "0x185D3BB80",
+          "rva": "0x5D3BB80",
+          "fileOffset": 97753984,
+          "methodPointerCount": 84,
+          "methodPointers": "0x18715D640",
+          "nonnullFileBackedMethodPointers": 76,
+          "invokerIndices": "0x185D3BC20"
+        },
+        {
+          "name": "DOTween.dll",
+          "va": "0x185D483A0",
+          "rva": "0x5D483A0",
+          "fileOffset": 97805216,
+          "methodPointerCount": 1074,
+          "methodPointers": "0x187164340",
+          "nonnullFileBackedMethodPointers": 963,
+          "invokerIndices": "0x185D48440"
+        },
+        {
+          "name": "DOTween.Modules.dll",
+          "va": "0x185D47E60",
+          "rva": "0x5D47E60",
+          "fileOffset": 97803872,
+          "methodPointerCount": 294,
+          "methodPointers": "0x187163940",
+          "nonnullFileBackedMethodPointers": 294,
+          "invokerIndices": "0x185D47EF0"
+        },
+        {
+          "name": "DependencyManager.dll",
+          "va": "0x185D3BE70",
+          "rva": "0x5D3BE70",
+          "fileOffset": 97754736,
+          "methodPointerCount": 89,
+          "methodPointers": "0x18715D8E0",
+          "nonnullFileBackedMethodPointers": 34,
+          "invokerIndices": "0x185D3BF10"
+        },
+        {
+          "name": "DissonanceVoip.dll",
+          "va": "0x185D3D010",
+          "rva": "0x5D3D010",
+          "fileOffset": 97759248,
+          "methodPointerCount": 2020,
+          "methodPointers": "0x18715E980",
+          "nonnullFileBackedMethodPointers": 1300,
+          "invokerIndices": "0x185D3D510"
+        },
+        {
+          "name": "Diz.Binding.dll",
+          "va": "0x185D438C0",
+          "rva": "0x5D438C0",
+          "fileOffset": 97786048,
+          "methodPointerCount": 325,
+          "methodPointers": "0x1871628A0",
+          "nonnullFileBackedMethodPointers": 10,
+          "invokerIndices": "0x185D43BA0"
+        },
+        {
+          "name": "Diz.Jobs.dll",
+          "va": "0x185D47A60",
+          "rva": "0x5D47A60",
+          "fileOffset": 97802848,
+          "methodPointerCount": 123,
+          "methodPointers": "0x187163350",
+          "nonnullFileBackedMethodPointers": 118,
+          "invokerIndices": "0x185D47AF0"
+        },
+        {
+          "name": "Diz.Resources.dll",
+          "va": "0x185D47CF0",
+          "rva": "0x5D47CF0",
+          "fileOffset": 97803504,
+          "methodPointerCount": 49,
+          "methodPointers": "0x187163730",
+          "nonnullFileBackedMethodPointers": 43,
+          "invokerIndices": "0x185D47D80"
+        },
+        {
+          "name": "EFT-Logging.dll",
+          "va": "0x185D4A110",
+          "rva": "0x5D4A110",
+          "fileOffset": 97812752,
+          "methodPointerCount": 108,
+          "methodPointers": "0x1871664D0",
+          "nonnullFileBackedMethodPointers": 100,
+          "invokerIndices": "0x185D4A1A0"
+        },
+        {
+          "name": "FastAnimatorController.PlayableAnimator.dll",
+          "va": "0x185D4A430",
+          "rva": "0x5D4A430",
+          "fileOffset": 97813552,
+          "methodPointerCount": 68,
+          "methodPointers": "0x187166830",
+          "nonnullFileBackedMethodPointers": 43,
+          "invokerIndices": "0x185D4A4C0"
+        },
+        {
+          "name": "FilesChecker.dll",
+          "va": "0x185D4A600",
+          "rva": "0x5D4A600",
+          "fileOffset": 97814016,
+          "methodPointerCount": 99,
+          "methodPointers": "0x187166A50",
+          "nonnullFileBackedMethodPointers": 94,
+          "invokerIndices": "0x185D4A690"
+        },
+        {
+          "name": "GlobalEvents.dll",
+          "va": "0x185D4A840",
+          "rva": "0x5D4A840",
+          "fileOffset": 97814592,
+          "methodPointerCount": 60,
+          "methodPointers": "0x187166DB0",
+          "nonnullFileBackedMethodPointers": 38,
+          "invokerIndices": "0x185D4A8E0"
+        },
+        {
+          "name": "Interpolation.dll",
+          "va": "0x1868F1780",
+          "rva": "0x68F1780",
+          "fileOffset": 110032768,
+          "methodPointerCount": 96,
+          "methodPointers": "0x187501060",
+          "nonnullFileBackedMethodPointers": 22,
+          "invokerIndices": "0x1868F1E80"
+        },
+        {
+          "name": "ItemComponent.Types.dll",
+          "va": "0x1868F2000",
+          "rva": "0x68F2000",
+          "fileOffset": 110034944,
+          "methodPointerCount": 11,
+          "methodPointers": "0x187501360",
+          "nonnullFileBackedMethodPointers": 2,
+          "invokerIndices": "0x1868F20A0"
+        },
+        {
+          "name": "ItemTemplate.Types.dll",
+          "va": "0x1868F2100",
+          "rva": "0x68F2100",
+          "fileOffset": 110035200,
+          "methodPointerCount": 2,
+          "methodPointers": "0x1875013B8",
+          "nonnullFileBackedMethodPointers": 2,
+          "invokerIndices": "0x1868F21A0"
+        },
+        {
+          "name": "JBooth.MicroSplat.Core.dll",
+          "va": "0x1868F21B0",
+          "rva": "0x68F21B0",
+          "fileOffset": 110035376,
+          "methodPointerCount": 161,
+          "methodPointers": "0x1875013D0",
+          "nonnullFileBackedMethodPointers": 161,
+          "invokerIndices": "0x1868F2240"
+        },
+        {
+          "name": "LibraryLoaderUtility.dll",
+          "va": "0x1868F2880",
+          "rva": "0x68F2880",
+          "fileOffset": 110037120,
+          "methodPointerCount": 17,
+          "methodPointers": "0x187501D80",
+          "nonnullFileBackedMethodPointers": 14,
+          "invokerIndices": "0x1868F2930"
+        },
+        {
+          "name": "LoopedQueue.dll",
+          "va": "0x1868F2A00",
+          "rva": "0x68F2A00",
+          "fileOffset": 110037504,
+          "methodPointerCount": 18,
+          "methodPointers": "0x187501E10",
+          "nonnullFileBackedMethodPointers": 2,
+          "invokerIndices": "0x1868F2AA0"
+        },
+        {
+          "name": "Meta.XR.Audio.dll",
+          "va": "0x1868F2BF0",
+          "rva": "0x68F2BF0",
+          "fileOffset": 110038000,
+          "methodPointerCount": 858,
+          "methodPointers": "0x187501F30",
+          "nonnullFileBackedMethodPointers": 795,
+          "invokerIndices": "0x1868F2C90"
+        },
+        {
+          "name": "Microsoft.Bcl.TimeProvider.dll",
+          "va": "0x1868F3A00",
+          "rva": "0x68F3A00",
+          "fileOffset": 110041600,
+          "methodPointerCount": 10,
+          "methodPointers": "0x187503A00",
+          "nonnullFileBackedMethodPointers": 10,
+          "invokerIndices": "0x1868F3AA8"
+        },
+        {
+          "name": "Microsoft.CSharp.dll",
+          "va": "0x1868F3AD0",
+          "rva": "0x68F3AD0",
+          "fileOffset": 110041808,
+          "methodPointerCount": 1566,
+          "methodPointers": "0x187503A50",
+          "nonnullFileBackedMethodPointers": 1542,
+          "invokerIndices": "0x1868F3EB0"
+        },
+        {
+          "name": "Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+          "va": "0x1868F5730",
+          "rva": "0x68F5730",
+          "fileOffset": 110049072,
+          "methodPointerCount": 90,
+          "methodPointers": "0x187507630",
+          "nonnullFileBackedMethodPointers": 80,
+          "invokerIndices": "0x1868F5990"
+        },
+        {
+          "name": "Microsoft.Extensions.DependencyInjection.dll",
+          "va": "0x1868F5B00",
+          "rva": "0x68F5B00",
+          "fileOffset": 110050048,
+          "methodPointerCount": 358,
+          "methodPointers": "0x187507C70",
+          "nonnullFileBackedMethodPointers": 337,
+          "invokerIndices": "0x1868F5BC0"
+        },
+        {
+          "name": "Microsoft.Extensions.Logging.Abstractions.dll",
+          "va": "0x1868F6470",
+          "rva": "0x68F6470",
+          "fileOffset": 110052464,
+          "methodPointerCount": 80,
+          "methodPointers": "0x187508930",
+          "nonnullFileBackedMethodPointers": 67,
+          "invokerIndices": "0x1868F6530"
+        },
+        {
+          "name": "Microsoft.Extensions.Logging.dll",
+          "va": "0x1868F6730",
+          "rva": "0x68F6730",
+          "fileOffset": 110053168,
+          "methodPointerCount": 119,
+          "methodPointers": "0x187508CE0",
+          "nonnullFileBackedMethodPointers": 115,
+          "invokerIndices": "0x1868F67F0"
+        },
+        {
+          "name": "Microsoft.Extensions.Options.dll",
+          "va": "0x1868F6B40",
+          "rva": "0x68F6B40",
+          "fileOffset": 110054208,
+          "methodPointerCount": 83,
+          "methodPointers": "0x1875090A0",
+          "nonnullFileBackedMethodPointers": 22,
+          "invokerIndices": "0x1868F7870"
+        },
+        {
+          "name": "Microsoft.Extensions.Primitives.dll",
+          "va": "0x1868F79C0",
+          "rva": "0x68F79C0",
+          "fileOffset": 110057920,
+          "methodPointerCount": 24,
+          "methodPointers": "0x187509340",
+          "nonnullFileBackedMethodPointers": 9,
+          "invokerIndices": "0x1868F7BF0"
+        },
+        {
+          "name": "Mono.Security.dll",
+          "va": "0x1868F7C50",
+          "rva": "0x68F7C50",
+          "fileOffset": 110058576,
+          "methodPointerCount": 557,
+          "methodPointers": "0x187509400",
+          "nonnullFileBackedMethodPointers": 548,
+          "invokerIndices": "0x1868F7CE0"
+        },
+        {
+          "name": "NetworkPackets.dll",
+          "va": "0x186912380",
+          "rva": "0x6912380",
+          "fileOffset": 110166912,
+          "methodPointerCount": 47,
+          "methodPointers": "0x1875293A0",
+          "nonnullFileBackedMethodPointers": 33,
+          "invokerIndices": "0x186912410"
+        },
+        {
+          "name": "NetworkPackets.Serialization.dll",
+          "va": "0x186912250",
+          "rva": "0x6912250",
+          "fileOffset": 110166608,
+          "methodPointerCount": 28,
+          "methodPointers": "0x187529100",
+          "nonnullFileBackedMethodPointers": 28,
+          "invokerIndices": "0x1869122E0"
+        },
+        {
+          "name": "NewAssembly.dll",
+          "va": "0x1869127D0",
+          "rva": "0x69127D0",
+          "fileOffset": 110168016,
+          "methodPointerCount": 31,
+          "methodPointers": "0x187529520",
+          "nonnullFileBackedMethodPointers": 12,
+          "invokerIndices": "0x1869128D0"
+        },
+        {
+          "name": "Newtonsoft.Json.dll",
+          "va": "0x186912B20",
+          "rva": "0x6912B20",
+          "fileOffset": 110168864,
+          "methodPointerCount": 4152,
+          "methodPointers": "0x18752A2D0",
+          "nonnullFileBackedMethodPointers": 3726,
+          "invokerIndices": "0x186913110"
+        },
+        {
+          "name": "ObjectCulling.dll",
+          "va": "0x186919CB0",
+          "rva": "0x6919CB0",
+          "fileOffset": 110197936,
+          "methodPointerCount": 63,
+          "methodPointers": "0x1875324A0",
+          "nonnullFileBackedMethodPointers": 44,
+          "invokerIndices": "0x186919D40"
+        },
+        {
+          "name": "PerfectCulling.Core.dll",
+          "va": "0x186919E60",
+          "rva": "0x6919E60",
+          "fileOffset": 110198368,
+          "methodPointerCount": 166,
+          "methodPointers": "0x187532750",
+          "nonnullFileBackedMethodPointers": 128,
+          "invokerIndices": "0x186919F30"
+        },
+        {
+          "name": "PerfectCulling.Runtime.dll",
+          "va": "0x18691A4A0",
+          "rva": "0x691A4A0",
+          "fileOffset": 110199968,
+          "methodPointerCount": 657,
+          "methodPointers": "0x187532C80",
+          "nonnullFileBackedMethodPointers": 624,
+          "invokerIndices": "0x18691A640"
+        },
+        {
+          "name": "PerfectCulling.Shared.dll",
+          "va": "0x18691B090",
+          "rva": "0x691B090",
+          "fileOffset": 110203024,
+          "methodPointerCount": 67,
+          "methodPointers": "0x1875342E0",
+          "nonnullFileBackedMethodPointers": 64,
+          "invokerIndices": "0x18691B170"
+        },
+        {
+          "name": "PlayerEnums.dll",
+          "va": "0x18691B280",
+          "rva": "0x691B280",
+          "fileOffset": 110203520,
+          "methodPointerCount": 3,
+          "methodPointers": "0x1875344F8",
+          "nonnullFileBackedMethodPointers": 3,
+          "invokerIndices": "0x18691B318"
+        },
+        {
+          "name": "PoolTools.dll",
+          "va": "0x18691B330",
+          "rva": "0x691B330",
+          "fileOffset": 110203696,
+          "methodPointerCount": 9,
+          "methodPointers": "0x187534510",
+          "nonnullFileBackedMethodPointers": 2,
+          "invokerIndices": "0x18691B5A8"
+        },
+        {
+          "name": "ProfilingTools.dll",
+          "va": "0x18691B5D0",
+          "rva": "0x691B5D0",
+          "fileOffset": 110204368,
+          "methodPointerCount": 69,
+          "methodPointers": "0x1875345B0",
+          "nonnullFileBackedMethodPointers": 69,
+          "invokerIndices": "0x18691B660"
+        },
+        {
+          "name": "RenderStack.dll",
+          "va": "0x18691B790",
+          "rva": "0x691B790",
+          "fileOffset": 110204816,
+          "methodPointerCount": 6899,
+          "methodPointers": "0x1875347E0",
+          "nonnullFileBackedMethodPointers": 6418,
+          "invokerIndices": "0x18691D3A0"
+        },
+        {
+          "name": "RootMotionTable.dll",
+          "va": "0x186923F70",
+          "rva": "0x6923F70",
+          "fileOffset": 110239600,
+          "methodPointerCount": 133,
+          "methodPointers": "0x187543710",
+          "nonnullFileBackedMethodPointers": 120,
+          "invokerIndices": "0x186924010"
+        },
+        {
+          "name": "Sirenix.OdinInspector.Attributes.dll",
+          "va": "0x186924230",
+          "rva": "0x6924230",
+          "fileOffset": 110240304,
+          "methodPointerCount": 519,
+          "methodPointers": "0x187543BD0",
+          "nonnullFileBackedMethodPointers": 502,
+          "invokerIndices": "0x186924310"
+        },
+        {
+          "name": "Sirenix.Serialization.dll",
+          "va": "0x186924D70",
+          "rva": "0x6924D70",
+          "fileOffset": 110243184,
+          "methodPointerCount": 1882,
+          "methodPointers": "0x187544D30",
+          "nonnullFileBackedMethodPointers": 1236,
+          "invokerIndices": "0x186924E20"
+        },
+        {
+          "name": "Sirenix.Serialization.Config.dll",
+          "va": "0x186924C60",
+          "rva": "0x6924C60",
+          "fileOffset": 110242912,
+          "methodPointerCount": 22,
+          "methodPointers": "0x187544C10",
+          "nonnullFileBackedMethodPointers": 19,
+          "invokerIndices": "0x186924CF0"
+        },
+        {
+          "name": "Sirenix.Utilities.dll",
+          "va": "0x18692B3B0",
+          "rva": "0x692B3B0",
+          "fileOffset": 110269360,
+          "methodPointerCount": 985,
+          "methodPointers": "0x187548870",
+          "nonnullFileBackedMethodPointers": 457,
+          "invokerIndices": "0x18692BC20"
+        },
+        {
+          "name": "System.dll",
+          "va": "0x1869500C0",
+          "rva": "0x69500C0",
+          "fileOffset": 110420160,
+          "methodPointerCount": 6080,
+          "methodPointers": "0x18756E090",
+          "nonnullFileBackedMethodPointers": 5495,
+          "invokerIndices": "0x186952FF0"
+        },
+        {
+          "name": "System.Configuration.dll",
+          "va": "0x186930A20",
+          "rva": "0x6930A20",
+          "fileOffset": 110291488,
+          "methodPointerCount": 17,
+          "methodPointers": "0x18754A740",
+          "nonnullFileBackedMethodPointers": 17,
+          "invokerIndices": "0x186930AB0"
+        },
+        {
+          "name": "System.Core.dll",
+          "va": "0x186930B20",
+          "rva": "0x6930B20",
+          "fileOffset": 110291744,
+          "methodPointerCount": 3679,
+          "methodPointers": "0x18754A8C0",
+          "nonnullFileBackedMethodPointers": 2911,
+          "invokerIndices": "0x186930BC0"
+        },
+        {
+          "name": "System.Data.dll",
+          "va": "0x18693C800",
+          "rva": "0x693C800",
+          "fileOffset": 110340096,
+          "methodPointerCount": 3326,
+          "methodPointers": "0x187552AE0",
+          "nonnullFileBackedMethodPointers": 3178,
+          "invokerIndices": "0x18693C970"
+        },
+        {
+          "name": "System.Diagnostics.DiagnosticSource.dll",
+          "va": "0x186940680",
+          "rva": "0x6940680",
+          "fileOffset": 110356096,
+          "methodPointerCount": 136,
+          "methodPointers": "0x1875592D0",
+          "nonnullFileBackedMethodPointers": 122,
+          "invokerIndices": "0x186940890"
+        },
+        {
+          "name": "System.Drawing.dll",
+          "va": "0x186940AB0",
+          "rva": "0x6940AB0",
+          "fileOffset": 110357168,
+          "methodPointerCount": 67,
+          "methodPointers": "0x187559C00",
+          "nonnullFileBackedMethodPointers": 67,
+          "invokerIndices": "0x186940B50"
+        },
+        {
+          "name": "System.Globalization.dll",
+          "va": "0x186940C60",
+          "rva": "0x6940C60",
+          "fileOffset": 110357600,
+          "methodPointerCount": 0,
+          "methodPointers": "0x0",
+          "nonnullFileBackedMethodPointers": 0,
+          "invokerIndices": "0x0"
+        },
+        {
+          "name": "System.IO.Hashing.dll",
+          "va": "0x186940D10",
+          "rva": "0x6940D10",
+          "fileOffset": 110357776,
+          "methodPointerCount": 58,
+          "methodPointers": "0x187559E40",
+          "nonnullFileBackedMethodPointers": 56,
+          "invokerIndices": "0x186940DA0"
+        },
+        {
+          "name": "System.Numerics.dll",
+          "va": "0x186940EA0",
+          "rva": "0x6940EA0",
+          "fileOffset": 110358176,
+          "methodPointerCount": 164,
+          "methodPointers": "0x18755A230",
+          "nonnullFileBackedMethodPointers": 164,
+          "invokerIndices": "0x186940F40"
+        },
+        {
+          "name": "System.Runtime.CompilerServices.Unsafe.dll",
+          "va": "0x1869411D0",
+          "rva": "0x69411D0",
+          "fileOffset": 110358992,
+          "methodPointerCount": 10,
+          "methodPointers": "0x18755A750",
+          "nonnullFileBackedMethodPointers": 1,
+          "invokerIndices": "0x186941288"
+        },
+        {
+          "name": "System.Runtime.Serialization.dll",
+          "va": "0x186941400",
+          "rva": "0x6941400",
+          "fileOffset": 110359552,
+          "methodPointerCount": 6,
+          "methodPointers": "0x18755A7A0",
+          "nonnullFileBackedMethodPointers": 6,
+          "invokerIndices": "0x1869414B0"
+        },
+        {
+          "name": "System.Text.Encodings.Web.dll",
+          "va": "0x1869414D0",
+          "rva": "0x69414D0",
+          "fileOffset": 110359760,
+          "methodPointerCount": 133,
+          "methodPointers": "0x18755A7D0",
+          "nonnullFileBackedMethodPointers": 126,
+          "invokerIndices": "0x186941600"
+        },
+        {
+          "name": "System.Text.Json.dll",
+          "va": "0x186941820",
+          "rva": "0x6941820",
+          "fileOffset": 110360608,
+          "methodPointerCount": 1823,
+          "methodPointers": "0x18755B3D0",
+          "nonnullFileBackedMethodPointers": 1354,
+          "invokerIndices": "0x186946050"
+        },
+        {
+          "name": "System.Threading.Channels.dll",
+          "va": "0x186947CD0",
+          "rva": "0x6947CD0",
+          "fileOffset": 110386384,
+          "methodPointerCount": 153,
+          "methodPointers": "0x18755ECD0",
+          "nonnullFileBackedMethodPointers": 42,
+          "invokerIndices": "0x186947D80"
+        },
+        {
+          "name": "System.Xml.dll",
+          "va": "0x186949740",
+          "rva": "0x6949740",
+          "fileOffset": 110393152,
+          "methodPointerCount": 6673,
+          "methodPointers": "0x187560570",
+          "nonnullFileBackedMethodPointers": 6404,
+          "invokerIndices": "0x1869497E0"
+        },
+        {
+          "name": "System.Xml.Linq.dll",
+          "va": "0x186949140",
+          "rva": "0x6949140",
+          "fileOffset": 110391616,
+          "methodPointerCount": 236,
+          "methodPointers": "0x18755F280",
+          "nonnullFileBackedMethodPointers": 220,
+          "invokerIndices": "0x1869491E0"
+        },
+        {
+          "name": "UnityAsyncOperationsExtensions.dll",
+          "va": "0x1869873B0",
+          "rva": "0x69873B0",
+          "fileOffset": 110646192,
+          "methodPointerCount": 11,
+          "methodPointers": "0x187594700",
+          "nonnullFileBackedMethodPointers": 11,
+          "invokerIndices": "0x186987460"
+        },
+        {
+          "name": "UnityEngine.AIModule.dll",
+          "va": "0x186988420",
+          "rva": "0x6988420",
+          "fileOffset": 110650400,
+          "methodPointerCount": 124,
+          "methodPointers": "0x187596AB0",
+          "nonnullFileBackedMethodPointers": 124,
+          "invokerIndices": "0x1869884D0"
+        },
+        {
+          "name": "UnityEngine.AccessibilityModule.dll",
+          "va": "0x186987490",
+          "rva": "0x6987490",
+          "fileOffset": 110646416,
+          "methodPointerCount": 139,
+          "methodPointers": "0x187594980",
+          "nonnullFileBackedMethodPointers": 136,
+          "invokerIndices": "0x1869875B0"
+        },
+        {
+          "name": "UnityEngine.AdaptivePerformanceModule.dll",
+          "va": "0x1869877E0",
+          "rva": "0x69877E0",
+          "fileOffset": 110647264,
+          "methodPointerCount": 678,
+          "methodPointers": "0x1875952D0",
+          "nonnullFileBackedMethodPointers": 628,
+          "invokerIndices": "0x1869878A0"
+        },
+        {
+          "name": "UnityEngine.AndroidJNIModule.dll",
+          "va": "0x1869886C0",
+          "rva": "0x69886C0",
+          "fileOffset": 110651072,
+          "methodPointerCount": 302,
+          "methodPointers": "0x187596EB0",
+          "nonnullFileBackedMethodPointers": 290,
+          "invokerIndices": "0x186988750"
+        },
+        {
+          "name": "UnityEngine.AnimationModule.dll",
+          "va": "0x186988E70",
+          "rva": "0x6988E70",
+          "fileOffset": 110653040,
+          "methodPointerCount": 404,
+          "methodPointers": "0x187597B50",
+          "nonnullFileBackedMethodPointers": 400,
+          "invokerIndices": "0x186988F20"
+        },
+        {
+          "name": "UnityEngine.AssetBundleModule.dll",
+          "va": "0x186989620",
+          "rva": "0x6989620",
+          "fileOffset": 110655008,
+          "methodPointerCount": 41,
+          "methodPointers": "0x1875987F0",
+          "nonnullFileBackedMethodPointers": 41,
+          "invokerIndices": "0x1869896B0"
+        },
+        {
+          "name": "UnityEngine.AudioModule.dll",
+          "va": "0x186989780",
+          "rva": "0x6989780",
+          "fileOffset": 110655360,
+          "methodPointerCount": 312,
+          "methodPointers": "0x187598940",
+          "nonnullFileBackedMethodPointers": 308,
+          "invokerIndices": "0x186989830"
+        },
+        {
+          "name": "UnityEngine.ClothModule.dll",
+          "va": "0x186989D10",
+          "rva": "0x6989D10",
+          "fileOffset": 110656784,
+          "methodPointerCount": 4,
+          "methodPointers": "0x187599530",
+          "nonnullFileBackedMethodPointers": 4,
+          "invokerIndices": "0x186989DB8"
+        },
+        {
+          "name": "UnityEngine.dll",
+          "va": "0x1869B3B70",
+          "rva": "0x69B3B70",
+          "fileOffset": 110828400,
+          "methodPointerCount": 2,
+          "methodPointers": "0x1875D3CB0",
+          "nonnullFileBackedMethodPointers": 2,
+          "invokerIndices": "0x1869B3C08"
+        },
+        {
+          "name": "UnityEngine.ContentLoadModule.dll",
+          "va": "0x186989DD0",
+          "rva": "0x6989DD0",
+          "fileOffset": 110656976,
+          "methodPointerCount": 2,
+          "methodPointers": "0x187599550",
+          "nonnullFileBackedMethodPointers": 2,
+          "invokerIndices": "0x186989E80"
+        },
+        {
+          "name": "UnityEngine.CoreModule.dll",
+          "va": "0x186989E90",
+          "rva": "0x6989E90",
+          "fileOffset": 110657168,
+          "methodPointerCount": 5739,
+          "methodPointers": "0x18759C3A0",
+          "nonnullFileBackedMethodPointers": 5269,
+          "invokerIndices": "0x186989F40"
+        },
+        {
+          "name": "UnityEngine.DirectorModule.dll",
+          "va": "0x186994030",
+          "rva": "0x6994030",
+          "fileOffset": 110698544,
+          "methodPointerCount": 77,
+          "methodPointers": "0x1875A7720",
+          "nonnullFileBackedMethodPointers": 75,
+          "invokerIndices": "0x1869940E0"
+        },
+        {
+          "name": "UnityEngine.GridModule.dll",
+          "va": "0x186994220",
+          "rva": "0x6994220",
+          "fileOffset": 110699040,
+          "methodPointerCount": 3,
+          "methodPointers": "0x1875A7988",
+          "nonnullFileBackedMethodPointers": 3,
+          "invokerIndices": "0x1869942C8"
+        },
+        {
+          "name": "UnityEngine.HierarchyCoreModule.dll",
+          "va": "0x1869942E0",
+          "rva": "0x69942E0",
+          "fileOffset": 110699232,
+          "methodPointerCount": 151,
+          "methodPointers": "0x1875A79A0",
+          "nonnullFileBackedMethodPointers": 149,
+          "invokerIndices": "0x186994450"
+        },
+        {
+          "name": "UnityEngine.IMGUIModule.dll",
+          "va": "0x186994780",
+          "rva": "0x6994780",
+          "fileOffset": 110700416,
+          "methodPointerCount": 755,
+          "methodPointers": "0x1875A82E0",
+          "nonnullFileBackedMethodPointers": 755,
+          "invokerIndices": "0x186994830"
+        },
+        {
+          "name": "UnityEngine.ImageConversionModule.dll",
+          "va": "0x1869946B0",
+          "rva": "0x69946B0",
+          "fileOffset": 110700208,
+          "methodPointerCount": 7,
+          "methodPointers": "0x1875A8050",
+          "nonnullFileBackedMethodPointers": 7,
+          "invokerIndices": "0x186994760"
+        },
+        {
+          "name": "UnityEngine.InputForUIModule.dll",
+          "va": "0x186995400",
+          "rva": "0x6995400",
+          "fileOffset": 110703616,
+          "methodPointerCount": 241,
+          "methodPointers": "0x1875AA140",
+          "nonnullFileBackedMethodPointers": 210,
+          "invokerIndices": "0x1869954B0"
+        },
+        {
+          "name": "UnityEngine.InputLegacyModule.dll",
+          "va": "0x186995A10",
+          "rva": "0x6995A10",
+          "fileOffset": 110705168,
+          "methodPointerCount": 93,
+          "methodPointers": "0x1875AA9E0",
+          "nonnullFileBackedMethodPointers": 93,
+          "invokerIndices": "0x186995AC0"
+        },
+        {
+          "name": "UnityEngine.InputModule.dll",
+          "va": "0x186995C40",
+          "rva": "0x6995C40",
+          "fileOffset": 110705728,
+          "methodPointerCount": 10,
+          "methodPointers": "0x1875AACD0",
+          "nonnullFileBackedMethodPointers": 10,
+          "invokerIndices": "0x186995CE8"
+        },
+        {
+          "name": "UnityEngine.JSONSerializeModule.dll",
+          "va": "0x186995D10",
+          "rva": "0x6995D10",
+          "fileOffset": 110705936,
+          "methodPointerCount": 11,
+          "methodPointers": "0x1875AAD20",
+          "nonnullFileBackedMethodPointers": 10,
+          "invokerIndices": "0x186995DF0"
+        },
+        {
+          "name": "UnityEngine.MarshallingModule.dll",
+          "va": "0x186995E20",
+          "rva": "0x6995E20",
+          "fileOffset": 110706208,
+          "methodPointerCount": 20,
+          "methodPointers": "0x1875AAE60",
+          "nonnullFileBackedMethodPointers": 20,
+          "invokerIndices": "0x186995EB0"
+        },
+        {
+          "name": "UnityEngine.MathematicsModule.dll",
+          "va": "0x186995F30",
+          "rva": "0x6995F30",
+          "fileOffset": 110706480,
+          "methodPointerCount": 325,
+          "methodPointers": "0x1875AAF00",
+          "nonnullFileBackedMethodPointers": 325,
+          "invokerIndices": "0x186995FC0"
+        },
+        {
+          "name": "UnityEngine.ParticleSystemModule.dll",
+          "va": "0x186996500",
+          "rva": "0x6996500",
+          "fileOffset": 110707968,
+          "methodPointerCount": 172,
+          "methodPointers": "0x1875AC630",
+          "nonnullFileBackedMethodPointers": 172,
+          "invokerIndices": "0x1869965B0"
+        },
+        {
+          "name": "UnityEngine.Physics2DModule.dll",
+          "va": "0x186996860",
+          "rva": "0x6996860",
+          "fileOffset": 110708832,
+          "methodPointerCount": 104,
+          "methodPointers": "0x1875ACCD0",
+          "nonnullFileBackedMethodPointers": 103,
+          "invokerIndices": "0x186996910"
+        },
+        {
+          "name": "UnityEngine.PhysicsCore2DModule.dll",
+          "va": "0x186996AE0",
+          "rva": "0x6996AE0",
+          "fileOffset": 110709472,
+          "methodPointerCount": 441,
+          "methodPointers": "0x1875ADB50",
+          "nonnullFileBackedMethodPointers": 426,
+          "invokerIndices": "0x186996B90"
+        },
+        {
+          "name": "UnityEngine.PhysicsModule.dll",
+          "va": "0x186997300",
+          "rva": "0x6997300",
+          "fileOffset": 110711552,
+          "methodPointerCount": 585,
+          "methodPointers": "0x1875AEEB0",
+          "nonnullFileBackedMethodPointers": 585,
+          "invokerIndices": "0x186997390"
+        },
+        {
+          "name": "UnityEngine.PropertiesModule.dll",
+          "va": "0x186997CE0",
+          "rva": "0x6997CE0",
+          "fileOffset": 110714080,
+          "methodPointerCount": 659,
+          "methodPointers": "0x1875B04D0",
+          "nonnullFileBackedMethodPointers": 347,
+          "invokerIndices": "0x1869981F0"
+        },
+        {
+          "name": "UnityEngine.ScreenCaptureModule.dll",
+          "va": "0x18699C2C0",
+          "rva": "0x699C2C0",
+          "fileOffset": 110731968,
+          "methodPointerCount": 6,
+          "methodPointers": "0x1875B1968",
+          "nonnullFileBackedMethodPointers": 6,
+          "invokerIndices": "0x18699C348"
+        },
+        {
+          "name": "UnityEngine.ScriptingModule.dll",
+          "va": "0x18699C390",
+          "rva": "0x699C390",
+          "fileOffset": 110732176,
+          "methodPointerCount": 3,
+          "methodPointers": "0x1875B1998",
+          "nonnullFileBackedMethodPointers": 3,
+          "invokerIndices": "0x18699C438"
+        },
+        {
+          "name": "UnityEngine.SharedInternalsModule.dll",
+          "va": "0x18699C450",
+          "rva": "0x699C450",
+          "fileOffset": 110732368,
+          "methodPointerCount": 60,
+          "methodPointers": "0x1875B19B0",
+          "nonnullFileBackedMethodPointers": 60,
+          "invokerIndices": "0x18699C4E0"
+        },
+        {
+          "name": "UnityEngine.SpriteShapeModule.dll",
+          "va": "0x18699C600",
+          "rva": "0x699C600",
+          "fileOffset": 110732800,
+          "methodPointerCount": 2,
+          "methodPointers": "0x1875B1B90",
+          "nonnullFileBackedMethodPointers": 2,
+          "invokerIndices": "0x18699C688"
+        },
+        {
+          "name": "UnityEngine.StreamingModule.dll",
+          "va": "0x18699C6C0",
+          "rva": "0x699C6C0",
+          "fileOffset": 110732992,
+          "methodPointerCount": 6,
+          "methodPointers": "0x1875B1BA0",
+          "nonnullFileBackedMethodPointers": 6,
+          "invokerIndices": "0x18699C748"
+        },
+        {
+          "name": "UnityEngine.SubsystemsModule.dll",
+          "va": "0x18699C780",
+          "rva": "0x699C780",
+          "fileOffset": 110733184,
+          "methodPointerCount": 62,
+          "methodPointers": "0x1875B1BD0",
+          "nonnullFileBackedMethodPointers": 43,
+          "invokerIndices": "0x18699C830"
+        },
+        {
+          "name": "UnityEngine.TerrainModule.dll",
+          "va": "0x18699CBD0",
+          "rva": "0x699CBD0",
+          "fileOffset": 110734288,
+          "methodPointerCount": 185,
+          "methodPointers": "0x1875B1DC0",
+          "nonnullFileBackedMethodPointers": 185,
+          "invokerIndices": "0x18699CC80"
+        },
+        {
+          "name": "UnityEngine.TerrainPhysicsModule.dll",
+          "va": "0x18699CF70",
+          "rva": "0x699CF70",
+          "fileOffset": 110735216,
+          "methodPointerCount": 5,
+          "methodPointers": "0x1875B2398",
+          "nonnullFileBackedMethodPointers": 5,
+          "invokerIndices": "0x18699D020"
+        },
+        {
+          "name": "UnityEngine.TextCoreFontEngineModule.dll",
+          "va": "0x18699D040",
+          "rva": "0x699D040",
+          "fileOffset": 110735424,
+          "methodPointerCount": 193,
+          "methodPointers": "0x1875B29E0",
+          "nonnullFileBackedMethodPointers": 191,
+          "invokerIndices": "0x18699D0E0"
+        },
+        {
+          "name": "UnityEngine.TextCoreTextEngineModule.dll",
+          "va": "0x18699D4D0",
+          "rva": "0x699D4D0",
+          "fileOffset": 110736592,
+          "methodPointerCount": 994,
+          "methodPointers": "0x1875B2FF0",
+          "nonnullFileBackedMethodPointers": 967,
+          "invokerIndices": "0x18699DA10"
+        },
+        {
+          "name": "UnityEngine.TextRenderingModule.dll",
+          "va": "0x18699E9A0",
+          "rva": "0x699E9A0",
+          "fileOffset": 110741920,
+          "methodPointerCount": 66,
+          "methodPointers": "0x1875B5330",
+          "nonnullFileBackedMethodPointers": 66,
+          "invokerIndices": "0x18699EA50"
+        },
+        {
+          "name": "UnityEngine.TilemapModule.dll",
+          "va": "0x18699EB60",
+          "rva": "0x699EB60",
+          "fileOffset": 110742368,
+          "methodPointerCount": 90,
+          "methodPointers": "0x1875B5650",
+          "nonnullFileBackedMethodPointers": 90,
+          "invokerIndices": "0x18699EBF0"
+        },
+        {
+          "name": "UnityEngine.UIElementsModule.dll",
+          "va": "0x18699ED80",
+          "rva": "0x699ED80",
+          "fileOffset": 110742912,
+          "methodPointerCount": 10183,
+          "methodPointers": "0x1875B5920",
+          "nonnullFileBackedMethodPointers": 8544,
+          "invokerIndices": "0x1869A6390"
+        },
+        {
+          "name": "UnityEngine.UIModule.dll",
+          "va": "0x1869B02B0",
+          "rva": "0x69B02B0",
+          "fileOffset": 110813872,
+          "methodPointerCount": 185,
+          "methodPointers": "0x1875CE0D0",
+          "nonnullFileBackedMethodPointers": 184,
+          "invokerIndices": "0x1869B0360"
+        },
+        {
+          "name": "UnityEngine.UI.dll",
+          "va": "0x1869B0650",
+          "rva": "0x69B0650",
+          "fileOffset": 110814800,
+          "methodPointerCount": 1973,
+          "methodPointers": "0x1875CEB60",
+          "nonnullFileBackedMethodPointers": 1861,
+          "invokerIndices": "0x1869B0790"
+        },
+        {
+          "name": "UnityEngine.UnityAnalyticsCommonModule.dll",
+          "va": "0x1869B2B20",
+          "rva": "0x69B2B20",
+          "fileOffset": 110824224,
+          "methodPointerCount": 67,
+          "methodPointers": "0x1875D2910",
+          "nonnullFileBackedMethodPointers": 67,
+          "invokerIndices": "0x1869B2BB0"
+        },
+        {
+          "name": "UnityEngine.UnityAnalyticsModule.dll",
+          "va": "0x1869B2CF0",
+          "rva": "0x69B2CF0",
+          "fileOffset": 110824688,
+          "methodPointerCount": 14,
+          "methodPointers": "0x1875D2B30",
+          "nonnullFileBackedMethodPointers": 14,
+          "invokerIndices": "0x1869B2DA0"
+        },
+        {
+          "name": "UnityEngine.UnityConsentModule.dll",
+          "va": "0x1869B2DE0",
+          "rva": "0x69B2DE0",
+          "fileOffset": 110824928,
+          "methodPointerCount": 7,
+          "methodPointers": "0x1875D2BC0",
+          "nonnullFileBackedMethodPointers": 7,
+          "invokerIndices": "0x1869B2E68"
+        },
+        {
+          "name": "UnityEngine.UnityWebRequestAssetBundleModule.dll",
+          "va": "0x1869B2EB0",
+          "rva": "0x69B2EB0",
+          "fileOffset": 110825136,
+          "methodPointerCount": 14,
+          "methodPointers": "0x1875D2C00",
+          "nonnullFileBackedMethodPointers": 14,
+          "invokerIndices": "0x1869B2F70"
+        },
+        {
+          "name": "UnityEngine.UnityWebRequestModule.dll",
+          "va": "0x1869B2FB0",
+          "rva": "0x69B2FB0",
+          "fileOffset": 110825392,
+          "methodPointerCount": 149,
+          "methodPointers": "0x1875D2C70",
+          "nonnullFileBackedMethodPointers": 148,
+          "invokerIndices": "0x1869B3080"
+        },
+        {
+          "name": "UnityEngine.UnityWebRequestTextureModule.dll",
+          "va": "0x1869B32E0",
+          "rva": "0x69B32E0",
+          "fileOffset": 110826208,
+          "methodPointerCount": 18,
+          "methodPointers": "0x1875D3140",
+          "nonnullFileBackedMethodPointers": 18,
+          "invokerIndices": "0x1869B33A0"
+        },
+        {
+          "name": "UnityEngine.VFXModule.dll",
+          "va": "0x1869B3510",
+          "rva": "0x69B3510",
+          "fileOffset": 110826768,
+          "methodPointerCount": 37,
+          "methodPointers": "0x1875D32A0",
+          "nonnullFileBackedMethodPointers": 34,
+          "invokerIndices": "0x1869B35C0"
+        },
+        {
+          "name": "UnityEngine.VehiclesModule.dll",
+          "va": "0x1869B33F0",
+          "rva": "0x69B33F0",
+          "fileOffset": 110826480,
+          "methodPointerCount": 25,
+          "methodPointers": "0x1875D31D0",
+          "nonnullFileBackedMethodPointers": 25,
+          "invokerIndices": "0x1869B3480"
+        },
+        {
+          "name": "UnityEngine.VideoModule.dll",
+          "va": "0x1869B3660",
+          "rva": "0x69B3660",
+          "fileOffset": 110827104,
+          "methodPointerCount": 100,
+          "methodPointers": "0x1875D3400",
+          "nonnullFileBackedMethodPointers": 100,
+          "invokerIndices": "0x1869B3710"
+        },
+        {
+          "name": "UnityEngine.WindModule.dll",
+          "va": "0x1869B38A0",
+          "rva": "0x69B38A0",
+          "fileOffset": 110827680,
+          "methodPointerCount": 12,
+          "methodPointers": "0x1875D3720",
+          "nonnullFileBackedMethodPointers": 12,
+          "invokerIndices": "0x1869B3928"
+        },
+        {
+          "name": "UnityEngine.XRModule.dll",
+          "va": "0x1869B3980",
+          "rva": "0x69B3980",
+          "fileOffset": 110827904,
+          "methodPointerCount": 77,
+          "methodPointers": "0x1875D3780",
+          "nonnullFileBackedMethodPointers": 77,
+          "invokerIndices": "0x1869B3A30"
+        },
+        {
+          "name": "UnityProfilerWrapper.dll",
+          "va": "0x1869B3C10",
+          "rva": "0x69B3C10",
+          "fileOffset": 110828560,
+          "methodPointerCount": 26,
+          "methodPointers": "0x1875D3D00",
+          "nonnullFileBackedMethodPointers": 26,
+          "invokerIndices": "0x1869B3CC0"
+        },
+        {
+          "name": "Unity.AI.Navigation.dll",
+          "va": "0x186959810",
+          "rva": "0x6959810",
+          "fileOffset": 110458896,
+          "methodPointerCount": 147,
+          "methodPointers": "0x18757AD20",
+          "nonnullFileBackedMethodPointers": 147,
+          "invokerIndices": "0x1869598B0"
+        },
+        {
+          "name": "Unity.Burst.dll",
+          "va": "0x186959FC0",
+          "rva": "0x6959FC0",
+          "fileOffset": 110460864,
+          "methodPointerCount": 3666,
+          "methodPointers": "0x18757B820",
+          "nonnullFileBackedMethodPointers": 3624,
+          "invokerIndices": "0x18695A710"
+        },
+        {
+          "name": "Unity.Burst.Unsafe.dll",
+          "va": "0x186959B00",
+          "rva": "0x6959B00",
+          "fileOffset": 110459648,
+          "methodPointerCount": 37,
+          "methodPointers": "0x18757B1C0",
+          "nonnullFileBackedMethodPointers": 10,
+          "invokerIndices": "0x186959F20"
+        },
+        {
+          "name": "Unity.Collections.dll",
+          "va": "0x18695E160",
+          "rva": "0x695E160",
+          "fileOffset": 110477664,
+          "methodPointerCount": 3661,
+          "methodPointers": "0x1875861A0",
+          "nonnullFileBackedMethodPointers": 1483,
+          "invokerIndices": "0x18695E2F0"
+        },
+        {
+          "name": "Unity.Collections.LowLevel.ILSupport.dll",
+          "va": "0x18695E060",
+          "rva": "0x695E060",
+          "fileOffset": 110477408,
+          "methodPointerCount": 4,
+          "methodPointers": "0x187582AB0",
+          "nonnullFileBackedMethodPointers": 2,
+          "invokerIndices": "0x18695E118"
+        },
+        {
+          "name": "Unity.InternalAPIEngineBridge.004.dll",
+          "va": "0x186982290",
+          "rva": "0x6982290",
+          "fileOffset": 110625424,
+          "methodPointerCount": 4,
+          "methodPointers": "0x18758D408",
+          "nonnullFileBackedMethodPointers": 4,
+          "invokerIndices": "0x186982318"
+        },
+        {
+          "name": "Unity.MemoryProfiler.dll",
+          "va": "0x186982350",
+          "rva": "0x6982350",
+          "fileOffset": 110625616,
+          "methodPointerCount": 10,
+          "methodPointers": "0x18758D430",
+          "nonnullFileBackedMethodPointers": 9,
+          "invokerIndices": "0x1869823F8"
+        },
+        {
+          "name": "Unity.ScriptableBuildPipeline.dll",
+          "va": "0x186982420",
+          "rva": "0x6982420",
+          "fileOffset": 110625824,
+          "methodPointerCount": 27,
+          "methodPointers": "0x18758D480",
+          "nonnullFileBackedMethodPointers": 27,
+          "invokerIndices": "0x1869824B0"
+        },
+        {
+          "name": "Unity.Scripting.dll",
+          "va": "0x186982550",
+          "rva": "0x6982550",
+          "fileOffset": 110626128,
+          "methodPointerCount": 374,
+          "methodPointers": "0x18758D740",
+          "nonnullFileBackedMethodPointers": 276,
+          "invokerIndices": "0x1869827C0"
+        },
+        {
+          "name": "Unity.TextMeshPro.dll",
+          "va": "0x186983A30",
+          "rva": "0x6983A30",
+          "fileOffset": 110631472,
+          "methodPointerCount": 1835,
+          "methodPointers": "0x18758E2F0",
+          "nonnullFileBackedMethodPointers": 1760,
+          "invokerIndices": "0x186984570"
+        },
+        {
+          "name": "Unity.Timeline.dll",
+          "va": "0x186986220",
+          "rva": "0x6986220",
+          "fileOffset": 110641696,
+          "methodPointerCount": 916,
+          "methodPointers": "0x187592A60",
+          "nonnullFileBackedMethodPointers": 856,
+          "invokerIndices": "0x186986560"
+        },
+        {
+          "name": "Utf8StringInterpolation.dll",
+          "va": "0x1869B3D30",
+          "rva": "0x69B3D30",
+          "fileOffset": 110828848,
+          "methodPointerCount": 157,
+          "methodPointers": "0x1875D3E40",
+          "nonnullFileBackedMethodPointers": 65,
+          "invokerIndices": "0x1869B3DE0"
+        },
+        {
+          "name": "Utils.dll",
+          "va": "0x1869B4A30",
+          "rva": "0x69B4A30",
+          "fileOffset": 110832176,
+          "methodPointerCount": 155,
+          "methodPointers": "0x1875D4430",
+          "nonnullFileBackedMethodPointers": 93,
+          "invokerIndices": "0x1869B4C30"
+        },
+        {
+          "name": "Vuplex.WebViewDemos.dll",
+          "va": "0x1869B5B40",
+          "rva": "0x69B5B40",
+          "fileOffset": 110836544,
+          "methodPointerCount": 69,
+          "methodPointers": "0x1875D4A30",
+          "nonnullFileBackedMethodPointers": 69,
+          "invokerIndices": "0x1869B5BD0"
+        },
+        {
+          "name": "Vuplex.WebView.dll",
+          "va": "0x1869B5D00",
+          "rva": "0x69B5D00",
+          "fileOffset": 110836992,
+          "methodPointerCount": 1277,
+          "methodPointers": "0x1875D4C60",
+          "nonnullFileBackedMethodPointers": 1055,
+          "invokerIndices": "0x1869B60E0"
+        },
+        {
+          "name": "ZLogger.dll",
+          "va": "0x1869B9380",
+          "rva": "0x69B9380",
+          "fileOffset": 110850944,
+          "methodPointerCount": 881,
+          "methodPointers": "0x1875DAB90",
+          "nonnullFileBackedMethodPointers": 718,
+          "invokerIndices": "0x1869B9770"
+        },
+        {
+          "name": "__Generated",
+          "va": "0x1869BD550",
+          "rva": "0x69BD550",
+          "fileOffset": 110867792,
+          "methodPointerCount": 3,
+          "methodPointers": "0x1875DC718",
+          "nonnullFileBackedMethodPointers": 2,
+          "invokerIndices": "0x1869BD5D8"
+        },
+        {
+          "name": "bsg.componentace.compression.libs.zlib.dll",
+          "va": "0x185D2F0C0",
+          "rva": "0x5D2F0C0",
+          "fileOffset": 97702080,
+          "methodPointerCount": 176,
+          "methodPointers": "0x18714D250",
+          "nonnullFileBackedMethodPointers": 176,
+          "invokerIndices": "0x185D2F150"
+        },
+        {
+          "name": "bsg.console.core.dll",
+          "va": "0x185D2F440",
+          "rva": "0x5D2F440",
+          "fileOffset": 97702976,
+          "methodPointerCount": 299,
+          "methodPointers": "0x18714D880",
+          "nonnullFileBackedMethodPointers": 252,
+          "invokerIndices": "0x185D2F4E0"
+        },
+        {
+          "name": "bsg.microsoft.extensions.objectpool.dll",
+          "va": "0x185D31CD0",
+          "rva": "0x5D31CD0",
+          "fileOffset": 97713360,
+          "methodPointerCount": 53,
+          "methodPointers": "0x18714E8B0",
+          "nonnullFileBackedMethodPointers": 16,
+          "invokerIndices": "0x185D31E00"
+        },
+        {
+          "name": "bsg.system.buffers.dll",
+          "va": "0x185D324D0",
+          "rva": "0x5D324D0",
+          "fileOffset": 97715408,
+          "methodPointerCount": 4,
+          "methodPointers": "0x18714EA58",
+          "nonnullFileBackedMethodPointers": 2,
+          "invokerIndices": "0x185D32570"
+        },
+        {
+          "name": "com.nvidia.reflex.Runtime.dll",
+          "va": "0x185D35570",
+          "rva": "0x5D35570",
+          "fileOffset": 97727856,
+          "methodPointerCount": 44,
+          "methodPointers": "0x187152B50",
+          "nonnullFileBackedMethodPointers": 44,
+          "invokerIndices": "0x185D35600"
+        },
+        {
+          "name": "com.rlabrecque.steamworks.net.dll",
+          "va": "0x185D356D0",
+          "rva": "0x5D356D0",
+          "fileOffset": 97728208,
+          "methodPointerCount": 3049,
+          "methodPointers": "0x187152CB0",
+          "nonnullFileBackedMethodPointers": 3008,
+          "invokerIndices": "0x185D35780"
+        },
+        {
+          "name": "kcp.dll",
+          "va": "0x1868F24F0",
+          "rva": "0x68F24F0",
+          "fileOffset": 110036208,
+          "methodPointerCount": 139,
+          "methodPointers": "0x1875018E0",
+          "nonnullFileBackedMethodPointers": 133,
+          "invokerIndices": "0x1868F2580"
+        },
+        {
+          "name": "mscorlib.dll",
+          "va": "0x1868F85B0",
+          "rva": "0x68F85B0",
+          "fileOffset": 110060976,
+          "methodPointerCount": 13820,
+          "methodPointers": "0x18750E120",
+          "nonnullFileBackedMethodPointers": 11791,
+          "invokerIndices": "0x1868F8680"
+        },
+        {
+          "name": "uLipSync.Runtime.dll",
+          "va": "0x186958EF0",
+          "rva": "0x6958EF0",
+          "fileOffset": 110456560,
+          "methodPointerCount": 437,
+          "methodPointers": "0x187579F70",
+          "nonnullFileBackedMethodPointers": 437,
+          "invokerIndices": "0x186959120"
+        },
+        {
+          "name": "websocket-sharp.dll",
+          "va": "0x1869B74E0",
+          "rva": "0x69B74E0",
+          "fileOffset": 110843104,
+          "methodPointerCount": 1529,
+          "methodPointers": "0x1875D75E0",
+          "nonnullFileBackedMethodPointers": 1476,
+          "invokerIndices": "0x1869B7AC0"
+        },
+        {
+          "name": "where-allocations.dll",
+          "va": "0x1869B92B0",
+          "rva": "0x69B92B0",
+          "fileOffset": 110850736,
+          "methodPointerCount": 11,
+          "methodPointers": "0x1875DA5B0",
+          "nonnullFileBackedMethodPointers": 11,
+          "invokerIndices": "0x1869B9350"
+        }
+      ]
+    }
+  ],
+  "ripRelativeReferences": [
+    {
+      "va": "0x1805E0C5C",
+      "fileOffset": 6160476,
+      "instructionBytes": "488d0dfdb46105",
+      "interpretation": "LEA RCX, [RIP+disp32]",
+      "targetKind": "codeRegistration",
+      "targetVA": "0x185BFC160",
+      "following48Bytes": "48890d3e050007488d05ffe317064889054805000748890d910600074889059a060007488d05bbb46105488905740600",
+      "immediateStore": {
+        "va": "0x1805E0C63",
+        "fileOffset": 6160483,
+        "instructionBytes": "48890d3e050007",
+        "interpretation": "MOV [RIP+disp32], RCX",
+        "destinationVA": "0x1875E11A8",
+        "destinationFileOffset": null,
+        "destinationSection": ".data"
+      }
+    },
+    {
+      "va": "0x1805E0C6A",
+      "fileOffset": 6160490,
+      "instructionBytes": "488d05ffe31706",
+      "interpretation": "LEA RAX, [RIP+disp32]",
+      "targetKind": "metadataRegistration",
+      "targetVA": "0x18675F070",
+      "following48Bytes": "4889054805000748890d910600074889059a060007488d05bbb4610548890574060007b902000000488d5540ff15edba",
+      "immediateStore": {
+        "va": "0x1805E0C71",
+        "fileOffset": 6160497,
+        "instructionBytes": "48890548050007",
+        "interpretation": "MOV [RIP+disp32], RAX",
+        "destinationVA": "0x1875E11C0",
+        "destinationFileOffset": null,
+        "destinationSection": ".data"
+      }
+    }
+  ],
+  "indexValidation": {
+    "status": "passed",
+    "methodSpecsChecked": 299660,
+    "methodDefinitionBoundsChecked": true,
+    "genericMethodsChecked": 237273,
+    "moduleInvokerIndicesChecked": 213984,
+    "errors": [],
+    "errorCount": 0,
+    "limitations": [
+      "Generic adjustor-thunk bounds and generic type-argument contents are not decoded."
+    ]
+  },
+  "sourceInputs": [
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-class-internals.h",
+      "sha256": "199634e996c4a65856b8bd232f0c5209f05c51be83274b5d511ccc3fe5231fef",
+      "sizeBytes": 23078
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-metadata.h",
+      "sha256": "490425d72fb6ee00078a7c1b9ca75b60104144066e8618eb7083d7917324866e",
+      "sizeBytes": 4213
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-runtime-metadata.h",
+      "sha256": "09ea593ea3ef24a18ea63b92539dd3da0012ff8e988059a7c513b020b35d630b",
+      "sizeBytes": 4191
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-pinvoke-support.h",
+      "sha256": "d6aa0bf32695cab08785322ad951ba79963d117750c65210895cb7e8cefb7b59",
+      "sizeBytes": 1517
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm\\GlobalMetadata.cpp",
+      "sha256": "903b8b4c24cf3499b32b082e6a1ae6369e40e6afc33861d0669f0f3711fc7df8",
+      "sizeBytes": 85355
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_registration.py",
+      "sha256": "51764729135a1c3a272e3adbee81d0c9243bee5fc9015e0d1a9da842e0b6fd6c",
+      "sizeBytes": 18592
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_metadata107.py",
+      "sha256": "e78f11bfc91f0953bf21d9eef02ee29e75f1415884fee910b35a2dbcc964249d",
+      "sizeBytes": 23121
+    }
+  ],
+  "limitations": [
+    "Installed runtime AMD64 layouts are a hypothesis for the game revision.",
+    "Static file-backed pointer validation does not observe runtime registration.",
+    "Candidate linkage to the actual startup registration call remains unverified."
+  ],
+  "metadata": {
+    "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+    "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0",
+    "sizeBytes": 26858220
+  },
+  "methodTokenPairings": [
+    {
+      "image": "Assembly-CSharp.dll",
+      "namespace": "",
+      "type": "PlayerOverlapManager",
+      "method": "IsHeadCollider",
+      "methodIndex": 17063,
+      "token": "0x060042A8",
+      "slot": 17063,
+      "pointerFileOffset": 118094856,
+      "nativeVA": "0x181D66470",
+      "nativeRVA": "0x1D66470",
+      "nativeFileOffset": 30822000,
+      "evidence": "Metadata method token RID selects the codegen module method pointer slot; static pairing only."
+    },
+    {
+      "image": "PlayerEnums.dll",
+      "namespace": "",
+      "type": "CollidersHelper",
+      "method": "IsHeadCollider",
+      "methodIndex": 213360,
+      "token": "0x06000003",
+      "slot": 2,
+      "pointerFileOffset": 122885896,
+      "nativeVA": "0x1849E9C10",
+      "nativeRVA": "0x49E9C10",
+      "nativeFileOffset": 77497872,
+      "evidence": "Metadata method token RID selects the codegen module method pointer slot; static pairing only."
+    }
+  ]
+}

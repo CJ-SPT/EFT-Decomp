@@ -1,0 +1,396 @@
+<!-- GAME SOURCE: unresolved bodies are marked; default build includes reviewed projects. -->
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>Assembly-CSharp</AssemblyName>
+    <RootNamespace />
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <LangVersion>11</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <EnableDefaultNoneItems>false</EnableDefaultNoneItems>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <IsPackable>false</IsPackable>
+    <Description>Managed game source; unresolved bodies are explicitly marked. Excluded from default build until reviewed.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="**/*.cs" Exclude="bin/**;obj/**;_ExplicitMembers/**" />
+    <None Include="**/*.il;_ExplicitMembers/**/*.cs;.source-status.json;.unrecovered-methods.json;.type-reference-map.json" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="AnimationSystem.Types">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/AnimationSystem.Types.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Assembly-CSharp-firstpass">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/Assembly-CSharp-firstpass.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="BSG.GameSettings">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/BSG.GameSettings.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="BitPacking">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/BitPacking.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Cinemachine">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/Cinemachine.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Comfort">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/Comfort.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Comfort.Unity">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/Comfort.Unity.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="CommonExtensions">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/CommonExtensions.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="CoreServices">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/CoreServices.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="DOTween">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/DOTween.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="DOTween.Modules">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/DOTween.Modules.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="DependencyManager">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/DependencyManager.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="DissonanceVoip">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/DissonanceVoip.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Diz.Binding">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/Diz.Binding.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Diz.Jobs">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/Diz.Jobs.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Diz.Resources">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/Diz.Resources.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="EFT-Logging">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/EFT-Logging.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="FastAnimatorController.PlayableAnimator">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/FastAnimatorController.PlayableAnimator.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="FilesChecker">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/FilesChecker.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="GlobalEvents">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/GlobalEvents.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Il2CppDummyDll">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/Il2CppDummyDll.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="ItemComponent.Types">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/ItemComponent.Types.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="ItemTemplate.Types">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/ItemTemplate.Types.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="JBooth.MicroSplat.Core">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/JBooth.MicroSplat.Core.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="LoopedQueue">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/LoopedQueue.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Meta.XR.Audio">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/Meta.XR.Audio.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Microsoft.CSharp">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/Microsoft.CSharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Logging.Abstractions">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/Microsoft.Extensions.Logging.Abstractions.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="NetworkPackets">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/NetworkPackets.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="NetworkPackets.Serialization">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/NetworkPackets.Serialization.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="NewAssembly">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/NewAssembly.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/Newtonsoft.Json.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="ObjectCulling">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/ObjectCulling.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="PerfectCulling.Core">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/PerfectCulling.Core.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="PerfectCulling.Runtime">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/PerfectCulling.Runtime.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="PerfectCulling.Shared">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/PerfectCulling.Shared.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="PlayerEnums">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/PlayerEnums.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="PoolTools">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/PoolTools.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="ProfilingTools">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/ProfilingTools.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="RenderStack">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/RenderStack.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="RootMotionTable">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/RootMotionTable.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Sirenix.OdinInspector.Attributes">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/Sirenix.OdinInspector.Attributes.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Sirenix.Serialization">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/Sirenix.Serialization.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Unity.AI.Navigation">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/Unity.AI.Navigation.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Unity.Burst">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/Unity.Burst.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Unity.Collections">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/Unity.Collections.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Unity.ScriptableBuildPipeline">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/Unity.ScriptableBuildPipeline.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/Unity.TextMeshPro.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Unity.Timeline">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/Unity.Timeline.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityAsyncOperationsExtensions">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityAsyncOperationsExtensions.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AIModule">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.AIModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.AnimationModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AssetBundleModule">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.AssetBundleModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AudioModule">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.AudioModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ClothModule">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.ClothModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.DirectorModule">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.DirectorModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.IMGUIModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ImageConversionModule">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.ImageConversionModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.InputLegacyModule">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.InputLegacyModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.JSONSerializeModule">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.JSONSerializeModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.MathematicsModule">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.MathematicsModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ParticleSystemModule">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.ParticleSystemModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.Physics2DModule">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.Physics2DModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.PhysicsModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.ScreenCaptureModule">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.ScreenCaptureModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.StreamingModule">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.StreamingModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TerrainModule">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.TerrainModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TerrainPhysicsModule">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.TerrainPhysicsModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextCoreFontEngineModule">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.TextCoreFontEngineModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.TextRenderingModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.UI.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.UIModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestAssetBundleModule">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.UnityWebRequestAssetBundleModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestModule">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.UnityWebRequestModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestTextureModule">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.UnityWebRequestTextureModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.VehiclesModule">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.VehiclesModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.VideoModule">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.VideoModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.WindModule">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.WindModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.XRModule">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.XRModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityProfilerWrapper">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityProfilerWrapper.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Utils">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/Utils.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Vuplex.WebView">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/Vuplex.WebView.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="bsg.componentace.compression.libs.zlib">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/bsg.componentace.compression.libs.zlib.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="bsg.console.core">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/bsg.console.core.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="bsg.microsoft.extensions.objectpool">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/bsg.microsoft.extensions.objectpool.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="bsg.system.buffers">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/bsg.system.buffers.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="com.nvidia.reflex.Runtime">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/com.nvidia.reflex.Runtime.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="com.rlabrecque.steamworks.net">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/com.rlabrecque.steamworks.net.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="kcp">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/kcp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="uLipSync.Runtime">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/uLipSync.Runtime.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="websocket-sharp">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/websocket-sharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

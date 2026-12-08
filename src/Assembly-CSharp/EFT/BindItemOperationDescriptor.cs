@@ -1,0 +1,44 @@
+// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
+// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// Original Token/Address/FieldOffset attributes are retained for navigation.
+
+using System;
+using Diz.LanguageExtensions;
+using EFT.InventoryLogic;
+using EFT.InventoryLogic.Operations;
+using Il2CppDummyDll;
+
+namespace EFT;
+
+[Token(Token = "0x2001A90")]
+public sealed class BindItemOperationDescriptor : InventoryOperationDescriptor
+{
+	[Token(Token = "0x4009BC6")]
+	[FieldOffset(Offset = "0x30")]
+	public string ItemId;
+
+	[Token(Token = "0x4009BC7")]
+	[FieldOffset(Offset = "0x38")]
+	public EBoundItem Index;
+
+	[Token(Token = "0x600AE90")]
+	[Address(RVA = "0x7F2A60", Offset = "0x7F1460", VA = "0x1807F2A60", Slot = "6")]
+	public override OperationCreationResult<AbstractOperation> ToInventoryOperation(IPlayer player)
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600AE90 token=0x600AE90 RVA=0x7F2A60");
+	}
+
+	[Token(Token = "0x600AE91")]
+	[Address(RVA = "0x7F2DA0", Offset = "0x7F17A0", VA = "0x1807F2DA0", Slot = "3")]
+	public override string ToString()
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600AE91 token=0x600AE91 RVA=0x7F2DA0");
+	}
+
+	[Token(Token = "0x600AE92")]
+	[Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
+	public BindItemOperationDescriptor()
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600AE92 token=0x600AE92 RVA=0x6C2000");
+	}
+}

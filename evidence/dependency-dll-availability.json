@@ -1,0 +1,2721 @@
+{
+  "schemaVersion": 1,
+  "scope": "Available installed DLL reference inputs; no dependency source import or project-reference changes.",
+  "evidenceKind": "Read-only filesystem hashes and Mono.Cecil metadata/IL inspection; target assemblies were not executed.",
+  "inputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\assembly-graph.json",
+      "bytes": 722283,
+      "sha256": "26e30c6a36efeec732ea710021e794023e2b41f8e239be2dfc7de56f7784d251"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\config\\source-scope.json",
+      "bytes": 6624,
+      "sha256": "99448a4bc731b583e6bbdea9c4549c52e3f8b9113990bf02f16cf1a826abc051"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Mono.Cecil.dll",
+      "bytes": 361472,
+      "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\Inspect-DependencyDlls.ps1",
+      "bytes": 9846,
+      "sha256": "7474db04e03589ec151f56f790a434fac2f012899a17c7e2905c75c9bed8cb33"
+    }
+  ],
+  "searchBoundary": {
+    "originalDummyMetadata": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll",
+    "interopProxy": "E:\\SPT 5.0.x\\BepInEx\\interop",
+    "engineManagedBindings": "E:\\SPT 5.0.x\\BepInEx\\unity-libs",
+    "modHost": "E:\\SPT 5.0.x\\SPT_Runtime",
+    "bundledDotNet": "E:\\SPT 5.0.x\\dotnet",
+    "installedUnityManaged": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\Managed",
+    "dotNetShared": "C:\\Program Files\\dotnet\\shared",
+    "localNuGetCache": "C:\\Users\\Corey\\.nuget\\packages"
+  },
+  "originalImages": [
+    {
+      "name": "mscorlib",
+      "originalImage": "mscorlib.dll",
+      "originalVersion": "4.0.0.0",
+      "candidateCount": 14,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\mscorlib.dll",
+        "bytes": 2716160,
+        "sha256": "34ee0ae93fc7796ea8e0f5f585561d2e03d67c1e098914bc3dddb11b47c052c2"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": []
+    },
+    {
+      "name": "UnityEngine.UIElementsModule",
+      "originalImage": "UnityEngine.UIElementsModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.UIElementsModule.dll",
+        "bytes": 2066944,
+        "sha256": "188476f0cf9123c902586032329e4480ee1767007cf95a4fd1ef295c81373cb1"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.UIElementsModule.dll",
+          "bytes": 2338816,
+          "sha256": "7023f814ad40705d351f8c4d5bd947633990980f95244887f14d32bba05950c1"
+        },
+        "assemblyIdentity": "UnityEngine.UIElementsModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.UIElementsModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.UIElementsModule.dll"
+      ]
+    },
+    {
+      "name": "System.Xml",
+      "originalImage": "System.Xml.dll",
+      "originalVersion": "4.0.0.0",
+      "candidateCount": 14,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\System.Xml.dll",
+        "bytes": 1275392,
+        "sha256": "9b2f0e5c23d1a37c2e2de966d74628b5a0947f6f91396f0f8e63167453cfd3ad"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": []
+    },
+    {
+      "name": "System",
+      "originalImage": "System.dll",
+      "originalVersion": "4.0.0.0",
+      "candidateCount": 14,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\System.dll",
+        "bytes": 1251840,
+        "sha256": "233617a80b34b9e7439befe64a4bdfb4e0e51e2a65e07fd3ba5b8218e50c8ba3"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": []
+    },
+    {
+      "name": "Vuplex.WebView",
+      "originalImage": "Vuplex.WebView.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Vuplex.WebView.dll",
+        "bytes": 567808,
+        "sha256": "17b7b10dfae5125fe3144e667bd49635d0ade327f861b16f89e94b488eec52f7"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\Vuplex.WebView.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\Vuplex.WebView.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.CoreModule",
+      "originalImage": "UnityEngine.CoreModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.CoreModule.dll",
+        "bytes": 1260544,
+        "sha256": "a122f983d2e52a2a9c2ed2c30aabdf307680974a3fc27cc5b615165fa1bcf9b9"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.CoreModule.dll",
+          "bytes": 1961984,
+          "sha256": "c4af2e0e9468048bb1ac55c3184ec635fab3e41b315d8dfeadbdd6b48fa87190"
+        },
+        "assemblyIdentity": "UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.CoreModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.CoreModule.dll"
+      ]
+    },
+    {
+      "name": "Newtonsoft.Json",
+      "originalImage": "Newtonsoft.Json.dll",
+      "originalVersion": "13.0.0.0",
+      "candidateCount": 17,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Newtonsoft.Json.dll",
+        "bytes": 838144,
+        "sha256": "497e235974fbf29eb761de03de3c435db6c8f727f56b066d8d2a04ab1bb4671c"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 14,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\Managed\\Newtonsoft.Json.dll",
+          "bytes": 695336,
+          "sha256": "72cf291d4bab0edd08a9b07c6173e1e7ad1abb7ab727fd7044bf6305d7515661"
+        },
+        "assemblyIdentity": "Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed",
+        "searchRoot": "installedUnityManaged",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\Newtonsoft.Json.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\Newtonsoft.Json.dll"
+      ]
+    },
+    {
+      "name": "System.Data",
+      "originalImage": "System.Data.dll",
+      "originalVersion": "4.0.0.0",
+      "candidateCount": 14,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\System.Data.dll",
+        "bytes": 579072,
+        "sha256": "24a1ccf446f1d9bc39a6095413b5ba75a4c3a3f3eb9f3abb183036bb449a723d"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": []
+    },
+    {
+      "name": "Unity.Collections",
+      "originalImage": "Unity.Collections.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Unity.Collections.dll",
+        "bytes": 589312,
+        "sha256": "da0c740f2fea123b0daa208ee7ed3652c0ab790d9d2210de4d9f0dfe41e23912"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\Unity.Collections.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\Unity.Collections.dll"
+      ]
+    },
+    {
+      "name": "System.Core",
+      "originalImage": "System.Core.dll",
+      "originalVersion": "4.0.0.0",
+      "candidateCount": 14,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\System.Core.dll",
+        "bytes": 621056,
+        "sha256": "4c77c198c81bd9041ee785c40bc1580caf83592d144e16355f6173f80f291de7"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": []
+    },
+    {
+      "name": "Unity.TextMeshPro",
+      "originalImage": "Unity.TextMeshPro.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Unity.TextMeshPro.dll",
+        "bytes": 405504,
+        "sha256": "56ef3194ee9d1a6896d9612ad8ad1e4f1e2f9a0920eea4563e2f7bf94c6bffdc"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\Unity.TextMeshPro.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\Unity.TextMeshPro.dll"
+      ]
+    },
+    {
+      "name": "com.rlabrecque.steamworks.net",
+      "originalImage": "com.rlabrecque.steamworks.net.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\com.rlabrecque.steamworks.net.dll",
+        "bytes": 764416,
+        "sha256": "b82d07b87d305b254ba28950eda84befd11decfb10eeb1a27aa159c9496bd25a"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\com.rlabrecque.steamworks.net.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\com.rlabrecque.steamworks.net.dll"
+      ]
+    },
+    {
+      "name": "Sirenix.Serialization",
+      "originalImage": "Sirenix.Serialization.dll",
+      "originalVersion": "1.0.0.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Sirenix.Serialization.dll",
+        "bytes": 312832,
+        "sha256": "8e014643efce22c00b9f893bc9124cdd4f270a9c0f7f6542390caed3e4ab0abc"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\Sirenix.Serialization.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\Sirenix.Serialization.dll"
+      ]
+    },
+    {
+      "name": "Unity.Burst",
+      "originalImage": "Unity.Burst.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Unity.Burst.dll",
+        "bytes": 677888,
+        "sha256": "62df69a64d4f1f82d1653311ba02d675cc8d122d33381b0bf4333087f48a4a60"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\Unity.Burst.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\Unity.Burst.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.TextCoreTextEngineModule",
+      "originalImage": "UnityEngine.TextCoreTextEngineModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.TextCoreTextEngineModule.dll",
+        "bytes": 260096,
+        "sha256": "a5038acd9090952f26f2be9a15a1378bf2fe08743bf7633f4474cb407456203f"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.TextCoreTextEngineModule.dll",
+          "bytes": 320512,
+          "sha256": "c5100498faa08e693bae7ae385dd92991edd3ee82644e075632930db1b304909"
+        },
+        "assemblyIdentity": "UnityEngine.TextCoreTextEngineModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.TextCoreTextEngineModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.TextCoreTextEngineModule.dll"
+      ]
+    },
+    {
+      "name": "Cinemachine",
+      "originalImage": "Cinemachine.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Cinemachine.dll",
+        "bytes": 342528,
+        "sha256": "4b49aba52882f4b25e30076c61b0acd2cf86e9601bb21ad5f1e4bad6747dddb5"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\Cinemachine.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\Cinemachine.dll"
+      ]
+    },
+    {
+      "name": "System.Text.Json",
+      "originalImage": "System.Text.Json.dll",
+      "originalVersion": "8.0.0.0",
+      "candidateCount": 18,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\System.Text.Json.dll",
+        "bytes": 338944,
+        "sha256": "fc4a9241158177fd13df5d1298dcfb453f89d9847c85fbc8dfb2bb8714d5ec42"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 17,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App\\8.0.31\\System.Text.Json.dll",
+          "bytes": 1501008,
+          "sha256": "9cf2e2ae44376dbea191925e571af703c6d7b53a5c138a0f0f13cd6b8af2c904"
+        },
+        "assemblyIdentity": "System.Text.Json, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+        "searchRoot": "dotNetShared",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": []
+    },
+    {
+      "name": "DissonanceVoip",
+      "originalImage": "DissonanceVoip.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\DissonanceVoip.dll",
+        "bytes": 358400,
+        "sha256": "fa5aaaaa267edd3825eaaaa14fd73745a2f992b8eeeae8688d683f7804271ff7"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\DissonanceVoip.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\DissonanceVoip.dll"
+      ]
+    },
+    {
+      "name": "Microsoft.CSharp",
+      "originalImage": "Microsoft.CSharp.dll",
+      "originalVersion": "4.0.0.0",
+      "candidateCount": 14,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Microsoft.CSharp.dll",
+        "bytes": 363520,
+        "sha256": "0446534b4ab03efc541813c2764ca7fa2393cb22d0ce398e7242d61bcb3ed454"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 13,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\dotnet\\Microsoft.CSharp.dll",
+          "bytes": 980776,
+          "sha256": "2000912f2fc52e0c64ed893d79f4e7b143502540fb7170b5ae5fcea7099ba431"
+        },
+        "assemblyIdentity": "Microsoft.CSharp, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a",
+        "searchRoot": "bundledDotNet",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": []
+    },
+    {
+      "name": "UnityEngine.UI",
+      "originalImage": "UnityEngine.UI.dll",
+      "originalVersion": "1.0.0.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.UI.dll",
+        "bytes": 371712,
+        "sha256": "ada15529b6c6d5520ee21eab4bfa44dde71ccf17e5e30657d45d39405c7deab0"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.UI.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.UI.dll"
+      ]
+    },
+    {
+      "name": "websocket-sharp",
+      "originalImage": "websocket-sharp.dll",
+      "originalVersion": "1.0.2.35012",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\websocket-sharp.dll",
+        "bytes": 274944,
+        "sha256": "3150a9c115ff275bb27cc2384a1e7c49a2d2271f59d5108f6871ac272d791d78"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\websocket-sharp.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\websocket-sharp.dll"
+      ]
+    },
+    {
+      "name": "DOTween",
+      "originalImage": "DOTween.dll",
+      "originalVersion": "1.0.0.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\DOTween.dll",
+        "bytes": 195072,
+        "sha256": "ccdceb561a8489b3512aa01684427f76fac2e5a5326ca2ee69f4c9204832759b"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\DOTween.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\DOTween.dll"
+      ]
+    },
+    {
+      "name": "Sirenix.Utilities",
+      "originalImage": "Sirenix.Utilities.dll",
+      "originalVersion": "1.0.0.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Sirenix.Utilities.dll",
+        "bytes": 161792,
+        "sha256": "6496d33d5f6eb4813b1bb2dc083f4fe4f4a412655d70898519d9fbe0fb2d40e0"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\Sirenix.Utilities.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\Sirenix.Utilities.dll"
+      ]
+    },
+    {
+      "name": "ZLogger",
+      "originalImage": "ZLogger.dll",
+      "originalVersion": "2.5.10.0",
+      "candidateCount": 8,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\ZLogger.dll",
+        "bytes": 177152,
+        "sha256": "3942cea6331930a978de6f641f224f0f5abf920ee4aa852b37b3127b3c4ceca0"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 5,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\SPT_Runtime\\ZLogger.dll",
+          "bytes": 128512,
+          "sha256": "de5077504c47408ef9cd62ba770d251e6018995ba266baef73a9fd6a151b9469"
+        },
+        "assemblyIdentity": "ZLogger, Version=2.5.10.0, Culture=neutral, PublicKeyToken=df4c250b14d82627",
+        "searchRoot": "modHost",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\ZLogger.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\ZLogger.dll"
+      ]
+    },
+    {
+      "name": "Mono.Security",
+      "originalImage": "Mono.Security.dll",
+      "originalVersion": "4.0.0.0",
+      "candidateCount": 1,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Mono.Security.dll",
+        "bytes": 138752,
+        "sha256": "b28efe7e4c6f4c7bcebadbae7064c855e679ec609b3ce62764857c8a93e2582e"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": []
+    },
+    {
+      "name": "Unity.Timeline",
+      "originalImage": "Unity.Timeline.dll",
+      "originalVersion": "1.0.0.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Unity.Timeline.dll",
+        "bytes": 179200,
+        "sha256": "f62e62a75fc364504ec391bee737e9f87908955036d39af0cc8df9c6be2330f7"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\Unity.Timeline.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\Unity.Timeline.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.IMGUIModule",
+      "originalImage": "UnityEngine.IMGUIModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.IMGUIModule.dll",
+        "bytes": 151040,
+        "sha256": "f4f8fe3f87cabc971e3c518a32b7681ea1dae9ee4f0de188c528169587f7dda0"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.IMGUIModule.dll",
+          "bytes": 178176,
+          "sha256": "cc76a58b5ffcdc58229dc190c5dc8ed488bd2889d8ef6277f33465e8de024187"
+        },
+        "assemblyIdentity": "UnityEngine.IMGUIModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.IMGUIModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.IMGUIModule.dll"
+      ]
+    },
+    {
+      "name": "Sirenix.OdinInspector.Attributes",
+      "originalImage": "Sirenix.OdinInspector.Attributes.dll",
+      "originalVersion": "1.0.0.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Sirenix.OdinInspector.Attributes.dll",
+        "bytes": 243200,
+        "sha256": "e2ae2d11c5faf02d3edff419a982f0f8f9557171cacde39013ac24dace36fc4e"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\Sirenix.OdinInspector.Attributes.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\Sirenix.OdinInspector.Attributes.dll"
+      ]
+    },
+    {
+      "name": "PerfectCulling.Runtime",
+      "originalImage": "PerfectCulling.Runtime.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\PerfectCulling.Runtime.dll",
+        "bytes": 141824,
+        "sha256": "99c586f3e66a28ba5b01c1548caa231b78a65ab6633fc565c27731694265531b"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\PerfectCulling.Runtime.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\PerfectCulling.Runtime.dll"
+      ]
+    },
+    {
+      "name": "Meta.XR.Audio",
+      "originalImage": "Meta.XR.Audio.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Meta.XR.Audio.dll",
+        "bytes": 159744,
+        "sha256": "309986f18f4d91c835188914e91ab176ae567ac0d009599d627cc0319d121d33"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\Meta.XR.Audio.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\Meta.XR.Audio.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.AdaptivePerformanceModule",
+      "originalImage": "UnityEngine.AdaptivePerformanceModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.AdaptivePerformanceModule.dll",
+        "bytes": 136704,
+        "sha256": "96ac7a0e66ee4663583ce6f54df24269e26a8aa89f74aae6f898c5148d7dc3c5"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.AdaptivePerformanceModule.dll",
+          "bytes": 107008,
+          "sha256": "552e002dd34d47da2c9622a5d52342cde6d7ca8a05a4c9bea4735b9e118ef6f3"
+        },
+        "assemblyIdentity": "UnityEngine.AdaptivePerformanceModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.AdaptivePerformanceModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.AdaptivePerformanceModule.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine",
+      "originalImage": "UnityEngine.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 6,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.dll",
+        "bytes": 2560,
+        "sha256": "e5f7e8273be3698439b388e3b3a7de00948e43dcc88293719cff9849f2f7bacd"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 4,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.dll",
+          "bytes": 198656,
+          "sha256": "02a2cd071c86c86c43fcd74d94fd3004fe3ea9b217c3d5c605f3ec6583296efe"
+        },
+        "assemblyIdentity": "UnityEngine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.PropertiesModule",
+      "originalImage": "UnityEngine.PropertiesModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.PropertiesModule.dll",
+        "bytes": 97792,
+        "sha256": "f11b4bae3875e86883748f0e9150958ef35eb7250b52f796f6ba8ce5afe21c13"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.PropertiesModule.dll",
+          "bytes": 114176,
+          "sha256": "93c8c3690531536fb623d06b6918e2e76aaedf55213f7ec9155048024b85426b"
+        },
+        "assemblyIdentity": "UnityEngine.PropertiesModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.PropertiesModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.PropertiesModule.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.PhysicsCore2DModule",
+      "originalImage": "UnityEngine.PhysicsCore2DModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.PhysicsCore2DModule.dll",
+        "bytes": 117248,
+        "sha256": "7ac0960c73ab08354a39d305083c7236d180db4e92fe61ace0069b3f9cf1e47e"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.PhysicsCore2DModule.dll",
+          "bytes": 439808,
+          "sha256": "681d0e2a759b5febe5582a31c5ccbd532ae9a7e20a8b041265269782b24b2f93"
+        },
+        "assemblyIdentity": "UnityEngine.PhysicsCore2DModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.PhysicsCore2DModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.PhysicsCore2DModule.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.PhysicsModule",
+      "originalImage": "UnityEngine.PhysicsModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.PhysicsModule.dll",
+        "bytes": 113664,
+        "sha256": "042aee72f7a6500444ce471f0a1f0a1997bc1b40561c66fcded7ca2633540f64"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.PhysicsModule.dll",
+          "bytes": 169472,
+          "sha256": "06311d6eae54ee672c62fd5b81c26c33ae02f8b6c82221ef2a593612fec4f888"
+        },
+        "assemblyIdentity": "UnityEngine.PhysicsModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.PhysicsModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.PhysicsModule.dll"
+      ]
+    },
+    {
+      "name": "Microsoft.Extensions.DependencyInjection",
+      "originalImage": "Microsoft.Extensions.DependencyInjection.dll",
+      "originalVersion": "9.0.0.0",
+      "candidateCount": 34,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Microsoft.Extensions.DependencyInjection.dll",
+        "bytes": 74752,
+        "sha256": "cca23f9dd7dc49a52530cf6e6419faf5c1ce4d29d2a3ec2c6c802afa8fa2ab92"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 33,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "C:\\Users\\Corey\\.nuget\\packages\\csharpier\\1.3.0\\tools\\net9.0\\any\\Microsoft.Extensions.DependencyInjection.dll",
+          "bytes": 93464,
+          "sha256": "a9a3142eef44473b388e48a3e0384463ea01f0c10463fc44b05b1bed1f431043"
+        },
+        "assemblyIdentity": "Microsoft.Extensions.DependencyInjection, Version=9.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+        "searchRoot": "localNuGetCache",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": []
+    },
+    {
+      "name": "Coffee.SoftMaskForUGUI",
+      "originalImage": "Coffee.SoftMaskForUGUI.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Coffee.SoftMaskForUGUI.dll",
+        "bytes": 84480,
+        "sha256": "57666ae3d8f3504036aac74913c2bcea92d14a611855450d7b472476424a3d07"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\Coffee.SoftMaskForUGUI.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\Coffee.SoftMaskForUGUI.dll"
+      ]
+    },
+    {
+      "name": "uLipSync.Runtime",
+      "originalImage": "uLipSync.Runtime.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\uLipSync.Runtime.dll",
+        "bytes": 85504,
+        "sha256": "c8e0487ca5ff294906b27fca8dc67860d431f008f7fc11de2877a818e222993a"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\uLipSync.Runtime.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\uLipSync.Runtime.dll"
+      ]
+    },
+    {
+      "name": "bsg.componentace.compression.libs.zlib",
+      "originalImage": "bsg.componentace.compression.libs.zlib.dll",
+      "originalVersion": "1.0.3.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\bsg.componentace.compression.libs.zlib.dll",
+        "bytes": 51200,
+        "sha256": "de19ffecf6aec0d23fe761d77f654808c53ff11dc0c1d35fb5e6a886ffb01a90"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\bsg.componentace.compression.libs.zlib.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\bsg.componentace.compression.libs.zlib.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.AnimationModule",
+      "originalImage": "UnityEngine.AnimationModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.AnimationModule.dll",
+        "bytes": 84480,
+        "sha256": "69e7c291641a0c24223b31d9d99bf0572ea7c5202a1c8330ea6738ad3ab7cf54"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.AnimationModule.dll",
+          "bytes": 207872,
+          "sha256": "10b3035c1dd2256b8d549b78b1297cda57425820263f45b51a4e9dd06002cb08"
+        },
+        "assemblyIdentity": "UnityEngine.AnimationModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.AnimationModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.AnimationModule.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.AndroidJNIModule",
+      "originalImage": "UnityEngine.AndroidJNIModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.AndroidJNIModule.dll",
+        "bytes": 58880,
+        "sha256": "12bd27bc641d348649792ce12f97ea5b76a8480c52b0da1170c15a2e89c11df7"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.AndroidJNIModule.dll",
+          "bytes": 110080,
+          "sha256": "6af88b57d1506897240c7d35f663f4320c9a0eb912540fa063eeae657082774d"
+        },
+        "assemblyIdentity": "UnityEngine.AndroidJNIModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.AndroidJNIModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.AndroidJNIModule.dll"
+      ]
+    },
+    {
+      "name": "Unity.Scripting",
+      "originalImage": "Unity.Scripting.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Unity.Scripting.dll",
+        "bytes": 65024,
+        "sha256": "3602d491a869d4296c3d8ee72c84f397baffd1d3e3c0be4ae1dea7952514a67c"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\Unity.Scripting.dll",
+          "bytes": 57856,
+          "sha256": "e1128d5f7d1c09cc7e274a52e00651addc0b6478de8b8190b057b8c284bee2fe"
+        },
+        "assemblyIdentity": "Unity.Scripting, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\Unity.Scripting.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\Unity.Scripting.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.AudioModule",
+      "originalImage": "UnityEngine.AudioModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.AudioModule.dll",
+        "bytes": 62976,
+        "sha256": "f8a4a1e42bc30eb00c759e59ed9738de2fffe389640da3000f9ecd8dec9c8ca4"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.AudioModule.dll",
+          "bytes": 131584,
+          "sha256": "28fe6a2c1f70e6caffb8346d3cb9671533e0c07eea7eeb82ca6ef8784fd0411c"
+        },
+        "assemblyIdentity": "UnityEngine.AudioModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.AudioModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.AudioModule.dll"
+      ]
+    },
+    {
+      "name": "System.Drawing",
+      "originalImage": "System.Drawing.dll",
+      "originalVersion": "4.0.0.0",
+      "candidateCount": 22,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\System.Drawing.dll",
+        "bytes": 23552,
+        "sha256": "439a2958d5f90f99d698638b159eade735efab57ff6a7fe89c85aa20673035bf"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": []
+    },
+    {
+      "name": "Vuplex.WebViewDemos",
+      "originalImage": "Vuplex.WebViewDemos.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Vuplex.WebViewDemos.dll",
+        "bytes": 28160,
+        "sha256": "2092d73522096b01a419c118e87b665ea706ff7627bd4e53336391862a2b0cd9"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\Vuplex.WebViewDemos.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\Vuplex.WebViewDemos.dll"
+      ]
+    },
+    {
+      "name": "System.Numerics",
+      "originalImage": "System.Numerics.dll",
+      "originalVersion": "4.0.0.0",
+      "candidateCount": 14,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\System.Numerics.dll",
+        "bytes": 30720,
+        "sha256": "68ddd54ce3df6f5c8390e41245548f671abac42456e35857543ae04a47db83a0"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": []
+    },
+    {
+      "name": "UnityEngine.TerrainModule",
+      "originalImage": "UnityEngine.TerrainModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.TerrainModule.dll",
+        "bytes": 41472,
+        "sha256": "2cac9479f7feca3102d2b24f0726a9a9efe54c0ba0a7dd48c34e1cf0404ade50"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.TerrainModule.dll",
+          "bytes": 120832,
+          "sha256": "8a435b3960f1c98aaa623dd5359c87f17d21b0625c24928fe64332a4b389969e"
+        },
+        "assemblyIdentity": "UnityEngine.TerrainModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.TerrainModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.TerrainModule.dll"
+      ]
+    },
+    {
+      "name": "JBooth.MicroSplat.Core",
+      "originalImage": "JBooth.MicroSplat.Core.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\JBooth.MicroSplat.Core.dll",
+        "bytes": 46592,
+        "sha256": "81f24be830163ebd85e902e7b5dae786bb6f564e768ead3c98df566486301684"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\JBooth.MicroSplat.Core.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\JBooth.MicroSplat.Core.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.InputForUIModule",
+      "originalImage": "UnityEngine.InputForUIModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.InputForUIModule.dll",
+        "bytes": 53248,
+        "sha256": "1fb8a5c3e16c2e1fdd96a792aa2428bab5dcb65123f7116bf33b1d30706b0148"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.InputForUIModule.dll",
+          "bytes": 45056,
+          "sha256": "903c0f2b4c77e73661a576bc9f24bf7420de748b71d99377b383faf3418787a4"
+        },
+        "assemblyIdentity": "UnityEngine.InputForUIModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.InputForUIModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.InputForUIModule.dll"
+      ]
+    },
+    {
+      "name": "System.Xml.Linq",
+      "originalImage": "System.Xml.Linq.dll",
+      "originalVersion": "4.0.0.0",
+      "candidateCount": 14,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\System.Xml.Linq.dll",
+        "bytes": 41472,
+        "sha256": "ecc5f6319e41d9b1e8804c145a6b9534b9ce68234c057fa6e93cdd98c150547e"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": []
+    },
+    {
+      "name": "DOTween.Modules",
+      "originalImage": "DOTween.Modules.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\DOTween.Modules.dll",
+        "bytes": 47104,
+        "sha256": "10033c64f084dea2ea73cb419762e608f5a9d5b2ee97c9a86feb487a7b29507a"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\DOTween.Modules.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\DOTween.Modules.dll"
+      ]
+    },
+    {
+      "name": "kcp",
+      "originalImage": "kcp.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\kcp.dll",
+        "bytes": 32768,
+        "sha256": "6a9edfdda5c504e85b15cf14de121ada3bb8dd9041ec24943fb19becb90569f5"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\kcp.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\kcp.dll"
+      ]
+    },
+    {
+      "name": "System.Text.Encodings.Web",
+      "originalImage": "System.Text.Encodings.Web.dll",
+      "originalVersion": "8.0.0.0",
+      "candidateCount": 21,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\System.Text.Encodings.Web.dll",
+        "bytes": 30208,
+        "sha256": "b4b34a89ad2c476390e77a89a110c0c6c698a9d1089468ed643a9f7014f6ebfc"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 20,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "C:\\Users\\Corey\\.nuget\\packages\\powershell\\7.6.10\\tools\\net10.0\\any\\unix\\Modules\\Microsoft.PowerShell.PSResourceGet\\dependencies\\System.Text.Encodings.Web.dll",
+          "bytes": 99184,
+          "sha256": "a504551802be746ee45b2e85523f906c8c1f1182d4a65c4b1f161d818d59d5c8"
+        },
+        "assemblyIdentity": "System.Text.Encodings.Web, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+        "searchRoot": "localNuGetCache",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": []
+    },
+    {
+      "name": "UnityEngine.UnityWebRequestModule",
+      "originalImage": "UnityEngine.UnityWebRequestModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.UnityWebRequestModule.dll",
+        "bytes": 32256,
+        "sha256": "c2ef88b1d7bcea4eedd81f0738763cf92a408b473eb7890b9c80b9016826d6f8"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.UnityWebRequestModule.dll",
+          "bytes": 68096,
+          "sha256": "15fb324f861a414da32b7cc5028e362ef428c64672ee6e9824f22c53d617d2d4"
+        },
+        "assemblyIdentity": "UnityEngine.UnityWebRequestModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.UnityWebRequestModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.UnityWebRequestModule.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.UIModule",
+      "originalImage": "UnityEngine.UIModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.UIModule.dll",
+        "bytes": 35328,
+        "sha256": "be4bd5f1a6c6d7aaeb154e1adb5a64c8c65756d620f438b54f0c9b6a494e1d19"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.UIModule.dll",
+          "bytes": 43520,
+          "sha256": "c431c3386255448dd7951ab45b69f23457f2796c97a4946ebaa32de94c995bc7"
+        },
+        "assemblyIdentity": "UnityEngine.UIModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.UIModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.UIModule.dll"
+      ]
+    },
+    {
+      "name": "PerfectCulling.Core",
+      "originalImage": "PerfectCulling.Core.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\PerfectCulling.Core.dll",
+        "bytes": 36352,
+        "sha256": "2440ce97c215ef8f8ab24bfec28f5d6239444ea412b986dc96fe75da31ee5d1e"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\PerfectCulling.Core.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\PerfectCulling.Core.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.MathematicsModule",
+      "originalImage": "UnityEngine.MathematicsModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.MathematicsModule.dll",
+        "bytes": 55808,
+        "sha256": "a61be51340470865287e82aa1a9fa1ecfc38723cd78fb8f184bdb39e91c19e73"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.MathematicsModule.dll",
+          "bytes": 730112,
+          "sha256": "4a74afa974c9cbd749d325543dc6ece30e6bae2e17d6630c5c3132debd4eb48e"
+        },
+        "assemblyIdentity": "UnityEngine.MathematicsModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.MathematicsModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.MathematicsModule.dll"
+      ]
+    },
+    {
+      "name": "System.Threading.Channels",
+      "originalImage": "System.Threading.Channels.dll",
+      "originalVersion": "8.0.0.0",
+      "candidateCount": 14,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\System.Threading.Channels.dll",
+        "bytes": 28672,
+        "sha256": "997f4914270881311855f2076754ad17965e07c5f674f2a240bec50274c3e034"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 13,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App\\8.0.31\\System.Threading.Channels.dll",
+          "bytes": 132944,
+          "sha256": "ab05f710069580165c588789e0623e84d213c35594e3e12ae762a6c8265740b6"
+        },
+        "assemblyIdentity": "System.Threading.Channels, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+        "searchRoot": "dotNetShared",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": []
+    },
+    {
+      "name": "UnityEngine.ParticleSystemModule",
+      "originalImage": "UnityEngine.ParticleSystemModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.ParticleSystemModule.dll",
+        "bytes": 39424,
+        "sha256": "17fcecadbeb3f58395f15b32a04ca32db7d3a733472d8443c2ddec58c504c54c"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.ParticleSystemModule.dll",
+          "bytes": 158208,
+          "sha256": "67be91d7cd46d72237818d5a023e3cd4c6b7a5b1bb87311e8bfbb04621f9ee4f"
+        },
+        "assemblyIdentity": "UnityEngine.ParticleSystemModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.ParticleSystemModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.ParticleSystemModule.dll"
+      ]
+    },
+    {
+      "name": "Utf8StringInterpolation",
+      "originalImage": "Utf8StringInterpolation.dll",
+      "originalVersion": "1.3.1.0",
+      "candidateCount": 8,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Utf8StringInterpolation.dll",
+        "bytes": 24064,
+        "sha256": "01fb574150af7fc8353d9109803e49a2a208f9b9d55776e9f5419dc9ebc85dc8"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 5,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Utf8StringInterpolation.dll",
+          "bytes": 23040,
+          "sha256": "2fb42ec66f4845d551a8b0713a5d4d08cc531c2cd07d90bb76b41c6a9ac76207"
+        },
+        "assemblyIdentity": "Utf8StringInterpolation, Version=1.3.1.0, Culture=neutral, PublicKeyToken=df4c250b14d82627",
+        "searchRoot": "modHost",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\Utf8StringInterpolation.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\Utf8StringInterpolation.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.TextCoreFontEngineModule",
+      "originalImage": "UnityEngine.TextCoreFontEngineModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.TextCoreFontEngineModule.dll",
+        "bytes": 50176,
+        "sha256": "d2efbce96db3ddd5944026c8c89d7ab3ad14ef9524e72a1682fa7cd4f7e6944b"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.TextCoreFontEngineModule.dll",
+          "bytes": 67072,
+          "sha256": "ccc5d3db3b2632011d873f09bdba441241a165fc486e38472ad36f837e708162"
+        },
+        "assemblyIdentity": "UnityEngine.TextCoreFontEngineModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.TextCoreFontEngineModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.TextCoreFontEngineModule.dll"
+      ]
+    },
+    {
+      "name": "System.Diagnostics.DiagnosticSource",
+      "originalImage": "System.Diagnostics.DiagnosticSource.dll",
+      "originalVersion": "8.0.0.0",
+      "candidateCount": 17,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\System.Diagnostics.DiagnosticSource.dll",
+        "bytes": 33280,
+        "sha256": "e6fe778328352fa41f3db3689f56e35d8ba98c4581a34f49b6f0237ef3c78f52"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 16,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App\\8.0.31\\System.Diagnostics.DiagnosticSource.dll",
+          "bytes": 415568,
+          "sha256": "25c3bf229337a485ceacb82c00f47f2e98de68a279eb5a450550526f9cbf0448"
+        },
+        "assemblyIdentity": "System.Diagnostics.DiagnosticSource, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+        "searchRoot": "dotNetShared",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": []
+    },
+    {
+      "name": "UnityEngine.AIModule",
+      "originalImage": "UnityEngine.AIModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.AIModule.dll",
+        "bytes": 29696,
+        "sha256": "b4f8fe9b7c57f93e798eef18dee23ba6b4a765e265af036201f374e5dd18fa49"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.AIModule.dll",
+          "bytes": 75776,
+          "sha256": "ce4637de97e12951c155cfb5866d07fba9a94eef1c0fceaf0fa3ff3960d3d35a"
+        },
+        "assemblyIdentity": "UnityEngine.AIModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.AIModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.AIModule.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.Physics2DModule",
+      "originalImage": "UnityEngine.Physics2DModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.Physics2DModule.dll",
+        "bytes": 26624,
+        "sha256": "245fdc4c746d4435ac21e14c84755cdd84d39e286fb58634547f374c7b859179"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.Physics2DModule.dll",
+          "bytes": 210944,
+          "sha256": "0bd5d68219825e3ce3cc4f0f8b64f47b276d61c6efeca68a5c18f396b2f93593"
+        },
+        "assemblyIdentity": "UnityEngine.Physics2DModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.Physics2DModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.Physics2DModule.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.TilemapModule",
+      "originalImage": "UnityEngine.TilemapModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.TilemapModule.dll",
+        "bytes": 24064,
+        "sha256": "4b3cf634eae4cdcc6effd5fc69e848b7f21ec9765aebb70e165d475d306cfd5c"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.TilemapModule.dll",
+          "bytes": 64512,
+          "sha256": "6541f5e0b2a128c8166235fd9af74d1fd98c64f68d1e86ecbe00fb2e0a70566b"
+        },
+        "assemblyIdentity": "UnityEngine.TilemapModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.TilemapModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.TilemapModule.dll"
+      ]
+    },
+    {
+      "name": "Microsoft.Extensions.Logging",
+      "originalImage": "Microsoft.Extensions.Logging.dll",
+      "originalVersion": "8.0.0.0",
+      "candidateCount": 34,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Microsoft.Extensions.Logging.dll",
+        "bytes": 29184,
+        "sha256": "12ce284b4f94b7b809e416647a3707b752b0717eab9a362598ef6e74af20a467"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 33,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "C:\\Users\\Corey\\.nuget\\packages\\microsoft.extensions.logging\\8.0.0\\lib\\netstandard2.1\\Microsoft.Extensions.Logging.dll",
+          "bytes": 53008,
+          "sha256": "1a13da2bb23ebdd1af5776b5d49e587d78192b3aa1314e99589fe1cda1b4b16c"
+        },
+        "assemblyIdentity": "Microsoft.Extensions.Logging, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+        "searchRoot": "localNuGetCache",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": []
+    },
+    {
+      "name": "UnityEngine.XRModule",
+      "originalImage": "UnityEngine.XRModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.XRModule.dll",
+        "bytes": 26624,
+        "sha256": "ddcf0ae17f837e61cc2020edeadb749a0ba424bb2942ae0f438a41d96b499fb6"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.XRModule.dll",
+          "bytes": 84992,
+          "sha256": "13a4fb6c7b647d6da3366b4d14c96de6e1741cd48e9f7ed02787c3669fd3e7bf"
+        },
+        "assemblyIdentity": "UnityEngine.XRModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.XRModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.XRModule.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.DirectorModule",
+      "originalImage": "UnityEngine.DirectorModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.DirectorModule.dll",
+        "bytes": 16896,
+        "sha256": "f185e8578ec91c2e92bac91a6ac30bb549766d0b54ddf892d9a357717cd62b6f"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.DirectorModule.dll",
+          "bytes": 31232,
+          "sha256": "2e00df3c5e455c9a1ca0a36f2a205c8cacf6fbf7ae32eafeaacb773075f9309d"
+        },
+        "assemblyIdentity": "UnityEngine.DirectorModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.DirectorModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.DirectorModule.dll"
+      ]
+    },
+    {
+      "name": "Unity.AI.Navigation",
+      "originalImage": "Unity.AI.Navigation.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Unity.AI.Navigation.dll",
+        "bytes": 32256,
+        "sha256": "cedf35ef862f397dc3467120b11887e4dc4d41422faf6be94390b463b77df491"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\Unity.AI.Navigation.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\Unity.AI.Navigation.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.HierarchyCoreModule",
+      "originalImage": "UnityEngine.HierarchyCoreModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.HierarchyCoreModule.dll",
+        "bytes": 34304,
+        "sha256": "e19544b88185fe82d47cf17fc834ddcea4105d10938eba695d54b3f2b24aae17"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.HierarchyCoreModule.dll",
+          "bytes": 94720,
+          "sha256": "ed40027146f345830db4932e22d3941f0d99c03d83c959a8770f32f346e40ce1"
+        },
+        "assemblyIdentity": "UnityEngine.HierarchyCoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.HierarchyCoreModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.HierarchyCoreModule.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.SubsystemsModule",
+      "originalImage": "UnityEngine.SubsystemsModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.SubsystemsModule.dll",
+        "bytes": 13312,
+        "sha256": "ee2e49a02888b8a07dbf508c96dd79a8ec117e76bbd81a457a4a23fca229e4d2"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.SubsystemsModule.dll",
+          "bytes": 31744,
+          "sha256": "fa99d573a06877af84d0dc93d1f1bb8aee8d65611399e2cf3d7a60e5c5d000d4"
+        },
+        "assemblyIdentity": "UnityEngine.SubsystemsModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.SubsystemsModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.SubsystemsModule.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.AccessibilityModule",
+      "originalImage": "UnityEngine.AccessibilityModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.AccessibilityModule.dll",
+        "bytes": 33280,
+        "sha256": "84637f6cc78d83c16649e85592f8ff7942eaba42f53884931ee230430120e8f6"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.AccessibilityModule.dll",
+          "bytes": 38400,
+          "sha256": "763ac81bf160c1e7cbd557c84d1924517d8809709591cd90a0cdc584d5e9919a"
+        },
+        "assemblyIdentity": "UnityEngine.AccessibilityModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.AccessibilityModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.AccessibilityModule.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.InputLegacyModule",
+      "originalImage": "UnityEngine.InputLegacyModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.InputLegacyModule.dll",
+        "bytes": 20992,
+        "sha256": "431fadf0ded4bc2a237fe0f5737ec7ad42b98347378d1bd16f2cc565bbac89be"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.InputLegacyModule.dll",
+          "bytes": 31232,
+          "sha256": "4c9f663e32c558f39ea4a6e2a39f14741203c01dd15c49c23c60f1791983b160"
+        },
+        "assemblyIdentity": "UnityEngine.InputLegacyModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.InputLegacyModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.InputLegacyModule.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.UnityAnalyticsCommonModule",
+      "originalImage": "UnityEngine.UnityAnalyticsCommonModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.UnityAnalyticsCommonModule.dll",
+        "bytes": 18944,
+        "sha256": "cef17a146bc80a35ac93de324e1e6eef2a742fe94e672a8756ee44159f2d27f2"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.UnityAnalyticsCommonModule.dll",
+          "bytes": 25088,
+          "sha256": "feab2c270e4bcb2643d0a6e26bfe75219fa5f28d92f4a9fd7a9bb3d35fa5de35"
+        },
+        "assemblyIdentity": "UnityEngine.UnityAnalyticsCommonModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.UnityAnalyticsCommonModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.UnityAnalyticsCommonModule.dll"
+      ]
+    },
+    {
+      "name": "Microsoft.Extensions.DependencyInjection.Abstractions",
+      "originalImage": "Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+      "originalVersion": "8.0.0.0",
+      "candidateCount": 47,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+        "bytes": 20992,
+        "sha256": "741a081129544cd5911dc3a84e90413258e73acd2817a239af36df7ed90bf0e3"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 46,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "C:\\Users\\Corey\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.2\\lib\\netstandard2.1\\Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+          "bytes": 63648,
+          "sha256": "6c479c61bd03ac7cac4421e5a5689359cb83634e06895eb2d93b4b6df2773dc0"
+        },
+        "assemblyIdentity": "Microsoft.Extensions.DependencyInjection.Abstractions, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+        "searchRoot": "localNuGetCache",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": []
+    },
+    {
+      "name": "com.nvidia.reflex.Runtime",
+      "originalImage": "com.nvidia.reflex.Runtime.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\com.nvidia.reflex.Runtime.dll",
+        "bytes": 24576,
+        "sha256": "e1294ebb6147fc411ad623ae6751def2784acabe72ca5f236680c8f48d5918c6"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\com.nvidia.reflex.Runtime.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\com.nvidia.reflex.Runtime.dll"
+      ]
+    },
+    {
+      "name": "Microsoft.Extensions.Logging.Abstractions",
+      "originalImage": "Microsoft.Extensions.Logging.Abstractions.dll",
+      "originalVersion": "8.0.0.0",
+      "candidateCount": 46,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Microsoft.Extensions.Logging.Abstractions.dll",
+        "bytes": 19968,
+        "sha256": "9d766dbe661e9843062f0b627bb2641186a47c5082fdf9a00f4ca8c7dbc9e7e7"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 45,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "C:\\Users\\Corey\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\8.0.3\\lib\\netstandard2.0\\Microsoft.Extensions.Logging.Abstractions.dll",
+          "bytes": 67864,
+          "sha256": "79f67ff002712d6589370db25f751d3f53fb49ef1a6d750d1c62419ef3a4392c"
+        },
+        "assemblyIdentity": "Microsoft.Extensions.Logging.Abstractions, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+        "searchRoot": "localNuGetCache",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": []
+    },
+    {
+      "name": "UnityEngine.AssetBundleModule",
+      "originalImage": "UnityEngine.AssetBundleModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.AssetBundleModule.dll",
+        "bytes": 10752,
+        "sha256": "333ce443cbd594d0e9e1f1be9fb81872f2d0ef915ae35c08780eddc6a965cd8e"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.AssetBundleModule.dll",
+          "bytes": 31744,
+          "sha256": "16d7206c7dea19f461eb34dd689872df4a5e8ef39ee0c625bda6d9e58d9746a5"
+        },
+        "assemblyIdentity": "UnityEngine.AssetBundleModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.AssetBundleModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.AssetBundleModule.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.SharedInternalsModule",
+      "originalImage": "UnityEngine.SharedInternalsModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.SharedInternalsModule.dll",
+        "bytes": 14336,
+        "sha256": "fd3a2965c20880d8f13762bdab5f488df794c5bab3d390e3d055bcb906240f37"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.SharedInternalsModule.dll",
+          "bytes": 26112,
+          "sha256": "29b35918e55098fed7aac14d9bbb5b209b314ae2cfc22e3b7adeb50c905e84ba"
+        },
+        "assemblyIdentity": "UnityEngine.SharedInternalsModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.SharedInternalsModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.SharedInternalsModule.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.VFXModule",
+      "originalImage": "UnityEngine.VFXModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.VFXModule.dll",
+        "bytes": 11264,
+        "sha256": "fc707f31211025cbb4793d18514cd25b31028c62633301d715ca334d880520a4"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.VFXModule.dll",
+          "bytes": 71168,
+          "sha256": "4698a24099ed6862fb1b63320a1422ac89553598de27a9972eabf154bddaede7"
+        },
+        "assemblyIdentity": "UnityEngine.VFXModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.VFXModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.VFXModule.dll"
+      ]
+    },
+    {
+      "name": "Microsoft.Extensions.Options",
+      "originalImage": "Microsoft.Extensions.Options.dll",
+      "originalVersion": "9.0.0.0",
+      "candidateCount": 40,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Microsoft.Extensions.Options.dll",
+        "bytes": 17920,
+        "sha256": "7c13eaabf7ea97c5454f3a3419314f711d280702909496793e8df49faee5568c"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 39,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "C:\\Program Files\\dotnet\\shared\\Microsoft.AspNetCore.App\\9.0.20\\Microsoft.Extensions.Options.dll",
+          "bytes": 141136,
+          "sha256": "a2fc7a07cca52dabd197256420fbcc1b5a6c8ac600e58debf4871122d0745b13"
+        },
+        "assemblyIdentity": "Microsoft.Extensions.Options, Version=9.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+        "searchRoot": "dotNetShared",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": []
+    },
+    {
+      "name": "UnityEngine.MarshallingModule",
+      "originalImage": "UnityEngine.MarshallingModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.MarshallingModule.dll",
+        "bytes": 8192,
+        "sha256": "5667ea21655c8c558b8e9bc7b76f2066c0a418d70b8400fcb3fb68879e05e876"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.MarshallingModule.dll",
+          "bytes": 86528,
+          "sha256": "c4d741e1d4c7f8ea00ecf89fc4ecd585ae2908e6f3105ef55bd40fb1358178bd"
+        },
+        "assemblyIdentity": "UnityEngine.MarshallingModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.MarshallingModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.MarshallingModule.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.UnityAnalyticsModule",
+      "originalImage": "UnityEngine.UnityAnalyticsModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.UnityAnalyticsModule.dll",
+        "bytes": 7168,
+        "sha256": "0ee0e328832322fb71330d14d248f21e922e16418973c0a8a20424f3dc4284d8"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.UnityAnalyticsModule.dll",
+          "bytes": 49664,
+          "sha256": "d01cd5c8d446810c2c8cde1dc0f62ebddfb7124a87ad06d1135c6e4794e91055"
+        },
+        "assemblyIdentity": "UnityEngine.UnityAnalyticsModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.UnityAnalyticsModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.UnityAnalyticsModule.dll"
+      ]
+    },
+    {
+      "name": "Sirenix.Serialization.Config",
+      "originalImage": "Sirenix.Serialization.Config.dll",
+      "originalVersion": "1.0.0.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Sirenix.Serialization.Config.dll",
+        "bytes": 14336,
+        "sha256": "46b103a650147439d53f1477a7d5fb6b014b79d7e9823059e883a3ded1e0e0f2"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\Sirenix.Serialization.Config.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\Sirenix.Serialization.Config.dll"
+      ]
+    },
+    {
+      "name": "System.IO.Hashing",
+      "originalImage": "System.IO.Hashing.dll",
+      "originalVersion": "8.0.0.0",
+      "candidateCount": 20,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\System.IO.Hashing.dll",
+        "bytes": 14848,
+        "sha256": "7a6bffe4b2b32fd985ad1413c4b4bf1e998624fa3161f7c6730a234a6cb02645"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 19,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "C:\\Users\\Corey\\.nuget\\packages\\system.io.hashing\\8.0.0\\lib\\netstandard2.0\\System.IO.Hashing.dll",
+          "bytes": 50864,
+          "sha256": "1b6bf2f68268800fde54de63bb09edc25201f028b24c2108bd3d94f0077185e9"
+        },
+        "assemblyIdentity": "System.IO.Hashing, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+        "searchRoot": "localNuGetCache",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": []
+    },
+    {
+      "name": "UnityEngine.JSONSerializeModule",
+      "originalImage": "UnityEngine.JSONSerializeModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.JSONSerializeModule.dll",
+        "bytes": 4608,
+        "sha256": "42a9dee66e7cb1ae0ee0fc6759ba9c8404fd90ddff145a66d8f5326c6b3a45ac"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.JSONSerializeModule.dll",
+          "bytes": 17408,
+          "sha256": "cff297daecbba0ec2c8eabbe95d722d4fe6e138c148e36e96f1e04448b706c76"
+        },
+        "assemblyIdentity": "UnityEngine.JSONSerializeModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.JSONSerializeModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.JSONSerializeModule.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.UnityWebRequestAssetBundleModule",
+      "originalImage": "UnityEngine.UnityWebRequestAssetBundleModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.UnityWebRequestAssetBundleModule.dll",
+        "bytes": 5120,
+        "sha256": "be34fbf3aba7e29fbf1a71068e2dd67df8f2da9303858b65360b6ee1b3d501d6"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.UnityWebRequestAssetBundleModule.dll",
+          "bytes": 18944,
+          "sha256": "33d0a54fdc4b1e0a86473f87a6d89abf9c320b63132893d4c698f620756fb132"
+        },
+        "assemblyIdentity": "UnityEngine.UnityWebRequestAssetBundleModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.UnityWebRequestAssetBundleModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.UnityWebRequestAssetBundleModule.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.UnityWebRequestTextureModule",
+      "originalImage": "UnityEngine.UnityWebRequestTextureModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.UnityWebRequestTextureModule.dll",
+        "bytes": 6656,
+        "sha256": "da5a14aa3195a56da4f65e45a4974bfd645fbc0f8378035b2cf560cc0ae5e1ff"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.UnityWebRequestTextureModule.dll",
+          "bytes": 17920,
+          "sha256": "5a822925401829aa99da6d7bc74a6ced06f67e9f3ea7b68cd99cd4431b13e312"
+        },
+        "assemblyIdentity": "UnityEngine.UnityWebRequestTextureModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.UnityWebRequestTextureModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.UnityWebRequestTextureModule.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.VehiclesModule",
+      "originalImage": "UnityEngine.VehiclesModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.VehiclesModule.dll",
+        "bytes": 6656,
+        "sha256": "2b74b7ac8818ace91a1e1faf15b849aa4c07f95070b7a3ca9e3e2a548d6e59b2"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.VehiclesModule.dll",
+          "bytes": 22016,
+          "sha256": "affa0a2764f75c49de943feb2d2f1f6049cfa054c393bbb4231ae42fb5a1aab8"
+        },
+        "assemblyIdentity": "UnityEngine.VehiclesModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.VehiclesModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.VehiclesModule.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.InputModule",
+      "originalImage": "UnityEngine.InputModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.InputModule.dll",
+        "bytes": 5632,
+        "sha256": "53da299a6fd5cd1a9049909bc822226fbf928d1312bfc191ee6fbd08a2778c68"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.InputModule.dll",
+          "bytes": 19456,
+          "sha256": "2f50b2ea55371f877318f5a91f0319e7617d930e0b9262a86b0b4fc40f439ae5"
+        },
+        "assemblyIdentity": "UnityEngine.InputModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.InputModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.InputModule.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.ClothModule",
+      "originalImage": "UnityEngine.ClothModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.ClothModule.dll",
+        "bytes": 3584,
+        "sha256": "4a21eba0d53e50835c7cf88a16106f3667a49b3c3a9355578d7e7d62349551e8"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.ClothModule.dll",
+          "bytes": 26624,
+          "sha256": "96a456d653bf3819ea418354d1530a66e58106293f3dd51e66d2c967a273226d"
+        },
+        "assemblyIdentity": "UnityEngine.ClothModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.ClothModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.ClothModule.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.ImageConversionModule",
+      "originalImage": "UnityEngine.ImageConversionModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.ImageConversionModule.dll",
+        "bytes": 4096,
+        "sha256": "916c4d2d79b00b7aa273e944cf98bc1dc4edf5421a5dc85cb823a2b9eec944a5"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.ImageConversionModule.dll",
+          "bytes": 22528,
+          "sha256": "8f26d80b0b2eca96dca5132e1a3ab4f9aae6ca1e2ec5bfe4e5666c1f0b9d1af4"
+        },
+        "assemblyIdentity": "UnityEngine.ImageConversionModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.ImageConversionModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.ImageConversionModule.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.ScreenCaptureModule",
+      "originalImage": "UnityEngine.ScreenCaptureModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.ScreenCaptureModule.dll",
+        "bytes": 4096,
+        "sha256": "11299aee36e877c41858d27db56181fbc843102af69b0586fe5d41e56ea3a734"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.ScreenCaptureModule.dll",
+          "bytes": 16896,
+          "sha256": "e6de6dd708ad673414e0f0bee07a19a5e73f1aa89fccae7e746275516a0d29a1"
+        },
+        "assemblyIdentity": "UnityEngine.ScreenCaptureModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.ScreenCaptureModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.ScreenCaptureModule.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.WindModule",
+      "originalImage": "UnityEngine.WindModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.WindModule.dll",
+        "bytes": 5120,
+        "sha256": "38a0a5c927d39f73d250656db6d6e0b4df6e2e7b1a3140eef9f2426859559322"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.WindModule.dll",
+          "bytes": 16896,
+          "sha256": "e2b045ab87eb336f854b71ceec38c4dc1a095ca76af8c6c9e5984b89e396a2e4"
+        },
+        "assemblyIdentity": "UnityEngine.WindModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.WindModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.WindModule.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.GridModule",
+      "originalImage": "UnityEngine.GridModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.GridModule.dll",
+        "bytes": 3072,
+        "sha256": "a0e81cb7cad7956bb850f7fdeb3de93a365a478519ffdb025ae4777128253c5e"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 3,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.GridModule.dll",
+          "bytes": 20992,
+          "sha256": "7cc00f59f360d8574edfbb79853bce9e33dcd05e3d5ed06eaeca3cec21b2b05a"
+        },
+        "assemblyIdentity": "UnityEngine.GridModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.GridModule.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.StreamingModule",
+      "originalImage": "UnityEngine.StreamingModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.StreamingModule.dll",
+        "bytes": 3584,
+        "sha256": "1dab0e2beced0afbb455602529c6cbed205e44c05c693a1701c48a1dd19e7358"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.StreamingModule.dll",
+          "bytes": 16384,
+          "sha256": "31ff765734849252924c78becbed21e7a990b0b9d4f6da8aa58342472d96a4af"
+        },
+        "assemblyIdentity": "UnityEngine.StreamingModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.StreamingModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.StreamingModule.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.TerrainPhysicsModule",
+      "originalImage": "UnityEngine.TerrainPhysicsModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.TerrainPhysicsModule.dll",
+        "bytes": 3584,
+        "sha256": "22913183df546ebebbbe0cd16b3ccb1d6a9c393226b81ae5e6f010b8a1ea6caa"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.TerrainPhysicsModule.dll",
+          "bytes": 16384,
+          "sha256": "fee4d0ea3b5d83f319b1e82c84cf46101a6c0d1e72571209c6e382c7d792844b"
+        },
+        "assemblyIdentity": "UnityEngine.TerrainPhysicsModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.TerrainPhysicsModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.TerrainPhysicsModule.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.TextRenderingModule",
+      "originalImage": "UnityEngine.TextRenderingModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.TextRenderingModule.dll",
+        "bytes": 19968,
+        "sha256": "8bb86274603f7f4bb25c6ffc20ecdae5529160e9f5489b3f44ce48700a7696fc"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.TextRenderingModule.dll",
+          "bytes": 28160,
+          "sha256": "69dfb4f3edf1b571d259571608e83e3bdeaf702e3ce2197733afc56c11f5b74c"
+        },
+        "assemblyIdentity": "UnityEngine.TextRenderingModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.TextRenderingModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.TextRenderingModule.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.ContentLoadModule",
+      "originalImage": "UnityEngine.ContentLoadModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.ContentLoadModule.dll",
+        "bytes": 3072,
+        "sha256": "1ab9fe6df61178511c7d4ac1e56e09826bf2d1fc3eb146ee0c174b603cda8112"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.ContentLoadModule.dll",
+          "bytes": 35840,
+          "sha256": "867a8cb95614e5eee61edf98cfabb86f525c0d6d18564d1c52713e962b778164"
+        },
+        "assemblyIdentity": "UnityEngine.ContentLoadModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.ContentLoadModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.ContentLoadModule.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.ScriptingModule",
+      "originalImage": "UnityEngine.ScriptingModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.ScriptingModule.dll",
+        "bytes": 3072,
+        "sha256": "a922ed243a4e3cf30435b4f3f0ebbba27b02ee9475cb179ec99e2c832724b4a0"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.ScriptingModule.dll",
+          "bytes": 16896,
+          "sha256": "35b8afbf3cf7b76e573aa20b6925f5ccb714cf4c90ce8f404d46ae883df45588"
+        },
+        "assemblyIdentity": "UnityEngine.ScriptingModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.ScriptingModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.ScriptingModule.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.SpriteShapeModule",
+      "originalImage": "UnityEngine.SpriteShapeModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.SpriteShapeModule.dll",
+        "bytes": 3072,
+        "sha256": "998511346f4280848fe566662362a06d86ea8cfc12fb9d5279fa0d79e50369d5"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 3,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.SpriteShapeModule.dll",
+          "bytes": 23040,
+          "sha256": "2b409d1b96ab9df1b6f0a95b481505879c8cf8883675909b06283f2d5a732360"
+        },
+        "assemblyIdentity": "UnityEngine.SpriteShapeModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.SpriteShapeModule.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.VideoModule",
+      "originalImage": "UnityEngine.VideoModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.VideoModule.dll",
+        "bytes": 22528,
+        "sha256": "b1cdaa3a40065244d5bc21193c709d2afea645a666c0b018f70cf4dcd44b72a1"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.VideoModule.dll",
+          "bytes": 37888,
+          "sha256": "903796cd00457645dcc22306f35374d0712ea953ed21f2ca895ddfb956a272c7"
+        },
+        "assemblyIdentity": "UnityEngine.VideoModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.VideoModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.VideoModule.dll"
+      ]
+    },
+    {
+      "name": "Microsoft.Extensions.Primitives",
+      "originalImage": "Microsoft.Extensions.Primitives.dll",
+      "originalVersion": "9.0.0.0",
+      "candidateCount": 38,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Microsoft.Extensions.Primitives.dll",
+        "bytes": 7168,
+        "sha256": "b2740d3189f33d822e8148b53d69fc3d1273a1d3204cdd96b13dd0c02dc8551b"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 37,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "C:\\Program Files\\dotnet\\shared\\Microsoft.AspNetCore.App\\9.0.20\\Microsoft.Extensions.Primitives.dll",
+          "bytes": 83792,
+          "sha256": "4d4715e65db91e652a3d7bdcc079b0eaf4b6f7872bab12c49810132f81f76683"
+        },
+        "assemblyIdentity": "Microsoft.Extensions.Primitives, Version=9.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60",
+        "searchRoot": "dotNetShared",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": []
+    },
+    {
+      "name": "PerfectCulling.Shared",
+      "originalImage": "PerfectCulling.Shared.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\PerfectCulling.Shared.dll",
+        "bytes": 13312,
+        "sha256": "40dfb53c22253f222ed776341e2b1e9bc9508ededd2156e0cdf0e8579f2147d7"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\PerfectCulling.Shared.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\PerfectCulling.Shared.dll"
+      ]
+    },
+    {
+      "name": "bsg.microsoft.extensions.objectpool",
+      "originalImage": "bsg.microsoft.extensions.objectpool.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\bsg.microsoft.extensions.objectpool.dll",
+        "bytes": 9216,
+        "sha256": "c64a9327795a64a604f1118c6b7967fc00d942eeacfe8b15ab1f5830bb868758"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\bsg.microsoft.extensions.objectpool.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\bsg.microsoft.extensions.objectpool.dll"
+      ]
+    },
+    {
+      "name": "Microsoft.Bcl.TimeProvider",
+      "originalImage": "Microsoft.Bcl.TimeProvider.dll",
+      "originalVersion": "8.0.0.0",
+      "candidateCount": 1,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Microsoft.Bcl.TimeProvider.dll",
+        "bytes": 4608,
+        "sha256": "3294a523aef6f92ce4f5a00a2f29937d2046e2be4fb8a5197ad43446b71c17e5"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": []
+    },
+    {
+      "name": "Unity.ScriptableBuildPipeline",
+      "originalImage": "Unity.ScriptableBuildPipeline.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Unity.ScriptableBuildPipeline.dll",
+        "bytes": 7680,
+        "sha256": "640abb632e62ec52dfbd450e1911e01b2ced1d5d49e6ede07a121c8504ec7e2e"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\Unity.ScriptableBuildPipeline.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\Unity.ScriptableBuildPipeline.dll"
+      ]
+    },
+    {
+      "name": "System.Runtime.CompilerServices.Unsafe",
+      "originalImage": "System.Runtime.CompilerServices.Unsafe.dll",
+      "originalVersion": "6.0.0.0",
+      "candidateCount": 17,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\System.Runtime.CompilerServices.Unsafe.dll",
+        "bytes": 3072,
+        "sha256": "7e9da106632482108a29bac1e99dfb8d7036b2c3b390a032e42edb1617d40cdf"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 4,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App\\6.0.36\\System.Runtime.CompilerServices.Unsafe.dll",
+          "bytes": 22800,
+          "sha256": "8b25554163a2e55014a3af5cdcf65028499596d4a02f3df1bd76020ba41f9a8e"
+        },
+        "assemblyIdentity": "System.Runtime.CompilerServices.Unsafe, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a",
+        "searchRoot": "dotNetShared",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": []
+    },
+    {
+      "name": "System.Runtime.Serialization",
+      "originalImage": "System.Runtime.Serialization.dll",
+      "originalVersion": "4.0.0.0",
+      "candidateCount": 14,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\System.Runtime.Serialization.dll",
+        "bytes": 4096,
+        "sha256": "79623ba6930ec5c232ef74ecced9f755543896aab9192cd2f18c700ecec6d84c"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": []
+    },
+    {
+      "name": "Unity.Burst.Unsafe",
+      "originalImage": "Unity.Burst.Unsafe.dll",
+      "originalVersion": "4.0.5.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Unity.Burst.Unsafe.dll",
+        "bytes": 5632,
+        "sha256": "eb83f930f37915d895afc6f9a6869c1917f4816cd11cdbeba9fc300b837f663e"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\Unity.Burst.Unsafe.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\Unity.Burst.Unsafe.dll"
+      ]
+    },
+    {
+      "name": "Unity.MemoryProfiler",
+      "originalImage": "Unity.MemoryProfiler.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Unity.MemoryProfiler.dll",
+        "bytes": 4096,
+        "sha256": "476234e231a7188ffea5955ca535c78c8b84c4e048d45fe19bda8dde37a3c535"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\Unity.MemoryProfiler.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\Unity.MemoryProfiler.dll"
+      ]
+    },
+    {
+      "name": "System.Configuration",
+      "originalImage": "System.Configuration.dll",
+      "originalVersion": "4.0.0.0",
+      "candidateCount": 14,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\System.Configuration.dll",
+        "bytes": 5632,
+        "sha256": "92582ad3fe4d2d2f57feea926ac4b3a2caefd3f9676b8aef92cf781299e8bd01"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": []
+    },
+    {
+      "name": "System.Globalization",
+      "originalImage": "System.Globalization.dll",
+      "originalVersion": "4.0.10.0",
+      "candidateCount": 14,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\System.Globalization.dll",
+        "bytes": 2048,
+        "sha256": "3d917910980f3b1eff4bab8a40c06c055291f30fd44a9b20474d97faad067513"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": []
+    },
+    {
+      "name": "Unity.Collections.LowLevel.ILSupport",
+      "originalImage": "Unity.Collections.LowLevel.ILSupport.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Unity.Collections.LowLevel.ILSupport.dll",
+        "bytes": 4096,
+        "sha256": "9f4685e2861fefdbc66beb47e3066925a7f1b13dc2e0eb8a0bfa65da644bb624"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\Unity.Collections.LowLevel.ILSupport.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\Unity.Collections.LowLevel.ILSupport.dll"
+      ]
+    },
+    {
+      "name": "UnityEngine.UnityConsentModule",
+      "originalImage": "UnityEngine.UnityConsentModule.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 5,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.UnityConsentModule.dll",
+        "bytes": 4096,
+        "sha256": "2460eff201b06fb486b2645d2260883e27afe0e99557645cafa5ca9882faed16"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 2,
+      "candidateForSeparateApiCheck": {
+        "artifact": {
+          "path": "E:\\SPT 5.0.x\\BepInEx\\unity-libs\\UnityEngine.UnityConsentModule.dll",
+          "bytes": 5632,
+          "sha256": "b94e2e6a7251e049c0fe649954212311d30fb8f12415187b65ed777949eb0970"
+        },
+        "assemblyIdentity": "UnityEngine.UnityConsentModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "searchRoot": "engineManagedBindings",
+        "apiVerified": false
+      },
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\UnityEngine.UnityConsentModule.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\unityengine.modules.il2cpp\\6000.5.48982.2\\ref\\net10.0\\UnityEngine.UnityConsentModule.dll"
+      ]
+    },
+    {
+      "name": "Unity.InternalAPIEngineBridge.004",
+      "originalImage": "Unity.InternalAPIEngineBridge.004.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Unity.InternalAPIEngineBridge.004.dll",
+        "bytes": 3072,
+        "sha256": "ffb952aeecadc6ff650fef9afad518319e578a2ae00fc8dc09b82fa3b0625471"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\Unity.InternalAPIEngineBridge.004.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\Unity.InternalAPIEngineBridge.004.dll"
+      ]
+    },
+    {
+      "name": "Coffee.SoftMaskForUGUI.R",
+      "originalImage": "Coffee.SoftMaskForUGUI.R.dll",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 3,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Coffee.SoftMaskForUGUI.R.dll",
+        "bytes": 2048,
+        "sha256": "36f328f057bdad868f39a682aeb2e0e5b5d683e207bf14f0e74a13ae28b7f25c"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\Coffee.SoftMaskForUGUI.R.dll",
+        "C:\\Users\\Corey\\.nuget\\packages\\escapefromtushonka.gamelibs\\1.3.5.1-48982.2\\ref\\net10.0\\Coffee.SoftMaskForUGUI.R.dll"
+      ]
+    },
+    {
+      "name": "__Generated",
+      "originalImage": "__Generated",
+      "originalVersion": "0.0.0.0",
+      "candidateCount": 2,
+      "defaultCompileReference": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\__Generated",
+        "bytes": 3584,
+        "sha256": "eaf72c81a31edeecb9808af7c1e94ffd912d7ee247a8078d322f05d3c83cc564"
+      },
+      "defaultReferenceRole": "original-api compile metadata; bodies are placeholders",
+      "bodyBearingAlternativeCount": 0,
+      "candidateForSeparateApiCheck": null,
+      "interopProxyCandidates": [
+        "E:\\SPT 5.0.x\\BepInEx\\interop\\__Generated.dll"
+      ]
+    }
+  ],
+  "retainedCandidateDetails": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\dependency-dll-audit\\all-candidates.json",
+    "bytes": 1030488,
+    "sha256": "326545e34c0ed579a303be1a4ca264c39a0b6bdabbd97c3df204a8f9f629f660"
+  },
+  "summary": {
+    "originalImages": 157,
+    "configuredGameSourceAssemblies": 39,
+    "configuredDllDependencies": 118,
+    "dllCandidates": 930,
+    "readFailures": 0
+  },
+  "limitations": [
+    "Original DummyDll inputs preserve compile-time declarations and may be referenced as metadata fallbacks; their bodies are not recovered implementations.",
+    "Il2CppInterop proxy assemblies have translated APIs and native invocation bodies. They are not assumed interchangeable with original managed dependencies.",
+    "Matching assembly names/versions do not establish complete API equality; candidate libraries need caller/API checks before selection.",
+    "Body-shape counts sample at most16 methods per candidate and do not classify entire implementations. Root provenance identifies DummyDll metadata fallbacks.",
+    "The scan includes installed roots listed here only; no package acquisition, source import, original game execution or whole-game build occurred."
+  ]
+}

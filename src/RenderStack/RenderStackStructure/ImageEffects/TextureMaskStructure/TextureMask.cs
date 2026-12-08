@@ -1,0 +1,187 @@
+// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
+// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// Original Token/Address/FieldOffset attributes are retained for navigation.
+
+using System;
+using System.Collections.Generic;
+using System.Runtime.CompilerServices;
+using Il2CppDummyDll;
+using RenderStackStructure.Core;
+using UnityEngine;
+
+namespace RenderStackStructure.ImageEffects.TextureMaskStructure;
+
+[Token(Token = "0x200004E")]
+public class TextureMask : IImageEffect
+{
+	[Token(Token = "0x400020E")]
+	private const string StretchKeyword = "_STRETCH";
+
+	[Token(Token = "0x400020F")]
+	private const string MaskKeyword = "_MASK";
+
+	[Token(Token = "0x4000210")]
+	private const string OverlayKeyword = "_OVERLAY";
+
+	[Token(Token = "0x4000211")]
+	[FieldOffset(Offset = "0x0")]
+	private static readonly int _color;
+
+	[Token(Token = "0x4000212")]
+	[FieldOffset(Offset = "0x4")]
+	private static readonly int _mask;
+
+	[Token(Token = "0x4000213")]
+	[FieldOffset(Offset = "0x8")]
+	private static readonly int _invMaskSize;
+
+	[Token(Token = "0x4000214")]
+	[FieldOffset(Offset = "0xC")]
+	private static readonly int _invAspect;
+
+	[Token(Token = "0x4000215")]
+	[FieldOffset(Offset = "0x10")]
+	private static readonly int _overlay;
+
+	[Token(Token = "0x4000216")]
+	[FieldOffset(Offset = "0x14")]
+	private static readonly int _invOverlaySize;
+
+	[Token(Token = "0x4000217")]
+	[FieldOffset(Offset = "0x18")]
+	private static readonly int _cameraAspect;
+
+	[Token(Token = "0x4000218")]
+	[FieldOffset(Offset = "0x10")]
+	private readonly Camera _camera;
+
+	[Token(Token = "0x4000219")]
+	[FieldOffset(Offset = "0x18")]
+	private readonly HashSet<ITextureMaskHolder> _textureMaskHolders;
+
+	[Token(Token = "0x400021A")]
+	[FieldOffset(Offset = "0x20")]
+	private readonly TextureMaskProfile _profile;
+
+	[Token(Token = "0x400021B")]
+	[FieldOffset(Offset = "0x28")]
+	private readonly Material _material;
+
+	[Token(Token = "0x400021C")]
+	[FieldOffset(Offset = "0x30")]
+	private bool _hasOverlay;
+
+	[Token(Token = "0x400021D")]
+	[FieldOffset(Offset = "0x38")]
+	[CompilerGenerated]
+	private Texture Mask__BackingField;
+
+	[Token(Token = "0x400021E")]
+	[FieldOffset(Offset = "0x40")]
+	[CompilerGenerated]
+	private float Size__BackingField;
+
+	[Token(Token = "0x170000A3")]
+	public bool IsEnabled
+	{
+		[Token(Token = "0x600019E")]
+		[Address(RVA = "0x4A0B670", Offset = "0x4A0A070", VA = "0x184A0B670", Slot = "4")]
+		get
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600019E token=0x600019E RVA=0x4A0B670");
+		}
+		[Token(Token = "0x600019F")]
+		[Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000", Slot = "5")]
+		set
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600019F token=0x600019F RVA=0x6C2000");
+		}
+	}
+
+	[Token(Token = "0x170000A4")]
+	public Texture Mask
+	{
+		[Token(Token = "0x60001A0")]
+		[Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
+		[CompilerGenerated]
+		get
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001A0 token=0x60001A0 RVA=0x72C150");
+		}
+		[Token(Token = "0x60001A1")]
+		[Address(RVA = "0x72C160", Offset = "0x72AB60", VA = "0x18072C160")]
+		[CompilerGenerated]
+		set
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001A1 token=0x60001A1 RVA=0x72C160");
+		}
+	}
+
+	[Token(Token = "0x170000A5")]
+	public float Size
+	{
+		[Token(Token = "0x60001A2")]
+		[Address(RVA = "0x715F40", Offset = "0x714940", VA = "0x180715F40")]
+		[CompilerGenerated]
+		get
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001A2 token=0x60001A2 RVA=0x715F40");
+		}
+		[Token(Token = "0x60001A3")]
+		[Address(RVA = "0x715F50", Offset = "0x714950", VA = "0x180715F50")]
+		[CompilerGenerated]
+		set
+		{
+			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001A3 token=0x60001A3 RVA=0x715F50");
+		}
+	}
+
+	[Token(Token = "0x60001A4")]
+	[Address(RVA = "0x4A0B6D0", Offset = "0x4A0A0D0", VA = "0x184A0B6D0")]
+	public TextureMask(ImageEffectContext context, TextureMaskProfile profile)
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001A4 token=0x60001A4 RVA=0x4A0B6D0");
+	}
+
+	[Token(Token = "0x60001A5")]
+	[Address(RVA = "0x4A0B910", Offset = "0x4A0A310", VA = "0x184A0B910", Slot = "7")]
+	public void Dispose()
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001A5 token=0x60001A5 RVA=0x4A0B910");
+	}
+
+	[Token(Token = "0x60001A6")]
+	[Address(RVA = "0x4A0B970", Offset = "0x4A0A370", VA = "0x184A0B970")]
+	public void TryToEnable(ITextureMaskHolder textureMaskHolder, bool on)
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001A6 token=0x60001A6 RVA=0x4A0B970");
+	}
+
+	[Token(Token = "0x60001A7")]
+	[Address(RVA = "0x4A0BAA0", Offset = "0x4A0A4A0", VA = "0x184A0BAA0")]
+	public void SetOverlay(Texture mask, float size)
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001A7 token=0x60001A7 RVA=0x4A0BAA0");
+	}
+
+	[Token(Token = "0x60001A8")]
+	[Address(RVA = "0x4A0BCD0", Offset = "0x4A0A6D0", VA = "0x184A0BCD0")]
+	public void ApplySettings()
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001A8 token=0x60001A8 RVA=0x4A0BCD0");
+	}
+
+	[Token(Token = "0x60001A9")]
+	[Address(RVA = "0x4A0C1B0", Offset = "0x4A0ABB0", VA = "0x184A0C1B0", Slot = "6")]
+	public RenderResult Render(ImageEffectContext context)
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001A9 token=0x60001A9 RVA=0x4A0C1B0");
+	}
+
+	[Token(Token = "0x60001AA")]
+	[Address(RVA = "0x4A0C270", Offset = "0x4A0AC70", VA = "0x184A0C270")]
+	static TextureMask()
+	{
+		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001AA token=0x60001AA RVA=0x4A0C270");
+	}
+}

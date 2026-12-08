@@ -1,0 +1,298 @@
+{
+  "schemaVersion": 1,
+  "evidenceId": "local:colliders-helper-is-head-collider-2026-12-07",
+  "recordedClientDate": "2026-12-07",
+  "purpose": "Static evidence seed for the first planned behavior reconstruction after the isolated compiler probe.",
+  "status": "Native bytes inspected and decoded; reconstructed implementation and behavioral execution remain pending.",
+  "executionBoundary": {
+    "originalGameExecuted": false,
+    "originalNativeFunctionCalled": false,
+    "ghidraProjectOpenedOrModified": false,
+    "metadataDecryptedOrModified": false,
+    "method": "Read-only file/header inspection, SHA256 hashing, bounded text searches, and offline x64 instruction decoding using the already installed Iced library."
+  },
+  "artifacts": {
+    "nativeBinary": {
+      "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+      "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3",
+      "sizeBytes": 129803232,
+      "architecture": "x64 PE",
+      "imageBase": "0x180000000"
+    },
+    "backupBinary": {
+      "path": "E:\\SPT 5.0.x\\GameAssembly.dll.spt-bak",
+      "sha256": "0cdfb3136e75ec3b4a137bf0cd53ec96c842b0e9c4fed369ff0e98ae07a1bbb1",
+      "sizeBytes": 129803232,
+      "sampleObservation": "All six sampled RVA locations differed from the current binary; no conclusion about the backup encoding or transformation is established."
+    },
+    "dump": {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\dump.cs",
+      "sha256": "46d1660623c1bc422a5b62c3aff78d3b33542c5b3c5f7021b73620249bfae773",
+      "classLine": 1617784,
+      "addressLine": 1617789,
+      "methodLine": 1617790,
+      "enumDeclarationLine": 1617809,
+      "enumFinalLiteralLine": 1617839,
+      "limitations": "Dump contains declarations, addresses, attributes and empty method bodies; it is not recovered original C# implementation."
+    },
+    "script": {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\script.json",
+      "sha256": "342f40851fb491d5fc11288bd825bd0186f9887bb08b95319c6c0b9a0df926e9",
+      "addressLine": 2551096,
+      "nameLine": 2551097,
+      "signatureLine": 2551098,
+      "recordedAddressDecimal": 77503504,
+      "recordedName": "CollidersHelper$$IsHeadCollider",
+      "recordedSignature": "bool CollidersHelper__IsHeadCollider (int32_t colliderType, const MethodInfo* method);"
+    }
+  },
+  "methodIdentity": {
+    "assembly": "PlayerEnums.dll",
+    "namespace": "",
+    "declaringType": "CollidersHelper",
+    "declaringTypeDefIndex": 32891,
+    "method": "IsHeadCollider",
+    "managedSignature": "public static bool IsHeadCollider(EBodyPartColliderType colliderType)",
+    "attributesObserved": [
+      "Extension"
+    ],
+    "enumType": "EBodyPartColliderType",
+    "enumTypeDefIndex": 32893,
+    "enumUnderlyingType": "System.Int32",
+    "rva": "0x49E9C10",
+    "preferredVirtualAddress": "0x1849E9C10",
+    "fileOffset": "0x49E8610"
+  },
+  "peSectionMap": [
+    {
+      "name": ".text",
+      "virtualAddress": "0x1000",
+      "virtualSize": "0x6C0564",
+      "rawSize": "0x6C0600",
+      "rawPointer": "0x400"
+    },
+    {
+      "name": "il2cpp",
+      "virtualAddress": "0x6C2000",
+      "virtualSize": "0x53F957C",
+      "rawSize": "0x53F9600",
+      "rawPointer": "0x6C0A00"
+    },
+    {
+      "name": ".rdata",
+      "virtualAddress": "0x5ABC000",
+      "virtualSize": "0x159A184",
+      "rawSize": "0x159A200",
+      "rawPointer": "0x5ABA000"
+    },
+    {
+      "name": ".data",
+      "virtualAddress": "0x7057000",
+      "virtualSize": "0x851BA4",
+      "rawSize": "0x587C00",
+      "rawPointer": "0x7054200"
+    },
+    {
+      "name": ".pdata",
+      "virtualAddress": "0x78A9000",
+      "virtualSize": "0x40F7C4",
+      "rawSize": "0x40F800",
+      "rawPointer": "0x75DBE00"
+    },
+    {
+      "name": ".reloc",
+      "virtualAddress": "0x7CB9000",
+      "virtualSize": "0x1DC418",
+      "rawSize": "0x1DC600",
+      "rawPointer": "0x79EB600"
+    }
+  ],
+  "nativeBody": {
+    "section": "il2cpp",
+    "offsetCalculation": "0x6C0A00 + (0x49E9C10 - 0x6C2000) = 0x49E8610",
+    "byteCount": 22,
+    "bytesHex": "8D41F383F805760B85C9740783F90C0F94C0C3B001C3",
+    "endVirtualAddressInclusive": "0x1849E9C25",
+    "decoder": {
+      "path": "E:\\SPT 5.0.x\\BepInEx\\core\\Iced.dll",
+      "assemblyIdentity": "Iced, Version=1.21.0.0, Culture=neutral, PublicKeyToken=5baba79f4264913b",
+      "fileVersion": "1.21.0.0",
+      "productVersion": "1.21.0+601c40570d6c986c8e1a6a2e483dd2fdf5ade552",
+      "sha256": "f058c01321b4cdfc9b9151879e88e59571c8d0ba176fbcf95bc936a8f3d073ed",
+      "bitness": 64,
+      "api": "Iced.Intel.Decoder.Create(64, ByteArrayCodeReader); IP = 0x1849E9C10; exactly ten Decode() calls",
+      "execution": "Decoder library executed; target binary and original native function were not executed."
+    },
+    "instructions": [
+      {
+        "address": "0x1849E9C10",
+        "bytesHex": "8D41F3",
+        "text": "lea eax,[rcx-0Dh]"
+      },
+      {
+        "address": "0x1849E9C13",
+        "bytesHex": "83F805",
+        "text": "cmp eax,5"
+      },
+      {
+        "address": "0x1849E9C16",
+        "bytesHex": "760B",
+        "text": "jbe short 00000001849E9C23h"
+      },
+      {
+        "address": "0x1849E9C18",
+        "bytesHex": "85C9",
+        "text": "test ecx,ecx"
+      },
+      {
+        "address": "0x1849E9C1A",
+        "bytesHex": "7407",
+        "text": "je short 00000001849E9C23h"
+      },
+      {
+        "address": "0x1849E9C1C",
+        "bytesHex": "83F90C",
+        "text": "cmp ecx,0Ch"
+      },
+      {
+        "address": "0x1849E9C1F",
+        "bytesHex": "0F94C0",
+        "text": "sete al"
+      },
+      {
+        "address": "0x1849E9C22",
+        "bytesHex": "C3",
+        "text": "ret"
+      },
+      {
+        "address": "0x1849E9C23",
+        "bytesHex": "B001",
+        "text": "mov al,1"
+      },
+      {
+        "address": "0x1849E9C25",
+        "bytesHex": "C3",
+        "text": "ret"
+      }
+    ],
+    "staticBehaviorInference": {
+      "statement": "For the int32 colliderType argument in ECX, the bool return in AL is true exactly for 0 or the inclusive range 12 through 18, and false for every other int32 value.",
+      "exactNativePredicate": "unchecked((uint)(colliderType - 13)) <= 5u || colliderType == 0 || colliderType == 12",
+      "equivalentInt32Predicate": "colliderType == 0 || (colliderType >= 12 && colliderType <= 18)",
+      "trueEnumMembers": [
+        "HeadCommon",
+        "ParietalHead",
+        "BackHead",
+        "Ears",
+        "Eyes",
+        "Jaw",
+        "NeckFront",
+        "NeckBack"
+      ],
+      "basis": "Unsigned branch covers 13..18 after wrapping 32-bit subtraction; the remaining branches accept 0 and 12.",
+      "observedCallsInThisBody": 0,
+      "unusedArgumentInference": "The MethodInfo pointer appears in the script signature, but this 22-byte body does not read RDX.",
+      "runtimeVerification": "Not performed."
+    }
+  },
+  "enumLiteralsObserved": {
+    "None": -1,
+    "HeadCommon": 0,
+    "RibcageUp": 1,
+    "Pelvis": 3,
+    "LeftUpperArm": 4,
+    "LeftForearm": 5,
+    "RightUpperArm": 6,
+    "RightForearm": 7,
+    "LeftThigh": 8,
+    "LeftCalf": 9,
+    "RightThigh": 10,
+    "RightCalf": 11,
+    "ParietalHead": 12,
+    "BackHead": 13,
+    "Ears": 14,
+    "Eyes": 15,
+    "Jaw": 16,
+    "NeckFront": 17,
+    "NeckBack": 18,
+    "RightSideChestUp": 19,
+    "LeftSideChestUp": 20,
+    "SpineTop": 21,
+    "SpineDown": 22,
+    "PelvisBack": 23,
+    "RightSideChestDown": 24,
+    "LeftSideChestDown": 25,
+    "RibcageLow": 26
+  },
+  "pairingEvidence": {
+    "observations": [
+      "dump.cs RVA, offset and preferred VA agree with the current binary PE section mapping.",
+      "script.json records decimal address 77503504, equal to RVA 0x49E9C10, with matching declaring type, method name and argument type.",
+      "The current binary bytes at that site decode to a short pure enum predicate whose accepted values align with the recorded head and neck enum members.",
+      "Five additional native sites named in the existing BepInEx log have code-like prologues at their recorded current-binary RVAs. This is a static byte observation; API names come from the log."
+    ],
+    "additionalSampleLocations": [
+      {
+        "logMethod": "GenericMethod::GetMethod",
+        "rva": "0x641CC0",
+        "fileOffset": "0x6410C0",
+        "currentFirst16BytesHex": "48895C24084889742410574883EC408B"
+      },
+      {
+        "logMethod": "MetadataCache::GetTypeInfoFromTypeDefinitionIndex",
+        "rva": "0x5FC9E0",
+        "fileOffset": "0x5FBDE0",
+        "currentFirst16BytesHex": "48895C240848896C2418488974242057"
+      },
+      {
+        "logMethod": "Class::GetDefaultFieldValue",
+        "rva": "0x5FCFA0",
+        "fileOffset": "0x5FC3A0",
+        "currentFirst16BytesHex": "48895C24084889742410574881EC1001"
+      },
+      {
+        "logMethod": "Class::FromIl2CppType",
+        "rva": "0x5D6E80",
+        "fileOffset": "0x5D6280",
+        "currentFirst16BytesHex": "40534883EC20488BD9440FB6C20FBE49"
+      },
+      {
+        "logMethod": "Class::FromName",
+        "rva": "0x6546C0",
+        "fileOffset": "0x653AC0",
+        "currentFirst16BytesHex": "48895C241048896C2418565741574883"
+      }
+    ],
+    "logSource": "E:\\SPT 5.0.x\\BepInEx\\LogOutput.log",
+    "logLineRange": {
+      "first": 16,
+      "last": 21
+    },
+    "conclusion": "Strong sampled support for using the current binary with this dump/script method record.",
+    "limitations": [
+      "No saved producer manifest was found proving the entire dump and script were generated from the current binary and exact current metadata pair.",
+      "A matching Ghidra import digest identifies the saved program input, not the provenance or correctness of all generated dump files.",
+      "Only this method body and five other native sites were sampled; no whole-program function/address verification was performed.",
+      "No runtime behavior, load compatibility, native replacement compatibility or byte-identical reproducibility is established."
+    ]
+  },
+  "ghidraIdentityObservation": {
+    "databasePath": "E:\\SPT 5.0.x\\IL2CPP Dump\\EFT.rep\\idata\\00\\~00000000.db\\db.1.gbf",
+    "databaseSizeBytes": 376373248,
+    "observationMethod": "Bounded raw binary string search using rg -a -o -m 1 with pattern Executable SHA256.{0,90}; no database engine opened.",
+    "observedLabel": "Executable SHA256",
+    "observedRawMatchEscaped": "Executable SHA256\\u0000\\u0000\\u0000@7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3\\u0002\\u0000\\u0000\\u0000\\\"Program Informati",
+    "observedSha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3",
+    "matchesFreshCurrentBinarySha256": true,
+    "differsFromBackupBinarySha256": true,
+    "propertyFilePath": "E:\\SPT 5.0.x\\IL2CPP Dump\\EFT.rep\\idata\\00\\00000000.prp",
+    "propertyFileObservedProgramName": "GameAssembly.dll",
+    "limitation": "Identity was recovered as a raw database string and corroborated with the property XML, not queried through the Ghidra database API."
+  },
+  "nextSteps": [
+    "After the isolated managed-to-IL2CPP compiler probe succeeds, reconstruct this method and its required enum in the intended managed assembly.",
+    "Test declared enum values, missing literal 2, negative values, values above 26, and int32 boundary values against the native static predicate.",
+    "Compile that slice through IL2CPP and inspect generated C++ plus native output. Keep behavior validation separate from ABI/replacement compatibility.",
+    "Retain original artifact hashes and evidence boundaries while expanding to additional methods."
+  ]
+}

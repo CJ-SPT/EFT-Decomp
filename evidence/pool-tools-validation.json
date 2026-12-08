@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 2,
+  "scope": "Managed source reconstruction and behavior verification only; no original game/native execution",
+  "evidenceKind": "Managed verification execution against artifact-derived declarations and statically reviewed behavior",
+  "sourceInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PoolTools\\PoolTools.csproj",
+      "sha256": "2e31555d18abc92bad00d2eaa5aebe93c9a7e55d055c89f2500c96857d658183",
+      "sizeBytes": 678
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PoolTools\\Runtime\\ListPool.cs",
+      "sha256": "c11d46d2d9ce4a8e4d3a06044ec61495080a25ed052863d95d4b10777ed1ea1e",
+      "sizeBytes": 723
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PoolTools\\Runtime\\ObjectPool.cs",
+      "sha256": "50e92f9da671646979e3e0eb84d621c80af622097f702820c2c4407f87f878f9",
+      "sizeBytes": 1227
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PoolTools\\Runtime\\AssemblyContracts.cs",
+      "sha256": "2a4d21462b1f647c4debe8d094341330a3e5ae46e6b42526f78c871c8b681a16",
+      "sizeBytes": 518
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-pool-tools\\VerifyPoolTools.csproj",
+      "sha256": "32f7a5727fd244b6651cee873ecf15030b60425ef8e1e616714401cb31f738f5",
+      "sizeBytes": 445
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-pool-tools\\Program.cs",
+      "sha256": "6cd077eb773fb592d9bb689254ab9f39e2c586f75abfd4b58f6f54a59b4d9c41",
+      "sizeBytes": 19750
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+      "sha256": "215adb8ba61f1cf72e7839cb2e16af834bfe1b28d8aef0d694d8e459d189e9ac",
+      "sizeBytes": 502
+    }
+  ],
+  "originalContract": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\pool-tools-contract.json",
+    "sha256": "1bbe81dc85356f8efd9164d2acd5b49fd45e52cd2fe24731b16836ba65429aa2",
+    "sizeBytes": 98934
+  },
+  "nativeBehaviorEvidence": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\pool-tools-behavior.json",
+    "sha256": "bc600d2ef0d9d55981f6573f0791b6ff5c8db8b898cec36388f49b11e291ddfa",
+    "sizeBytes": 47376
+  },
+  "managedVerification": {
+    "command": "dotnet run --project tools/verify-pool-tools/VerifyPoolTools.csproj --configuration Release -- \"E:\\SPT 5.0.x\\Development\\GameAssembly\"",
+    "exitCode": 0,
+    "marker": "POOL_TOOLS_MANAGED_OK scenarios=16 checks=151 methods=9",
+    "scenarios": 16,
+    "checks": 151,
+    "declarationMethodCount": 9,
+    "configuration": "Release",
+    "log": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\pool-tools\\managed-verification-release.log",
+      "sha256": "8331c2add28167dfb6e43d99a74237cea6c08acb4b8810699f3232e319e7dcba",
+      "sizeBytes": 57
+    }
+  },
+  "compiledManagedAssembly": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\PoolTools\\Release\\netstandard2.1\\PoolTools.dll",
+    "sha256": "45ac65e6a4ea3feb8406ed400472fdfffdd750114cf0276646c6b8af2acecaa8",
+    "sizeBytes": 5120
+  },
+  "verifierAssembly": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyPoolTools\\Release\\net9.0\\GameAssembly.PoolTools.Verification.dll",
+    "sha256": "45ab71a14e98aa47b836383e50241d44cab1960b62c884b163eda6eda8da955c",
+    "sizeBytes": 29184
+  },
+  "coverage": {
+    "originalTypesIncludingCompilerModule": 5,
+    "originalFields": 6,
+    "originalMethods": 9,
+    "nativeGenericMappingsInspected": 48,
+    "nativeBodiesInspected": 21,
+    "nativeUnwindFragmentsDecoded": 27
+  },
+  "limitations": [
+    "Original native code was statically inspected, not executed; managed behavior checks validate the reconstructed interpretation.",
+    "Framework library assembly scopes are resolved through netstandard2.1; original mscorlib/System binary identities are not reproduced.",
+    "C#11 emits original compiler-attribute patterns; original physical source filenames and exact compiler/build inputs remain unknown.",
+    "No Unity build, native player, installed game, compatibility bridge, service change, or deployment was performed for this reconstruction."
+  ],
+  "nativeReaderRegressionTests": {
+    "command": "python -m unittest discover -s tools -p test_pool_tools_behavior.py -v",
+    "passed": 4
+  },
+  "currentSourceProject": "src/PoolTools/PoolTools.csproj",
+  "currentCodeStatus": {
+    "path": "src/PoolTools/.source-status.json",
+    "role": "reviewed",
+    "recoveryStatus": "managed-verified",
+    "methodDetails": "evidence/member-ledger.json"
+  },
+  "sourceLayout": "Consolidated original assembly workspace under src/PoolTools; reviewed source bodies unchanged by relocation."
+}

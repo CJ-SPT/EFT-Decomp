@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "verificationDateLocal": "2026-12-07",
+  "timeZone": "America/New_York",
+  "workspace": "E:\\SPT 5.0.x",
+  "scope": "Read-only local toolchain inventory plus official Unity documentation; no Editor build or replacement-client runtime validation performed.",
+  "evidenceKind": "Ordinary shell inspection and official documentation; these are not REA Evidence records.",
+  "game": {
+    "unityVersion": "6000.5.7f1",
+    "unityRevision": "6e47f624d368",
+    "unityPlayer": {
+      "path": "E:\\SPT 5.0.x\\UnityPlayer.dll",
+      "length": 34720224,
+      "fileVersion": "6000.5.7.7227382",
+      "productVersion": "6000.5.7f1 (6e47f624d368)",
+      "sha256": "97a6594681f5684a8daee3916cf69fd337e47c5cbf9646eca23389fb338d6107"
+    },
+    "corroboration": [
+      {
+        "path": "E:\\SPT 5.0.x\\BepInEx\\LogOutput.log",
+        "line": 5,
+        "observation": "Running under Unity 6000.5.7f1"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Logs\\DX11-Control-20261207-203538216.log",
+        "line": 6,
+        "observation": "Initialize engine version: 6000.5.7f1 (6e47f624d368)"
+      }
+    ],
+    "originalCompiler": null,
+    "originalCompilerStatus": "unknown",
+    "originalBuildSettings": null,
+    "originalBuildSettingsStatus": "unknown: MSVC and SDK versions, Unity branch modifications, stripping, linker settings, API compatibility level, IL2CPP code-generation mode, defines, and project/scenes have not been established."
+  },
+  "installedUnity": {
+    "unityVersion": "6000.5.7f1",
+    "unityRevision": "017862109af0",
+    "editor": {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Unity.exe",
+      "length": 282536,
+      "fileVersion": "6000.5.7.96354",
+      "productVersion": "6000.5.7f1_017862109af0",
+      "sha256": "bd70ecaa1f700d934628f943b36035d0e88f0c9e05a5f30549d1e92f90f6299c"
+    },
+    "il2cpp": [
+      {
+        "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\build\\deploy\\il2cpp.exe",
+        "length": 156072,
+        "fileVersion": "1.0.0.0",
+        "productVersion": "1.0.0+8e123fba08a7eab28d6f4f05df3c5b27e44194d4",
+        "sha256": "18926b43aae22953a1952d8ae6ed2d51545ec20ecdc52834438d5113e9845ffb"
+      },
+      {
+        "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\build\\deploy\\il2cpp-compile.exe",
+        "length": 156080,
+        "fileVersion": "1.0.0.0",
+        "productVersion": "1.0.0+8e123fba08a7eab28d6f4f05df3c5b27e44194d4",
+        "sha256": "790ec9f9875499070238f653bdf033d7af06ceb0a0d411aae4ae11584cc3eeec"
+      },
+      {
+        "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\build\\deploy\\il2cpp.dll",
+        "length": 80896,
+        "fileVersion": "1.0.0.0",
+        "productVersion": "1.0.0+8e123fba08a7eab28d6f4f05df3c5b27e44194d4",
+        "sha256": "85c2a9b62e0c760ec2ccd4588ebe7ea1edffec7f97f408766ea94af04bac90eb"
+      },
+      {
+        "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\build\\deploy\\il2cpp-compile.dll",
+        "length": 6656,
+        "fileVersion": "1.0.0.0",
+        "productVersion": "1.0.0+8e123fba08a7eab28d6f4f05df3c5b27e44194d4",
+        "sha256": "ec486d6dd0893f3a097ce773cb1c7800092443db04fdd4a6018ade62faefe21d"
+      },
+      {
+        "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\build\\deploy\\Unity.IL2CPP.dll",
+        "length": 1528744,
+        "fileVersion": "1.0.0.0",
+        "productVersion": "1.0.0+8e123fba08a7eab28d6f4f05df3c5b27e44194d4",
+        "sha256": "c9d75bcf1cbb42e9bd83650b6615d5142ef3c63e2c4f4c077f5438390279ce1c"
+      },
+      {
+        "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\build\\deploy\\Unity.IL2CPP.Compile.dll",
+        "length": 25000,
+        "fileVersion": "1.0.0.0",
+        "productVersion": "1.0.0+8e123fba08a7eab28d6f4f05df3c5b27e44194d4",
+        "sha256": "8d83b26720b67fbc6360d8ae9b3fb06b2009c47b213febc9e314eb38039eab3e"
+      }
+    ],
+    "hashCoverage": "Listed files only; executable apphost hashes alone do not establish the complete compiler dependency identity.",
+    "il2cppRuntimeConfig": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\build\\deploy\\il2cpp.runtimeconfig.json",
+    "il2cppRuntimeFrameworkObserved": "net9.0; included Microsoft.NETCore.App 9.0.0",
+    "windowsSupport": {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\PlaybackEngines\\windowsstandalonesupport",
+      "win64DevelopmentIl2cppPresent": true,
+      "win64NondevelopmentIl2cppPresent": true,
+      "nondevelopmentUnityPlayer": {
+        "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\PlaybackEngines\\windowsstandalonesupport\\Variations\\win64_player_nondevelopment_il2cpp\\UnityPlayer.dll",
+        "length": 37364144,
+        "fileVersion": "6000.5.7.96354",
+        "productVersion": "6000.5.7f1 (017862109af0)",
+        "sha256": "f257507b66b6fa6a3496d4e57203c019e868cfcb0ac8957d6c7c64f3bfcf4ba6"
+      }
+    },
+    "corroboration": [
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\WTT-CAG\\Build\\holosun-optic-settings-01a25204\\UnitySmoke.log",
+        "line": 2,
+        "observation": "Built from 6000.5/staging; 6000.5.7f1 (017862109af0), revision 96354"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\WTT-CAG\\Build\\holosun-optic-settings-01a25204\\UnitySmoke.log",
+        "line": 31,
+        "observation": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Unity.exe"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\WTT-CAG\\tools\\thermal-bundle\\Build-ThermalBundle.ps1",
+        "line": 9,
+        "observation": "Existing bundle-build script pins UnityVersion 6000.5.7f1"
+      }
+    ],
+    "commandManager": {
+      "path": "C:\\Users\\Corey\\AppData\\Local\\Unity\\bin\\unity.exe",
+      "version": "1.0.1",
+      "role": "Command manager; distinct from the Unity Editor executable."
+    }
+  },
+  "compatibility": {
+    "releaseLabelsMatch": true,
+    "revisionHashesMatch": false,
+    "installedPlayerSha256MatchesGame": false,
+    "assessment": "Same managed -> stripping -> IL2CPP -> native compiler workflow is available. Exact original toolchain equivalence and a compatible replacement GameAssembly.dll are not established.",
+    "replacementValidation": "Required: resolve engine/runtime revision differences, native bindings/exports, serialized type contracts, startup/data dependencies, native plugins and SPT/BepInEx compatibility. Generated native binary and metadata must be validated as a matched output set."
+  },
+  "nativeToolchains": [
+    {
+      "name": "Visual Studio Community 2022",
+      "installationVersion": "17.14.37710.0",
+      "displayVersion": "17.14.41 (September 2026)",
+      "installationPath": "F:\\Apps\\Visual Studio\\Microsoft Visual Studio\\2022\\Community",
+      "msvcDirectories": [
+        "14.44.35207"
+      ],
+      "x64Compiler": {
+        "path": "F:\\Apps\\Visual Studio\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe",
+        "length": 677776,
+        "fileVersion": "19.44.35229.0",
+        "productVersion": "14.44.35229.0",
+        "sha256": "fe251ef50a1545b1b0835ee17b1e785459712b38d79e45b5c1d3d28970a36619"
+      },
+      "discovery": "vswhere.exe -all -format json; C++ component confirmed using -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64"
+    },
+    {
+      "name": "Visual Studio Community 2026",
+      "installationVersion": "18.12.12412.261",
+      "displayVersion": "18.12.1",
+      "installationPath": "F:\\Apps\\Visual Studio\\18\\Community",
+      "msvcDirectories": [
+        "14.44.35207",
+        "14.52.37025"
+      ],
+      "discovery": "vswhere.exe -all -format json; C++ component confirmed using -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64"
+    }
+  ],
+  "windowsSdk": {
+    "version": "10.0.22621.0",
+    "root": "C:\\Program Files (x86)\\Windows Kits\\10",
+    "verifiedExistingFiles": [
+      "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.22621.0\\um\\Windows.h",
+      "C:\\Program Files (x86)\\Windows Kits\\10\\Lib\\10.0.22621.0\\um\\x64\\kernel32.lib",
+      "C:\\Program Files (x86)\\Windows Kits\\10\\bin\\10.0.22621.0\\x64\\rc.exe"
+    ]
+  },
+  "dotnet": {
+    "executable": "C:\\Program Files\\dotnet\\dotnet.exe",
+    "installedSdkVersions": [
+      "9.0.318",
+      "9.0.321",
+      "10.0.404",
+      "11.0.100"
+    ],
+    "discovery": "dotnet --list-sdks",
+    "limitation": "These host SDK versions do not determine the Unity managed player API profile or original game C# compiler."
+  },
+  "officialDocumentation": [
+    {
+      "title": "Unity 6.5: Introduction to IL2CPP",
+      "url": "https://docs.unity.com/en-us/engine/6000.5/manual/scripting/compilation-and-code-reload/script-compilation/backends/il2cpp/il2cpp-introduction",
+      "verifiedClaims": [
+        "Roslyn compiles C# and required package code into managed DLLs.",
+        "Unity applies managed stripping; IL2CPP converts assemblies to C++; platform compiler builds generated C++ and IL2CPP runtime into native output.",
+        "IL2CPP must be installed as an Editor module."
+      ]
+    },
+    {
+      "title": "Unity 6.5: Windows requirements and compatibility",
+      "url": "https://docs.unity.com/en-us/engine/6000.5/manual/platform-specific/windows/requirements-and-compatibility",
+      "verifiedClaims": [
+        "Windows IL2CPP requires Visual Studio 2019 with C++ tools or later and Windows SDK 10.0.19041.0 or newer."
+      ]
+    },
+    {
+      "title": "Unity 6.5: Windows build settings reference",
+      "url": "https://docs.unity.com/en-us/engine/6000.5/manual/platform-specific/windows/standalone-binaries",
+      "verifiedClaims": [
+        "Create Visual Studio Solution exports solution files for building final native output in Visual Studio.",
+        "The application executable enters the Unity engine; UnityPlayer.dll contains the native Unity engine; the Data directory carries application data."
+      ]
+    },
+    {
+      "title": "Unity 6.5: IL2CPP limitations",
+      "url": "https://docs.unity.com/en-us/engine/6000.5/manual/scripting/compilation-and-code-reload/script-compilation/backends/il2cpp/restrictions",
+      "verifiedClaims": [
+        "Reflection-only use can require preservation against stripping.",
+        "Serialization and generic instantiation need AOT coverage.",
+        "Native-to-managed callbacks have AOT restrictions."
+      ]
+    }
+  ],
+  "limitations": [
+    "Inventory establishes installed files and recorded versions, not a successful new IL2CPP build.",
+    "Existing UnitySmoke logs demonstrate earlier Editor execution for other projects, not this reconstruction.",
+    "No original GameAssembly native compiler command line or complete original Unity project was recovered in this task.",
+    "No game, Unity Editor, or native compiler build was launched; only the Unity command manager --version was executed."
+  ],
+  "metadataFormat": {
+    "gameHeader": {
+      "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+      "magicHex": "FAB11BAF",
+      "version": 107,
+      "observationMethod": "Read first eight bytes; little-endian UInt32 magic and Int32 version."
+    },
+    "installedRuntimeSource": {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm\\GlobalMetadata.cpp",
+      "sha256": "903b8b4c24cf3499b32b082e6a1ae6369e40e6afc33861d0669f0f3711fc7df8",
+      "checks": [
+        {
+          "line": 376,
+          "source": "IL2CPP_ASSERT(s_GlobalMetadataHeader->sanity == 0xFAB11BAF);"
+        },
+        {
+          "line": 377,
+          "source": "IL2CPP_ASSERT(s_GlobalMetadataHeader->version == 107);"
+        }
+      ]
+    },
+    "assessment": "The observed game metadata header magic and version match the installed IL2CPP runtime source assertions. Version 107 alone does not establish a game-specific custom format. Header agreement does not establish full metadata parsing, same-build pairing, or binary compatibility."
+  }
+}

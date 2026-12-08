@@ -1,0 +1,2566 @@
+{
+  "schemaVersion": 5,
+  "targetSha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3",
+  "coverageScope": "Code-only reimplementation of five fully reviewed game/support assemblies and twenty reviewed method bodies in partially recovered Assembly-CSharp.dll. The selected scope is39 game source assemblies and118 external DLL dependencies. Four Main declaring types and34 selected game assemblies remain incomplete; external dependency implementations are referenced rather than reconstructed.",
+  "records": [
+    {
+      "image": "PlayerEnums.dll",
+      "declaringType": "<Module>",
+      "declaringTypeDefinitionIndex": 32888,
+      "kind": "class",
+      "status": "IL2cpp-verified",
+      "source": null,
+      "implementationKind": "compiler-generated",
+      "compilerContract": "src/PlayerEnums/Runtime/CompilerGeneratedContracts.json",
+      "fieldCount": 0,
+      "methodCount": 0,
+      "evidence": [
+        "evidence/type-contracts.json",
+        "evidence/player-enums-contract-validation.json",
+        "evidence/behavioral-slice.json"
+      ],
+      "clientVerified": false
+    },
+    {
+      "image": "PlayerEnums.dll",
+      "declaringType": "Microsoft.CodeAnalysis.EmbeddedAttribute",
+      "declaringTypeDefinitionIndex": 32889,
+      "kind": "class",
+      "status": "IL2cpp-verified",
+      "source": null,
+      "implementationKind": "compiler-generated",
+      "compilerContract": "src/PlayerEnums/Runtime/CompilerGeneratedContracts.json",
+      "fieldCount": 0,
+      "methodCount": 1,
+      "evidence": [
+        "evidence/type-contracts.json",
+        "evidence/player-enums-contract-validation.json",
+        "evidence/behavioral-slice.json"
+      ],
+      "clientVerified": false
+    },
+    {
+      "image": "PlayerEnums.dll",
+      "declaringType": "Microsoft.CodeAnalysis.EmbeddedAttribute",
+      "signature": ".ctor()",
+      "methodIndex": 213358,
+      "originalMethodToken": "0x06000001",
+      "originalNativeRva": "0x6C2000",
+      "status": "IL2cpp-verified",
+      "implementationKind": "compiler-generated",
+      "source": null,
+      "evidence": [
+        "evidence/type-contracts.json",
+        "evidence/player-enums-contract-validation.json",
+        "evidence/behavioral-slice.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "managedVerified": true,
+        "il2cppVerified": true,
+        "clientVerified": false
+      }
+    },
+    {
+      "image": "PlayerEnums.dll",
+      "declaringType": "System.Runtime.CompilerServices.RefSafetyRulesAttribute",
+      "declaringTypeDefinitionIndex": 32890,
+      "kind": "class",
+      "status": "IL2cpp-verified",
+      "source": null,
+      "implementationKind": "compiler-generated",
+      "compilerContract": "src/PlayerEnums/Runtime/CompilerGeneratedContracts.json",
+      "fieldCount": 1,
+      "methodCount": 1,
+      "evidence": [
+        "evidence/type-contracts.json",
+        "evidence/player-enums-contract-validation.json",
+        "evidence/behavioral-slice.json"
+      ],
+      "clientVerified": false
+    },
+    {
+      "image": "PlayerEnums.dll",
+      "declaringType": "System.Runtime.CompilerServices.RefSafetyRulesAttribute",
+      "signature": ".ctor(System.Int32)",
+      "methodIndex": 213359,
+      "originalMethodToken": "0x06000002",
+      "originalNativeRva": "0x6C2010",
+      "status": "IL2cpp-verified",
+      "implementationKind": "compiler-generated",
+      "source": null,
+      "evidence": [
+        "evidence/type-contracts.json",
+        "evidence/player-enums-contract-validation.json",
+        "evidence/behavioral-slice.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "managedVerified": true,
+        "il2cppVerified": true,
+        "clientVerified": false
+      }
+    },
+    {
+      "image": "PlayerEnums.dll",
+      "declaringType": "CollidersHelper",
+      "declaringTypeDefinitionIndex": 32891,
+      "kind": "class",
+      "status": "IL2cpp-verified",
+      "source": "src/PlayerEnums/Runtime/CollidersHelper.cs",
+      "implementationKind": "reconstructed-source",
+      "compilerContract": null,
+      "fieldCount": 0,
+      "methodCount": 1,
+      "evidence": [
+        "evidence/type-contracts.json",
+        "evidence/player-enums-contract-validation.json",
+        "evidence/behavioral-slice.json"
+      ],
+      "clientVerified": false
+    },
+    {
+      "image": "PlayerEnums.dll",
+      "declaringType": "CollidersHelper",
+      "signature": "IsHeadCollider(.EBodyPartColliderType)",
+      "methodIndex": 213360,
+      "originalMethodToken": "0x06000003",
+      "originalNativeRva": "0x49E9C10",
+      "status": "IL2cpp-verified",
+      "implementationKind": "reconstructed-source",
+      "source": "src/PlayerEnums/Runtime/CollidersHelper.cs",
+      "evidence": [
+        "evidence/type-contracts.json",
+        "evidence/player-enums-contract-validation.json",
+        "evidence/behavioral-slice.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "managedVerified": true,
+        "il2cppVerified": true,
+        "clientVerified": false
+      }
+    },
+    {
+      "image": "PlayerEnums.dll",
+      "declaringType": "EBodyPart",
+      "declaringTypeDefinitionIndex": 32892,
+      "kind": "enum",
+      "status": "IL2cpp-verified",
+      "source": "src/PlayerEnums/Runtime/EBodyPart.cs",
+      "implementationKind": "reconstructed-source",
+      "compilerContract": null,
+      "fieldCount": 9,
+      "methodCount": 0,
+      "evidence": [
+        "evidence/type-contracts.json",
+        "evidence/player-enums-contract-validation.json",
+        "evidence/behavioral-slice.json"
+      ],
+      "clientVerified": false
+    },
+    {
+      "image": "PlayerEnums.dll",
+      "declaringType": "EBodyPartColliderType",
+      "declaringTypeDefinitionIndex": 32893,
+      "kind": "enum",
+      "status": "IL2cpp-verified",
+      "source": "src/PlayerEnums/Runtime/EBodyPartColliderType.cs",
+      "implementationKind": "reconstructed-source",
+      "compilerContract": null,
+      "fieldCount": 28,
+      "methodCount": 0,
+      "evidence": [
+        "evidence/type-contracts.json",
+        "evidence/player-enums-contract-validation.json",
+        "evidence/behavioral-slice.json"
+      ],
+      "clientVerified": false
+    },
+    {
+      "image": "PlayerEnums.dll",
+      "declaringType": "EArmorPlateCollider",
+      "declaringTypeDefinitionIndex": 32894,
+      "kind": "enum",
+      "status": "IL2cpp-verified",
+      "source": "src/PlayerEnums/Runtime/EArmorPlateCollider.cs",
+      "implementationKind": "reconstructed-source",
+      "compilerContract": null,
+      "fieldCount": 13,
+      "methodCount": 0,
+      "evidence": [
+        "evidence/type-contracts.json",
+        "evidence/player-enums-contract-validation.json",
+        "evidence/behavioral-slice.json"
+      ],
+      "clientVerified": false
+    },
+    {
+      "image": "PlayerEnums.dll",
+      "declaringType": "EInteraction",
+      "declaringTypeDefinitionIndex": 32895,
+      "kind": "enum",
+      "status": "IL2cpp-verified",
+      "source": "src/PlayerEnums/Runtime/EInteraction.cs",
+      "implementationKind": "reconstructed-source",
+      "compilerContract": null,
+      "fieldCount": 47,
+      "methodCount": 0,
+      "evidence": [
+        "evidence/type-contracts.json",
+        "evidence/player-enums-contract-validation.json",
+        "evidence/behavioral-slice.json"
+      ],
+      "clientVerified": false
+    },
+    {
+      "image": "PlayerEnums.dll",
+      "declaringType": "EInteractionStatus",
+      "declaringTypeDefinitionIndex": 32896,
+      "kind": "enum",
+      "status": "IL2cpp-verified",
+      "source": "src/PlayerEnums/Runtime/EInteractionStatus.cs",
+      "implementationKind": "reconstructed-source",
+      "compilerContract": null,
+      "fieldCount": 4,
+      "methodCount": 0,
+      "evidence": [
+        "evidence/type-contracts.json",
+        "evidence/player-enums-contract-validation.json",
+        "evidence/behavioral-slice.json"
+      ],
+      "clientVerified": false
+    },
+    {
+      "image": "PlayerEnums.dll",
+      "declaringType": "EPhraseTrigger",
+      "declaringTypeDefinitionIndex": 32897,
+      "kind": "enum",
+      "status": "IL2cpp-verified",
+      "source": "src/PlayerEnums/Runtime/EPhraseTrigger.cs",
+      "implementationKind": "reconstructed-source",
+      "compilerContract": null,
+      "fieldCount": 113,
+      "methodCount": 0,
+      "evidence": [
+        "evidence/type-contracts.json",
+        "evidence/player-enums-contract-validation.json",
+        "evidence/behavioral-slice.json"
+      ],
+      "clientVerified": false
+    },
+    {
+      "image": "PlayerEnums.dll",
+      "declaringType": "ETagStatus",
+      "declaringTypeDefinitionIndex": 32898,
+      "kind": "enum",
+      "status": "IL2cpp-verified",
+      "source": "src/PlayerEnums/Runtime/ETagStatus.cs",
+      "implementationKind": "reconstructed-source",
+      "compilerContract": null,
+      "fieldCount": 23,
+      "methodCount": 0,
+      "evidence": [
+        "evidence/type-contracts.json",
+        "evidence/player-enums-contract-validation.json",
+        "evidence/behavioral-slice.json"
+      ],
+      "clientVerified": false
+    },
+    {
+      "image": "PlayerEnums.dll",
+      "declaringType": "ETagFilter",
+      "declaringTypeDefinitionIndex": 32899,
+      "kind": "enum",
+      "status": "IL2cpp-verified",
+      "source": "src/PlayerEnums/Runtime/ETagFilter.cs",
+      "implementationKind": "reconstructed-source",
+      "compilerContract": null,
+      "fieldCount": 4,
+      "methodCount": 0,
+      "evidence": [
+        "evidence/type-contracts.json",
+        "evidence/player-enums-contract-validation.json",
+        "evidence/behavioral-slice.json"
+      ],
+      "clientVerified": false
+    },
+    {
+      "image": "PlayerEnums.dll",
+      "declaringType": "PlayerConstants",
+      "declaringTypeDefinitionIndex": 32900,
+      "kind": "class",
+      "status": "IL2cpp-verified",
+      "source": "src/PlayerEnums/Runtime/PlayerConstants.cs",
+      "implementationKind": "reconstructed-source",
+      "compilerContract": null,
+      "fieldCount": 2,
+      "methodCount": 0,
+      "evidence": [
+        "evidence/type-contracts.json",
+        "evidence/player-enums-contract-validation.json",
+        "evidence/behavioral-slice.json"
+      ],
+      "clientVerified": false
+    },
+    {
+      "image": "PlayerEnums.dll",
+      "declaringType": "EFT.EDamageType",
+      "declaringTypeDefinitionIndex": 32901,
+      "kind": "enum",
+      "status": "IL2cpp-verified",
+      "source": "src/PlayerEnums/Runtime/EFT/EDamageType.cs",
+      "implementationKind": "reconstructed-source",
+      "compilerContract": null,
+      "fieldCount": 31,
+      "methodCount": 0,
+      "evidence": [
+        "evidence/type-contracts.json",
+        "evidence/player-enums-contract-validation.json",
+        "evidence/behavioral-slice.json"
+      ],
+      "clientVerified": false
+    },
+    {
+      "image": "PoolTools.dll",
+      "declaringType": "<Module>",
+      "declaringTypeDefinitionIndex": 33047,
+      "originalTypeToken": "0x02000001",
+      "kind": "class",
+      "status": "managed-verified",
+      "source": null,
+      "implementationKind": "compiler-generated",
+      "compilerContract": "src/PoolTools/Runtime/AssemblyContracts.cs",
+      "fieldCount": 0,
+      "methodCount": 0,
+      "evidence": [
+        "evidence/pool-tools-contract.json",
+        "evidence/pool-tools-behavior.json",
+        "evidence/pool-tools-validation.json"
+      ],
+      "clientVerified": false,
+      "frameworkDependenciesReimplemented": false
+    },
+    {
+      "image": "PoolTools.dll",
+      "declaringType": "Microsoft.CodeAnalysis.EmbeddedAttribute",
+      "declaringTypeDefinitionIndex": 33048,
+      "originalTypeToken": "0x02000002",
+      "kind": "class",
+      "status": "managed-verified",
+      "source": null,
+      "implementationKind": "compiler-generated",
+      "compilerContract": "src/PoolTools/Runtime/AssemblyContracts.cs",
+      "fieldCount": 0,
+      "methodCount": 1,
+      "evidence": [
+        "evidence/pool-tools-contract.json",
+        "evidence/pool-tools-behavior.json",
+        "evidence/pool-tools-validation.json"
+      ],
+      "clientVerified": false,
+      "frameworkDependenciesReimplemented": false
+    },
+    {
+      "image": "PoolTools.dll",
+      "declaringType": "Microsoft.CodeAnalysis.EmbeddedAttribute",
+      "signature": ".ctor()",
+      "methodIndex": 213923,
+      "originalMethodToken": "0x06000001",
+      "originalNativeRvas": [
+        "0x6C2000"
+      ],
+      "nativeAddressPairingBasis": "Metadata module method token selects its native pointer slot; exact RET/store constructor bytes checked.",
+      "status": "managed-verified",
+      "implementationKind": "compiler-generated",
+      "source": null,
+      "compilerContract": "src/PoolTools/Runtime/AssemblyContracts.cs",
+      "evidence": [
+        "evidence/pool-tools-contract.json",
+        "evidence/pool-tools-behavior.json",
+        "evidence/pool-tools-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false
+      },
+      "bodyEvidence": {
+        "report": "evidence/pool-tools-behavior.json",
+        "entry": "compilerAttributeConstructors",
+        "methodIndex": 213923
+      },
+      "originalNativePrefix": {
+        "fileOffset": 7080448,
+        "bytesHex": "c20000",
+        "scope": "Exact reviewed constructor body; original native code was not executed."
+      }
+    },
+    {
+      "image": "PoolTools.dll",
+      "declaringType": "System.Runtime.CompilerServices.RefSafetyRulesAttribute",
+      "declaringTypeDefinitionIndex": 33049,
+      "originalTypeToken": "0x02000003",
+      "kind": "class",
+      "status": "managed-verified",
+      "source": null,
+      "implementationKind": "compiler-generated",
+      "compilerContract": "src/PoolTools/Runtime/AssemblyContracts.cs",
+      "fieldCount": 1,
+      "methodCount": 1,
+      "evidence": [
+        "evidence/pool-tools-contract.json",
+        "evidence/pool-tools-behavior.json",
+        "evidence/pool-tools-validation.json"
+      ],
+      "clientVerified": false,
+      "frameworkDependenciesReimplemented": false
+    },
+    {
+      "image": "PoolTools.dll",
+      "declaringType": "System.Runtime.CompilerServices.RefSafetyRulesAttribute",
+      "signature": ".ctor(System.Int32)",
+      "methodIndex": 213924,
+      "originalMethodToken": "0x06000002",
+      "originalNativeRvas": [
+        "0x6C2010"
+      ],
+      "nativeAddressPairingBasis": "Metadata module method token selects its native pointer slot; exact RET/store constructor bytes checked.",
+      "status": "managed-verified",
+      "implementationKind": "compiler-generated",
+      "source": null,
+      "compilerContract": "src/PoolTools/Runtime/AssemblyContracts.cs",
+      "evidence": [
+        "evidence/pool-tools-contract.json",
+        "evidence/pool-tools-behavior.json",
+        "evidence/pool-tools-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false
+      },
+      "bodyEvidence": {
+        "report": "evidence/pool-tools-behavior.json",
+        "entry": "compilerAttributeConstructors",
+        "methodIndex": 213924
+      },
+      "originalNativePrefix": {
+        "fileOffset": 7080464,
+        "bytesHex": "895110c3",
+        "scope": "Exact reviewed constructor body; original native code was not executed."
+      }
+    },
+    {
+      "image": "PoolTools.dll",
+      "declaringType": "ListPool`1",
+      "declaringTypeDefinitionIndex": 33050,
+      "originalTypeToken": "0x02000004",
+      "kind": "class",
+      "status": "managed-verified",
+      "source": "src/PoolTools/Runtime/ListPool.cs",
+      "implementationKind": "reconstructed-source",
+      "compilerContract": null,
+      "fieldCount": 1,
+      "methodCount": 3,
+      "evidence": [
+        "evidence/pool-tools-contract.json",
+        "evidence/pool-tools-behavior.json",
+        "evidence/pool-tools-validation.json"
+      ],
+      "clientVerified": false,
+      "frameworkDependenciesReimplemented": false
+    },
+    {
+      "image": "PoolTools.dll",
+      "declaringType": "ListPool`1",
+      "signature": ".ctor(System.Int32,System.Int32)",
+      "methodIndex": 213925,
+      "originalMethodToken": "0x06000003",
+      "originalNativeRvas": [
+        "0x3337CB0",
+        "0x3338070",
+        "0x3338230"
+      ],
+      "nativeAddressPairingBasis": "Original metadata method definitions joined through method-spec/generic registration to native bodies.",
+      "status": "managed-verified",
+      "implementationKind": "reconstructed-source",
+      "source": "src/PoolTools/Runtime/ListPool.cs",
+      "compilerContract": null,
+      "evidence": [
+        "evidence/pool-tools-contract.json",
+        "evidence/pool-tools-behavior.json",
+        "evidence/pool-tools-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false
+      },
+      "bodyEvidence": {
+        "report": "evidence/pool-tools-behavior.json",
+        "entry": "findings",
+        "methodIndex": 213925
+      },
+      "originalGenericMappingCount": 12
+    },
+    {
+      "image": "PoolTools.dll",
+      "declaringType": "ListPool`1",
+      "signature": "Withdraw()",
+      "methodIndex": 213926,
+      "originalMethodToken": "0x06000004",
+      "originalNativeRvas": [
+        "0x3337F20",
+        "0x33381A0",
+        "0x3338370"
+      ],
+      "nativeAddressPairingBasis": "Original metadata method definitions joined through method-spec/generic registration to native bodies.",
+      "status": "managed-verified",
+      "implementationKind": "reconstructed-source",
+      "source": "src/PoolTools/Runtime/ListPool.cs",
+      "compilerContract": null,
+      "evidence": [
+        "evidence/pool-tools-contract.json",
+        "evidence/pool-tools-behavior.json",
+        "evidence/pool-tools-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false
+      },
+      "bodyEvidence": {
+        "report": "evidence/pool-tools-behavior.json",
+        "entry": "findings",
+        "methodIndex": 213926
+      },
+      "originalGenericMappingCount": 12
+    },
+    {
+      "image": "PoolTools.dll",
+      "declaringType": "ListPool`1",
+      "signature": "Return(System.Collections.Generic.List<T>)",
+      "methodIndex": 213927,
+      "originalMethodToken": "0x06000005",
+      "originalNativeRvas": [
+        "0x3337FB0",
+        "0x3337FF0",
+        "0x3338430"
+      ],
+      "nativeAddressPairingBasis": "Original metadata method definitions joined through method-spec/generic registration to native bodies.",
+      "status": "managed-verified",
+      "implementationKind": "reconstructed-source",
+      "source": "src/PoolTools/Runtime/ListPool.cs",
+      "compilerContract": null,
+      "evidence": [
+        "evidence/pool-tools-contract.json",
+        "evidence/pool-tools-behavior.json",
+        "evidence/pool-tools-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false
+      },
+      "bodyEvidence": {
+        "report": "evidence/pool-tools-behavior.json",
+        "entry": "findings",
+        "methodIndex": 213927
+      },
+      "originalGenericMappingCount": 12
+    },
+    {
+      "image": "PoolTools.dll",
+      "declaringType": "ObjectPool`1",
+      "declaringTypeDefinitionIndex": 33051,
+      "originalTypeToken": "0x02000005",
+      "kind": "class",
+      "status": "managed-verified",
+      "source": "src/PoolTools/Runtime/ObjectPool.cs",
+      "implementationKind": "reconstructed-source",
+      "compilerContract": null,
+      "fieldCount": 4,
+      "methodCount": 4,
+      "evidence": [
+        "evidence/pool-tools-contract.json",
+        "evidence/pool-tools-behavior.json",
+        "evidence/pool-tools-validation.json"
+      ],
+      "clientVerified": false,
+      "frameworkDependenciesReimplemented": false
+    },
+    {
+      "image": "PoolTools.dll",
+      "declaringType": "ObjectPool`1",
+      "signature": ".ctor(System.Int32,System.Func<T>,System.Action<T>,System.Action<T>)",
+      "methodIndex": 213928,
+      "originalMethodToken": "0x06000006",
+      "originalNativeRvas": [
+        "0x372DC70",
+        "0x372E4F0",
+        "0x372EE30"
+      ],
+      "nativeAddressPairingBasis": "Original metadata method definitions joined through method-spec/generic registration to native bodies.",
+      "status": "managed-verified",
+      "implementationKind": "reconstructed-source",
+      "source": "src/PoolTools/Runtime/ObjectPool.cs",
+      "compilerContract": null,
+      "evidence": [
+        "evidence/pool-tools-contract.json",
+        "evidence/pool-tools-behavior.json",
+        "evidence/pool-tools-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false
+      },
+      "bodyEvidence": {
+        "report": "evidence/pool-tools-behavior.json",
+        "entry": "findings",
+        "methodIndex": 213928
+      },
+      "originalGenericMappingCount": 3
+    },
+    {
+      "image": "PoolTools.dll",
+      "declaringType": "ObjectPool`1",
+      "signature": "Withdraw()",
+      "methodIndex": 213929,
+      "originalMethodToken": "0x06000007",
+      "originalNativeRvas": [
+        "0x372DFA0",
+        "0x372E6F0",
+        "0x372F140"
+      ],
+      "nativeAddressPairingBasis": "Original metadata method definitions joined through method-spec/generic registration to native bodies.",
+      "status": "managed-verified",
+      "implementationKind": "reconstructed-source",
+      "source": "src/PoolTools/Runtime/ObjectPool.cs",
+      "compilerContract": null,
+      "evidence": [
+        "evidence/pool-tools-contract.json",
+        "evidence/pool-tools-behavior.json",
+        "evidence/pool-tools-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false
+      },
+      "bodyEvidence": {
+        "report": "evidence/pool-tools-behavior.json",
+        "entry": "findings",
+        "methodIndex": 213929
+      },
+      "originalGenericMappingCount": 3
+    },
+    {
+      "image": "PoolTools.dll",
+      "declaringType": "ObjectPool`1",
+      "signature": "Return(T)",
+      "methodIndex": 213930,
+      "originalMethodToken": "0x06000008",
+      "originalNativeRvas": [
+        "0x372E160",
+        "0x372E750",
+        "0x372F280"
+      ],
+      "nativeAddressPairingBasis": "Original metadata method definitions joined through method-spec/generic registration to native bodies.",
+      "status": "managed-verified",
+      "implementationKind": "reconstructed-source",
+      "source": "src/PoolTools/Runtime/ObjectPool.cs",
+      "compilerContract": null,
+      "evidence": [
+        "evidence/pool-tools-contract.json",
+        "evidence/pool-tools-behavior.json",
+        "evidence/pool-tools-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false
+      },
+      "bodyEvidence": {
+        "report": "evidence/pool-tools-behavior.json",
+        "entry": "findings",
+        "methodIndex": 213930
+      },
+      "originalGenericMappingCount": 3
+    },
+    {
+      "image": "PoolTools.dll",
+      "declaringType": "ObjectPool`1",
+      "signature": "Dispose()",
+      "methodIndex": 213931,
+      "originalMethodToken": "0x06000009",
+      "originalNativeRvas": [
+        "0x372E220",
+        "0x372E7C0",
+        "0x372F3F0"
+      ],
+      "nativeAddressPairingBasis": "Original metadata method definitions joined through method-spec/generic registration to native bodies.",
+      "status": "managed-verified",
+      "implementationKind": "reconstructed-source",
+      "source": "src/PoolTools/Runtime/ObjectPool.cs",
+      "compilerContract": null,
+      "evidence": [
+        "evidence/pool-tools-contract.json",
+        "evidence/pool-tools-behavior.json",
+        "evidence/pool-tools-validation.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false
+      },
+      "bodyEvidence": {
+        "report": "evidence/pool-tools-behavior.json",
+        "entry": "findings",
+        "methodIndex": 213931
+      },
+      "originalGenericMappingCount": 3
+    },
+    {
+      "image": "bsg.system.buffers.dll",
+      "declaringType": "<Module>",
+      "declaringTypeDefinitionIndex": 33076,
+      "originalTypeToken": "0x02000001",
+      "kind": "class",
+      "status": "managed-verified",
+      "source": null,
+      "implementationKind": "compiler-generated",
+      "compilerContract": "src/bsg.system.buffers/Runtime/AssemblyContracts.cs",
+      "fieldCount": 0,
+      "methodCount": 0,
+      "evidence": [
+        "evidence/buffers-recovery.json"
+      ],
+      "clientVerified": false,
+      "frameworkDependenciesReimplemented": false
+    },
+    {
+      "image": "bsg.system.buffers.dll",
+      "declaringType": "Microsoft.CodeAnalysis.EmbeddedAttribute",
+      "declaringTypeDefinitionIndex": 33077,
+      "originalTypeToken": "0x02000002",
+      "kind": "class",
+      "status": "managed-verified",
+      "source": null,
+      "implementationKind": "compiler-generated",
+      "compilerContract": "src/bsg.system.buffers/Runtime/AssemblyContracts.cs",
+      "fieldCount": 0,
+      "methodCount": 1,
+      "evidence": [
+        "evidence/buffers-recovery.json"
+      ],
+      "clientVerified": false,
+      "frameworkDependenciesReimplemented": false
+    },
+    {
+      "image": "bsg.system.buffers.dll",
+      "declaringType": "Microsoft.CodeAnalysis.EmbeddedAttribute",
+      "signature": ".ctor()",
+      "methodIndex": 213960,
+      "originalMethodToken": "0x06000001",
+      "originalNativeRvas": [
+        "0x6C2000"
+      ],
+      "nativeAddressPairingBasis": "Metadata module method token selects its native pointer slot; exact RET/store constructor bytes checked.",
+      "status": "managed-verified",
+      "implementationKind": "compiler-generated",
+      "source": null,
+      "compilerContract": "src/bsg.system.buffers/Runtime/AssemblyContracts.cs",
+      "evidence": [
+        "evidence/buffers-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false
+      },
+      "bodyEvidence": {
+        "report": "evidence/registration-feasibility.json",
+        "entry": "codeRegistrationCandidates[0].modules: bsg.system.buffers.dll methodPointers; exact body bytes retained in this record originalNativePrefix",
+        "methodIndex": 213960
+      },
+      "originalNativePrefix": {
+        "fileOffset": 7080448,
+        "bytesHex": "c20000",
+        "scope": "Exact reviewed constructor body; original native code was not executed."
+      }
+    },
+    {
+      "image": "bsg.system.buffers.dll",
+      "declaringType": "System.Runtime.CompilerServices.RefSafetyRulesAttribute",
+      "declaringTypeDefinitionIndex": 33078,
+      "originalTypeToken": "0x02000003",
+      "kind": "class",
+      "status": "managed-verified",
+      "source": null,
+      "implementationKind": "compiler-generated",
+      "compilerContract": "src/bsg.system.buffers/Runtime/AssemblyContracts.cs",
+      "fieldCount": 1,
+      "methodCount": 1,
+      "evidence": [
+        "evidence/buffers-recovery.json"
+      ],
+      "clientVerified": false,
+      "frameworkDependenciesReimplemented": false
+    },
+    {
+      "image": "bsg.system.buffers.dll",
+      "declaringType": "System.Runtime.CompilerServices.RefSafetyRulesAttribute",
+      "signature": ".ctor(System.Int32)",
+      "methodIndex": 213961,
+      "originalMethodToken": "0x06000002",
+      "originalNativeRvas": [
+        "0x6C2010"
+      ],
+      "nativeAddressPairingBasis": "Metadata module method token selects its native pointer slot; exact RET/store constructor bytes checked.",
+      "status": "managed-verified",
+      "implementationKind": "compiler-generated",
+      "source": null,
+      "compilerContract": "src/bsg.system.buffers/Runtime/AssemblyContracts.cs",
+      "evidence": [
+        "evidence/buffers-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false
+      },
+      "bodyEvidence": {
+        "report": "evidence/registration-feasibility.json",
+        "entry": "codeRegistrationCandidates[0].modules: bsg.system.buffers.dll methodPointers; exact body bytes retained in this record originalNativePrefix",
+        "methodIndex": 213961
+      },
+      "originalNativePrefix": {
+        "fileOffset": 7080464,
+        "bytesHex": "895110c3",
+        "scope": "Exact reviewed constructor body; original native code was not executed."
+      }
+    },
+    {
+      "image": "bsg.system.buffers.dll",
+      "declaringType": "System.Buffers.ArrayPoolExtensions",
+      "declaringTypeDefinitionIndex": 33079,
+      "originalTypeToken": "0x02000004",
+      "kind": "class",
+      "status": "managed-verified",
+      "source": "src/bsg.system.buffers/Runtime/System/Buffers/ArrayPoolExtensions.cs",
+      "implementationKind": "reconstructed-source",
+      "compilerContract": null,
+      "fieldCount": 0,
+      "methodCount": 2,
+      "evidence": [
+        "evidence/buffers-recovery.json"
+      ],
+      "clientVerified": false,
+      "frameworkDependenciesReimplemented": false
+    },
+    {
+      "image": "bsg.system.buffers.dll",
+      "declaringType": "System.Buffers.ArrayPoolExtensions",
+      "signature": "Preallocate<T>(System.Buffers.ArrayPool<T>,System.Collections.Generic.KeyValuePair<System.Int32,System.Int32>[])",
+      "methodIndex": 213962,
+      "originalMethodToken": "0x06000003",
+      "originalNativeRvas": [
+        "0x29D4690"
+      ],
+      "nativeAddressPairingBasis": "Dump/script shared-generic address records corroborated by bounded native bytes; producer provenance remains incomplete.",
+      "status": "managed-verified",
+      "implementationKind": "reconstructed-source",
+      "source": "src/bsg.system.buffers/Runtime/System/Buffers/ArrayPoolExtensions.cs",
+      "compilerContract": null,
+      "evidence": [
+        "evidence/buffers-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false
+      },
+      "bodyEvidence": {
+        "report": "evidence/buffers-recovery.json",
+        "entry": "nativeBodies/behavior",
+        "methodIndex": 213962
+      }
+    },
+    {
+      "image": "bsg.system.buffers.dll",
+      "declaringType": "System.Buffers.ArrayPoolExtensions",
+      "signature": "Preallocate<T>(System.Buffers.ArrayPool<T>,System.Int32,System.Int32)",
+      "methodIndex": 213963,
+      "originalMethodToken": "0x06000004",
+      "originalNativeRvas": [
+        "0x29D4750",
+        "0x29D49F0"
+      ],
+      "nativeAddressPairingBasis": "Dump/script shared-generic address records corroborated by bounded native bytes; producer provenance remains incomplete.",
+      "status": "managed-verified",
+      "implementationKind": "reconstructed-source",
+      "source": "src/bsg.system.buffers/Runtime/System/Buffers/ArrayPoolExtensions.cs",
+      "compilerContract": null,
+      "evidence": [
+        "evidence/buffers-recovery.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false
+      },
+      "bodyEvidence": {
+        "report": "evidence/buffers-recovery.json",
+        "entry": "nativeBodies/behavior",
+        "methodIndex": 213963
+      }
+    },
+    {
+      "image": "ItemTemplate.Types.dll",
+      "declaringType": "<Module>",
+      "declaringTypeDefinitionIndex": 33097,
+      "originalTypeToken": "0x02000001",
+      "kind": "class",
+      "status": "managed-verified",
+      "source": null,
+      "implementationKind": "compiler-generated",
+      "compilerContract": "src/ItemTemplate.Types/Runtime/AssemblyContracts.cs",
+      "fieldCount": 0,
+      "methodCount": 0,
+      "evidence": [
+        "evidence/item-types-recovery.json"
+      ],
+      "clientVerified": false,
+      "frameworkDependenciesReimplemented": false
+    },
+    {
+      "image": "ItemTemplate.Types.dll",
+      "declaringType": "Microsoft.CodeAnalysis.EmbeddedAttribute",
+      "declaringTypeDefinitionIndex": 33098,
+      "originalTypeToken": "0x02000002",
+      "kind": "class",
+      "status": "managed-verified",
+      "source": null,
+      "implementationKind": "compiler-generated",
+      "compilerContract": "src/ItemTemplate.Types/Runtime/AssemblyContracts.cs",
+      "fieldCount": 0,
+      "methodCount": 1,
+      "evidence": [
+        "evidence/item-types-recovery.json"
+      ],
+      "clientVerified": false,
+      "frameworkDependenciesReimplemented": false
+    },
+    {
+      "image": "ItemTemplate.Types.dll",
+      "declaringType": "Microsoft.CodeAnalysis.EmbeddedAttribute",
+      "signature": "System.Void Microsoft.CodeAnalysis.EmbeddedAttribute::.ctor()",
+      "methodIndex": 213979,
+      "originalMethodToken": "0x06000001",
+      "originalNativeRvas": [
+        "0x6C2000"
+      ],
+      "nativeAddressPairingBasis": "Original module token slot and generic methodSpecs/genericMethodTable registration; abstract interface declarations require no native body.",
+      "status": "managed-verified",
+      "implementationKind": "compiler-generated",
+      "source": null,
+      "compilerContract": "src/ItemTemplate.Types/Runtime/AssemblyContracts.cs",
+      "evidence": [
+        "evidence/item-types-recovery.json"
+      ],
+      "verification": {
+        "declarationVerified": true,
+        "bodyRequired": true,
+        "nativeReviewed": true,
+        "implemented": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false
+      },
+      "bodyEvidence": {
+        "report": "evidence/item-types-recovery.json",
+        "entry": "originalAssemblies.types.methods genericNativeMappings/moduleNativeRVA and behaviorRecovery",
+        "methodIndex": 213979
+      },
+      "originalNativePrefix": {
+        "fileOffset": 7080448,
+        "bytesHex": "c20000",
+        "scope": "Exact compiler constructor body, statically inspected. Original code was not executed."
+      }
+    },
+    {
+      "image": "ItemTemplate.Types.dll",
+      "declaringType": "System.Runtime.CompilerServices.RefSafetyRulesAttribute",
+      "declaringTypeDefinitionIndex": 33099,
+      "originalTypeToken": "0x02000003",
+      "kind": "class",
+      "status": "managed-verified",
+      "source": null,
+      "implementationKind": "compiler-generated",
+      "compilerContract": "src/ItemTemplate.Types/Runtime/AssemblyContracts.cs",
+      "fieldCount": 1,
+      "methodCount": 1,
+      "evidence": [
+        "evidence/item-types-recovery.json"
+      ],
+      "clientVerified": false,
+      "frameworkDependenciesReimplemented": false
+    },
+    {
+      "image": "ItemTemplate.Types.dll",
+      "declaringType": "System.Runtime.CompilerServices.RefSafetyRulesAttribute",
+      "signature": "System.Void System.Runtime.CompilerServices.RefSafetyRulesAttribute::.ctor(System.Int32)",
+      "methodIndex": 213980,
+      "originalMethodToken": "0x06000002",
+      "originalNativeRvas": [
+        "0x6C2010"
+      ],
+      "nativeAddressPairingBasis": "Original module token slot and generic methodSpecs/genericMethodTable registration; abstract interface declarations require no native body.",
+      "status": "managed-verified",
+      "implementationKind": "compiler-generated",
+      "source": null,
+      "compilerContract": "src/ItemTemplate.Types/Runtime/AssemblyContracts.cs",
+      "evidence": [
+        "evidence/item-types-recovery.json"
+      ],
+      "verification": {
+        "declarationVerified": true,
+        "bodyRequired": true,
+        "nativeReviewed": true,
+        "implemented": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false
+      },
+      "bodyEvidence": {
+        "report": "evidence/item-types-recovery.json",
+        "entry": "originalAssemblies.types.methods genericNativeMappings/moduleNativeRVA and behaviorRecovery",
+        "methodIndex": 213980
+      },
+      "originalNativePrefix": {
+        "fileOffset": 7080464,
+        "bytesHex": "895110c3",
+        "scope": "Exact compiler constructor body, statically inspected. Original code was not executed."
+      }
+    },
+    {
+      "image": "ItemTemplate.Types.dll",
+      "declaringType": "EFT.InventoryLogic.IItemTemplate",
+      "declaringTypeDefinitionIndex": 33100,
+      "originalTypeToken": "0x02000004",
+      "kind": "interface",
+      "status": "managed-contract-verified",
+      "source": "src/ItemTemplate.Types/Runtime/EFT/InventoryLogic/IItemTemplate.cs",
+      "implementationKind": "interface-declaration",
+      "compilerContract": null,
+      "fieldCount": 0,
+      "methodCount": 0,
+      "evidence": [
+        "evidence/item-types-recovery.json"
+      ],
+      "clientVerified": false,
+      "frameworkDependenciesReimplemented": false
+    },
+    {
+      "image": "ItemComponent.Types.dll",
+      "declaringType": "<Module>",
+      "declaringTypeDefinitionIndex": 33080,
+      "originalTypeToken": "0x02000001",
+      "kind": "class",
+      "status": "managed-verified",
+      "source": null,
+      "implementationKind": "compiler-generated",
+      "compilerContract": "src/ItemComponent.Types/Runtime/AssemblyContracts.cs",
+      "fieldCount": 0,
+      "methodCount": 0,
+      "evidence": [
+        "evidence/item-types-recovery.json"
+      ],
+      "clientVerified": false,
+      "frameworkDependenciesReimplemented": false
+    },
+    {
+      "image": "ItemComponent.Types.dll",
+      "declaringType": "Microsoft.CodeAnalysis.EmbeddedAttribute",
+      "declaringTypeDefinitionIndex": 33081,
+      "originalTypeToken": "0x02000002",
+      "kind": "class",
+      "status": "managed-verified",
+      "source": null,
+      "implementationKind": "compiler-generated",
+      "compilerContract": "src/ItemComponent.Types/Runtime/AssemblyContracts.cs",
+      "fieldCount": 0,
+      "methodCount": 1,
+      "evidence": [
+        "evidence/item-types-recovery.json"
+      ],
+      "clientVerified": false,
+      "frameworkDependenciesReimplemented": false
+    },
+    {
+      "image": "ItemComponent.Types.dll",
+      "declaringType": "Microsoft.CodeAnalysis.EmbeddedAttribute",
+      "signature": "System.Void Microsoft.CodeAnalysis.EmbeddedAttribute::.ctor()",
+      "methodIndex": 213964,
+      "originalMethodToken": "0x06000001",
+      "originalNativeRvas": [
+        "0x6C2000"
+      ],
+      "nativeAddressPairingBasis": "Original module token slot and generic methodSpecs/genericMethodTable registration; abstract interface declarations require no native body.",
+      "status": "managed-verified",
+      "implementationKind": "compiler-generated",
+      "source": null,
+      "compilerContract": "src/ItemComponent.Types/Runtime/AssemblyContracts.cs",
+      "evidence": [
+        "evidence/item-types-recovery.json"
+      ],
+      "verification": {
+        "declarationVerified": true,
+        "bodyRequired": true,
+        "nativeReviewed": true,
+        "implemented": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false
+      },
+      "bodyEvidence": {
+        "report": "evidence/item-types-recovery.json",
+        "entry": "originalAssemblies.types.methods genericNativeMappings/moduleNativeRVA and behaviorRecovery",
+        "methodIndex": 213964
+      },
+      "originalNativePrefix": {
+        "fileOffset": 7080448,
+        "bytesHex": "c20000",
+        "scope": "Exact compiler constructor body, statically inspected. Original code was not executed."
+      }
+    },
+    {
+      "image": "ItemComponent.Types.dll",
+      "declaringType": "System.Runtime.CompilerServices.RefSafetyRulesAttribute",
+      "declaringTypeDefinitionIndex": 33082,
+      "originalTypeToken": "0x02000003",
+      "kind": "class",
+      "status": "managed-verified",
+      "source": null,
+      "implementationKind": "compiler-generated",
+      "compilerContract": "src/ItemComponent.Types/Runtime/AssemblyContracts.cs",
+      "fieldCount": 1,
+      "methodCount": 1,
+      "evidence": [
+        "evidence/item-types-recovery.json"
+      ],
+      "clientVerified": false,
+      "frameworkDependenciesReimplemented": false
+    },
+    {
+      "image": "ItemComponent.Types.dll",
+      "declaringType": "System.Runtime.CompilerServices.RefSafetyRulesAttribute",
+      "signature": "System.Void System.Runtime.CompilerServices.RefSafetyRulesAttribute::.ctor(System.Int32)",
+      "methodIndex": 213965,
+      "originalMethodToken": "0x06000002",
+      "originalNativeRvas": [
+        "0x6C2010"
+      ],
+      "nativeAddressPairingBasis": "Original module token slot and generic methodSpecs/genericMethodTable registration; abstract interface declarations require no native body.",
+      "status": "managed-verified",
+      "implementationKind": "compiler-generated",
+      "source": null,
+      "compilerContract": "src/ItemComponent.Types/Runtime/AssemblyContracts.cs",
+      "evidence": [
+        "evidence/item-types-recovery.json"
+      ],
+      "verification": {
+        "declarationVerified": true,
+        "bodyRequired": true,
+        "nativeReviewed": true,
+        "implemented": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false
+      },
+      "bodyEvidence": {
+        "report": "evidence/item-types-recovery.json",
+        "entry": "originalAssemblies.types.methods genericNativeMappings/moduleNativeRVA and behaviorRecovery",
+        "methodIndex": 213965
+      },
+      "originalNativePrefix": {
+        "fileOffset": 7080464,
+        "bytesHex": "895110c3",
+        "scope": "Exact compiler constructor body, statically inspected. Original code was not executed."
+      }
+    },
+    {
+      "image": "ItemComponent.Types.dll",
+      "declaringType": "EFT.InventoryLogic.IItemComponent",
+      "declaringTypeDefinitionIndex": 33083,
+      "originalTypeToken": "0x02000004",
+      "kind": "interface",
+      "status": "managed-contract-verified",
+      "source": "src/ItemComponent.Types/Runtime/EFT/InventoryLogic/IItemComponent.cs",
+      "implementationKind": "interface-declaration",
+      "compilerContract": null,
+      "fieldCount": 0,
+      "methodCount": 1,
+      "evidence": [
+        "evidence/item-types-recovery.json"
+      ],
+      "clientVerified": false,
+      "frameworkDependenciesReimplemented": false
+    },
+    {
+      "image": "ItemComponent.Types.dll",
+      "declaringType": "EFT.InventoryLogic.IItemComponent",
+      "signature": "System.Boolean EFT.InventoryLogic.IItemComponent::get_Serialized()",
+      "methodIndex": 213966,
+      "originalMethodToken": "0x06000003",
+      "originalNativeRvas": [],
+      "nativeAddressPairingBasis": "Original module token slot and generic methodSpecs/genericMethodTable registration; abstract interface declarations require no native body.",
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/ItemComponent.Types/Runtime/EFT/InventoryLogic/IItemComponent.cs",
+      "compilerContract": null,
+      "evidence": [
+        "evidence/item-types-recovery.json"
+      ],
+      "verification": {
+        "declarationVerified": true,
+        "bodyRequired": false,
+        "nativeReviewed": false,
+        "implemented": false,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false
+      },
+      "bodyEvidence": {
+        "report": "evidence/item-types-recovery.json",
+        "entry": "Abstract flag and interface declaration; no implementation body is claimed.",
+        "methodIndex": 213966
+      }
+    },
+    {
+      "image": "ItemComponent.Types.dll",
+      "declaringType": "EFT.InventoryLogic.IReadonlyItemComponent",
+      "declaringTypeDefinitionIndex": 33084,
+      "originalTypeToken": "0x02000005",
+      "kind": "interface",
+      "status": "managed-contract-verified",
+      "source": "src/ItemComponent.Types/Runtime/EFT/InventoryLogic/IReadonlyItemComponent.cs",
+      "implementationKind": "interface-declaration",
+      "compilerContract": null,
+      "fieldCount": 0,
+      "methodCount": 0,
+      "evidence": [
+        "evidence/item-types-recovery.json"
+      ],
+      "clientVerified": false,
+      "frameworkDependenciesReimplemented": false
+    },
+    {
+      "image": "ItemComponent.Types.dll",
+      "declaringType": "EFT.InventoryLogic.ITogglableComponent",
+      "declaringTypeDefinitionIndex": 33085,
+      "originalTypeToken": "0x02000006",
+      "kind": "interface",
+      "status": "managed-contract-verified",
+      "source": "src/ItemComponent.Types/Runtime/EFT/InventoryLogic/ITogglableComponent.cs",
+      "implementationKind": "interface-declaration",
+      "compilerContract": null,
+      "fieldCount": 0,
+      "methodCount": 3,
+      "evidence": [
+        "evidence/item-types-recovery.json"
+      ],
+      "clientVerified": false,
+      "frameworkDependenciesReimplemented": false
+    },
+    {
+      "image": "ItemComponent.Types.dll",
+      "declaringType": "EFT.InventoryLogic.ITogglableComponent",
+      "signature": "System.Boolean EFT.InventoryLogic.ITogglableComponent::get_On()",
+      "methodIndex": 213967,
+      "originalMethodToken": "0x06000004",
+      "originalNativeRvas": [],
+      "nativeAddressPairingBasis": "Original module token slot and generic methodSpecs/genericMethodTable registration; abstract interface declarations require no native body.",
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/ItemComponent.Types/Runtime/EFT/InventoryLogic/ITogglableComponent.cs",
+      "compilerContract": null,
+      "evidence": [
+        "evidence/item-types-recovery.json"
+      ],
+      "verification": {
+        "declarationVerified": true,
+        "bodyRequired": false,
+        "nativeReviewed": false,
+        "implemented": false,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false
+      },
+      "bodyEvidence": {
+        "report": "evidence/item-types-recovery.json",
+        "entry": "Abstract flag and interface declaration; no implementation body is claimed.",
+        "methodIndex": 213967
+      }
+    },
+    {
+      "image": "ItemComponent.Types.dll",
+      "declaringType": "EFT.InventoryLogic.ITogglableComponent",
+      "signature": "System.Void EFT.InventoryLogic.ITogglableComponent::Toggle()",
+      "methodIndex": 213968,
+      "originalMethodToken": "0x06000005",
+      "originalNativeRvas": [],
+      "nativeAddressPairingBasis": "Original module token slot and generic methodSpecs/genericMethodTable registration; abstract interface declarations require no native body.",
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/ItemComponent.Types/Runtime/EFT/InventoryLogic/ITogglableComponent.cs",
+      "compilerContract": null,
+      "evidence": [
+        "evidence/item-types-recovery.json"
+      ],
+      "verification": {
+        "declarationVerified": true,
+        "bodyRequired": false,
+        "nativeReviewed": false,
+        "implemented": false,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false
+      },
+      "bodyEvidence": {
+        "report": "evidence/item-types-recovery.json",
+        "entry": "Abstract flag and interface declaration; no implementation body is claimed.",
+        "methodIndex": 213968
+      }
+    },
+    {
+      "image": "ItemComponent.Types.dll",
+      "declaringType": "EFT.InventoryLogic.ITogglableComponent",
+      "signature": "System.Void EFT.InventoryLogic.ITogglableComponent::ToggleSilent()",
+      "methodIndex": 213969,
+      "originalMethodToken": "0x06000006",
+      "originalNativeRvas": [],
+      "nativeAddressPairingBasis": "Original module token slot and generic methodSpecs/genericMethodTable registration; abstract interface declarations require no native body.",
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/ItemComponent.Types/Runtime/EFT/InventoryLogic/ITogglableComponent.cs",
+      "compilerContract": null,
+      "evidence": [
+        "evidence/item-types-recovery.json"
+      ],
+      "verification": {
+        "declarationVerified": true,
+        "bodyRequired": false,
+        "nativeReviewed": false,
+        "implemented": false,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false
+      },
+      "bodyEvidence": {
+        "report": "evidence/item-types-recovery.json",
+        "entry": "Abstract flag and interface declaration; no implementation body is claimed.",
+        "methodIndex": 213969
+      }
+    },
+    {
+      "image": "ItemComponent.Types.dll",
+      "declaringType": "EFT.InventoryLogic.ITogglableComponentContainer",
+      "declaringTypeDefinitionIndex": 33086,
+      "originalTypeToken": "0x02000007",
+      "kind": "interface",
+      "status": "managed-contract-verified",
+      "source": "src/ItemComponent.Types/Runtime/EFT/InventoryLogic/ITogglableComponentContainer.cs",
+      "implementationKind": "interface-declaration",
+      "compilerContract": null,
+      "fieldCount": 0,
+      "methodCount": 1,
+      "evidence": [
+        "evidence/item-types-recovery.json"
+      ],
+      "clientVerified": false,
+      "frameworkDependenciesReimplemented": false
+    },
+    {
+      "image": "ItemComponent.Types.dll",
+      "declaringType": "EFT.InventoryLogic.ITogglableComponentContainer",
+      "signature": "EFT.InventoryLogic.ITogglableComponent EFT.InventoryLogic.ITogglableComponentContainer::get_Togglable()",
+      "methodIndex": 213970,
+      "originalMethodToken": "0x06000007",
+      "originalNativeRvas": [],
+      "nativeAddressPairingBasis": "Original module token slot and generic methodSpecs/genericMethodTable registration; abstract interface declarations require no native body.",
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/ItemComponent.Types/Runtime/EFT/InventoryLogic/ITogglableComponentContainer.cs",
+      "compilerContract": null,
+      "evidence": [
+        "evidence/item-types-recovery.json"
+      ],
+      "verification": {
+        "declarationVerified": true,
+        "bodyRequired": false,
+        "nativeReviewed": false,
+        "implemented": false,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false
+      },
+      "bodyEvidence": {
+        "report": "evidence/item-types-recovery.json",
+        "entry": "Abstract flag and interface declaration; no implementation body is claimed.",
+        "methodIndex": 213970
+      }
+    },
+    {
+      "image": "ItemComponent.Types.dll",
+      "declaringType": "EFT.InventoryLogic.ITogglableComponentContainer`1",
+      "declaringTypeDefinitionIndex": 33087,
+      "originalTypeToken": "0x02000008",
+      "kind": "interface",
+      "status": "managed-contract-verified",
+      "source": "src/ItemComponent.Types/Runtime/EFT/InventoryLogic/ITogglableComponentContainer.Generic.cs",
+      "implementationKind": "interface-declaration",
+      "compilerContract": null,
+      "fieldCount": 0,
+      "methodCount": 1,
+      "evidence": [
+        "evidence/item-types-recovery.json"
+      ],
+      "clientVerified": false,
+      "frameworkDependenciesReimplemented": false
+    },
+    {
+      "image": "ItemComponent.Types.dll",
+      "declaringType": "EFT.InventoryLogic.ITogglableComponentContainer`1",
+      "signature": "TITogglableComponent EFT.InventoryLogic.ITogglableComponentContainer`1::get_Togglable()",
+      "methodIndex": 213971,
+      "originalMethodToken": "0x06000008",
+      "originalNativeRvas": [],
+      "nativeAddressPairingBasis": "Original module token slot and generic methodSpecs/genericMethodTable registration; abstract interface declarations require no native body.",
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/ItemComponent.Types/Runtime/EFT/InventoryLogic/ITogglableComponentContainer.Generic.cs",
+      "compilerContract": null,
+      "evidence": [
+        "evidence/item-types-recovery.json"
+      ],
+      "verification": {
+        "declarationVerified": true,
+        "bodyRequired": false,
+        "nativeReviewed": false,
+        "implemented": false,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false
+      },
+      "bodyEvidence": {
+        "report": "evidence/item-types-recovery.json",
+        "entry": "Abstract flag and interface declaration; no implementation body is claimed.",
+        "methodIndex": 213971
+      }
+    },
+    {
+      "image": "ItemComponent.Types.dll",
+      "declaringType": "EFT.InventoryLogic.ReadonlyItemComponent`1",
+      "declaringTypeDefinitionIndex": 33088,
+      "originalTypeToken": "0x02000009",
+      "kind": "class",
+      "status": "managed-verified",
+      "source": "src/ItemComponent.Types/Runtime/EFT/InventoryLogic/ReadonlyItemComponent.cs",
+      "implementationKind": "reconstructed-source",
+      "compilerContract": null,
+      "fieldCount": 1,
+      "methodCount": 2,
+      "evidence": [
+        "evidence/item-types-recovery.json"
+      ],
+      "clientVerified": false,
+      "frameworkDependenciesReimplemented": false
+    },
+    {
+      "image": "ItemComponent.Types.dll",
+      "declaringType": "EFT.InventoryLogic.ReadonlyItemComponent`1",
+      "signature": "System.Boolean EFT.InventoryLogic.ReadonlyItemComponent`1::get_Serialized()",
+      "methodIndex": 213972,
+      "originalMethodToken": "0x06000009",
+      "originalNativeRvas": [
+        "0x746A10"
+      ],
+      "nativeAddressPairingBasis": "Original module token slot and generic methodSpecs/genericMethodTable registration; abstract interface declarations require no native body.",
+      "status": "managed-verified",
+      "implementationKind": "reconstructed-source",
+      "source": "src/ItemComponent.Types/Runtime/EFT/InventoryLogic/ReadonlyItemComponent.cs",
+      "compilerContract": null,
+      "evidence": [
+        "evidence/item-types-recovery.json"
+      ],
+      "verification": {
+        "declarationVerified": true,
+        "bodyRequired": true,
+        "nativeReviewed": true,
+        "implemented": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false
+      },
+      "bodyEvidence": {
+        "report": "evidence/item-types-recovery.json",
+        "entry": "originalAssemblies.types.methods genericNativeMappings/moduleNativeRVA and behaviorRecovery",
+        "methodIndex": 213972
+      }
+    },
+    {
+      "image": "ItemComponent.Types.dll",
+      "declaringType": "EFT.InventoryLogic.ReadonlyItemComponent`1",
+      "signature": "System.Void EFT.InventoryLogic.ReadonlyItemComponent`1::.ctor(TItemTemplate)",
+      "methodIndex": 213973,
+      "originalMethodToken": "0x0600000A",
+      "originalNativeRvas": [
+        "0x700780",
+        "0x38B3FB0"
+      ],
+      "nativeAddressPairingBasis": "Original module token slot and generic methodSpecs/genericMethodTable registration; abstract interface declarations require no native body.",
+      "status": "managed-verified",
+      "implementationKind": "reconstructed-source",
+      "source": "src/ItemComponent.Types/Runtime/EFT/InventoryLogic/ReadonlyItemComponent.cs",
+      "compilerContract": null,
+      "evidence": [
+        "evidence/item-types-recovery.json"
+      ],
+      "verification": {
+        "declarationVerified": true,
+        "bodyRequired": true,
+        "nativeReviewed": true,
+        "implemented": true,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false
+      },
+      "bodyEvidence": {
+        "report": "evidence/item-types-recovery.json",
+        "entry": "originalAssemblies.types.methods genericNativeMappings/moduleNativeRVA and behaviorRecovery",
+        "methodIndex": 213973
+      }
+    },
+    {
+      "image": "ItemComponent.Types.dll",
+      "declaringType": "EFT.InventoryLogic.IRelativeComponent",
+      "declaringTypeDefinitionIndex": 33089,
+      "originalTypeToken": "0x0200000A",
+      "kind": "interface",
+      "status": "managed-contract-verified",
+      "source": "src/ItemComponent.Types/Runtime/EFT/InventoryLogic/IRelativeComponent.cs",
+      "implementationKind": "interface-declaration",
+      "compilerContract": null,
+      "fieldCount": 0,
+      "methodCount": 1,
+      "evidence": [
+        "evidence/item-types-recovery.json"
+      ],
+      "clientVerified": false,
+      "frameworkDependenciesReimplemented": false
+    },
+    {
+      "image": "ItemComponent.Types.dll",
+      "declaringType": "EFT.InventoryLogic.IRelativeComponent",
+      "signature": "System.Single EFT.InventoryLogic.IRelativeComponent::get_RelativeValue()",
+      "methodIndex": 213974,
+      "originalMethodToken": "0x0600000B",
+      "originalNativeRvas": [],
+      "nativeAddressPairingBasis": "Original module token slot and generic methodSpecs/genericMethodTable registration; abstract interface declarations require no native body.",
+      "status": "managed-contract-verified",
+      "implementationKind": "abstract-interface-declaration",
+      "source": "src/ItemComponent.Types/Runtime/EFT/InventoryLogic/IRelativeComponent.cs",
+      "compilerContract": null,
+      "evidence": [
+        "evidence/item-types-recovery.json"
+      ],
+      "verification": {
+        "declarationVerified": true,
+        "bodyRequired": false,
+        "nativeReviewed": false,
+        "implemented": false,
+        "managedVerified": true,
+        "il2cppVerified": false,
+        "clientVerified": false
+      },
+      "bodyEvidence": {
+        "report": "evidence/item-types-recovery.json",
+        "entry": "Abstract flag and interface declaration; no implementation body is claimed.",
+        "methodIndex": 213974
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "signature": "get_IsEmptyStack()",
+      "methodIndex": 73298,
+      "originalMethodToken": "0x06011E53",
+      "declarationDummyToken": "0x06011E53",
+      "originalNativeRva": "0x10C4F60",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/Item.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "return StackObjectsCount <= 0;",
+      "fieldToken": "0x0400F804",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "verificationScope": "Actual promoted source statements executed in isolated harnesses; enclosing types/project not compiled.",
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "signature": "get_IsContainer()",
+      "methodIndex": 73314,
+      "originalMethodToken": "0x06011E63",
+      "declarationDummyToken": "0x06011E63",
+      "originalNativeRva": "0x6C3680",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/Item.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "return false;",
+      "fieldToken": null,
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "verificationScope": "Actual promoted source statements executed in isolated harnesses; enclosing types/project not compiled.",
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "signature": "get_CanBePickedUp()",
+      "methodIndex": 73315,
+      "originalMethodToken": "0x06011E64",
+      "declarationDummyToken": "0x06011E64",
+      "originalNativeRva": "0x746A10",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/Item.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "return true;",
+      "fieldToken": null,
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "verificationScope": "Actual promoted source statements executed in isolated harnesses; enclosing types/project not compiled.",
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "signature": "get_ImportantForCheckSpawnedInSession()",
+      "methodIndex": 73321,
+      "originalMethodToken": "0x06011E6A",
+      "declarationDummyToken": "0x06011E6A",
+      "originalNativeRva": "0x746A10",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/Item.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "return true;",
+      "fieldToken": null,
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "verificationScope": "Actual promoted source statements executed in isolated harnesses; enclosing types/project not compiled.",
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "signature": "get_Undiscardable()",
+      "methodIndex": 73323,
+      "originalMethodToken": "0x06011E6C",
+      "declarationDummyToken": "0x06011E6C",
+      "originalNativeRva": "0x6C3680",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/Item.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "return false;",
+      "fieldToken": null,
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "verificationScope": "Actual promoted source statements executed in isolated harnesses; enclosing types/project not compiled.",
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "signature": "GetCurrentMagazine()",
+      "methodIndex": 73333,
+      "originalMethodToken": "0x06011E76",
+      "declarationDummyToken": "0x06011E76",
+      "originalNativeRva": "0x6C36F0",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/Item.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "return null;",
+      "fieldToken": null,
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "verificationScope": "Actual promoted source statements executed in isolated harnesses; enclosing types/project not compiled.",
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+      "declaringTypeDefinitionIndex": 11815,
+      "signature": "EFT.InventoryLogic.IExplosiveAmmoTemplate.get_FuzeArmTimeSec()",
+      "methodIndex": 72738,
+      "originalMethodToken": "0x06011C23",
+      "declarationDummyToken": "0x06011C23",
+      "originalNativeRva": "0x1096180",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/AmmoTemplate.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "return FuzeArmTimeSec;",
+      "fieldToken": "0x0400F6BC",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "verificationScope": "Actual promoted source statements executed in isolated harnesses; enclosing types/project not compiled.",
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+      "declaringTypeDefinitionIndex": 11815,
+      "signature": "EFT.InventoryLogic.IExplosiveAmmoTemplate.get_MinExplosionDistance()",
+      "methodIndex": 72739,
+      "originalMethodToken": "0x06011C24",
+      "declarationDummyToken": "0x06011C24",
+      "originalNativeRva": "0x1096190",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/AmmoTemplate.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "return MinExplosionDistance;",
+      "fieldToken": "0x0400F6BD",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "verificationScope": "Actual promoted source statements executed in isolated harnesses; enclosing types/project not compiled.",
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+      "declaringTypeDefinitionIndex": 11815,
+      "signature": "EFT.InventoryLogic.IExplosiveAmmoTemplate.get_MaxExplosionDistance()",
+      "methodIndex": 72740,
+      "originalMethodToken": "0x06011C25",
+      "declarationDummyToken": "0x06011C25",
+      "originalNativeRva": "0x10961A0",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/AmmoTemplate.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "return MaxExplosionDistance;",
+      "fieldToken": "0x0400F6BE",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "verificationScope": "Actual promoted source statements executed in isolated harnesses; enclosing types/project not compiled.",
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+      "declaringTypeDefinitionIndex": 11815,
+      "signature": "EFT.InventoryLogic.IExplosiveAmmoTemplate.get_FragmentsCount()",
+      "methodIndex": 72741,
+      "originalMethodToken": "0x06011C26",
+      "declarationDummyToken": "0x06011C26",
+      "originalNativeRva": "0x10961B0",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/AmmoTemplate.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "return FragmentsCount;",
+      "fieldToken": "0x0400F6BF",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "verificationScope": "Actual promoted source statements executed in isolated harnesses; enclosing types/project not compiled.",
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+      "declaringTypeDefinitionIndex": 11815,
+      "signature": "EFT.InventoryLogic.IExplosiveAmmoTemplate.get_FragmentType()",
+      "methodIndex": 72742,
+      "originalMethodToken": "0x06011C27",
+      "declarationDummyToken": "0x06011C27",
+      "originalNativeRva": "0x809DD0",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/AmmoTemplate.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "return FragmentType;",
+      "fieldToken": "0x0400F6C0",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "verificationScope": "Actual promoted source statements executed in isolated harnesses; enclosing types/project not compiled.",
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+      "declaringTypeDefinitionIndex": 11815,
+      "signature": "EFT.InventoryLogic.IExplosiveAmmoTemplate.get_ExplosionType()",
+      "methodIndex": 72743,
+      "originalMethodToken": "0x06011C28",
+      "declarationDummyToken": "0x06011C28",
+      "originalNativeRva": "0x809E40",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/AmmoTemplate.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "return ExplosionType;",
+      "fieldToken": "0x0400F6C1",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "verificationScope": "Actual promoted source statements executed in isolated harnesses; enclosing types/project not compiled.",
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+      "declaringTypeDefinitionIndex": 11815,
+      "signature": "EFT.InventoryLogic.IExplosiveAmmoTemplate.get_ExplosionStrength()",
+      "methodIndex": 72744,
+      "originalMethodToken": "0x06011C29",
+      "declarationDummyToken": "0x06011C29",
+      "originalNativeRva": "0x10961C0",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/AmmoTemplate.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "return ExplosionStrength;",
+      "fieldToken": "0x0400F6C3",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "verificationScope": "Actual promoted source statements executed in isolated harnesses; enclosing types/project not compiled.",
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+      "declaringTypeDefinitionIndex": 11815,
+      "signature": "EFT.InventoryLogic.IExplosiveAmmoTemplate.get_ShowHitEffectOnExplode()",
+      "methodIndex": 72745,
+      "originalMethodToken": "0x06011C2A",
+      "declarationDummyToken": "0x06011C2A",
+      "originalNativeRva": "0xB80B80",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/AmmoTemplate.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "return ShowHitEffectOnExplode;",
+      "fieldToken": "0x0400F6C2",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "verificationScope": "Actual promoted source statements executed in isolated harnesses; enclosing types/project not compiled.",
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+      "declaringTypeDefinitionIndex": 11815,
+      "signature": "get_AirDropTemplateId()",
+      "methodIndex": 72750,
+      "originalMethodToken": "0x06011C2F",
+      "declarationDummyToken": "0x06011C2F",
+      "originalNativeRva": "0x80A460",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/AmmoTemplate.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "return airDropTemplateId;",
+      "fieldToken": "0x0400F6D6",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "verificationScope": "Actual promoted source statements executed in isolated harnesses; enclosing types/project not compiled.",
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Weapon",
+      "declaringTypeDefinitionIndex": 12148,
+      "signature": "get_OpticCalibrationPointsForAll()",
+      "methodIndex": 74341,
+      "originalMethodToken": "0x06012266",
+      "declarationDummyToken": "0x06012266",
+      "originalNativeRva": "0x722C30",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/Weapon.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "return _opticCalibrationPoints;",
+      "fieldToken": "0x0400FA1B",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "verificationScope": "Actual promoted source statements executed in isolated harnesses; enclosing types/project not compiled.",
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Weapon",
+      "declaringTypeDefinitionIndex": 12148,
+      "signature": "EFT.InventoryLogic.IWeapon.get_IsUnderbarrelWeapon()",
+      "methodIndex": 74357,
+      "originalMethodToken": "0x06012276",
+      "declarationDummyToken": "0x06012276",
+      "originalNativeRva": "0x6C3680",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/Weapon.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "return false;",
+      "fieldToken": null,
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "verificationScope": "Actual promoted source statements executed in isolated harnesses; enclosing types/project not compiled.",
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Weapon",
+      "declaringTypeDefinitionIndex": 12148,
+      "signature": "get_CanLoadAmmo()",
+      "methodIndex": 74365,
+      "originalMethodToken": "0x0601227E",
+      "declarationDummyToken": "0x0601227E",
+      "originalNativeRva": "0x746A10",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/Weapon.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "return true;",
+      "fieldToken": null,
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "verificationScope": "Actual promoted source statements executed in isolated harnesses; enclosing types/project not compiled.",
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.ItemTemplate",
+      "declaringTypeDefinitionIndex": 11955,
+      "signature": "EFT.InventoryLogic.IUnlootableComponentTemplate.get_SlotName()",
+      "methodIndex": 73231,
+      "originalMethodToken": "0x06011E10",
+      "declarationDummyToken": "0x06011E10",
+      "originalNativeRva": "0x702D70",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/ItemTemplate.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "return UnlootableFromSlot;",
+      "fieldToken": "0x0400F7ED",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "verificationScope": "Actual promoted source statements executed in isolated harnesses; enclosing types/project not compiled.",
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.ItemTemplate",
+      "declaringTypeDefinitionIndex": 11955,
+      "signature": "EFT.InventoryLogic.IAnimationVariantsComponentTemplate.get_AnimationVariantsNumber()",
+      "methodIndex": 73233,
+      "originalMethodToken": "0x06011E12",
+      "declarationDummyToken": "0x06011E12",
+      "originalNativeRva": "0x729970",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/ItemTemplate.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "return AnimationVariantsNumber;",
+      "fieldToken": "0x0400F7E3",
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/simple-method-candidates.json",
+        "evidence/main-simple-methods-promotion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "managedVerified": true,
+        "verificationScope": "Actual promoted source statements executed in isolated harnesses; enclosing types/project not compiled.",
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false
+      }
+    }
+  ],
+  "assemblies": [
+    {
+      "image": "PlayerEnums.dll",
+      "originalTypeDefinitions": 14,
+      "originalMethodDefinitions": 3,
+      "originalFields": 275,
+      "enumLiterals": 263,
+      "authoredTypes": 11,
+      "compilerGeneratedNamedTypes": 2,
+      "compilerModuleDefinitions": 1,
+      "reconstructedTypes": 14,
+      "reconstructedMethods": 3,
+      "outstandingOriginalTypeDefinitions": 0,
+      "outstandingOriginalMethodDefinitions": 0,
+      "wholeAssemblyImplementationComplete": true,
+      "wholeAssemblyClientVerified": false,
+      "note": "Scope is this assembly and assessed dependency contracts. Two constructors and the module are compiler-generated; no placeholder bodies were added. Remaining original images are not claimed implemented.",
+      "abstractInterfaceMethodDefinitions": 0,
+      "concreteMethodDefinitions": 3,
+      "coveredMethodDeclarations": 3,
+      "verifiedAbstractMethodDeclarations": 0,
+      "authoredConcreteMethods": 1,
+      "compilerGeneratedConstructors": 2,
+      "sourceProject": "src/PlayerEnums/PlayerEnums.csproj"
+    },
+    {
+      "image": "PoolTools.dll",
+      "sourceProject": "src/PoolTools/PoolTools.csproj",
+      "status": "managed-verified",
+      "originalTypeDefinitions": 5,
+      "originalMethodDefinitions": 9,
+      "originalFields": 6,
+      "authoredTypes": 2,
+      "compilerGeneratedNamedTypes": 2,
+      "compilerModuleDefinitions": 1,
+      "authoredMethods": 7,
+      "compilerGeneratedConstructors": 2,
+      "reconstructedTypes": 5,
+      "reconstructedMethods": 9,
+      "outstandingOriginalTypeDefinitions": 0,
+      "outstandingOriginalMethodDefinitions": 0,
+      "wholeAssemblyImplementationComplete": true,
+      "wholeAssemblyClientVerified": false,
+      "frameworkDependenciesReimplemented": false,
+      "evidence": [
+        "evidence/pool-tools-contract.json",
+        "evidence/pool-tools-behavior.json",
+        "evidence/pool-tools-validation.json"
+      ],
+      "note": "Code-only reconstruction with artifact-derived contracts and static native behavior evidence. Framework implementations, original compiler inputs/physical filenames, and installed-game behavior are not claimed reconstructed.",
+      "abstractInterfaceMethodDefinitions": 0,
+      "concreteMethodDefinitions": 9,
+      "coveredMethodDeclarations": 9,
+      "verifiedAbstractMethodDeclarations": 0,
+      "authoredConcreteMethods": 7
+    },
+    {
+      "image": "bsg.system.buffers.dll",
+      "sourceProject": "src/bsg.system.buffers/bsg.system.buffers.csproj",
+      "status": "managed-verified",
+      "originalTypeDefinitions": 4,
+      "originalMethodDefinitions": 4,
+      "originalFields": 1,
+      "authoredTypes": 1,
+      "compilerGeneratedNamedTypes": 2,
+      "compilerModuleDefinitions": 1,
+      "authoredMethods": 2,
+      "compilerGeneratedConstructors": 2,
+      "reconstructedTypes": 4,
+      "reconstructedMethods": 4,
+      "outstandingOriginalTypeDefinitions": 0,
+      "outstandingOriginalMethodDefinitions": 0,
+      "wholeAssemblyImplementationComplete": true,
+      "wholeAssemblyClientVerified": false,
+      "frameworkDependenciesReimplemented": false,
+      "evidence": [
+        "evidence/buffers-recovery.json"
+      ],
+      "note": "Code-only reconstruction with artifact-derived contracts and static native behavior evidence. Framework implementations, original compiler inputs/physical filenames, and installed-game behavior are not claimed reconstructed.",
+      "abstractInterfaceMethodDefinitions": 0,
+      "concreteMethodDefinitions": 4,
+      "coveredMethodDeclarations": 4,
+      "verifiedAbstractMethodDeclarations": 0,
+      "authoredConcreteMethods": 2
+    },
+    {
+      "image": "ItemTemplate.Types.dll",
+      "sourceProject": "src/ItemTemplate.Types/ItemTemplate.Types.csproj",
+      "status": "managed-verified",
+      "originalTypeDefinitions": 4,
+      "originalMethodDefinitions": 2,
+      "originalFields": 1,
+      "authoredTypes": 1,
+      "compilerGeneratedNamedTypes": 2,
+      "compilerModuleDefinitions": 1,
+      "authoredMethods": 0,
+      "authoredConcreteMethods": 0,
+      "abstractInterfaceMethodDefinitions": 0,
+      "compilerGeneratedConstructors": 2,
+      "concreteMethodDefinitions": 2,
+      "reconstructedTypes": 4,
+      "reconstructedMethods": 2,
+      "verifiedAbstractMethodDeclarations": 0,
+      "coveredMethodDeclarations": 2,
+      "outstandingOriginalTypeDefinitions": 0,
+      "outstandingOriginalMethodDefinitions": 0,
+      "outstandingOriginalConcreteBodies": 0,
+      "wholeAssemblyImplementationComplete": true,
+      "wholeAssemblyClientVerified": false,
+      "frameworkDependenciesReimplemented": false,
+      "evidence": [
+        "evidence/item-types-recovery.json"
+      ],
+      "note": "Code-only source closure. Abstract interface methods retain declarations and are excluded from recovered-body totals. Compiler constructors use the observed C# 11 pattern; framework implementations remain dependencies."
+    },
+    {
+      "image": "ItemComponent.Types.dll",
+      "sourceProject": "src/ItemComponent.Types/ItemComponent.Types.csproj",
+      "status": "managed-verified",
+      "originalTypeDefinitions": 10,
+      "originalMethodDefinitions": 11,
+      "originalFields": 2,
+      "authoredTypes": 7,
+      "compilerGeneratedNamedTypes": 2,
+      "compilerModuleDefinitions": 1,
+      "authoredMethods": 9,
+      "authoredConcreteMethods": 2,
+      "abstractInterfaceMethodDefinitions": 7,
+      "compilerGeneratedConstructors": 2,
+      "concreteMethodDefinitions": 4,
+      "reconstructedTypes": 10,
+      "reconstructedMethods": 4,
+      "verifiedAbstractMethodDeclarations": 7,
+      "coveredMethodDeclarations": 11,
+      "outstandingOriginalTypeDefinitions": 0,
+      "outstandingOriginalMethodDefinitions": 0,
+      "outstandingOriginalConcreteBodies": 0,
+      "wholeAssemblyImplementationComplete": true,
+      "wholeAssemblyClientVerified": false,
+      "frameworkDependenciesReimplemented": false,
+      "evidence": [
+        "evidence/item-types-recovery.json"
+      ],
+      "note": "Code-only source closure. Abstract interface methods retain declarations and are excluded from recovered-body totals. Compiler constructors use the observed C# 11 pattern; framework implementations remain dependencies."
+    }
+  ],
+  "currentObjectiveScope": "Maintain original logical assembly/type/member contracts and faithful managed behavior for mod-author source use; no actual-game build, runtime replacement, integration or deployment.",
+  "historicalVerificationPolicy": "Existing PlayerEnums IL2cpp-verified statuses and snapshot-bound native provenance remain historical evidence. Ledger source/compilerContract/sourceProject fields identify the current src/ files; historical build sourceInputs and snapshotPath values in their evidence are not rewritten. New inventory records distinguish abstract declarations from recovered concrete bodies.",
+  "coverageTotals": {
+    "originalMetadataImages": 157,
+    "reviewedReimplementedAssemblies": 5,
+    "coveredOriginalTypeDefinitions": 37,
+    "authoredSourceTypeDefinitions": 22,
+    "compilerGeneratedNamedTypeDefinitions": 10,
+    "compilerModuleDefinitions": 5,
+    "coveredOriginalMethodDefinitions": 49,
+    "authoredBusinessMethodDefinitions": 32,
+    "compilerGeneratedConstructorDefinitions": 10,
+    "coveredOriginalFields": 285,
+    "frameworkDependenciesReimplemented": false,
+    "wholeGameImplementationComplete": false,
+    "coveredConcreteMethodDefinitions": 42,
+    "coveredAbstractMethodDefinitions": 7,
+    "authoredAbstractInterfaceMethodDefinitions": 7,
+    "fullyReviewedAssemblyMethodDefinitions": 29,
+    "fullyReviewedAssemblyConcreteMethodDefinitions": 22,
+    "partiallyReviewedAssemblies": 1,
+    "partialTypeDefinitionsWithReviewedMethods": 4,
+    "partialReviewedConcreteMethodDefinitions": 20,
+    "externalDllDependencies": 118,
+    "externalDllImplementationsReconstructed": 0,
+    "selectedGameSourceAssemblies": 39,
+    "remainingGameSourceAssembliesNotFullyReviewed": 34,
+    "gameSourceAssembliesWithoutReviewedMembers": 33,
+    "allMetadataImagesNotFullyReviewedAsSource": 152,
+    "allMetadataImagesWithoutReviewedSourceMembers": 151,
+    "sourceMetadataMethodDefinitions": 115600,
+    "externalDllMetadataMethodDefinitions": 98384
+  },
+  "sourceCoverageInputs": [
+    {
+      "path": "evidence/assembly-graph.json",
+      "sha256": "26e30c6a36efeec732ea710021e794023e2b41f8e239be2dfc7de56f7784d251",
+      "sizeBytes": 722283
+    },
+    {
+      "path": "evidence/pool-tools-contract.json",
+      "sha256": "1bbe81dc85356f8efd9164d2acd5b49fd45e52cd2fe24731b16836ba65429aa2",
+      "sizeBytes": 98934
+    },
+    {
+      "path": "evidence/pool-tools-behavior.json",
+      "sha256": "bc600d2ef0d9d55981f6573f0791b6ff5c8db8b898cec36388f49b11e291ddfa",
+      "sizeBytes": 47376
+    },
+    {
+      "path": "evidence/pool-tools-validation.json",
+      "sha256": "9b7e8ceb62a96a9acba110dde25b667cd84105d7c95cac0cf69351cce73b4174",
+      "sizeBytes": 4870
+    },
+    {
+      "path": "evidence/buffers-recovery.json",
+      "sha256": "437a53b7621eb94e2a52bf40029b1b66cf2a80a7d5dcbbab7b0c33cf1cdc367b",
+      "sizeBytes": 43097
+    },
+    {
+      "path": "evidence/item-types-recovery.json",
+      "sha256": "62cf9657895be6725a1f2776091e930350ce85e17ce802f7e0cb566d62fc2db5",
+      "sizeBytes": 75827
+    },
+    {
+      "path": "evidence/simple-method-candidates.json",
+      "sha256": "3337a2254d466e7f72d0b1981553a4f6c139bbb92b1873e3b37ea02ad7febcca",
+      "sizeBytes": 61963
+    },
+    {
+      "path": "evidence/main-simple-methods-promotion.json",
+      "sha256": "659f0b320c7ad38212fa0bd8bd521a6dc2acc4da614cb82a023ac4807fae4a65",
+      "sizeBytes": 15117
+    },
+    {
+      "path": "config/source-scope.json",
+      "sha256": "99448a4bc731b583e6bbdea9c4549c52e3f8b9113990bf02f16cf1a826abc051",
+      "sizeBytes": 6624
+    }
+  ],
+  "sourcePathPolicy": "Current source paths use src/<original assembly>/. Historical native proof input/snapshot records retain their original locations and hashes.",
+  "partialTypeCoverage": [
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Item",
+      "declaringTypeDefinitionIndex": 11966,
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/Item.cs",
+      "reviewedMethodBodies": 6,
+      "wholeTypeReimplemented": false
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.AmmoTemplate",
+      "declaringTypeDefinitionIndex": 11815,
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/AmmoTemplate.cs",
+      "reviewedMethodBodies": 9,
+      "wholeTypeReimplemented": false
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.Weapon",
+      "declaringTypeDefinitionIndex": 12148,
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/Weapon.cs",
+      "reviewedMethodBodies": 3,
+      "wholeTypeReimplemented": false
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.InventoryLogic.ItemTemplate",
+      "declaringTypeDefinitionIndex": 11955,
+      "source": "src/Assembly-CSharp/EFT/InventoryLogic/ItemTemplate.cs",
+      "reviewedMethodBodies": 2,
+      "wholeTypeReimplemented": false
+    }
+  ],
+  "partialAssemblies": [
+    {
+      "image": "Assembly-CSharp.dll",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "role": "mixed",
+      "status": "partially-managed-verified",
+      "originalTypeDefinitions": 17192,
+      "originalMethodDefinitions": 104006,
+      "reviewedConcreteMethodBodies": 20,
+      "affectedPartialTypes": 4,
+      "fullyRecoveredTypes": 0,
+      "remainingExplicitUnrecoveredBodies": 99040,
+      "preservedDeclarationMethods": 4946,
+      "wholeAssemblyImplementationComplete": false,
+      "wholeAssemblyClientVerified": false,
+      "evidence": [
+        "evidence/main-simple-methods-promotion.json"
+      ]
+    }
+  ]
+}

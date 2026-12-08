@@ -1,0 +1,1126 @@
+{
+  "schemaVersion": 1,
+  "recordedClientDate": "2026-12-08",
+  "timeZone": "America/New_York",
+  "scope": "Managed code reimplementation of bsg.system.buffers; no replacement-game build or runtime qualification.",
+  "evidenceKind": "Ordinary read-only metadata/native-byte/Cecil inspection and reconstructed managed tests; not REA Evidence.",
+  "nativeBinary": {
+    "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+    "bytes": 129803232,
+    "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+  },
+  "metadata": {
+    "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+    "bytes": 26858220,
+    "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+  },
+  "registration": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\registration-feasibility.json",
+    "bytes": 63458,
+    "sha256": "57d34abe93209b6654abae2fbfd5c4804dadf968c9c3191e3953dd099ffd11cc"
+  },
+  "declarationReferences": [
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\dump.cs",
+      "bytes": 61735039,
+      "sha256": "46d1660623c1bc422a5b62c3aff78d3b33542c5b3c5f7021b73620249bfae773"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\script.json",
+      "bytes": 190491633,
+      "sha256": "342f40851fb491d5fc11288bd825bd0186f9887bb08b95319c6c0b9a0df926e9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\bsg.system.buffers.dll",
+      "bytes": 3072,
+      "sha256": "a41d9d6e56d8944d6aff32954aea6d44d5b7cfbed79c502885faa6f3c965e06d"
+    }
+  ],
+  "readerInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_buffers_recovery.py",
+      "bytes": 16306,
+      "sha256": "4a5718837982f0d682179c2302fb8893469b3656b24752b642e440992cc7ffb0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_type_contracts.py",
+      "bytes": 37495,
+      "sha256": "e86caec0a280c492feab04ecee6153c995bc03673e0d7118d7f79d13c6eb7235"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_metadata107.py",
+      "bytes": 23121,
+      "sha256": "e78f11bfc91f0953bf21d9eef02ee29e75f1415884fee910b35a2dbcc964249d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_registration.py",
+      "bytes": 18592,
+      "sha256": "51764729135a1c3a272e3adbee81d0c9243bee5fc9015e0d1a9da842e0b6fd6c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_runtime_startup.py",
+      "bytes": 22186,
+      "sha256": "b43b645c2ff40f529ff0d3248c02236fa17fc43d31aff6a694b714fc305f1e93"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
+      "bytes": 2359,
+      "sha256": "173bbdfa15b389ef4ac6375a476c68115abd338a390ca2b357982f01234a638d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\BepInEx\\core\\Iced.dll",
+      "bytes": 1896448,
+      "sha256": "f058c01321b4cdfc9b9151879e88e59571c8d0ba176fbcf95bc936a8f3d073ed"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Mono.Cecil.dll",
+      "bytes": 361472,
+      "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf"
+    }
+  ],
+  "assemblyImage": {
+    "nameIndex": 4242748,
+    "assemblyIndex": 150,
+    "typeStart": 33076,
+    "typeCount": 4,
+    "exportedTypeStart": -1,
+    "exportedTypeCount": 0,
+    "entryPointIndex": -1,
+    "token": 1,
+    "customAttributeStart": 87934,
+    "customAttributeCount": 7,
+    "name": "bsg.system.buffers.dll",
+    "methodCount": 4
+  },
+  "assemblyIdentity": {
+    "assemblyIndex": 150,
+    "imageIndex": 150,
+    "token": "0x20000001",
+    "moduleToken": "0x00000001",
+    "name": "bsg.system.buffers",
+    "culture": "",
+    "publicKey": "",
+    "hashAlgorithm": 32772,
+    "hashLength": 0,
+    "flags": "0x00000000",
+    "version": "0.0.0.0",
+    "publicKeyTokenRaw": "0000000000000000",
+    "references": [
+      {
+        "assemblyIndex": 1,
+        "name": "mscorlib"
+      }
+    ],
+    "metadataFileOffset": 5621164,
+    "raw68Bytes": "9600000001000020010000004c0300000100000026bd40001000000039bd4000048000000000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "typeDeclarations": [
+    {
+      "typeDefinitionIndex": 33076,
+      "nameIndex": 40,
+      "namespaceIndex": 16,
+      "byvalTypeIndex": 38318,
+      "declaringTypeIndex": -1,
+      "parentIndex": -1,
+      "genericContainerIndex": -1,
+      "flags": 0,
+      "fieldStart": -1,
+      "methodStart": -1,
+      "eventStart": -1,
+      "propertyStart": -1,
+      "nestedTypesStart": -1,
+      "interfacesStart": -1,
+      "vtableStart": 366891,
+      "interfaceOffsetsStart": -1,
+      "method_count": 0,
+      "property_count": 0,
+      "field_count": 0,
+      "event_count": 0,
+      "nested_type_count": 0,
+      "vtable_count": 0,
+      "interfaces_count": 0,
+      "interface_offsets_count": 0,
+      "bitfield": 3072,
+      "token": 33554433,
+      "name": "<Module>",
+      "namespace": "",
+      "imageIndex": 150,
+      "methods": [],
+      "parentTypeContract": null
+    },
+    {
+      "typeDefinitionIndex": 33077,
+      "nameIndex": 11463,
+      "namespaceIndex": 11481,
+      "byvalTypeIndex": 49431,
+      "declaringTypeIndex": -1,
+      "parentIndex": 40099,
+      "genericContainerIndex": -1,
+      "flags": 1048832,
+      "fieldStart": -1,
+      "methodStart": 213960,
+      "eventStart": -1,
+      "propertyStart": -1,
+      "nestedTypesStart": -1,
+      "interfacesStart": -1,
+      "vtableStart": 366891,
+      "interfaceOffsetsStart": -1,
+      "method_count": 1,
+      "property_count": 0,
+      "field_count": 0,
+      "event_count": 0,
+      "nested_type_count": 0,
+      "vtable_count": 7,
+      "interfaces_count": 0,
+      "interface_offsets_count": 0,
+      "bitfield": 3072,
+      "token": 33554434,
+      "name": "EmbeddedAttribute",
+      "namespace": "Microsoft.CodeAnalysis",
+      "imageIndex": 150,
+      "methods": [
+        {
+          "methodIndex": 213960,
+          "nameIndex": 91,
+          "declaringType": 33077,
+          "returnType": 71712,
+          "returnParameterToken": 134217728,
+          "parameterStart": -1,
+          "genericContainerIndex": -1,
+          "token": 100663297,
+          "flags": 6278,
+          "iflags": 0,
+          "slot": 65535,
+          "parameterCount": 0,
+          "name": ".ctor",
+          "tokenHex": "0x06000001",
+          "returnTypeContract": {
+            "index": 71712,
+            "kind": "VOID",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17543,
+            "name": "Void",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          },
+          "parameters": []
+        }
+      ],
+      "parentTypeContract": {
+        "index": 40099,
+        "kind": "CLASS",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": false,
+        "typeDefinitionIndex": 17582,
+        "name": "Attribute",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      }
+    },
+    {
+      "typeDefinitionIndex": 33078,
+      "nameIndex": 11589,
+      "namespaceIndex": 11525,
+      "byvalTypeIndex": 64112,
+      "declaringTypeIndex": -1,
+      "parentIndex": 40099,
+      "genericContainerIndex": -1,
+      "flags": 1048832,
+      "fieldStart": 156174,
+      "methodStart": 213961,
+      "eventStart": -1,
+      "propertyStart": -1,
+      "nestedTypesStart": -1,
+      "interfacesStart": -1,
+      "vtableStart": 366898,
+      "interfaceOffsetsStart": -1,
+      "method_count": 1,
+      "property_count": 0,
+      "field_count": 1,
+      "event_count": 0,
+      "nested_type_count": 0,
+      "vtable_count": 7,
+      "interfaces_count": 0,
+      "interface_offsets_count": 0,
+      "bitfield": 3072,
+      "token": 33554435,
+      "name": "RefSafetyRulesAttribute",
+      "namespace": "System.Runtime.CompilerServices",
+      "imageIndex": 150,
+      "methods": [
+        {
+          "methodIndex": 213961,
+          "nameIndex": 91,
+          "declaringType": 33078,
+          "returnType": 71712,
+          "returnParameterToken": 134217728,
+          "parameterStart": 206154,
+          "genericContainerIndex": -1,
+          "token": 100663298,
+          "flags": 6278,
+          "iflags": 0,
+          "slot": 65535,
+          "parameterCount": 1,
+          "name": ".ctor",
+          "tokenHex": "0x06000002",
+          "returnTypeContract": {
+            "index": 71712,
+            "kind": "VOID",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17543,
+            "name": "Void",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          },
+          "parameters": [
+            {
+              "nameIndex": 16,
+              "token": 134217728,
+              "typeIndex": 56092,
+              "name": "",
+              "typeContract": {
+                "index": 56092,
+                "kind": "I4",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 17452,
+                "name": "Int32",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              }
+            }
+          ]
+        }
+      ],
+      "parentTypeContract": {
+        "index": 40099,
+        "kind": "CLASS",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": false,
+        "typeDefinitionIndex": 17582,
+        "name": "Attribute",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      }
+    },
+    {
+      "typeDefinitionIndex": 33079,
+      "nameIndex": 1616623,
+      "namespaceIndex": 2437285,
+      "byvalTypeIndex": 39795,
+      "declaringTypeIndex": -1,
+      "parentIndex": 60673,
+      "genericContainerIndex": -1,
+      "flags": 1048961,
+      "fieldStart": -1,
+      "methodStart": 213962,
+      "eventStart": -1,
+      "propertyStart": -1,
+      "nestedTypesStart": -1,
+      "interfacesStart": -1,
+      "vtableStart": 366905,
+      "interfaceOffsetsStart": -1,
+      "method_count": 2,
+      "property_count": 0,
+      "field_count": 0,
+      "event_count": 0,
+      "nested_type_count": 0,
+      "vtable_count": 4,
+      "interfaces_count": 0,
+      "interface_offsets_count": 0,
+      "bitfield": 3072,
+      "token": 33554436,
+      "name": "ArrayPoolExtensions",
+      "namespace": "System.Buffers",
+      "imageIndex": 150,
+      "methods": [
+        {
+          "methodIndex": 213962,
+          "nameIndex": 4237913,
+          "declaringType": 33079,
+          "returnType": 71712,
+          "returnParameterToken": 134217728,
+          "parameterStart": 206155,
+          "genericContainerIndex": 5402,
+          "token": 100663299,
+          "flags": 150,
+          "iflags": 0,
+          "slot": 65535,
+          "parameterCount": 2,
+          "name": "Preallocate",
+          "tokenHex": "0x06000003",
+          "returnTypeContract": {
+            "index": 71712,
+            "kind": "VOID",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17543,
+            "name": "Void",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          },
+          "parameters": [
+            {
+              "nameIndex": 479274,
+              "token": 134217729,
+              "typeIndex": 10858,
+              "name": "pool",
+              "typeContract": {
+                "index": 10858,
+                "kind": "GENERICINST",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "definition": {
+                  "index": 39796,
+                  "kind": "CLASS",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "typeDefinitionIndex": 18834,
+                  "name": "ArrayPool`1",
+                  "namespace": "System.Buffers",
+                  "image": "mscorlib.dll"
+                },
+                "arguments": [
+                  {
+                    "index": 133,
+                    "kind": "MVAR",
+                    "attrs": "0x0000",
+                    "byref": false,
+                    "valuetype": false,
+                    "genericParameterIndex": 7903
+                  }
+                ]
+              }
+            },
+            {
+              "nameIndex": 4242771,
+              "token": 134217730,
+              "typeIndex": 35657,
+              "name": "preallocatePairs",
+              "typeContract": {
+                "index": 35657,
+                "kind": "SZARRAY",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "element": {
+                  "index": 23590,
+                  "kind": "GENERICINST",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": true,
+                  "definition": {
+                    "index": 57209,
+                    "kind": "VALUETYPE",
+                    "attrs": "0x0000",
+                    "byref": false,
+                    "valuetype": true,
+                    "typeDefinitionIndex": 18793,
+                    "name": "KeyValuePair`2",
+                    "namespace": "System.Collections.Generic",
+                    "image": "mscorlib.dll"
+                  },
+                  "arguments": [
+                    {
+                      "index": 56092,
+                      "kind": "I4",
+                      "attrs": "0x0000",
+                      "byref": false,
+                      "valuetype": true,
+                      "typeDefinitionIndex": 17452,
+                      "name": "Int32",
+                      "namespace": "System",
+                      "image": "mscorlib.dll"
+                    },
+                    {
+                      "index": 56092,
+                      "kind": "I4",
+                      "attrs": "0x0000",
+                      "byref": false,
+                      "valuetype": true,
+                      "typeDefinitionIndex": 17452,
+                      "name": "Int32",
+                      "namespace": "System",
+                      "image": "mscorlib.dll"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "genericContainer": {
+            "ownerIndex": 213962,
+            "type_argc": 1,
+            "is_method": 1,
+            "genericParameterStart": 7903
+          },
+          "genericParameters": [
+            {
+              "ownerIndex": 5402,
+              "nameIndex": 40413,
+              "constraintsStart": 0,
+              "constraintsCount": 0,
+              "num": 0,
+              "flags": 0,
+              "name": "T"
+            }
+          ]
+        },
+        {
+          "methodIndex": 213963,
+          "nameIndex": 4237913,
+          "declaringType": 33079,
+          "returnType": 71712,
+          "returnParameterToken": 134217728,
+          "parameterStart": 206157,
+          "genericContainerIndex": 5403,
+          "token": 100663300,
+          "flags": 150,
+          "iflags": 0,
+          "slot": 65535,
+          "parameterCount": 3,
+          "name": "Preallocate",
+          "tokenHex": "0x06000004",
+          "returnTypeContract": {
+            "index": 71712,
+            "kind": "VOID",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17543,
+            "name": "Void",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          },
+          "parameters": [
+            {
+              "nameIndex": 479274,
+              "token": 134217731,
+              "typeIndex": 10859,
+              "name": "pool",
+              "typeContract": {
+                "index": 10859,
+                "kind": "GENERICINST",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "definition": {
+                  "index": 39796,
+                  "kind": "CLASS",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "typeDefinitionIndex": 18834,
+                  "name": "ArrayPool`1",
+                  "namespace": "System.Buffers",
+                  "image": "mscorlib.dll"
+                },
+                "arguments": [
+                  {
+                    "index": 134,
+                    "kind": "MVAR",
+                    "attrs": "0x0000",
+                    "byref": false,
+                    "valuetype": false,
+                    "genericParameterIndex": 7904
+                  }
+                ]
+              }
+            },
+            {
+              "nameIndex": 16319,
+              "token": 134217732,
+              "typeIndex": 56092,
+              "name": "size",
+              "typeContract": {
+                "index": 56092,
+                "kind": "I4",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 17452,
+                "name": "Int32",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              }
+            },
+            {
+              "nameIndex": 1803,
+              "token": 134217733,
+              "typeIndex": 56092,
+              "name": "count",
+              "typeContract": {
+                "index": 56092,
+                "kind": "I4",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 17452,
+                "name": "Int32",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              }
+            }
+          ],
+          "genericContainer": {
+            "ownerIndex": 213963,
+            "type_argc": 1,
+            "is_method": 1,
+            "genericParameterStart": 7904
+          },
+          "genericParameters": [
+            {
+              "ownerIndex": 5403,
+              "nameIndex": 40413,
+              "constraintsStart": 0,
+              "constraintsCount": 0,
+              "num": 0,
+              "flags": 0,
+              "name": "T"
+            }
+          ]
+        }
+      ],
+      "parentTypeContract": {
+        "index": 60673,
+        "kind": "OBJECT",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": false,
+        "typeDefinitionIndex": 17654,
+        "name": "Object",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      }
+    }
+  ],
+  "customAttributes": [
+    {
+      "rangeIndex": 87934,
+      "ownerToken": "0x00000001",
+      "metadataFileOffset": 14727200,
+      "rawBytes": "01938706600100000816",
+      "attributes": [
+        {
+          "encodedConstructorIndex": "0x60068793",
+          "methodIndex": 213961,
+          "attributeNamespace": "System.Runtime.CompilerServices",
+          "attributeName": "RefSafetyRulesAttribute",
+          "constructorArguments": [
+            {
+              "kind": "I4",
+              "value": 11
+            }
+          ],
+          "fields": [],
+          "properties": []
+        }
+      ]
+    },
+    {
+      "rangeIndex": 87935,
+      "ownerToken": "0x02000002",
+      "metadataFileOffset": 14727210,
+      "rawBytes": "02b572036091870660000000000000",
+      "attributes": [
+        {
+          "encodedConstructorIndex": "0x600372B5",
+          "methodIndex": 112986,
+          "attributeNamespace": "System.Runtime.CompilerServices",
+          "attributeName": "CompilerGeneratedAttribute",
+          "constructorArguments": [],
+          "fields": [],
+          "properties": []
+        },
+        {
+          "encodedConstructorIndex": "0x60068791",
+          "methodIndex": 213960,
+          "attributeNamespace": "Microsoft.CodeAnalysis",
+          "attributeName": "EmbeddedAttribute",
+          "constructorArguments": [],
+          "fields": [],
+          "properties": []
+        }
+      ]
+    },
+    {
+      "rangeIndex": 87936,
+      "ownerToken": "0x02000003",
+      "metadataFileOffset": 14727225,
+      "rawBytes": "03b5720360918706608735036000000000000001000255c001396204020000020002",
+      "attributes": [
+        {
+          "encodedConstructorIndex": "0x600372B5",
+          "methodIndex": 112986,
+          "attributeNamespace": "System.Runtime.CompilerServices",
+          "attributeName": "CompilerGeneratedAttribute",
+          "constructorArguments": [],
+          "fields": [],
+          "properties": []
+        },
+        {
+          "encodedConstructorIndex": "0x60068791",
+          "methodIndex": 213960,
+          "attributeNamespace": "Microsoft.CodeAnalysis",
+          "attributeName": "EmbeddedAttribute",
+          "constructorArguments": [],
+          "fields": [],
+          "properties": []
+        },
+        {
+          "encodedConstructorIndex": "0x60033587",
+          "methodIndex": 105155,
+          "attributeNamespace": "System",
+          "attributeName": "AttributeUsageAttribute",
+          "constructorArguments": [
+            {
+              "kind": "ENUM",
+              "enumType": {
+                "index": 40113,
+                "kind": "VALUETYPE",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 17383,
+                "name": "AttributeTargets",
+                "namespace": "System",
+                "image": "mscorlib.dll"
+              },
+              "value": 2
+            }
+          ],
+          "fields": [],
+          "properties": [
+            {
+              "memberIndex": 0,
+              "memberName": "AllowMultiple",
+              "kind": "BOOLEAN",
+              "value": 0
+            },
+            {
+              "memberIndex": 1,
+              "memberName": "Inherited",
+              "kind": "BOOLEAN",
+              "value": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rangeIndex": 87937,
+      "ownerToken": "0x02000004",
+      "metadataFileOffset": 14727259,
+      "rawBytes": "01dd720360000000",
+      "attributes": [
+        {
+          "encodedConstructorIndex": "0x600372DD",
+          "methodIndex": 113006,
+          "attributeNamespace": "System.Runtime.CompilerServices",
+          "attributeName": "ExtensionAttribute",
+          "constructorArguments": [],
+          "fields": [],
+          "properties": []
+        }
+      ]
+    },
+    {
+      "rangeIndex": 87938,
+      "ownerToken": "0x06000003",
+      "metadataFileOffset": 14727267,
+      "rawBytes": "01dd720360000000",
+      "attributes": [
+        {
+          "encodedConstructorIndex": "0x600372DD",
+          "methodIndex": 113006,
+          "attributeNamespace": "System.Runtime.CompilerServices",
+          "attributeName": "ExtensionAttribute",
+          "constructorArguments": [],
+          "fields": [],
+          "properties": []
+        }
+      ]
+    },
+    {
+      "rangeIndex": 87939,
+      "ownerToken": "0x06000004",
+      "metadataFileOffset": 14727275,
+      "rawBytes": "01dd720360000000",
+      "attributes": [
+        {
+          "encodedConstructorIndex": "0x600372DD",
+          "methodIndex": 113006,
+          "attributeNamespace": "System.Runtime.CompilerServices",
+          "attributeName": "ExtensionAttribute",
+          "constructorArguments": [],
+          "fields": [],
+          "properties": []
+        }
+      ]
+    },
+    {
+      "rangeIndex": 87940,
+      "ownerToken": "0x20000001",
+      "metadataFileOffset": 14727283,
+      "rawBytes": "04dd720360fb730360057303603d850360000000010000081000000102010001000055c0025c9a04",
+      "attributes": [
+        {
+          "encodedConstructorIndex": "0x600372DD",
+          "methodIndex": 113006,
+          "attributeNamespace": "System.Runtime.CompilerServices",
+          "attributeName": "ExtensionAttribute",
+          "constructorArguments": [],
+          "fields": [],
+          "properties": []
+        },
+        {
+          "encodedConstructorIndex": "0x600373FB",
+          "methodIndex": 113149,
+          "attributeNamespace": "System.Runtime.CompilerServices",
+          "attributeName": "CompilationRelaxationsAttribute",
+          "constructorArguments": [
+            {
+              "kind": "I4",
+              "value": 8
+            }
+          ],
+          "fields": [],
+          "properties": []
+        },
+        {
+          "encodedConstructorIndex": "0x60037305",
+          "methodIndex": 113026,
+          "attributeNamespace": "System.Runtime.CompilerServices",
+          "attributeName": "RuntimeCompatibilityAttribute",
+          "constructorArguments": [],
+          "fields": [],
+          "properties": [
+            {
+              "memberIndex": 0,
+              "memberName": "WrapNonExceptionThrows",
+              "kind": "BOOLEAN",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "encodedConstructorIndex": "0x6003853D",
+          "methodIndex": 115358,
+          "attributeNamespace": "System.Diagnostics",
+          "attributeName": "DebuggableAttribute",
+          "constructorArguments": [
+            {
+              "kind": "ENUM",
+              "enumType": {
+                "index": 77389,
+                "kind": "VALUETYPE",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": true,
+                "typeDefinitionIndex": 18666,
+                "name": "DebuggingModes",
+                "namespace": "",
+                "image": "mscorlib.dll",
+                "declaringType": {
+                  "index": 46293,
+                  "kind": "CLASS",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "typeDefinitionIndex": 18667,
+                  "name": "DebuggableAttribute",
+                  "namespace": "System.Diagnostics",
+                  "image": "mscorlib.dll"
+                }
+              },
+              "value": 2
+            }
+          ],
+          "fields": [],
+          "properties": []
+        }
+      ]
+    }
+  ],
+  "scriptAddressRecords": [
+    {
+      "line": 1354264,
+      "address": 48150624,
+      "recordLines": [
+        "\"Name\": \"System.Collections.Generic.List.Enumerator\\u003CMfccCalibrationData\\u003E$$MoveNext\",",
+        "\"Signature\": \"bool System_Collections_Generic_List_Enumerator_MfccCalibrationData___MoveNext (System_Collections_Generic_List_Enumerator_T__o __this, const MethodInfo_2DEB860* method);\",",
+        "\"TypeSignature\": \"iii\""
+      ]
+    },
+    {
+      "line": 1354288,
+      "address": 48150624,
+      "recordLines": [
+        "\"Name\": \"System.Collections.Generic.List.Enumerator\\u003CMirrorConn\\u003E$$MoveNext\",",
+        "\"Signature\": \"bool System_Collections_Generic_List_Enumerator_MirrorConn___MoveNext (System_Collections_Generic_List_Enumerator_T__o __this, const MethodInfo_2DEB860* method);\",",
+        "\"TypeSignature\": \"iii\""
+      ]
+    },
+    {
+      "line": 1354828,
+      "address": 48150624,
+      "recordLines": [
+        "\"Name\": \"System.Collections.Generic.List.Enumerator\\u003C__Canon\\u003E$$MoveNext\",",
+        "\"Signature\": \"bool System_Collections_Generic_List_Enumerator___Canon___MoveNext (System_Collections_Generic_List_Enumerator_T__o __this, const MethodInfo_2DEB860* method);\",",
+        "\"TypeSignature\": \"iii\""
+      ]
+    },
+    {
+      "line": 1355266,
+      "address": 48150624,
+      "recordLines": [
+        "\"Name\": \"System.Collections.Generic.List.Enumerator\\u003CMessageSequence.LiteralList\\u003E$$MoveNext\",",
+        "\"Signature\": \"bool System_Collections_Generic_List_Enumerator_MessageSequence_LiteralList___MoveNext (System_Collections_Generic_List_Enumerator_T__o __this, const MethodInfo_2DEB860* method);\",",
+        "\"TypeSignature\": \"iii\""
+      ]
+    },
+    {
+      "line": 1367800,
+      "address": 53710096,
+      "recordLines": [
+        "\"Name\": \"System.Collections.Generic.List\\u003CArraySegment\\u003Cbyte\\u003E\\u003E$$.ctor\",",
+        "\"Signature\": \"void System_Collections_Generic_List_ArraySegment_byte_____ctor (System_Collections_Generic_List_ArraySegment_byte___o* __this, int32_t capacity, const MethodInfo_3338D10* method);\",",
+        "\"TypeSignature\": \"viii\""
+      ]
+    },
+    {
+      "line": 2554882,
+      "address": 43861648,
+      "recordLines": [
+        "\"Name\": \"System.Buffers.ArrayPoolExtensions$$Preallocate\\u003C__Il2CppFullySharedGenericType\\u003E\",",
+        "\"Signature\": \"void System_Buffers_ArrayPoolExtensions__Preallocate___Il2CppFullySharedGenericType_ (System_Buffers_ArrayPool_T__o* pool, System_Collections_Generic_KeyValuePair_int__int__array* preallocatePairs, const MethodInfo_29D4690* method);\",",
+        "\"TypeSignature\": \"viii\""
+      ]
+    },
+    {
+      "line": 2554888,
+      "address": 43861840,
+      "recordLines": [
+        "\"Name\": \"System.Buffers.ArrayPoolExtensions$$Preallocate\\u003Cbyte\\u003E\",",
+        "\"Signature\": \"void System_Buffers_ArrayPoolExtensions__Preallocate_byte_ (System_Buffers_ArrayPool_T__o* pool, int32_t size, int32_t count, const MethodInfo_29D4750* method);\",",
+        "\"TypeSignature\": \"viiii\""
+      ]
+    },
+    {
+      "line": 2554894,
+      "address": 43861840,
+      "recordLines": [
+        "\"Name\": \"System.Buffers.ArrayPoolExtensions$$Preallocate\\u003Cint\\u003E\",",
+        "\"Signature\": \"void System_Buffers_ArrayPoolExtensions__Preallocate_int_ (System_Buffers_ArrayPool_T__o* pool, int32_t size, int32_t count, const MethodInfo_29D4750* method);\",",
+        "\"TypeSignature\": \"viiii\""
+      ]
+    },
+    {
+      "line": 2554900,
+      "address": 43862512,
+      "recordLines": [
+        "\"Name\": \"System.Buffers.ArrayPoolExtensions$$Preallocate\\u003C__Il2CppFullySharedGenericType\\u003E\",",
+        "\"Signature\": \"void System_Buffers_ArrayPoolExtensions__Preallocate___Il2CppFullySharedGenericType_ (System_Buffers_ArrayPool_T__o* pool, int32_t size, int32_t count, const MethodInfo_29D49F0* method);\",",
+        "\"TypeSignature\": \"viiii\""
+      ]
+    }
+  ],
+  "nativeBodies": [
+    {
+      "va": "0x1829D4690",
+      "rva": "0x29D4690",
+      "fileOffset": 43856016,
+      "endExclusive": "0x1829D474B",
+      "bytes": 187,
+      "bytesHex": "48895c241048896c24184889742420574883ec204983783800498bf0488bda488be97531488d0dbdca8704e8d079c2fdf0830c2400488d0dcc478b04e8bf79c2fdf0830c240048837e38007508488bcee85bcfc1fd33ff8bc74885db74574c897424304c8d73203b43187d293b7b18733e488b4638488bcd498b164c8bc249c1e8204c8b4808498b01ffd0ffc74983c6088bc7ebd24c8b742430488b5c2438488b6c2440488b7424484883c4205fc3e87cf5bffdcce866f5bffdcc",
+      "sha256": "e4f799c79246348b4c36c3dba1faa5092c832908b692c7a7bb749e0f47af8ea8",
+      "instructionCount": 53
+    },
+    {
+      "va": "0x1829D4750",
+      "rva": "0x29D4750",
+      "fileOffset": 43856208,
+      "endExclusive": "0x1829D49EA",
+      "bytes": 666,
+      "bytesHex": "48895c240848897424104c894c242057415441564883ec70458bf0448be2488bf949837938007510498bc9e8c0cec1fd4c8b8c24a80000000f57c033c00f114424504889442460498b4938488b09e88dd4c8fd488bd8488b8424a80000004c8b40384d8b4008418bd6488bcbe84f45960048895c24204885db0f8403020000ff431c448b4318c74318000000004585c07e0e4533c933d2488b4b10e8f02fe1014585f60f8e8f0000000f1f800000000033f64885ff0f84c70100004c8b07498b80780100004d8b8080010000418bd4488bcfffd04c8bd0488b8c24a8000000488b5138488b4230ff431c4c8b4b1048634b184d85c90f8487010000413b4918721c488b40204c8b80a80000004d8b4070498bd2488bcbe8550db500eb148d4101894318488bd14d8bc2498bc9e85fdb62fdffc6413bf67c830f57c0f30f7f44243848895c2430833d23d6c0040074424c8d44243049c1e80c4181e0ffff1f00418bc048c1e806488d0d4379c704488d14c14183e03f0f0d0a0f1f840000000000488b02488bc84c0fabc1f0480fb10a75efc7442438000000008b431c8944243c33c048894424400f104424300f11442450f20f104c2440f20f114c2460488d4424504889442430488d8424a8000000488944243848c744244000000000c6442448000f1f400066660f1f840000000000488b8424a8000000488b5038488b5260488d4c2450e8066f410084c074254885ff74754c8b0f498b81880100004d8b89900100004533c0488b542460488bcfffd0ebbdeb16488b4c24404885c9754f807c244800754e488b5c2420ff431c448b4318c74318000000004585c07e0e4533c933d2488b4b10e8242ee1014c8d5c2470498b5b20498b7328498be3415e415c5fc3e8d9f2bffd90e8d3f2bffd90e8bdf2bffdcce8177cc1fdcc",
+      "sha256": "b7ed063e74daf47b9ba2930834aa1656e385dfc78daf8f0101730bf10e6aab36",
+      "instructionCount": 166
+    },
+    {
+      "va": "0x1829D49F0",
+      "rva": "0x29D49F0",
+      "fileOffset": 43856880,
+      "endExclusive": "0x1829D4C22",
+      "bytes": 562,
+      "bytesHex": "48895c240848897424104c894c242057415641574881ec80000000458bf0448bfa488bd949837938007510498bc9e81dccc1fd4c8b8c24b80000000f57c033c00f114424484889442458498b4938488b09e8ead1c8fd488bf8488b8424b80000004c8b4038498b4808488b014c8bc1418bd6488bcfffd048897c24384885ff0f8495010000488b8424b8000000488b5038488b4a10488b01488bd1488bcfffd033f64585f67e554885db0f846a0100004c8b03498b80780100004d8b8080010000418bd7488bcbffd04c8b8424b8000000498b4838488b513048894424304c8b521048894424204c8d4c24304c8bc7488b0a41ffd2ffc6413bf67cab488b8c24b8000000488b4138488b5038488b42104c8d4424604c894424204533c94c8bc7488b0affd00f104424600f11442448f20f104c2470f20f114c2458488d4424484889442460488d8424b8000000488944246848c744247000000000c644247800488b8424b8000000488b5038488b4a60488b01488bd1488d4c2448ffd084c07450488b8c24b8000000488b4138488b5048488b42104c8d4424304c894424204533c94c8d442448488b0affd04885db746f4c8b0b498b81880100004d8b89900100004533c0488b542430488bcbffd0eb8feb16488b4c24704885c97549807c2478007548488b7c2438488b8424b8000000488b5038488b5210488b02488bcfffd04c8d9c2480000000498b5b20498b7328498be3415f415e5fc3e8a1f0bffd90e89bf0bffd90e885f0bffdcce8df79c1fdcc",
+      "sha256": "67a465b8da48935e57078de4fccf080a6861315517bad3cab8848365d84276f7",
+      "instructionCount": 143
+    }
+  ],
+  "behavior": {
+    "pairsOverload": "Visit the KeyValuePair<int,int>[] in array order. For each copied pair call Preallocate(pool,pair.Key,pair.Value). There is no eager pool/array/element-value validation.",
+    "sizeCountOverload": "Allocate List<T[]>(count), clear it, rent count arrays using the supplied size, then enumerate the list and return arrays in rent order with clearArray=false; clear the list after successful enumeration.",
+    "nativeAnchors": [
+      {
+        "address": "0x1829D4708",
+        "meaning": "Load the eight-byte KeyValuePair; low32 bits supply size, high32 bits supply count before the generic overload call at 0x1829D4719."
+      },
+      {
+        "address": "0x1829D47BC",
+        "meaning": "Shared List constructor called with original count in EDX; script records identify the capacity constructor. Object allocation precedes this call."
+      },
+      {
+        "address": "0x1829D47F0",
+        "meaning": "Signed count test before pool dereference; nonpositive loop count skips all Rent calls."
+      },
+      {
+        "address": "0x1829D4822",
+        "meaning": "Virtual ArrayPool.Rent call uses pool as RCX and original size as EDX; result appended to the list."
+      },
+      {
+        "address": "0x1829D4888",
+        "meaning": "Enumerator construction begins after the rent loop has completed."
+      },
+      {
+        "address": "0x1829D4974",
+        "meaning": "R8D is zero before virtual Return at 0x1829D497F, corresponding to clearArray=false."
+      },
+      {
+        "address": "0x1829D499B",
+        "meaning": "List.Clear operations occur only after the return enumeration. The fully shared generic body has corresponding dispatch operations."
+      }
+    ],
+    "exceptionBehavior": [
+      "Negative count is rejected by List capacity construction before the first pool access.",
+      "A null pool is untouched for count=0 or an empty pair array, and dereferenced for a positive count.",
+      "A null pair array fails when its array length is read, even if the pool is null.",
+      "Negative size is forwarded to Rent when count is positive; validation belongs to the supplied pool.",
+      "A Rent failure leaves prior rents unreturned; no recovery finally surrounds the rent loop.",
+      "A Return failure stops further returns. The enumeration finally is outside rent acquisition and does not return remaining arrays.",
+      "Pairs complete sequentially; a later pair failure does not undo earlier completed returns."
+    ],
+    "proofBoundary": "Observed native instructions and source-address declarations support the reconstruction. Original methods were not executed; the recording-pool tests execute reconstructed source only."
+  },
+  "sourceInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+      "bytes": 502,
+      "sha256": "215adb8ba61f1cf72e7839cb2e16af834bfe1b28d8aef0d694d8e459d189e9ac"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\bsg.system.buffers\\bsg.system.buffers.csproj",
+      "bytes": 444,
+      "sha256": "cbe819d8dba8413752d7b5355ed09339cdf4e8eb2bfdcd5b18c7773ee2e635df"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\bsg.system.buffers\\Runtime\\System\\Buffers\\ArrayPoolExtensions.cs",
+      "bytes": 1003,
+      "sha256": "cb4a1b8e67c7dad5b165e91fb0d1513d1878fddb4efd6bb394829681c2c41fa0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\bsg.system.buffers\\Runtime\\AssemblyContracts.cs",
+      "bytes": 452,
+      "sha256": "ae4491e0cb38ecdecf772d53a716105326b9b01c19d17abd98b823a93879f049"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-buffers\\VerifyBuffers.csproj",
+      "bytes": 337,
+      "sha256": "c22109827a8362dcc9d31d9d8ac3c941ef972c268ea7b7ffee6aaea1ddbe9699"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-buffers\\Program.cs",
+      "bytes": 7294,
+      "sha256": "50f03955499ca4356e6b4f0f48e90387a0b03f2a76f1decb3200e6215e49cfd5"
+    }
+  ],
+  "managedVerification": {
+    "status": "passed",
+    "exitCode": 0,
+    "checks": 99,
+    "command": "dotnet run --project tools/verify-buffers/VerifyBuffers.csproj --configuration Release",
+    "log": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\buffers-recovery\\final\\managed-verification.log",
+      "bytes": 30,
+      "sha256": "a589c1f3fe09c26589ed1fdb793d4e8264577e85998e732c5ddc152f87b6960f"
+    },
+    "artifactSnapshot": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\buffers-recovery\\final\\bsg.system.buffers.dll",
+      "bytes": 4608,
+      "sha256": "4e651b73cd6ccdeda38b936408a23263764ba432b89b603da8ea11c044948d70"
+    },
+    "signatureCheck": "All four reference type names and four method signatures match the compiled source assembly, including compiler-generated attributes.",
+    "referenceFramework": "Original metadata references only mscorlib. Source verification targets netstandard2.1 and the compiled assembly references netstandard 2.1.0.0; both are core-framework-only dependency shapes, not byte-identical framework references.",
+    "recordingPoolCases": [
+      "byte/int/string generic paths",
+      "rent-all-before-return ordering",
+      "pair batch ordering",
+      "zero count and empty pairs",
+      "null inputs",
+      "negative count/size and exception precedence",
+      "mid-rent failure",
+      "mid-return failure",
+      "later-pair failure",
+      "null rented-array forwarding",
+      "clearArray=false"
+    ],
+    "originalDummyMethodBodies": "Reference dummy methods contain declaration stubs; they were not used as recovered behavior."
+  },
+  "coverage": {
+    "originalTypeDefinitions": 4,
+    "originalMethodDefinitions": 4,
+    "handwrittenTypeDefinitions": 1,
+    "handwrittenMethodDefinitions": 2,
+    "compilerPatternTypes": 2,
+    "compilerPatternConstructors": 2,
+    "moduleTypeGenerated": true,
+    "unsupportedPlaceholderBodies": 0,
+    "status": "managed-verified",
+    "frameworkDependenciesReimplemented": false
+  },
+  "retainedDetails": {
+    "nativeInstructions": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\buffers-recovery\\final\\native\\decoded-instructions.json",
+      "bytes": 65350,
+      "sha256": "1ebf62a16ecdea03da02d5b96b05f63fe33ed8866a7a26fd870bf8b7bfc21321"
+    },
+    "decoderHelper": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\buffers-recovery\\final\\native\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    "managedDeclarationsAndIl": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\buffers-recovery\\final\\managed-declarations.json",
+      "bytes": 8255,
+      "sha256": "8581642a970cf1eedc9e64c83853dc09f3abf6abe4c1805c817e8a4553575941"
+    },
+    "declarationHelper": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\buffers-recovery\\final\\read-declarations.ps1",
+      "bytes": 1231,
+      "sha256": "937e89de678a436ac21993382c4a44a141928d759a522f7ef174fba085ea3d4d"
+    }
+  },
+  "executionBoundary": {
+    "originalGameExecuted": false,
+    "originalNativeMethodsCalled": false,
+    "unityEditorLaunched": false,
+    "gameNativeBuildRun": false,
+    "reconstructedManagedSourceExecuted": true,
+    "originalInputsModified": false
+  },
+  "limitations": [
+    "Shared generic function addresses are corroborated with the existing dump/script records; complete dump producer provenance is still unavailable.",
+    "Compiler-generated attribute implementations use the C# 11 compiler pattern already documented in the source workspace; their native reference bodies are not original source files.",
+    "The supplied ArrayPool and framework List implementations are dependencies, not newly recovered source.",
+    "No claims are made about game runtime, UnityPlayer, metadata replacement, loader hooks, or original assets."
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "status": "passed",
+  "evidenceKind": "Ordinary shell independent generated-source count comparison",
+  "independentGeneratedSourceCountChecks": 15,
+  "comparisons": [
+    {
+      "field": "genericClasses",
+      "generatedSourceCount": 2269,
+      "staticBinaryCount": 2269
+    },
+    {
+      "field": "genericInsts",
+      "generatedSourceCount": 1429,
+      "staticBinaryCount": 1429
+    },
+    {
+      "field": "genericMethodTable",
+      "generatedSourceCount": 17166,
+      "staticBinaryCount": 17166
+    },
+    {
+      "field": "types",
+      "generatedSourceCount": 9623,
+      "staticBinaryCount": 9623
+    },
+    {
+      "field": "methodSpecs",
+      "generatedSourceCount": 19539,
+      "staticBinaryCount": 19539
+    },
+    {
+      "field": "fieldOffsets",
+      "generatedSourceCount": 3451,
+      "staticBinaryCount": 3451
+    },
+    {
+      "field": "typeDefinitionsSizes",
+      "generatedSourceCount": 3451,
+      "staticBinaryCount": 3451
+    },
+    {
+      "field": "metadataUsages",
+      "generatedSourceCount": 0,
+      "staticBinaryCount": 0
+    },
+    {
+      "field": "reversePInvokeWrappers",
+      "generatedSourceCount": 2,
+      "staticBinaryCount": 2
+    },
+    {
+      "field": "genericMethodPointers",
+      "generatedSourceCount": 17106,
+      "staticBinaryCount": 17106
+    },
+    {
+      "field": "invokerPointers",
+      "generatedSourceCount": 3944,
+      "staticBinaryCount": 3944
+    },
+    {
+      "field": "unresolvedVirtualCallPointers",
+      "generatedSourceCount": 652,
+      "staticBinaryCount": 652
+    },
+    {
+      "field": "interopData",
+      "generatedSourceCount": 351,
+      "staticBinaryCount": 351
+    },
+    {
+      "field": "windowsRuntimeFactoryTable",
+      "generatedSourceCount": 0,
+      "staticBinaryCount": 0
+    },
+    {
+      "field": "codeGenModules",
+      "generatedSourceCount": 51,
+      "staticBinaryCount": 51
+    }
+  ],
+  "sourceInputs": [
+    {
+      "sourcePath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\probe\\Unity\\Library\\Bee\\artifacts\\WinPlayerBuildProgram\\il2cppOutput\\cpp\\Il2CppMetadataRegistration.c",
+      "snapshotPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\registration-validation\\Il2CppMetadataRegistration.c",
+      "sha256": "5886a4ff9e38cadb03caae2cac224dea3638420791aff8a28e074e9f08298905"
+    },
+    {
+      "sourcePath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\probe\\Unity\\Library\\Bee\\artifacts\\WinPlayerBuildProgram\\il2cppOutput\\cpp\\Il2CppCodeRegistration.cpp",
+      "snapshotPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\registration-validation\\Il2CppCodeRegistration.cpp",
+      "sha256": "6ceafe8c2cb6b4d105a2cc6cbb87a635efaad9c84495cec9be523ed431bd430f"
+    }
+  ],
+  "probeReport": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\registration-probe.json",
+    "sha256": "9125f8a4080e713f861d4c58cd4452e93778a86b237829814aa847fbfa23c356"
+  },
+  "unitTests": {
+    "command": "python -m unittest discover -s tools -p test_inspect_registration.py -v",
+    "passed": 5
+  },
+  "limitations": [
+    "Counts and offline PE address relationships validated; no original game code executed or replacement compatibility established."
+  ]
+}

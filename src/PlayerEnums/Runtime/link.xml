@@ -1,0 +1,10 @@
+<linker>
+  <assembly fullname="PlayerEnums" preserve="all" />
+  <assembly fullname="mscorlib">
+    <type fullname="System.Attribute" preserve="nothing">
+      <method name="get_TypeId" />
+      <method name="Match" />
+      <method name="IsDefaultAttribute" />
+    </type>
+  </assembly>
+</linker>
