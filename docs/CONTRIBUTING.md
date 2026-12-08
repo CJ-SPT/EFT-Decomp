@@ -29,6 +29,6 @@ Source ownership manifests hash exact file bytes. `.gitattributes` preserves tho
 
 ## Commit a milestone
 
-Commit a coherent, verified recovery or workspace improvement, update the roadmap, and push it to the repository. Use an annotated `milestone/<name>` tag for a useful checkpoint. Describe the resulting behavior and relevant validation in the commit message.
+Commit a coherent, verified recovery or workspace improvement, update the roadmap, and push it to the repository. Describe the resulting behavior and relevant validation in the commit message. Create tags only when the user explicitly requests one.
 
 The README explains purpose, navigation and usage. Coverage belongs in the roadmap and member ledger; milestone history belongs in Git. Game binaries, extracted DLLs, build output and local caches stay outside commits.

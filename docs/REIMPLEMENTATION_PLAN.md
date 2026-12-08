@@ -90,7 +90,7 @@ Main remains mixed: 35 reviewed methods, 99,025 explicit unknown bodies and 4,94
 - Check declaration counts, project references, native/body mappings, generic signatures, enums and constants against the reference artifacts.
 - Preserve compiler-generated contracts and record known representational differences.
 - Update the roadmap/member ledger when source coverage changes. Put run details and verification evidence in `evidence/` or `out/`, not the README.
-- Commit and push verified milestones to [EFT-Decomp](https://github.com/CJ-SPT/EFT-Decomp); use Git history and annotated milestone tags for checkpoints. Keep original binaries, extracted DLLs and generated output local.
+- Commit and push verified milestones to [EFT-Decomp](https://github.com/CJ-SPT/EFT-Decomp). Create tags only at the user's explicit request. Keep original binaries, extracted DLLs and generated output local.
 
 **Completion gate:** the managed reconstruction covers the requested original code surface with readable source, original structural identities, traceable body status, and verified recovered logic. Required source work is incomplete while its declarations or bodies remain absent/unreviewed. A green build alone is not proof of code recovery.
 
