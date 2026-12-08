@@ -1,0 +1,1257 @@
+{
+  "schemaVersion": 1,
+  "assembly": "RenderStack",
+  "status": "managed-verified",
+  "scope": "Twenty-two concrete property preparation, interpolation and binding definitions. Two abstract declarations and one previously reviewed accessor are separately compared.",
+  "binary": {
+    "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+    "bytes": 129803232,
+    "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+  },
+  "metadata": {
+    "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+    "bytes": 26858220,
+    "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+  },
+  "nativeEvidence": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-volume-property-native.json",
+    "bytes": 471396,
+    "sha256": "63274d323ef0904c1e58cca3b4c67c866115e37956c71cbc4d2162962e19bf0b"
+  },
+  "proofTool": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_volume_property_recovery.py",
+    "bytes": 19064,
+    "sha256": "b59ab88e494b171438578c185d1af4ffccd686974c3432fa3edb39cd91119833"
+  },
+  "verificationInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-volume-property\\VerifyRenderStackVolumeProperty.csproj",
+      "bytes": 2382,
+      "sha256": "7b9d5303ba4518bbfb822e3caa45a07cfc34d742f0acbb0f9c932b8810796284"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-volume-property\\Program.cs",
+      "bytes": 19586,
+      "sha256": "b5970f03428817024eed5eb915e919bcb005085a78a81249dcb324f3703d9a26"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-volume-property\\Fixtures.cs",
+      "bytes": 3898,
+      "sha256": "feb38971908a11f1148a9e81325ec4b286181dae18d007d802a66799fb90b823"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+      "bytes": 543,
+      "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\Prepare-AnimationReferences.ps1",
+      "bytes": 5202,
+      "sha256": "be1a3f95d7cca47f821c9dca3e433b22bdca7cb02de914d44e63895fa944f242"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\recover_renderstack_volumes.py",
+      "bytes": 11602,
+      "sha256": "bb35268a970447cac641ac7b0196ded11d76cfc4848ca6a7b22a607a3821d69d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_volume_property_recovery.py",
+      "bytes": 19064,
+      "sha256": "b59ab88e494b171438578c185d1af4ffccd686974c3432fa3edb39cd91119833"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\RenderStackVolumeProperty.cs",
+      "bytes": 16162,
+      "sha256": "c4b7a3764a24f07d36ec8498ceb511ee3b8b6ddce40b60c23694fc176ad53c3c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
+      "bytes": 3111,
+      "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad"
+    }
+  ],
+  "actualSourceDependencies": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeParameter.cs",
+      "bytes": 11388,
+      "sha256": "2742e52183ecbb00bcea563d816f3ffe49fa4a36882a7433500165383485f14e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeLinearParameter.cs",
+      "bytes": 4450,
+      "sha256": "8126426a37b9b809369e67b3e0ad820d71d30ece69272664bb46a05b56498447"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeFloat.cs",
+      "bytes": 1710,
+      "sha256": "51c647449ecb0d744a3360f2171ef8e750cf5d1a410c0b96ad380ce87af82a4d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeChoice.cs",
+      "bytes": 5282,
+      "sha256": "87fb2228f78972e1c805a2d571c0a95b4e24a5d3a7f35e5443f9f7fed5ba0701"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeTime.cs",
+      "bytes": 5393,
+      "sha256": "da1c0322a7f79df67f93316bdda9039ba333d4d35eb3c9ebcc79e987af864ef4"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumePropertyMask.cs",
+      "bytes": 1681,
+      "sha256": "4578714d51a974ecce5039c49df9dc39bdb04576592c03c369a509787ad97667"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumePropertyState.cs",
+      "bytes": 18520,
+      "sha256": "15c574fdbe5478be7b0c32417b610148e5d981bf80e85ac458aaa8f1c06ebf81"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\RenderStackVolumeOperation.cs",
+      "bytes": 473,
+      "sha256": "aee09967b7dfbb2015d1df2b3de07bc64f33427b878b96e654021ffedc06ebd9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\VolumeValue.cs",
+      "bytes": 8138,
+      "sha256": "ecca669862aeb761062daf8eafb84ed23ac88ffbe4273a085da131f0afa7ccf6"
+    }
+  ],
+  "methods": [
+    {
+      "originalToken": "0x06000F5A",
+      "dummyToken": "0x06000F5A",
+      "methodIndex": 121755,
+      "typeDefinitionIndex": 19572,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeProperty/MissingDependencyException",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeProperty.cs",
+      "method": ".ctor",
+      "nativeBodies": [
+        {
+          "va": "0x184B46670",
+          "rva": "0x4B46670",
+          "fileOffset": 78925936,
+          "endExclusive": "0x184B46744",
+          "sha256": "34acee4ff2fdde2645aba11566bad8597652da3c7c34b14852ba7c9a59f203a0",
+          "ownerEntryVA": "0x184B46670",
+          "methodIndices": [
+            121755
+          ],
+          "mappingCount": 1
+        }
+      ],
+      "body": "RequiredType__BackingField = requiredType;",
+      "sourceBodyNormalizedSha256": "70f134619b6c6bed7db9d89fb17fce28be9e81d28aa5e1b016612a7b8f3887e9",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F5B",
+      "dummyToken": "0x06000F5B",
+      "methodIndex": 121756,
+      "typeDefinitionIndex": 19573,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeProperty/<>c__8`2",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeProperty.cs",
+      "method": ".cctor",
+      "nativeBodies": [
+        {
+          "va": "0x182D83A30",
+          "rva": "0x2D83A30",
+          "fileOffset": 47719472,
+          "endExclusive": "0x182D83B1C",
+          "sha256": "0c63f82f85a2fb2e5a209508764f54ea4275754f5cf4441d83541877896278ec",
+          "ownerEntryVA": "0x182D83A30",
+          "methodIndices": [
+            121756
+          ],
+          "mappingCount": 21
+        },
+        {
+          "va": "0x182D87D90",
+          "rva": "0x2D87D90",
+          "fileOffset": 47736720,
+          "endExclusive": "0x182D87EB1",
+          "sha256": "510731637aac9989d0cc03a0258a258b7d849c3d3d5dcac4a5032788f94936fa",
+          "ownerEntryVA": "0x182D87D90",
+          "methodIndices": [
+            121756,
+            121760
+          ],
+          "mappingCount": 2
+        }
+      ],
+      "body": "_003C_003E9 = new _003C_003Ec__8<TEffect, TValue>();",
+      "sourceBodyNormalizedSha256": "019d1eee0ed1fcfdb0d3a2d8347f96f2bf5a4edf0b27ae4bb6187e183535fc4c",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F5C",
+      "dummyToken": "0x06000F5C",
+      "methodIndex": 121757,
+      "typeDefinitionIndex": 19573,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeProperty/<>c__8`2",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeProperty.cs",
+      "method": ".ctor",
+      "nativeBodies": [
+        {
+          "va": "0x1806C2000",
+          "rva": "0x6C2000",
+          "fileOffset": 7080448,
+          "endExclusive": "0x1806C2003",
+          "sha256": "b6cbececf1b07e74f37d57710c68c31f0b92cb08d51093252b321b07542e177b",
+          "ownerEntryVA": "0x1806C2000",
+          "methodIndices": [
+            121747,
+            121753,
+            121757,
+            121761,
+            121763
+          ],
+          "mappingCount": 47
+        }
+      ],
+      "body": "",
+      "sourceBodyNormalizedSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F5D",
+      "dummyToken": "0x06000F5D",
+      "methodIndex": 121758,
+      "typeDefinitionIndex": 19573,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeProperty/<>c__8`2",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeProperty.cs",
+      "method": "<BindImageEffect>b__8_0",
+      "nativeBodies": [
+        {
+          "va": "0x182D8FFF0",
+          "rva": "0x2D8FFF0",
+          "fileOffset": 47770096,
+          "endExclusive": "0x182D9009B",
+          "sha256": "9f75d8131507c11cf563aab6b6aff2fb2a26b5595f3599fca11f880db261798f",
+          "ownerEntryVA": "0x182D8FFF0",
+          "methodIndices": [
+            121758
+          ],
+          "mappingCount": 22
+        }
+      ],
+      "body": "return typeof(TEffect).IsAssignableFrom(profile.EffectType);",
+      "sourceBodyNormalizedSha256": "8b9aba8b8253624a9ffa5e0020569042b11c5c65dd66456b32c69ead0c8568e5",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F5E",
+      "dummyToken": "0x06000F5E",
+      "methodIndex": 121759,
+      "typeDefinitionIndex": 19573,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeProperty/<>c__8`2",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeProperty.cs",
+      "method": "<BindImageEffect>b__8_1",
+      "nativeBodies": [
+        {
+          "va": "0x182D900A0",
+          "rva": "0x2D900A0",
+          "fileOffset": 47770272,
+          "endExclusive": "0x182D900CD",
+          "sha256": "3f01ed675b2b09bfdbdb9dd245e09a78982358a11202a06de0b82e2a5c7f88f6",
+          "ownerEntryVA": "0x182D900A0",
+          "methodIndices": [
+            121759
+          ],
+          "mappingCount": 22
+        }
+      ],
+      "body": "return camera.GetImageEffect<TEffect>();",
+      "sourceBodyNormalizedSha256": "a235b3b75cca3edc1ab7c2c5c3aad06d0ec2aa0b7290b83fa9039d72c5d301c3",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F5F",
+      "dummyToken": "0x06000F5F",
+      "methodIndex": 121760,
+      "typeDefinitionIndex": 19574,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeProperty/<>c__9`2",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeProperty.cs",
+      "method": ".cctor",
+      "nativeBodies": [
+        {
+          "va": "0x182D87D90",
+          "rva": "0x2D87D90",
+          "fileOffset": 47736720,
+          "endExclusive": "0x182D87EB1",
+          "sha256": "510731637aac9989d0cc03a0258a258b7d849c3d3d5dcac4a5032788f94936fa",
+          "ownerEntryVA": "0x182D87D90",
+          "methodIndices": [
+            121756,
+            121760
+          ],
+          "mappingCount": 2
+        }
+      ],
+      "body": "_003C_003E9 = new _003C_003Ec__9<TRenderer, TValue>();",
+      "sourceBodyNormalizedSha256": "f55ceeecc6ce43c8ea3c21d285b6e3164609550b1c4e2813e383da7d53a7158d",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F60",
+      "dummyToken": "0x06000F60",
+      "methodIndex": 121761,
+      "typeDefinitionIndex": 19574,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeProperty/<>c__9`2",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeProperty.cs",
+      "method": ".ctor",
+      "nativeBodies": [
+        {
+          "va": "0x1806C2000",
+          "rva": "0x6C2000",
+          "fileOffset": 7080448,
+          "endExclusive": "0x1806C2003",
+          "sha256": "b6cbececf1b07e74f37d57710c68c31f0b92cb08d51093252b321b07542e177b",
+          "ownerEntryVA": "0x1806C2000",
+          "methodIndices": [
+            121747,
+            121753,
+            121757,
+            121761,
+            121763
+          ],
+          "mappingCount": 47
+        }
+      ],
+      "body": "",
+      "sourceBodyNormalizedSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F61",
+      "dummyToken": "0x06000F61",
+      "methodIndex": 121762,
+      "typeDefinitionIndex": 19574,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeProperty/<>c__9`2",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeProperty.cs",
+      "method": "<BindRenderer>b__9_0",
+      "nativeBodies": [
+        {
+          "va": "0x182D900D0",
+          "rva": "0x2D900D0",
+          "fileOffset": 47770320,
+          "endExclusive": "0x182D900FD",
+          "sha256": "268caaec29d8915d4604b7ae944b12fd3456efd8a0e65df5057ec3173d933226",
+          "ownerEntryVA": "0x182D900D0",
+          "methodIndices": [
+            121762
+          ],
+          "mappingCount": 1
+        }
+      ],
+      "body": "return camera.GetFeatureRenderer<TRenderer>();",
+      "sourceBodyNormalizedSha256": "cd489c6657a9ac9b5acc337da65c27bceb88a5d2f33d07ce3f762474d4a58424",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F62",
+      "dummyToken": "0x06000F62",
+      "methodIndex": 121763,
+      "typeDefinitionIndex": 19575,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeProperty/<>c__DisplayClass16_0`2",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeProperty.cs",
+      "method": ".ctor",
+      "nativeBodies": [
+        {
+          "va": "0x1806C2000",
+          "rva": "0x6C2000",
+          "fileOffset": 7080448,
+          "endExclusive": "0x1806C2003",
+          "sha256": "b6cbececf1b07e74f37d57710c68c31f0b92cb08d51093252b321b07542e177b",
+          "ownerEntryVA": "0x1806C2000",
+          "methodIndices": [
+            121747,
+            121753,
+            121757,
+            121761,
+            121763
+          ],
+          "mappingCount": 47
+        }
+      ],
+      "body": "",
+      "sourceBodyNormalizedSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F63",
+      "dummyToken": "0x06000F63",
+      "methodIndex": 121764,
+      "typeDefinitionIndex": 19575,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeProperty/<>c__DisplayClass16_0`2",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeProperty.cs",
+      "method": "<BindCameras>b__0",
+      "nativeBodies": [
+        {
+          "va": "0x182D9DBB0",
+          "rva": "0x2D9DBB0",
+          "fileOffset": 47826352,
+          "endExclusive": "0x182D9DE1F",
+          "sha256": "c4334d3b0fad8e7589976d0cbee24e288cb0d2c3d28bed33a703071f95ebf2a2",
+          "ownerEntryVA": "0x182D9DBB0",
+          "methodIndices": [
+            121764
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182D9DE20",
+          "rva": "0x2D9DE20",
+          "fileOffset": 47826976,
+          "endExclusive": "0x182D9E08F",
+          "sha256": "26e50c6b2d0197e262abef3ee443e1c2b93adc575dbc6888910361eaa3b032d0",
+          "ownerEntryVA": "0x182D9DE20",
+          "methodIndices": [
+            121764
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182D9E090",
+          "rva": "0x2D9E090",
+          "fileOffset": 47827600,
+          "endExclusive": "0x182D9E2FF",
+          "sha256": "58452b4006696dc18c470e6065055304313fb2eb387878de1ca6a4b7b7d876ce",
+          "ownerEntryVA": "0x182D9E090",
+          "methodIndices": [
+            121764
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182D9E300",
+          "rva": "0x2D9E300",
+          "fileOffset": 47828224,
+          "endExclusive": "0x182D9E56F",
+          "sha256": "c31ebe3bac8ac82c6a0cd3ccc4fc845a4795d48cc4c36c104b8e0ea1e9a05238",
+          "ownerEntryVA": "0x182D9E300",
+          "methodIndices": [
+            121764
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182D9E570",
+          "rva": "0x2D9E570",
+          "fileOffset": 47828848,
+          "endExclusive": "0x182D9E7DF",
+          "sha256": "1ceae7c1d8a8701cad9758f1cde2876cb8acf016975f21ca69ec4702f7465010",
+          "ownerEntryVA": "0x182D9E570",
+          "methodIndices": [
+            121764
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182D9E7E0",
+          "rva": "0x2D9E7E0",
+          "fileOffset": 47829472,
+          "endExclusive": "0x182D9EA4F",
+          "sha256": "90445151afa881746ad427126336a1fefd43046ef1a3bbd7c96cff2a2ca8f17c",
+          "ownerEntryVA": "0x182D9E7E0",
+          "methodIndices": [
+            121764
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182D9EA50",
+          "rva": "0x2D9EA50",
+          "fileOffset": 47830096,
+          "endExclusive": "0x182D9ECBF",
+          "sha256": "fa0936f17a1d3462a98401653faef2a42aac0c597a3bcfb2dff89df21be5ce47",
+          "ownerEntryVA": "0x182D9EA50",
+          "methodIndices": [
+            121764
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182D9ECC0",
+          "rva": "0x2D9ECC0",
+          "fileOffset": 47830720,
+          "endExclusive": "0x182D9EF2F",
+          "sha256": "e303002c364bd4df495232fc08168f13de90ad624f8ec6f5b3cf44de9edacf20",
+          "ownerEntryVA": "0x182D9ECC0",
+          "methodIndices": [
+            121764
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182D9EF30",
+          "rva": "0x2D9EF30",
+          "fileOffset": 47831344,
+          "endExclusive": "0x182D9F19F",
+          "sha256": "1ba615a9605b110675ee7a4312c7a987092cf790191ac0fb6647093f894df8de",
+          "ownerEntryVA": "0x182D9EF30",
+          "methodIndices": [
+            121764
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182D9F1A0",
+          "rva": "0x2D9F1A0",
+          "fileOffset": 47831968,
+          "endExclusive": "0x182D9F40F",
+          "sha256": "c5af73a287230dac4a857aac1acdce7c6731a997e1ad155ec9c387f32be807aa",
+          "ownerEntryVA": "0x182D9F1A0",
+          "methodIndices": [
+            121764
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182D9F410",
+          "rva": "0x2D9F410",
+          "fileOffset": 47832592,
+          "endExclusive": "0x182D9F67F",
+          "sha256": "435e0f26be1a08cb6ee54ae2d37c9dfc76de8bf8fb4a725a1ee55632b32c960a",
+          "ownerEntryVA": "0x182D9F410",
+          "methodIndices": [
+            121764
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182D9F680",
+          "rva": "0x2D9F680",
+          "fileOffset": 47833216,
+          "endExclusive": "0x182D9F8EF",
+          "sha256": "a7f1ab94b7f29d45367a0c22221a0efbb345d83b2e5ca3ff564f132de8576c2e",
+          "ownerEntryVA": "0x182D9F680",
+          "methodIndices": [
+            121764
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182D9F8F0",
+          "rva": "0x2D9F8F0",
+          "fileOffset": 47833840,
+          "endExclusive": "0x182D9FB5F",
+          "sha256": "53e6bc993ed182e4846a0e1df2263717128f656569a4c0be2b597ddce6209d66",
+          "ownerEntryVA": "0x182D9F8F0",
+          "methodIndices": [
+            121764
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182D9FB60",
+          "rva": "0x2D9FB60",
+          "fileOffset": 47834464,
+          "endExclusive": "0x182D9FDCF",
+          "sha256": "aeaba8aa6115e8069e10f15356a55d9a7f403f27bc3993c182b98207d8273403",
+          "ownerEntryVA": "0x182D9FB60",
+          "methodIndices": [
+            121764
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182D9FDD0",
+          "rva": "0x2D9FDD0",
+          "fileOffset": 47835088,
+          "endExclusive": "0x182DA003F",
+          "sha256": "58382bb81336023d542181ee8bfecf41192a1a03f7fdb7c656c474a3bccc48e5",
+          "ownerEntryVA": "0x182D9FDD0",
+          "methodIndices": [
+            121764
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182DA0040",
+          "rva": "0x2DA0040",
+          "fileOffset": 47835712,
+          "endExclusive": "0x182DA02AF",
+          "sha256": "919f5e8638be8ac4956cf7b83451732d3153553800c3d94478dcfbfee41ebf7c",
+          "ownerEntryVA": "0x182DA0040",
+          "methodIndices": [
+            121764
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182DA02B0",
+          "rva": "0x2DA02B0",
+          "fileOffset": 47836336,
+          "endExclusive": "0x182DA051F",
+          "sha256": "f2790ef2ca463e591080509ce768ca4e504916198161f46a2a77f510008d6d2c",
+          "ownerEntryVA": "0x182DA02B0",
+          "methodIndices": [
+            121764
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182DA0520",
+          "rva": "0x2DA0520",
+          "fileOffset": 47836960,
+          "endExclusive": "0x182DA078F",
+          "sha256": "e3effc52ec3ddcb9c66906823046fb610f201067d799ce7458ef6fa90ac4db64",
+          "ownerEntryVA": "0x182DA0520",
+          "methodIndices": [
+            121764
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182DA0790",
+          "rva": "0x2DA0790",
+          "fileOffset": 47837584,
+          "endExclusive": "0x182DA09FF",
+          "sha256": "4666cad6d1044def18b0e7a26f866f34cef566ff10fc7a8cc7c2c808a73ccc21",
+          "ownerEntryVA": "0x182DA0790",
+          "methodIndices": [
+            121764
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182DA0A00",
+          "rva": "0x2DA0A00",
+          "fileOffset": 47838208,
+          "endExclusive": "0x182DA0C6F",
+          "sha256": "67192667ba3ba763e857e7f3e65b3640a5f7dc10744c03d8006a19a0f4375e1e",
+          "ownerEntryVA": "0x182DA0A00",
+          "methodIndices": [
+            121764
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182DA0C70",
+          "rva": "0x2DA0C70",
+          "fileOffset": 47838832,
+          "endExclusive": "0x182DA0EDF",
+          "sha256": "be3d782a51e668bea006a3a2149a435eb777092289d7fc984107ab526ec36158",
+          "ownerEntryVA": "0x182DA0C70",
+          "methodIndices": [
+            121764
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182DA0EE0",
+          "rva": "0x2DA0EE0",
+          "fileOffset": 47839456,
+          "endExclusive": "0x182DA118A",
+          "sha256": "9348ccb51cfc65a4f984ac06cc49c1dc375b68b74be9b9118e78d24fbbc5a75a",
+          "ownerEntryVA": "0x182DA0EE0",
+          "methodIndices": [
+            121764
+          ],
+          "mappingCount": 1
+        }
+      ],
+      "body": "foreach (CameraRenderer camera in renderStack.Renderers)\n{\n    TOwner owner = find(camera);\n    if (owner != null)\n    {\n        values.Add(select(owner));\n    }\n}",
+      "sourceBodyNormalizedSha256": "998341f19af3139ea58a71603912e4559e3a3860d8cc04a43639863ed2e1f961",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F4B",
+      "dummyToken": "0x06000F4B",
+      "methodIndex": 121740,
+      "typeDefinitionIndex": 19576,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeProperty",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeProperty.cs",
+      "method": "get_Parameters",
+      "nativeBodies": [
+        {
+          "va": "0x184B46240",
+          "rva": "0x4B46240",
+          "fileOffset": 78924864,
+          "endExclusive": "0x184B46251",
+          "sha256": "9e37fbe047ea245752911de9858d1072355214a6f8a1397ed04b7cf1d3a2fa53",
+          "ownerEntryVA": "0x184B46240",
+          "methodIndices": [
+            121740
+          ],
+          "mappingCount": 1
+        }
+      ],
+      "body": "return _parameters ?? PrepareParameters();",
+      "sourceBodyNormalizedSha256": "a32b8239c07fc68e8f225bbed6034f5e6f0759489ea0bcc20f12f5298b0c531f",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F4C",
+      "dummyToken": "0x06000F4C",
+      "methodIndex": 121741,
+      "typeDefinitionIndex": 19576,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeProperty",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeProperty.cs",
+      "method": "get_Fields",
+      "nativeBodies": [
+        {
+          "va": "0x184B46260",
+          "rva": "0x4B46260",
+          "fileOffset": 78924896,
+          "endExclusive": "0x184B46390",
+          "sha256": "5260c4e92d3400ddf1d6d2abda5cd2c1d9c8b634e116b0b7407e7856b46c0c78",
+          "ownerEntryVA": "0x184B46260",
+          "methodIndices": [
+            121741
+          ],
+          "mappingCount": 1
+        }
+      ],
+      "body": "VolumeParameter[] parameters = Parameters;\nuint overrides = 0, add = 0, discrete = 0;\nfor (int i = 0; i < parameters.Length; i++)\n{\n    VolumeParameter parameter = parameters[i];\n    if (parameter.Override)\n    {\n        uint bit = 1u << i;\n        bool choice = parameter.IsChoice;\n        overrides |= bit;\n        if (choice)\n        {\n            discrete |= bit;\n        }\n        else if (parameter.Operation == RenderStackVolumeOperation.Add)\n        {\n            add |= bit;\n        }\n    }\n}\nreturn new VolumePropertyMask(overrides, add, discrete);",
+      "sourceBodyNormalizedSha256": "b1d0dbdbae0fcfdd0945c3624d91a06b3c00c3d462ce33bf842fc215313fac38",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F4F",
+      "dummyToken": "0x06000F4F",
+      "methodIndex": 121744,
+      "typeDefinitionIndex": 19576,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeProperty",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeProperty.cs",
+      "method": "BindValue",
+      "nativeBodies": [
+        {
+          "va": "0x182C76CC0",
+          "rva": "0x2C76CC0",
+          "fileOffset": 46618304,
+          "endExclusive": "0x182C76DE9",
+          "sha256": "af8b3cdae98c37cf6208ea92ac7afd831b0f685faa1ad04fcb9634f21bec4850",
+          "ownerEntryVA": "0x182C76CC0",
+          "methodIndices": [
+            121744
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182C76DF0",
+          "rva": "0x2C76DF0",
+          "fileOffset": 46618608,
+          "endExclusive": "0x182C76F19",
+          "sha256": "e02427917ed6bc856ad60d9c8328285bb697c0d1efc8e7eb16914caaf2f8592a",
+          "ownerEntryVA": "0x182C76DF0",
+          "methodIndices": [
+            121744
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182C76F20",
+          "rva": "0x2C76F20",
+          "fileOffset": 46618912,
+          "endExclusive": "0x182C77049",
+          "sha256": "5ca26636e95c22566e8ebcf2085c7e34154954cf91711831097509286d6d4108",
+          "ownerEntryVA": "0x182C76F20",
+          "methodIndices": [
+            121744
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182C77050",
+          "rva": "0x2C77050",
+          "fileOffset": 46619216,
+          "endExclusive": "0x182C77179",
+          "sha256": "3b0103ca9d34475382599f3b0cec33fb5756fbd7b35af8af4fe67f7e512584e4",
+          "ownerEntryVA": "0x182C77050",
+          "methodIndices": [
+            121744
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182C77180",
+          "rva": "0x2C77180",
+          "fileOffset": 46619520,
+          "endExclusive": "0x182C772A9",
+          "sha256": "1a1b703d37261eb52123a50b16fd4264fe79ee0b3fca33102f114fb4bbbf2e8e",
+          "ownerEntryVA": "0x182C77180",
+          "methodIndices": [
+            121744
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182C772B0",
+          "rva": "0x2C772B0",
+          "fileOffset": 46619824,
+          "endExclusive": "0x182C773D9",
+          "sha256": "36ffcebe33316ad2732380019d17c3eb57073a2005c6266b63bb5c7321dcb032",
+          "ownerEntryVA": "0x182C772B0",
+          "methodIndices": [
+            121744
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182C773E0",
+          "rva": "0x2C773E0",
+          "fileOffset": 46620128,
+          "endExclusive": "0x182C77509",
+          "sha256": "0a21b1576ec5e84f1014ff4e8b0176c3c99987705371437572a58da1a904f4c9",
+          "ownerEntryVA": "0x182C773E0",
+          "methodIndices": [
+            121744
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182C77510",
+          "rva": "0x2C77510",
+          "fileOffset": 46620432,
+          "endExclusive": "0x182C775BD",
+          "sha256": "2344694047ab1b9c484b0463739b27eb337dbe594680b7e51f3f11fc090d087a",
+          "ownerEntryVA": "0x182C77510",
+          "methodIndices": [
+            121744
+          ],
+          "mappingCount": 1
+        }
+      ],
+      "body": "var state = new VolumePropertyState(this);\nstate.Add(value, resolve);\nreturn state;",
+      "sourceBodyNormalizedSha256": "5f562683073457f5ebf13674e52c0363ebb9eb9bfcdea9d672f8849a7fa8d3be",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F50",
+      "dummyToken": "0x06000F50",
+      "methodIndex": 121745,
+      "typeDefinitionIndex": 19576,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeProperty",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeProperty.cs",
+      "method": "BindImageEffect",
+      "nativeBodies": [
+        {
+          "va": "0x182C764E0",
+          "rva": "0x2C764E0",
+          "fileOffset": 46616288,
+          "endExclusive": "0x182C76559",
+          "sha256": "5414fb33f9feaa8b9efbff4c9a1cb410bb260d64bbb1b9ce487b8b70898c4dbc",
+          "ownerEntryVA": "0x182C764E0",
+          "methodIndices": [
+            121745
+          ],
+          "mappingCount": 21
+        },
+        {
+          "va": "0x182C76810",
+          "rva": "0x2C76810",
+          "fileOffset": 46617104,
+          "endExclusive": "0x182C76889",
+          "sha256": "4eccb7073b8f8ac9e28098babaa8c3905e0df4cf77c28b855620322a71c7121a",
+          "ownerEntryVA": "0x182C76810",
+          "methodIndices": [
+            121745
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182C7667C",
+          "rva": "0x2C7667C",
+          "fileOffset": 46616700,
+          "endExclusive": "0x182C76805",
+          "sha256": "527802c16d9e4e1fa4d1962a8776876fd4f961f7f197b342f6fb81f954d6fe01",
+          "ownerEntryVA": "0x182C764E0",
+          "methodIndices": [
+            121745
+          ],
+          "mappingCount": 21
+        },
+        {
+          "va": "0x182C76559",
+          "rva": "0x2C76559",
+          "fileOffset": 46616409,
+          "endExclusive": "0x182C7667C",
+          "sha256": "3986b690e7698cfe887eb4b16ecf930539eaab1904587f18dc0d719be4c994ce",
+          "ownerEntryVA": "0x182C764E0",
+          "methodIndices": [
+            121745
+          ],
+          "mappingCount": 21
+        },
+        {
+          "va": "0x182C769AC",
+          "rva": "0x2C769AC",
+          "fileOffset": 46617516,
+          "endExclusive": "0x182C76B36",
+          "sha256": "9b6ff8c5dbb0c300950279106d8e7b8138950090cd3400ea467a4f5a07bb37da",
+          "ownerEntryVA": "0x182C76810",
+          "methodIndices": [
+            121745
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182C76889",
+          "rva": "0x2C76889",
+          "fileOffset": 46617225,
+          "endExclusive": "0x182C769AC",
+          "sha256": "fd4a16530da2a1f43b12d725a2142fac06691e851d462dccedcb7068aec80409",
+          "ownerEntryVA": "0x182C76810",
+          "methodIndices": [
+            121745
+          ],
+          "mappingCount": 1
+        }
+      ],
+      "body": "IEnumerable<ImageEffectProfileBase> profiles = stack.Profile.ImageEffects;\nvar predicate = _003C_003Ec__8<TEffect, TValue>._003C_003E9__8_0\n    ??= _003C_003Ec__8<TEffect, TValue>._003C_003E9._003CBindImageEffect_003Eb__8_0;\nif (profiles == null)\n{\n    throw new ArgumentNullException(\"source\");\n}\nbool present = false;\nforeach (ImageEffectProfileBase profile in profiles)\n{\n    if (predicate(profile))\n    {\n        present = true;\n        break;\n    }\n}\nif (!present)\n{\n    throw new MissingDependencyException(typeof(TEffect));\n}\nvar find = _003C_003Ec__8<TEffect, TValue>._003C_003E9__8_1\n    ??= _003C_003Ec__8<TEffect, TValue>._003C_003E9._003CBindImageEffect_003Eb__8_1;\nreturn BindCameras(stack, find, select, resolve);",
+      "sourceBodyNormalizedSha256": "7cdb811e77b1fcc9136f042c7fd68e7ffcf046ca1f49251c29be0c6d421ad584",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F51",
+      "dummyToken": "0x06000F51",
+      "methodIndex": 121746,
+      "typeDefinitionIndex": 19576,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeProperty",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeProperty.cs",
+      "method": "BindRenderer",
+      "nativeBodies": [
+        {
+          "va": "0x182C76B40",
+          "rva": "0x2C76B40",
+          "fileOffset": 46617920,
+          "endExclusive": "0x182C76BAF",
+          "sha256": "570247132210790a7c7c3f8cf15a8dc87cbf432279517934a8d44d7030d43143",
+          "ownerEntryVA": "0x182C76B40",
+          "methodIndices": [
+            121746
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182C76C1F",
+          "rva": "0x2C76C1F",
+          "fileOffset": 46618143,
+          "endExclusive": "0x182C76CBA",
+          "sha256": "94f82e9ff02458034796626145123dd3a003f42c8cda06a7f2403f59f28c2e9a",
+          "ownerEntryVA": "0x182C76B40",
+          "methodIndices": [
+            121746
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182C76BAF",
+          "rva": "0x2C76BAF",
+          "fileOffset": 46618031,
+          "endExclusive": "0x182C76C1F",
+          "sha256": "e13cac0747bf28ca50bd0ba6aaa13120b094a974aef3077f632047cece676b97",
+          "ownerEntryVA": "0x182C76B40",
+          "methodIndices": [
+            121746
+          ],
+          "mappingCount": 1
+        }
+      ],
+      "body": "var find = _003C_003Ec__9<TRenderer, TValue>._003C_003E9__9_0\n    ??= _003C_003Ec__9<TRenderer, TValue>._003C_003E9._003CBindRenderer_003Eb__9_0;\nreturn BindCameras(stack, find, select, resolve);",
+      "sourceBodyNormalizedSha256": "655f521648cd11148f6f0781eb748247cc7033fb6970850c547e021fb87641ec",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F52",
+      "dummyToken": "0x06000F52",
+      "methodIndex": 121747,
+      "typeDefinitionIndex": 19576,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeProperty",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeProperty.cs",
+      "method": "UnityEngine.ISerializationCallbackReceiver.OnBeforeSerialize",
+      "nativeBodies": [
+        {
+          "va": "0x1806C2000",
+          "rva": "0x6C2000",
+          "fileOffset": 7080448,
+          "endExclusive": "0x1806C2003",
+          "sha256": "b6cbececf1b07e74f37d57710c68c31f0b92cb08d51093252b321b07542e177b",
+          "ownerEntryVA": "0x1806C2000",
+          "methodIndices": [
+            121747,
+            121753,
+            121757,
+            121761,
+            121763
+          ],
+          "mappingCount": 47
+        }
+      ],
+      "body": "",
+      "sourceBodyNormalizedSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F53",
+      "dummyToken": "0x06000F53",
+      "methodIndex": 121748,
+      "typeDefinitionIndex": 19576,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeProperty",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeProperty.cs",
+      "method": "UnityEngine.ISerializationCallbackReceiver.OnAfterDeserialize",
+      "nativeBodies": [
+        {
+          "va": "0x180DFA340",
+          "rva": "0xDFA340",
+          "fileOffset": 14650688,
+          "endExclusive": "0x180DFA392",
+          "sha256": "b7165728273b9b4313f4e184d80bc002faff8fd59f53823e49253d04ac193783",
+          "ownerEntryVA": "0x180DFA340",
+          "methodIndices": [
+            121748
+          ],
+          "mappingCount": 1
+        }
+      ],
+      "body": "_parameters = null;",
+      "sourceBodyNormalizedSha256": "90829996906fdb02694b4a832064af56c3f82850c3f158415950f2080cdf5dc8",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F54",
+      "dummyToken": "0x06000F54",
+      "methodIndex": 121749,
+      "typeDefinitionIndex": 19576,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeProperty",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeProperty.cs",
+      "method": "PrepareParameters",
+      "nativeBodies": [
+        {
+          "va": "0x184B46390",
+          "rva": "0x4B46390",
+          "fileOffset": 78925200,
+          "endExclusive": "0x184B46540",
+          "sha256": "44b6546226d8b1dc27c86abd13247e5a67dfff764343718a6d4028903e229db4",
+          "ownerEntryVA": "0x184B46390",
+          "methodIndices": [
+            121749
+          ],
+          "mappingCount": 1
+        }
+      ],
+      "body": "VolumeParameter[] parameters = GetParameters();\nif (parameters == null || parameters.Length == 0 || parameters.Length > 32)\n{\n    throw new InvalidOperationException(\"Volume property \" + GetType().Name + \" must contain between 1 and 32 fields\");\n}\nfor (int i = 0; i < parameters.Length; i++)\n{\n    if (parameters[i] == null)\n    {\n        throw new InvalidOperationException(string.Format(\"Volume property {0} has a missing parameter at index {1}\", GetType().Name, i));\n    }\n    parameters[i].Index = i;\n}\n_parameters = parameters;\nreturn parameters;",
+      "sourceBodyNormalizedSha256": "ade14942673b65ad29b7b4de77b796ad4bd825feb7b8504dd4c3bebd764ddeff",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F55",
+      "dummyToken": "0x06000F55",
+      "methodIndex": 121750,
+      "typeDefinitionIndex": 19576,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeProperty",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeProperty.cs",
+      "method": "Lerp",
+      "nativeBodies": [
+        {
+          "va": "0x184B46540",
+          "rva": "0x4B46540",
+          "fileOffset": 78925632,
+          "endExclusive": "0x184B4666C",
+          "sha256": "00d01860a7decbaa9b3aa6aa6ae8832cde1a9e58f0ed85633f03905f66ef0cdf",
+          "ownerEntryVA": "0x184B46540",
+          "methodIndices": [
+            121750
+          ],
+          "mappingCount": 1
+        }
+      ],
+      "body": "VolumeParameter[] parameters = Parameters;\nVolumeParameter[] from = start?.Parameters;\nVolumeParameter[] to = end?.Parameters;\nbool changed = false;\nfor (int i = 0; i < parameters.Length; i++)\n{\n    changed |= parameters[i].Lerp(from == null ? null : from[i], to == null ? null : to[i], t);\n}\nreturn changed;",
+      "sourceBodyNormalizedSha256": "2f5f7aeb2a08cb52e1a5c61066ce0c9790d68b5e1a3e108038912b050a123f38",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F56",
+      "dummyToken": "0x06000F56",
+      "methodIndex": 121751,
+      "typeDefinitionIndex": 19576,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeProperty",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeProperty.cs",
+      "method": "RequireFeature",
+      "nativeBodies": [
+        {
+          "va": "0x182C775C0",
+          "rva": "0x2C775C0",
+          "fileOffset": 46620608,
+          "endExclusive": "0x182C7768E",
+          "sha256": "26ee31515683400505c09f80035b4a505bcfdf10aeb4a46dcf3f5f3a3c12fc50",
+          "ownerEntryVA": "0x182C775C0",
+          "methodIndices": [
+            121751
+          ],
+          "mappingCount": 1
+        }
+      ],
+      "body": "T feature = renderStack.GetFeature<T>();\nif (feature != null)\n{\n    return feature;\n}\nthrow new MissingDependencyException(typeof(T));",
+      "sourceBodyNormalizedSha256": "3e45c6804d1c95ab4ae16c3152ed52998eb3a8f0f78373009f7d42085c2ab92a",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F57",
+      "dummyToken": "0x06000F57",
+      "methodIndex": 121752,
+      "typeDefinitionIndex": 19576,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeProperty",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeProperty.cs",
+      "method": "BindCameras",
+      "nativeBodies": [
+        {
+          "va": "0x182C76110",
+          "rva": "0x2C76110",
+          "fileOffset": 46615312,
+          "endExclusive": "0x182C76315",
+          "sha256": "a44226989217868e19d56eee6a67baaa483c3c6911fdfeb084b3ee1a10d9fd1d",
+          "ownerEntryVA": "0x182C76110",
+          "methodIndices": [
+            121752
+          ],
+          "mappingCount": 21
+        },
+        {
+          "va": "0x182C76320",
+          "rva": "0x2C76320",
+          "fileOffset": 46615840,
+          "endExclusive": "0x182C764DE",
+          "sha256": "f9e04fc9d5dca0ea351dc9cf4010c42a6107a1fa00e63b999fb6ecd70d505062",
+          "ownerEntryVA": "0x182C76320",
+          "methodIndices": [
+            121752
+          ],
+          "mappingCount": 1
+        }
+      ],
+      "body": "var closure = new _003C_003Ec__DisplayClass16_0<TOwner, TValue>();\nclosure.find = find;\nclosure.select = select;\nvar state = new VolumePropertyState(this);\nstate.Add(resolve, closure._003CBindCameras_003Eb__0);\nstate.Bind(stack);\nreturn state;",
+      "sourceBodyNormalizedSha256": "9969e7406c0442fd53f7863463bd1ff93395ee7f83b0fcfe364953b731ba1c99",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F58",
+      "dummyToken": "0x06000F58",
+      "methodIndex": 121753,
+      "typeDefinitionIndex": 19576,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeProperty",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeProperty.cs",
+      "method": ".ctor",
+      "nativeBodies": [
+        {
+          "va": "0x1806C2000",
+          "rva": "0x6C2000",
+          "fileOffset": 7080448,
+          "endExclusive": "0x1806C2003",
+          "sha256": "b6cbececf1b07e74f37d57710c68c31f0b92cb08d51093252b321b07542e177b",
+          "ownerEntryVA": "0x1806C2000",
+          "methodIndices": [
+            121747,
+            121753,
+            121757,
+            121761,
+            121763
+          ],
+          "mappingCount": 47
+        }
+      ],
+      "body": "",
+      "sourceBodyNormalizedSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "managed-verified"
+    }
+  ],
+  "sourceFiles": [
+    {
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeProperty.cs",
+      "sha256": "c4b7a3764a24f07d36ec8498ceb511ee3b8b6ddce40b60c23694fc176ad53c3c"
+    }
+  ],
+  "managedVerification": {
+    "project": "tools/verify-renderstack-volume-property/VerifyRenderStackVolumeProperty.csproj",
+    "runs": [
+      {
+        "configuration": "Release",
+        "status": "passed",
+        "checks": 218,
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-volume-property\\final\\Release.log",
+          "bytes": 43,
+          "sha256": "e7df9eda7f67b254d9ead92cfd36a8b4f8705ba5377c0352e91f8fd68af72b67"
+        }
+      },
+      {
+        "configuration": "Debug",
+        "status": "passed",
+        "checks": 218,
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-volume-property\\final\\Debug.log",
+          "bytes": 43,
+          "sha256": "e7df9eda7f67b254d9ead92cfd36a8b4f8705ba5377c0352e91f8fd68af72b67"
+        }
+      }
+    ],
+    "boundaryFixtures": "Actual property, state, parameter and value source executes together. Explicit profile/camera/registry/interface and Unity value/attribute fixtures provide controllable boundary calls, not engine implementations."
+  },
+  "contractComparison": {
+    "status": "passed",
+    "scope": "All 25 method signatures/flags/defaults/constraints, owned fields/properties/interfaces and generic constraints; compiler identifiers use the explicit rename table. No whole-type completion claim.",
+    "typeFlagRepresentationDifferences": [
+      {
+        "type": "RenderStackStructure.Volumes.RenderStackVolumeProperty/<>c__8`2",
+        "originalFlags": 1057027,
+        "sourceFlags": 8451,
+        "difference": "BeforeFieldInit differs because the generated scaffold retains an explicit static constructor for the separately tracked original method; original native cache initialization order is expressed explicitly."
+      },
+      {
+        "type": "RenderStackStructure.Volumes.RenderStackVolumeProperty/<>c__9`2",
+        "originalFlags": 1057027,
+        "sourceFlags": 8451,
+        "difference": "BeforeFieldInit differs because the generated scaffold retains an explicit static constructor for the separately tracked original method; original native cache initialization order is expressed explicitly."
+      }
+    ],
+    "methodsCompared": 25,
+    "concreteBodiesPromoted": 22,
+    "preservedAbstractDeclarations": 2,
+    "previousLeafAccessor": 1,
+    "retainedContracts": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-volume-property\\final\\selected-contracts.json",
+      "bytes": 87470,
+      "sha256": "c5d108d066e85f13e40ef744a10cd1e3aa19e7f39355f859f05ea0e24422f08a"
+    },
+    "identifierMapping": {
+      "_003C_003Ec__8`2": "<>c__8`2",
+      "_003C_003Ec__9`2": "<>c__9`2",
+      "_003C_003Ec__DisplayClass16_0`2": "<>c__DisplayClass16_0`2",
+      "_003CBindImageEffect_003Eb__8_0": "<BindImageEffect>b__8_0",
+      "_003CBindImageEffect_003Eb__8_1": "<BindImageEffect>b__8_1",
+      "_003CBindRenderer_003Eb__9_0": "<BindRenderer>b__9_0",
+      "_003CBindCameras_003Eb__0": "<BindCameras>b__0",
+      "RequiredType__BackingField": "<RequiredType>k__BackingField",
+      "_003C_003E9": "<>9"
+    },
+    "readerTemplate": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
+      "bytes": 3111,
+      "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad"
+    },
+    "derivedReader": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-volume-property\\final\\read-selected-contracts.ps1",
+      "bytes": 3512,
+      "sha256": "d838499aafe89b010388799a7a4a62f08e79eea1e2fd5eb7f74ed1b2e7d303f2"
+    }
+  },
+  "representationRepairs": [
+    "Two generated escaped serialization method names restored to actual explicit interface implementations."
+  ],
+  "reviewDecisions": [
+    "Parameter factories must return 1..32 nonnull entries. Preparation updates indices in order before committing the cached array; duplicate parameter references are retained.",
+    "Fields reads Override, then virtual IsChoice, then Operation for linear values. Choice parameters contribute discrete but never additive bits.",
+    "Lerp prepares destination/start/end in order, permits null endpoints, visits all destination parameters with non-short-circuit flag accumulation and retains earlier effects on later failures.",
+    "Direct binding creates actual state then adds a value. Camera binding allocates closure before state, adds the collector before binding the stack, and preserves collection failures.",
+    "Image-effect binding explicitly enumerates assignable profile EffectTypes before collecting per-camera values, preserving original Any version checks and disposal rather than modern span shortcuts. Feature renderer binding defers lookup until collection.",
+    "Compiler-generated caches and closures retain observed allocation, assignment, enumeration and null/callback order."
+  ],
+  "limitations": [
+    "Original native client code was inspected as bytes, never executed; complete RenderStack compilation/rendering remains unestablished.",
+    "Camera/feature/profile operations execute only through explicit boundary fixtures. Their external implementations are not recovered by this slice.",
+    "Compiler-generated source identifiers and preexisting explicit static constructor representation remain documented; arbitrary allocation exhaustion and GC write barriers are not executed.",
+    "All generic definitions are counted once regardless of registered specialization count; unsupported target AOT/runtime behavior remains outside managed execution."
+  ]
+}

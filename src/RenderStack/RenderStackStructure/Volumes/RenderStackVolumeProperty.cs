@@ -1,4 +1,4 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// MIXED GAME SOURCE. Reviewed volume-property methods and native leaves; abstract declarations retain their contracts.
 // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
@@ -41,8 +41,11 @@ public abstract class RenderStackVolumeProperty : ISerializationCallbackReceiver
         [Token(Token = "0x6000F5A")]
         [Address(RVA = "0x4B46670", Offset = "0x4B45070", VA = "0x184B46670")]
         public MissingDependencyException(Type requiredType)
+            : base(requiredType.Name + " is missing")
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000F5A token=0x6000F5A RVA=0x4B46670");
+            // Reimplemented token=0x06000F5A; native variants in evidence/renderstack-volume-property-native.json.
+            // Evidence: evidence/renderstack-volume-property-recovery.json.
+            RequiredType__BackingField = requiredType;
         }
     }
 
@@ -68,25 +71,32 @@ public abstract class RenderStackVolumeProperty : ISerializationCallbackReceiver
         [Token(Token = "0x6000F5B")]
         static _003C_003Ec__8()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000F5B token=0x6000F5B RVA=unavailable");
+            // Reimplemented token=0x06000F5B; native variants in evidence/renderstack-volume-property-native.json.
+            // Evidence: evidence/renderstack-volume-property-recovery.json.
+            _003C_003E9 = new _003C_003Ec__8<TEffect, TValue>();
         }
 
         [Token(Token = "0x6000F5C")]
         public _003C_003Ec__8()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000F5C token=0x6000F5C RVA=unavailable");
+            // Reimplemented token=0x06000F5C; native variants in evidence/renderstack-volume-property-native.json.
+            // Evidence: evidence/renderstack-volume-property-recovery.json.
         }
 
         [Token(Token = "0x6000F5D")]
         internal bool _003CBindImageEffect_003Eb__8_0(ImageEffectProfileBase profile)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000F5D token=0x6000F5D RVA=unavailable");
+            // Reimplemented token=0x06000F5D; native variants in evidence/renderstack-volume-property-native.json.
+            // Evidence: evidence/renderstack-volume-property-recovery.json.
+            return typeof(TEffect).IsAssignableFrom(profile.EffectType);
         }
 
         [Token(Token = "0x6000F5E")]
         internal TEffect _003CBindImageEffect_003Eb__8_1(CameraRenderer camera)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000F5E token=0x6000F5E RVA=unavailable");
+            // Reimplemented token=0x06000F5E; native variants in evidence/renderstack-volume-property-native.json.
+            // Evidence: evidence/renderstack-volume-property-recovery.json.
+            return camera.GetImageEffect<TEffect>();
         }
     }
 
@@ -108,19 +118,24 @@ public abstract class RenderStackVolumeProperty : ISerializationCallbackReceiver
         [Token(Token = "0x6000F5F")]
         static _003C_003Ec__9()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000F5F token=0x6000F5F RVA=unavailable");
+            // Reimplemented token=0x06000F5F; native variants in evidence/renderstack-volume-property-native.json.
+            // Evidence: evidence/renderstack-volume-property-recovery.json.
+            _003C_003E9 = new _003C_003Ec__9<TRenderer, TValue>();
         }
 
         [Token(Token = "0x6000F60")]
         public _003C_003Ec__9()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000F60 token=0x6000F60 RVA=unavailable");
+            // Reimplemented token=0x06000F60; native variants in evidence/renderstack-volume-property-native.json.
+            // Evidence: evidence/renderstack-volume-property-recovery.json.
         }
 
         [Token(Token = "0x6000F61")]
         internal TRenderer _003CBindRenderer_003Eb__9_0(CameraRenderer camera)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000F61 token=0x6000F61 RVA=unavailable");
+            // Reimplemented token=0x06000F61; native variants in evidence/renderstack-volume-property-native.json.
+            // Evidence: evidence/renderstack-volume-property-recovery.json.
+            return camera.GetFeatureRenderer<TRenderer>();
         }
     }
 
@@ -141,13 +156,23 @@ public abstract class RenderStackVolumeProperty : ISerializationCallbackReceiver
         [Token(Token = "0x6000F62")]
         public _003C_003Ec__DisplayClass16_0()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000F62 token=0x6000F62 RVA=unavailable");
+            // Reimplemented token=0x06000F62; native variants in evidence/renderstack-volume-property-native.json.
+            // Evidence: evidence/renderstack-volume-property-recovery.json.
         }
 
         [Token(Token = "0x6000F63")]
         internal void _003CBindCameras_003Eb__0(RenderStack renderStack, List<VolumeValue<TValue>> values)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000F63 token=0x6000F63 RVA=unavailable");
+            // Reimplemented token=0x06000F63; native variants in evidence/renderstack-volume-property-native.json.
+            // Evidence: evidence/renderstack-volume-property-recovery.json.
+            foreach (CameraRenderer camera in renderStack.Renderers)
+            {
+                TOwner owner = find(camera);
+                if (owner != null)
+                {
+                    values.Add(select(owner));
+                }
+            }
         }
     }
 
@@ -161,7 +186,12 @@ public abstract class RenderStackVolumeProperty : ISerializationCallbackReceiver
     {
         [Token(Token = "0x6000F4B")]
         [Address(RVA = "0x4B46240", Offset = "0x4B44C40", VA = "0x184B46240")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000F4B token=0x6000F4B RVA=0x4B46240"); }
+        get
+        {
+            // Reimplemented token=0x06000F4B; native variants in evidence/renderstack-volume-property-native.json.
+            // Evidence: evidence/renderstack-volume-property-recovery.json.
+            return _parameters ?? PrepareParameters();
+        }
     }
 
     [Token(Token = "0x1700065A")]
@@ -169,7 +199,34 @@ public abstract class RenderStackVolumeProperty : ISerializationCallbackReceiver
     {
         [Token(Token = "0x6000F4C")]
         [Address(RVA = "0x4B46260", Offset = "0x4B44C60", VA = "0x184B46260")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000F4C token=0x6000F4C RVA=0x4B46260"); }
+        get
+        {
+            // Reimplemented token=0x06000F4C; native variants in evidence/renderstack-volume-property-native.json.
+            // Evidence: evidence/renderstack-volume-property-recovery.json.
+            VolumeParameter[] parameters = Parameters;
+            uint overrides = 0,
+                add = 0,
+                discrete = 0;
+            for (int i = 0; i < parameters.Length; i++)
+            {
+                VolumeParameter parameter = parameters[i];
+                if (parameter.Override)
+                {
+                    uint bit = 1u << i;
+                    bool choice = parameter.IsChoice;
+                    overrides |= bit;
+                    if (choice)
+                    {
+                        discrete |= bit;
+                    }
+                    else if (parameter.Operation == RenderStackVolumeOperation.Add)
+                    {
+                        add |= bit;
+                    }
+                }
+            }
+            return new VolumePropertyMask(overrides, add, discrete);
+        }
     }
 
     [Token(Token = "0x6000F4D")]
@@ -182,7 +239,11 @@ public abstract class RenderStackVolumeProperty : ISerializationCallbackReceiver
     private protected VolumePropertyState BindValue<T>(VolumeValue<T> value, VolumePropertyState.Resolver<T> resolve)
         where T : struct, IEquatable<T>
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000F4F token=0x6000F4F RVA=unavailable");
+        // Reimplemented token=0x06000F4F; native variants in evidence/renderstack-volume-property-native.json.
+        // Evidence: evidence/renderstack-volume-property-recovery.json.
+        var state = new VolumePropertyState(this);
+        state.Add(value, resolve);
+        return state;
     }
 
     [Token(Token = "0x6000F50")]
@@ -194,7 +255,33 @@ public abstract class RenderStackVolumeProperty : ISerializationCallbackReceiver
         where TEffect : class, IImageEffect
         where TValue : struct, IEquatable<TValue>
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000F50 token=0x6000F50 RVA=unavailable");
+        // Reimplemented token=0x06000F50; native variants in evidence/renderstack-volume-property-native.json.
+        // Evidence: evidence/renderstack-volume-property-recovery.json.
+        IEnumerable<ImageEffectProfileBase> profiles = stack.Profile.ImageEffects;
+        var predicate = _003C_003Ec__8<TEffect, TValue>._003C_003E9__8_0 ??= _003C_003Ec__8<TEffect, TValue>
+            ._003C_003E9
+            ._003CBindImageEffect_003Eb__8_0;
+        if (profiles == null)
+        {
+            throw new ArgumentNullException("source");
+        }
+        bool present = false;
+        foreach (ImageEffectProfileBase profile in profiles)
+        {
+            if (predicate(profile))
+            {
+                present = true;
+                break;
+            }
+        }
+        if (!present)
+        {
+            throw new MissingDependencyException(typeof(TEffect));
+        }
+        var find = _003C_003Ec__8<TEffect, TValue>._003C_003E9__8_1 ??= _003C_003Ec__8<TEffect, TValue>
+            ._003C_003E9
+            ._003CBindImageEffect_003Eb__8_1;
+        return BindCameras(stack, find, select, resolve);
     }
 
     [Token(Token = "0x6000F51")]
@@ -206,42 +293,85 @@ public abstract class RenderStackVolumeProperty : ISerializationCallbackReceiver
         where TRenderer : class, IFeatureRenderer
         where TValue : struct, IEquatable<TValue>
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000F51 token=0x6000F51 RVA=unavailable");
+        // Reimplemented token=0x06000F51; native variants in evidence/renderstack-volume-property-native.json.
+        // Evidence: evidence/renderstack-volume-property-recovery.json.
+        var find = _003C_003Ec__9<TRenderer, TValue>._003C_003E9__9_0 ??= _003C_003Ec__9<TRenderer, TValue>
+            ._003C_003E9
+            ._003CBindRenderer_003Eb__9_0;
+        return BindCameras(stack, find, select, resolve);
     }
 
     [Token(Token = "0x6000F52")]
     [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000", Slot = "4")]
-    private void UnityEngine_002EISerializationCallbackReceiver_002EOnBeforeSerialize()
+    void ISerializationCallbackReceiver.OnBeforeSerialize()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000F52 token=0x6000F52 RVA=0x6C2000");
+        // Reimplemented token=0x06000F52; native variants in evidence/renderstack-volume-property-native.json.
+        // Evidence: evidence/renderstack-volume-property-recovery.json.
     }
 
     [Token(Token = "0x6000F53")]
     [Address(RVA = "0xDFA340", Offset = "0xDF8D40", VA = "0x180DFA340", Slot = "5")]
-    private void UnityEngine_002EISerializationCallbackReceiver_002EOnAfterDeserialize()
+    void ISerializationCallbackReceiver.OnAfterDeserialize()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000F53 token=0x6000F53 RVA=0xDFA340");
+        // Reimplemented token=0x06000F53; native variants in evidence/renderstack-volume-property-native.json.
+        // Evidence: evidence/renderstack-volume-property-recovery.json.
+        _parameters = null;
     }
 
     [Token(Token = "0x6000F54")]
     [Address(RVA = "0x4B46390", Offset = "0x4B44D90", VA = "0x184B46390")]
     internal VolumeParameter[] PrepareParameters()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000F54 token=0x6000F54 RVA=0x4B46390");
+        // Reimplemented token=0x06000F54; native variants in evidence/renderstack-volume-property-native.json.
+        // Evidence: evidence/renderstack-volume-property-recovery.json.
+        VolumeParameter[] parameters = GetParameters();
+        if (parameters == null || parameters.Length == 0 || parameters.Length > 32)
+        {
+            throw new InvalidOperationException("Volume property " + GetType().Name + " must contain between 1 and 32 fields");
+        }
+        for (int i = 0; i < parameters.Length; i++)
+        {
+            if (parameters[i] == null)
+            {
+                throw new InvalidOperationException(
+                    string.Format("Volume property {0} has a missing parameter at index {1}", GetType().Name, i)
+                );
+            }
+            parameters[i].Index = i;
+        }
+        _parameters = parameters;
+        return parameters;
     }
 
     [Token(Token = "0x6000F55")]
     [Address(RVA = "0x4B46540", Offset = "0x4B44F40", VA = "0x184B46540")]
     internal bool Lerp(RenderStackVolumeProperty start, RenderStackVolumeProperty end, float t)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000F55 token=0x6000F55 RVA=0x4B46540");
+        // Reimplemented token=0x06000F55; native variants in evidence/renderstack-volume-property-native.json.
+        // Evidence: evidence/renderstack-volume-property-recovery.json.
+        VolumeParameter[] parameters = Parameters;
+        VolumeParameter[] from = start?.Parameters;
+        VolumeParameter[] to = end?.Parameters;
+        bool changed = false;
+        for (int i = 0; i < parameters.Length; i++)
+        {
+            changed |= parameters[i].Lerp(from == null ? null : from[i], to == null ? null : to[i], t);
+        }
+        return changed;
     }
 
     [Token(Token = "0x6000F56")]
     protected T RequireFeature<T>(RenderStack renderStack)
         where T : class, IFeature
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000F56 token=0x6000F56 RVA=unavailable");
+        // Reimplemented token=0x06000F56; native variants in evidence/renderstack-volume-property-native.json.
+        // Evidence: evidence/renderstack-volume-property-recovery.json.
+        T feature = renderStack.GetFeature<T>();
+        if (feature != null)
+        {
+            return feature;
+        }
+        throw new MissingDependencyException(typeof(T));
     }
 
     [Token(Token = "0x6000F57")]
@@ -254,13 +384,22 @@ public abstract class RenderStackVolumeProperty : ISerializationCallbackReceiver
         where TOwner : class
         where TValue : struct, IEquatable<TValue>
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000F57 token=0x6000F57 RVA=unavailable");
+        // Reimplemented token=0x06000F57; native variants in evidence/renderstack-volume-property-native.json.
+        // Evidence: evidence/renderstack-volume-property-recovery.json.
+        var closure = new _003C_003Ec__DisplayClass16_0<TOwner, TValue>();
+        closure.find = find;
+        closure.select = select;
+        var state = new VolumePropertyState(this);
+        state.Add(resolve, closure._003CBindCameras_003Eb__0);
+        state.Bind(stack);
+        return state;
     }
 
     [Token(Token = "0x6000F58")]
     [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
     protected RenderStackVolumeProperty()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000F58 token=0x6000F58 RVA=0x6C2000");
+        // Reimplemented token=0x06000F58; native variants in evidence/renderstack-volume-property-native.json.
+        // Evidence: evidence/renderstack-volume-property-recovery.json.
     }
 }

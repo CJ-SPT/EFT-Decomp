@@ -1,0 +1,998 @@
+{
+  "schemaVersion": 1,
+  "assembly": "RenderStack",
+  "status": "managed-verified",
+  "validationStatus": "passed",
+  "scope": "Twenty-six selected FastBoundingSearch methods, including scalar/SSE managed fallback search, updates, jobs and lifecycle. Two earlier leaf methods retain their separate proof; six intrinsic/dispatch members remain unknown.",
+  "binary": {
+    "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+    "bytes": 129803232,
+    "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+  },
+  "metadata": {
+    "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+    "bytes": 26858220,
+    "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+  },
+  "nativeEvidence": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-bounding-search-native.json",
+    "bytes": 1160632,
+    "sha256": "2fb485092341097db01f106417dc2598efe98798ab3dc595a2bfaf6895ac4399"
+  },
+  "proofTool": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_bounding_search_recovery.py",
+    "bytes": 21315,
+    "sha256": "81fa25f59c73ca1a65d42675456c6046506573541032ad8ee95117ec3f4580a6"
+  },
+  "sourcePublisher": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\recover_renderstack_bounding_search.py",
+    "bytes": 9676,
+    "sha256": "0c094803bd35033453da52cb5d902b81fd446a21d8dfefd33c77b6aa6d4dbd0f"
+  },
+  "methods": [
+    {
+      "originalToken": "0x06001A22",
+      "dummyToken": "0x06001A22",
+      "methodIndex": 124515,
+      "typeDefinitionIndex": 20002,
+      "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/WideAxis",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/WideAxis",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
+      "method": ".ctor",
+      "signature": "[Address(RVA = \"0x4A8AF70\", Offset = \"0x4A89970\", VA = \"0x184A8AF70\")]\n        public unsafe WideAxis(float* min, float* max, float point)",
+      "nativeRva": "0x4A8AF70",
+      "nativeBodies": [
+        {
+          "va": "0x184A8AF70",
+          "rva": "0x4A8AF70",
+          "fileOffset": 78158192,
+          "endExclusive": "0x184A8AF98",
+          "sha256": "d6a74e6bf9e7cc58ab86721cda7006d3bebebfca321c4f145ec44c841464be57"
+        }
+      ],
+      "body": "_min = min;\n            _max = max;\n            _point = new v256(point);",
+      "sourceBodyNormalizedSha256": "a3bb268a4d08249ed9b7c09552df632515ada98f0e68af80500a63a43fe834be",
+      "status": "managed-verified",
+      "behavior": "Store both stream pointers and broadcast the point into all eight float lanes using the original v256 constructor API."
+    },
+    {
+      "originalToken": "0x06001A24",
+      "dummyToken": "0x06001A24",
+      "methodIndex": 124517,
+      "typeDefinitionIndex": 20003,
+      "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/QueryJob",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/QueryJob",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
+      "method": "Execute",
+      "signature": "[Address(RVA = \"0x4A8AFA0\", Offset = \"0x4A899A0\", VA = \"0x184A8AFA0\", Slot = \"4\")]\n        public unsafe void Execute()",
+      "nativeRva": "0x4A8AFA0",
+      "nativeBodies": [
+        {
+          "va": "0x184A8AFA0",
+          "rva": "0x4A8AFA0",
+          "fileOffset": 78158240,
+          "endExclusive": "0x184A8AFE4",
+          "sha256": "3392a5493de94ea4e8182e6b46ce8e271d2d43083ac8d5b923343be0ab0fe539"
+        }
+      ],
+      "body": "*Hits.Count = Query(in Bounds, in Point, InverseMask, 0, GroupCount, Hits.Lanes, Hits.Indices);",
+      "sourceBodyNormalizedSha256": "1ab5d9584959651f8fdd9c2b93d9ff0cfbef92ddd3e06635901aa33877625328",
+      "status": "managed-verified",
+      "behavior": "Query the complete group range and publish count after query completion."
+    },
+    {
+      "originalToken": "0x06001A25",
+      "dummyToken": "0x06001A25",
+      "methodIndex": 124518,
+      "typeDefinitionIndex": 20004,
+      "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/ChunkJob",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/ChunkJob",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
+      "method": "Execute",
+      "signature": "[Address(RVA = \"0x4A8AFF0\", Offset = \"0x4A899F0\", VA = \"0x184A8AFF0\", Slot = \"4\")]\n        public unsafe void Execute(int chunk)",
+      "nativeRva": "0x4A8AFF0",
+      "nativeBodies": [
+        {
+          "va": "0x184A8AFF0",
+          "rva": "0x4A8AFF0",
+          "fileOffset": 78158320,
+          "endExclusive": "0x184A8B08B",
+          "sha256": "32d65035fa6458882c31df9089c7caf224bc11d6b758805a15e736341229420c"
+        }
+      ],
+      "body": "int start = unchecked(chunk * (PARALLEL_CHUNK_SIZE / 8));\n            int end = math.min(unchecked(start + PARALLEL_CHUNK_SIZE / 8), GroupCount);\n            int count = Query(in Bounds, in Point, InverseMask, start, end, Hits.Lanes, Hits.Indices + unchecked(start * 8));\n            Hits.FinishChunk(chunk, ChunkCount, count);",
+      "sourceBodyNormalizedSha256": "d6272db6c91f1f8c2b5ea1b0f5c138b1cc149938f8ada3b836592efd64d7b154",
+      "status": "managed-verified",
+      "behavior": "Query one 4096-group chunk into its 32768-index output partition, clamp last group to total groups and forward its count to the hit-writer completion callback."
+    },
+    {
+      "originalToken": "0x06001A2C",
+      "dummyToken": "0x06001A2C",
+      "methodIndex": 124525,
+      "typeDefinitionIndex": 20006,
+      "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.WriteAll_00001A0C$BurstDirectCall",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/WriteAll_00001A0C$BurstDirectCall",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
+      "method": "Invoke",
+      "signature": "[Address(RVA = \"0x4A8B420\", Offset = \"0x4A89E20\", VA = \"0x184A8B420\")]\n        public static unsafe void Invoke(in AabbStreams streams, Aabb* bounds, int count)",
+      "nativeRva": "0x4A8B420",
+      "nativeBodies": [
+        {
+          "va": "0x184A8B420",
+          "rva": "0x4A8B420",
+          "fileOffset": 78159392,
+          "endExclusive": "0x184A8B4B3",
+          "sha256": "899fd0b2a0a2f9fffe2231df1d67bf77334c78b3a39475d121391c7c6d9927f8"
+        },
+        {
+          "va": "0x184A8B59C",
+          "rva": "0x4A8B59C",
+          "fileOffset": 78159772,
+          "endExclusive": "0x184A8B5B1",
+          "sha256": "b149365538f900f9ab07429869b77b53a4faa390d2ad62ff0373ec747702844d"
+        },
+        {
+          "va": "0x184A8B4B3",
+          "rva": "0x4A8B4B3",
+          "fileOffset": 78159539,
+          "endExclusive": "0x184A8B59C",
+          "sha256": "c3d62b3a0750acf52ae477f9c67e63179079e6b94a58a194482b63df6a9443fa"
+        },
+        {
+          "va": "0x184A8B5B1",
+          "rva": "0x4A8B5B1",
+          "fileOffset": 78159793,
+          "endExclusive": "0x184A8B5B7",
+          "sha256": "61f4e2e008901c8e349291e16811f3ad01783acc52c737046707795b22c7a031"
+        }
+      ],
+      "body": "if (BurstCompiler.IsEnabled)\n            {\n                IntPtr pointer = GetFunctionPointer();\n                if (pointer != IntPtr.Zero)\n                {\n                    ((delegate* unmanaged[Cdecl]<in AabbStreams, Aabb*, int, void>)pointer)(in streams, bounds, count);\n                    return;\n                }\n            }\n            WriteAll_0024BurstManaged(in streams, bounds, count);",
+      "sourceBodyNormalizedSha256": "259ff2bba44d7ce04e6c7b07d8f3cbf57f7a18436c0eb3798916eba8cb30a789",
+      "status": "managed-verified",
+      "behavior": "When Burst is enabled, request a function pointer and invoke a nonzero Cdecl pointer; otherwise use the managed writer fallback. Pointer initialization remains explicitly unresolved."
+    },
+    {
+      "originalToken": "0x06001A33",
+      "dummyToken": "0x06001A33",
+      "methodIndex": 124532,
+      "typeDefinitionIndex": 20008,
+      "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.Query_00001A0D$BurstDirectCall",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/Query_00001A0D$BurstDirectCall",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
+      "method": "Invoke",
+      "signature": "[Address(RVA = \"0x4A8B9D0\", Offset = \"0x4A8A3D0\", VA = \"0x184A8B9D0\")]\n        public static unsafe int Invoke(\n            in AabbStreams bounds,\n            in float3 point,\n            int inverseMask,\n            int start,\n            int end,\n            ulong* lanes,\n            int* hits\n        )",
+      "nativeRva": "0x4A8B9D0",
+      "nativeBodies": [
+        {
+          "va": "0x184A8B9D0",
+          "rva": "0x4A8B9D0",
+          "fileOffset": 78160848,
+          "endExclusive": "0x184A8BADA",
+          "sha256": "4e0dbb20321ffcdc043393598e9d7cdfadf865784dd08a89cc0761f2b3b961d5"
+        }
+      ],
+      "body": "if (BurstCompiler.IsEnabled)\n            {\n                IntPtr pointer = GetFunctionPointer();\n                if (pointer != IntPtr.Zero)\n                {\n                    return ((delegate* unmanaged[Cdecl]<in AabbStreams, in float3, int, int, int, ulong*, int*, int>)pointer)(\n                        in bounds,\n                        in point,\n                        inverseMask,\n                        start,\n                        end,\n                        lanes,\n                        hits\n                    );\n                }\n            }\n            return Query_0024BurstManaged(in bounds, in point, inverseMask, start, end, lanes, hits);",
+      "sourceBodyNormalizedSha256": "e83fad411d2ac17af9778070d644229b803a4c4f5cdd297a6dd0020d24656972",
+      "status": "managed-verified",
+      "behavior": "When Burst is enabled, request a function pointer and invoke a nonzero Cdecl pointer; otherwise use the managed query fallback. Pointer initialization remains explicitly unresolved."
+    },
+    {
+      "originalToken": "0x06001A0C",
+      "dummyToken": "0x06001A0C",
+      "methodIndex": 124493,
+      "typeDefinitionIndex": 20009,
+      "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
+      "method": "get_Hits",
+      "signature": "[Address(RVA = \"0x1254FC0\", Offset = \"0x12539C0\", VA = \"0x181254FC0\")]\n        get",
+      "nativeRva": "0x1254FC0",
+      "nativeBodies": [
+        {
+          "va": "0x181254FC0",
+          "rva": "0x1254FC0",
+          "fileOffset": 19216832,
+          "endExclusive": "0x181254FCB",
+          "sha256": "e989e84970987bab5ec72f752bc3f6865a200a04ac9d27ae7b8643a453241aa7"
+        }
+      ],
+      "body": "return _hits.Indices;",
+      "sourceBodyNormalizedSha256": "b1f62047a8504517dfea3ef4d3cf70a1a9cd9f6ceaaf83932307758e6bc447f9",
+      "status": "managed-verified",
+      "behavior": "Return the existing hit-index array."
+    },
+    {
+      "originalToken": "0x06001A0D",
+      "dummyToken": "0x06001A0D",
+      "methodIndex": 124494,
+      "typeDefinitionIndex": 20009,
+      "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
+      "method": "get_HitsCount",
+      "signature": "[Address(RVA = \"0x4A89510\", Offset = \"0x4A87F10\", VA = \"0x184A89510\")]\n        get",
+      "nativeRva": "0x4A89510",
+      "nativeBodies": [
+        {
+          "va": "0x184A89510",
+          "rva": "0x4A89510",
+          "fileOffset": 78151440,
+          "endExclusive": "0x184A89517",
+          "sha256": "0dbaf169ae8bd6489dac4635b48cac59f7adc2bfa799578ef2ee14fa3a74ea68"
+        }
+      ],
+      "body": "return _hits.Count;",
+      "sourceBodyNormalizedSha256": "7a79b3962f65e07fee79db8bbfcbbe2ca56e48ffe2802675edc5be53d367e51d",
+      "status": "managed-verified",
+      "behavior": "Read the current hit count."
+    },
+    {
+      "originalToken": "0x06001A0E",
+      "dummyToken": "0x06001A0E",
+      "methodIndex": 124495,
+      "typeDefinitionIndex": 20009,
+      "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
+      "method": ".ctor",
+      "signature": "[Address(RVA = \"0x4A89520\", Offset = \"0x4A87F20\", VA = \"0x184A89520\")]\n    public FastBoundingSearch(\n        int capacity,\n        [Optional] [DefaultParameterValue(false)] bool inverseLogic,\n        [Optional] [MetadataOffset(Offset = \"0x1C3768\")] Allocator allocator\n    )",
+      "nativeRva": "0x4A89520",
+      "nativeBodies": [
+        {
+          "va": "0x184A89520",
+          "rva": "0x4A89520",
+          "fileOffset": 78151456,
+          "endExclusive": "0x184A8967D",
+          "sha256": "dd166c001ac28cff6990310c7566c9b989140ff67442cc2fa6978befc43f8d9b"
+        }
+      ],
+      "body": "_allocator = allocator;\n        _inverseLogic = inverseLogic;\n        _capacity = math.max(capacity, 64);\n        _padMin = inverseLogic ? -PadValue : PadValue;\n        _padMax = -_padMin;\n        _bounds = new AabbStreams(_capacity, allocator);\n        _hits = new SearchHits(_bounds.Stride, PARALLEL_CHUNK_SIZE, allocator);\n        _bounds.Fill(0, _bounds.Stride, _padMin, _padMax);\n        _count = 0;",
+      "sourceBodyNormalizedSha256": "1e680d686561b000010cd5a36ab9bbfc5fa8fd38d52ca532c9645319cbce3acc",
+      "status": "managed-verified",
+      "behavior": "Clamp logical capacity to at least sixty-four, select inverse-specific finite padding, allocate aligned bound streams and hit storage, fill padded storage and then initialize count to zero."
+    },
+    {
+      "originalToken": "0x06001A0F",
+      "dummyToken": "0x06001A0F",
+      "methodIndex": 124496,
+      "typeDefinitionIndex": 20009,
+      "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
+      "method": "Dispose",
+      "signature": "[Address(RVA = \"0x4A89680\", Offset = \"0x4A88080\", VA = \"0x184A89680\", Slot = \"4\")]\n    public void Dispose()",
+      "nativeRva": "0x4A89680",
+      "nativeBodies": [
+        {
+          "va": "0x184A89680",
+          "rva": "0x4A89680",
+          "fileOffset": 78151808,
+          "endExclusive": "0x184A896A4",
+          "sha256": "34a0a962be8d2dc91d0f1b639b467980aecec7c855c25d7aeefa2fc6a5df2bbe"
+        }
+      ],
+      "body": "_bounds.Dispose();\n        _hits.Dispose();",
+      "sourceBodyNormalizedSha256": "f8cc236d6829ae98ae0ecc613c949884a458ac1a96599728450e5577f098d62d",
+      "status": "managed-verified",
+      "behavior": "Dispose bound streams before hit storage."
+    },
+    {
+      "originalToken": "0x06001A10",
+      "dummyToken": "0x06001A10",
+      "methodIndex": 124497,
+      "typeDefinitionIndex": 20009,
+      "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
+      "method": "CopyTo",
+      "signature": "[Address(RVA = \"0x4A896B0\", Offset = \"0x4A880B0\", VA = \"0x184A896B0\")]\n    public void CopyTo(FastBoundingSearch dst)",
+      "nativeRva": "0x4A896B0",
+      "nativeBodies": [
+        {
+          "va": "0x184A896B0",
+          "rva": "0x4A896B0",
+          "fileOffset": 78151856,
+          "endExclusive": "0x184A896DA",
+          "sha256": "486af702467cb42eeebb952c1ee7823dbdfde2649cca3ab0c91a898b261ed4d6"
+        },
+        {
+          "va": "0x184A897C7",
+          "rva": "0x4A897C7",
+          "fileOffset": 78152135,
+          "endExclusive": "0x184A89859",
+          "sha256": "e25be562d7c71a797fb4c509196b92e6ed5b910a7307e1d12980faaac1e2cf7c"
+        },
+        {
+          "va": "0x184A896DA",
+          "rva": "0x4A896DA",
+          "fileOffset": 78151898,
+          "endExclusive": "0x184A897C7",
+          "sha256": "b47665cfff6b1d7c1a3cb56b1bc5064b7629aed174ad1638b45fd094a9fa8584"
+        }
+      ],
+      "body": "if (dst == null)\n        {\n            throw new ArgumentNullException(nameof(dst));\n        }\n        if (dst._capacity < _capacity)\n        {\n            throw new ArgumentException(\"Dest capacity too small\");\n        }\n        _bounds.CopyTo(dst._bounds, _count);\n        dst._bounds.Fill(_count, dst._count, dst._padMin, dst._padMax);\n        dst._count = _count;\n        _hits.CopyTo(dst._hits);",
+      "sourceBodyNormalizedSha256": "22911b9d25686fe6f5405136dffb2e90f202ded0e0a96c7970ba3409e821503d",
+      "status": "managed-verified",
+      "behavior": "Reject null destination and destination logical capacity smaller than source capacity. Copy active bounds, pad any prior destination tail, publish count and copy cached hits."
+    },
+    {
+      "originalToken": "0x06001A11",
+      "dummyToken": "0x06001A11",
+      "methodIndex": 124498,
+      "typeDefinitionIndex": 20009,
+      "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
+      "method": "Add",
+      "signature": "[Address(RVA = \"0x4A89860\", Offset = \"0x4A88260\", VA = \"0x184A89860\")]\n    public int Add(in float3 min, in float3 max)",
+      "nativeRva": "0x4A89860",
+      "nativeBodies": [
+        {
+          "va": "0x184A89860",
+          "rva": "0x4A89860",
+          "fileOffset": 78152288,
+          "endExclusive": "0x184A89940",
+          "sha256": "4ad36d476b938ed876400875fe4fbd4c7d3d9ba4770af0a8dd64ebb0c51ef243"
+        }
+      ],
+      "body": "if (_count >= _capacity)\n        {\n            return -1;\n        }\n        _bounds.Write(_count, min, max);\n        return _count++;",
+      "sourceBodyNormalizedSha256": "50bbdb84bed2edab6cbcf90efcbe2383d75f2139a97374f66e394622a6bb8563",
+      "status": "managed-verified",
+      "behavior": "Return negative one at capacity; otherwise write bounds before incrementing count and returning the old index."
+    },
+    {
+      "originalToken": "0x06001A12",
+      "dummyToken": "0x06001A12",
+      "methodIndex": 124499,
+      "typeDefinitionIndex": 20009,
+      "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
+      "method": "Set",
+      "signature": "[Address(RVA = \"0x4A89940\", Offset = \"0x4A88340\", VA = \"0x184A89940\")]\n    public bool Set(int index, in float3 min, in float3 max)",
+      "nativeRva": "0x4A89940",
+      "nativeBodies": [
+        {
+          "va": "0x184A89940",
+          "rva": "0x4A89940",
+          "fileOffset": 78152512,
+          "endExclusive": "0x184A89A12",
+          "sha256": "e653d0e99215b8e66ecbcf2b74af6552aeeff0d619587f2d245ede8fc20634f7"
+        }
+      ],
+      "body": "if ((uint)index >= (uint)_count)\n        {\n            return false;\n        }\n        _bounds.Write(index, min, max);\n        return true;",
+      "sourceBodyNormalizedSha256": "dc10a3a1eb0ad45a322af57351bfe46bdbb9b12e970236055a2062c47e48c423",
+      "status": "managed-verified",
+      "behavior": "Reject index outside unsigned count range, then update existing bounds without invalidating cached hits."
+    },
+    {
+      "originalToken": "0x06001A13",
+      "dummyToken": "0x06001A13",
+      "methodIndex": 124500,
+      "typeDefinitionIndex": 20009,
+      "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
+      "method": "SetAll",
+      "signature": "[Address(RVA = \"0x4A89A20\", Offset = \"0x4A88420\", VA = \"0x184A89A20\")]\n    public unsafe void SetAll(NativeArray<Aabb> bounds)",
+      "nativeRva": "0x4A89A20",
+      "nativeBodies": [
+        {
+          "va": "0x184A89A20",
+          "rva": "0x4A89A20",
+          "fileOffset": 78152736,
+          "endExclusive": "0x184A89B01",
+          "sha256": "80ff6a8a7a2d6d7e9800879ea5d149bd80132e382f0ca31817eda1cde1e4d8d4"
+        }
+      ],
+      "body": "if (bounds.Length > _capacity)\n        {\n            throw new ArgumentException(\"Bounds exceed search capacity\", nameof(bounds));\n        }\n        WriteAll(in _bounds, (Aabb*)bounds.GetUnsafeReadOnlyPtr(), bounds.Length);\n        _bounds.Fill(bounds.Length, _count, _padMin, _padMax);\n        _count = bounds.Length;",
+      "sourceBodyNormalizedSha256": "bd0f7f442749a032ed70a36611df582ae84c689d06cc36daaf3a866902963c37",
+      "status": "managed-verified",
+      "behavior": "Reject arrays exceeding logical capacity, transpose through WriteAll, pad removed tail and publish count. Preserve stale cached hits."
+    },
+    {
+      "originalToken": "0x06001A14",
+      "dummyToken": "0x06001A14",
+      "methodIndex": 124501,
+      "typeDefinitionIndex": 20009,
+      "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
+      "method": "RemoveAt",
+      "signature": "[Address(RVA = \"0x4A89B10\", Offset = \"0x4A88510\", VA = \"0x184A89B10\")]\n    public bool RemoveAt(int index)",
+      "nativeRva": "0x4A89B10",
+      "nativeBodies": [
+        {
+          "va": "0x184A89B10",
+          "rva": "0x4A89B10",
+          "fileOffset": 78152976,
+          "endExclusive": "0x184A89B22",
+          "sha256": "afd2f61be649545d746be43d3b48f0b510dd761d77a235aa6f7f8c2c4205e304"
+        },
+        {
+          "va": "0x184A89BAA",
+          "rva": "0x4A89BAA",
+          "fileOffset": 78153130,
+          "endExclusive": "0x184A89BB2",
+          "sha256": "a530ad1182e2019dc6b057c308e677335421e174475cd6c7137400b2981b039f"
+        },
+        {
+          "va": "0x184A89B22",
+          "rva": "0x4A89B22",
+          "fileOffset": 78152994,
+          "endExclusive": "0x184A89BAA",
+          "sha256": "1e53e9c209fa43efe909b52c29be0a21a39ca5e5cb1e5ad719ca8ef254c85b5b"
+        }
+      ],
+      "body": "if ((uint)index >= (uint)_count)\n        {\n            return false;\n        }\n        int last = unchecked(_count - 1);\n        _bounds.Move(index, last);\n        _bounds.Fill(last, _count, _padMin, _padMax);\n        _count = last;\n        return true;",
+      "sourceBodyNormalizedSha256": "0c73f8be006ae69e146dd4852dcdaebe49f07574b0dd52963545aaa6953f6a02",
+      "status": "managed-verified",
+      "behavior": "Reject invalid unsigned index; move the final record into its slot, pad the old final slot and decrement count."
+    },
+    {
+      "originalToken": "0x06001A15",
+      "dummyToken": "0x06001A15",
+      "methodIndex": 124502,
+      "typeDefinitionIndex": 20009,
+      "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
+      "method": "Clear",
+      "signature": "[Address(RVA = \"0x4A89BC0\", Offset = \"0x4A885C0\", VA = \"0x184A89BC0\")]\n    public void Clear()",
+      "nativeRva": "0x4A89BC0",
+      "nativeBodies": [
+        {
+          "va": "0x184A89BC0",
+          "rva": "0x4A89BC0",
+          "fileOffset": 78153152,
+          "endExclusive": "0x184A89BFE",
+          "sha256": "1f4a9393a02e1144883fc625b70a11a3199a73b8236bc7e6a32827fa9a383bb6"
+        }
+      ],
+      "body": "_bounds.Fill(0, _bounds.Stride, _padMin, _padMax);\n        _count = 0;",
+      "sourceBodyNormalizedSha256": "c1752ea63c1a01758dd851a1de217d9f256d9674246547fe6e24e4fdb47c1839",
+      "status": "managed-verified",
+      "behavior": "Pad the entire stream stride and set count to zero, preserving cached hits."
+    },
+    {
+      "originalToken": "0x06001A16",
+      "dummyToken": "0x06001A16",
+      "methodIndex": 124503,
+      "typeDefinitionIndex": 20009,
+      "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
+      "method": "GetResults",
+      "signature": "[Address(RVA = \"0x4A89C00\", Offset = \"0x4A88600\", VA = \"0x184A89C00\")]\n    public NativeSlice<int> GetResults()",
+      "nativeRva": "0x4A89C00",
+      "nativeBodies": [
+        {
+          "va": "0x184A89C00",
+          "rva": "0x4A89C00",
+          "fileOffset": 78153216,
+          "endExclusive": "0x184A89C90",
+          "sha256": "39e2e842af15810307088f9341a1d133975d4acca65c316e06545c65db02e16e"
+        }
+      ],
+      "body": "return _hits.Results;",
+      "sourceBodyNormalizedSha256": "2c6576d91242bf90bdf7a51e706730dac126df58862f43600cf96e860964c48e",
+      "status": "managed-verified",
+      "behavior": "Return the existing result slice prefix."
+    },
+    {
+      "originalToken": "0x06001A17",
+      "dummyToken": "0x06001A17",
+      "methodIndex": 124504,
+      "typeDefinitionIndex": 20009,
+      "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
+      "method": "Find",
+      "signature": "[Address(RVA = \"0x4A89C90\", Offset = \"0x4A88690\", VA = \"0x184A89C90\")]\n    public unsafe NativeSlice<int> Find(float3 point)",
+      "nativeRva": "0x4A89C90",
+      "nativeBodies": [
+        {
+          "va": "0x184A89C90",
+          "rva": "0x4A89C90",
+          "fileOffset": 78153360,
+          "endExclusive": "0x184A89DCD",
+          "sha256": "0b8007b103e812455d8e2a51b4c237204c2766aa93ab0a289020c6dc4ec552e6"
+        }
+      ],
+      "body": "if (_count == 0)\n        {\n            _hits.Count = 0;\n        }\n        else\n        {\n            SearchHits.Writer writer = _hits.GetWriter();\n            *writer.Count = Query(in _bounds, in point, InverseMask, 0, GroupCount, writer.Lanes, writer.Indices);\n        }\n        return GetResults();",
+      "sourceBodyNormalizedSha256": "b32042736f63ccbb0a9c8f0186585555db22358af6cc14d6b82eeca67a8ff419",
+      "status": "managed-verified",
+      "behavior": "Clear hit count for empty searches; otherwise reset writer chunk completion, query padded groups and publish hit count after query, then return the result view."
+    },
+    {
+      "originalToken": "0x06001A18",
+      "dummyToken": "0x06001A18",
+      "methodIndex": 124505,
+      "typeDefinitionIndex": 20009,
+      "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
+      "method": "ScheduleFind",
+      "signature": "[Address(RVA = \"0x4A89DD0\", Offset = \"0x4A887D0\", VA = \"0x184A89DD0\")]\n    public JobHandle ScheduleFind(float3 point, [Optional] JobHandle dep)",
+      "nativeRva": "0x4A89DD0",
+      "nativeBodies": [
+        {
+          "va": "0x184A89DD0",
+          "rva": "0x4A89DD0",
+          "fileOffset": 78153680,
+          "endExclusive": "0x184A89EDB",
+          "sha256": "b171e8a7d290c45b546d21ccd3706a1b3fd20b3c33edc5e66d0ba7a6ad610d0e"
+        },
+        {
+          "va": "0x184A8A051",
+          "rva": "0x4A8A051",
+          "fileOffset": 78154321,
+          "endExclusive": "0x184A8A1D3",
+          "sha256": "4e87d7a714bf8cf7147aa445eced234947e21328d065bc07a93d7e06d52b6502"
+        },
+        {
+          "va": "0x184A89EDB",
+          "rva": "0x4A89EDB",
+          "fileOffset": 78153947,
+          "endExclusive": "0x184A8A051",
+          "sha256": "a988429523e1f0a39ebd1e6ca25d8d40b3f9e06d32cb7c147cc526689a77bee5"
+        },
+        {
+          "va": "0x184A8A1EA",
+          "rva": "0x4A8A1EA",
+          "fileOffset": 78154730,
+          "endExclusive": "0x184A8A201",
+          "sha256": "c80a3cbdb72460e3bb5caddc64a08cdca800d98e6cc5f02d28b6089a7c73e036"
+        },
+        {
+          "va": "0x184A8A1D3",
+          "rva": "0x4A8A1D3",
+          "fileOffset": 78154707,
+          "endExclusive": "0x184A8A1EA",
+          "sha256": "2e01d64a10f835e0fdcfc5162e0238e10b23eb41ff0b1858d867df4509b2b9e7"
+        }
+      ],
+      "body": "if (_count == 0)\n        {\n            _hits.Count = 0;\n            return dep;\n        }\n        SearchHits.Writer writer = _hits.GetWriter();\n        if (_count < PARALLEL_MIN)\n        {\n            QueryJob job = new QueryJob\n            {\n                Bounds = _bounds,\n                Point = point,\n                InverseMask = InverseMask,\n                GroupCount = GroupCount,\n                Hits = writer,\n            };\n            return job.Schedule(dep);\n        }\n        int chunks = unchecked(_count + PARALLEL_CHUNK_SIZE - 1) / PARALLEL_CHUNK_SIZE;\n        ChunkJob chunkJob = new ChunkJob\n        {\n            Bounds = _bounds,\n            Point = point,\n            InverseMask = InverseMask,\n            GroupCount = GroupCount,\n            ChunkCount = chunks,\n            Hits = writer,\n        };\n        return chunkJob.Schedule(chunks, 1, dep);",
+      "sourceBodyNormalizedSha256": "0638986a7dc1a01e18749d22bf664d1e0c5a4dd9576cb3dbf074a605ac9f35c2",
+      "status": "managed-verified",
+      "behavior": "Empty searches clear hits and return the incoming dependency. Otherwise schedule one job below 65536 items or 32768-item chunks at and above it, with batch size one."
+    },
+    {
+      "originalToken": "0x06001A19",
+      "dummyToken": "0x06001A19",
+      "methodIndex": 124506,
+      "typeDefinitionIndex": 20009,
+      "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
+      "method": "ResizeIfNeeded",
+      "signature": "[Address(RVA = \"0x4A8A210\", Offset = \"0x4A88C10\", VA = \"0x184A8A210\")]\n    public static bool ResizeIfNeeded(FastBoundingSearch search, int requiredCapacity, out FastBoundingSearch outSearch)",
+      "nativeRva": "0x4A8A210",
+      "nativeBodies": [
+        {
+          "va": "0x184A8A210",
+          "rva": "0x4A8A210",
+          "fileOffset": 78154768,
+          "endExclusive": "0x184A8A2BE",
+          "sha256": "a32d7e6b09da29980bbb81d0ad2c89f42a6abe1991373fa84096a16e587ce3a9"
+        },
+        {
+          "va": "0x184A8A490",
+          "rva": "0x4A8A490",
+          "fileOffset": 78155408,
+          "endExclusive": "0x184A8A542",
+          "sha256": "18edbd9840b0c13792d0cab1a7d78b4764059eea0b8fc5e4b7bd211f7de17e54"
+        },
+        {
+          "va": "0x184A8A2BE",
+          "rva": "0x4A8A2BE",
+          "fileOffset": 78154942,
+          "endExclusive": "0x184A8A338",
+          "sha256": "30cfe4fe91af0e797146fc34d17875f595d2d56c3bef13b9e29dfc9d3df38f86"
+        },
+        {
+          "va": "0x184A8A338",
+          "rva": "0x4A8A338",
+          "fileOffset": 78155064,
+          "endExclusive": "0x184A8A394",
+          "sha256": "b033b667e9dc58b61aec2d7b07f1c68202bcca848dfabfe596381ceed61b7349"
+        },
+        {
+          "va": "0x184A8A394",
+          "rva": "0x4A8A394",
+          "fileOffset": 78155156,
+          "endExclusive": "0x184A8A490",
+          "sha256": "4ff1c180b5f3264e783fe50a6ecf27a451b25ed30b63581efce9c606575dbcc7"
+        }
+      ],
+      "body": "outSearch = null;\n        if (search._capacity >= requiredCapacity)\n        {\n            return false;\n        }\n        int capacity = math.max(unchecked(search._capacity * 2), requiredCapacity);\n        outSearch = new FastBoundingSearch(capacity, search._inverseLogic, search._allocator);\n        search.CopyTo(outSearch);\n        search.Dispose();\n        return true;",
+      "sourceBodyNormalizedSha256": "cdc05acf62cacac75b450fca7641b1dd09d04028c3cea46ccbfde7b71d75fedb",
+      "status": "managed-verified",
+      "behavior": "Publish null output before capacity test. Grow to max(required, wrapped doubled capacity), publish new instance before copying, preserve allocator/inverse mode, copy old data and hits, then dispose the old instance."
+    },
+    {
+      "originalToken": "0x06001A1A",
+      "dummyToken": "0x06001A1A",
+      "methodIndex": 124507,
+      "typeDefinitionIndex": 20009,
+      "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
+      "method": "get_GroupCount",
+      "signature": "[Address(RVA = \"0x4A8A550\", Offset = \"0x4A88F50\", VA = \"0x184A8A550\")]\n        get",
+      "nativeRva": "0x4A8A550",
+      "nativeBodies": [
+        {
+          "va": "0x184A8A550",
+          "rva": "0x4A8A550",
+          "fileOffset": 78155600,
+          "endExclusive": "0x184A8A55A",
+          "sha256": "8271efc1ba7cd52e660049f9f7caba0854c82a0f2f9589a51b708a007b1b8fe1"
+        }
+      ],
+      "body": "return unchecked(_count + 7) >> 3;",
+      "sourceBodyNormalizedSha256": "6a94673d4911a5ce292e46060acc4708a7c63eef888194d5872f4b1beef165a9",
+      "status": "managed-verified",
+      "behavior": "Return arithmetic right shift by three of wrapped count plus seven."
+    },
+    {
+      "originalToken": "0x06001A1B",
+      "dummyToken": "0x06001A1B",
+      "methodIndex": 124508,
+      "typeDefinitionIndex": 20009,
+      "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
+      "method": "get_InverseMask",
+      "signature": "[Address(RVA = \"0x4A8A560\", Offset = \"0x4A88F60\", VA = \"0x184A8A560\")]\n        get",
+      "nativeRva": "0x4A8A560",
+      "nativeBodies": [
+        {
+          "va": "0x184A8A560",
+          "rva": "0x4A8A560",
+          "fileOffset": 78155616,
+          "endExclusive": "0x184A8A56C",
+          "sha256": "bb751eb0b621603e89c19b2fad90cbcdb132ef395291d14a7d456c3a44c7f585"
+        }
+      ],
+      "body": "return _inverseLogic ? 255 : 0;",
+      "sourceBodyNormalizedSha256": "d84bf1513ac8319174ce32f1fd412e3233da396dbf0ccd7bf5b94458c9dc307d",
+      "status": "managed-verified",
+      "behavior": "Return 255 for any true inverse flag, otherwise zero."
+    },
+    {
+      "originalToken": "0x06001A1C",
+      "dummyToken": "0x06001A1C",
+      "methodIndex": 124509,
+      "typeDefinitionIndex": 20009,
+      "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
+      "method": "WriteAll",
+      "signature": "[Address(RVA = \"0x4A8A570\", Offset = \"0x4A88F70\", VA = \"0x184A8A570\")]\n    [BurstCompile]\n    [MonoPInvokeCallback(typeof(RenderStackStructure_002ECore_002ECollections_002EWriteAll_00001A0C_0024PostfixBurstDelegate))]\n    private static unsafe void WriteAll(in AabbStreams streams, Aabb* bounds, int count)",
+      "nativeRva": "0x4A8A570",
+      "nativeBodies": [
+        {
+          "va": "0x184A8A570",
+          "rva": "0x4A8A570",
+          "fileOffset": 78155632,
+          "endExclusive": "0x184A8A606",
+          "sha256": "be04ee6b31d073f42b921b461ac4af26730826160559f5cd87c2ece556d7b2be"
+        },
+        {
+          "va": "0x184A8A701",
+          "rva": "0x4A8A701",
+          "fileOffset": 78156033,
+          "endExclusive": "0x184A8A711",
+          "sha256": "92a1d8099551e2e51530e601b81681f7192add885dd6d09f29bcd047454db51e"
+        },
+        {
+          "va": "0x184A8A606",
+          "rva": "0x4A8A606",
+          "fileOffset": 78155782,
+          "endExclusive": "0x184A8A701",
+          "sha256": "0bc5e6b228bc4711d26f60a970405d1cd6984e6898196583ff26e1fef598c99a"
+        },
+        {
+          "va": "0x184A8A711",
+          "rva": "0x4A8A711",
+          "fileOffset": 78156049,
+          "endExclusive": "0x184A8A717",
+          "sha256": "3d78075eedc74cb2abcd0b065899175e6d7980539527dbbd173161f2eecdd3e5"
+        }
+      ],
+      "body": "WriteAll_00001A0C_0024BurstDirectCall.Invoke(in streams, bounds, count);",
+      "sourceBodyNormalizedSha256": "e919218a764337d4872fbc97ca70b633e53eb3c7d76c58c9e0b01db00a9710d5",
+      "status": "managed-verified",
+      "behavior": "Forward through the retained Burst direct-call dispatcher; its function-pointer initialization helpers remain unknown."
+    },
+    {
+      "originalToken": "0x06001A1D",
+      "dummyToken": "0x06001A1D",
+      "methodIndex": 124510,
+      "typeDefinitionIndex": 20009,
+      "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
+      "method": "Query",
+      "signature": "[Address(RVA = \"0x4A8A720\", Offset = \"0x4A89120\", VA = \"0x184A8A720\")]\n    [BurstCompile(FloatMode = FloatMode.Fast, FloatPrecision = FloatPrecision.Low, OptimizeFor = OptimizeFor.Performance)]\n    [MonoPInvokeCallback(typeof(RenderStackStructure_002ECore_002ECollections_002EQuery_00001A0D_0024PostfixBurstDelegate))]\n    private static unsafe int Query(in AabbStreams bounds, in float3 point, int inverseMask, int start, int end, ulong* lanes, int* hits)",
+      "nativeRva": "0x4A8A720",
+      "nativeBodies": [
+        {
+          "va": "0x184A8A720",
+          "rva": "0x4A8A720",
+          "fileOffset": 78156064,
+          "endExclusive": "0x184A8A82A",
+          "sha256": "f0ec8ebfcda8f2f1f16e5520118d536836ff1389e3c7e4aaab35fb45a45699eb"
+        }
+      ],
+      "body": "return Query_00001A0D_0024BurstDirectCall.Invoke(in bounds, in point, inverseMask, start, end, lanes, hits);",
+      "sourceBodyNormalizedSha256": "fcb867ca09d3bbf5c04ea49f6b063bfce44bbbdcea2224abb4146fef4346bf1e",
+      "status": "managed-verified",
+      "behavior": "Forward query arguments through the retained Burst direct-call dispatcher."
+    },
+    {
+      "originalToken": "0x06001A1F",
+      "dummyToken": "0x06001A1F",
+      "methodIndex": 124512,
+      "typeDefinitionIndex": 20009,
+      "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
+      "method": "QuerySse2",
+      "signature": "[Address(RVA = \"0x4A8A830\", Offset = \"0x4A89230\", VA = \"0x184A8A830\")]\n    private static unsafe int QuerySse2(in AabbStreams bounds, float3 point, int inverseMask, int start, int end, int* hits)",
+      "nativeRva": "0x4A8A830",
+      "nativeBodies": [
+        {
+          "va": "0x184A8A830",
+          "rva": "0x4A8A830",
+          "fileOffset": 78156336,
+          "endExclusive": "0x184A8A8D2",
+          "sha256": "8150d41d204baf5213fadc382e00f6c476b2fddab64844bedfa91c2449002a35"
+        },
+        {
+          "va": "0x184A8ADD1",
+          "rva": "0x4A8ADD1",
+          "fileOffset": 78157777,
+          "endExclusive": "0x184A8ADE3",
+          "sha256": "89170a33d818e1a1583e2a3450482a3c1dcbc4b9c7807d80a259dff4183e567d"
+        },
+        {
+          "va": "0x184A8A8D2",
+          "rva": "0x4A8A8D2",
+          "fileOffset": 78156498,
+          "endExclusive": "0x184A8ADD1",
+          "sha256": "c60cfabb85dbf6b819e9cfde58107e0ede427c7afb9a2a90a999757093387628"
+        }
+      ],
+      "body": "float* minX = bounds.Stream(AabbStreams.MinX);\n        float* minY = bounds.Stream(AabbStreams.MinY);\n        float* minZ = bounds.Stream(AabbStreams.MinZ);\n        float* maxX = bounds.Stream(AabbStreams.MaxX);\n        float* maxY = bounds.Stream(AabbStreams.MaxY);\n        float* maxZ = bounds.Stream(AabbStreams.MaxZ);\n        int count = 0;\n        int first = unchecked(start * 2);\n        int last = unchecked(end * 2);\n        for (int vector = first; vector < last; vector++)\n        {\n            int offset = unchecked(vector * 4);\n            int xMask = 0;\n            for (int lane = 0; lane < 4; lane++)\n            {\n                int index = unchecked(offset + lane);\n                if (point.x >= minX[index] && maxX[index] >= point.x)\n                {\n                    xMask |= 1 << lane;\n                }\n            }\n            if (xMask == 0)\n            {\n                if (inverseMask != 0)\n                {\n                    hits[count++] = offset;\n                    hits[count++] = unchecked(offset + 1);\n                    hits[count++] = unchecked(offset + 2);\n                    hits[count++] = unchecked(offset + 3);\n                }\n                continue;\n            }\n            int mask = xMask;\n            for (int lane = 0; lane < 4; lane++)\n            {\n                int index = unchecked(offset + lane);\n                if (!(point.y >= minY[index] && maxY[index] >= point.y && point.z >= minZ[index] && maxZ[index] >= point.z))\n                {\n                    mask &= ~(1 << lane);\n                }\n            }\n            mask ^= inverseMask;\n            if (mask != 0)\n            {\n                count = SearchHits.Store4(hits, count, mask, offset);\n            }\n        }\n        return count;",
+      "sourceBodyNormalizedSha256": "e85e924e8565f17553ab3e07b7c9ccdb1ff25ef68c21ec8cf5ad0088555f25c5",
+      "status": "managed-verified",
+      "behavior": "Process twice the requested eight-record group range as four-record lanes. Form ordered inclusive masks; x-axis all-reject shortcut emits all four lanes for any nonzero inverse mask. Otherwise combine y/z masks, XOR inverse bits and preserve speculative Store4 writes and ascending selected indices."
+    },
+    {
+      "originalToken": "0x06001A20",
+      "dummyToken": "0x06001A20",
+      "methodIndex": 124513,
+      "typeDefinitionIndex": 20009,
+      "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
+      "method": "WriteAll$BurstManaged",
+      "signature": "[Address(RVA = \"0x4A8ADF0\", Offset = \"0x4A897F0\", VA = \"0x184A8ADF0\")]\n    [BurstCompile]\n    internal static unsafe void WriteAll_0024BurstManaged(in AabbStreams streams, Aabb* bounds, int count)",
+      "nativeRva": "0x4A8ADF0",
+      "nativeBodies": [
+        {
+          "va": "0x184A8ADF0",
+          "rva": "0x4A8ADF0",
+          "fileOffset": 78157808,
+          "endExclusive": "0x184A8AE01",
+          "sha256": "2cbf7eefd579a52b6a38d6084befcccc5420144c75d4b4ab273b54c73c4ff38c"
+        },
+        {
+          "va": "0x184A8AF1C",
+          "rva": "0x4A8AF1C",
+          "fileOffset": 78158108,
+          "endExclusive": "0x184A8AF1D",
+          "sha256": "ae3f4619b0413d70d3004b9131c3752153074e45725be13b9a148978895e359e"
+        },
+        {
+          "va": "0x184A8AE01",
+          "rva": "0x4A8AE01",
+          "fileOffset": 78157825,
+          "endExclusive": "0x184A8AF1C",
+          "sha256": "a0f5e1f905d455667de0854c70ab866cf1cff86aee1e6a34c9ef16608787f026"
+        },
+        {
+          "va": "0x184A8AF1D",
+          "rva": "0x4A8AF1D",
+          "fileOffset": 78158109,
+          "endExclusive": "0x184A8AF23",
+          "sha256": "eaed54d11d65435e57a7ab292ac13b43e7f999ffa3c8b1a7bc5013c9e4db0a38"
+        }
+      ],
+      "body": "for (int i = 0; i < count; i++)\n        {\n            Aabb value = bounds[i];\n            streams.Write(i, value.Min, value.Max);\n        }",
+      "sourceBodyNormalizedSha256": "6ff87575cbd4c70c9d40a6e61324628785341590ece565e4104a97cb9e1f3ae5",
+      "status": "managed-verified",
+      "behavior": "Transpose caller-counted AABB records into six bound streams without changing count or padding."
+    },
+    {
+      "originalToken": "0x06001A21",
+      "dummyToken": "0x06001A21",
+      "methodIndex": 124514,
+      "typeDefinitionIndex": 20009,
+      "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
+      "method": "Query$BurstManaged",
+      "signature": "[Address(RVA = \"0x4A8AF30\", Offset = \"0x4A89930\", VA = \"0x184A8AF30\")]\n    [BurstCompile(FloatMode = FloatMode.Fast, FloatPrecision = FloatPrecision.Low, OptimizeFor = OptimizeFor.Performance)]\n    internal static unsafe int Query_0024BurstManaged(\n        in AabbStreams bounds,\n        in float3 point,\n        int inverseMask,\n        int start,\n        int end,\n        ulong* lanes,\n        int* hits\n    )",
+      "nativeRva": "0x4A8AF30",
+      "nativeBodies": [
+        {
+          "va": "0x184A8AF30",
+          "rva": "0x4A8AF30",
+          "fileOffset": 78158128,
+          "endExclusive": "0x184A8AF70",
+          "sha256": "b63ec53d80b2c4608d602e08477c9065a069633c5655d3632f05f5db666ab197"
+        }
+      ],
+      "body": "return QuerySse2(in bounds, point, inverseMask & 15, start, end, hits);",
+      "sourceBodyNormalizedSha256": "bb2fbb21157bf977fd4fe9bf3151bef8e45b88e885fa38c4db2d4258839d57c9",
+      "status": "managed-verified",
+      "behavior": "Shipped managed fallback masks inverse bits to four and calls the outlined SSE kernel, statically compared to QuerySse2. No erased AVX intrinsic expression or compiled Burst implementation is claimed."
+    }
+  ],
+  "sourceFiles": [
+    {
+      "file": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\FastBoundingSearch.cs",
+      "bytes": 25823,
+      "sha256": "cb9d1f741cbe4e8684948942a5c3f95383af4346e6ad4fbe3f77e83e66bd13cb"
+    }
+  ],
+  "reviewedTypes": [],
+  "counts": {
+    "methods": 26,
+    "previouslyReviewedLeafMethods": 2,
+    "remainingUnknownBodiesInSourceFile": 6,
+    "nativeFragments": 57,
+    "retainedDependencyFragments": 19
+  },
+  "managedVerification": {
+    "project": "tools/verify-renderstack-bounding-search/VerifyRenderStackBoundingSearch.csproj",
+    "runs": [
+      {
+        "configuration": "Release",
+        "checks": 6943,
+        "status": "passed",
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-search\\final\\Release-verification.log",
+          "bytes": 52,
+          "sha256": "a95059df9c0f0473fa0fdea0fb343cbc49d053804ed467381947e5e3b9c06e6f"
+        }
+      },
+      {
+        "configuration": "Debug",
+        "checks": 6943,
+        "status": "passed",
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-search\\final\\Debug-verification.log",
+          "bytes": 52,
+          "sha256": "a95059df9c0f0473fa0fdea0fb343cbc49d053804ed467381947e5e3b9c06e6f"
+        }
+      }
+    ],
+    "sourceFiles": [
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-bounding-search\\VerifyRenderStackBoundingSearch.csproj",
+        "bytes": 1237,
+        "sha256": "a01c6c9b41ad58dc5219dc8481faf202a9e398ff75f15a638362ade65fd76114"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-bounding-search\\Program.cs",
+        "bytes": 13902,
+        "sha256": "0adf61acf585afa87653c6a8efa8b628b7d014c93dc9c86199dad64e3f6c3760"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-bounding-search\\Fixtures.cs",
+        "bytes": 11992,
+        "sha256": "d0af8b578f609e995c3cbf39363f48e97dc3d6b374d730c1de5ff68575561f03"
+      }
+    ],
+    "dependencyFixtures": "Explicit unmanaged AabbStreams storage, pinned NativeArray/NativeSlice views, SearchHits storage/compaction, mathematics and deferred sequential job scheduler. BurstCompiler.IsEnabled is false for executable recovery checks; no compiled Burst or erased intrinsic behavior is substituted."
+  },
+  "contractComparison": {
+    "status": "passed",
+    "scope": "Twenty-six selected method signatures, access/implementation flags, parameter names/types/flags/attributes and generic declarations; no whole-type completion claim.",
+    "methods": 26,
+    "dummyMethodOwners": {
+      "0x06001A14": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "0x06001A19": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "0x06001A12": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "0x06001A11": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "0x06001A21": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "0x06001A1D": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "0x06001A1F": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "0x06001A1A": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "0x06001A0D": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "0x06001A1B": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "0x06001A0E": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "0x06001A15": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "0x06001A10": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "0x06001A0F": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "0x06001A13": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "0x06001A20": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "0x06001A1C": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "0x06001A0C": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "0x06001A17": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "0x06001A16": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "0x06001A18": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+      "0x06001A25": "RenderStackStructure.Core.Collections.FastBoundingSearch/ChunkJob",
+      "0x06001A24": "RenderStackStructure.Core.Collections.FastBoundingSearch/QueryJob",
+      "0x06001A33": "RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.Query_00001A0D$BurstDirectCall",
+      "0x06001A2C": "RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.WriteAll_00001A0C$BurstDirectCall",
+      "0x06001A22": "RenderStackStructure.Core.Collections.FastBoundingSearch/WideAxis"
+    },
+    "details": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-search\\final\\selected-contracts.json",
+      "bytes": 186749,
+      "sha256": "535fe52a884b64645cda8a2e30a30c29c7a25e1838135d78806388744ab7c7ab"
+    },
+    "readerTemplate": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
+      "bytes": 3111,
+      "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad"
+    },
+    "derivedReader": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-search\\final\\read-selected-contracts.ps1",
+      "bytes": 4170,
+      "sha256": "b20ac5912bb62d2a86fc4ba43cfdbd090dbcd472bb47b4f71f18f9e944bbe0ec"
+    },
+    "nameNormalization": "Generated C# _0024 name escaping is mapped to original dollar signs, and the dummy nested-name namespace prefix is normalized to the original metadata owner; compiler physical tokens and declaration order are excluded. The malformed dummy HasDefault bit is ignored only for parameters with no decoded Constant; existing MetadataOffset annotations remain unchanged and their original values are not claimed recovered.",
+    "nativeFieldOffsetsChecked": 26
+  },
+  "outlinedSseComparison": {
+    "status": "passed",
+    "selectedEntryVA": "0x184A8A830",
+    "calledOutlinedEntryVA": "0x184A91990",
+    "nonNopInstructionsPerBody": 366,
+    "branchesCompared": 9,
+    "stackSlotMapping": {
+      "rax-48h": "rax-40h",
+      "rsp+20h": "rsp+18h",
+      "rsp+90h": "rsp+80h",
+      "rsp+98h": "rsp+88h",
+      "rsp+80h": "rsp+70h",
+      "rsp+30h": "rsp+20h",
+      "rsp": "rsp+90h",
+      "rsp+8": "rsp",
+      "rsp+88h": "rsp+78h",
+      "rsp+70h": "rsp+60h",
+      "rsp+89h": "rsp+79h",
+      "rsp+8Ah": "rsp+7Ah",
+      "rsp+8Bh": "rsp+7Bh",
+      "rsp+91h": "rsp+81h",
+      "rsp+92h": "rsp+82h",
+      "rsp+93h": "rsp+83h",
+      "rsp+71h": "rsp+61h",
+      "rsp+72h": "rsp+62h",
+      "rsp+73h": "rsp+63h",
+      "rsp+78h": "rsp+68h"
+    },
+    "stackFrameBytes": {
+      "selected": 56,
+      "outlined": 40
+    },
+    "scope": "Every non-NOP mnemonic, flow kind, non-stack operand and branch target ordinal matches after the explicit consistent one-to-one stack-slot mapping and stack-allocation normalization. This is static equivalence of the two shipped fallback kernels, not compiled Burst proof."
+  },
+  "limitations": [
+    "Original client/native code was read as bytes and never loaded or executed.",
+    "The actual source file is compiled with explicit storage and scheduler fixtures; no complete RenderStack or Unity runtime execution is claimed.",
+    "Four function-pointer initialization helpers, QueryAvx2 and WideAxis.Inside remain explicit unknowns. Zero native intrinsic fallbacks are not promoted into invented original expressions.",
+    "Dispatcher fallback paths execute with Burst disabled. Compiled Burst functions and their native-pointer initialization/execution paths are not verified.",
+    "External AabbStreams/SearchHits allocation and compaction remain dependency calls. Fixtures verify ordinary effects and caller ordering rather than recover their implementations.",
+    "Unsafe invalid/dangling/aliasing pointers, concurrent source mutation, allocation exhaustion, huge overflowing capacities and actual native scheduler races are not executed.",
+    "Padded lanes are intentionally preserved; inverse queries with NaN/extreme coordinates can return indices beyond logical Count within scanned groups.",
+    "Physical verifier tokens are compiler-assigned, and escaped generated C# names are representation aliases. No whole-type completion claim is made."
+  ]
+}

@@ -12,8 +12,28 @@ namespace Unity.Collections
     public struct NativeArray<T>
         where T : struct { }
 
+    public enum Allocator
+    {
+        Persistent = 4,
+    }
+
     public struct NativeList<T>
-        where T : struct { }
+        where T : struct
+    {
+        public NativeList(Allocator allocator) => throw new NotImplementedException("Unused property-set fixture");
+
+        public NativeArray<T> AsArray() => throw new NotImplementedException("Unused property-set fixture");
+
+        public int Length => throw new NotImplementedException("Unused property-set fixture");
+        public bool IsCreated => throw new NotImplementedException("Unused property-set fixture");
+        public T this[int index] => throw new NotImplementedException("Unused property-set fixture");
+
+        public void Add(T value) => throw new NotImplementedException("Unused property-set fixture");
+
+        public void ResizeUninitialized(int length) => throw new NotImplementedException("Unused property-set fixture");
+
+        public void Dispose() => throw new NotImplementedException("Unused property-set fixture");
+    }
 }
 
 namespace RenderStackStructure.Volumes
@@ -69,15 +89,47 @@ namespace RenderStackStructure.Volumes
     {
         internal Func<VolumeParameter[]> Read;
         internal VolumeParameter[] Parameters => Read();
+        internal VolumePropertyMask Fields => throw new NotImplementedException("Unused property-set fixture");
+
+        internal VolumeParameter[] PrepareParameters() => throw new NotImplementedException("Unused property-set fixture");
+
+        internal VolumePropertyState Bind(RenderStackStructure.Core.RenderStack stack) =>
+            throw new NotImplementedException("Unused property-set fixture");
+
+        public sealed class MissingDependencyException : Exception
+        {
+            public Type RequiredType;
+        }
     }
 
-    public class RenderStackVolume { }
+    public class RenderStackVolume
+    {
+        public string name;
+        public System.Collections.Generic.IReadOnlyList<RenderStackVolumeProperty> Properties;
+        public bool IsLocal => throw new NotImplementedException("Unused property-set fixture");
+
+        public static implicit operator bool(RenderStackVolume value) => value != null;
+    }
+
+    internal readonly struct VolumePropertyMask
+    {
+        public readonly uint Override,
+            Add,
+            Discrete;
+    }
 
     public sealed class RenderStackPlayerVolume : RenderStackVolume { }
 
     internal sealed class VolumeBlendQuery
     {
-        public struct BlendData { }
+        public struct BlendData
+        {
+            public int PropertyIndex,
+                StateIndex;
+            public uint SetMask,
+                AddMask;
+            public float Opacity;
+        }
     }
 }
 

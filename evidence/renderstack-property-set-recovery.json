@@ -1,0 +1,666 @@
+{
+  "schemaVersion": 1,
+  "assembly": "RenderStack",
+  "status": "managed-verified",
+  "scope": "Fifteen remaining volume-property-set bodies; all five type declarations and all25methods/24fields independently compared. Other methods retain their separate original proofs.",
+  "binary": {
+    "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+    "bytes": 129803232,
+    "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+  },
+  "metadata": {
+    "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+    "bytes": 26858220,
+    "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+  },
+  "nativeEvidence": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-property-set-native.json",
+    "bytes": 2234601,
+    "sha256": "949ff9b38cd9bb330caa7b8ce8a639a9090842c8a7c8613b2689f0ea9593d845"
+  },
+  "proofTool": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_property_set_recovery.py",
+    "bytes": 18219,
+    "sha256": "c3eac89c327b594d96f8887db0139ab2db63ba5f50e2ef09d6c4913e60886558"
+  },
+  "methods": [
+    {
+      "originalToken": "0x06001002",
+      "dummyToken": "0x06001002",
+      "methodIndex": 121923,
+      "typeDefinitionIndex": 19607,
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertySet",
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertySet.cs",
+      "method": "get_Data",
+      "signature": "[Address(RVA = \"0x4B4E400\", Offset = \"0x4B4CE00\", VA = \"0x184B4E400\")]\n        get",
+      "nativeRva": "0x4B4E400",
+      "nativeBodies": [
+        {
+          "va": "0x184B4E400",
+          "rva": "0x4B4E400",
+          "fileOffset": 78958080,
+          "endExclusive": "0x184B4E44D",
+          "sha256": "25a2ef5e70153c5de58d9e790e9196bb25c57ac5769bcd8b51071fb5e275e5f9"
+        },
+        {
+          "va": "0x184B4E4A9",
+          "rva": "0x4B4E4A9",
+          "fileOffset": 78958249,
+          "endExclusive": "0x184B4E4AF",
+          "sha256": "296023bd37b8e5b7a35bd4f8657293f2b748a1195e8a38c2f87ed98d908db5be"
+        },
+        {
+          "va": "0x184B4E44D",
+          "rva": "0x4B4E44D",
+          "fileOffset": 78958157,
+          "endExclusive": "0x184B4E4A9",
+          "sha256": "746edc3bb9b5cd8a6f79d2885aeadaa524b47d5672129664794d5db49c9b28d8"
+        }
+      ],
+      "body": "return _data.AsArray();",
+      "sourceBodyNormalizedSha256": "f797884f669fd47ac23385c9cd50c8e1b88aa2db147ac6da0330ba816d371716",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001008",
+      "dummyToken": "0x06001008",
+      "methodIndex": 121929,
+      "typeDefinitionIndex": 19607,
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertySet",
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertySet.cs",
+      "method": "get_StateCount",
+      "signature": "[Address(RVA = \"0x4B4E4B0\", Offset = \"0x4B4CEB0\", VA = \"0x184B4E4B0\")]\n        get",
+      "nativeRva": "0x4B4E4B0",
+      "nativeBodies": [
+        {
+          "va": "0x184B4E4B0",
+          "rva": "0x4B4E4B0",
+          "fileOffset": 78958256,
+          "endExclusive": "0x184B4E4F2",
+          "sha256": "ceeeddd4670e910fc2327c1bb61666c92bcdaf3a7323e9b570e1b290e010ca87"
+        }
+      ],
+      "body": "return _states.Count;",
+      "sourceBodyNormalizedSha256": "555446f938835b707c3214bedd392c2e7763a1b3961956ddf2f3aab3abbffa85",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001009",
+      "dummyToken": "0x06001009",
+      "methodIndex": 121930,
+      "typeDefinitionIndex": 19607,
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertySet",
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertySet.cs",
+      "method": "get_IsEmpty",
+      "signature": "[Address(RVA = \"0x4B4E500\", Offset = \"0x4B4CF00\", VA = \"0x184B4E500\")]\n        get",
+      "nativeRva": "0x4B4E500",
+      "nativeBodies": [
+        {
+          "va": "0x184B4E500",
+          "rva": "0x4B4E500",
+          "fileOffset": 78958336,
+          "endExclusive": "0x184B4E546",
+          "sha256": "1dc0ea727f96f2538d9c59f508a0ed1df4a64983252ba7907b245de2bbaca2f7"
+        }
+      ],
+      "body": "return _activeStates.Count == 0;",
+      "sourceBodyNormalizedSha256": "0b3dc8bdb34742b31b24cc93a9b2faa05acaa51b3de4f42485e95ce01988d958",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600100C",
+      "dummyToken": "0x0600100C",
+      "methodIndex": 121933,
+      "typeDefinitionIndex": 19607,
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertySet",
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertySet.cs",
+      "method": "Build",
+      "signature": "[Address(RVA = \"0x4B4E550\", Offset = \"0x4B4CF50\", VA = \"0x184B4E550\")]\n    public void Build(IReadOnlyList<RenderStackVolume> volumes, RenderStack renderStack)",
+      "nativeRva": "0x4B4E550",
+      "nativeBodies": [
+        {
+          "va": "0x184B4E550",
+          "rva": "0x4B4E550",
+          "fileOffset": 78958416,
+          "endExclusive": "0x184B4E9D8",
+          "sha256": "22d29526cf54c02b4a28dc0d2b0aa8503d580abd7e2abb583ca3d2cbbeb14fa8"
+        }
+      ],
+      "body": "_data = new NativeList<PropertyData>(Allocator.Persistent);\n        Ranges = new Range[volumes.Count];\n        for (int i = 0; i < volumes.Count; i++)\n        {\n            int start = _data.Length;\n            if (volumes[i].IsLocal)\n            {\n                Compile(volumes[i], renderStack, _localErrors, prepareParameters: true);\n            }\n            Ranges[i] = new Range(start, _data.Length - start);\n        }\n        _localPropertyCount = _data.Length;\n        foreach (StateEntry entry in _states)\n        {\n            entry.LocalMask = entry.Mask;\n        }",
+      "sourceBodyNormalizedSha256": "fdb4c1881f433276972100e02a89cc2e0e012886107d37e8b991878f7aede2ac",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600100D",
+      "dummyToken": "0x0600100D",
+      "methodIndex": 121934,
+      "typeDefinitionIndex": 19607,
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertySet",
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertySet.cs",
+      "method": "SetVolumes",
+      "signature": "[Address(RVA = \"0x4B4E9E0\", Offset = \"0x4B4D3E0\", VA = \"0x184B4E9E0\")]\n    public void SetVolumes(\n        RenderStackVolume global,\n        IReadOnlyList<RenderStackPlayerVolume> players,\n        RenderStack renderStack,\n        Dictionary<Type, Type> errors\n    )",
+      "nativeRva": "0x4B4E9E0",
+      "nativeBodies": [
+        {
+          "va": "0x184B4E9E0",
+          "rva": "0x4B4E9E0",
+          "fileOffset": 78959584,
+          "endExclusive": "0x184B4F4FE",
+          "sha256": "2e6fbb97fc32b8463946616bf42885b8c53cae9fee37bcb29e54f032e549fedc"
+        }
+      ],
+      "body": "_data.ResizeUninitialized(_localPropertyCount);\n        _properties.RemoveRange(_localPropertyCount, _properties.Count - _localPropertyCount);\n        foreach (StateEntry entry in _states)\n        {\n            entry.Mask = entry.LocalMask;\n        }\n        errors.Clear();\n        foreach (KeyValuePair<Type, Type> error in _localErrors)\n        {\n            errors.Add(error.Key, error.Value);\n        }\n        int globalStart = _data.Length;\n        if (global)\n        {\n            Compile(global, renderStack, errors);\n        }\n        GlobalRange = new Range(globalStart, _data.Length - globalStart);\n        _players.Clear();\n        for (int i = 0; i < players.Count; i++)\n        {\n            RenderStackPlayerVolume player = players[i];\n            int start = _data.Length;\n            Compile(player, renderStack, errors);\n            _players.Add(new PlayerRange(player, new Range(start, _data.Length - start)));\n        }\n        _activeStates.Clear();\n        FieldCount = 0;\n        foreach (StateEntry entry in _states)\n        {\n            entry.State.Enabled = entry.Mask != 0;\n            if (entry.State.Enabled)\n            {\n                _activeStates.Add(entry.State);\n                uint bits = entry.Mask;\n                while (bits != 0)\n                {\n                    FieldCount++;\n                    bits &= bits - 1;\n                }\n            }\n        }",
+      "sourceBodyNormalizedSha256": "a6cf88a29981669c12e2b3ec8668eb676c8aa6d85c1970d73a93be21ed6bef3f",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600100E",
+      "dummyToken": "0x0600100E",
+      "methodIndex": 121935,
+      "typeDefinitionIndex": 19607,
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertySet",
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertySet.cs",
+      "method": "Bind",
+      "signature": "[Address(RVA = \"0x4B4F500\", Offset = \"0x4B4DF00\", VA = \"0x184B4F500\")]\n    public void Bind(RenderStack renderStack)",
+      "nativeRva": "0x4B4F500",
+      "nativeBodies": [
+        {
+          "va": "0x184B4F500",
+          "rva": "0x4B4F500",
+          "fileOffset": 78962432,
+          "endExclusive": "0x184B4F671",
+          "sha256": "68ff3ffe4c6254bf1c9c1f0a605ecd2daf670bd58ce3b54e08e80c8f0a6d82ae"
+        }
+      ],
+      "body": "foreach (StateEntry entry in _states)\n        {\n            entry.State.Bind(renderStack);\n        }",
+      "sourceBodyNormalizedSha256": "67070f42f2335db8b0b4e0da5ef12ce91abf462eb6dd31ec083b51ffd9bb17a7",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600100F",
+      "dummyToken": "0x0600100F",
+      "methodIndex": 121936,
+      "typeDefinitionIndex": 19607,
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertySet",
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertySet.cs",
+      "method": "BaselineChanged",
+      "signature": "[Address(RVA = \"0x4B4F680\", Offset = \"0x4B4E080\", VA = \"0x184B4F680\")]\n    public bool BaselineChanged()",
+      "nativeRva": "0x4B4F680",
+      "nativeBodies": [
+        {
+          "va": "0x184B4F680",
+          "rva": "0x4B4F680",
+          "fileOffset": 78962816,
+          "endExclusive": "0x184B4F7FC",
+          "sha256": "eccc3cb98000bca5db83b3fa903651acd44537bddb6f7ac1fcbeac77f434da91"
+        }
+      ],
+      "body": "bool changed = false;\n        foreach (VolumePropertyState state in _activeStates)\n        {\n            changed |= state.BaselineChanged();\n        }\n        return changed;",
+      "sourceBodyNormalizedSha256": "3835b4ce813aa073ad83fdf25e660a9f3e485bec14a97d3e8d6ab28edbca9765",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001010",
+      "dummyToken": "0x06001010",
+      "methodIndex": 121937,
+      "typeDefinitionIndex": 19607,
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertySet",
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertySet.cs",
+      "method": "Blend",
+      "signature": "[Address(RVA = \"0x4B4F800\", Offset = \"0x4B4E200\", VA = \"0x184B4F800\")]\n    public void Blend(NativeList<VolumeBlendQuery.BlendData> blends)",
+      "nativeRva": "0x4B4F800",
+      "nativeBodies": [
+        {
+          "va": "0x184B4F800",
+          "rva": "0x4B4F800",
+          "fileOffset": 78963200,
+          "endExclusive": "0x184B4FC90",
+          "sha256": "fd5386454b470b2b8f75c1df7c45394b1184999ccbe7fa0ca91277ad7f59c06f"
+        }
+      ],
+      "body": "foreach (VolumePropertyState state in _activeStates)\n        {\n            state.Reset();\n        }\n        for (int i = blends.Length - 1; i >= 0; i--)\n        {\n            VolumeBlendQuery.BlendData blend = blends[i];\n            _states[blend.StateIndex].State.Blend(_properties[blend.PropertyIndex], blend.SetMask, blend.AddMask, blend.Opacity);\n        }\n        Evaluate();",
+      "sourceBodyNormalizedSha256": "492562938a1f8f1f4833ee49eec3a5ebe0a5b852179464a890157758294f2934",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001011",
+      "dummyToken": "0x06001011",
+      "methodIndex": 121938,
+      "typeDefinitionIndex": 19607,
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertySet",
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertySet.cs",
+      "method": "Evaluate",
+      "signature": "[Address(RVA = \"0x4B4FC90\", Offset = \"0x4B4E690\", VA = \"0x184B4FC90\")]\n    public void Evaluate()",
+      "nativeRva": "0x4B4FC90",
+      "nativeBodies": [
+        {
+          "va": "0x184B4FC90",
+          "rva": "0x4B4FC90",
+          "fileOffset": 78964368,
+          "endExclusive": "0x184B4FF1A",
+          "sha256": "d49aa0bd1ccc48a9f092dd389a712e88316cc31d0b70e0feb848da817e0cb0cc"
+        }
+      ],
+      "body": "foreach (VolumePropertyState state in _activeStates)\n        {\n            state.Stage();\n        }\n        foreach (VolumePropertyState state in _activeStates)\n        {\n            state.Evaluate();\n        }",
+      "sourceBodyNormalizedSha256": "05058e962b8cdace0f735fe0a4b95207e6ae1c295cef06033d9d964344309c72",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001012",
+      "dummyToken": "0x06001012",
+      "methodIndex": 121939,
+      "typeDefinitionIndex": 19607,
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertySet",
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertySet.cs",
+      "method": "Apply",
+      "signature": "[Address(RVA = \"0x4B4FF20\", Offset = \"0x4B4E920\", VA = \"0x184B4FF20\")]\n    public void Apply()",
+      "nativeRva": "0x4B4FF20",
+      "nativeBodies": [
+        {
+          "va": "0x184B4FF20",
+          "rva": "0x4B4FF20",
+          "fileOffset": 78965024,
+          "endExclusive": "0x184B50079",
+          "sha256": "b346f11576d20bddb86b649e5436839e6aec97ea7992f06226db3e5ded037562"
+        }
+      ],
+      "body": "foreach (VolumePropertyState state in _activeStates)\n        {\n            state.Apply();\n        }",
+      "sourceBodyNormalizedSha256": "eea5fd79793acbf7f0a8f886b043db4b66e0bf4a4df1b830402bf50d49d9767e",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001013",
+      "dummyToken": "0x06001013",
+      "methodIndex": 121940,
+      "typeDefinitionIndex": 19607,
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertySet",
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertySet.cs",
+      "method": "Dispose",
+      "signature": "[Address(RVA = \"0x4B50080\", Offset = \"0x4B4EA80\", VA = \"0x184B50080\", Slot = \"4\")]\n    public void Dispose()",
+      "nativeRva": "0x4B50080",
+      "nativeBodies": [
+        {
+          "va": "0x184B50080",
+          "rva": "0x4B50080",
+          "fileOffset": 78965376,
+          "endExclusive": "0x184B504A1",
+          "sha256": "cb47eca2c1ef9db2a6279170f04b351011b3e35adbc7e5561c0a248b671d2905"
+        }
+      ],
+      "body": "foreach (StateEntry entry in _states)\n        {\n            entry.State.Dispose();\n        }\n        _states.Clear();\n        _activeStates.Clear();\n        _stateIndices.Clear();\n        _missingDependencies.Clear();\n        _localErrors.Clear();\n        _propertyTypes.Clear();\n        if (_data.IsCreated)\n        {\n            _data.Dispose();\n        }\n        _data = default;\n        _properties.Clear();\n        _players.Clear();\n        Ranges = Array.Empty<Range>();\n        FieldCount = 0;",
+      "sourceBodyNormalizedSha256": "0a2403bd3f97597e93a6a068f34342169716511900ce8424a4a88e95485cdcf0",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001014",
+      "dummyToken": "0x06001014",
+      "methodIndex": 121941,
+      "typeDefinitionIndex": 19607,
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertySet",
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertySet.cs",
+      "method": "Compile",
+      "signature": "[Address(RVA = \"0x4B504B0\", Offset = \"0x4B4EEB0\", VA = \"0x184B504B0\")]\n    private void Compile(RenderStackVolume volume, RenderStack renderStack, Dictionary<Type, Type> errors, bool prepareParameters = false)",
+      "nativeRva": "0x4B504B0",
+      "nativeBodies": [
+        {
+          "va": "0x184B504B0",
+          "rva": "0x4B504B0",
+          "fileOffset": 78966448,
+          "endExclusive": "0x184B50801",
+          "sha256": "868461657d198393d1336d3902165ca09fc221aa468853118851e96e67a8e29e"
+        }
+      ],
+      "body": "_propertyTypes.Clear();\n        IReadOnlyList<RenderStackVolumeProperty> properties = volume.Properties;\n        for (int i = 0; i < properties.Count; i++)\n        {\n            RenderStackVolumeProperty property = properties[i];\n            Validate(volume, property, i, _propertyTypes);\n            if (prepareParameters)\n            {\n                property.PrepareParameters();\n            }\n            VolumePropertyMask mask = property.Fields;\n            if (mask.Override != 0)\n            {\n                int stateIndex = GetOrCreateState(property, renderStack, errors);\n                if (stateIndex >= 0)\n                {\n                    _data.Add(\n                        new PropertyData\n                        {\n                            StateIndex = stateIndex,\n                            SetMask = mask.Override & ~mask.Add,\n                            AddMask = mask.Add,\n                            DiscreteMask = mask.Discrete,\n                        }\n                    );\n                    _properties.Add(property);\n                    _states[stateIndex].Mask |= mask.Override;\n                }\n            }\n        }",
+      "sourceBodyNormalizedSha256": "e64861fe4eb81b06208be7851df3955d83a3960a55e7535e57413696e111e1a1",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001015",
+      "dummyToken": "0x06001015",
+      "methodIndex": 121942,
+      "typeDefinitionIndex": 19607,
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertySet",
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertySet.cs",
+      "method": "GetOrCreateState",
+      "signature": "[Address(RVA = \"0x4B50810\", Offset = \"0x4B4F210\", VA = \"0x184B50810\")]\n    private int GetOrCreateState(RenderStackVolumeProperty property, RenderStack renderStack, Dictionary<Type, Type> errors)",
+      "nativeRva": "0x4B50810",
+      "nativeBodies": [
+        {
+          "va": "0x184B50810",
+          "rva": "0x4B50810",
+          "fileOffset": 78967312,
+          "endExclusive": "0x184B50B98",
+          "sha256": "fc59a6f293d065177e354cf725b82c4f205cf6c4293c15a3f366e82d9844c087"
+        }
+      ],
+      "body": "Type type = property.GetType();\n        if (_stateIndices.TryGetValue(type, out int index))\n        {\n            if (index < 0)\n            {\n                errors[type] = _missingDependencies[type];\n            }\n            return index;\n        }\n        index = _states.Count;\n        try\n        {\n            VolumePropertyState state = property.Bind(renderStack);\n            _states.Add(new StateEntry(state));\n        }\n        catch (RenderStackVolumeProperty.MissingDependencyException error)\n        {\n            index = -1;\n            _missingDependencies.Add(type, error.RequiredType);\n            errors[type] = error.RequiredType;\n        }\n        _stateIndices.Add(type, index);\n        return index;",
+      "sourceBodyNormalizedSha256": "6d80f52472dda8c0cce622d703457169fafb8916fe1d49c47f330f58a036b5ac",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001016",
+      "dummyToken": "0x06001016",
+      "methodIndex": 121943,
+      "typeDefinitionIndex": 19607,
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertySet",
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertySet.cs",
+      "method": "Validate",
+      "signature": "[Address(RVA = \"0x4B50BA0\", Offset = \"0x4B4F5A0\", VA = \"0x184B50BA0\")]\n    private static void Validate(RenderStackVolume volume, RenderStackVolumeProperty property, int index, HashSet<Type> propertyTypes)",
+      "nativeRva": "0x4B50BA0",
+      "nativeBodies": [
+        {
+          "va": "0x184B50BA0",
+          "rva": "0x4B50BA0",
+          "fileOffset": 78968224,
+          "endExclusive": "0x184B50D71",
+          "sha256": "c6cda48af8bea5d3e2fad0ca6299be364428f05ea3715fc7fb1ee1343c6549fc"
+        }
+      ],
+      "body": "if (property == null)\n        {\n            throw new InvalidOperationException(string.Format(\"Volume {0} contains a missing property at index {1}\", volume.name, index));\n        }\n        Type type = property.GetType();\n        if (!propertyTypes.Add(type))\n        {\n            throw new InvalidOperationException(\"Volume \" + volume.name + \" contains more than one \" + type.Name);\n        }",
+      "sourceBodyNormalizedSha256": "d463c99fc9257ee21607b09498bbb38eacf416b36986bc85e29770673cfb1855",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001017",
+      "dummyToken": "0x06001017",
+      "methodIndex": 121944,
+      "typeDefinitionIndex": 19607,
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertySet",
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertySet.cs",
+      "method": ".ctor",
+      "signature": "[Address(RVA = \"0x4B50D80\", Offset = \"0x4B4F780\", VA = \"0x184B50D80\")]\n    public VolumePropertySet()",
+      "nativeRva": "0x4B50D80",
+      "nativeBodies": [
+        {
+          "va": "0x184B50D80",
+          "rva": "0x4B50D80",
+          "fileOffset": 78968704,
+          "endExclusive": "0x184B512C9",
+          "sha256": "0d4f27144425b724f159e5f773e13436bb6fd4a4b0ce77ae2298fff9ca346f19"
+        }
+      ],
+      "body": "_states = new List<StateEntry>();\n        _activeStates = new List<VolumePropertyState>();\n        _stateIndices = new Dictionary<Type, int>();\n        _missingDependencies = new Dictionary<Type, Type>();\n        _localErrors = new Dictionary<Type, Type>();\n        _propertyTypes = new HashSet<Type>();\n        _properties = new List<RenderStackVolumeProperty>();\n        _players = new List<PlayerRange>();\n        Ranges = Array.Empty<Range>();",
+      "sourceBodyNormalizedSha256": "352e9bc0536388945310f1b814d88ff2d2bacc66ecf719bd53461b2d18e2d5e3",
+      "status": "managed-verified"
+    }
+  ],
+  "sourceFiles": [
+    {
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertySet.cs",
+      "sha256": "de28330bcf69905775d4344f13821a10573234ee875d297d692bc5808dc189cf"
+    }
+  ],
+  "reviewedTypes": [
+    {
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertySet/StateEntry",
+      "typeDefinitionIndex": 19603,
+      "originalTypeToken": "0x0200024C",
+      "fieldCount": 3,
+      "methodCount": 1,
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertySet.cs",
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertySet/Range",
+      "typeDefinitionIndex": 19604,
+      "originalTypeToken": "0x0200024D",
+      "fieldCount": 2,
+      "methodCount": 1,
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertySet.cs",
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertySet/PlayerRange",
+      "typeDefinitionIndex": 19605,
+      "originalTypeToken": "0x0200024E",
+      "fieldCount": 2,
+      "methodCount": 1,
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertySet.cs",
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertySet/PropertyData",
+      "typeDefinitionIndex": 19606,
+      "originalTypeToken": "0x0200024F",
+      "fieldCount": 4,
+      "methodCount": 0,
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertySet.cs",
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertySet",
+      "typeDefinitionIndex": 19607,
+      "originalTypeToken": "0x0200024B",
+      "fieldCount": 13,
+      "methodCount": 22,
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertySet.cs",
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    }
+  ],
+  "counts": {
+    "types": 5,
+    "fields": 24,
+    "methods": 25
+  },
+  "contractComparison": {
+    "status": "passed",
+    "types": 5,
+    "fields": 24,
+    "methods": 25,
+    "nativeFieldOffsetsChecked": 24,
+    "retainedContracts": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-property-set\\final\\selected-contracts.json",
+      "bytes": 128457,
+      "sha256": "48e9670d2a73b709bc9fa61aa53d5abc8a3a95cf0de9277c122d674f4f70eb9e"
+    },
+    "readerTemplate": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
+      "bytes": 3111,
+      "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad"
+    },
+    "derivedReader": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-property-set\\final\\read-selected-contracts.ps1",
+      "bytes": 3539,
+      "sha256": "64e4814a00c82c3bace9c9a9b8a6672aca0d9a81061217d5564715cff5befc09"
+    },
+    "privateFieldNameRepresentations": [
+      {
+        "originalFieldToken": "0x04000FCF",
+        "originalName": "<Ranges>k__BackingField",
+        "sourceName": "Ranges__BackingField",
+        "scope": "Private compiler backing field retains original Token attribute; public property/member contracts are unchanged."
+      },
+      {
+        "originalFieldToken": "0x04000FD0",
+        "originalName": "<GlobalRange>k__BackingField",
+        "sourceName": "GlobalRange__BackingField",
+        "scope": "Private compiler backing field retains original Token attribute; public property/member contracts are unchanged."
+      },
+      {
+        "originalFieldToken": "0x04000FD1",
+        "originalName": "<FieldCount>k__BackingField",
+        "sourceName": "FieldCount__BackingField",
+        "scope": "Private compiler backing field retains original Token attribute; public property/member contracts are unchanged."
+      }
+    ]
+  },
+  "managedVerification": {
+    "project": "tools/verify-renderstack-property-set/VerifyRenderStackPropertySet.csproj",
+    "runs": [
+      {
+        "configuration": "Release",
+        "status": "passed",
+        "checks": 110,
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-property-set\\final\\Release.log",
+          "bytes": 40,
+          "sha256": "225a31a6f4c44780b02f1d546b1bc4017743941f8a0cb7aa01ebb214b240369a"
+        }
+      },
+      {
+        "configuration": "Debug",
+        "status": "passed",
+        "checks": 110,
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-property-set\\final\\Debug.log",
+          "bytes": 40,
+          "sha256": "225a31a6f4c44780b02f1d546b1bc4017743941f8a0cb7aa01ebb214b240369a"
+        }
+      }
+    ],
+    "dependencies": "Actual PropertySet, Property, PropertyState, Value and parameter source executes together. Unity native containers, volume models, core engine and Unity math are explicit managed fixtures, not external implementation recovery."
+  },
+  "verificationInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumePropertySet.cs",
+      "bytes": 19168,
+      "sha256": "de28330bcf69905775d4344f13821a10573234ee875d297d692bc5808dc189cf"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-property-set\\VerifyRenderStackPropertySet.csproj",
+      "bytes": 2515,
+      "sha256": "25aec0a71970b0b6ab320c5866eace6597ae37eb0b959b72b1edd823454fd07c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-property-set\\Program.cs",
+      "bytes": 23957,
+      "sha256": "7eb31b32f2655913cc5856352c4f5ad0efee0b077fde231f3ff489570de4242f"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-property-set\\Fixtures.cs",
+      "bytes": 6638,
+      "sha256": "11516b96ac924d78867d43cd3bc392b7a95dcafcdd3beb0f1f66a406de552b8b"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+      "bytes": 543,
+      "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_property_set_recovery.py",
+      "bytes": 18219,
+      "sha256": "c3eac89c327b594d96f8887db0139ab2db63ba5f50e2ef09d6c4913e60886558"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\RenderStackVolumeProperty.cs",
+      "bytes": 16162,
+      "sha256": "c4b7a3764a24f07d36ec8498ceb511ee3b8b6ddce40b60c23694fc176ad53c3c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumePropertyState.cs",
+      "bytes": 18520,
+      "sha256": "15c574fdbe5478be7b0c32417b610148e5d981bf80e85ac458aaa8f1c06ebf81"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\VolumeValue.cs",
+      "bytes": 8138,
+      "sha256": "ecca669862aeb761062daf8eafb84ed23ac88ffbe4273a085da131f0afa7ccf6"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeParameter.cs",
+      "bytes": 11388,
+      "sha256": "2742e52183ecbb00bcea563d816f3ffe49fa4a36882a7433500165383485f14e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeLinearParameter.cs",
+      "bytes": 4450,
+      "sha256": "8126426a37b9b809369e67b3e0ad820d71d30ece69272664bb46a05b56498447"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeFloat.cs",
+      "bytes": 1710,
+      "sha256": "51c647449ecb0d744a3360f2171ef8e750cf5d1a410c0b96ad380ce87af82a4d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeChoice.cs",
+      "bytes": 5282,
+      "sha256": "87fb2228f78972e1c805a2d571c0a95b4e24a5d3a7f35e5443f9f7fed5ba0701"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeTime.cs",
+      "bytes": 5393,
+      "sha256": "da1c0322a7f79df67f93316bdda9039ba333d4d35eb3c9ebcc79e987af864ef4"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumePropertyMask.cs",
+      "bytes": 1681,
+      "sha256": "4578714d51a974ecce5039c49df9dc39bdb04576592c03c369a509787ad97667"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\RenderStackVolumeOperation.cs",
+      "bytes": 473,
+      "sha256": "aee09967b7dfbb2015d1df2b3de07bc64f33427b878b96e654021ffedc06ebd9"
+    }
+  ],
+  "actualSourceDependencies": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\RenderStackVolumeProperty.cs",
+      "bytes": 16162,
+      "sha256": "c4b7a3764a24f07d36ec8498ceb511ee3b8b6ddce40b60c23694fc176ad53c3c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumePropertyState.cs",
+      "bytes": 18520,
+      "sha256": "15c574fdbe5478be7b0c32417b610148e5d981bf80e85ac458aaa8f1c06ebf81"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\VolumeValue.cs",
+      "bytes": 8138,
+      "sha256": "ecca669862aeb761062daf8eafb84ed23ac88ffbe4273a085da131f0afa7ccf6"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeParameter.cs",
+      "bytes": 11388,
+      "sha256": "2742e52183ecbb00bcea563d816f3ffe49fa4a36882a7433500165383485f14e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeLinearParameter.cs",
+      "bytes": 4450,
+      "sha256": "8126426a37b9b809369e67b3e0ad820d71d30ece69272664bb46a05b56498447"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeFloat.cs",
+      "bytes": 1710,
+      "sha256": "51c647449ecb0d744a3360f2171ef8e750cf5d1a410c0b96ad380ce87af82a4d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeChoice.cs",
+      "bytes": 5282,
+      "sha256": "87fb2228f78972e1c805a2d571c0a95b4e24a5d3a7f35e5443f9f7fed5ba0701"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeTime.cs",
+      "bytes": 5393,
+      "sha256": "da1c0322a7f79df67f93316bdda9039ba333d4d35eb3c9ebcc79e987af864ef4"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumePropertyMask.cs",
+      "bytes": 1681,
+      "sha256": "4578714d51a974ecce5039c49df9dc39bdb04576592c03c369a509787ad97667"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\RenderStackVolumeOperation.cs",
+      "bytes": 473,
+      "sha256": "aee09967b7dfbb2015d1df2b3de07bc64f33427b878b96e654021ffedc06ebd9"
+    }
+  ],
+  "reviewDecisions": [
+    "Build allocates data before reading volumes, compiles only local volumes in source order, then snapshots local mask unions and data count. Repeated Build is not made transactional or given extra cleanup.",
+    "SetVolumes truncates dynamic data/properties, resets masks, clears and copies errors, compiles a truthy Unity global and all players, then updates active states/field popcount. Each failure retains earlier writes.",
+    "Compile validates every property including nonoverrides; selected fields append data before managed properties and union state mask afterward. Parameter preparation is forced only for local Build.",
+    "GetOrCreateState caches exact runtime types. Only MissingDependencyException is caught by the original FH4 managed type filter. Missing-dependency insertion precedes caller errors and state-index insertion; unrelated failures propagate.",
+    "Blend resets active states, traverses supplied records backwards, evaluates all staging passes before any resolution passes, and retains callback/enumerator failures.",
+    "Dispose releases every cached state before clearing sets/containers. It preserves local-property count and global range; failed callbacks skip subsequent cleanup."
+  ],
+  "limitations": [
+    "Original native/client code is inspected statically, never loaded or executed.",
+    "Focused checks run actual selected recovered source using explicit dependency fixtures; full RenderStack/Unity compilation, native container safety/allocation/reallocation and rendering are not established.",
+    "NativeList/NativeArray fixtures model shared views and mutations for valid test inputs; they do not establish exact original allocator, invalid-pointer or post-reallocation behavior.",
+    "Complete-type coverage depends on the existing leaf/state proofs as well as these15methods; no whole-assembly completion is claimed."
+  ]
+}

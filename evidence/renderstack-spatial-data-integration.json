@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "assembly": "RenderStack",
+  "status": "passed",
+  "promotedOriginalMethods": 0,
+  "scope": "Actual recovered SpatialData publishes AABBs to actual recovered FastBoundingSearch and performs real recovered managed fallback queries. Engine/jobs/geometry/AabbStreams/SearchHits/native buffers remain explicit dependency fixtures. Burst is disabled for fallback coverage; an enabled-Burst case confirms the original unresolved resolver still throws. No unresolved Burst code is replaced or counted as recovered.",
+  "binary": {
+    "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+    "bytes": 129803232,
+    "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+  },
+  "metadata": {
+    "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+    "bytes": 26858220,
+    "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+  },
+  "project": "tools/verify-renderstack-spatial-data-integration/VerifyRenderStackSpatialDataIntegration.csproj",
+  "runs": [
+    {
+      "configuration": "Release",
+      "status": "passed",
+      "checks": 913,
+      "log": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-spatial-data\\final\\Release-integration.log",
+        "bytes": 52,
+        "sha256": "5302ab6d5e4cc17d230a1adb3fd12bc6dc9f8d9081c3c87f94b77b21539faf44"
+      }
+    },
+    {
+      "configuration": "Debug",
+      "status": "passed",
+      "checks": 913,
+      "log": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-spatial-data\\final\\Debug-integration.log",
+        "bytes": 52,
+        "sha256": "5302ab6d5e4cc17d230a1adb3fd12bc6dc9f8d9081c3c87f94b77b21539faf44"
+      }
+    }
+  ],
+  "sourceFiles": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeSpatialData.cs",
+      "bytes": 26554,
+      "sha256": "97abcddb7cfad0293bed7088f4c7fda3ccf4eee00db9a54c4bcccd4a10a40c0c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\FastBoundingSearch.cs",
+      "bytes": 25823,
+      "sha256": "cb9d1f741cbe4e8684948942a5c3f95383af4346e6ad4fbe3f77e83e66bd13cb"
+    }
+  ],
+  "fixtureInputs": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-spatial-data-integration\\fixture-inputs.json",
+    "bytes": 628,
+    "sha256": "a6afdb1de5d175514fdec14ddc54222ed9a295dcf19e4fd5f744b0f2152227bc"
+  },
+  "verificationInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_spatial_data_recovery.py",
+      "bytes": 27197,
+      "sha256": "afaddb0564db61c58a2cd08beca1cc447114dcc2e15a62cec917fdc8f31d3af4"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_spatial_data.py",
+      "bytes": 25980,
+      "sha256": "52b08c919008262aa2a915d46922e3d837d7b162143a32974982a355e6f31fdb"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\recover_renderstack_volumes.py",
+      "bytes": 11602,
+      "sha256": "bb35268a970447cac641ac7b0196ded11d76cfc4848ca6a7b22a607a3821d69d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeSpatialData.cs",
+      "bytes": 26554,
+      "sha256": "97abcddb7cfad0293bed7088f4c7fda3ccf4eee00db9a54c4bcccd4a10a40c0c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-spatial-data\\VerifyRenderStackSpatialData.csproj",
+      "bytes": 1152,
+      "sha256": "6854090c06007f29805aafaa89dad37830e18d74c1905fc4bcb43905142d4e27"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-spatial-data\\Program.cs",
+      "bytes": 29212,
+      "sha256": "4dffe919ab25542ef36e91e00b4c047d52ecdd4b131c7a07f91d135e47b4a292"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-spatial-data\\Fixtures.cs",
+      "bytes": 16908,
+      "sha256": "fae3568bc2d0633516edc191be35ab3218ba735be15dc343fbc2506d9a059283"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
+      "bytes": 3111,
+      "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\Prepare-AnimationReferences.ps1",
+      "bytes": 5202,
+      "sha256": "be1a3f95d7cca47f821c9dca3e433b22bdca7cb02de914d44e63895fa944f242"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+      "bytes": 543,
+      "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\.type-reference-map.json",
+      "bytes": 331719,
+      "sha256": "bd7ff6a4c3551bcfdb809dd562a0cca578c1b635b63d8f81b0ead4c398133a2c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-spatial-data-integration\\VerifyRenderStackSpatialDataIntegration.csproj",
+      "bytes": 1602,
+      "sha256": "d0263a98a039717ea19bdfdb9514358ca8e3c00b79b76f603a7a67b9fd06822e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-spatial-data-integration\\Program.cs",
+      "bytes": 5742,
+      "sha256": "ce39bcdbe93dd3c8d0a619b39c82513565e7be418d862173a16303400d60ff58"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-spatial-data-integration\\Prepare.py",
+      "bytes": 3620,
+      "sha256": "d147c585932c6d5c751df987956dd788ee40a0432b6a5e05f8eb7187e22746d9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\FastBoundingSearch.cs",
+      "bytes": 25823,
+      "sha256": "cb9d1f741cbe4e8684948942a5c3f95383af4346e6ad4fbe3f77e83e66bd13cb"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-bounding-search\\Fixtures.cs",
+      "bytes": 11992,
+      "sha256": "d0af8b578f609e995c3cbf39363f48e97dc3d6b374d730c1de5ff68575561f03"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\RenderStack.dll",
+      "bytes": 1561600,
+      "sha256": "fea0d755453c440ec23db5a812fc2c98a39b5ebb2c04ffbf00547992ad81b071"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Mono.Cecil.dll",
+      "bytes": 361472,
+      "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf"
+    }
+  ],
+  "proofTool": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_spatial_data_recovery.py",
+    "bytes": 27197,
+    "sha256": "afaddb0564db61c58a2cd08beca1cc447114dcc2e15a62cec917fdc8f31d3af4"
+  },
+  "verifierAssembly": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackSpatialDataIntegration\\Release\\net9.0\\GameAssembly.RenderStackSpatialDataIntegration.Verification.dll",
+    "bytes": 48640,
+    "sha256": "d0e7cab87bf21de4c922f55c1c69be7777949e65102d5a1a3762dd492f90c261"
+  },
+  "nativeEvidence": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-spatial-data-native.json",
+    "bytes": 344513,
+    "sha256": "970cc2c55da2de18cb0949e9974e661129bda7d916e8375c90e56cd259ceb9e1"
+  },
+  "preservedSearchUnknownTokens": [
+    "0x06001A23",
+    "0x06001A2A",
+    "0x06001A2B",
+    "0x06001A31",
+    "0x06001A32",
+    "0x06001A1E"
+  ],
+  "limitations": [
+    "Original native/client code was not loaded or executed.",
+    "This report promotes no original method tokens. Primary SpatialData and bounding-search recovery proofs own member coverage.",
+    "Only the actual recovered managed search fallback is exercised. Burst resolver/intrinsic unknowns stay present, and the enabled-Burst unresolved path is asserted rather than replaced.",
+    "Geometry, native storage, allocation and engine/job scheduling remain explicit fixtures; no complete Unity/runtime compatibility is claimed."
+  ]
+}

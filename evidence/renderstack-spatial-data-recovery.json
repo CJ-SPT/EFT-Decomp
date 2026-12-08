@@ -1,0 +1,898 @@
+{
+  "schemaVersion": 1,
+  "assembly": "RenderStack",
+  "status": "managed-verified",
+  "scope": "27 newly recovered spatial-data methods; all29 methods and six logical types compared independently. Two preexisting Version accessors retain their separate native leaf recovery.",
+  "binary": {
+    "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+    "bytes": 129803232,
+    "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+  },
+  "metadata": {
+    "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+    "bytes": 26858220,
+    "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+  },
+  "nativeEvidence": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-spatial-data-native.json",
+    "bytes": 344513,
+    "sha256": "970cc2c55da2de18cb0949e9974e661129bda7d916e8375c90e56cd259ceb9e1"
+  },
+  "proofTool": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_spatial_data_recovery.py",
+    "bytes": 27197,
+    "sha256": "afaddb0564db61c58a2cd08beca1cc447114dcc2e15a62cec917fdc8f31d3af4"
+  },
+  "methods": [
+    {
+      "originalToken": "0x0600105E",
+      "dummyToken": "0x0600105E",
+      "methodIndex": 122015,
+      "typeDefinitionIndex": 19614,
+      "declaringType": "RenderStackStructure.Volumes.VolumeSpatialData/PrepareZonesJob",
+      "method": "Execute",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "nativeBodies": [
+        {
+          "va": "0x184B550A0",
+          "rva": "0x4B550A0",
+          "fileOffset": 78985888,
+          "endExclusive": "0x184B55474",
+          "sha256": "99dad555442f88ea7cb7194289a659747aa3ca83cc7465bd55d92e2b24717b26"
+        }
+      ],
+      "body": "ZoneData zone = Zones[index];\n            if (\n                VolumeZoneGeometry.TryCreate(\n                    transform.localToWorldMatrix,\n                    transform.worldToLocalMatrix,\n                    BlendDistances[index],\n                    zone.BottomOpacity,\n                    zone.TopOpacity,\n                    out VolumeZoneGeometry.Data data,\n                    out VolumeZoneGeometry.Error error\n                )\n            )\n            {\n                Zones[index] = CreateZone(zone.VolumeIndex, zone.ZoneIndex, in data);\n                Bounds[index] = new FastBoundingSearch.Aabb { Min = data.Min, Max = data.Max };\n                Errors[index] = 0;\n            }\n            else\n            {\n                Errors[index] = (byte)error;\n            }",
+      "sourceBodyNormalizedSha256": "bb228a15db0ce46c60cfd4ef943ac084f11c122f7233eefcd66977eb5be69adb",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600105F",
+      "dummyToken": "0x0600105F",
+      "methodIndex": 122016,
+      "typeDefinitionIndex": 19615,
+      "declaringType": "RenderStackStructure.Volumes.VolumeSpatialData/FindErrorJob",
+      "method": "Execute",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "nativeBodies": [
+        {
+          "va": "0x184B55480",
+          "rva": "0x4B55480",
+          "fileOffset": 78986880,
+          "endExclusive": "0x184B554B9",
+          "sha256": "2e608c1737c24cf262c31ff75fb585615e9fbc6b9ed5a24f72a5517f9040f4e7"
+        }
+      ],
+      "body": "Result[0] = -1;\n            for (int index = 0; index < Errors.Length; index++)\n            {\n                if (Errors[index] != 0)\n                {\n                    Result[0] = index;\n                    return;\n                }\n            }",
+      "sourceBodyNormalizedSha256": "d3f21b3a73d77eeeb85a2f4bed002f008d5775edd9e055e5b3591d7e5ad3dc19",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001060",
+      "dummyToken": "0x06001060",
+      "methodIndex": 122017,
+      "typeDefinitionIndex": 19616,
+      "declaringType": "RenderStackStructure.Volumes.VolumeSpatialData/BuildBoundsJob",
+      "method": "Execute",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "nativeBodies": [
+        {
+          "va": "0x184B554C0",
+          "rva": "0x4B554C0",
+          "fileOffset": 78986944,
+          "endExclusive": "0x184B556C4",
+          "sha256": "15e87c3cbffad0ed4e01e2f586ba3c108f7fcc04b864c9160016458c052e098a"
+        }
+      ],
+      "body": "for (int index = 0; index < Volumes.Length; index++)\n            {\n                Bounds[index] = GetBounds(Volumes[index], Zones);\n            }",
+      "sourceBodyNormalizedSha256": "6d49a32e863f8220449ac729a4181b62373d1f6474863b63b4dd24010554cac4",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001044",
+      "dummyToken": "0x06001044",
+      "methodIndex": 121989,
+      "typeDefinitionIndex": 19617,
+      "declaringType": "RenderStackStructure.Volumes.VolumeSpatialData",
+      "method": "get_Volumes",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "nativeBodies": [
+        {
+          "va": "0x180CE8870",
+          "rva": "0xCE8870",
+          "fileOffset": 13529712,
+          "endExclusive": "0x180CE887B",
+          "sha256": "4d9771c9ab97abb24d0357e1b5ba2f57050f3f6c54a07abde55588016ab2bb12"
+        }
+      ],
+      "body": "return _volumeData;",
+      "sourceBodyNormalizedSha256": "82e59a00f1be201fd58c7ba889eeb1c0c3efb34ec446601e293344f170c4ca63",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001045",
+      "dummyToken": "0x06001045",
+      "methodIndex": 121990,
+      "typeDefinitionIndex": 19617,
+      "declaringType": "RenderStackStructure.Volumes.VolumeSpatialData",
+      "method": "get_Zones",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "nativeBodies": [
+        {
+          "va": "0x180F21D40",
+          "rva": "0xF21D40",
+          "fileOffset": 15861568,
+          "endExclusive": "0x180F21D4B",
+          "sha256": "b8f5e8f02b3df61cdcdf5ab05e452a78ec6d1b050f4b58bf36f22fb92d520e15"
+        }
+      ],
+      "body": "return _zoneData;",
+      "sourceBodyNormalizedSha256": "bf8d880764098c98516ae99c7af7c0077f07c58c7f714a5fe4e8c4ca97100338",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001046",
+      "dummyToken": "0x06001046",
+      "methodIndex": 121991,
+      "typeDefinitionIndex": 19617,
+      "declaringType": "RenderStackStructure.Volumes.VolumeSpatialData",
+      "method": "get_ZoneBounds",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "nativeBodies": [
+        {
+          "va": "0x182221380",
+          "rva": "0x2221380",
+          "fileOffset": 35782016,
+          "endExclusive": "0x18222138B",
+          "sha256": "2d9c60bf1369bb6d0ed1e85cbce1dfae1c71b9e856290f9bb78f440a45bb6d33"
+        }
+      ],
+      "body": "return _zoneBounds;",
+      "sourceBodyNormalizedSha256": "4bf2fcdf493d08d87909af443f804f023504a2228a9afc1ebb98ac6df71db1b7",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001047",
+      "dummyToken": "0x06001047",
+      "methodIndex": 121992,
+      "typeDefinitionIndex": 19617,
+      "declaringType": "RenderStackStructure.Volumes.VolumeSpatialData",
+      "method": "get_Hits",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "nativeBodies": [
+        {
+          "va": "0x184B52800",
+          "rva": "0x4B52800",
+          "fileOffset": 78975488,
+          "endExclusive": "0x184B52822",
+          "sha256": "7a99910e37359971b9d8bb4577edba7502c662547dea3e4033074535b79fda9c"
+        }
+      ],
+      "body": "return _volumeSearch.Hits;",
+      "sourceBodyNormalizedSha256": "19e37f93efe826f49f617744daf3bee03d28c562d694d5edc358efc02ff372aa",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001048",
+      "dummyToken": "0x06001048",
+      "methodIndex": 121993,
+      "typeDefinitionIndex": 19617,
+      "declaringType": "RenderStackStructure.Volumes.VolumeSpatialData",
+      "method": "get_ZoneCount",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "nativeBodies": [
+        {
+          "va": "0x184B52830",
+          "rva": "0x4B52830",
+          "fileOffset": 78975536,
+          "endExclusive": "0x184B52872",
+          "sha256": "5a27a0f889842ec728bfe98abb47ae166122959c08ff1734627ddc95c02541a9"
+        }
+      ],
+      "body": "return _zones.Count;",
+      "sourceBodyNormalizedSha256": "579896fa21180354bf8b66df0530722e504e2359a3383d10dff53c16074dc4d6",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600104B",
+      "dummyToken": "0x0600104B",
+      "methodIndex": 121996,
+      "typeDefinitionIndex": 19617,
+      "declaringType": "RenderStackStructure.Volumes.VolumeSpatialData",
+      "method": "Build",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "nativeBodies": [
+        {
+          "va": "0x184B52880",
+          "rva": "0x4B52880",
+          "fileOffset": 78975616,
+          "endExclusive": "0x184B52A86",
+          "sha256": "b9a5421a35010af332bda86c5de186403a4211e5f0db79597306fff941aa0e19"
+        },
+        {
+          "va": "0x184B52AD7",
+          "rva": "0x4B52AD7",
+          "fileOffset": 78976215,
+          "endExclusive": "0x184B52B54",
+          "sha256": "db55ad07f0af34100efcaf0e033b4073498edb153bb0e8a9497281f977e5c3f3"
+        }
+      ],
+      "body": "_valid = false;\n        ClearZones();\n        int zoneCount = 0;\n        foreach (RenderStackVolume volume in volumes)\n        {\n            if (volume.IsLocal)\n            {\n                zoneCount = unchecked(zoneCount + volume.Zones.Count);\n            }\n        }\n        ResizeData(volumes.Count, zoneCount);\n        FillData(volumes, ranges);\n        PrepareZones();\n        Version = unchecked(Version + 1);\n        _valid = true;",
+      "sourceBodyNormalizedSha256": "bf5b1ac8b37f369c0fd8b65cfc20b3ccb71ba5de66e21eb97f51fc18783c72ae",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600104C",
+      "dummyToken": "0x0600104C",
+      "methodIndex": 121997,
+      "typeDefinitionIndex": 19617,
+      "declaringType": "RenderStackStructure.Volumes.VolumeSpatialData",
+      "method": "Invalidate",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "nativeBodies": [
+        {
+          "va": "0x1827D4010",
+          "rva": "0x27D4010",
+          "fileOffset": 41757200,
+          "endExclusive": "0x1827D4018",
+          "sha256": "c03ba0044bb050525d0539a93cf2a160c0d241e5dc9115eb4e0304106ad1bb5e"
+        }
+      ],
+      "body": "_valid = false;",
+      "sourceBodyNormalizedSha256": "8dd285712c32f1093e6c0536616a1bd5e9d22be3ef80be8c3d8b51f2e7257717",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600104D",
+      "dummyToken": "0x0600104D",
+      "methodIndex": 121998,
+      "typeDefinitionIndex": 19617,
+      "declaringType": "RenderStackStructure.Volumes.VolumeSpatialData",
+      "method": "Contains",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "nativeBodies": [
+        {
+          "va": "0x184B52B60",
+          "rva": "0x4B52B60",
+          "fileOffset": 78976352,
+          "endExclusive": "0x184B52BD1",
+          "sha256": "cecb5437d6f99ea74e832272ba220f4d9c0418f8c2f744f5adb9760211eae5da"
+        }
+      ],
+      "body": "return _zoneIndices.ContainsKey(zone);",
+      "sourceBodyNormalizedSha256": "950a7c7cc0077c3fa1ad2aa2294e0a1625cd847ef97b2042666a9da823987884",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600104E",
+      "dummyToken": "0x0600104E",
+      "methodIndex": 121999,
+      "typeDefinitionIndex": 19617,
+      "declaringType": "RenderStackStructure.Volumes.VolumeSpatialData",
+      "method": "Find",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "nativeBodies": [
+        {
+          "va": "0x184B52BE0",
+          "rva": "0x4B52BE0",
+          "fileOffset": 78976480,
+          "endExclusive": "0x184B52C33",
+          "sha256": "b3229a20c5d4f5bf4b816691e7a66dcc416529e7f7ece07fbff90bd6531ff724"
+        }
+      ],
+      "body": "_volumeSearch.Find(position);\n        return _volumeSearch.HitsCount;",
+      "sourceBodyNormalizedSha256": "9ded5a357928a29c2b5ad7031ac1433b524be8857b60ea6c0e755af602943499",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600104F",
+      "dummyToken": "0x0600104F",
+      "methodIndex": 122000,
+      "typeDefinitionIndex": 19617,
+      "declaringType": "RenderStackStructure.Volumes.VolumeSpatialData",
+      "method": "Rebuild",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "nativeBodies": [
+        {
+          "va": "0x184B52C40",
+          "rva": "0x4B52C40",
+          "fileOffset": 78976576,
+          "endExclusive": "0x184B52C5C",
+          "sha256": "5075c486133fd8d56368e06a31be2036a5834cede11e75f142acc0ff50780ed0"
+        }
+      ],
+      "body": "PrepareZones();\n        Version = unchecked(Version + 1);",
+      "sourceBodyNormalizedSha256": "37288b8ccdf5b15da2a109ffddb82a26a83b9aa01e20bc5dd4f75e789eab7e05",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001050",
+      "dummyToken": "0x06001050",
+      "methodIndex": 122001,
+      "typeDefinitionIndex": 19617,
+      "declaringType": "RenderStackStructure.Volumes.VolumeSpatialData",
+      "method": "Dispose",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "nativeBodies": [
+        {
+          "va": "0x184B52C60",
+          "rva": "0x4B52C60",
+          "fileOffset": 78976608,
+          "endExclusive": "0x184B52FCE",
+          "sha256": "de6fd90ea3abf4d40188f01172a11c40c997a0706bb6a1bb320eba8680bc8589"
+        }
+      ],
+      "body": "_valid = false;\n        ClearZones();\n        _volumeSearch?.Dispose();\n        _volumeSearch = null;\n        if (_volumeData.IsCreated)\n        {\n            _volumeData.Dispose();\n            _volumeData = default;\n        }\n        if (_zoneData.IsCreated)\n        {\n            _zoneData.Dispose();\n            _zoneData = default;\n        }\n        if (_blendDistances.IsCreated)\n        {\n            _blendDistances.Dispose();\n            _blendDistances = default;\n        }\n        if (_volumeBounds.IsCreated)\n        {\n            _volumeBounds.Dispose();\n            _volumeBounds = default;\n        }\n        if (_zoneBounds.IsCreated)\n        {\n            _zoneBounds.Dispose();\n            _zoneBounds = default;\n        }\n        if (_zoneErrors.IsCreated)\n        {\n            _zoneErrors.Dispose();\n            _zoneErrors = default;\n        }\n        if (_firstError.IsCreated)\n        {\n            _firstError.Dispose();\n            _firstError = default;\n        }\n        if (_transforms.isCreated)\n        {\n            _transforms.Dispose();\n        }\n        _transformBuffer = Array.Empty<Transform>();",
+      "sourceBodyNormalizedSha256": "66b8e240902eee5fea9864445818869d12d769fdf457127428ea00fa464736a0",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001051",
+      "dummyToken": "0x06001051",
+      "methodIndex": 122002,
+      "typeDefinitionIndex": 19617,
+      "declaringType": "RenderStackStructure.Volumes.VolumeSpatialData",
+      "method": "FillData",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "nativeBodies": [
+        {
+          "va": "0x184B52FD0",
+          "rva": "0x4B52FD0",
+          "fileOffset": 78977488,
+          "endExclusive": "0x184B534CB",
+          "sha256": "14afa4f9052cc4faceadab2ff63c88bc19d2e78a113c45cbc197dd86931f24aa"
+        },
+        {
+          "va": "0x184B534CC",
+          "rva": "0x4B534CC",
+          "fileOffset": 78978764,
+          "endExclusive": "0x184B534E9",
+          "sha256": "7fe9327e7bd0f0056243f563b758259e60ad6832a19f68bfa2cf75414249021d"
+        }
+      ],
+      "body": "int zoneStart = 0;\n        for (int volumeIndex = 0; volumeIndex < volumes.Count; volumeIndex++)\n        {\n            RenderStackVolume volume = volumes[volumeIndex];\n            VolumePropertySet.Range range = ranges[volumeIndex];\n            _volumeData[volumeIndex] = new VolumeData\n            {\n                PropertyStart = range.Start,\n                PropertyCount = range.Count,\n                ZoneStart = zoneStart,\n                ZoneCount = volume.IsLocal ? volume.Zones.Count : 0,\n                Priority = volume.Priority,\n            };\n            if (volume.IsLocal)\n            {\n                for (int zoneIndex = 0; zoneIndex < volume.Zones.Count; zoneIndex++)\n                {\n                    RenderStackVolumeZone zone = volume.Zones[zoneIndex];\n                    _zones.Add(zone);\n                    int index = unchecked(zoneStart + zoneIndex);\n                    _zoneIndices.Add(zone, index);\n                    zone.BlendChanged += UpdateBlend;\n                    zone.GeometryChanged += UpdateZone;\n                    _transformBuffer[index] = zone.transform;\n                    _blendDistances[index] = zone.BlendDistance;\n                    _zoneData[index] = new ZoneData\n                    {\n                        BottomOpacity = zone.BottomOpacity,\n                        TopOpacity = zone.TopOpacity,\n                        VolumeIndex = volumeIndex,\n                        ZoneIndex = zoneIndex,\n                    };\n                }\n                zoneStart = unchecked(zoneStart + volume.Zones.Count);\n            }\n        }\n        _transforms.SetTransforms(_transformBuffer);",
+      "sourceBodyNormalizedSha256": "869cf531953a7aeec4a3cae355283d0e0354762bea061bc2b9618f65300ce21c",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001052",
+      "dummyToken": "0x06001052",
+      "methodIndex": 122003,
+      "typeDefinitionIndex": 19617,
+      "declaringType": "RenderStackStructure.Volumes.VolumeSpatialData",
+      "method": "ResizeData",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "nativeBodies": [
+        {
+          "va": "0x184B534F0",
+          "rva": "0x4B534F0",
+          "fileOffset": 78978800,
+          "endExclusive": "0x184B53AA0",
+          "sha256": "b35009dc9648796c1726a038106adb0011b50bc46f373ec93c958c01e65428dd"
+        }
+      ],
+      "body": "Resize(ref _volumeData, volumeCount);\n        Resize(ref _zoneData, zoneCount);\n        Resize(ref _blendDistances, zoneCount);\n        Resize(ref _volumeBounds, volumeCount);\n        Resize(ref _zoneBounds, zoneCount);\n        Resize(ref _zoneErrors, zoneCount);\n        Resize(ref _firstError, 1);\n        if (_transformBuffer.Length != zoneCount)\n        {\n            _transformBuffer = new Transform[zoneCount];\n        }\n        if (_zones.Capacity < zoneCount)\n        {\n            _zones.Capacity = zoneCount;\n        }\n        if (!_transforms.isCreated || _transforms.capacity < zoneCount)\n        {\n            if (_transforms.isCreated)\n            {\n                _transforms.Dispose();\n            }\n            _transforms = new TransformAccessArray(Math.Max(1, zoneCount));\n        }\n        if (_volumeSearch == null || _volumeSearch.Capacity < volumeCount)\n        {\n            _volumeSearch?.Dispose();\n            _volumeSearch = new FastBoundingSearch(volumeCount, false, Allocator.Persistent);\n        }",
+      "sourceBodyNormalizedSha256": "93fdc759ab26655194cbae5c47cbe8e9f903587c83794f902470487e6938c0b3",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001053",
+      "dummyToken": "0x06001053",
+      "methodIndex": 122004,
+      "typeDefinitionIndex": 19617,
+      "declaringType": "RenderStackStructure.Volumes.VolumeSpatialData",
+      "method": "PrepareZones",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "nativeBodies": [
+        {
+          "va": "0x184B53AA0",
+          "rva": "0x4B53AA0",
+          "fileOffset": 78980256,
+          "endExclusive": "0x184B53F27",
+          "sha256": "2e498fcfc2b24d4049e4e88757697d7f731d0e7e139169121319fdbc3cb52a58"
+        }
+      ],
+      "body": "if (_zones.Count != 0)\n        {\n            new PrepareZonesJob\n            {\n                BlendDistances = _blendDistances,\n                Zones = _zoneData,\n                Bounds = _zoneBounds,\n                Errors = _zoneErrors,\n            }\n                .ScheduleReadOnly(_transforms, PrepareBatchSize)\n                .Complete();\n            new FindErrorJob { Errors = _zoneErrors, Result = _firstError }.Run();\n            int index = _firstError[0];\n            if (index >= 0)\n            {\n                VolumeZoneGeometry.Error error = (VolumeZoneGeometry.Error)_zoneErrors[index];\n                string zoneName = _zones[index].name;\n                throw new InvalidOperationException(\"Volume zone \" + zoneName + \" has \" + VolumeZoneGeometry.Message(error));\n            }\n        }\n        BuildBounds();",
+      "sourceBodyNormalizedSha256": "9aa0a6ecc778b91ca953e36967461ea336c33ab6376f6a6be52b2a4f27070846",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001054",
+      "dummyToken": "0x06001054",
+      "methodIndex": 122005,
+      "typeDefinitionIndex": 19617,
+      "declaringType": "RenderStackStructure.Volumes.VolumeSpatialData",
+      "method": "BuildBounds",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "nativeBodies": [
+        {
+          "va": "0x184B53F30",
+          "rva": "0x4B53F30",
+          "fileOffset": 78981424,
+          "endExclusive": "0x184B541AA",
+          "sha256": "f949bd85912a6939f3ac4fb50a183f71195b83b1c9a2a2d6946b11ae49e61e7c"
+        }
+      ],
+      "body": "new BuildBoundsJob\n        {\n            Volumes = _volumeData,\n            Zones = _zoneBounds,\n            Bounds = _volumeBounds,\n        }.Run();\n        _volumeSearch.SetAll(_volumeBounds);",
+      "sourceBodyNormalizedSha256": "33e72be3ec57f38127ce9223360e9ded355d2153f7d96a92e5fd7fd9692a54d1",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001055",
+      "dummyToken": "0x06001055",
+      "methodIndex": 122006,
+      "typeDefinitionIndex": 19617,
+      "declaringType": "RenderStackStructure.Volumes.VolumeSpatialData",
+      "method": "UpdateVolumeBounds",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "nativeBodies": [
+        {
+          "va": "0x184B541B0",
+          "rva": "0x4B541B0",
+          "fileOffset": 78982064,
+          "endExclusive": "0x184B5425D",
+          "sha256": "eed08453ed2105f111aafe65d52b5691ecfb3f6c8ca38c2c7c86cbc5da83ce27"
+        }
+      ],
+      "body": "FastBoundingSearch.Aabb bounds = GetBounds(_volumeData[volumeIndex], _zoneBounds);\n        _volumeBounds[volumeIndex] = bounds;\n        _volumeSearch.Set(volumeIndex, in bounds.Min, in bounds.Max);",
+      "sourceBodyNormalizedSha256": "6bc57b2e4fafc8525356879453c567bee86151456073dbc1604e410463530026",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001056",
+      "dummyToken": "0x06001056",
+      "methodIndex": 122007,
+      "typeDefinitionIndex": 19617,
+      "declaringType": "RenderStackStructure.Volumes.VolumeSpatialData",
+      "method": "ClearZones",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "nativeBodies": [
+        {
+          "va": "0x184B54260",
+          "rva": "0x4B54260",
+          "fileOffset": 78982240,
+          "endExclusive": "0x184B54523",
+          "sha256": "86fcaa62bb5f3503ce3698b46c6264d1ea5ea360b4bb8f15ca30e3fcec266999"
+        },
+        {
+          "va": "0x184B54539",
+          "rva": "0x4B54539",
+          "fileOffset": 78982969,
+          "endExclusive": "0x184B5459D",
+          "sha256": "9571ff240aa6a02774a7cce77c9be9b3c41a8f49ee64ac1ae1020b687a7b5d85"
+        }
+      ],
+      "body": "foreach (RenderStackVolumeZone zone in _zones)\n        {\n            if (zone)\n            {\n                zone.BlendChanged -= UpdateBlend;\n                zone.GeometryChanged -= UpdateZone;\n            }\n        }\n        _zones.Clear();\n        _zoneIndices.Clear();",
+      "sourceBodyNormalizedSha256": "755517f7f91b5e65ebef1ce27a8391e4a6a3f1515534bee09f2eaff282c21d99",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001057",
+      "dummyToken": "0x06001057",
+      "methodIndex": 122008,
+      "typeDefinitionIndex": 19617,
+      "declaringType": "RenderStackStructure.Volumes.VolumeSpatialData",
+      "method": "UpdateBlend",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "nativeBodies": [
+        {
+          "va": "0x184B545B0",
+          "rva": "0x4B545B0",
+          "fileOffset": 78983088,
+          "endExclusive": "0x184B548D7",
+          "sha256": "39dfb0daddcca9c9464a8ba8fe9234f22fb8bfd03f2c2bf46ac35a339c099b72"
+        }
+      ],
+      "body": "if (!_valid || !_zoneIndices.TryGetValue(source, out int index))\n        {\n            return;\n        }\n        ZoneData zone = _zoneData[index];\n        zone.BottomOpacity = source.BottomOpacity;\n        zone.TopOpacity = source.TopOpacity;\n        zone.AllOpaque = source.AllOpaque;\n        _zoneData[index] = zone;\n        Version = unchecked(Version + 1);",
+      "sourceBodyNormalizedSha256": "7ce766e4d74504b8d22d3fc70c2284747a3c06c7ee66d49b2162b8d60ed0c8b3",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001058",
+      "dummyToken": "0x06001058",
+      "methodIndex": 122009,
+      "typeDefinitionIndex": 19617,
+      "declaringType": "RenderStackStructure.Volumes.VolumeSpatialData",
+      "method": "UpdateZone",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "nativeBodies": [
+        {
+          "va": "0x184B548E0",
+          "rva": "0x4B548E0",
+          "fileOffset": 78983904,
+          "endExclusive": "0x184B54C46",
+          "sha256": "cffb6f9f50340126ad838263dc43518306edeb1841d4094bdc53df6d9b5be79e"
+        }
+      ],
+      "body": "if (!_valid || !_zoneIndices.TryGetValue(source, out int index))\n        {\n            return;\n        }\n        ZoneData previous = _zoneData[index];\n        _zoneData[index] = CreateZone(previous.VolumeIndex, previous.ZoneIndex, in data);\n        _blendDistances[index] = source.BlendDistance;\n        _zoneBounds[index] = new FastBoundingSearch.Aabb { Min = data.Min, Max = data.Max };\n        UpdateVolumeBounds(previous.VolumeIndex);\n        Version = unchecked(Version + 1);",
+      "sourceBodyNormalizedSha256": "9bc152ac9c4cc4d44a2775072d6191e8181b940206fc2b4a24520ce10ca19acb",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001059",
+      "dummyToken": "0x06001059",
+      "methodIndex": 122010,
+      "typeDefinitionIndex": 19617,
+      "declaringType": "RenderStackStructure.Volumes.VolumeSpatialData",
+      "method": "GetBounds",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "nativeBodies": [
+        {
+          "va": "0x184B54C50",
+          "rva": "0x4B54C50",
+          "fileOffset": 78984784,
+          "endExclusive": "0x184B54DDE",
+          "sha256": "42a7ec8df4a8200f03aadb8afecb47b2677b2be709c8c1b3df44b07dfb2c9b84"
+        }
+      ],
+      "body": "FastBoundingSearch.Aabb bounds = EmptyBounds();\n        int end = unchecked(volume.ZoneStart + volume.ZoneCount);\n        for (int index = volume.ZoneStart; index < end; index++)\n        {\n            FastBoundingSearch.Aabb zone = zones[index];\n            bounds.Min = math.min(bounds.Min, zone.Min);\n            bounds.Max = math.max(bounds.Max, zone.Max);\n        }\n        return bounds;",
+      "sourceBodyNormalizedSha256": "d9cba976ddc7cec4db24c59e167abc00d7857738df539d90d763a56d15a78d76",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600105A",
+      "dummyToken": "0x0600105A",
+      "methodIndex": 122011,
+      "typeDefinitionIndex": 19617,
+      "declaringType": "RenderStackStructure.Volumes.VolumeSpatialData",
+      "method": "EmptyBounds",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "nativeBodies": [
+        {
+          "va": "0x184B54DE0",
+          "rva": "0x4B54DE0",
+          "fileOffset": 78985184,
+          "endExclusive": "0x184B54E13",
+          "sha256": "1835df01a55dabefc581dc9a0fa6927bc70511bc871d1e25e510026fa5b2599a"
+        }
+      ],
+      "body": "return new FastBoundingSearch.Aabb { Min = new float3(float.PositiveInfinity), Max = new float3(float.NegativeInfinity) };",
+      "sourceBodyNormalizedSha256": "a5ab11dc9f294af15e223c2927c4cfef77b8f97593bde2b23528f59cc5c5c8d1",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600105B",
+      "dummyToken": "0x0600105B",
+      "methodIndex": 122012,
+      "typeDefinitionIndex": 19617,
+      "declaringType": "RenderStackStructure.Volumes.VolumeSpatialData",
+      "method": "Resize",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "nativeBodies": [
+        {
+          "va": "0x182D2FEE0",
+          "rva": "0x2D2FEE0",
+          "fileOffset": 47376608,
+          "endExclusive": "0x182D2FFDD",
+          "sha256": "287a0aaf20aa66f1306a9635356f04d556ace5012093e69cebceac3f00c1d6e5"
+        },
+        {
+          "va": "0x182D2FFE0",
+          "rva": "0x2D2FFE0",
+          "fileOffset": 47376864,
+          "endExclusive": "0x182D300DE",
+          "sha256": "38d3f04566f81f0ae400bf8515231af141db2d512c846ffcb087257a3bbbc96d"
+        },
+        {
+          "va": "0x182D300E0",
+          "rva": "0x2D300E0",
+          "fileOffset": 47377120,
+          "endExclusive": "0x182D3019D",
+          "sha256": "79f382559f6fab1bb86070d6a0908e8e3147c517421ebec0b3d9d3fa24877aeb"
+        },
+        {
+          "va": "0x182D301A0",
+          "rva": "0x2D301A0",
+          "fileOffset": 47377312,
+          "endExclusive": "0x182D3029F",
+          "sha256": "9af764c92fff3366e1028988bc761c7d653ff480e494434673847ba1bd0bc74c"
+        },
+        {
+          "va": "0x182D302A0",
+          "rva": "0x2D302A0",
+          "fileOffset": 47377568,
+          "endExclusive": "0x182D3039F",
+          "sha256": "809cda18d97c7d7eded4c01bfcf1ed5321782b54ce9390109619d2c4c95261aa"
+        },
+        {
+          "va": "0x182D303A0",
+          "rva": "0x2D303A0",
+          "fileOffset": 47377824,
+          "endExclusive": "0x182D3049E",
+          "sha256": "ffbe5c982780e72f9c5d9678ad77d9d48f11da004f61d8d0ae064ed7b764fd09"
+        }
+      ],
+      "body": "if (data.IsCreated && data.Length == length)\n        {\n            return;\n        }\n        if (data.IsCreated)\n        {\n            data.Dispose();\n        }\n        data = new NativeArray<T>(length, Allocator.Persistent, NativeArrayOptions.UninitializedMemory);",
+      "sourceBodyNormalizedSha256": "1913bb0e9645f6205fa46c5c75bca677997509a98f9489d8504ea58f42e0090c",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600105C",
+      "dummyToken": "0x0600105C",
+      "methodIndex": 122013,
+      "typeDefinitionIndex": 19617,
+      "declaringType": "RenderStackStructure.Volumes.VolumeSpatialData",
+      "method": "CreateZone",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "nativeBodies": [
+        {
+          "va": "0x184B54E20",
+          "rva": "0x4B54E20",
+          "fileOffset": 78985248,
+          "endExclusive": "0x184B54E93",
+          "sha256": "d6eab756f31d19d7e4986bcfe1e5157c3a7a32d235a09709fbf78304141a5d45"
+        }
+      ],
+      "body": "return new ZoneData\n        {\n            WorldToLocal = source.WorldToLocal,\n            BottomOpacity = source.BottomOpacity,\n            TopOpacity = source.TopOpacity,\n            Scale = source.Scale,\n            WorldVolume = source.WorldVolume,\n            InvBlendDistanceSq = source.InvBlendDistanceSq,\n            VolumeIndex = volumeIndex,\n            ZoneIndex = zoneIndex,\n            AllOpaque = source.AllOpaque,\n        };",
+      "sourceBodyNormalizedSha256": "b11c777188f74343c63a5f9ea5492088d1fa1f5238234cb8fe2ba41e343dd864",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600105D",
+      "dummyToken": "0x0600105D",
+      "methodIndex": 122014,
+      "typeDefinitionIndex": 19617,
+      "declaringType": "RenderStackStructure.Volumes.VolumeSpatialData",
+      "method": ".ctor",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "nativeBodies": [
+        {
+          "va": "0x184B54EA0",
+          "rva": "0x4B54EA0",
+          "fileOffset": 78985376,
+          "endExclusive": "0x184B55099",
+          "sha256": "ee37b3f99f49817c3d0dc293ada5cc339ca61062adb002ca8d76fdb1fe83192c"
+        }
+      ],
+      "body": "_zones = new List<RenderStackVolumeZone>();\n        _zoneIndices = new Dictionary<RenderStackVolumeZone, int>();\n        _transformBuffer = Array.Empty<Transform>();",
+      "sourceBodyNormalizedSha256": "ab5e62f1ea5773cc2dfbc53506bf90c805b08e0ca504e02d5e0d57d1ec671d80",
+      "status": "managed-verified"
+    }
+  ],
+  "sourceFiles": [
+    {
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "sha256": "97abcddb7cfad0293bed7088f4c7fda3ccf4eee00db9a54c4bcccd4a10a40c0c"
+    }
+  ],
+  "reviewedTypes": [
+    {
+      "declaringType": "RenderStackStructure.Volumes.VolumeSpatialData/VolumeData",
+      "typeDefinitionIndex": 19612,
+      "originalTypeToken": "0x02000255",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "fieldCount": 5,
+      "methodCount": 0,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.Volumes.VolumeSpatialData/ZoneData",
+      "typeDefinitionIndex": 19613,
+      "originalTypeToken": "0x02000256",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "fieldCount": 9,
+      "methodCount": 0,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.Volumes.VolumeSpatialData/PrepareZonesJob",
+      "typeDefinitionIndex": 19614,
+      "originalTypeToken": "0x02000257",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "fieldCount": 4,
+      "methodCount": 1,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.Volumes.VolumeSpatialData/FindErrorJob",
+      "typeDefinitionIndex": 19615,
+      "originalTypeToken": "0x02000258",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "fieldCount": 2,
+      "methodCount": 1,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.Volumes.VolumeSpatialData/BuildBoundsJob",
+      "typeDefinitionIndex": 19616,
+      "originalTypeToken": "0x02000259",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "fieldCount": 3,
+      "methodCount": 1,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.Volumes.VolumeSpatialData",
+      "typeDefinitionIndex": 19617,
+      "originalTypeToken": "0x02000254",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeSpatialData.cs",
+      "fieldCount": 15,
+      "methodCount": 26,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    }
+  ],
+  "counts": {
+    "newMethods": 27,
+    "totalClosureMethods": 29,
+    "previouslyReviewedMethods": 2,
+    "types": 6,
+    "fields": 38,
+    "unknownBodiesInSelectedTypes": 0
+  },
+  "managedVerification": {
+    "project": "tools/verify-renderstack-spatial-data/VerifyRenderStackSpatialData.csproj",
+    "runs": [
+      {
+        "configuration": "Release",
+        "status": "passed",
+        "checks": 185,
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-spatial-data\\final\\Release.log",
+          "bytes": 40,
+          "sha256": "7598d18c7b5437efe827e8efd6c3942eff05e5721a2c2c2468fdaacca31e94b2"
+        }
+      },
+      {
+        "configuration": "Debug",
+        "status": "passed",
+        "checks": 185,
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-spatial-data\\final\\Debug.log",
+          "bytes": 40,
+          "sha256": "7598d18c7b5437efe827e8efd6c3942eff05e5721a2c2c2468fdaacca31e94b2"
+        }
+      }
+    ],
+    "sourceInputs": [
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_spatial_data_recovery.py",
+        "bytes": 27197,
+        "sha256": "afaddb0564db61c58a2cd08beca1cc447114dcc2e15a62cec917fdc8f31d3af4"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_spatial_data.py",
+        "bytes": 25980,
+        "sha256": "52b08c919008262aa2a915d46922e3d837d7b162143a32974982a355e6f31fdb"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\recover_renderstack_volumes.py",
+        "bytes": 11602,
+        "sha256": "bb35268a970447cac641ac7b0196ded11d76cfc4848ca6a7b22a607a3821d69d"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeSpatialData.cs",
+        "bytes": 26554,
+        "sha256": "97abcddb7cfad0293bed7088f4c7fda3ccf4eee00db9a54c4bcccd4a10a40c0c"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-spatial-data\\VerifyRenderStackSpatialData.csproj",
+        "bytes": 1152,
+        "sha256": "6854090c06007f29805aafaa89dad37830e18d74c1905fc4bcb43905142d4e27"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-spatial-data\\Program.cs",
+        "bytes": 29212,
+        "sha256": "4dffe919ab25542ef36e91e00b4c047d52ecdd4b131c7a07f91d135e47b4a292"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-spatial-data\\Fixtures.cs",
+        "bytes": 16908,
+        "sha256": "fae3568bc2d0633516edc191be35ab3218ba735be15dc343fbc2506d9a059283"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
+        "bytes": 3111,
+        "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\Prepare-AnimationReferences.ps1",
+        "bytes": 5202,
+        "sha256": "be1a3f95d7cca47f821c9dca3e433b22bdca7cb02de914d44e63895fa944f242"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+        "bytes": 543,
+        "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\.type-reference-map.json",
+        "bytes": 331719,
+        "sha256": "bd7ff6a4c3551bcfdb809dd562a0cca578c1b635b63d8f81b0ead4c398133a2c"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-spatial-data-integration\\VerifyRenderStackSpatialDataIntegration.csproj",
+        "bytes": 1602,
+        "sha256": "d0263a98a039717ea19bdfdb9514358ca8e3c00b79b76f603a7a67b9fd06822e"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-spatial-data-integration\\Program.cs",
+        "bytes": 5742,
+        "sha256": "ce39bcdbe93dd3c8d0a619b39c82513565e7be418d862173a16303400d60ff58"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-spatial-data-integration\\Prepare.py",
+        "bytes": 3620,
+        "sha256": "d147c585932c6d5c751df987956dd788ee40a0432b6a5e05f8eb7187e22746d9"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\FastBoundingSearch.cs",
+        "bytes": 25823,
+        "sha256": "cb9d1f741cbe4e8684948942a5c3f95383af4346e6ad4fbe3f77e83e66bd13cb"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-bounding-search\\Fixtures.cs",
+        "bytes": 11992,
+        "sha256": "d0af8b578f609e995c3cbf39363f48e97dc3d6b374d730c1de5ff68575561f03"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\RenderStack.dll",
+        "bytes": 1561600,
+        "sha256": "fea0d755453c440ec23db5a812fc2c98a39b5ebb2c04ffbf00547992ad81b071"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Mono.Cecil.dll",
+        "bytes": 361472,
+        "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf"
+      }
+    ],
+    "fixtureBoundary": "Actual VolumeSpatialData source executes. Explicit managed NativeArray/job/Transform/volume/search/geometry/numeric fixtures supply dependencies. Geometry is a recording configurable boundary with exact forwarded argument and write-order checks, not an approximate substitute for its separately verified implementation. Search fixture records publications/updates and models basic containment only; complete FastBoundingSearch behavior remains in its own proof. Native scheduler/allocator/engine code is not executed."
+  },
+  "managedIntegration": {
+    "evidence": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-spatial-data-integration.json",
+      "bytes": 8302,
+      "sha256": "4b30d841f21140f57c54eea859dbe3868f25f8cca74296e5a2669995a1d3d836"
+    },
+    "project": "tools/verify-renderstack-spatial-data-integration/VerifyRenderStackSpatialDataIntegration.csproj",
+    "checksPerConfiguration": 913,
+    "configurations": [
+      "Release",
+      "Debug"
+    ],
+    "scope": "Actual recovered SpatialData publishes AABBs to actual recovered FastBoundingSearch and performs real recovered managed fallback queries. Engine/jobs/geometry/AabbStreams/SearchHits/native buffers remain explicit dependency fixtures. Burst is disabled for fallback coverage; an enabled-Burst case confirms the original unresolved resolver still throws. No unresolved Burst code is replaced or counted as recovered.",
+    "promotedOriginalMethods": 0
+  },
+  "contractComparison": {
+    "status": "passed",
+    "types": 6,
+    "methods": 29,
+    "fields": 38,
+    "nativeFieldOffsetsChecked": 37,
+    "retainedContracts": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-spatial-data\\final\\selected-contracts.json",
+      "bytes": 150702,
+      "sha256": "3f7987f49dec999e631499fe27a1d0ec468e9f5396de432d86aeaff62fc3519e"
+    },
+    "readerTemplate": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
+      "bytes": 3111,
+      "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad"
+    },
+    "derivedReader": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-spatial-data\\final\\read-selected-contracts.ps1",
+      "bytes": 4150,
+      "sha256": "4c3f12043e313db26da5affe60453c4e9f575de0f90f2fd1ff02c0b33246e3c1"
+    },
+    "generatedFieldNameNormalization": {
+      "originalToken": "0x04000FFA",
+      "originalName": "<Version>k__BackingField",
+      "sourceIdentifier": "Version__BackingField",
+      "scope": "Only the preexisting generated legal C# identifier is normalized; token/offset/type/flags/attributes are independently retained."
+    },
+    "fixtureNormalization": "BurstCompileAttribute compares decoded named enum types/values and member names while excluding fixture assembly qualification. Other non-annotation attributes retain serialized blobs."
+  },
+  "limitations": [
+    "Original native/client/engine code is not loaded or executed. Full RenderStack compilation/rendering and IL2CPP behavior are not established.",
+    "NativeArray fixtures check caller-valid buffers and model allocation/disposal failures. Invalid pointer accesses, races, allocator exhaustion details, native allocation zero-size behavior and stale disposed copies are outside scope.",
+    "Geometry and search are explicit dependency boundaries; actual recovered geometry has an independent real-math verifier. Spatial tests assert exact geometry arguments, error propagation, field copies, publication order and callbacks.",
+    "Whole native pdata containers retain cleanup/unreachable paths as static context; language handler data remains opaque. Foreach disposal follows retained IDisposable calls/cleanup blocks and standard managed semantics, with managed exception-path verification.",
+    "Opaque engine resolver names are not guessed: original metadata-bound wrappers and spatial bodies are linked by the same retained function-pointer cache addresses.",
+    "An additional actual-source SpatialData/FastBoundingSearch integration passes913 checks per configuration; Burst dispatch/intrinsic unknowns stay explicit and the actual managed fallback is exercised.",
+    "Job execution is synchronous in fixtures to expose state changes; native parallel scheduling and Unity destroyed-object identity/hash semantics are not verified."
+  ]
+}
