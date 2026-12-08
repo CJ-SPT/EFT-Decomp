@@ -16,13 +16,13 @@
   },
   "nativeEvidence": {
     "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-bindings-native.json",
-    "bytes": 1687073,
-    "sha256": "fa81451c1401935bff9e2f316fe3444821e28e6e6b9ba560ea816f7f9d50f02f"
+    "bytes": 1694152,
+    "sha256": "dae5bc4c066286b3365c66d875c345ba455ea4e56f2a0f4eb5957d5fa7170f89"
   },
   "proofTool": {
     "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_bindings_recovery.py",
-    "bytes": 13667,
-    "sha256": "ebd5fd00a5944ac3ed7b37ac3c1cc995e1aaf5aa09a919b12f22a637e4a62ed2"
+    "bytes": 17101,
+    "sha256": "da8dd4f43237fa0c74573ad7a552102210a686ef7b67e52dd97fd7dbfcc51c36"
   },
   "methods": [
     {
@@ -4846,8 +4846,8 @@
     {
       "file": "RenderStackStructure/Volumes/VolumePropertyState.cs",
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumePropertyState.cs",
-      "bytes": 18520,
-      "sha256": "15c574fdbe5478be7b0c32417b610148e5d981bf80e85ac458aaa8f1c06ebf81"
+      "bytes": 18512,
+      "sha256": "b93a7c6ce90b8558f11ec77a487b02e4c76785fcd326003defe547790a2ae562"
     }
   ],
   "managedVerification": {
@@ -4855,22 +4855,22 @@
     "runs": [
       {
         "configuration": "Release",
-        "checks": 71,
+        "checks": 75,
         "status": "passed",
         "log": {
           "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bindings\\final\\Release-verification.log",
           "bytes": 43,
-          "sha256": "34de10f873c7e99a19558b87918b6ffb53135a14e890e1b47618099f18ae30a8"
+          "sha256": "f86c7d9d27354b0d4627815c282a930c8e7c0104ad0bf4beae0ab8be51a815bd"
         }
       },
       {
         "configuration": "Debug",
-        "checks": 71,
+        "checks": 75,
         "status": "passed",
         "log": {
           "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bindings\\final\\Debug-verification.log",
           "bytes": 43,
-          "sha256": "34de10f873c7e99a19558b87918b6ffb53135a14e890e1b47618099f18ae30a8"
+          "sha256": "f86c7d9d27354b0d4627815c282a930c8e7c0104ad0bf4beae0ab8be51a815bd"
         }
       }
     ],
@@ -4882,8 +4882,8 @@
       },
       {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-bindings\\Program.cs",
-        "bytes": 19449,
-        "sha256": "97402333c7861068e32ac13c880b103f0849bc8e3ad526c2b01de1afa4a7ff9f"
+        "bytes": 20829,
+        "sha256": "8773a70987ecbfe4d5e1238532727bed7d44456cf13db947abce3d80d50d1493"
       },
       {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-bindings\\Fixtures.cs",
@@ -4901,8 +4901,8 @@
     "fieldOffsetsChecked": 0,
     "retainedContracts": {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bindings\\final\\selected-contracts.json",
-      "bytes": 167058,
-      "sha256": "dfeb59c2c0ca92476aaffbbdc06da545988ac28d1347ae7b60ced2f80c58941d"
+      "bytes": 167149,
+      "sha256": "66b13c470885916c420344472bd2949f07cd37f40ec2d104aca90c91aeb616c1"
     },
     "readerTemplate": {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
@@ -4924,23 +4924,365 @@
     "Unbind removes the owner baseline event before conditionally releasing the value. Dispose clears entries/list only after all releases succeed.",
     "Typed Resolve delegates to the original parameter resolver, retaining null, bounds and generic-state cast failures."
   ],
-  "representationRepairs": [],
-  "metadataRepresentationDifferences": [
+  "representationRepairs": [
     {
       "originalMethodToken": "0x06001039",
       "parameter": "collect",
       "originalFlags": "0x1010",
-      "recoveredFlags": "0x0010",
-      "constantRowsPresent": false,
-      "meaning": "Original extracted dummy sets HasDefault without a Constant row. C# preserves Optional but cannot emit the orphan HasDefault bit; nullable callback omission behavior is preserved."
+      "recoveredFlags": "0x1010",
+      "metadataDefault": {
+        "parameterIndex": 99224,
+        "typeIndex": 10425,
+        "dataIndex": -1,
+        "typeContract": {
+          "index": 10425,
+          "kind": "GENERICINST",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": false,
+          "definition": {
+            "index": 38792,
+            "kind": "CLASS",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": false,
+            "typeDefinitionIndex": 17352,
+            "name": "Action`2",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          },
+          "arguments": [
+            {
+              "index": 64474,
+              "kind": "CLASS",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "typeDefinitionIndex": 19978,
+              "name": "RenderStack",
+              "namespace": "RenderStackStructure.Core",
+              "image": "RenderStack.dll"
+            },
+            {
+              "index": 24480,
+              "kind": "GENERICINST",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "definition": {
+                "index": 57839,
+                "kind": "CLASS",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "typeDefinitionIndex": 18795,
+                "name": "List`1",
+                "namespace": "System.Collections.Generic",
+                "image": "mscorlib.dll"
+              },
+              "arguments": [
+                {
+                  "index": 31951,
+                  "kind": "GENERICINST",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "definition": {
+                    "index": 71772,
+                    "kind": "CLASS",
+                    "attrs": "0x0000",
+                    "byref": false,
+                    "valuetype": false,
+                    "typeDefinitionIndex": 19994,
+                    "name": "VolumeValue`1",
+                    "namespace": "RenderStackStructure.Core",
+                    "image": "RenderStack.dll"
+                  },
+                  "arguments": [
+                    {
+                      "index": 5507,
+                      "kind": "VAR",
+                      "attrs": "0x0000",
+                      "byref": false,
+                      "valuetype": false,
+                      "genericParameterIndex": 2472
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "value": null,
+        "interpretation": "Original metadata dataIndex -1 explicitly encodes null; default type has ordinary attrs while parameter type carries Optional|HasDefault."
+      },
+      "meaning": "Original metadata explicitly encodes null; only DummyDll missing Constant presence is repaired. Flags and value remain exact; source = null preserves reflection and Type.Missing binder behavior."
     },
     {
       "originalMethodToken": "0x06001039",
       "parameter": "select",
       "originalFlags": "0x1010",
-      "recoveredFlags": "0x0010",
-      "constantRowsPresent": false,
-      "meaning": "Original extracted dummy sets HasDefault without a Constant row. C# preserves Optional but cannot emit the orphan HasDefault bit; nullable callback omission behavior is preserved."
+      "recoveredFlags": "0x1010",
+      "metadataDefault": {
+        "parameterIndex": 99225,
+        "typeIndex": 16652,
+        "dataIndex": -1,
+        "typeContract": {
+          "index": 16652,
+          "kind": "GENERICINST",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": false,
+          "definition": {
+            "index": 51478,
+            "kind": "CLASS",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": false,
+            "typeDefinitionIndex": 17360,
+            "name": "Func`2",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          },
+          "arguments": [
+            {
+              "index": 64474,
+              "kind": "CLASS",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "typeDefinitionIndex": 19978,
+              "name": "RenderStack",
+              "namespace": "RenderStackStructure.Core",
+              "image": "RenderStack.dll"
+            },
+            {
+              "index": 31951,
+              "kind": "GENERICINST",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "definition": {
+                "index": 71772,
+                "kind": "CLASS",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "typeDefinitionIndex": 19994,
+                "name": "VolumeValue`1",
+                "namespace": "RenderStackStructure.Core",
+                "image": "RenderStack.dll"
+              },
+              "arguments": [
+                {
+                  "index": 5507,
+                  "kind": "VAR",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "genericParameterIndex": 2472
+                }
+              ]
+            }
+          ]
+        },
+        "value": null,
+        "interpretation": "Original metadata dataIndex -1 explicitly encodes null; default type has ordinary attrs while parameter type carries Optional|HasDefault."
+      },
+      "meaning": "Original metadata explicitly encodes null; only DummyDll missing Constant presence is repaired. Flags and value remain exact; source = null preserves reflection and Type.Missing binder behavior."
+    }
+  ],
+  "metadataRepresentationDifferences": [],
+  "verificationInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\BepInEx\\core\\Iced.dll",
+      "bytes": 1896448,
+      "sha256": "f058c01321b4cdfc9b9151879e88e59571c8d0ba176fbcf95bc936a8f3d073ed"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+      "bytes": 543,
+      "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\registration-feasibility.json",
+      "bytes": 63458,
+      "sha256": "57d34abe93209b6654abae2fbfd5c4804dadf968c9c3191e3953dd099ffd11cc"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\Il2CppDummyDll.dll",
+      "bytes": 4096,
+      "sha256": "91961d0d474d649d1ef8c7a58591f31213e3652322f1f468f17e57f8c26509e9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\reference-provenance.json",
+      "bytes": 3132,
+      "sha256": "dc16cc60c6d5259d50be1052ae6dcd8be6c14e7efd3e56f542395cf154ecf0eb"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\VolumeValue.cs",
+      "bytes": 8138,
+      "sha256": "ecca669862aeb761062daf8eafb84ed23ac88ffbe4273a085da131f0afa7ccf6"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\RenderStackVolumeOperation.cs",
+      "bytes": 473,
+      "sha256": "aee09967b7dfbb2015d1df2b3de07bc64f33427b878b96e654021ffedc06ebd9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeChoice.cs",
+      "bytes": 5282,
+      "sha256": "87fb2228f78972e1c805a2d571c0a95b4e24a5d3a7f35e5443f9f7fed5ba0701"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeFloat.cs",
+      "bytes": 1710,
+      "sha256": "51c647449ecb0d744a3360f2171ef8e750cf5d1a410c0b96ad380ce87af82a4d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeLinearParameter.cs",
+      "bytes": 4450,
+      "sha256": "8126426a37b9b809369e67b3e0ad820d71d30ece69272664bb46a05b56498447"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeParameter.cs",
+      "bytes": 11388,
+      "sha256": "2742e52183ecbb00bcea563d816f3ffe49fa4a36882a7433500165383485f14e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumePropertyState.cs",
+      "bytes": 18512,
+      "sha256": "b93a7c6ce90b8558f11ec77a487b02e4c76785fcd326003defe547790a2ae562"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeTime.cs",
+      "bytes": 5393,
+      "sha256": "da1c0322a7f79df67f93316bdda9039ba333d4d35eb3c9ebcc79e987af864ef4"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_buffers_recovery.py",
+      "bytes": 16306,
+      "sha256": "4a5718837982f0d682179c2302fb8893469b3656b24752b642e440992cc7ffb0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_metadata107.py",
+      "bytes": 23121,
+      "sha256": "e78f11bfc91f0953bf21d9eef02ee29e75f1415884fee910b35a2dbcc964249d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_pool_tools_behavior.py",
+      "bytes": 16926,
+      "sha256": "58ecc063ba8f206bd326da380c2cbfe3b00037fab67738aa17bfd139d3e0e23d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_registration.py",
+      "bytes": 18592,
+      "sha256": "51764729135a1c3a272e3adbee81d0c9243bee5fc9015e0d1a9da842e0b6fd6c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_bindings.py",
+      "bytes": 22245,
+      "sha256": "587dfcb5741f61fd8e6fd6404f94024fbe4e6e5b1d6d049d7662fc63d0781999"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_bindings_recovery.py",
+      "bytes": 17101,
+      "sha256": "da8dd4f43237fa0c74573ad7a552102210a686ef7b67e52dd97fd7dbfcc51c36"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_runtime_startup.py",
+      "bytes": 22186,
+      "sha256": "b43b645c2ff40f529ff0d3248c02236fa17fc43d31aff6a694b714fc305f1e93"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_type_contracts.py",
+      "bytes": 37495,
+      "sha256": "e86caec0a280c492feab04ecee6153c995bc03673e0d7118d7f79d13c6eb7235"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\Prepare-AnimationReferences.ps1",
+      "bytes": 5202,
+      "sha256": "be1a3f95d7cca47f821c9dca3e433b22bdca7cb02de914d44e63895fa944f242"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
+      "bytes": 3111,
+      "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\recovery_source_checks.py",
+      "bytes": 2394,
+      "sha256": "12db162c582eef9d3016f4c78500fd3c14537acef18a2a66417cf7f982c05bb6"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-bindings\\Fixtures.cs",
+      "bytes": 2614,
+      "sha256": "a7315d0a63df76ad64eeb8a342905a76c2603113f504946e0986f5e4f5a066a7"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-bindings\\Program.cs",
+      "bytes": 20829,
+      "sha256": "8773a70987ecbfe4d5e1238532727bed7d44456cf13db947abce3d80d50d1493"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-bindings\\VerifyRenderStackBindings.csproj",
+      "bytes": 2070,
+      "sha256": "88627521dc2b1176e2e9715398abd522e8ae3de4d84a9d49b454172f8dc632ad"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+      "bytes": 26858220,
+      "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+      "bytes": 129803232,
+      "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Il2CppDummyDll.dll",
+      "bytes": 4096,
+      "sha256": "fffc96de4efbb3194876808d582ed4aa286826e3bf06392ab41375343930d390"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\RenderStack.dll",
+      "bytes": 1561600,
+      "sha256": "fea0d755453c440ec23db5a812fc2c98a39b5ebb2c04ffbf00547992ad81b071"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.AnimationModule.dll",
+      "bytes": 84480,
+      "sha256": "69e7c291641a0c24223b31d9d99bf0572ea7c5202a1c8330ea6738ad3ab7cf54"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.CoreModule.dll",
+      "bytes": 1260544,
+      "sha256": "a122f983d2e52a2a9c2ed2c30aabdf307680974a3fc27cc5b615165fa1bcf9b9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Mono.Cecil.dll",
+      "bytes": 361472,
+      "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
+      "bytes": 2359,
+      "sha256": "173bbdfa15b389ef4ac6375a476c68115abd338a390ca2b357982f01234a638d"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-class-internals.h",
+      "bytes": 23078,
+      "sha256": "199634e996c4a65856b8bd232f0c5209f05c51be83274b5d511ccc3fe5231fef"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-metadata.h",
+      "bytes": 4213,
+      "sha256": "490425d72fb6ee00078a7c1b9ca75b60104144066e8618eb7083d7917324866e"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm\\GlobalMetadata.cpp",
+      "bytes": 85355,
+      "sha256": "903b8b4c24cf3499b32b082e6a1ae6369e40e6afc33861d0669f0f3711fc7df8"
     }
   ],
   "actualSourceDependencies": [

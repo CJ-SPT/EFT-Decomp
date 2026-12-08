@@ -43,7 +43,7 @@ BEHAVIOR = {
 }
 
 
-def contracts(out):
+def contracts(out, native):
     template = ROOT / 'tools/read_global_events_contracts.ps1'
     script = template.read_text(encoding='utf-8-sig')
     before = 'types=@($assembly.MainModule.GetTypes() | ForEach-Object {'
@@ -77,12 +77,17 @@ def contracts(out):
         method = next(m for m in zone['methods'] if '::' + name + '(' in m['signature'])
         recovered_method = next(m for m in recovered_zone['methods'] if m['signature'] == method['signature'])
         parameter, recovered_parameter = method['parameters'][0], recovered_method['parameters'][0]
-        if (parameter['name'], parameter['flags'], parameter['hasConstant'], recovered_parameter['flags'], recovered_parameter['hasConstant']) != ('excluded', 0x1010, False, 0x10, False):
-            raise ValueError('optional parameter orphan HasDefault boundary changed')
-        parameter['flags'] = 0x10
-        aliases.append({'kind': 'orphanParameterHasDefault', 'method': method['signature'], 'parameter': 'excluded',
-                        'originalFlags': 0x1010, 'sourceFlags': 0x10, 'hasConstant': False,
-                        'reason': 'DummyDll has Optional|HasDefault with no Constant row. C# Optional reproduces optional omission while preserving the lack of a value; only the orphan HasDefault bit is normalized.'})
+        native_method = next(m for m in native['methods'] if m['name'] == name)
+        native_parameter = native_method['parameters'][0]
+        default = native_parameter['metadataDefault']
+        if (native_parameter['parameterIndex'], default['typeIndex'], default['dataIndex']) != (99042 if name == 'Bind' else 99054, 64493, -1):
+            raise ValueError('original metadata explicit null parameter default changed')
+        if (parameter['name'], parameter['flags'], parameter['hasConstant'], parameter['constant'], recovered_parameter['flags'], recovered_parameter['hasConstant'], recovered_parameter['constant']) != ('excluded', 0x1010, False, None, 0x1010, True, None):
+            raise ValueError('metadata-backed DummyDll null default repair boundary changed')
+        parameter['hasConstant'] = True
+        aliases.append({'kind': 'metadataBackedDummyConstantRepair', 'method': method['signature'], 'parameter': 'excluded',
+                        'originalFlags': 0x1010, 'sourceFlags': 0x1010, 'metadataDefault': default,
+                        'reason': 'Original metadata row dataIndex -1 explicitly encodes null. Only DummyDll missing Constant presence is repaired; flags and null value remain exact. Source uses = null, preserving reflection/default binder behavior.'})
     if shape(original['types']) != shape(recovered['types']):
         raise ValueError('strict logical original/source declaration contract differs: ' + str(target))
     counts = (len(original['types']), sum(len(t['fields']) for t in original['types']), sum(len(t['methods']) for t in original['types']))
@@ -90,7 +95,7 @@ def contracts(out):
         raise ValueError('selected logical declaration counts differ: ' + str(counts))
     return {'status': 'passed', 'types': 4, 'fields': 17, 'methods': 32, 'details': identity(target),
             'readerTemplate': identity(template), 'derivedReader': identity(helper),
-            'comparison': 'Original DummyDll declarations independently compared through Mono.Cecil: logical names, parent, type/member/implementation flags, fields/constants, properties/events/accessors, parameter flags/names/defaults, constraints and all non-annotation attribute constructor signatures and raw blobs. Compiler physical tokens, bodies and method order are excluded; only the four exact documented C# representation aliases are normalized.',
+            'comparison': 'Original DummyDll declarations independently compared through Mono.Cecil: logical names, parent, type/member/implementation flags, fields/constants, properties/events/accessors, parameter flags/names/defaults, constraints and all non-annotation attribute constructor signatures and raw blobs. Compiler physical tokens, bodies and method order are excluded. Only two exact private event-field aliases and two metadata-backed missing DummyDll Constant rows are represented differently; no flags are normalized.',
             'exactRepresentationAliases': aliases}
 
 
@@ -114,7 +119,7 @@ def main():
         if not match:
             raise ValueError('focused verifier marker absent')
         runs.append({'configuration': configuration, 'checks': int(match[1]), 'status': 'passed', 'log': identity(out / f'{configuration}-verification.log')})
-    contract = contracts(out)
+    contract = contracts(out, native)
     methods = []
     for m in native['methods']:
         rid = m['token'] & 0xffffff

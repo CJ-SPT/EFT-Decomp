@@ -73,8 +73,8 @@ internal sealed class VolumePropertyState : IDisposable
         public Binding(
             VolumePropertyState owner,
             Resolver<T> resolve,
-            [Optional] Action<RenderStack, List<VolumeValue<T>>> collect,
-            [Optional] Func<RenderStack, VolumeValue<T>> select
+            Action<RenderStack, List<VolumeValue<T>>> collect = null,
+            Func<RenderStack, VolumeValue<T>> select = null
         )
         {
             // Reimplemented token=0x06001039; native variants in evidence/renderstack-bindings-native.json.

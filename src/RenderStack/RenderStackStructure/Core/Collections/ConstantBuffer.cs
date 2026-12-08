@@ -1,12 +1,12 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// RECONSTRUCTED GAME SOURCE. Original generic declarations and native-backed managed bodies.
+// Evidence: evidence/renderstack-constant-buffer-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
 using System.Collections.Generic;
-using System.Runtime.InteropServices;
 using Il2CppDummyDll;
 using Unity.Collections;
+using Unity.Collections.LowLevel.Unsafe;
 using UnityEngine;
 using UnityEngine.Rendering;
 
@@ -56,111 +56,223 @@ public sealed class ConstantBuffer<T> : IBindGraphicsBuffer, IDataGraphicsBuffer
     public bool IsValid
     {
         [Token(Token = "0x60019EB")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019EB token=0x60019EB RVA=unavailable"); }
+        get
+        {
+            // Reimplemented token=0x060019EB; native variants in evidence/renderstack-constant-buffer-native.json.
+            // Evidence: evidence/renderstack-constant-buffer-recovery.json.
+            return _gpuBuffer != null;
+        }
     }
 
     [Token(Token = "0x17000952")]
     public T Data
     {
         [Token(Token = "0x60019EC")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019EC token=0x60019EC RVA=unavailable"); }
+        get
+        {
+            // Reimplemented token=0x060019EC; native variants in evidence/renderstack-constant-buffer-native.json.
+            // Evidence: evidence/renderstack-constant-buffer-recovery.json.
+            return _data[0];
+        }
         [Token(Token = "0x60019ED")]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019ED token=0x60019ED RVA=unavailable"); }
+        set
+        {
+            // Reimplemented token=0x060019ED; native variants in evidence/renderstack-constant-buffer-native.json.
+            // Evidence: evidence/renderstack-constant-buffer-recovery.json.
+            _data[0] = value;
+            if (IsValid)
+            {
+                _gpuBuffer.SetData(_data);
+            }
+        }
     }
 
     [Token(Token = "0x60019EE")]
     private ConstantBuffer()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019EE token=0x60019EE RVA=unavailable");
+        // Reimplemented token=0x060019EE; native variants in evidence/renderstack-constant-buffer-native.json.
+        // Evidence: evidence/renderstack-constant-buffer-recovery.json.
+        _materials = new HashSet<Material>();
+        _computeShaders = new HashSet<ComputeShader>();
+        _data = new T[1];
     }
 
     [Token(Token = "0x60019EF")]
-    public ConstantBuffer(T data, [Optional] string name, [Optional] [MetadataOffset(Offset = "0x1C3766")] GraphicsBuffer.UsageFlags flags)
+    public ConstantBuffer(
+        T data,
+        string name = null,
+        [MetadataOffset(Offset = "0x1C3766")] GraphicsBuffer.UsageFlags flags = GraphicsBuffer.UsageFlags.None
+    )
+        : this()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019EF token=0x60019EF RVA=unavailable");
+        // Reimplemented token=0x060019EF; native variants in evidence/renderstack-constant-buffer-native.json.
+        // Evidence: evidence/renderstack-constant-buffer-recovery.json.
+        name ??= typeof(T).Name;
+        _stride = UnsafeUtility.SizeOf<T>();
+        _gpuBuffer = new GraphicsBuffer(GraphicsBuffer.Target.Constant, flags, 1, _stride);
+        _gpuBuffer.name = name;
+        _name = name;
+        _flags = flags;
+        _nameID = Shader.PropertyToID(name);
+        Data = data;
     }
 
     [Token(Token = "0x60019F0")]
     public NativeArray<T> Open()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019F0 token=0x60019F0 RVA=unavailable");
+        // Reimplemented token=0x060019F0; native variants in evidence/renderstack-constant-buffer-native.json.
+        // Evidence: evidence/renderstack-constant-buffer-recovery.json.
+        return _gpuBuffer.usageFlags == GraphicsBuffer.UsageFlags.LockBufferForWrite ? _gpuBuffer.LockBufferForWrite<T>(0, 1) : default;
     }
 
     [Token(Token = "0x60019F1")]
     public void Close()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019F1 token=0x60019F1 RVA=unavailable");
+        // Reimplemented token=0x060019F1; native variants in evidence/renderstack-constant-buffer-native.json.
+        // Evidence: evidence/renderstack-constant-buffer-recovery.json.
+        _gpuBuffer.UnlockBufferAfterWrite<T>(1);
     }
 
     [Token(Token = "0x60019F2")]
     public void BindTo(CommandBuffer buffer)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019F2 token=0x60019F2 RVA=unavailable");
+        // Reimplemented token=0x060019F2; native variants in evidence/renderstack-constant-buffer-native.json.
+        // Evidence: evidence/renderstack-constant-buffer-recovery.json.
+        ThrowIfDisposed();
+        buffer.SetGlobalConstantBuffer(_gpuBuffer, _nameID, 0, _stride);
+        _usedGlobal = true;
     }
 
     [Token(Token = "0x60019F3")]
     public void BindTo(Material material)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019F3 token=0x60019F3 RVA=unavailable");
+        // Reimplemented token=0x060019F3; native variants in evidence/renderstack-constant-buffer-native.json.
+        // Evidence: evidence/renderstack-constant-buffer-recovery.json.
+        ThrowIfDisposed();
+        _materials.Add(material);
+        material.SetConstantBuffer(_nameID, _gpuBuffer, 0, _stride);
     }
 
     [Token(Token = "0x60019F4")]
     public void BindTo(CommandBuffer buffer, ComputeShader shader)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019F4 token=0x60019F4 RVA=unavailable");
+        // Reimplemented token=0x060019F4; native variants in evidence/renderstack-constant-buffer-native.json.
+        // Evidence: evidence/renderstack-constant-buffer-recovery.json.
+        ThrowIfDisposed();
+        _computeShaders.Add(shader);
+        buffer.SetComputeConstantBufferParam(shader, _nameID, _gpuBuffer, 0, _stride);
     }
 
     [Token(Token = "0x60019F5")]
     public void BindTo(ComputeShader shader)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019F5 token=0x60019F5 RVA=unavailable");
+        // Reimplemented token=0x060019F5; native variants in evidence/renderstack-constant-buffer-native.json.
+        // Evidence: evidence/renderstack-constant-buffer-recovery.json.
+        ThrowIfDisposed();
+        _computeShaders.Add(shader);
+        shader.SetConstantBuffer(_nameID, _gpuBuffer, 0, _stride);
     }
 
     [Token(Token = "0x60019F6")]
     public void BindTo(MaterialPropertyBlock block)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019F6 token=0x60019F6 RVA=unavailable");
+        // Reimplemented token=0x060019F6; native variants in evidence/renderstack-constant-buffer-native.json.
+        // Evidence: evidence/renderstack-constant-buffer-recovery.json.
+        ThrowIfDisposed();
+        block.SetConstantBuffer(_nameID, _gpuBuffer, 0, _stride);
     }
 
     [Token(Token = "0x60019F7")]
     public bool UnbindFrom(Material material)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019F7 token=0x60019F7 RVA=unavailable");
+        // Reimplemented token=0x060019F7; native variants in evidence/renderstack-constant-buffer-native.json.
+        // Evidence: evidence/renderstack-constant-buffer-recovery.json.
+        bool removed = _materials.Remove(material);
+        if (removed)
+        {
+            material.SetConstantBuffer(_nameID, (GraphicsBuffer)null, 0, _stride);
+        }
+        return removed;
     }
 
     [Token(Token = "0x60019F8")]
     public bool UnbindFrom(CommandBuffer buffer)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019F8 token=0x60019F8 RVA=unavailable");
+        // Reimplemented token=0x060019F8; native variants in evidence/renderstack-constant-buffer-native.json.
+        // Evidence: evidence/renderstack-constant-buffer-recovery.json.
+        if (!_usedGlobal)
+        {
+            return false;
+        }
+        buffer.SetGlobalConstantBuffer((GraphicsBuffer)null, _nameID, 0, _stride);
+        return true;
     }
 
     [Token(Token = "0x60019F9")]
     public bool UnbindFrom(ComputeShader shader)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019F9 token=0x60019F9 RVA=unavailable");
+        // Reimplemented token=0x060019F9; native variants in evidence/renderstack-constant-buffer-native.json.
+        // Evidence: evidence/renderstack-constant-buffer-recovery.json.
+        if (!_computeShaders.Remove(shader))
+        {
+            return false;
+        }
+        shader.SetConstantBuffer(_nameID, (GraphicsBuffer)null, 0, _stride);
+        return true;
     }
 
     [Token(Token = "0x60019FA")]
     public bool UnbindFrom(MaterialPropertyBlock block)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019FA token=0x60019FA RVA=unavailable");
+        // Reimplemented token=0x060019FA; native variants in evidence/renderstack-constant-buffer-native.json.
+        // Evidence: evidence/renderstack-constant-buffer-recovery.json.
+        block.SetConstantBuffer(_nameID, (GraphicsBuffer)null, 0, _stride);
+        return true;
     }
 
     [Token(Token = "0x60019FB")]
     public void Clear()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019FB token=0x60019FB RVA=unavailable");
+        // Reimplemented token=0x060019FB; native variants in evidence/renderstack-constant-buffer-native.json.
+        // Evidence: evidence/renderstack-constant-buffer-recovery.json.
+        _data[0] = default;
+        foreach (Material material in _materials)
+        {
+            if (material)
+            {
+                material.SetConstantBuffer(_nameID, (GraphicsBuffer)null, 0, _stride);
+            }
+        }
+        _materials.Clear();
+        _computeShaders.Clear();
+        if (_usedGlobal)
+        {
+            Shader.SetGlobalConstantBuffer(_nameID, (GraphicsBuffer)null, 0, _gpuBuffer.stride);
+        }
+        _usedGlobal = false;
     }
 
     [Token(Token = "0x60019FC")]
     public void Dispose()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019FC token=0x60019FC RVA=unavailable");
+        // Reimplemented token=0x060019FC; native variants in evidence/renderstack-constant-buffer-native.json.
+        // Evidence: evidence/renderstack-constant-buffer-recovery.json.
+        if (IsValid)
+        {
+            Clear();
+            _gpuBuffer.Dispose();
+            _gpuBuffer = null;
+        }
     }
 
     [Token(Token = "0x60019FD")]
     private void ThrowIfDisposed()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019FD token=0x60019FD RVA=unavailable");
+        // Reimplemented token=0x060019FD; native variants in evidence/renderstack-constant-buffer-native.json.
+        // Evidence: evidence/renderstack-constant-buffer-recovery.json.
+        if (!IsValid)
+        {
+            throw new ObjectDisposedException("ConstantBuffer " + _name);
+        }
     }
 }

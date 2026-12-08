@@ -5,7 +5,6 @@
 using System;
 using System.Collections.Generic;
 using System.Runtime.CompilerServices;
-using System.Runtime.InteropServices;
 using System.Threading;
 using Il2CppDummyDll;
 using RenderStackStructure.Core;
@@ -387,7 +386,7 @@ public sealed class RenderStackVolumeSystem : IDisposable
 
     [Token(Token = "0x6000F75")]
     [Address(RVA = "0x4B47350", Offset = "0x4B45D50", VA = "0x184B47350")]
-    public RenderStackVolumeSystem([Optional] Transform source)
+    public RenderStackVolumeSystem(Transform source = null)
     {
         // Reimplemented token=0x06000F75 nativeRVA=0x4B47350.
         // Evidence: evidence/renderstack-volume-system-recovery.json.

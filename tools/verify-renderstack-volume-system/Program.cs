@@ -100,6 +100,15 @@ internal static class Program
 
     private static void ConstructorAndSetters()
     {
+        var ctor = typeof(RenderStackVolumeSystem).GetConstructor(new[] { typeof(Transform) });
+        var parameter = ctor.GetParameters()[0];
+        Check(parameter.HasDefaultValue && parameter.DefaultValue == null, "metadata-backed reflected source null default");
+        Check((int)parameter.Attributes == 0x1010, "source optional/default flags preserved");
+        Check(new RenderStackVolumeSystem().Source == null, "omitted source uses original null default");
+        Check(
+            ((RenderStackVolumeSystem)ctor.Invoke(new object[] { Type.Missing })).Source == null,
+            "reflection binder consumes original null default"
+        );
         Boundary.Reset();
         var source = new Transform();
         var s = new RenderStackVolumeSystem(source);

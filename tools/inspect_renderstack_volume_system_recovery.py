@@ -417,7 +417,7 @@ def contracts(out):
     return json.loads(retained.read_text(encoding='utf-8-sig'))
 
 
-def compare_contracts(original,recovered):
+def compare_contracts(original,recovered,native):
     """Only individually justified declaration representations may differ."""
     if len(original['types'])!=1 or len(recovered['types'])!=1:
         raise ValueError('VolumeSystem complete declaration selection differs')
@@ -439,14 +439,18 @@ def compare_contracts(original,recovered):
     if set(am)!=set(bm):raise ValueError('Complete original method signatures differ')
     signature='System.Void RenderStackStructure.Volumes.RenderStackVolumeSystem::.ctor(UnityEngine.Transform)'
     ap=am[signature]['parameters'];bp=bm[signature]['parameters']
-    if len(ap)!=1 or len(bp)!=1 or ap[0]['flags']!=0x1010 or bp[0]['flags']!=0x10 or ap[0]['hasConstant'] or bp[0]['hasConstant']:
-        raise ValueError('Original orphan HasDefault parameter representation differs')
-    ap[0]['flags']=0x10
+    parameter=next(m for m in native['declarations'][0]['methods']if m['token']==0x06000F75)['parameters'][0]
+    if parameter['parameterIndex']!=99027 or parameter['name']!='source' or parameter['default']['dataIndex']!=-1 or parameter['default']['value']is not None:
+        raise ValueError('Original native null-default parameter binding differs')
+    if len(ap)!=1 or len(bp)!=1 or ap[0]['flags']!=0x1010 or bp[0]['flags']!=0x1010 or ap[0]['hasConstant'] or not bp[0]['hasConstant'] or bp[0]['constant']is not None:
+        raise ValueError('Native null-default source representation differs')
+    ap[0]['hasConstant']=True;ap[0]['constant']=None
     if shape(a)!=shape(b):
         raise ValueError('Complete logical VolumeSystem contract differs, including type/member flags and attributes')
-    return repairs,{'methodToken':'0x06000F75','parameter':'source','originalFlags':'0x1010','sourceFlags':'0x0010',
-        'originalConstantPresent':False,'sourceConstantPresent':False,
-        'reason':'Original DummyDll has Optional|HasDefault without a Constant row. Existing [Optional] source preserves omission semantics; only orphan HasDefault is ignored in this one exact parameter comparison.'}
+    return repairs,{'methodToken':'0x06000F75','parameterToken':f"0x{parameter['token']:08X}",'parameter':'source',
+        'nativeDefault':parameter['default'],'originalFlags':'0x1010','sourceFlags':'0x1010',
+        'originalDummyConstantPresent':False,'nativeMetadataDefaultPresent':True,'sourceConstantPresent':True,
+        'reason':'Original serialized metadata proves an explicit null default. DummyDll omitted its Constant row; only this exact original comparison row is restored from native metadata, while source emits source=null and preserves flags0x1010.'}
 
 
 def main():
@@ -482,10 +486,10 @@ def main():
         log=out/(configuration+'.log')
         result=run(['dotnet','run','--project',PROJECT,'--configuration',configuration,'--verbosity','quiet'],log)
         match=re.search(r'^RENDERSTACK_VOLUME_SYSTEM_OK checks=(\d+)$',result,re.M)
-        if not match or int(match[1])<178:raise ValueError('Actual-source managed verifier marker absent')
+        if not match or int(match[1])<182:raise ValueError('Actual-source managed verifier marker absent')
         runs.append({'configuration':configuration,'status':'passed','checks':int(match[1]),'log':identity(log)})
     original,recovered=contracts(out)
-    aliases,optional=compare_contracts(original,recovered)
+    aliases,optional=compare_contracts(original,recovered,native)
     # The comparison must reject unrelated flag/attribute changes, even if all signatures match.
     guard_checks=[]
     for label,change in [
@@ -494,15 +498,16 @@ def main():
         ('method flags',lambda v:v['types'][0]['methods'][0].__setitem__('flags',0)),
         ('method attributes',lambda v:v['types'][0]['methods'][0]['attributes'].append('unexpected')),
         ('field flags',lambda v:v['types'][0]['fields'][0].__setitem__('flags',0)),
+        ('constructor default',lambda v:next(m for m in v['types'][0]['methods']if '::.ctor(UnityEngine.Transform)'in m['signature'])['parameters'][0].__setitem__('constant','unexpected')),
     ]:
         a,b=contracts(out)
         change(b)
-        try:compare_contracts(a,b)
+        try:compare_contracts(a,b,native)
         except ValueError:guard_checks.append({'mutation':label,'status':'rejected'})
         else:raise ValueError('Logical contract guard accepted mutation: '+label)
     # Re-read the untouched output after the negative checks.
     original,recovered=contracts(out)
-    compare_contracts(original,recovered)
+    compare_contracts(original,recovered,native)
     methods=[];text=source.read_text()
     original_type=native['declarations'][0]
     by_token={m['token']:m for m in original_type['methods']}
@@ -571,7 +576,7 @@ def main():
             'derivedReader':identity(out/'read-selected-contracts.ps1'),'cecil':identity(GAME/'SPT_Runtime/Mono.Cecil.dll'),
             'originalAssembly':identity(GAME/'IL2CPP Dump/DummyDll/RenderStack.dll'),
             'verifierAssembly':identity(ROOT/'out/managed/VerifyRenderStackVolumeSystem/Release/net9.0/GameAssembly.RenderStackVolumeSystem.Verification.dll'),
-            'privateFieldNameRepresentations':aliases,'orphanOptionalDefaultFlag':optional,
+            'privateFieldNameRepresentations':aliases,'nativeMetadataDefaultRepair':optional,
             'staticInitialization':'Original and reconstructed complete type retain exact BeforeFieldInit flag. Implicit compiler .cctor is bound by its unique exact original logical signature and exact2marker assignments/7ILinstructions.',
             'flagsAndAttributesCompared':True,'negativeGuardChecks':guard_checks},
         'managedVerification':{'project':PROJECT,'runs':runs,
@@ -589,11 +594,12 @@ def main():
             'Build installs a newly constructed PropertySet before full compilation, always disposes the previous set in finally, and retains earlier mutations on failure. The properties-only branch reuses spatial ranges. Prepare and final flag commits precede BuildComplete.',
             'Dispose marks disposed first, detaches camera callbacks, disposes spatial/query, unregisters volumes backwards, clears global and player callbacks, then disposes properties/errors and invokes Disposed before clearing events. Failure prevents retries and later cleanup.',
             'Original FH4 regions retain profiler/property cleanup actions, exact catch RTTI, handler funclets, IP states and continuations. Typed wrapper/native-thread-abort handlers implement C# cleanup propagation, not additional invented recovery catches.',
-            'Explicit source .cctor scaffold was converted to static field initializers to preserve original BeforeFieldInit. Its original token/address remain a clear provenance comment; compiler-generated method is independently signature/IL bound.'
+            'Explicit source .cctor scaffold was converted to static field initializers to preserve original BeforeFieldInit. Its original token/address remain a clear provenance comment; compiler-generated method is independently signature/IL bound.',
+            'Original constructor source parameter has explicit metadata null default (parameterIndex99027,dataIndex-1). Source emits source=null and keeps Optional|HasDefault0x1010; only the missing DummyDll Constant comparison row is restored from this exact native default.'
         ],
         'limitations':[
             'Original native/client code is inspected statically and never loaded or executed.',
-            'The178focused checks exercise actual System orchestration with recording boundaries. Full Unity/RenderStack integration, rendering, jobs, allocators, native object lifetime and external profiler behavior are not established.',
+            'Focused checks exercise actual System orchestration with recording boundaries. Full Unity/RenderStack integration, rendering, jobs, allocators, native object lifetime and external profiler behavior are not established.',
             'Unity object truth/equality fixture models selected live/destroyed/null cases only; it does not establish native object identities, instance-ID reuse or engine lifecycle behavior.',
             'The separate PropertySet/SpatialData/BlendQuery algorithms are identified boundaries here; their prior proofs remain independent, and this verifier does not claim full integrated pipeline equivalence.',
             'Complete type coverage also depends on the3existing accessor proofs. No whole-assembly completion or client execution is claimed.'

@@ -15,13 +15,13 @@
   },
   "nativeEvidence": {
     "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-volume-base-native.json",
-    "bytes": 130468,
-    "sha256": "f980621d2aa317595a071bb3aa3a4dd8a82a873434cad3b5da51a58847d9e3bf"
+    "bytes": 132093,
+    "sha256": "c8fd785cb108f0f14cb8879b88d7bcc4b61a378f834ea2290387a4130420ca15"
   },
   "proofTool": {
     "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_volume_base_recovery.py",
-    "bytes": 21107,
-    "sha256": "1524e620b8de2004b5a62320dd7b4948afdbb02c6d77cff0a25c1a5ebb08315b"
+    "bytes": 21472,
+    "sha256": "1372174b2ef8d840335dfe945a0e478030001be359f42c259510dc55d65249f4"
   },
   "methods": [
     {
@@ -832,7 +832,7 @@
   "sourceFiles": [
     {
       "sourceFile": "RenderStackStructure/Volumes/RenderStackVolume.cs",
-      "sha256": "1733fa7024daf21199bdd4a112f97f2a5e437b985046d69f7c1ba8c13219bdb4"
+      "sha256": "56d93ddffc5c8c5371e129d06c5bb582a41ab8db2fc56a11e7d925f66707d8e4"
     }
   ],
   "reviewedTypes": [
@@ -860,8 +860,8 @@
     "nativeFieldOffsetsChecked": 8,
     "retainedContracts": {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-volume-base\\final\\selected-contracts.json",
-      "bytes": 87001,
-      "sha256": "498d7c7c5e39040544dd3be3f6d962b5a3f9c35cf5a68a56350bc8c50c5b9013"
+      "bytes": 87002,
+      "sha256": "9e17fb2b4f3dfe71819d7f0eb09592b72aa4afd27ed6a44f21eac3fc55345845"
     },
     "readerTemplate": {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
@@ -878,14 +878,35 @@
       "m_ConfigurationChanged": "ConfigurationChanged",
       "m_ValuesChanged": "ValuesChanged"
     },
-    "optionalParameterRepresentation": [
+    "optionalParameterDefaultRepairs": [
       {
         "originalMethodToken": "0x06000F39",
         "parameter": "excluded",
-        "originalFlags": 4112,
-        "sourceFlags": 16,
-        "hasDecodedConstant": false,
-        "scope": "Only the extracted orphan HasDefault bit is omitted; Optional and all names/types/attributes are preserved. The private method receives explicit arguments at every recovered call site; a missing Constant is not replaced with an invented default."
+        "originalMetadataDefault": {
+          "parameterIndex": 98984,
+          "typeIndex": 64493,
+          "dataIndex": -1,
+          "value": null,
+          "encoding": "kDefaultValueIndexNull",
+          "defaultTableIndex": 3701,
+          "metadataFileOffset": 24860320,
+          "rawDefaultRowBytes": "a8820100edfb0000ffffffff",
+          "sha256": "969bce924769f680f2dac61b095e1ceb1d4da60239ce17b35cde90648d8c3dda",
+          "typeContract": {
+            "index": 64493,
+            "kind": "CLASS",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": false,
+            "typeDefinitionIndex": 19569,
+            "name": "RenderStackVolume",
+            "namespace": "RenderStackStructure.Volumes",
+            "image": "RenderStack.dll"
+          }
+        },
+        "originalDummyHasConstant": false,
+        "sourceHasConstant": true,
+        "scope": "Original metadata explicitly records null via kDefaultValueIndexNull. Only the missing DummyDll Constant row is restored for comparison; Optional/HasDefault flags and all names/types/attributes are strict."
       }
     ]
   },
@@ -895,21 +916,21 @@
       {
         "configuration": "Release",
         "status": "passed",
-        "checks": 99,
+        "checks": 102,
         "log": {
           "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-volume-base\\final\\Release.log",
-          "bytes": 38,
-          "sha256": "8d880a57198da6c813f75a82e2cab037032018f6acb5dee469d69118792c102a"
+          "bytes": 39,
+          "sha256": "0163c029df6f17557b3825b0e6c4c50c0e5cdd141e9afc8cb77ced8cfc46b135"
         }
       },
       {
         "configuration": "Debug",
         "status": "passed",
-        "checks": 99,
+        "checks": 102,
         "log": {
           "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-volume-base\\final\\Debug.log",
-          "bytes": 38,
-          "sha256": "8d880a57198da6c813f75a82e2cab037032018f6acb5dee469d69118792c102a"
+          "bytes": 39,
+          "sha256": "0163c029df6f17557b3825b0e6c4c50c0e5cdd141e9afc8cb77ced8cfc46b135"
         }
       }
     ],
@@ -918,13 +939,13 @@
   "inlinedZoneWrapper": {
     "proof": {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-volume-components-recovery.json",
-      "bytes": 50460,
-      "sha256": "7c0bb7941473820ab90b458b705324bccca9bed3eb42257db7e3acdd672dd1ff"
+      "bytes": 51085,
+      "sha256": "9ddc1cbac65b8b17e7157b8a98047f1ed75445ac0e33377eaa263045da0df9cb"
     },
     "source": {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\RenderStackVolumeZone.cs",
-      "bytes": 17077,
-      "sha256": "08f413f696e2e85370b2c2d9bf738773b15fe020ca51afdce4868f0fa3cc30f5"
+      "bytes": 17069,
+      "sha256": "418359c7741210a712f7d4201b8d682222dc4771216f6bb29b600153c485baa3"
     },
     "originalToken": "0x06000F95",
     "body": "BindTo(FindVolume(excluded));",
@@ -942,8 +963,8 @@
   "verificationInputs": [
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\RenderStackVolume.cs",
-      "bytes": 19403,
-      "sha256": "1733fa7024daf21199bdd4a112f97f2a5e437b985046d69f7c1ba8c13219bdb4"
+      "bytes": 19361,
+      "sha256": "56d93ddffc5c8c5371e129d06c5bb582a41ab8db2fc56a11e7d925f66707d8e4"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-volume-base\\VerifyRenderStackVolumeBase.csproj",
@@ -952,8 +973,8 @@
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-volume-base\\Program.cs",
-      "bytes": 19039,
-      "sha256": "dc08261401d4fa3c833996ec7e3a0e4ef25c49ac159e6e560096edbc144b8f9a"
+      "bytes": 19559,
+      "sha256": "1305fef31944693e042888bb013929399b153856d150daf356793ae9018a7455"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-volume-base\\Fixtures.cs",
@@ -977,8 +998,8 @@
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_volume_base_recovery.py",
-      "bytes": 21107,
-      "sha256": "1524e620b8de2004b5a62320dd7b4948afdbb02c6d77cff0a25c1a5ebb08315b"
+      "bytes": 21472,
+      "sha256": "1372174b2ef8d840335dfe945a0e478030001be359f42c259510dc55d65249f4"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
@@ -992,8 +1013,8 @@
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumePropertyState.cs",
-      "bytes": 18520,
-      "sha256": "15c574fdbe5478be7b0c32417b610148e5d981bf80e85ac458aaa8f1c06ebf81"
+      "bytes": 18512,
+      "sha256": "b93a7c6ce90b8558f11ec77a487b02e4c76785fcd326003defe547790a2ae562"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\VolumeValue.cs",
@@ -1037,18 +1058,18 @@
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\RenderStackVolumeZone.cs",
-      "bytes": 17077,
-      "sha256": "08f413f696e2e85370b2c2d9bf738773b15fe020ca51afdce4868f0fa3cc30f5"
+      "bytes": 17069,
+      "sha256": "418359c7741210a712f7d4201b8d682222dc4771216f6bb29b600153c485baa3"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-volume-components-recovery.json",
-      "bytes": 50460,
-      "sha256": "7c0bb7941473820ab90b458b705324bccca9bed3eb42257db7e3acdd672dd1ff"
+      "bytes": 51085,
+      "sha256": "9ddc1cbac65b8b17e7157b8a98047f1ed75445ac0e33377eaa263045da0df9cb"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_volume_base.py",
-      "bytes": 25371,
-      "sha256": "96d49c0c82ad8149f60e4de22c85d8a36d54b5e40e9ccde20ed194e4d94f2bd1"
+      "bytes": 26879,
+      "sha256": "9c5926aebd65804953bb9db18b55022a3890952ffbb48553b4e3db0fb53de887"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_buffers_recovery.py",
@@ -1144,8 +1165,8 @@
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumePropertyState.cs",
-      "bytes": 18520,
-      "sha256": "15c574fdbe5478be7b0c32417b610148e5d981bf80e85ac458aaa8f1c06ebf81"
+      "bytes": 18512,
+      "sha256": "b93a7c6ce90b8558f11ec77a487b02e4c76785fcd326003defe547790a2ae562"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\VolumeValue.cs",

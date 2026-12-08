@@ -5,7 +5,6 @@
 using System;
 using System.Collections.Generic;
 using System.Runtime.CompilerServices;
-using System.Runtime.InteropServices;
 using System.Threading;
 using Il2CppDummyDll;
 using RenderStackStructure.Core;
@@ -446,7 +445,7 @@ public class RenderStackVolume : MonoBehaviour
 
     [Token(Token = "0x6000F39")]
     [Address(RVA = "0x4B45960", Offset = "0x4B44360", VA = "0x184B45960")]
-    private void BindZones([Optional] RenderStackVolume excluded)
+    private void BindZones(RenderStackVolume excluded = null)
     {
         // Reimplemented token=0x06000F39; native variants in evidence/renderstack-volume-base-native.json.
         // Evidence: evidence/renderstack-volume-base-recovery.json.

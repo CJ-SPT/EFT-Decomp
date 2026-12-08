@@ -19,8 +19,8 @@
   "readerInputs": [
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_bindings.py",
-      "bytes": 21459,
-      "sha256": "4596239f1755f88aef959719d3fe959e22f6862d21cc8a977e55ed8d191aa312"
+      "bytes": 22245,
+      "sha256": "587dfcb5741f61fd8e6fd6404f94024fbe4e6e5b1d6d049d7662fc63d0781999"
     },
     {
       "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
@@ -534,6 +534,7 @@
           },
           "parameters": [
             {
+              "parameterIndex": 99222,
               "nameIndex": 58799,
               "token": 134220121,
               "typeIndex": 71756,
@@ -551,6 +552,7 @@
               }
             },
             {
+              "parameterIndex": 99223,
               "nameIndex": 2523518,
               "token": 134220122,
               "typeIndex": 29096,
@@ -596,6 +598,7 @@
               }
             },
             {
+              "parameterIndex": 99224,
               "nameIndex": 625238,
               "token": 134220123,
               "typeIndex": 10427,
@@ -678,9 +681,96 @@
                     ]
                   }
                 ]
+              },
+              "metadataDefault": {
+                "parameterIndex": 99224,
+                "typeIndex": 10425,
+                "dataIndex": -1,
+                "typeContract": {
+                  "index": 10425,
+                  "kind": "GENERICINST",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "definition": {
+                    "index": 38792,
+                    "kind": "CLASS",
+                    "attrs": "0x0000",
+                    "byref": false,
+                    "valuetype": false,
+                    "typeDefinitionIndex": 17352,
+                    "name": "Action`2",
+                    "namespace": "System",
+                    "image": "mscorlib.dll"
+                  },
+                  "arguments": [
+                    {
+                      "index": 64474,
+                      "kind": "CLASS",
+                      "attrs": "0x0000",
+                      "byref": false,
+                      "valuetype": false,
+                      "typeDefinitionIndex": 19978,
+                      "name": "RenderStack",
+                      "namespace": "RenderStackStructure.Core",
+                      "image": "RenderStack.dll"
+                    },
+                    {
+                      "index": 24480,
+                      "kind": "GENERICINST",
+                      "attrs": "0x0000",
+                      "byref": false,
+                      "valuetype": false,
+                      "definition": {
+                        "index": 57839,
+                        "kind": "CLASS",
+                        "attrs": "0x0000",
+                        "byref": false,
+                        "valuetype": false,
+                        "typeDefinitionIndex": 18795,
+                        "name": "List`1",
+                        "namespace": "System.Collections.Generic",
+                        "image": "mscorlib.dll"
+                      },
+                      "arguments": [
+                        {
+                          "index": 31951,
+                          "kind": "GENERICINST",
+                          "attrs": "0x0000",
+                          "byref": false,
+                          "valuetype": false,
+                          "definition": {
+                            "index": 71772,
+                            "kind": "CLASS",
+                            "attrs": "0x0000",
+                            "byref": false,
+                            "valuetype": false,
+                            "typeDefinitionIndex": 19994,
+                            "name": "VolumeValue`1",
+                            "namespace": "RenderStackStructure.Core",
+                            "image": "RenderStack.dll"
+                          },
+                          "arguments": [
+                            {
+                              "index": 5507,
+                              "kind": "VAR",
+                              "attrs": "0x0000",
+                              "byref": false,
+                              "valuetype": false,
+                              "genericParameterIndex": 2472
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "value": null,
+                "interpretation": "Original metadata dataIndex -1 explicitly encodes null; default type has ordinary attrs while parameter type carries Optional|HasDefault."
               }
             },
             {
+              "parameterIndex": 99225,
               "nameIndex": 1254243,
               "token": 134220124,
               "typeIndex": 16654,
@@ -743,6 +833,72 @@
                     ]
                   }
                 ]
+              },
+              "metadataDefault": {
+                "parameterIndex": 99225,
+                "typeIndex": 16652,
+                "dataIndex": -1,
+                "typeContract": {
+                  "index": 16652,
+                  "kind": "GENERICINST",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "definition": {
+                    "index": 51478,
+                    "kind": "CLASS",
+                    "attrs": "0x0000",
+                    "byref": false,
+                    "valuetype": false,
+                    "typeDefinitionIndex": 17360,
+                    "name": "Func`2",
+                    "namespace": "System",
+                    "image": "mscorlib.dll"
+                  },
+                  "arguments": [
+                    {
+                      "index": 64474,
+                      "kind": "CLASS",
+                      "attrs": "0x0000",
+                      "byref": false,
+                      "valuetype": false,
+                      "typeDefinitionIndex": 19978,
+                      "name": "RenderStack",
+                      "namespace": "RenderStackStructure.Core",
+                      "image": "RenderStack.dll"
+                    },
+                    {
+                      "index": 31951,
+                      "kind": "GENERICINST",
+                      "attrs": "0x0000",
+                      "byref": false,
+                      "valuetype": false,
+                      "definition": {
+                        "index": 71772,
+                        "kind": "CLASS",
+                        "attrs": "0x0000",
+                        "byref": false,
+                        "valuetype": false,
+                        "typeDefinitionIndex": 19994,
+                        "name": "VolumeValue`1",
+                        "namespace": "RenderStackStructure.Core",
+                        "image": "RenderStack.dll"
+                      },
+                      "arguments": [
+                        {
+                          "index": 5507,
+                          "kind": "VAR",
+                          "attrs": "0x0000",
+                          "byref": false,
+                          "valuetype": false,
+                          "genericParameterIndex": 2472
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "value": null,
+                "interpretation": "Original metadata dataIndex -1 explicitly encodes null; default type has ordinary attrs while parameter type carries Optional|HasDefault."
               }
             }
           ]
@@ -775,6 +931,7 @@
           },
           "parameters": [
             {
+              "parameterIndex": 99226,
               "nameIndex": 9345,
               "token": 134220125,
               "typeIndex": 41695,
@@ -821,6 +978,7 @@
           },
           "parameters": [
             {
+              "parameterIndex": 99227,
               "nameIndex": 97,
               "token": 134220126,
               "typeIndex": 31951,
@@ -884,6 +1042,7 @@
           },
           "parameters": [
             {
+              "parameterIndex": 99228,
               "nameIndex": 1791773,
               "token": 134220127,
               "typeIndex": 64474,
@@ -930,6 +1089,7 @@
           },
           "parameters": [
             {
+              "parameterIndex": 99229,
               "nameIndex": 1791773,
               "token": 134220128,
               "typeIndex": 64474,
@@ -1004,6 +1164,7 @@
           },
           "parameters": [
             {
+              "parameterIndex": 99230,
               "nameIndex": 44544,
               "token": 134220129,
               "typeIndex": 71756,
@@ -1134,6 +1295,7 @@
           },
           "parameters": [
             {
+              "parameterIndex": 99231,
               "nameIndex": 97,
               "token": 134220130,
               "typeIndex": 31951,
@@ -1443,6 +1605,7 @@
           },
           "parameters": [
             {
+              "parameterIndex": 99193,
               "nameIndex": 97,
               "token": 134220092,
               "typeIndex": 31948,
@@ -1477,6 +1640,7 @@
               }
             },
             {
+              "parameterIndex": 99194,
               "nameIndex": 2523518,
               "token": 134220093,
               "typeIndex": 29095,
@@ -1551,6 +1715,7 @@
           },
           "parameters": [
             {
+              "parameterIndex": 99195,
               "nameIndex": 2523518,
               "token": 134220094,
               "typeIndex": 29094,
@@ -1596,6 +1761,7 @@
               }
             },
             {
+              "parameterIndex": 99196,
               "nameIndex": 625238,
               "token": 134220095,
               "typeIndex": 10424,
@@ -1710,6 +1876,7 @@
           },
           "parameters": [
             {
+              "parameterIndex": 99197,
               "nameIndex": 1254243,
               "token": 134220096,
               "typeIndex": 16649,
@@ -1775,6 +1942,7 @@
               }
             },
             {
+              "parameterIndex": 99198,
               "nameIndex": 2523518,
               "token": 134220097,
               "typeIndex": 29093,
@@ -1846,6 +2014,7 @@
           },
           "parameters": [
             {
+              "parameterIndex": 99199,
               "nameIndex": 376105,
               "token": 134220098,
               "typeIndex": 31938,
@@ -1880,6 +2049,7 @@
               }
             },
             {
+              "parameterIndex": 99200,
               "nameIndex": 2525954,
               "token": 134220099,
               "typeIndex": 2855,

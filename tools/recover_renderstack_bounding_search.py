@@ -199,11 +199,30 @@ def normalized(text):
     return re.sub(r',(?=\})', '', base_normalized(text))
 
 
+def restore_default_signatures(text):
+    # These defaults are independently decoded from parameterDefaultValues in
+    # the original metadata, not inferred from the incomplete DummyDll rows.
+    repairs=[
+        ('[Optional] [DefaultParameterValue(false)] bool inverseLogic','bool inverseLogic = false'),
+        ('[Optional] [MetadataOffset(Offset = "0x1C3768")] Allocator allocator','[MetadataOffset(Offset = "0x1C3768")] Allocator allocator = Allocator.Persistent'),
+        ('public JobHandle ScheduleFind(float3 point, [Optional] JobHandle dep)','public JobHandle ScheduleFind(float3 point, JobHandle dep = default)'),
+    ]
+    for old,new in repairs:text=text.replace(old,new)
+    for token,needle in [(0x06001A0E,'bool inverseLogic = false'),(0x06001A0E,'Allocator allocator = Allocator.Persistent'),
+        (0x06001A18,'JobHandle dep = default')]:
+        end,start,_=member_body(text,token)
+        if needle not in text[end:start]:raise ValueError('original metadata-backed public default signature absent')
+    return text
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--apply', action='store_true')
     args = parser.parse_args()
     text = SOURCE.read_text()
+    restored = restore_default_signatures(text)
+    if args.apply:text = restored
+    elif restored != text:raise ValueError('original public default signatures require --apply')
     for rid, body in BODIES.items():
         token = 0x06000000 | rid
         attribute_end, start, end = member_body(text, token)
@@ -222,9 +241,10 @@ def main():
         elif normalized(current) != normalized(expected):
             raise ValueError(f'reviewed body differs: {token:X}')
     if args.apply:
-        text = text.replace('using Unity.Collections;\n', 'using Unity.Collections;\nusing Unity.Collections.LowLevel.Unsafe;\n')
+        if 'using Unity.Collections.LowLevel.Unsafe;' not in text:
+            text = text.replace('using Unity.Collections;\n', 'using Unity.Collections;\nusing Unity.Collections.LowLevel.Unsafe;\n')
         text = text.replace('// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.', '// MIXED GAME SOURCE. Reviewed native-backed bounding search and explicit unresolved intrinsic/Burst helpers.')
-        SOURCE.write_text(text)
+        SOURCE.write_text(text, encoding='utf-8', newline='\n')
     print(f'RENDERSTACK_BOUNDING_SEARCH_SOURCE_OK methods={len(BODIES)} applied={args.apply}')
 
 

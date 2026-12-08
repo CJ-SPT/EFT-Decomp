@@ -219,9 +219,11 @@ def main():
         if method['token']!='0x06000F39':continue
         target=next(m for m in recovered['types'][0]['methods'] if m['signature']==method['signature'])
         old,new=method['parameters'][0],target['parameters'][0]
-        if old['flags']==4112 and new['flags']==16 and not old['hasConstant'] and not new['hasConstant'] and old['constant'] is None and new['constant'] is None:
-            optional_representation.append({'originalMethodToken':'0x06000F39','parameter':'excluded','originalFlags':4112,'sourceFlags':16,'hasDecodedConstant':False,'scope':'Only the extracted orphan HasDefault bit is omitted; Optional and all names/types/attributes are preserved. The private method receives explicit arguments at every recovered call site; a missing Constant is not replaced with an invented default.'})
-            old['flags']=16
+        default=next(m for t in native['declarations'] for m in t['methods'] if m['token']==0x06000F39)['parameters'][0]['default']
+        if default['parameterIndex']!=98984 or default['dataIndex']!=-1 or default['value'] is not None:raise ValueError('Original explicit-null optional default differs')
+        if old['flags']!=4112 or new['flags']!=4112 or old['hasConstant'] or not new['hasConstant'] or old['constant'] is not None or new['constant'] is not None:raise ValueError('Original/source null-default representation differs')
+        optional_representation.append({'originalMethodToken':'0x06000F39','parameter':'excluded','originalMetadataDefault':default,'originalDummyHasConstant':False,'sourceHasConstant':True,'scope':'Original metadata explicitly records null via kDefaultValueIndexNull. Only the missing DummyDll Constant row is restored for comparison; Optional/HasDefault flags and all names/types/attributes are strict.'})
+        old['hasConstant']=True
     if shape(original['types'])!=shape(recovered['types']):raise ValueError('Complete logical volume declaration differs: '+str(contracts))
     counts={'types':len(original['types']),'fields':sum(len(t['fields']) for t in original['types']),'methods':sum(len(t['methods']) for t in original['types'])}
     if counts!={'types':1,'fields':8,'methods':32}:raise ValueError('Complete volume declaration count differs')
@@ -252,7 +254,7 @@ def main():
     report={'schemaVersion':1,'assembly':'RenderStack','status':'managed-verified','scope':'Twenty-nine remaining RenderStackVolume bodies and complete32method/8field declaration contract; three old leaf getters retain separate native proofs.',
         'binary':native['binary'],'metadata':native['metadata'],'nativeEvidence':identity(ROOT/NATIVE),'proofTool':identity(Path(__file__)),
         'methods':methods,'sourceFiles':[{'sourceFile':SOURCE,'sha256':identity(source)['sha256']}],'reviewedTypes':reviewed_types,'counts':counts,
-        'contractComparison':{'status':'passed',**counts,'nativeFieldOffsetsChecked':8,'retainedContracts':identity(contracts),'readerTemplate':identity(template),'derivedReader':identity(helper),'privateEventFieldNameRepresentations':RENAMES,'optionalParameterRepresentation':optional_representation},
+        'contractComparison':{'status':'passed',**counts,'nativeFieldOffsetsChecked':8,'retainedContracts':identity(contracts),'readerTemplate':identity(template),'derivedReader':identity(helper),'privateEventFieldNameRepresentations':RENAMES,'optionalParameterDefaultRepairs':optional_representation},
         'managedVerification':{'project':PROJECT,'runs':runs,'boundaryFixtures':'Actual Volume, Property, Parameter/Value/State source executes together. Explicit Unity component/object/discovery, registry/system and zone boundaries expose callback and failure order without running original code.'},
         'inlinedZoneWrapper':{'proof':identity(companion_path),'source':identity(zone_path),'originalToken':'0x06000F95','body':wrapper['body'],'nativeBodies':wrapper['nativeBodies'],'scope':'Public Zone.Bind preserves the FindVolume-then-BindTo sequence inlined in native base BindZones. Original private access contracts remain intact; component integration verifies the combined source.'},'verificationInputs':snapshots,'actualSourceDependencies':[identity(p) for p in dependencies],
         'reviewDecisions':['Atomic event accessors compare delegate references, preserve duplicates and remove the last matching subsequence; notification failures propagate after preceding mutations.',

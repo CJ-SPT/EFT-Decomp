@@ -61,7 +61,7 @@ def shape(value):
     return value
 
 
-def contracts(out):
+def contracts(out,native):
     template = ROOT / 'tools/read_global_events_contracts.ps1'
     helper = out / 'read-selected-contracts.ps1'
     script = template.read_text(encoding='utf-8-sig')
@@ -99,10 +99,34 @@ def contracts(out):
             return [canonical(item) for item in value]
         if isinstance(value, dict):
             result = {key: canonical(item) for key, item in value.items()}
-            if result.get('hasConstant') is False and 'flags' in result and 'type' in result:
-                result['flags'] &= ~0x1000
             return result
         return value
+    defaults={(r['originalMethodToken'],r['parameter']):r for r in native['parameterDefaults']}
+    if {key:r['value']for key,r in defaults.items()}!={('0x06001A0E','inverseLogic'):0,('0x06001A0E','allocator'):4,('0x06001A18','dep'):None}:
+        raise ValueError('original FastBoundingSearch parameter default inventory differs')
+    repairs=[]
+    compiled_methods={canonical(m['signature']):m for t in recovered['types']for m in t['methods']}
+    missing={('0x06001A0E','allocator'),('0x06001A18','dep')}
+    for t in original['types']:
+        for m in t['methods']:
+            token=f"0x{int(m['token'],16):08X}"
+            for p in m['parameters']:
+                key=(token,p['name'])
+                if key not in defaults:continue
+                row=defaults[key];other=next(x for x in compiled_methods[canonical(m['signature'])]['parameters'] if x['name']==p['name'])
+                if p['flags']!=0x1010 or other['flags']!=0x1010 or not other['hasConstant'] or other['constant']!=row['value']:
+                    raise ValueError('original flags/default and compiled source differ: '+str(key))
+                if key in missing:
+                    if p['hasConstant']:raise ValueError('original DummyDll missing Constant representation changed')
+                    if key[1]=='allocator' and row['rawBytes']!='08':raise ValueError('allocator compressed metadata default differs')
+                    if key[1]=='dep' and row['dataIndex']!=-1:raise ValueError('JobHandle default null sentinel differs')
+                    p['hasConstant']=True;p['constant']=row['value']
+                    repairs.append({'methodToken':token,'parameter':p['name'],'originalMetadataDefault':row,
+                        'dummyConstantPresent':False,'sourceConstant':other['constant'],'preservedFlags':'0x1010',
+                        'scope':'Repair only this exact missing DummyDll Constant row from the original metadata default; no HasDefault flag masking.'})
+                elif not p['hasConstant'] or p['constant']!=row['value']:
+                    raise ValueError('retained existing inverseLogic default differs')
+    if len(repairs)!=2:raise ValueError('missing DummyDll Constant repair count differs')
     wanted = {0x06000000 | rid for rid in BODIES}
     compiled = {}
     for t in recovered['types']:
@@ -125,8 +149,8 @@ def contracts(out):
     if checked != 26:
         raise ValueError('selected original method contract count differs')
     return {'status': 'passed', 'scope': 'Twenty-six selected method signatures, access/implementation flags, parameter names/types/flags/attributes and generic declarations; no whole-type completion claim.',
-            'methods': checked, 'dummyMethodOwners': method_owners, 'details': identity(target), 'readerTemplate': identity(template), 'derivedReader': identity(helper),
-            'nameNormalization': 'Generated C# _0024 name escaping is mapped to original dollar signs, and the dummy nested-name namespace prefix is normalized to the original metadata owner; compiler physical tokens and declaration order are excluded. The malformed dummy HasDefault bit is ignored only for parameters with no decoded Constant; existing MetadataOffset annotations remain unchanged and their original values are not claimed recovered.'}
+            'methods': checked, 'dummyMethodOwners': method_owners,'originalMetadataDefaultRepairs':repairs, 'details': identity(target), 'readerTemplate': identity(template), 'derivedReader': identity(helper),
+            'nameNormalization': 'Generated C# _0024 name escaping is mapped to original dollar signs, and the dummy nested-name namespace prefix is normalized to the original metadata owner; compiler physical tokens and declaration order are excluded. Only the two listed missing DummyDll Constant rows are repaired from original metadata. All original parameter flags remain exact, including Optional|HasDefault0x1010; existing MetadataOffset annotations remain unchanged.'}
 
 
 
@@ -169,13 +193,53 @@ def compare_sse_clone(native):
             'scope': 'Every non-NOP mnemonic, flow kind, non-stack operand and branch target ordinal matches after the explicit consistent one-to-one stack-slot mapping and stack-allocation normalization. This is static equivalence of the two shipped fallback kernels, not compiled Burst proof.'}
 
 
+def permanent_inputs():
+    header=Path(r'F:\Unity\Editor\6000.5.7f1\Editor\Data\il2cpp\libil2cpp\il2cpp-blob.h')
+    paths=[Path(__file__),SOURCE,ROOT/PROJECT,ROOT/'Directory.Build.props',ROOT/'tools/verify-renderstack-bounding-search/Program.cs',
+        ROOT/'tools/verify-renderstack-bounding-search/Fixtures.cs',GAME/'GameAssembly.dll',
+        GAME/'EscapeFromTarkov_Data/il2cpp_data/Metadata/global-metadata.dat',ROOT/'evidence/registration-feasibility.json',
+        GAME/'IL2CPP Dump/DummyDll/RenderStack.dll',GAME/'SPT_Runtime/Mono.Cecil.dll',GAME/'BepInEx/core/Iced.dll',
+        header,header.parent/'vm/GlobalMetadata.cpp',header.parent/'il2cpp-class-internals.h',header.parent/'il2cpp-metadata.h']
+    paths += [ROOT/'tools'/name for name in ['inspect_renderstack_bounding_search.py','recover_renderstack_bounding_search.py',
+        'recover_renderstack_volumes.py','inspect_buffers_recovery.py','inspect_pool_tools_behavior.py','inspect_runtime_startup.py',
+        'inspect_type_contracts.py','inspect_metadata107.py','inspect_registration.py','read_global_events_contracts.ps1','Prepare-AnimationReferences.ps1']]
+    paths += [GAME/'IL2CPP Dump/DummyDll'/(name+'.dll')for name in ['Il2CppDummyDll','UnityEngine.CoreModule','UnityEngine.AnimationModule']]
+    paths += [ROOT/'out/animation-reference-inputs'/(name+'.dll')for name in ['Il2CppDummyDll','UnityEngine.CoreModule','UnityEngine.AnimationModule']]
+    return paths+[ROOT/'out/animation-reference-inputs/reference-provenance.json']
+
+
+def guard_ranges(native):
+    binary=Path(native['binary']['path']).read_bytes();metadata=Path(native['metadata']['path']).read_bytes()
+    for body in native['nativeBodies']+native['dependencyBodies']:
+        raw=bytes.fromhex(body['bytesHex']);offset=body['fileOffset']
+        if binary[offset:offset+len(raw)]!=raw or hashlib.sha256(raw).hexdigest()!=body['sha256'] or int(body['endExclusive'],16)-int(body['va'],16)!=len(raw):
+            raise ValueError('retained original native byte range differs')
+    for row in native['floatConstants']+[native['signMask']]:
+        raw=bytes.fromhex(row['bytesHex']);offset=row['fileOffset']
+        if binary[offset:offset+len(raw)]!=raw:raise ValueError('retained native data constant differs')
+    for row in native['parameterDefaults']:
+        if row['dataIndex']<0:continue
+        raw=bytes.fromhex(row['rawBytes']);offset=row['metadataFileOffset']
+        if metadata[offset:offset+len(raw)]!=raw:raise ValueError('retained native metadata default differs')
+
+
 def main():
     out = ROOT / 'out/renderstack-bounding-search/final'
     out.mkdir(parents=True, exist_ok=True)
+    snapshots=[identity(p)for p in permanent_inputs()]
     native = collect()
+    generated=native['readerInputs']+[identity(ROOT/NATIVE)]
+    guard_ranges(native)
     if set(BODIES) != set(BEHAVIOR) or len(BODIES) != 26:
         raise ValueError('reviewed body inventory differs')
     run(['python', 'tools/recover_renderstack_bounding_search.py'], out / 'source-check.log')
+    publisher_source=identity(SOURCE)
+    publisher_runs=[]
+    for attempt in range(2):
+        log=out/f'publisher-idempotence-{attempt}.log'
+        run(['python','tools/recover_renderstack_bounding_search.py','--apply'],log)
+        if identity(SOURCE)['sha256']!=publisher_source['sha256']:raise ValueError('source publisher changes reviewed source/default signatures on repeat')
+        publisher_runs.append(identity(log))
     runs = []
     for configuration in ['Release', 'Debug']:
         output = run(['dotnet', 'run', '--project', PROJECT, '--configuration', configuration], out / f'{configuration}-verification.log')
@@ -183,7 +247,7 @@ def main():
         if not match:
             raise ValueError('focused managed marker absent')
         runs.append({'configuration': configuration, 'checks': int(match[1]), 'status': 'passed', 'log': identity(out / f'{configuration}-verification.log')})
-    contract = contracts(out)
+    contract = contracts(out,native)
     text = SOURCE.read_text()
     unknown = {int(value, 16) for value in re.findall(r'UNRECOVERED IL2CPP BODY dummyToken=(0x[0-9A-Fa-f]+)', text)}
     if unknown != {0x06001A1E, 0x06001A23, 0x06001A2A, 0x06001A2B, 0x06001A31, 0x06001A32}:
@@ -235,6 +299,9 @@ def main():
     if native['signMask']['bytesHex'] != '00000080000000800000008000000080':
         raise ValueError('native floating sign-negation mask differs')
     equivalence = compare_sse_clone(native)
+    for row in snapshots+generated:
+        if identity(Path(row['path']))['sha256']!=row['sha256']:raise ValueError('verification input changed during checks: '+row['path'])
+    guard_ranges(native)
     report = {'schemaVersion': 1, 'assembly': 'RenderStack', 'status': 'managed-verified', 'validationStatus': 'passed',
               'scope': 'Twenty-six selected FastBoundingSearch methods, including scalar/SSE managed fallback search, updates, jobs and lifecycle. Two earlier leaf methods retain their separate proof; six intrinsic/dispatch members remain unknown.',
               'binary': native['binary'], 'metadata': native['metadata'], 'nativeEvidence': identity(ROOT / NATIVE),
@@ -242,6 +309,8 @@ def main():
               'methods': methods, 'sourceFiles': [{'file': FILENAME, **identity(SOURCE)}], 'reviewedTypes': [],
               'counts': {'methods': 26, 'previouslyReviewedLeafMethods': 2, 'remainingUnknownBodiesInSourceFile': 6,
                          'nativeFragments': len(native['nativeBodies']), 'retainedDependencyFragments': len(native['dependencyBodies'])},
+              'verificationInputs':snapshots,'generatedInputsRechecked':generated,
+              'sourcePublisherIdempotency':{'status':'passed','runs':publisher_runs,'sourceSha256':publisher_source['sha256'],'scope':'Two --apply passes preserve current source bytes including repaired public default signatures.'},
               'managedVerification': {'project': PROJECT, 'runs': runs,
                   'sourceFiles': [identity(ROOT / PROJECT), identity(ROOT / 'tools/verify-renderstack-bounding-search/Program.cs'), identity(ROOT / 'tools/verify-renderstack-bounding-search/Fixtures.cs')],
                   'dependencyFixtures': 'Explicit unmanaged AabbStreams storage, pinned NativeArray/NativeSlice views, SearchHits storage/compaction, mathematics and deferred sequential job scheduler. BurstCompiler.IsEnabled is false for executable recovery checks; no compiled Burst or erased intrinsic behavior is substituted.'},

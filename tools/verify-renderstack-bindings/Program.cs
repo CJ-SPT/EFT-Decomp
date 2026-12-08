@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using System.Linq;
 using System.Reflection;
 using System.Runtime.ExceptionServices;
 using RenderStackStructure.Core;
@@ -107,7 +108,32 @@ internal static class Program
         CollectAndSelect();
         FailureOrdering();
         GenericResolution();
+        ConstructorDefaults();
         Console.WriteLine("RENDERSTACK_BINDINGS_MANAGED_OK checks=" + checks);
+    }
+
+    private static void ConstructorDefaults()
+    {
+        Type type = typeof(VolumePropertyState).GetNestedType("Binding`1", BindingFlags.NonPublic).MakeGenericType(typeof(int));
+        ConstructorInfo constructor = type.GetConstructors(BindingFlags.Instance | BindingFlags.Public | BindingFlags.NonPublic).Single();
+        ParameterInfo[] parameters = constructor.GetParameters();
+        foreach (int index in new[] { 2, 3 })
+        {
+            Check(
+                parameters[index].IsOptional && parameters[index].HasDefaultValue && parameters[index].DefaultValue is null,
+                "native explicit callback null reflection default"
+            );
+        }
+        VolumePropertyState owner = State();
+        VolumePropertyState.Resolver<int> resolver = (VolumePropertyState _, ref int value) => value++;
+        object binding = constructor.Invoke(new object[] { owner, resolver, Type.Missing, Type.Missing });
+        Check(
+            Field<object>(binding, "_collect") is null && Field<object>(binding, "_select") is null,
+            "default binder passes explicit null callbacks"
+        );
+        Check(ReferenceEquals(Field<VolumePropertyState>(binding, "_owner"), owner), "default binder retains owner");
+        Call(binding, "Bind", new RenderStack());
+        Call(binding, "Dispose");
     }
 
     private static void DirectFloat()

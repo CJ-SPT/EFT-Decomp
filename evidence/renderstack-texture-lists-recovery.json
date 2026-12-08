@@ -1,0 +1,1675 @@
+{
+  "schemaVersion": 1,
+  "assembly": "RenderStack",
+  "status": "managed-verified",
+  "validationStatus": "passed",
+  "scope": "Thirty-eight newly recovered texture descriptor/sampler/list/storage bodies across four complete logical types; four previously reviewed leaf accessors remain separately proved.",
+  "binary": {
+    "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+    "bytes": 129803232,
+    "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+  },
+  "metadata": {
+    "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+    "bytes": 26858220,
+    "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+  },
+  "nativeEvidence": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-texture-lists-native.json",
+    "bytes": 4927689,
+    "sha256": "4cc1fd553580de624317b1881f87be2dabca264372115ef8dd0e231ee7bb6905"
+  },
+  "proofTool": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_texture_lists_recovery.py",
+    "bytes": 23383,
+    "sha256": "ffed480884b9cc3a230eabe6c7e4d0e6f4e3381a49103ac387f5b36108579c72"
+  },
+  "sourcePublisher": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_texture_lists_source.py",
+    "bytes": 17103,
+    "sha256": "cf1090f4def1a110e05609624272752a823147fb1d75d4530d4665357f8c857b"
+  },
+  "verificationInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\BepInEx\\core\\Iced.dll",
+      "bytes": 1896448,
+      "sha256": "f058c01321b4cdfc9b9151879e88e59571c8d0ba176fbcf95bc936a8f3d073ed"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+      "bytes": 543,
+      "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\registration-feasibility.json",
+      "bytes": 63458,
+      "sha256": "57d34abe93209b6654abae2fbfd5c4804dadf968c9c3191e3953dd099ffd11cc"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\Il2CppDummyDll.dll",
+      "bytes": 4096,
+      "sha256": "91961d0d474d649d1ef8c7a58591f31213e3652322f1f468f17e57f8c26509e9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\reference-provenance.json",
+      "bytes": 3132,
+      "sha256": "dc16cc60c6d5259d50be1052ae6dcd8be6c14e7efd3e56f542395cf154ecf0eb"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\Texture2DDescriptor.cs",
+      "bytes": 4609,
+      "sha256": "ab7dcf1309c8e1cb1031c0bf756a1ce322f4589d5855983f414b8c9282eff4c0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\Texture2DList.cs",
+      "bytes": 14575,
+      "sha256": "009c291d6479862c895a89e73d05019ed166fe993580a29831576112b9e24ebb"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\Texture2DListStorage.cs",
+      "bytes": 12008,
+      "sha256": "2b46fdee25f5a3c470b8f8855eeb1b858c605e3dca431265f52b6f7d675ca7f1"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\TextureSamplerState.cs",
+      "bytes": 2245,
+      "sha256": "b6b0a95f4ec055f53dc8f6681f592def02bcca39dd91b274031a8486c4648736"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_buffers_recovery.py",
+      "bytes": 16306,
+      "sha256": "4a5718837982f0d682179c2302fb8893469b3656b24752b642e440992cc7ffb0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_metadata107.py",
+      "bytes": 23121,
+      "sha256": "e78f11bfc91f0953bf21d9eef02ee29e75f1415884fee910b35a2dbcc964249d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_pool_tools_behavior.py",
+      "bytes": 16926,
+      "sha256": "58ecc063ba8f206bd326da380c2cbfe3b00037fab67738aa17bfd139d3e0e23d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_registration.py",
+      "bytes": 18592,
+      "sha256": "51764729135a1c3a272e3adbee81d0c9243bee5fc9015e0d1a9da842e0b6fd6c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_texture_lists.py",
+      "bytes": 24151,
+      "sha256": "0a0ac8af21bc2e73480d11aca7c90679d4c6d7d881a216c171e0d223cbf10f6b"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_texture_lists_eh.py",
+      "bytes": 7954,
+      "sha256": "062abba7551a74f42f430494533970a09b02dd3bc65249006c4ede732d4f24c4"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_texture_lists_recovery.py",
+      "bytes": 23383,
+      "sha256": "ffed480884b9cc3a230eabe6c7e4d0e6f4e3381a49103ac387f5b36108579c72"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_texture_lists_source.py",
+      "bytes": 17103,
+      "sha256": "cf1090f4def1a110e05609624272752a823147fb1d75d4530d4665357f8c857b"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_runtime_startup.py",
+      "bytes": 22186,
+      "sha256": "b43b645c2ff40f529ff0d3248c02236fa17fc43d31aff6a694b714fc305f1e93"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_type_contracts.py",
+      "bytes": 37495,
+      "sha256": "e86caec0a280c492feab04ecee6153c995bc03673e0d7118d7f79d13c6eb7235"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\Prepare-AnimationReferences.ps1",
+      "bytes": 5202,
+      "sha256": "be1a3f95d7cca47f821c9dca3e433b22bdca7cb02de914d44e63895fa944f242"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
+      "bytes": 3111,
+      "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\recover_renderstack_volumes.py",
+      "bytes": 11602,
+      "sha256": "bb35268a970447cac641ac7b0196ded11d76cfc4848ca6a7b22a607a3821d69d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-texture-lists\\Fixtures.cs",
+      "bytes": 11092,
+      "sha256": "ac8cfd85f6e97119a71059f8f525559440bfb356e260f90f18270b9f8948c2ae"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-texture-lists\\Program.cs",
+      "bytes": 32212,
+      "sha256": "f23bf7662ba61d2f14adfe951a3d4a2c30fa5f528133d9dba56005cd8962f760"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-texture-lists\\VerifyRenderStackTextureLists.csproj",
+      "bytes": 1613,
+      "sha256": "83b802a55486dce7d6a9c1c65406aee87fc0bd40f5c4b882f21144ba5db8ca96"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+      "bytes": 26858220,
+      "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+      "bytes": 129803232,
+      "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Il2CppDummyDll.dll",
+      "bytes": 4096,
+      "sha256": "fffc96de4efbb3194876808d582ed4aa286826e3bf06392ab41375343930d390"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\RenderStack.dll",
+      "bytes": 1561600,
+      "sha256": "fea0d755453c440ec23db5a812fc2c98a39b5ebb2c04ffbf00547992ad81b071"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.AnimationModule.dll",
+      "bytes": 84480,
+      "sha256": "69e7c291641a0c24223b31d9d99bf0572ea7c5202a1c8330ea6738ad3ab7cf54"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.CoreModule.dll",
+      "bytes": 1260544,
+      "sha256": "a122f983d2e52a2a9c2ed2c30aabdf307680974a3fc27cc5b615165fa1bcf9b9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Mono.Cecil.dll",
+      "bytes": 361472,
+      "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
+      "bytes": 2359,
+      "sha256": "173bbdfa15b389ef4ac6375a476c68115abd338a390ca2b357982f01234a638d"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-class-internals.h",
+      "bytes": 23078,
+      "sha256": "199634e996c4a65856b8bd232f0c5209f05c51be83274b5d511ccc3fe5231fef"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-metadata.h",
+      "bytes": 4213,
+      "sha256": "490425d72fb6ee00078a7c1b9ca75b60104144066e8618eb7083d7917324866e"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-runtime-metadata.h",
+      "bytes": 4191,
+      "sha256": "09ea593ea3ef24a18ea63b92539dd3da0012ff8e988059a7c513b020b35d630b"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\metadata\\CustomAttributeDataReader.cpp",
+      "bytes": 13259,
+      "sha256": "b4e7b3dfa6331e5b9580f0766a47b6938df2774c706fc46dd2556121649bd9e1"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\utils\\MemoryRead.cpp",
+      "bytes": 1766,
+      "sha256": "a5aa927b0583f3851875cc569ce80f6cd8a6cd58293f1833c4ac8c3817a75706"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm\\Field.cpp",
+      "bytes": 12250,
+      "sha256": "e664b3f4e48a3990456879174be913b9a078e956bd4c6feed923a155da17d6cf"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm\\GlobalMetadata.cpp",
+      "bytes": 85355,
+      "sha256": "903b8b4c24cf3499b32b082e6a1ae6369e40e6afc33861d0669f0f3711fc7df8"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm\\GlobalMetadataFileInternals.h",
+      "bytes": 10774,
+      "sha256": "1a7a412c07ced3970aaaa067ca1b74de4563efc9c9faec4d0e1e833d8078c7ef"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm\\MetadataDeserialization.cpp",
+      "bytes": 8877,
+      "sha256": "fae1455c1f4441d60fcadb18c7ad63e1b0d2647e6c394a2770831386f2ff1009"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm-utils\\BlobReader.cpp",
+      "bytes": 7319,
+      "sha256": "a0b64251e2ff1136f3fadc3cb2819858f4d6eccc5edf132ac92115bf4b3d0033"
+    }
+  ],
+  "methods": [
+    {
+      "originalToken": "0x06001AC4",
+      "dummyToken": "0x06001AC4",
+      "methodIndex": 124677,
+      "typeDefinitionIndex": 20028,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DDescriptor",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DDescriptor.cs",
+      "method": ".ctor",
+      "signature": "[Address(RVA = \"0x4A92560\", Offset = \"0x4A90F60\", VA = \"0x184A92560\")]\n    private Texture2DDescriptor(int width, int height, GraphicsFormat format, int mipCount, bool isDataSRGB)",
+      "nativeRva": "0x4A92560",
+      "nativeBodies": [
+        {
+          "va": "0x184A92560",
+          "rva": "0x4A92560",
+          "fileOffset": 78188384,
+          "endExclusive": "0x184A9257A",
+          "sha256": "754e6d745a9dfc188cc47ee25148bc28d35feafcaffa062c2b523af7e869aa50"
+        }
+      ],
+      "body": "Width = width;\n        Height = height;\n        Format = format;\n        MipCount = mipCount;\n        IsDataSRGB = isDataSRGB;",
+      "sourceBodyNormalizedSha256": "7eda78e389c0f1097deb74b2a5a64c0a2d1486c9cdd44d48727be2ea31aeeed1",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Assign all five descriptor fields without validation."
+    },
+    {
+      "originalToken": "0x06001AC5",
+      "dummyToken": "0x06001AC5",
+      "methodIndex": 124678,
+      "typeDefinitionIndex": 20028,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DDescriptor",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DDescriptor.cs",
+      "method": "get_None",
+      "signature": "[Address(RVA = \"0x4A92580\", Offset = \"0x4A90F80\", VA = \"0x184A92580\")]\n        [CompilerGenerated]\n        get",
+      "nativeRva": "0x4A92580",
+      "nativeBodies": [
+        {
+          "va": "0x184A92580",
+          "rva": "0x4A92580",
+          "fileOffset": 78188416,
+          "endExclusive": "0x184A925E5",
+          "sha256": "e8f46a09e6eacf501fbc79153b81cf5b65f77c427e79affe060879063c350c39"
+        }
+      ],
+      "body": "return None__BackingField;",
+      "sourceBodyNormalizedSha256": "b01cffb7133109cbb99f43c6d2630a6fbe919b72a82620753cd8a72a49004bcb",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Return static None value by copy."
+    },
+    {
+      "originalToken": "0x06001AC6",
+      "dummyToken": "0x06001AC6",
+      "methodIndex": 124679,
+      "typeDefinitionIndex": 20028,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DDescriptor",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DDescriptor.cs",
+      "method": "get_IsValid",
+      "signature": "[Address(RVA = \"0x4A925F0\", Offset = \"0x4A90FF0\", VA = \"0x184A925F0\")]\n        get",
+      "nativeRva": "0x4A925F0",
+      "nativeBodies": [
+        {
+          "va": "0x184A925F0",
+          "rva": "0x4A925F0",
+          "fileOffset": 78188528,
+          "endExclusive": "0x184A92606",
+          "sha256": "18011c37a9123cbc3225a495717fdddc236a8250769bd8b6a276c5f5214ef923"
+        }
+      ],
+      "body": "return Width > 0 && Height > 0 && MipCount > 0;",
+      "sourceBodyNormalizedSha256": "cd16f6f48f28b2199b5f1c646f6aec62c24e77c09e446920988d09504616345a",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Only width, height and mip count must be positive; format and color-space flag do not participate in validity."
+    },
+    {
+      "originalToken": "0x06001AC7",
+      "dummyToken": "0x06001AC7",
+      "methodIndex": 124680,
+      "typeDefinitionIndex": 20028,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DDescriptor",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DDescriptor.cs",
+      "method": "From",
+      "signature": "[Address(RVA = \"0x4A92610\", Offset = \"0x4A91010\", VA = \"0x184A92610\")]\n    public static Texture2DDescriptor From(Texture2D texture)",
+      "nativeRva": "0x4A92610",
+      "nativeBodies": [
+        {
+          "va": "0x184A92610",
+          "rva": "0x4A92610",
+          "fileOffset": 78188560,
+          "endExclusive": "0x184A9262D",
+          "sha256": "863d0d4591719686da44a2fe97df4dbadeb9bf2afacda8e6f06e46608b62ebfb"
+        },
+        {
+          "va": "0x184A926D9",
+          "rva": "0x4A926D9",
+          "fileOffset": 78188761,
+          "endExclusive": "0x184A926DF",
+          "sha256": "5740b2262a8aaa9ae0e8cc60028808f170dfb55b21bd0aabf842c401ad266a7c"
+        },
+        {
+          "va": "0x184A9262D",
+          "rva": "0x4A9262D",
+          "fileOffset": 78188589,
+          "endExclusive": "0x184A926D9",
+          "sha256": "e9a335afd1574293ac215e2cf48add022e60a305ebb5bdc4c9e13c41472a23ec"
+        }
+      ],
+      "body": "return new Texture2DDescriptor(texture.width, texture.height, texture.graphicsFormat, texture.mipmapCount, texture.isDataSRGB);",
+      "sourceBodyNormalizedSha256": "ad46edb59995b15b0ab3fd7a683d7f6c6ebfb25df5a9e4213435f3ff32c32432",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Read virtual width, virtual height, virtual graphicsFormat, mipmapCount and isDataSRGB in that order; null reaches the original dependency failure."
+    },
+    {
+      "originalToken": "0x06001AC8",
+      "dummyToken": "0x06001AC8",
+      "methodIndex": 124681,
+      "typeDefinitionIndex": 20028,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DDescriptor",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DDescriptor.cs",
+      "method": "Equals",
+      "signature": "[Address(RVA = \"0x4A926E0\", Offset = \"0x4A910E0\", VA = \"0x184A926E0\", Slot = \"4\")]\n    public bool Equals(Texture2DDescriptor other)",
+      "nativeRva": "0x4A926E0",
+      "nativeBodies": [
+        {
+          "va": "0x184A926E0",
+          "rva": "0x4A926E0",
+          "fileOffset": 78188768,
+          "endExclusive": "0x184A92720",
+          "sha256": "a9aa73aba785d087ff2d52d313434818192cb81f7a0a353faaa3ccc082c21429"
+        }
+      ],
+      "body": "return Width == other.Width\n            && Height == other.Height\n            && Format == other.Format\n            && MipCount == other.MipCount\n            && IsDataSRGB == other.IsDataSRGB;",
+      "sourceBodyNormalizedSha256": "c5fc4e4356227eecb641e2e247e6780a7f7a5bb397123b94b24cc0dceae5fa92",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Exact equality of width, height, format, mip count and color-space flag."
+    },
+    {
+      "originalToken": "0x06001AC9",
+      "dummyToken": "0x06001AC9",
+      "methodIndex": 124682,
+      "typeDefinitionIndex": 20028,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DDescriptor",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DDescriptor.cs",
+      "method": "Equals",
+      "signature": "[Address(RVA = \"0x4A92720\", Offset = \"0x4A91120\", VA = \"0x184A92720\", Slot = \"0\")]\n    public override bool Equals(object obj)",
+      "nativeRva": "0x4A92720",
+      "nativeBodies": [
+        {
+          "va": "0x184A92720",
+          "rva": "0x4A92720",
+          "fileOffset": 78188832,
+          "endExclusive": "0x184A92800",
+          "sha256": "3f5483a1770a6b76df9d93f9b76420fe6fd798602d4e0754341db294637bba58"
+        }
+      ],
+      "body": "return obj is Texture2DDescriptor other && Equals(other);",
+      "sourceBodyNormalizedSha256": "e4d35dfc6c98ad9889c61e708ef7b2efe122185dd230ca614799e28a4ed9b8af",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Only a boxed descriptor of the same original type is eligible for five-field value equality."
+    },
+    {
+      "originalToken": "0x06001ACA",
+      "dummyToken": "0x06001ACA",
+      "methodIndex": 124683,
+      "typeDefinitionIndex": 20028,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DDescriptor",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DDescriptor.cs",
+      "method": "GetHashCode",
+      "signature": "[Address(RVA = \"0x4A92800\", Offset = \"0x4A91200\", VA = \"0x184A92800\", Slot = \"2\")]\n    public override int GetHashCode()",
+      "nativeRva": "0x4A92800",
+      "nativeBodies": [
+        {
+          "va": "0x184A92800",
+          "rva": "0x4A92800",
+          "fileOffset": 78189056,
+          "endExclusive": "0x184A9282C",
+          "sha256": "a52b8e9d9afbe5b3cfde02be694219bc9d7c4002c671e27193f7e9070db3b8d2"
+        }
+      ],
+      "body": "return unchecked(((((Width * 397) ^ Height) * 397 ^ (int)Format) * 397 ^ MipCount) * 397 ^ (IsDataSRGB ? 1 : 0));",
+      "sourceBodyNormalizedSha256": "88deeeabc701479ae4714550d2c5aabd1fab0aa52adb8616b15bb862445a6e82",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Wrapping 397-multiply/xor hash in field order, with boolean encoded as zero or one."
+    },
+    {
+      "originalToken": "0x06001ACB",
+      "dummyToken": "0x06001ACB",
+      "methodIndex": 124684,
+      "typeDefinitionIndex": 20028,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DDescriptor",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DDescriptor.cs",
+      "method": ".cctor",
+      "signature": "static Texture2DDescriptor::.cctor() emitted by field initializer",
+      "nativeRva": "0x4A92830",
+      "nativeBodies": [
+        {
+          "va": "0x184A92830",
+          "rva": "0x4A92830",
+          "fileOffset": 78189104,
+          "endExclusive": "0x184A92884",
+          "sha256": "1d2d194606b405c066fdcb687e0013a06caca40e0b7bd5d81f0d29a8ae53750d"
+        }
+      ],
+      "body": "None__BackingField = default;",
+      "sourceBodyNormalizedSha256": "ba7b514b026f40d500ecc176be65514c62bbdc7a85578405470cf8e8296cc291",
+      "sourceRepresentation": {
+        "kind": "compiler-emitted-static-initializer",
+        "sourceWitness": "private static readonly Texture2DDescriptor None__BackingField = default;",
+        "reason": "Exact original BeforeFieldInit flag and logical .cctor require a field initializer rather than an explicit C# static constructor."
+      },
+      "status": "managed-verified",
+      "behavior": "Initialize static None to default. Compiler-emitted static field initialization preserves original BeforeFieldInit type flags."
+    },
+    {
+      "originalToken": "0x06001ACC",
+      "dummyToken": "0x06001ACC",
+      "methodIndex": 124685,
+      "typeDefinitionIndex": 20029,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DList",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DList.cs",
+      "method": "get_Count",
+      "signature": "[Address(RVA = \"0x4A92890\", Offset = \"0x4A91290\", VA = \"0x184A92890\")]\n        get",
+      "nativeRva": "0x4A92890",
+      "nativeBodies": [
+        {
+          "va": "0x184A92890",
+          "rva": "0x4A92890",
+          "fileOffset": 78189200,
+          "endExclusive": "0x184A928D5",
+          "sha256": "080b2ac7e7091b9d6cab494daf24910acac7a8793195b7a8cdcc559f09e65e90"
+        }
+      ],
+      "body": "return _refs.Count;",
+      "sourceBodyNormalizedSha256": "0134ba7cdd0c85ec161fa2e94705bcc794849daa527c9c6ed81091af4a7dac2c",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Return number of distinct referenced texture keys, excluding freed keys."
+    },
+    {
+      "originalToken": "0x06001ACE",
+      "dummyToken": "0x06001ACE",
+      "methodIndex": 124687,
+      "typeDefinitionIndex": 20029,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DList",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DList.cs",
+      "method": ".ctor",
+      "signature": "[Address(RVA = \"0x4A928E0\", Offset = \"0x4A912E0\", VA = \"0x184A928E0\")]\n    public Texture2DList(Texture2DDescriptor descriptor, TextureSamplerState? sampler = null, bool exactCapacity = false)",
+      "nativeRva": "0x4A928E0",
+      "nativeBodies": [
+        {
+          "va": "0x184A928E0",
+          "rva": "0x4A928E0",
+          "fileOffset": 78189280,
+          "endExclusive": "0x184A92CAF",
+          "sha256": "030a13a0a3ef1de015d4b4338cc411d5ca2bb2b2783814b3f5454b09ce0cc08f"
+        }
+      ],
+      "body": "if (!descriptor.IsValid)\n        {\n            throw new ArgumentException(\"[rs] Texture list requires a valid texture descriptor.\", nameof(descriptor));\n        }\n        _descriptor = descriptor;\n        _sampler = sampler;\n        _exactCapacity = exactCapacity;",
+      "sourceBodyNormalizedSha256": "b7e2e57d980f5cf2786fb0a2d4badeadead0a0c8b26d124f53521d65cf794149",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Allocate collections in native order and initialize mip state before validating descriptor; then retain descriptor, sampler and exact-capacity setting."
+    },
+    {
+      "originalToken": "0x06001ACF",
+      "dummyToken": "0x06001ACF",
+      "methodIndex": 124688,
+      "typeDefinitionIndex": 20029,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DList",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DList.cs",
+      "method": "Add",
+      "signature": "[Address(RVA = \"0x4A92CB0\", Offset = \"0x4A916B0\", VA = \"0x184A92CB0\")]\n    public int Add(Texture2D texture)",
+      "nativeRva": "0x4A92CB0",
+      "nativeBodies": [
+        {
+          "va": "0x184A92CB0",
+          "rva": "0x4A92CB0",
+          "fileOffset": 78190256,
+          "endExclusive": "0x184A92E35",
+          "sha256": "9572aed894872de8c9b281c9ef0ae89d942a51926e2c120d062ec0a03b407f1f"
+        },
+        {
+          "va": "0x184A930E0",
+          "rva": "0x4A930E0",
+          "fileOffset": 78191328,
+          "endExclusive": "0x184A9313B",
+          "sha256": "d5eb16cbc8f14df2887df34e6a54e7842f51a686e6efb0d283853cee11202248"
+        },
+        {
+          "va": "0x184A92E35",
+          "rva": "0x4A92E35",
+          "fileOffset": 78190645,
+          "endExclusive": "0x184A92F06",
+          "sha256": "93bb7716561d56061cfb1baa1f0629d7a6993af7c3c7a57df95db194bde88538"
+        },
+        {
+          "va": "0x184A9313B",
+          "rva": "0x4A9313B",
+          "fileOffset": 78191419,
+          "endExclusive": "0x184A931DF",
+          "sha256": "de11b99eb18d5475bbf5b5c6f4790575eb73dd3f03bd3825d8460a02d576377b"
+        },
+        {
+          "va": "0x184A92F06",
+          "rva": "0x4A92F06",
+          "fileOffset": 78190854,
+          "endExclusive": "0x184A930E0",
+          "sha256": "437591dab16f816a114f54c36b856d2e47de6af937c96ae07c3707b8bbbbb9bb"
+        }
+      ],
+      "body": "if (!texture)\n        {\n            throw new ArgumentException(\"[rs] Texture list requires a valid Texture2D.\", nameof(texture));\n        }\n        if (_refs.TryGetValue(texture, out int count))\n        {\n            _refs[texture] = unchecked(count + 1);\n            return _slices[texture];\n        }\n        if (!Texture2DDescriptor.From(texture).Equals(_descriptor))\n        {\n            throw new ArgumentException(\n                \"[rs] Texture '\" + texture.name + \"' does not match this texture list descriptor.\",\n                nameof(texture)\n            );\n        }\n        int slice;\n        if (_freeSlices.Count == 0)\n        {\n            slice = _textures.Count;\n            _textures.Add(texture);\n        }\n        else\n        {\n            slice = _freeSlices.Pop();\n            _textures[slice] = texture;\n        }\n        _slices.Add(texture, slice);\n        _refs.Add(texture, 1);\n        _mipLimitDirty = true;\n        _dirtySlices.Add(slice);\n        if (_textures.Count > _capacity)\n        {\n            _rebuildRequested = true;\n        }\n        return slice;",
+      "sourceBodyNormalizedSha256": "91e9ada7118cf1cda5e08fbf112b0b8b7f41e6c493422e7524788b8ddad7c8f3",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Validate Unity liveness, increment existing reference count before returning cached slice, and validate descriptor only for new keys. Reuse freed slices LIFO or append, then add slice/ref maps, mark mip dirty, mark slice dirty and request growth only when backing slot count exceeds capacity. No disposed guard."
+    },
+    {
+      "originalToken": "0x06001AD0",
+      "dummyToken": "0x06001AD0",
+      "methodIndex": 124689,
+      "typeDefinitionIndex": 20029,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DList",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DList.cs",
+      "method": "IndexOf",
+      "signature": "[Address(RVA = \"0x4A931E0\", Offset = \"0x4A91BE0\", VA = \"0x184A931E0\")]\n    public int IndexOf(Texture2D texture)",
+      "nativeRva": "0x4A931E0",
+      "nativeBodies": [
+        {
+          "va": "0x184A931E0",
+          "rva": "0x4A931E0",
+          "fileOffset": 78191584,
+          "endExclusive": "0x184A93239",
+          "sha256": "15326b4304078a59042d8118ee49781072cf988957a0451bc8f0759992a19285"
+        }
+      ],
+      "body": "return _slices[texture];",
+      "sourceBodyNormalizedSha256": "36f229f9f5d826e29f40aece8ebc60ae9d7b814c40ec512ee064a835e9af2f7e",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Dictionary index lookup, preserving missing/null-key exceptions; no disposed guard."
+    },
+    {
+      "originalToken": "0x06001AD1",
+      "dummyToken": "0x06001AD1",
+      "methodIndex": 124690,
+      "typeDefinitionIndex": 20029,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DList",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DList.cs",
+      "method": "Invalidate",
+      "signature": "[Address(RVA = \"0x4A93240\", Offset = \"0x4A91C40\", VA = \"0x184A93240\")]\n    public void Invalidate(Texture2D texture)",
+      "nativeRva": "0x4A93240",
+      "nativeBodies": [
+        {
+          "va": "0x184A93240",
+          "rva": "0x4A93240",
+          "fileOffset": 78191680,
+          "endExclusive": "0x184A93321",
+          "sha256": "fb52edd29fcec3afe0419d945a47b1f6d9ee3bf92d1943f5f591d7d4987b8d7d"
+        }
+      ],
+      "body": "if (_slices.TryGetValue(texture, out int slice))\n        {\n            _dirtySlices.Add(slice);\n            _mipLimitDirty = true;\n        }",
+      "sourceBodyNormalizedSha256": "a2585b7230bff827fa9fe89b54fe8d976739960eb3e0ca4276b6260a5cf0551e",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Only known slices are marked dirty, then mip selection is marked dirty; unknown nonnull keys do nothing."
+    },
+    {
+      "originalToken": "0x06001AD2",
+      "dummyToken": "0x06001AD2",
+      "methodIndex": 124691,
+      "typeDefinitionIndex": 20029,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DList",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DList.cs",
+      "method": "RemoveRef",
+      "signature": "[Address(RVA = \"0x4A93330\", Offset = \"0x4A91D30\", VA = \"0x184A93330\")]\n    public void RemoveRef(Texture2D texture)",
+      "nativeRva": "0x4A93330",
+      "nativeBodies": [
+        {
+          "va": "0x184A93330",
+          "rva": "0x4A93330",
+          "fileOffset": 78191920,
+          "endExclusive": "0x184A93540",
+          "sha256": "8ddb93a95d3e26d140195ad60960bdd36e5664b8d13a73f5ea9094d872a2d2d4"
+        }
+      ],
+      "body": "int count = unchecked(_refs[texture] - 1);\n        if (count > 0)\n        {\n            _refs[texture] = count;\n            return;\n        }\n        int slice = _slices[texture];\n        _refs.Remove(texture);\n        _slices.Remove(texture);\n        _textures[slice] = null;\n        _dirtySlices.Remove(slice);\n        _freeSlices.Push(slice);\n        _mipLimitDirty = true;",
+      "sourceBodyNormalizedSha256": "e920c694737ba6e391aabd2ce477d257f37a6dacb8b392ac39d71ac6059cfa3e",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Wrapping decrement; positive counts are retained. Otherwise read slice, remove ref and slice maps, clear backing slot, remove dirty slice, push free index and mark mip selection dirty."
+    },
+    {
+      "originalToken": "0x06001AD3",
+      "dummyToken": "0x06001AD3",
+      "methodIndex": 124692,
+      "typeDefinitionIndex": 20029,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DList",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DList.cs",
+      "method": "UpdateIfNeeded",
+      "signature": "[Address(RVA = \"0x4A93540\", Offset = \"0x4A91F40\", VA = \"0x184A93540\")]\n    public bool UpdateIfNeeded(bool mipSettingsChanged, out bool textureArrayChanged)",
+      "nativeRva": "0x4A93540",
+      "nativeBodies": [
+        {
+          "va": "0x184A93540",
+          "rva": "0x4A93540",
+          "fileOffset": 78192448,
+          "endExclusive": "0x184A93871",
+          "sha256": "b07462d0da6647b869e397668323817f09b7ed2ea61b5814fcaf589d4d1c3b0a"
+        }
+      ],
+      "body": "_mipLimitDirty |= mipSettingsChanged;\n        textureArrayChanged = false;\n        if (!_rebuildRequested && !_mipLimitDirty && _dirtySlices.Count == 0)\n        {\n            return false;\n        }\n        int mipLimit = _mipLimitDirty ? SelectMipLimit() : _mipLimit;\n        int dirtyCount = _dirtySlices.Count;\n        textureArrayChanged = _rebuildRequested || mipLimit != _mipLimit;\n        if (textureArrayChanged)\n        {\n            RebuildArray(mipLimit);\n        }\n        else\n        {\n            foreach (int slice in _dirtySlices)\n            {\n                CopyTextureToArray(_textures[slice], _array, slice, _mipLimit);\n            }\n            _dirtySlices.Clear();\n        }\n        _mipLimitDirty = false;\n        return textureArrayChanged || dirtyCount > 0;",
+      "sourceBodyNormalizedSha256": "44d4491ab25ffa333d47e3b96a70ca01c4012e2c961bd1b3be44f30faa8f3bcc",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Merge mip-settings dirty flag before writing out false; skip fully clean state. Select mip only when dirty, snapshot dirty count, publish arrayChanged before rebuild/copy, clear dirty state only after successful work and report array or content changes."
+    },
+    {
+      "originalToken": "0x06001AD4",
+      "dummyToken": "0x06001AD4",
+      "methodIndex": 124693,
+      "typeDefinitionIndex": 20029,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DList",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DList.cs",
+      "method": "Dispose",
+      "signature": "[Address(RVA = \"0x4A93880\", Offset = \"0x4A92280\", VA = \"0x184A93880\", Slot = \"4\")]\n    public void Dispose()",
+      "nativeRva": "0x4A93880",
+      "nativeBodies": [
+        {
+          "va": "0x184A93880",
+          "rva": "0x4A93880",
+          "fileOffset": 78193280,
+          "endExclusive": "0x184A938FB",
+          "sha256": "5bc5b0440f236c6c181adbaf3bee81b84c3d17608b595ba1a31299444503f649"
+        },
+        {
+          "va": "0x184A93A4B",
+          "rva": "0x4A93A4B",
+          "fileOffset": 78193739,
+          "endExclusive": "0x184A93A51",
+          "sha256": "b13c2122a4910ad1c7f40207d9561e5a2d3418bf2bc40c490e3f913641fd2989"
+        },
+        {
+          "va": "0x184A938FB",
+          "rva": "0x4A938FB",
+          "fileOffset": 78193403,
+          "endExclusive": "0x184A93A4B",
+          "sha256": "07b2acc6a767626263d24ffde26fe0ec77bf04b04b49785d55add90b83ee3d54"
+        },
+        {
+          "va": "0x184A93A51",
+          "rva": "0x4A93A51",
+          "fileOffset": 78193745,
+          "endExclusive": "0x184A93A57",
+          "sha256": "92618323c665c9cf75097178f93b0133a37664a1d125988954e3e034e75da019"
+        }
+      ],
+      "body": "if (_disposed)\n        {\n            return;\n        }\n        _disposed = true;\n        RenderStackUtils.SafeDestroy(_array);\n        RenderStackUtils.SafeDestroy(_pendingArray);\n        _pendingArray = null;\n        _array = null;\n        _textures.Clear();\n        _slices.Clear();\n        _refs.Clear();\n        _dirtySlices.Clear();\n        _freeSlices.Clear();",
+      "sourceBodyNormalizedSha256": "ce3136235cebc50e1309e28156df6c2c6fad2661956e4582651ad5ef3453c287",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Mark disposed before destroying published then pending arrays, clear pending then published handles, clear textures/slices/refs/dirty/free collections in order. Failed disposal is not retried."
+    },
+    {
+      "originalToken": "0x06001AD5",
+      "dummyToken": "0x06001AD5",
+      "methodIndex": 124694,
+      "typeDefinitionIndex": 20029,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DList",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DList.cs",
+      "method": "SelectMipLimit",
+      "signature": "[Address(RVA = \"0x4A93A60\", Offset = \"0x4A92460\", VA = \"0x184A93A60\")]\n    private int SelectMipLimit()",
+      "nativeRva": "0x4A93A60",
+      "nativeBodies": [
+        {
+          "va": "0x184A93A60",
+          "rva": "0x4A93A60",
+          "fileOffset": 78193760,
+          "endExclusive": "0x184A93DC3",
+          "sha256": "558dfbcec17816d837d68f6e693882c09f966a7e843b95392fceec367d8ae15d"
+        }
+      ],
+      "body": "int mipLimit = 0;\n        bool missing = false;\n        foreach (Texture2D texture in _refs.Keys)\n        {\n            if (!texture)\n            {\n                missing = true;\n                continue;\n            }\n            mipLimit = Math.Max(mipLimit, GetTextureMipLimit(texture));\n        }\n        return missing ? Math.Max(_mipLimit, mipLimit) : mipLimit;",
+      "sourceBodyNormalizedSha256": "74c06aa1854d0db0ded1eeb23cff06c9537dba47d0090cfbe476ff39e38e4d44",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Maximum clamped source mip limit across live ref keys; any missing source prevents selection below previous mip limit. Preserve dictionary enumeration and external failures."
+    },
+    {
+      "originalToken": "0x06001AD6",
+      "dummyToken": "0x06001AD6",
+      "methodIndex": 124695,
+      "typeDefinitionIndex": 20029,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DList",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DList.cs",
+      "method": "RebuildArray",
+      "signature": "[Address(RVA = \"0x4A93DD0\", Offset = \"0x4A927D0\", VA = \"0x184A93DD0\")]\n    private void RebuildArray(int mipLimit)",
+      "nativeRva": "0x4A93DD0",
+      "nativeBodies": [
+        {
+          "va": "0x184A93DD0",
+          "rva": "0x4A93DD0",
+          "fileOffset": 78194640,
+          "endExclusive": "0x184A9447F",
+          "sha256": "7fe257df6dd46f3a7ca29041e6d56cf7a2d2cb27d347db7e9e097e59e1723ccd"
+        }
+      ],
+      "body": "int mipOffset = unchecked(mipLimit - _mipLimit);\n        int capacity = _exactCapacity ? Math.Max(1, _textures.Count) : Mathf.NextPowerOfTwo(Math.Max(1, _textures.Count));\n        RenderStackUtils.SafeDestroy(_pendingArray);\n        _pendingArray = CreateTextureArray(_descriptor, capacity, mipLimit);\n        _pendingArray.hideFlags = (HideFlags)61;\n        if (_sampler.HasValue)\n        {\n            _sampler.GetValueOrDefault().Apply(_pendingArray);\n        }\n        _pendingArray.Apply(false, true);\n        foreach (KeyValuePair<Texture2D, int> pair in _slices)\n        {\n            if (CanCopyFrom(_array, _pendingArray, pair.Value, mipOffset))\n            {\n                Copy(_array.graphicsTexture, pair.Value, mipOffset, _pendingArray, pair.Value);\n            }\n            else\n            {\n                CopyTextureToArray(pair.Key, _pendingArray, pair.Value, mipLimit);\n            }\n        }\n        RenderStackUtils.SafeDestroy(_array);\n        _array = _pendingArray;\n        _pendingArray = null;\n        _capacity = capacity;\n        _mipLimit = mipLimit;\n        _dirtySlices.Clear();\n        _rebuildRequested = false;",
+      "sourceBodyNormalizedSha256": "54d9cc2ca8bb769add96d04e54be23628705edecf73cb875ab075b3da6daf821",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Compute wrapping mip offset and exact/power-of-two capacity from backing slots, destroy previous pending handle before allocation, publish pending before flags/sampler/Apply and slice copies. Reuse eligible clean prior slices; otherwise copy from source. Destroy prior published array before committing pending, capacity/mip state and dirty/rebuild clears."
+    },
+    {
+      "originalToken": "0x06001AD7",
+      "dummyToken": "0x06001AD7",
+      "methodIndex": 124696,
+      "typeDefinitionIndex": 20029,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DList",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DList.cs",
+      "method": "CanCopyFrom",
+      "signature": "[Address(RVA = \"0x4A94480\", Offset = \"0x4A92E80\", VA = \"0x184A94480\")]\n    private bool CanCopyFrom(Texture2DArray previous, Texture2DArray destination, int slice, int mipOffset)",
+      "nativeRva": "0x4A94480",
+      "nativeBodies": [
+        {
+          "va": "0x184A94480",
+          "rva": "0x4A94480",
+          "fileOffset": 78196352,
+          "endExclusive": "0x184A945D1",
+          "sha256": "42d76ace49a6c367e392b2c18432f0a165581577ee4d038117ca3fb4eb4d7b5b"
+        }
+      ],
+      "body": "return previous\n            && slice < previous.depth\n            && !_dirtySlices.Contains(slice)\n            && mipOffset >= 0\n            && unchecked(previous.mipmapCount - mipOffset) >= destination.mipmapCount;",
+      "sourceBodyNormalizedSha256": "a81ec8ba3a6d3fa7cd30626ad69684df8709b43aeddee6c9e52042dae8409fcc",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Short-circuit previous liveness, upper slice bound, dirty membership, nonnegative mip offset and sufficient mip count. Negative slice is not independently rejected."
+    },
+    {
+      "originalToken": "0x06001AD8",
+      "dummyToken": "0x06001AD8",
+      "methodIndex": 124697,
+      "typeDefinitionIndex": 20029,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DList",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DList.cs",
+      "method": "CreateTextureArray",
+      "signature": "[Address(RVA = \"0x4A945E0\", Offset = \"0x4A92FE0\", VA = \"0x184A945E0\")]\n    private static Texture2DArray CreateTextureArray(Texture2DDescriptor descriptor, int capacity, int mipLimit)",
+      "nativeRva": "0x4A945E0",
+      "nativeBodies": [
+        {
+          "va": "0x184A945E0",
+          "rva": "0x4A945E0",
+          "fileOffset": 78196704,
+          "endExclusive": "0x184A946AE",
+          "sha256": "bd819b7fb6282eaf0b9cb47ec249fadb5b9f1b7518edfb2cd5288f94b6fba221"
+        },
+        {
+          "va": "0x184A9479C",
+          "rva": "0x4A9479C",
+          "fileOffset": 78197148,
+          "endExclusive": "0x184A94873",
+          "sha256": "75b8278c71c9433f9ba93f972037bd0299ea1080a9e06f253c33882d063e407f"
+        },
+        {
+          "va": "0x184A946AE",
+          "rva": "0x4A946AE",
+          "fileOffset": 78196910,
+          "endExclusive": "0x184A9479C",
+          "sha256": "98543aa10120261b99efc35b724508ef248baeab9990720ae1027106548c2df3"
+        }
+      ],
+      "body": "if (!SystemInfo.supports2DArrayTextures || (SystemInfo.copyTextureSupport & (CopyTextureSupport)4) == 0)\n        {\n            throw new NotSupportedException(\"[rs] Native texture arrays are unavailable.\");\n        }\n        if (capacity > SystemInfo.maxTextureArraySlices)\n        {\n            throw new NotSupportedException(\"[rs] Texture array layer count exceeds the device limit.\");\n        }\n        return new Texture2DArray(\n            Math.Max(1, descriptor.Width >> mipLimit),\n            Math.Max(1, descriptor.Height >> mipLimit),\n            capacity,\n            descriptor.Format,\n            (UnityEngine.Experimental.Rendering.TextureCreationFlags)5,\n            Math.Max(1, unchecked(descriptor.MipCount - mipLimit)),\n            default\n        );",
+      "sourceBodyNormalizedSha256": "430ab66b70d61083b2b1d9fdd7be6fa138700f841432adda9c8b95bb8caa2034",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Require array support and DifferentTypes copy bit before reading device layer limit. Size/mip dimensions shift with CLR masked count and clamp to at least one, retain original graphics format, flags five and default mipmap-limit descriptor."
+    },
+    {
+      "originalToken": "0x06001AD9",
+      "dummyToken": "0x06001AD9",
+      "methodIndex": 124698,
+      "typeDefinitionIndex": 20029,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DList",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DList.cs",
+      "method": "CopyTextureToArray",
+      "signature": "[Address(RVA = \"0x4A94880\", Offset = \"0x4A93280\", VA = \"0x184A94880\")]\n    private static void CopyTextureToArray(Texture2D texture, Texture2DArray textureArray, int slice, int mipLimit)",
+      "nativeRva": "0x4A94880",
+      "nativeBodies": [
+        {
+          "va": "0x184A94880",
+          "rva": "0x4A94880",
+          "fileOffset": 78197376,
+          "endExclusive": "0x184A949A1",
+          "sha256": "0a4f36dd8721e6a6b7c505a7d4f6d53f2c0d133ae6dd55ec8b010f3d4dc9428a"
+        }
+      ],
+      "body": "int textureMipLimit = GetTextureMipLimit(texture);\n        if (textureMipLimit > mipLimit)\n        {\n            throw new InvalidOperationException(\n                string.Format(\n                    \"[rs] Texture '{0}' active mipmap limit ({1}) exceeds array mipmap limit ({2}).\",\n                    texture.name,\n                    textureMipLimit,\n                    mipLimit\n                )\n            );\n        }\n        Copy(texture.graphicsTexture, 0, unchecked(mipLimit - textureMipLimit), textureArray, slice);",
+      "sourceBodyNormalizedSha256": "d1917800d58d7f5e2112251e8c5b00e142c2c66f381b36629592edf09212fa8c",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Read/clamp active source mip before array work, reject source limit exceeding target with original diagnostic, then copy source graphics texture at wrapping target-source mip offset."
+    },
+    {
+      "originalToken": "0x06001ADA",
+      "dummyToken": "0x06001ADA",
+      "methodIndex": 124699,
+      "typeDefinitionIndex": 20029,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DList",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DList.cs",
+      "method": "Copy",
+      "signature": "[Address(RVA = \"0x4A949B0\", Offset = \"0x4A933B0\", VA = \"0x184A949B0\")]\n    private static void Copy(GraphicsTexture source, int sourceSlice, int mipOffset, Texture2DArray destination, int destinationSlice)",
+      "nativeRva": "0x4A949B0",
+      "nativeBodies": [
+        {
+          "va": "0x184A949B0",
+          "rva": "0x4A949B0",
+          "fileOffset": 78197680,
+          "endExclusive": "0x184A949FC",
+          "sha256": "0cee9e7a5ef523bc1877b94e13fad9d241a1a2701f5b9ef74037ebb8aaf091ef"
+        },
+        {
+          "va": "0x184A94BDC",
+          "rva": "0x4A94BDC",
+          "fileOffset": 78198236,
+          "endExclusive": "0x184A94BE2",
+          "sha256": "d55ded864574d2084ce2eba1cd828164e880005b4d0902bc56a6caad806222ea"
+        },
+        {
+          "va": "0x184A949FC",
+          "rva": "0x4A949FC",
+          "fileOffset": 78197756,
+          "endExclusive": "0x184A94BA3",
+          "sha256": "476cdd5d1292556bde3e5fe66323e3329eece7b5bf9aa5f14f466cbde106b0dd"
+        },
+        {
+          "va": "0x184A94BA3",
+          "rva": "0x4A94BA3",
+          "fileOffset": 78198179,
+          "endExclusive": "0x184A94BDC",
+          "sha256": "cf42041c76dbb0ae2375bafd0433fa47b62587f2c265f5bc2feb36be8efce985"
+        }
+      ],
+      "body": "for (int mip = 0; mip < destination.mipmapCount; mip++)\n        {\n            Graphics.CopyTexture(source, sourceSlice, unchecked(mip + mipOffset), destination.graphicsTexture, destinationSlice, mip);\n        }",
+      "sourceBodyNormalizedSha256": "0b62de016c30bc339d0e6668cca8320ab07d051445bace32806e61aac7fbd735",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Read destination mip count on every loop test and destination graphics texture on every submitted copy. Copy source slice/mip+offset to destination slice/mip in ascending mip order."
+    },
+    {
+      "originalToken": "0x06001ADB",
+      "dummyToken": "0x06001ADB",
+      "methodIndex": 124700,
+      "typeDefinitionIndex": 20029,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DList",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DList.cs",
+      "method": "GetTextureMipLimit",
+      "signature": "[Address(RVA = \"0x4A94BF0\", Offset = \"0x4A935F0\", VA = \"0x184A94BF0\")]\n    internal static int GetTextureMipLimit(Texture2D texture)",
+      "nativeRva": "0x4A94BF0",
+      "nativeBodies": [
+        {
+          "va": "0x184A94BF0",
+          "rva": "0x4A94BF0",
+          "fileOffset": 78198256,
+          "endExclusive": "0x184A94C09",
+          "sha256": "541135d34e5a536d8f35eea7284683392c9ff8f7707977aa191c33bd24251ed0"
+        },
+        {
+          "va": "0x184A94C86",
+          "rva": "0x4A94C86",
+          "fileOffset": 78198406,
+          "endExclusive": "0x184A94C8C",
+          "sha256": "b898d954d54ac1e503fad2d6a37d050338c8a30cc8e2d87dfff442093fd37a1e"
+        },
+        {
+          "va": "0x184A94C09",
+          "rva": "0x4A94C09",
+          "fileOffset": 78198281,
+          "endExclusive": "0x184A94C86",
+          "sha256": "f7a0c37f9f8e2edd3a2696e71fd96dd9e89303f010ff3a2e3cf878caf989f5aa"
+        },
+        {
+          "va": "0x184A94C8C",
+          "rva": "0x4A94C8C",
+          "fileOffset": 78198412,
+          "endExclusive": "0x184A94CAE",
+          "sha256": "4e34eec1e72878bdf90c7d51d4006df2fb2009eb27e96d3a6b18e9dfa6395769"
+        }
+      ],
+      "body": "int mipLimit = texture.activeMipmapLimit;\n        int maximum = Math.Max(0, unchecked(texture.mipmapCount - 1));\n        return mipLimit < 0 ? 0 : Math.Min(mipLimit, maximum);",
+      "sourceBodyNormalizedSha256": "ab9b236bc8dbf6c5cf73357afe2e6e081cb498298164324193139845e662a5b4",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Read activeMipmapLimit before mipmapCount, clamp to [0,max(0,wrapping mipCount-1)]."
+    },
+    {
+      "originalToken": "0x06001ADC",
+      "dummyToken": "0x06001ADC",
+      "methodIndex": 124701,
+      "typeDefinitionIndex": 20030,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DListStorage",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DListStorage.cs",
+      "method": "get_Count",
+      "signature": "[Address(RVA = \"0x4A94CB0\", Offset = \"0x4A936B0\", VA = \"0x184A94CB0\")]\n        get",
+      "nativeRva": "0x4A94CB0",
+      "nativeBodies": [
+        {
+          "va": "0x184A94CB0",
+          "rva": "0x4A94CB0",
+          "fileOffset": 78198448,
+          "endExclusive": "0x184A94CF2",
+          "sha256": "1b57b57783f526d347f9cc2dae61d11872f8cc99a61b7a5863ced6215cb74d46"
+        }
+      ],
+      "body": "return _sources.Count;",
+      "sourceBodyNormalizedSha256": "5605c6947c2c5116e073d69dfc7f898d300860943e276e34de53532498f28ef8",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Return unique source list count."
+    },
+    {
+      "originalToken": "0x06001ADF",
+      "dummyToken": "0x06001ADF",
+      "methodIndex": 124704,
+      "typeDefinitionIndex": 20030,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DListStorage",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DListStorage.cs",
+      "method": "get_IsReady",
+      "signature": "[Address(RVA = \"0x4A94D00\", Offset = \"0x4A93700\", VA = \"0x184A94D00\")]\n        get",
+      "nativeRva": "0x4A94D00",
+      "nativeBodies": [
+        {
+          "va": "0x184A94D00",
+          "rva": "0x4A94D00",
+          "fileOffset": 78198528,
+          "endExclusive": "0x184A94D11",
+          "sha256": "caa06f7f0cea3a9f2af7fa7278f3b9cc6758b4dfb23ad2c7bffb477449c7c3f4"
+        }
+      ],
+      "body": "return !_disposed && !_automaticDirty;",
+      "sourceBodyNormalizedSha256": "50381c6105d35917be8c3a39a5f3326b5638f12ece4eeb71d8986eb58f4756e7",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Ready iff not disposed and automatic state is clean."
+    },
+    {
+      "originalToken": "0x06001AE0",
+      "dummyToken": "0x06001AE0",
+      "methodIndex": 124705,
+      "typeDefinitionIndex": 20030,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DListStorage",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DListStorage.cs",
+      "method": "get_Arrays",
+      "signature": "[Address(RVA = \"0x7246A0\", Offset = \"0x7230A0\", VA = \"0x1807246A0\")]\n        get",
+      "nativeRva": "0x7246A0",
+      "nativeBodies": [
+        {
+          "va": "0x1807246A0",
+          "rva": "0x7246A0",
+          "fileOffset": 7483552,
+          "endExclusive": "0x1807246A5",
+          "sha256": "cff2ef16c7ec552c1f7c9706cb926933e47de8667aaeb590d325e246c3669ef3"
+        }
+      ],
+      "body": "return _arrays;",
+      "sourceBodyNormalizedSha256": "4710a1065afa98dfaf2edb34012e6f550bc1f62ba1792585a2b062910a87f45f",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Return shared array list."
+    },
+    {
+      "originalToken": "0x06001AE2",
+      "dummyToken": "0x06001AE2",
+      "methodIndex": 124707,
+      "typeDefinitionIndex": 20030,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DListStorage",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DListStorage.cs",
+      "method": ".ctor",
+      "signature": "[Address(RVA = \"0x4A94D20\", Offset = \"0x4A93720\", VA = \"0x184A94D20\")]\n    public Texture2DListStorage(TextureSamplerState? sampler = null, bool exactCapacity = false)",
+      "nativeRva": "0x4A94D20",
+      "nativeBodies": [
+        {
+          "va": "0x184A94D20",
+          "rva": "0x4A94D20",
+          "fileOffset": 78198560,
+          "endExclusive": "0x184A95276",
+          "sha256": "e3b01df8e94f77f804461ae7f9c6294debe24988f4d3ec3ba370c2c99d212d21"
+        }
+      ],
+      "body": "_sampler = sampler;\n        _exactCapacity = exactCapacity;\n        _globalMipLimit = -1;",
+      "sourceBodyNormalizedSha256": "91cb4b8d55bd1b78c26e03586212aae957d154f1f6f927b3879f95f8bab277ff",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Allocate seven collections in original order, retain nullable sampler and exact capacity, initialize global mip cache to minus one."
+    },
+    {
+      "originalToken": "0x06001AE3",
+      "dummyToken": "0x06001AE3",
+      "methodIndex": 124708,
+      "typeDefinitionIndex": 20030,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DListStorage",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DListStorage.cs",
+      "method": "Add",
+      "signature": "[Address(RVA = \"0x4A95280\", Offset = \"0x4A93C80\", VA = \"0x184A95280\")]\n    public int Add(Texture2D texture)",
+      "nativeRva": "0x4A95280",
+      "nativeBodies": [
+        {
+          "va": "0x184A95280",
+          "rva": "0x4A95280",
+          "fileOffset": 78199936,
+          "endExclusive": "0x184A95394",
+          "sha256": "12ae1e83db1f53511e8b228e40081d839fe2eb39f2d5932bd32acb1cacb356dd"
+        },
+        {
+          "va": "0x184A95472",
+          "rva": "0x4A95472",
+          "fileOffset": 78200434,
+          "endExclusive": "0x184A954BB",
+          "sha256": "bdbbf4f28b08e3993caae078f5879753618b14dddea9e59f212b49cfed1754cc"
+        },
+        {
+          "va": "0x184A954C7",
+          "rva": "0x4A954C7",
+          "fileOffset": 78200519,
+          "endExclusive": "0x184A95522",
+          "sha256": "f95784afbe53af455179a0d9e0d00bde6f374fd0f7e0b43c62da060d66fedaa8"
+        },
+        {
+          "va": "0x184A95394",
+          "rva": "0x4A95394",
+          "fileOffset": 78200212,
+          "endExclusive": "0x184A95401",
+          "sha256": "ebf55bdaf1d26c55dddf41268e33bb335b813afa9f99b3c746b71c19c99a3152"
+        },
+        {
+          "va": "0x184A954BB",
+          "rva": "0x4A954BB",
+          "fileOffset": 78200507,
+          "endExclusive": "0x184A954C7",
+          "sha256": "345020d84d58f5b04c1c18d67e4bedb5e3504db85c95a104ab0d373e520709d5"
+        },
+        {
+          "va": "0x184A95401",
+          "rva": "0x4A95401",
+          "fileOffset": 78200321,
+          "endExclusive": "0x184A95472",
+          "sha256": "785e4bc10f9c509f294d50fd85d5c8c2fb4c8e99d54d482aa3f2c4fc7563ff98"
+        }
+      ],
+      "body": "ThrowIfDisposed();\n        if (!texture)\n        {\n            throw new ArgumentException(\"[rs] Texture storage requires a valid Texture2D.\", nameof(texture));\n        }\n        if (_sourceIds.TryGetValue(texture, out int index))\n        {\n            return index;\n        }\n        index = _sources.Count;\n        _sources.Add(texture);\n        _sourceIds.Add(texture, index);\n        _automaticDirty = true;\n        return index;",
+      "sourceBodyNormalizedSha256": "10495e38858f419f8e16411a05bd5d51281b44deea5244a753f4db31177876b9",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Disposed check precedes liveness validation. Existing source IDs are stable and do not create references. Append source before inserting ID and marking automatic state dirty."
+    },
+    {
+      "originalToken": "0x06001AE4",
+      "dummyToken": "0x06001AE4",
+      "methodIndex": 124709,
+      "typeDefinitionIndex": 20030,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DListStorage",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DListStorage.cs",
+      "method": "IndexOf",
+      "signature": "[Address(RVA = \"0x4A95530\", Offset = \"0x4A93F30\", VA = \"0x184A95530\")]\n    public int IndexOf(Texture2D texture)",
+      "nativeRva": "0x4A95530",
+      "nativeBodies": [
+        {
+          "va": "0x184A95530",
+          "rva": "0x4A95530",
+          "fileOffset": 78200624,
+          "endExclusive": "0x184A955D5",
+          "sha256": "ce0a7be9e6b2bab0c2a2277905074a87b78fd1c54338707f18140e3f8071939d"
+        }
+      ],
+      "body": "return _sourceIds.TryGetValue(texture, out int index) ? index : -1;",
+      "sourceBodyNormalizedSha256": "3dc58d43d092795412e8910de2ad8b45c74acdf28a130999e9ab0a67c38427e8",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Return cached source ID or minus one; delegate null-key failure to dictionary and allow lookup after disposal."
+    },
+    {
+      "originalToken": "0x06001AE5",
+      "dummyToken": "0x06001AE5",
+      "methodIndex": 124710,
+      "typeDefinitionIndex": 20030,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DListStorage",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DListStorage.cs",
+      "method": "Get",
+      "signature": "[Address(RVA = \"0x4A955E0\", Offset = \"0x4A93FE0\", VA = \"0x184A955E0\")]\n    public Texture2DList Get(Texture2DDescriptor descriptor)",
+      "nativeRva": "0x4A955E0",
+      "nativeBodies": [
+        {
+          "va": "0x184A955E0",
+          "rva": "0x4A955E0",
+          "fileOffset": 78200800,
+          "endExclusive": "0x184A95642",
+          "sha256": "633b5f27512e3f24ddb471022f484b27ea5e0c3aa290be47f9a863f8cc8a6b5c"
+        },
+        {
+          "va": "0x184A957FE",
+          "rva": "0x4A957FE",
+          "fileOffset": 78201342,
+          "endExclusive": "0x184A95847",
+          "sha256": "cd90486e39c9deb78b138410f78cf4ae2634033333051eade7d229910673e072"
+        },
+        {
+          "va": "0x184A95642",
+          "rva": "0x4A95642",
+          "fileOffset": 78200898,
+          "endExclusive": "0x184A9571D",
+          "sha256": "500cc3eca1d8b8bf48543d80add6e3f41f97241139491927eb5b3f31fa7d7c49"
+        },
+        {
+          "va": "0x184A95847",
+          "rva": "0x4A95847",
+          "fileOffset": 78201415,
+          "endExclusive": "0x184A95853",
+          "sha256": "15fd2f6c2fe12c3d1f7d70aed73c93e7abe78cec00be85975a958a0932394185"
+        },
+        {
+          "va": "0x184A9571D",
+          "rva": "0x4A9571D",
+          "fileOffset": 78201117,
+          "endExclusive": "0x184A957BB",
+          "sha256": "e036c6fd9b1dfbbc8b7008b53c6db67ee19e0ea519590d7ec7fa17a68d8299b1"
+        },
+        {
+          "va": "0x184A957BB",
+          "rva": "0x4A957BB",
+          "fileOffset": 78201275,
+          "endExclusive": "0x184A957FE",
+          "sha256": "049a24dd9729a3db82c259bccad487e9d8f2a8da09652f1dfec976388cf5f6e3"
+        }
+      ],
+      "body": "ThrowIfDisposed();\n        if (!_lists.TryGetValue(descriptor, out Texture2DList list))\n        {\n            list = new Texture2DList(descriptor, _sampler, _exactCapacity);\n            _lists.Add(descriptor, list);\n        }\n        return list;",
+      "sourceBodyNormalizedSha256": "8faa391e0b4df510c339d48475c2d445459ad72d152aeb951b76771776960b30",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Disposed check first; lazily construct and cache one manual list per descriptor after construction succeeds, without changing automatic dirty state."
+    },
+    {
+      "originalToken": "0x06001AE6",
+      "dummyToken": "0x06001AE6",
+      "methodIndex": 124711,
+      "typeDefinitionIndex": 20030,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DListStorage",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DListStorage.cs",
+      "method": "UpdateIfNeeded",
+      "signature": "[Address(RVA = \"0x4A95860\", Offset = \"0x4A94260\", VA = \"0x184A95860\")]\n    public bool UpdateIfNeeded(out bool textureArrayChanged)",
+      "nativeRva": "0x4A95860",
+      "nativeBodies": [
+        {
+          "va": "0x184A95860",
+          "rva": "0x4A95860",
+          "fileOffset": 78201440,
+          "endExclusive": "0x184A95C51",
+          "sha256": "a539b453942309af8d34e9c376c0b5fbad94b4a3896e78ccc43bafde7def8629"
+        }
+      ],
+      "body": "ThrowIfDisposed();\n        int globalMipLimit = QualitySettings.globalTextureMipmapLimit;\n        bool mipSettingsChanged = _globalMipLimit != globalMipLimit;\n        if (mipSettingsChanged && _sources.Count > 0)\n        {\n            DisposeAutomatic();\n            _automaticDirty = true;\n        }\n        bool changed = false;\n        textureArrayChanged = false;\n        foreach (Texture2DList list in _lists.Values)\n        {\n            if (list.Count != 0)\n            {\n                changed |= list.UpdateIfNeeded(mipSettingsChanged, out bool arrayChanged);\n                textureArrayChanged |= arrayChanged;\n            }\n        }\n        if (_automaticDirty)\n        {\n            UpdateAutomatic();\n            changed = true;\n            textureArrayChanged = true;\n        }\n        if (textureArrayChanged)\n        {\n            Version = unchecked(Version + 1);\n        }\n        _globalMipLimit = globalMipLimit;\n        return changed;",
+      "sourceBodyNormalizedSha256": "fb4f224c126f87919ad4a4266b92da1c58be3c5beb98492d7576690abe513d88",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Disposed and quality-setting reads precede out initialization. Changed global mip with any sources disposes automatic state first. Update nonempty manual lists, then dirty automatic state; increment wrapping version only for array changes and commit global mip cache last."
+    },
+    {
+      "originalToken": "0x06001AE7",
+      "dummyToken": "0x06001AE7",
+      "methodIndex": 124712,
+      "typeDefinitionIndex": 20030,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DListStorage",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DListStorage.cs",
+      "method": "Dispose",
+      "signature": "[Address(RVA = \"0x4A95C60\", Offset = \"0x4A94660\", VA = \"0x184A95C60\", Slot = \"4\")]\n    public void Dispose()",
+      "nativeRva": "0x4A95C60",
+      "nativeBodies": [
+        {
+          "va": "0x184A95C60",
+          "rva": "0x4A95C60",
+          "fileOffset": 78202464,
+          "endExclusive": "0x184A95FA4",
+          "sha256": "2e36785be1210b1f67c95fe312a9395270e1f1f124dbecfb6f790e8b8fdacfd7"
+        }
+      ],
+      "body": "if (_disposed)\n        {\n            return;\n        }\n        _disposed = true;\n        DisposeAutomatic();\n        foreach (Texture2DList list in _lists.Values)\n        {\n            list.Dispose();\n        }\n        _lists.Clear();\n        _sources.Clear();\n        _sourceIds.Clear();",
+      "sourceBodyNormalizedSha256": "997e6dcb777baaf64e76e2c682786ad5e564933663c7254ee47a869f0a6eff19",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Mark disposed first, dispose automatic state then every manual list; clear manual/source/ID collections afterward. Failure preserves prior side effects and suppresses subsequent retries."
+    },
+    {
+      "originalToken": "0x06001AE8",
+      "dummyToken": "0x06001AE8",
+      "methodIndex": 124713,
+      "typeDefinitionIndex": 20030,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DListStorage",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DListStorage.cs",
+      "method": "UpdateAutomatic",
+      "signature": "[Address(RVA = \"0x4A95FB0\", Offset = \"0x4A949B0\", VA = \"0x184A95FB0\")]\n    private void UpdateAutomatic()",
+      "nativeRva": "0x4A95FB0",
+      "nativeBodies": [
+        {
+          "va": "0x184A95FB0",
+          "rva": "0x4A95FB0",
+          "fileOffset": 78203312,
+          "endExclusive": "0x184A96260",
+          "sha256": "1b8e975d3d3917b1bf6ca494cbfaaecd9da295cab4b443a81aac35df4c6ebe2a"
+        }
+      ],
+      "body": "GroupTextures();\n        for (int i = 0; i < _automaticLists.Count; i++)\n        {\n            Texture2DList list = _automaticLists[i];\n            list.UpdateIfNeeded(false, out _);\n            _arrays[i] = list.Array;\n        }\n        _bindings?.Dispose();\n        _bindings = null;\n        _bindings = new ComputeBuffer(_bindingData.Count, 16, (ComputeBufferType)16);\n        _bindings.SetData(_bindingData);\n        _automaticDirty = false;",
+      "sourceBodyNormalizedSha256": "615212af0a6dcd312f0ec3ee2ebbb64e4933655c4a6b5cff28a7f3e880411cd3",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Append grouping for new sources, update each automatic list and publish its array by index. Dispose/null old bindings before buffer construction, publish new structured buffer before SetData and clear dirty flag only after success."
+    },
+    {
+      "originalToken": "0x06001AE9",
+      "dummyToken": "0x06001AE9",
+      "methodIndex": 124714,
+      "typeDefinitionIndex": 20030,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DListStorage",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DListStorage.cs",
+      "method": "GroupTextures",
+      "signature": "[Address(RVA = \"0x4A96260\", Offset = \"0x4A94C60\", VA = \"0x184A96260\")]\n    private void GroupTextures()",
+      "nativeRva": "0x4A96260",
+      "nativeBodies": [
+        {
+          "va": "0x184A96260",
+          "rva": "0x4A96260",
+          "fileOffset": 78204000,
+          "endExclusive": "0x184A9637C",
+          "sha256": "bb57087d514a3c6064d9ee74812f8eb404a08e3728c24a571f558cbf1a4447c7"
+        },
+        {
+          "va": "0x184A9637C",
+          "rva": "0x4A9637C",
+          "fileOffset": 78204284,
+          "endExclusive": "0x184A9681D",
+          "sha256": "045a74c83d9e14cc99a39c046b931ee7b8e5bbce77d4e16a25ddfc6d0509af44"
+        }
+      ],
+      "body": "for (int i = _bindingData.Count; i < _sources.Count; i++)\n        {\n            Texture2D texture = _sources[i];\n            if (!texture)\n            {\n                throw new InvalidOperationException(\"[rs] Texture storage source was unloaded before rebuilding arrays.\");\n            }\n            Texture2DDescriptor descriptor = Texture2DDescriptor.From(texture);\n            var key = (descriptor, Texture2DList.GetTextureMipLimit(texture));\n            if (!_groups.TryGetValue(key, out int group))\n            {\n                group = _automaticLists.Count;\n                _groups.Add(key, group);\n                _automaticLists.Add(new Texture2DList(descriptor, _sampler, _exactCapacity));\n                _arrays.Add(null);\n            }\n            int slice = _automaticLists[group].Add(texture);\n            _bindingData.Add(new Vector4(group, slice, 0f, 0f));\n        }",
+      "sourceBodyNormalizedSha256": "a6243944c6f573ce8076562733801235d35d6b5df557bf7cbfa3df7e416e2d77",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Resume from binding count, require live source, group by complete descriptor plus clamped active mip. Insert new group ID before constructing/appending list and null array slot. Add source to group before appending float(group,slice,0,0) binding."
+    },
+    {
+      "originalToken": "0x06001AEA",
+      "dummyToken": "0x06001AEA",
+      "methodIndex": 124715,
+      "typeDefinitionIndex": 20030,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DListStorage",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DListStorage.cs",
+      "method": "DisposeAutomatic",
+      "signature": "[Address(RVA = \"0x4A96820\", Offset = \"0x4A95220\", VA = \"0x184A96820\")]\n    private void DisposeAutomatic()",
+      "nativeRva": "0x4A96820",
+      "nativeBodies": [
+        {
+          "va": "0x184A96820",
+          "rva": "0x4A96820",
+          "fileOffset": 78205472,
+          "endExclusive": "0x184A96B37",
+          "sha256": "0616c2d322db674c2d47586f39e63f1c04bba6956ad887000b5e034f35f5a423"
+        }
+      ],
+      "body": "foreach (Texture2DList list in _automaticLists)\n        {\n            list.Dispose();\n        }\n        _automaticLists.Clear();\n        _groups.Clear();\n        _bindingData.Clear();\n        _arrays.Clear();\n        _bindings?.Dispose();\n        _bindings = null;",
+      "sourceBodyNormalizedSha256": "83209e70616ff35c86349b2dd8bf4688edd5a6978c9192022ab4598b1ed03032",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Dispose automatic lists in enumeration order, then clear automatic/group/binding/array collections, dispose binding buffer and finally null handle."
+    },
+    {
+      "originalToken": "0x06001AEB",
+      "dummyToken": "0x06001AEB",
+      "methodIndex": 124716,
+      "typeDefinitionIndex": 20030,
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DListStorage",
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DListStorage.cs",
+      "method": "ThrowIfDisposed",
+      "signature": "[Address(RVA = \"0x4A96B40\", Offset = \"0x4A95540\", VA = \"0x184A96B40\")]\n    private void ThrowIfDisposed()",
+      "nativeRva": "0x4A96B40",
+      "nativeBodies": [
+        {
+          "va": "0x184A96B40",
+          "rva": "0x4A96B40",
+          "fileOffset": 78206272,
+          "endExclusive": "0x184A96BA1",
+          "sha256": "ac2052414afa4f068a39feba4d4588863c2760953a66b4b01bcbcf2906bd061c"
+        }
+      ],
+      "body": "if (_disposed)\n        {\n            throw new ObjectDisposedException(nameof(Texture2DListStorage));\n        }",
+      "sourceBodyNormalizedSha256": "1b4453a14ba9f230105c53bdd60b765c179163ba10f16d5850a3cf40211b75b8",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Throw ObjectDisposedException naming Texture2DListStorage only when disposed."
+    },
+    {
+      "originalToken": "0x06001AEC",
+      "dummyToken": "0x06001AEC",
+      "methodIndex": 124717,
+      "typeDefinitionIndex": 20031,
+      "declaringType": "RenderStackStructure.Core.Collections.TextureSamplerState",
+      "sourceFile": "RenderStackStructure/Core/Collections/TextureSamplerState.cs",
+      "method": ".ctor",
+      "signature": "[Address(RVA = \"0x4A96BB0\", Offset = \"0x4A955B0\", VA = \"0x184A96BB0\")]\n    public TextureSamplerState(\n        FilterMode filter,\n        TextureWrapMode wrapU,\n        TextureWrapMode wrapV,\n        TextureWrapMode wrapW,\n        int anisoLevel,\n        float mipMapBias\n    )",
+      "nativeRva": "0x4A96BB0",
+      "nativeBodies": [
+        {
+          "va": "0x184A96BB0",
+          "rva": "0x4A96BB0",
+          "fileOffset": 78206384,
+          "endExclusive": "0x184A96BD4",
+          "sha256": "9dd65764734280686bfcb138a34cedec28f71283d6d794f1df194ce7d80bb1b6"
+        }
+      ],
+      "body": "Filter = filter;\n        WrapU = wrapU;\n        WrapV = wrapV;\n        WrapW = wrapW;\n        AnisoLevel = anisoLevel;\n        MipMapBias = mipMapBias;",
+      "sourceBodyNormalizedSha256": "060bd24cd7ab37ea1415a7dea136a9b4dd767a616a70de49213da64ac744873b",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Retain six sampler values without clamping or validation, including floating-point bit patterns."
+    },
+    {
+      "originalToken": "0x06001AED",
+      "dummyToken": "0x06001AED",
+      "methodIndex": 124718,
+      "typeDefinitionIndex": 20031,
+      "declaringType": "RenderStackStructure.Core.Collections.TextureSamplerState",
+      "sourceFile": "RenderStackStructure/Core/Collections/TextureSamplerState.cs",
+      "method": "Apply",
+      "signature": "[Address(RVA = \"0x4A96BE0\", Offset = \"0x4A955E0\", VA = \"0x184A96BE0\")]\n    public void Apply(Texture texture)",
+      "nativeRva": "0x4A96BE0",
+      "nativeBodies": [
+        {
+          "va": "0x184A96BE0",
+          "rva": "0x4A96BE0",
+          "fileOffset": 78206432,
+          "endExclusive": "0x184A96C01",
+          "sha256": "cd31f170335d7411125aca5baff361e4f2c62ea161762606c66881882b3d01bb"
+        },
+        {
+          "va": "0x184A96DD0",
+          "rva": "0x4A96DD0",
+          "fileOffset": 78206928,
+          "endExclusive": "0x184A96DD6",
+          "sha256": "ebe346ccea410a7cc1fa1f06be694e071076f42bae618bad28b6a45e2fada533"
+        },
+        {
+          "va": "0x184A96C01",
+          "rva": "0x4A96C01",
+          "fileOffset": 78206465,
+          "endExclusive": "0x184A96DD0",
+          "sha256": "3acbc352ff4caa32e4b03abbfb5fdfc3d8858cfd18a37522566298f547c9d934"
+        },
+        {
+          "va": "0x184A96DD6",
+          "rva": "0x4A96DD6",
+          "fileOffset": 78206934,
+          "endExclusive": "0x184A96E26",
+          "sha256": "7fd4085fbff0db1b26c9dba590d0b951992ee0d1b56713c6d72ed6b9d8c6f546"
+        }
+      ],
+      "body": "texture.filterMode = Filter;\n        texture.wrapModeU = WrapU;\n        texture.wrapModeV = WrapV;\n        texture.wrapModeW = WrapW;\n        texture.anisoLevel = AnisoLevel;\n        texture.mipMapBias = MipMapBias;",
+      "sourceBodyNormalizedSha256": "1a2fa34d29548302b0928f487ef20f1e57123e70632104619872d1280de86db9",
+      "sourceRepresentation": {
+        "kind": "managed-method-body"
+      },
+      "status": "managed-verified",
+      "behavior": "Write filter, U/V/W wrap, anisotropy and mip bias in order; setter failures preserve earlier mutations and skip later setters."
+    }
+  ],
+  "sourceFiles": [
+    {
+      "file": "RenderStackStructure/Core/Collections/Texture2DDescriptor.cs",
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\Texture2DDescriptor.cs",
+      "bytes": 4609,
+      "sha256": "ab7dcf1309c8e1cb1031c0bf756a1ce322f4589d5855983f414b8c9282eff4c0"
+    },
+    {
+      "file": "RenderStackStructure/Core/Collections/Texture2DList.cs",
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\Texture2DList.cs",
+      "bytes": 14575,
+      "sha256": "009c291d6479862c895a89e73d05019ed166fe993580a29831576112b9e24ebb"
+    },
+    {
+      "file": "RenderStackStructure/Core/Collections/Texture2DListStorage.cs",
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\Texture2DListStorage.cs",
+      "bytes": 12008,
+      "sha256": "2b46fdee25f5a3c470b8f8855eeb1b858c605e3dca431265f52b6f7d675ca7f1"
+    },
+    {
+      "file": "RenderStackStructure/Core/Collections/TextureSamplerState.cs",
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\TextureSamplerState.cs",
+      "bytes": 2245,
+      "sha256": "b6b0a95f4ec055f53dc8f6681f592def02bcca39dd91b274031a8486c4648736"
+    }
+  ],
+  "reviewedTypes": [
+    {
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DDescriptor",
+      "typeDefinitionIndex": 20028,
+      "originalTypeToken": "0x020003F4",
+      "fieldCount": 6,
+      "methodCount": 8,
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DDescriptor.cs",
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DList",
+      "typeDefinitionIndex": 20029,
+      "originalTypeToken": "0x020003F5",
+      "fieldCount": 15,
+      "methodCount": 16,
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DList.cs",
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.Core.Collections.Texture2DListStorage",
+      "typeDefinitionIndex": 20030,
+      "originalTypeToken": "0x020003F6",
+      "fieldCount": 14,
+      "methodCount": 16,
+      "sourceFile": "RenderStackStructure/Core/Collections/Texture2DListStorage.cs",
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.Core.Collections.TextureSamplerState",
+      "typeDefinitionIndex": 20031,
+      "originalTypeToken": "0x020003F7",
+      "fieldCount": 6,
+      "methodCount": 2,
+      "sourceFile": "RenderStackStructure/Core/Collections/TextureSamplerState.cs",
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    }
+  ],
+  "counts": {
+    "types": 4,
+    "fields": 41,
+    "methods": 38,
+    "previouslyReviewedLeaves": 4,
+    "unknownBodiesInSelectedTypes": 0,
+    "nativeFragments": 73,
+    "exceptionContracts": 6
+  },
+  "managedVerification": {
+    "project": "tools/verify-renderstack-texture-lists/VerifyRenderStackTextureLists.csproj",
+    "runs": [
+      {
+        "configuration": "Release",
+        "status": "passed",
+        "checks": 4748,
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-texture-lists\\final\\Release.log",
+          "bytes": 50,
+          "sha256": "8dc377e0f71c85d81e58dec43dd56f55eadd10976b601da76f031e46638e3cfa"
+        }
+      },
+      {
+        "configuration": "Debug",
+        "status": "passed",
+        "checks": 4748,
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-texture-lists\\final\\Debug.log",
+          "bytes": 50,
+          "sha256": "8dc377e0f71c85d81e58dec43dd56f55eadd10976b601da76f031e46638e3cfa"
+        }
+      }
+    ],
+    "fixtureBoundary": "All four selected sources execute unchanged together. Explicit recording textures, graphics textures, GPU copy submissions, device/quality properties, texture arrays, compute buffers and SafeDestroy expose argument/order/failure contracts without engine/GPU execution."
+  },
+  "contractComparison": {
+    "status": "passed",
+    "types": 4,
+    "fields": 41,
+    "methods": 42,
+    "retainedContracts": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-texture-lists\\final\\selected-contracts.json",
+      "bytes": 189386,
+      "sha256": "d6c4f5a80032b8caef5acb5a547edc5cd19110c57f3475d7238306b2d6d921c3"
+    },
+    "readerTemplate": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
+      "bytes": 3111,
+      "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad"
+    },
+    "derivedReader": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-texture-lists\\final\\read-selected-contracts.ps1",
+      "bytes": 3441,
+      "sha256": "20a6217bc499d087aa5a961b69154ca23e1ce99c76c764b146afed3d2baa8146"
+    },
+    "exactFieldNameRepresentations": [
+      {
+        "kind": "fieldName",
+        "type": "RenderStackStructure.Core.Collections.Texture2DDescriptor",
+        "original": "<None>k__BackingField",
+        "source": "None__BackingField",
+        "reason": "Original compiler backing-field name is not a legal C# identifier; only this exact field name is represented differently."
+      },
+      {
+        "kind": "fieldName",
+        "type": "RenderStackStructure.Core.Collections.Texture2DListStorage",
+        "original": "<Version>k__BackingField",
+        "source": "Version__BackingField",
+        "reason": "Original compiler backing-field name is not a legal C# identifier; only this exact field name is represented differently."
+      }
+    ],
+    "metadataBackedDummyDefaultRepairs": [
+      {
+        "method": "System.Void RenderStackStructure.Core.Collections.Texture2DList::.ctor(RenderStackStructure.Core.Collections.Texture2DDescriptor,System.Nullable`1<RenderStackStructure.Core.Collections.TextureSamplerState>,System.Boolean)",
+        "originalToken": "0x06001ACE",
+        "parameter": "sampler",
+        "metadataDefault": {
+          "parameterIndex": 101564,
+          "typeIndex": 27919,
+          "dataIndex": -1,
+          "value": null,
+          "interpretation": "Explicit null default encoded by original metadata dataIndex -1."
+        },
+        "reason": "Original metadata explicitly encodes null via dataIndex -1; repair only the DummyDll missing Constant presence. Parameter flags, types, names and null value stay exact."
+      },
+      {
+        "method": "System.Void RenderStackStructure.Core.Collections.Texture2DListStorage::.ctor(System.Nullable`1<RenderStackStructure.Core.Collections.TextureSamplerState>,System.Boolean)",
+        "originalToken": "0x06001AE2",
+        "parameter": "sampler",
+        "metadataDefault": {
+          "parameterIndex": 101591,
+          "typeIndex": 27919,
+          "dataIndex": -1,
+          "value": null,
+          "interpretation": "Explicit null default encoded by original metadata dataIndex -1."
+        },
+        "reason": "Original metadata explicitly encodes null via dataIndex -1; repair only the DummyDll missing Constant presence. Parameter flags, types, names and null value stay exact."
+      }
+    ],
+    "comparison": "Independent Cecil comparison preserves exact type/member/implementation flags, hierarchy, names, interfaces, constraints, fields/constants, properties/events/accessors, parameter names/types/flags/defaults and non-annotation attribute signatures/raw blobs. Only physical tokens, method order and bodies are excluded, with the two exact identifier representations and metadata-proven missing nullable Constant rows recorded above. No type flag normalization.",
+    "nativeFieldOffsetsChecked": 41
+  },
+  "limitations": [
+    "Original client/native/GPU code is never loaded or executed; this is offline native evidence and managed verification of recovered sources.",
+    "Engine calls and SafeDestroy remain recording dependencies. Real graphics format/device allocation, GPU copy validity, texture ownership and rendering results are not established.",
+    "Managed List/Dictionary/HashSet/Stack behavior supplies explicit ordinary collection contracts. Original AOT collection internals, memory exhaustion, native object wrapper aliasing and arbitrary concurrent mutation are not executed.",
+    "Six retained FH4 contracts expose native wrapper/thread-abort cleanup and enumerator disposal; C# foreach preserves cleanup propagation without inventing recoverable managed catches.",
+    "Two illegal original compiler field names are represented narrowly; two nullable default Constant omissions in DummyDll are repaired only from explicit original metadata null rows. No flag normalization is used.",
+    "The descriptor .cctor is represented by a compiler-emitted field initializer to preserve the original BeforeFieldInit flag, with exact source witness, original native binding and independent declaration comparison.",
+    "Four existing leaf methods retain earlier provenance and are excluded from the thirty-eight new method records; whole-type coverage requires those separate proofs as well."
+  ]
+}

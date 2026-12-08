@@ -390,6 +390,31 @@ internal static class Program
         Check(third.Volume is null, "later child untouched after failure");
     }
 
+    private static void OptionalDefaults()
+    {
+        var zone = Zone();
+        var parent = new Transform();
+        var volume = new RenderStackVolume();
+        parent.GameObject.Volume = volume;
+        zone.Transform.Parent = parent;
+        MethodInfo bind = typeof(RenderStackVolumeZone).GetMethod("Bind");
+        MethodInfo find = typeof(RenderStackVolumeZone).GetMethod("FindVolume", BindingFlags.NonPublic | BindingFlags.Instance);
+        foreach (MethodInfo method in new[] { bind, find })
+        {
+            ParameterInfo parameter = method.GetParameters()[0];
+            Check(
+                parameter.IsOptional && parameter.HasDefaultValue && parameter.DefaultValue is null,
+                "metadata-backed null reflection default"
+            );
+        }
+        zone.Bind();
+        Check(ReferenceEquals(zone.Volume, volume), "omitted public argument uses null");
+        Invoke(zone, "OnDisable");
+        bind.Invoke(zone, new object[] { Type.Missing });
+        Check(ReferenceEquals(zone.Volume, volume), "public default binder resolves null");
+        Check(ReferenceEquals(find.Invoke(zone, new object[] { Type.Missing }), volume), "private default binder resolves null");
+    }
+
     private static void Main()
     {
         ConstructorsAndWeight();
@@ -398,6 +423,7 @@ internal static class Program
         Preparation();
         Binding();
         ParentSearch();
+        OptionalDefaults();
         Console.WriteLine($"RENDERSTACK_VOLUME_COMPONENTS_MANAGED_OK checks={checks}");
     }
 }

@@ -61,6 +61,7 @@ def collect():
                 field['default'] = {'value': value, 'metadataFileOffset': default_section['offset'] + default['dataIndex'],
                                     'rawBytes': default_data[default['dataIndex']:end].hex()}
         tm = []
+        parameter_defaults = {row['parameterIndex']: row for row in c.tables['parameterDefaultValues']}
         for mi in range(max(0, t['methodStart']), t['methodStart'] + t['method_count']):
             m = c.tables['methods'][mi]
             slot = (m['token'] & 0xffffff) - 1
@@ -71,9 +72,17 @@ def collect():
                 raise ValueError('selected nongeneric method missing native entry')
             item = {'methodIndex': mi, **m, 'typeDefinitionIndex': ti, 'declaringType': type_name(t),
                     'originalToken': f"0x{m['token']:08X}", 'returnTypeContract': c.describe_type(m['returnType']),
-                    'parameters': [{**p, 'typeContract': c.describe_type(p['typeIndex'])} for p in method_parameters(c.tables['parameters'], m)],
+                    'parameters': [{'parameterIndex': m['parameterStart'] + local, **p, 'typeContract': c.describe_type(p['typeIndex'])}
+                                   for local, p in enumerate(method_parameters(c.tables['parameters'], m))],
                     'nativeVA': f'0x{va:X}', 'nativeRva': f'0x{va-pe.base:X}',
                     'pointerFileOffset': pointers + slot * 8}
+            for parameter in item['parameters']:
+                default = parameter_defaults.get(parameter['parameterIndex'])
+                if default is not None:
+                    if default['dataIndex'] != -1:
+                        raise ValueError('selected volume component default requires a new explicit decoder')
+                    parameter['metadataDefault'] = {**default, 'value': None,
+                        'interpretation': 'Original metadata explicitly encodes null default with dataIndex -1.'}
             tm.append(item)
             methods.append(item)
             groups.setdefault(va, []).append(item)

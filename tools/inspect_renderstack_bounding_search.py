@@ -82,6 +82,21 @@ def collect():
             methods.append(item)
             groups.setdefault(va, []).append(item)
         declarations.append({'typeDefinitionIndex': ti, **t, 'declaringType': type_name(t), 'fields': fields, 'methods': tm})
+    selected_parameters={pi:m for m in methods for pi in range(m['parameterStart'],m['parameterStart']+m['parameterCount'])}
+    default_section=c.meta['sections']['fieldAndParameterDefaultValueData']
+    default_data=c.metadata[default_section['offset']:default_section['offset']+default_section['size']]
+    parameter_defaults=[]
+    for row in c.tables['parameterDefaultValues']:
+        if row['parameterIndex'] not in selected_parameters:continue
+        m=selected_parameters[row['parameterIndex']];p=c.tables['parameters'][row['parameterIndex']]
+        if row['dataIndex']==-1:value=None;raw=b''
+        else:
+            value,end=constant_value(default_data,row['dataIndex'],c.types[row['typeIndex']]['kind'])
+            raw=default_data[row['dataIndex']:end]
+        parameter_defaults.append({**row,'originalMethodToken':f"0x{m['token']:08X}",'parameter':p['name'],
+            'originalParameterToken':f"0x{p['token']:08X}",'value':value,'rawBytes':raw.hex(),
+            'parameterType':c.describe_type(p['typeIndex']),'constantType':c.describe_type(row['typeIndex']),
+            'metadataFileOffset':default_section['offset']+row['dataIndex'] if row['dataIndex']>=0 else None})
     if len(declarations) != 9 or len(methods) != 34:
         raise ValueError(f'unexpected selected declaration count {len(declarations)} types {len(methods)} methods')
     ranges = []
@@ -311,7 +326,7 @@ def collect():
               'binary': identity(binary), 'metadata': identity(metadata), 'registration': identity(registration),
               'readerInputs': [identity(Path(__file__)), identity(ROOT / 'tools/inspect_type_contracts.py'), identity(ROOT / 'tools/inspect_metadata107.py'), identity(ROOT / 'tools/inspect_registration.py'), identity(ROOT / 'tools/inspect_runtime_startup.py'), identity(header), identity(helper), identity(dependency_helper), identity(GAME / 'BepInEx/core/Iced.dll')],
               'assemblyImage': image, 'assemblyIdentity': c.assembly_identity(image), 'declarations': declarations,
-              'methods': methods, 'nativeBodies': bodies, 'managedCallCandidates': bindings, 'genericCallCandidates': generic_helpers, 'metadataUsageSlots': list(usages.values()),
+              'methods': methods, 'parameterDefaults':parameter_defaults, 'nativeBodies': bodies, 'managedCallCandidates': bindings, 'genericCallCandidates': generic_helpers, 'metadataUsageSlots': list(usages.values()),
               'floatConstants': float_constants, 'signMask': sign_mask, 'tailCalls': tail_calls, 'dependencyBodies': dependency_bodies, 'dependencyDeclarations': dependencies,
               'limitations': ['Native instructions establish static behavior only.',
                              'NativeArray/stream pointer operations assume valid allocated buffers. Compiled Burst code, erased intrinsic expressions and original job execution are not observed.']}

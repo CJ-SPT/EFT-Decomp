@@ -248,7 +248,7 @@ public sealed class RenderStackVolumeZone : MonoBehaviour
 
     [Token(Token = "0x6000F95")]
     [Address(RVA = "0x4B4A780", Offset = "0x4B49180", VA = "0x184B4A780")]
-    public void Bind([Optional] RenderStackVolume excluded)
+    public void Bind(RenderStackVolume excluded = null)
     {
         // Reimplemented token=0x06000F95 nativeRVA=0x4B4A780.
         // Evidence: evidence/renderstack-volume-components-native.json.
@@ -414,7 +414,7 @@ public sealed class RenderStackVolumeZone : MonoBehaviour
 
     [Token(Token = "0x6000FA0")]
     [Address(RVA = "0x4B4B2B0", Offset = "0x4B49CB0", VA = "0x184B4B2B0")]
-    private RenderStackVolume FindVolume([Optional] RenderStackVolume excluded)
+    private RenderStackVolume FindVolume(RenderStackVolume excluded = null)
     {
         // Reimplemented token=0x06000FA0 nativeRVA=0x4B4B2B0.
         // Evidence: evidence/renderstack-volume-components-native.json.

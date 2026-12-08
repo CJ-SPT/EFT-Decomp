@@ -1,0 +1,1833 @@
+{
+  "schemaVersion": 1,
+  "assembly": "RenderStack",
+  "status": "managed-verified",
+  "scope": "Complete ConstantBuffer<T> type19generic methods/9fields;152original generic mappings,105entries,121reachable fragments,7concrete class instantiations and one universal-sharing placeholder. No native/client/GPU execution.",
+  "binary": {
+    "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+    "bytes": 129803232,
+    "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+  },
+  "metadata": {
+    "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+    "bytes": 26858220,
+    "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+  },
+  "nativeEvidence": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-constant-buffer-native.json",
+    "bytes": 475700,
+    "sha256": "53d489f0522a1c1ba89aed115679a1bd6897224622d148a8d5772034b60e14cb"
+  },
+  "proofTool": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_constant_buffer_recovery.py",
+    "bytes": 24336,
+    "sha256": "404b5a892f74cb26555a0b7f3a05322f9d2bd7937cdf4985d228fa94464d374b"
+  },
+  "methods": [
+    {
+      "originalToken": "0x060019EB",
+      "dummyToken": "0x060019EB",
+      "methodIndex": 124460,
+      "typeDefinitionIndex": 19998,
+      "declaringType": "RenderStackStructure.Core.Collections.ConstantBuffer`1",
+      "sourceFile": "RenderStackStructure/Core/Collections/ConstantBuffer.cs",
+      "method": "get_IsValid",
+      "signature": "get",
+      "nativeRvas": [
+        "0x7A1160"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1807A1160",
+          "rva": "0x7A1160",
+          "fileOffset": 7994208,
+          "endExclusive": "0x1807A1169",
+          "sha256": "859cb34f277865b6bd9b48e7e083ede0c9cbf0aa88d17640b66fa5fd0451895e"
+        }
+      ],
+      "body": "return _gpuBuffer != null;",
+      "sourceBodyNormalizedSha256": "9b7f9796a5ea9c34f08978cf95209a7bfb2f2e4b5139896f4a1f199f07fb96f5",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x060019EC",
+      "dummyToken": "0x060019EC",
+      "methodIndex": 124461,
+      "typeDefinitionIndex": 19998,
+      "declaringType": "RenderStackStructure.Core.Collections.ConstantBuffer`1",
+      "sourceFile": "RenderStackStructure/Core/Collections/ConstantBuffer.cs",
+      "method": "get_Data",
+      "signature": "get",
+      "nativeRvas": [
+        "0x407C430",
+        "0x407D7F0",
+        "0x407E810",
+        "0x4081C10",
+        "0x4084A50",
+        "0x4085AE0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184081C10",
+          "rva": "0x4081C10",
+          "fileOffset": 67634704,
+          "endExclusive": "0x184081CD5",
+          "sha256": "2ac41e777f8dd8795e277d595f5491742075198cb2262c23fd687628bdb181e7"
+        },
+        {
+          "va": "0x18407C430",
+          "rva": "0x407C430",
+          "fileOffset": 67612208,
+          "endExclusive": "0x18407C466",
+          "sha256": "667f97d9eedec1880965bdc701d5fd1847912b8c9f3bb204fa7c0a56b152674b"
+        },
+        {
+          "va": "0x18407D7F0",
+          "rva": "0x407D7F0",
+          "fileOffset": 67617264,
+          "endExclusive": "0x18407D81E",
+          "sha256": "bda835ceba57113e18d7fbc1b7aa9113e2aed6752f5b354ff280881495499a2e"
+        },
+        {
+          "va": "0x184084A50",
+          "rva": "0x4084A50",
+          "fileOffset": 67646544,
+          "endExclusive": "0x184084A9E",
+          "sha256": "ed2e77c2c49512ba39672a2fbbd3697ac9d92cf33e9909519a2870cf293f23ac"
+        },
+        {
+          "va": "0x184085AE0",
+          "rva": "0x4085AE0",
+          "fileOffset": 67650784,
+          "endExclusive": "0x184085B1E",
+          "sha256": "2aa3de751bd1d709f5c50b9923459c09d0ccbdee047ccb5448b99fd479b69a5b"
+        },
+        {
+          "va": "0x18407E810",
+          "rva": "0x407E810",
+          "fileOffset": 67621392,
+          "endExclusive": "0x18407E8AC",
+          "sha256": "caaa180be15f6329e434572546053e31705ea4c8fb1644b3a9c2687fc03dc3e5"
+        }
+      ],
+      "body": "return _data[0];",
+      "sourceBodyNormalizedSha256": "8c7c5edcba61b332bd84002a15f002a1e06c5dd9cd153047fceb8b0452ca73db",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x060019ED",
+      "dummyToken": "0x060019ED",
+      "methodIndex": 124462,
+      "typeDefinitionIndex": 19998,
+      "declaringType": "RenderStackStructure.Core.Collections.ConstantBuffer`1",
+      "sourceFile": "RenderStackStructure/Core/Collections/ConstantBuffer.cs",
+      "method": "set_Data",
+      "signature": "set",
+      "nativeRvas": [
+        "0x407C470",
+        "0x407D820",
+        "0x407E8B0",
+        "0x4081CE0",
+        "0x4084AA0",
+        "0x4085B20"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184081CE0",
+          "rva": "0x4081CE0",
+          "fileOffset": 67634912,
+          "endExclusive": "0x184081DB9",
+          "sha256": "62d916370394ddd48ea2048a45aa4012324eec5ca56ab06d90060486c4ef356e"
+        },
+        {
+          "va": "0x18407C470",
+          "rva": "0x407C470",
+          "fileOffset": 67612272,
+          "endExclusive": "0x18407C4BE",
+          "sha256": "b47f636ceee341a2cb8691ca29fbd21bac9cde9264c4db00157530ed326f5645"
+        },
+        {
+          "va": "0x18407D820",
+          "rva": "0x407D820",
+          "fileOffset": 67617312,
+          "endExclusive": "0x18407D866",
+          "sha256": "16551adc3d33aa10fdeab17cd06a5142cd72a4fe2e1d055a511ce61358655eb7"
+        },
+        {
+          "va": "0x184084AA0",
+          "rva": "0x4084AA0",
+          "fileOffset": 67646624,
+          "endExclusive": "0x184084B06",
+          "sha256": "38d04afa041ccbcac3362cd5f4d78b4024c68d1c05bad61b781b6422c6eb1845"
+        },
+        {
+          "va": "0x184085B20",
+          "rva": "0x4085B20",
+          "fileOffset": 67650848,
+          "endExclusive": "0x184085B76",
+          "sha256": "45ae58e76d3c5f716b49778ab00dd6d9dd223798087b2d14dd67740b099d4f3b"
+        },
+        {
+          "va": "0x18407E8B0",
+          "rva": "0x407E8B0",
+          "fileOffset": 67621552,
+          "endExclusive": "0x18407E9E6",
+          "sha256": "22ad3cd589949c65f0973a46e79771a16a2d4fddb536ca65cb8f895db3495737"
+        }
+      ],
+      "body": "_data[0] = value;\n            if (IsValid)\n            {\n                _gpuBuffer.SetData(_data);\n            }",
+      "sourceBodyNormalizedSha256": "9c095ce36438f5b28d650bdf1689713d3d2c0a38fb4f81e13531d469325361c5",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x060019EE",
+      "dummyToken": "0x060019EE",
+      "methodIndex": 124463,
+      "typeDefinitionIndex": 19998,
+      "declaringType": "RenderStackStructure.Core.Collections.ConstantBuffer`1",
+      "sourceFile": "RenderStackStructure/Core/Collections/ConstantBuffer.cs",
+      "method": ".ctor",
+      "signature": "private ConstantBuffer()",
+      "nativeRvas": [
+        "0x4081DC0",
+        "0x4082E00",
+        "0x4083C30",
+        "0x4084B10",
+        "0x4085B80",
+        "0x4086B30",
+        "0x4087960",
+        "0x4088780"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184081DC0",
+          "rva": "0x4081DC0",
+          "fileOffset": 67635136,
+          "endExclusive": "0x184081F9E",
+          "sha256": "fd7b6007fc03cd8e4f997a10ddf1c3081590fc76bc6c4dfa08f5289054787b9a"
+        },
+        {
+          "va": "0x184082E00",
+          "rva": "0x4082E00",
+          "fileOffset": 67639296,
+          "endExclusive": "0x184082FDE",
+          "sha256": "bd3eee4fdb04484dba15809074e674a3b6e5c3cd4121afc9507c3e354413b8f0"
+        },
+        {
+          "va": "0x184083C30",
+          "rva": "0x4083C30",
+          "fileOffset": 67642928,
+          "endExclusive": "0x184083E0E",
+          "sha256": "3808cc1153a9995e711bcd9df73029bc8c4f4f7bfe914e0d7595a3a953b0de78"
+        },
+        {
+          "va": "0x184084B10",
+          "rva": "0x4084B10",
+          "fileOffset": 67646736,
+          "endExclusive": "0x184084CEE",
+          "sha256": "896e1a5885787df13dda8535a28d9980fd23e4661173fc1a4d7a517f7c9068f8"
+        },
+        {
+          "va": "0x184085B80",
+          "rva": "0x4085B80",
+          "fileOffset": 67650944,
+          "endExclusive": "0x184085D5E",
+          "sha256": "31ecdc6450bb480221fb72d33f2d73526f435a3b04e3dd776d245e62358bf75a"
+        },
+        {
+          "va": "0x184086B30",
+          "rva": "0x4086B30",
+          "fileOffset": 67654960,
+          "endExclusive": "0x184086D0E",
+          "sha256": "ff5dc526755774b2ffeeda4b659f2b37cc78b790d031e581a72fd3aeba8235e7"
+        },
+        {
+          "va": "0x184087960",
+          "rva": "0x4087960",
+          "fileOffset": 67658592,
+          "endExclusive": "0x184087B3E",
+          "sha256": "63096d0efe8cde3e54008b1a4d1a78562be0d714eb49cc5b00b350b2a6332425"
+        },
+        {
+          "va": "0x184088780",
+          "rva": "0x4088780",
+          "fileOffset": 67662208,
+          "endExclusive": "0x18408895E",
+          "sha256": "fbac4009aed6ee9ff4d9cc2391ae4a7286a704ba6c7366c0de799093f9c7128b"
+        }
+      ],
+      "body": "_materials = new HashSet<Material>();\n        _computeShaders = new HashSet<ComputeShader>();\n        _data = new T[1];",
+      "sourceBodyNormalizedSha256": "71c77c0e1eb9bde6cd13ac9c7eb962c69ce19245b62f2d42aa78024934a24bcd",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x060019EF",
+      "dummyToken": "0x060019EF",
+      "methodIndex": 124464,
+      "typeDefinitionIndex": 19998,
+      "declaringType": "RenderStackStructure.Core.Collections.ConstantBuffer`1",
+      "sourceFile": "RenderStackStructure/Core/Collections/ConstantBuffer.cs",
+      "method": ".ctor",
+      "signature": "public ConstantBuffer(\n        T data,\n        string name = null,\n        [MetadataOffset(Offset = \"0x1C3766\")] GraphicsBuffer.UsageFlags flags = GraphicsBuffer.UsageFlags.None\n    )\n        : this()",
+      "nativeRvas": [
+        "0x4081FA0",
+        "0x4082FE0",
+        "0x4083E10",
+        "0x4084CF0",
+        "0x4085D60",
+        "0x4086D10",
+        "0x4087B40",
+        "0x4088960"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184081FA0",
+          "rva": "0x4081FA0",
+          "fileOffset": 67635616,
+          "endExclusive": "0x1840823E1",
+          "sha256": "3bef0fa24b6be2723d42895bf124e7235c0ffe3558ba80b3d4813165a974d12f"
+        },
+        {
+          "va": "0x184082FE0",
+          "rva": "0x4082FE0",
+          "fileOffset": 67639776,
+          "endExclusive": "0x1840833A5",
+          "sha256": "983e6af7477288df7f24c3716bdbe9976d85e78daa96d00700f63b6fb4f0af59"
+        },
+        {
+          "va": "0x184083E10",
+          "rva": "0x4083E10",
+          "fileOffset": 67643408,
+          "endExclusive": "0x1840841CC",
+          "sha256": "d6ac5fd4306e7b79d70b0b68caae17bbdf0e78055c2fc3a0fda1a85c3fcc5499"
+        },
+        {
+          "va": "0x184084CF0",
+          "rva": "0x4084CF0",
+          "fileOffset": 67647216,
+          "endExclusive": "0x1840850CD",
+          "sha256": "e94e0e0905e104a84288207ea68ea07f293e476667a33c8bc0c3f5f2f15faae6"
+        },
+        {
+          "va": "0x184085D60",
+          "rva": "0x4085D60",
+          "fileOffset": 67651424,
+          "endExclusive": "0x18408612D",
+          "sha256": "dcd98b8ca72473cff97c2e2af8dd40953d8fd515e0d84c9b1be54ab1c0e49af9"
+        },
+        {
+          "va": "0x184086D10",
+          "rva": "0x4086D10",
+          "fileOffset": 67655440,
+          "endExclusive": "0x1840870D5",
+          "sha256": "162f914ce8fa108dc641ebdd08e444fc7ba1eaa298a2902b5919b237f8836932"
+        },
+        {
+          "va": "0x184087B40",
+          "rva": "0x4087B40",
+          "fileOffset": 67659072,
+          "endExclusive": "0x184087EFC",
+          "sha256": "fef4cd71c8770cee1687ba63255fa20c26f55ca338ca71f217bb6a3242dc3bd2"
+        },
+        {
+          "va": "0x184088960",
+          "rva": "0x4088960",
+          "fileOffset": 67662688,
+          "endExclusive": "0x184088D84",
+          "sha256": "9c00a1b2f916f5290fc3219247accd5990e20077c963f8e99bba54d72a04fff8"
+        }
+      ],
+      "body": "name ??= typeof(T).Name;\n        _stride = UnsafeUtility.SizeOf<T>();\n        _gpuBuffer = new GraphicsBuffer(GraphicsBuffer.Target.Constant, flags, 1, _stride);\n        _gpuBuffer.name = name;\n        _name = name;\n        _flags = flags;\n        _nameID = Shader.PropertyToID(name);\n        Data = data;",
+      "sourceBodyNormalizedSha256": "104313d86a537622c07eb2dd03840ac82d03b58f45a02ede84674937cbb3a56c",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x060019F0",
+      "dummyToken": "0x060019F0",
+      "methodIndex": 124465,
+      "typeDefinitionIndex": 19998,
+      "declaringType": "RenderStackStructure.Core.Collections.ConstantBuffer`1",
+      "sourceFile": "RenderStackStructure/Core/Collections/ConstantBuffer.cs",
+      "method": "Open",
+      "signature": "public NativeArray<T> Open()",
+      "nativeRvas": [
+        "0x407CA70",
+        "0x407DE10",
+        "0x407F000",
+        "0x40823F0",
+        "0x40850D0",
+        "0x4086130"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1840823F0",
+          "rva": "0x40823F0",
+          "fileOffset": 67636720,
+          "endExclusive": "0x1840824CF",
+          "sha256": "398510eaddf4a1c034aaf88c5b676bd93fc757edeaf4551793a2790c9ac66e31"
+        },
+        {
+          "va": "0x18407CA70",
+          "rva": "0x407CA70",
+          "fileOffset": 67613808,
+          "endExclusive": "0x18407CB4F",
+          "sha256": "bb93106aae1fb1569a13613741dcc29eef45fc948c8fe023aab8aa2d3a142799"
+        },
+        {
+          "va": "0x18407DE10",
+          "rva": "0x407DE10",
+          "fileOffset": 67618832,
+          "endExclusive": "0x18407DEEF",
+          "sha256": "f454567213bc3425abbb741d9a0fc8d3d748a599a691efab029c70998a6ab137"
+        },
+        {
+          "va": "0x1840850D0",
+          "rva": "0x40850D0",
+          "fileOffset": 67648208,
+          "endExclusive": "0x1840851AF",
+          "sha256": "944724dbdfd5f2b4bcc851bff3b94de1c16e3b0fa824577cb8d46d71f125246c"
+        },
+        {
+          "va": "0x184086130",
+          "rva": "0x4086130",
+          "fileOffset": 67652400,
+          "endExclusive": "0x18408620F",
+          "sha256": "0a187575a1c9bd016f98d7e571e5a40818b21757ba592a98a4b2388aa42596a5"
+        },
+        {
+          "va": "0x18407F000",
+          "rva": "0x407F000",
+          "fileOffset": 67623424,
+          "endExclusive": "0x18407F0DE",
+          "sha256": "d6d367e4f64a313600a7a3e14c06fcc781981764a52e7aed91cd303583b80d04"
+        }
+      ],
+      "body": "return _gpuBuffer.usageFlags == GraphicsBuffer.UsageFlags.LockBufferForWrite ? _gpuBuffer.LockBufferForWrite<T>(0, 1) : default;",
+      "sourceBodyNormalizedSha256": "0f28dbab90d681c1219aafdbb0bf8e73a3444874e892bedef42364ee21af13b7",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x060019F1",
+      "dummyToken": "0x060019F1",
+      "methodIndex": 124466,
+      "typeDefinitionIndex": 19998,
+      "declaringType": "RenderStackStructure.Core.Collections.ConstantBuffer`1",
+      "sourceFile": "RenderStackStructure/Core/Collections/ConstantBuffer.cs",
+      "method": "Close",
+      "signature": "public void Close()",
+      "nativeRvas": [
+        "0x407CB50",
+        "0x407DEF0",
+        "0x407F0E0",
+        "0x40824D0",
+        "0x40851B0",
+        "0x4086210"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1840824D0",
+          "rva": "0x40824D0",
+          "fileOffset": 67636944,
+          "endExclusive": "0x184082569",
+          "sha256": "c340c507ef899585728d1f637d28206f8f54309e3e1d789cacf3633f8d4784c9"
+        },
+        {
+          "va": "0x18407CB50",
+          "rva": "0x407CB50",
+          "fileOffset": 67614032,
+          "endExclusive": "0x18407CBE9",
+          "sha256": "55f00c9bcf789de6950c0a0ed8a5e1531d874bdb20f603ea64786ffd1adaafe0"
+        },
+        {
+          "va": "0x18407DEF0",
+          "rva": "0x407DEF0",
+          "fileOffset": 67619056,
+          "endExclusive": "0x18407DF89",
+          "sha256": "88451ce0609610157872366ead676d85510244de7cf0839c2271e6ac7dc27d82"
+        },
+        {
+          "va": "0x1840851B0",
+          "rva": "0x40851B0",
+          "fileOffset": 67648432,
+          "endExclusive": "0x184085249",
+          "sha256": "79b890f61dd8e0c82bd46dc7a30fcec18c5b02ecaaa507e955d900bd653e111d"
+        },
+        {
+          "va": "0x184086210",
+          "rva": "0x4086210",
+          "fileOffset": 67652624,
+          "endExclusive": "0x1840862A9",
+          "sha256": "51239a8952f339c1dc2f3b2a2e532d54c57801d300d92df70cc109b498efba76"
+        },
+        {
+          "va": "0x18407F0E0",
+          "rva": "0x407F0E0",
+          "fileOffset": 67623648,
+          "endExclusive": "0x18407F111",
+          "sha256": "bdfc808eeae8a6a7092a43096547b78b61d8c6965407063f55ea231c952b8d2a"
+        }
+      ],
+      "body": "_gpuBuffer.UnlockBufferAfterWrite<T>(1);",
+      "sourceBodyNormalizedSha256": "663224e72af38173ad24c3c38e82faeab0de6f3156cde8b273caa1e2005f8ece",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x060019F2",
+      "dummyToken": "0x060019F2",
+      "methodIndex": 124467,
+      "typeDefinitionIndex": 19998,
+      "declaringType": "RenderStackStructure.Core.Collections.ConstantBuffer`1",
+      "sourceFile": "RenderStackStructure/Core/Collections/ConstantBuffer.cs",
+      "method": "BindTo",
+      "signature": "public void BindTo(CommandBuffer buffer)",
+      "nativeRvas": [
+        "0x407CBF0",
+        "0x407F120"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x18407CBF0",
+          "rva": "0x407CBF0",
+          "fileOffset": 67614192,
+          "endExclusive": "0x18407CCCE",
+          "sha256": "dd885b2507c19fdee201d683cf3c54b2e8cf65a9cc84588b6a45bb7df46a2650"
+        },
+        {
+          "va": "0x18407F120",
+          "rva": "0x407F120",
+          "fileOffset": 67623712,
+          "endExclusive": "0x18407F1FE",
+          "sha256": "770b43bc3a2aecbdc3c6808738dfa9dc3ddcf4075cff22debbaed38e5aa5f3ce"
+        }
+      ],
+      "body": "ThrowIfDisposed();\n        buffer.SetGlobalConstantBuffer(_gpuBuffer, _nameID, 0, _stride);\n        _usedGlobal = true;",
+      "sourceBodyNormalizedSha256": "664e1c24c6e0b32cae970a68d972103a81aa542760267144ca07f6f69c8d445f",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x060019F3",
+      "dummyToken": "0x060019F3",
+      "methodIndex": 124468,
+      "typeDefinitionIndex": 19998,
+      "declaringType": "RenderStackStructure.Core.Collections.ConstantBuffer`1",
+      "sourceFile": "RenderStackStructure/Core/Collections/ConstantBuffer.cs",
+      "method": "BindTo",
+      "signature": "public void BindTo(Material material)",
+      "nativeRvas": [
+        "0x4082570",
+        "0x40833B0",
+        "0x40841D0",
+        "0x4085250",
+        "0x40862B0",
+        "0x40870E0",
+        "0x4087F00",
+        "0x4088D90"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184082570",
+          "rva": "0x4082570",
+          "fileOffset": 67637104,
+          "endExclusive": "0x184082627",
+          "sha256": "af02deef5da826d6af28785005fd953cbe863e307ecb873ca004bce3c77c9ade"
+        },
+        {
+          "va": "0x1840833B0",
+          "rva": "0x40833B0",
+          "fileOffset": 67640752,
+          "endExclusive": "0x184083467",
+          "sha256": "c614ab96d1b91bf4d8c6a6cfd4130f931d694935137d81e1c638d132ac598297"
+        },
+        {
+          "va": "0x1840841D0",
+          "rva": "0x40841D0",
+          "fileOffset": 67644368,
+          "endExclusive": "0x184084287",
+          "sha256": "c7d268af4752a6eefc500b2553d4454e553f987f24b7cc1ac3e4836cd40492d1"
+        },
+        {
+          "va": "0x184085250",
+          "rva": "0x4085250",
+          "fileOffset": 67648592,
+          "endExclusive": "0x184085307",
+          "sha256": "364dc7cfcca7641269637afc510b76859e5db7093b11c55dcce54448008803b5"
+        },
+        {
+          "va": "0x1840862B0",
+          "rva": "0x40862B0",
+          "fileOffset": 67652784,
+          "endExclusive": "0x184086367",
+          "sha256": "31d0d3115e4a5e717f87a5d2b08086996c8ccb2f3c3527625a063da10d100463"
+        },
+        {
+          "va": "0x1840870E0",
+          "rva": "0x40870E0",
+          "fileOffset": 67656416,
+          "endExclusive": "0x184087197",
+          "sha256": "2ae1bba63fc57f89001781609a0c58d53716214b804a58747e8e58a144f2db88"
+        },
+        {
+          "va": "0x184087F00",
+          "rva": "0x4087F00",
+          "fileOffset": 67660032,
+          "endExclusive": "0x184087FB7",
+          "sha256": "b77dbbef08225b0d34c2ca72450ca10e8479303ee235b664476badd8bd9bb072"
+        },
+        {
+          "va": "0x184088D90",
+          "rva": "0x4088D90",
+          "fileOffset": 67663760,
+          "endExclusive": "0x184088E47",
+          "sha256": "779f91e017d7884d7fc2e6ba63431a0ccdd4750685b32960a88c0d05c74fa24b"
+        }
+      ],
+      "body": "ThrowIfDisposed();\n        _materials.Add(material);\n        material.SetConstantBuffer(_nameID, _gpuBuffer, 0, _stride);",
+      "sourceBodyNormalizedSha256": "8ce561b873d2f586c68bc8a4e194ac5b835d77a92b66a22982046935e973952f",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x060019F4",
+      "dummyToken": "0x060019F4",
+      "methodIndex": 124469,
+      "typeDefinitionIndex": 19998,
+      "declaringType": "RenderStackStructure.Core.Collections.ConstantBuffer`1",
+      "sourceFile": "RenderStackStructure/Core/Collections/ConstantBuffer.cs",
+      "method": "BindTo",
+      "signature": "public void BindTo(CommandBuffer buffer, ComputeShader shader)",
+      "nativeRvas": [
+        "0x4082630",
+        "0x4083470",
+        "0x4084290",
+        "0x4085310",
+        "0x4086370",
+        "0x40871A0",
+        "0x4087FC0",
+        "0x4088E50"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184082630",
+          "rva": "0x4082630",
+          "fileOffset": 67637296,
+          "endExclusive": "0x1840827DC",
+          "sha256": "f9576f2837d4bcee98959abdee3736684c5cddc0e20c683c41899bb36a0f0707"
+        },
+        {
+          "va": "0x184083470",
+          "rva": "0x4083470",
+          "fileOffset": 67640944,
+          "endExclusive": "0x18408361C",
+          "sha256": "e0d8d1058c8f8b94d739ef6bc7220d7f4279fbb7ba4ddd2574734417b399257e"
+        },
+        {
+          "va": "0x184084290",
+          "rva": "0x4084290",
+          "fileOffset": 67644560,
+          "endExclusive": "0x18408443C",
+          "sha256": "35cf046cc546e77bbb9420dc9fe2daa321dded940498153fbe8dd6b398902f8b"
+        },
+        {
+          "va": "0x184085310",
+          "rva": "0x4085310",
+          "fileOffset": 67648784,
+          "endExclusive": "0x1840854BC",
+          "sha256": "308ed82ba671830ba3c9b007269d73ed881d3ce07aa1d77c97211e435f8f5c7f"
+        },
+        {
+          "va": "0x184086370",
+          "rva": "0x4086370",
+          "fileOffset": 67652976,
+          "endExclusive": "0x18408651C",
+          "sha256": "157e76f5b9979334b578c66f2d239c994e5029753eb03f2dd7a3bcb7af638a29"
+        },
+        {
+          "va": "0x1840871A0",
+          "rva": "0x40871A0",
+          "fileOffset": 67656608,
+          "endExclusive": "0x18408734C",
+          "sha256": "a2a4e8af28bfc04fdf3dd8fe44caf8aef884a068ae2307afbd90dcabf58f0e3c"
+        },
+        {
+          "va": "0x184087FC0",
+          "rva": "0x4087FC0",
+          "fileOffset": 67660224,
+          "endExclusive": "0x18408816C",
+          "sha256": "e21ed617abe0e874d1ab1b324baec5c5979fc1fec2ba1466bb45e7964a756788"
+        },
+        {
+          "va": "0x184088E50",
+          "rva": "0x4088E50",
+          "fileOffset": 67663952,
+          "endExclusive": "0x184088FFC",
+          "sha256": "6da4cb6572583db9d781e50af7f2be1c8430a526f45815bfd57415c009f89f7e"
+        }
+      ],
+      "body": "ThrowIfDisposed();\n        _computeShaders.Add(shader);\n        buffer.SetComputeConstantBufferParam(shader, _nameID, _gpuBuffer, 0, _stride);",
+      "sourceBodyNormalizedSha256": "8fe6005e8f4ec070a425c91f0a9749c60b91cd6c919ac33dfb04bd5112d8a209",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x060019F5",
+      "dummyToken": "0x060019F5",
+      "methodIndex": 124470,
+      "typeDefinitionIndex": 19998,
+      "declaringType": "RenderStackStructure.Core.Collections.ConstantBuffer`1",
+      "sourceFile": "RenderStackStructure/Core/Collections/ConstantBuffer.cs",
+      "method": "BindTo",
+      "signature": "public void BindTo(ComputeShader shader)",
+      "nativeRvas": [
+        "0x40827E0",
+        "0x4083620",
+        "0x4084440",
+        "0x40854C0",
+        "0x4086520",
+        "0x4087350",
+        "0x4088170",
+        "0x4089000"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1840827E0",
+          "rva": "0x40827E0",
+          "fileOffset": 67637728,
+          "endExclusive": "0x184082897",
+          "sha256": "8c717e5be697d66c9e31a6be080077188413cb797c92b165bfa69e5cbecf325d"
+        },
+        {
+          "va": "0x184083620",
+          "rva": "0x4083620",
+          "fileOffset": 67641376,
+          "endExclusive": "0x1840836D7",
+          "sha256": "5e38c2e35ddeaf5f9e50664413311b4e272edd751dc94fb0f8ab46bb38671505"
+        },
+        {
+          "va": "0x184084440",
+          "rva": "0x4084440",
+          "fileOffset": 67644992,
+          "endExclusive": "0x1840844F7",
+          "sha256": "4428ac66ee82b5291f2e5ba574274b25e4dc9a80ec86f77ccdb01eec5207c95d"
+        },
+        {
+          "va": "0x1840854C0",
+          "rva": "0x40854C0",
+          "fileOffset": 67649216,
+          "endExclusive": "0x184085577",
+          "sha256": "0844f4725dec963e1afdf629557fcdb2cecf6f3a90f671370b8f43abce659622"
+        },
+        {
+          "va": "0x184086520",
+          "rva": "0x4086520",
+          "fileOffset": 67653408,
+          "endExclusive": "0x1840865D7",
+          "sha256": "08b4160dc36552b818d299517288861b030c959dab1564287dc9ff282ac82821"
+        },
+        {
+          "va": "0x184087350",
+          "rva": "0x4087350",
+          "fileOffset": 67657040,
+          "endExclusive": "0x184087407",
+          "sha256": "cdffd1c4b56bf1c481c45bd742c61c30b7655995d8d3b86b6c513a23635fde50"
+        },
+        {
+          "va": "0x184088170",
+          "rva": "0x4088170",
+          "fileOffset": 67660656,
+          "endExclusive": "0x184088227",
+          "sha256": "0c36f9704304dca6d8850fee05432bc04963284531e0d524603cafe11c8cb2b0"
+        },
+        {
+          "va": "0x184089000",
+          "rva": "0x4089000",
+          "fileOffset": 67664384,
+          "endExclusive": "0x1840890B7",
+          "sha256": "067b857a55067a31d4f05b1f59856eed800cd86fd171844df30c791777539876"
+        }
+      ],
+      "body": "ThrowIfDisposed();\n        _computeShaders.Add(shader);\n        shader.SetConstantBuffer(_nameID, _gpuBuffer, 0, _stride);",
+      "sourceBodyNormalizedSha256": "2ca9a497ac2a03b31183a9fb55a71cb454a09edab241f0d3520ac897365840f5",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x060019F6",
+      "dummyToken": "0x060019F6",
+      "methodIndex": 124471,
+      "typeDefinitionIndex": 19998,
+      "declaringType": "RenderStackStructure.Core.Collections.ConstantBuffer`1",
+      "sourceFile": "RenderStackStructure/Core/Collections/ConstantBuffer.cs",
+      "method": "BindTo",
+      "signature": "public void BindTo(MaterialPropertyBlock block)",
+      "nativeRvas": [
+        "0x407D000",
+        "0x407F530"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x18407D000",
+          "rva": "0x407D000",
+          "fileOffset": 67615232,
+          "endExclusive": "0x18407D0C5",
+          "sha256": "b45598e54113d99cbee552f6558325a10ea3343943821fa366505d1e5d9a4b31"
+        },
+        {
+          "va": "0x18407F530",
+          "rva": "0x407F530",
+          "fileOffset": 67624752,
+          "endExclusive": "0x18407F5F5",
+          "sha256": "d01db1ff17bd18f9b74617ab60720b623fdac2b90e0ab0f85f92a6614188811d"
+        }
+      ],
+      "body": "ThrowIfDisposed();\n        block.SetConstantBuffer(_nameID, _gpuBuffer, 0, _stride);",
+      "sourceBodyNormalizedSha256": "1ac8e750b39dbbaa9c574a023382fa187217d52f2dbaedf29e0bfcebe22ef0c7",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x060019F7",
+      "dummyToken": "0x060019F7",
+      "methodIndex": 124472,
+      "typeDefinitionIndex": 19998,
+      "declaringType": "RenderStackStructure.Core.Collections.ConstantBuffer`1",
+      "sourceFile": "RenderStackStructure/Core/Collections/ConstantBuffer.cs",
+      "method": "UnbindFrom",
+      "signature": "public bool UnbindFrom(Material material)",
+      "nativeRvas": [
+        "0x40828A0",
+        "0x40836E0",
+        "0x4084500",
+        "0x4085580",
+        "0x40865E0",
+        "0x4087410",
+        "0x4088230",
+        "0x40890C0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1840828A0",
+          "rva": "0x40828A0",
+          "fileOffset": 67637920,
+          "endExclusive": "0x184082944",
+          "sha256": "5e203e237aa73eb667a733fe0dea3041310667c376fb5b80ee9a8dd512c258f4"
+        },
+        {
+          "va": "0x1840836E0",
+          "rva": "0x40836E0",
+          "fileOffset": 67641568,
+          "endExclusive": "0x184083784",
+          "sha256": "2de3cef3af4653c886f204120f1bfd1c1475c9cc283d1f10f5344a9e4529ccc1"
+        },
+        {
+          "va": "0x184084500",
+          "rva": "0x4084500",
+          "fileOffset": 67645184,
+          "endExclusive": "0x1840845A4",
+          "sha256": "7988540a0ddc079b7e70fae396316677284ca935d0f0677e852d9f5b3b803a66"
+        },
+        {
+          "va": "0x184085580",
+          "rva": "0x4085580",
+          "fileOffset": 67649408,
+          "endExclusive": "0x184085624",
+          "sha256": "e7e81d89f2233323e9ce8b7f72a3e5aafafa93d48ee1b0ee5bbe383dcf8d022a"
+        },
+        {
+          "va": "0x1840865E0",
+          "rva": "0x40865E0",
+          "fileOffset": 67653600,
+          "endExclusive": "0x184086684",
+          "sha256": "bb08631f1ec9e6d148ece081710b9d0b867f543c8fba256bf898cc23b54742f4"
+        },
+        {
+          "va": "0x184087410",
+          "rva": "0x4087410",
+          "fileOffset": 67657232,
+          "endExclusive": "0x1840874B4",
+          "sha256": "81218db97b59aa8d11c69c14a4498cfdf406c0199695830eb07677c72f1b5b23"
+        },
+        {
+          "va": "0x184088230",
+          "rva": "0x4088230",
+          "fileOffset": 67660848,
+          "endExclusive": "0x1840882D4",
+          "sha256": "9ee198af12b15942c0423115fd4f677d97b601b7f388117e6ceab6675e563708"
+        },
+        {
+          "va": "0x1840890C0",
+          "rva": "0x40890C0",
+          "fileOffset": 67664576,
+          "endExclusive": "0x184089164",
+          "sha256": "0ccb57f1b9f87c04f736b14c85c6075f90397ab646029408cc7b0a251aa8f7fa"
+        }
+      ],
+      "body": "bool removed = _materials.Remove(material);\n        if (removed)\n        {\n            material.SetConstantBuffer(_nameID, (GraphicsBuffer)null, 0, _stride);\n        }\n        return removed;",
+      "sourceBodyNormalizedSha256": "9a41aa9ea8b441135d01d882f4ece7dc779f0148db77e586f47e46127240b90f",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x060019F8",
+      "dummyToken": "0x060019F8",
+      "methodIndex": 124473,
+      "typeDefinitionIndex": 19998,
+      "declaringType": "RenderStackStructure.Core.Collections.ConstantBuffer`1",
+      "sourceFile": "RenderStackStructure/Core/Collections/ConstantBuffer.cs",
+      "method": "UnbindFrom",
+      "signature": "public bool UnbindFrom(CommandBuffer buffer)",
+      "nativeRvas": [
+        "0x407D180"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x18407D180",
+          "rva": "0x407D180",
+          "fileOffset": 67615616,
+          "endExclusive": "0x18407D22E",
+          "sha256": "19ec57f586b860c9a197adee1098b8c3b0df354ba3ad308106fa5e9772a35ddd"
+        }
+      ],
+      "body": "if (!_usedGlobal)\n        {\n            return false;\n        }\n        buffer.SetGlobalConstantBuffer((GraphicsBuffer)null, _nameID, 0, _stride);\n        return true;",
+      "sourceBodyNormalizedSha256": "b9b4835e27547acb5f815cdfc11313ce9ed3296ce8ab0c24b82a64625dffceed",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x060019F9",
+      "dummyToken": "0x060019F9",
+      "methodIndex": 124474,
+      "typeDefinitionIndex": 19998,
+      "declaringType": "RenderStackStructure.Core.Collections.ConstantBuffer`1",
+      "sourceFile": "RenderStackStructure/Core/Collections/ConstantBuffer.cs",
+      "method": "UnbindFrom",
+      "signature": "public bool UnbindFrom(ComputeShader shader)",
+      "nativeRvas": [
+        "0x4082950",
+        "0x4083790",
+        "0x40845B0",
+        "0x4085630",
+        "0x4086690",
+        "0x40874C0",
+        "0x40882E0",
+        "0x4089170"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184082950",
+          "rva": "0x4082950",
+          "fileOffset": 67638096,
+          "endExclusive": "0x1840829FB",
+          "sha256": "ffe8648369639b9d5597383b4870d78d8eba603cbb862464e8deaaa71f298ac9"
+        },
+        {
+          "va": "0x184083790",
+          "rva": "0x4083790",
+          "fileOffset": 67641744,
+          "endExclusive": "0x18408383B",
+          "sha256": "dc31c255a367e1b7c372708a9fdcaaf0a1abd386fd274a469e040028f431dd0b"
+        },
+        {
+          "va": "0x1840845B0",
+          "rva": "0x40845B0",
+          "fileOffset": 67645360,
+          "endExclusive": "0x18408465B",
+          "sha256": "50a6967d0b99fff7a0fb30dd0f5fdd5ec2342091b7a5e1ce71bfda2a77c8cf63"
+        },
+        {
+          "va": "0x184085630",
+          "rva": "0x4085630",
+          "fileOffset": 67649584,
+          "endExclusive": "0x1840856DB",
+          "sha256": "098fad86487a233f87b6d67ed7bba810798b38e376b440ef4c38d78ab8f72cdb"
+        },
+        {
+          "va": "0x184086690",
+          "rva": "0x4086690",
+          "fileOffset": 67653776,
+          "endExclusive": "0x18408673B",
+          "sha256": "e3b19318fb67ef7fc5cfd853292297d131c88c40abbcebd513724075c7327378"
+        },
+        {
+          "va": "0x1840874C0",
+          "rva": "0x40874C0",
+          "fileOffset": 67657408,
+          "endExclusive": "0x18408756B",
+          "sha256": "3611d742c075e97d5653aef1349d724562f67e4cfb0848673dc6ac9041e8e2e5"
+        },
+        {
+          "va": "0x1840882E0",
+          "rva": "0x40882E0",
+          "fileOffset": 67661024,
+          "endExclusive": "0x18408838B",
+          "sha256": "b96baf12e44aceda7fa57e4fe1b404a4a620b5f406e6dca6d6a1ab5594d75df0"
+        },
+        {
+          "va": "0x184089170",
+          "rva": "0x4089170",
+          "fileOffset": 67664752,
+          "endExclusive": "0x18408921B",
+          "sha256": "e445eb60b8182adc1750f85cc0278f6bc2a2eaace19cc262bed01b3027766d6b"
+        }
+      ],
+      "body": "if (!_computeShaders.Remove(shader))\n        {\n            return false;\n        }\n        shader.SetConstantBuffer(_nameID, (GraphicsBuffer)null, 0, _stride);\n        return true;",
+      "sourceBodyNormalizedSha256": "522dcce890bd0b2fd3fb57ace2d3564fd1a94dc15f366b01a8e022a0d9f712de",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x060019FA",
+      "dummyToken": "0x060019FA",
+      "methodIndex": 124475,
+      "typeDefinitionIndex": 19998,
+      "declaringType": "RenderStackStructure.Core.Collections.ConstantBuffer`1",
+      "sourceFile": "RenderStackStructure/Core/Collections/ConstantBuffer.cs",
+      "method": "UnbindFrom",
+      "signature": "public bool UnbindFrom(MaterialPropertyBlock block)",
+      "nativeRvas": [
+        "0x407D2E0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x18407D2E0",
+          "rva": "0x407D2E0",
+          "fileOffset": 67615968,
+          "endExclusive": "0x18407D37D",
+          "sha256": "dab0b235f7c1d3483f9a318c2124945951fb0e861eafbc6816b0650abaf029df"
+        }
+      ],
+      "body": "block.SetConstantBuffer(_nameID, (GraphicsBuffer)null, 0, _stride);\n        return true;",
+      "sourceBodyNormalizedSha256": "ad517642a99aced006135023600bac6d4febb3de29eac460a516d75be783da2e",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x060019FB",
+      "dummyToken": "0x060019FB",
+      "methodIndex": 124476,
+      "typeDefinitionIndex": 19998,
+      "declaringType": "RenderStackStructure.Core.Collections.ConstantBuffer`1",
+      "sourceFile": "RenderStackStructure/Core/Collections/ConstantBuffer.cs",
+      "method": "Clear",
+      "signature": "public void Clear()",
+      "nativeRvas": [
+        "0x4082A00",
+        "0x4082C68",
+        "0x4082D34",
+        "0x4083840",
+        "0x4083A98",
+        "0x4083B64",
+        "0x4084660",
+        "0x40848B8",
+        "0x4084984",
+        "0x40856E0",
+        "0x4085948",
+        "0x4085A14",
+        "0x4086740",
+        "0x4086998",
+        "0x4086A64",
+        "0x4087570",
+        "0x40877C8",
+        "0x4087894",
+        "0x4088390",
+        "0x40885E8",
+        "0x40886B4",
+        "0x4089220",
+        "0x4089498",
+        "0x4089564"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184082A00",
+          "rva": "0x4082A00",
+          "fileOffset": 67638272,
+          "endExclusive": "0x184082C47",
+          "sha256": "a9b2912fa3a63c8055d15799da32f48d449cfe27d824c4b2819b1e0488ee58b0"
+        },
+        {
+          "va": "0x184082C68",
+          "rva": "0x4082C68",
+          "fileOffset": 67638888,
+          "endExclusive": "0x184082D28",
+          "sha256": "df2651ba839aa56287063aeee875652184d2758980d6aec2504f39d8d42472f8"
+        },
+        {
+          "va": "0x184082D34",
+          "rva": "0x4082D34",
+          "fileOffset": 67639092,
+          "endExclusive": "0x184082D6A",
+          "sha256": "e15b6190bad624d3ffbff151b0011926a597d30a17ef93e6d5b7635bf756fff6"
+        },
+        {
+          "va": "0x184083840",
+          "rva": "0x4083840",
+          "fileOffset": 67641920,
+          "endExclusive": "0x184083A77",
+          "sha256": "cecd4734cba3b8728cca4a28684d62c53cd3f8627cc8b5a9e4b9425d3d3f6c57"
+        },
+        {
+          "va": "0x184083A98",
+          "rva": "0x4083A98",
+          "fileOffset": 67642520,
+          "endExclusive": "0x184083B58",
+          "sha256": "75532d5ca7e3eb7606b5166848bbb5cdcf134b812a72e2f5d4984d6f8db21893"
+        },
+        {
+          "va": "0x184083B64",
+          "rva": "0x4083B64",
+          "fileOffset": 67642724,
+          "endExclusive": "0x184083B9A",
+          "sha256": "a9ce7cef5322f0bc0a93d0c85d4710668b4e0b8c1bd04e52db19c22b2cbe34dc"
+        },
+        {
+          "va": "0x184084660",
+          "rva": "0x4084660",
+          "fileOffset": 67645536,
+          "endExclusive": "0x184084897",
+          "sha256": "ff048dac2aa459743ed02b89c810a71c304adb21638eed9bebd1613c54a7b323"
+        },
+        {
+          "va": "0x1840848B8",
+          "rva": "0x40848B8",
+          "fileOffset": 67646136,
+          "endExclusive": "0x184084978",
+          "sha256": "78881ad39863f3130188d430a5f8b49ccbc31accdc53ef799ed07655a4d5fd5b"
+        },
+        {
+          "va": "0x184084984",
+          "rva": "0x4084984",
+          "fileOffset": 67646340,
+          "endExclusive": "0x1840849BA",
+          "sha256": "d232fc2c80a965c4ff032f5fef40c2c42806c6f65a961d3f65e9b99c710e06c4"
+        },
+        {
+          "va": "0x1840856E0",
+          "rva": "0x40856E0",
+          "fileOffset": 67649760,
+          "endExclusive": "0x184085927",
+          "sha256": "bf1859deec823ce3c44846b9a2536a336657c98db3a86ad07e4916bcbb3a5093"
+        },
+        {
+          "va": "0x184085948",
+          "rva": "0x4085948",
+          "fileOffset": 67650376,
+          "endExclusive": "0x184085A08",
+          "sha256": "30b49da764ac6ec3756ddfa193806e59adb4a02328d7e51eb587b4ca2e68d789"
+        },
+        {
+          "va": "0x184085A14",
+          "rva": "0x4085A14",
+          "fileOffset": 67650580,
+          "endExclusive": "0x184085A4A",
+          "sha256": "bc6b64992e7f3c5afdc540d184c1d93599fefede5abde87c8fa1da228e7ed6e9"
+        },
+        {
+          "va": "0x184086740",
+          "rva": "0x4086740",
+          "fileOffset": 67653952,
+          "endExclusive": "0x184086977",
+          "sha256": "95af7f254a3c92459372c52da6c1f14066778a2f7b5095dcbe40573c4df185f2"
+        },
+        {
+          "va": "0x184086998",
+          "rva": "0x4086998",
+          "fileOffset": 67654552,
+          "endExclusive": "0x184086A58",
+          "sha256": "2b9ad294b8bfac98d729c8323ff73645370b7e2958a62fe660b57c8c0a9ab78b"
+        },
+        {
+          "va": "0x184086A64",
+          "rva": "0x4086A64",
+          "fileOffset": 67654756,
+          "endExclusive": "0x184086A9A",
+          "sha256": "eb2a1ad698c37cb3d48f95483550749c03697a0d1f24d951c25a8b88c95a6c97"
+        },
+        {
+          "va": "0x184087570",
+          "rva": "0x4087570",
+          "fileOffset": 67657584,
+          "endExclusive": "0x1840877A7",
+          "sha256": "4205d4262c78b4fe3d53a0da708a30499d5ddc82c03bff73c35a57d76fc1a0f4"
+        },
+        {
+          "va": "0x1840877C8",
+          "rva": "0x40877C8",
+          "fileOffset": 67658184,
+          "endExclusive": "0x184087888",
+          "sha256": "084cceadfd528fef37ef852611d2d41b341bdd05f9ccd577eeaf2f312dfb4653"
+        },
+        {
+          "va": "0x184087894",
+          "rva": "0x4087894",
+          "fileOffset": 67658388,
+          "endExclusive": "0x1840878CA",
+          "sha256": "111924fb42007f8e29bf2eef13c96def7781fe567e63b2a572442e15657fe511"
+        },
+        {
+          "va": "0x184088390",
+          "rva": "0x4088390",
+          "fileOffset": 67661200,
+          "endExclusive": "0x1840885C7",
+          "sha256": "66ee021a04e888b0797526c71ebc452948dab153d8aa3d6cc4f9612d174991ee"
+        },
+        {
+          "va": "0x1840885E8",
+          "rva": "0x40885E8",
+          "fileOffset": 67661800,
+          "endExclusive": "0x1840886A8",
+          "sha256": "bff38008ab27af5776a8f71c73db92b394c5412fecfa280df8f3c067e0a092da"
+        },
+        {
+          "va": "0x1840886B4",
+          "rva": "0x40886B4",
+          "fileOffset": 67662004,
+          "endExclusive": "0x1840886EA",
+          "sha256": "ea3f6de511615a5a5cf1c02bd04be6a813340c9fbc399e68bc68f7de4f9b9483"
+        },
+        {
+          "va": "0x184089220",
+          "rva": "0x4089220",
+          "fileOffset": 67664928,
+          "endExclusive": "0x184089477",
+          "sha256": "c7117a4cd90fa896fb57a320fbe754cdddbf1ddb1de542acbab5a241f12ad24e"
+        },
+        {
+          "va": "0x184089498",
+          "rva": "0x4089498",
+          "fileOffset": 67665560,
+          "endExclusive": "0x184089558",
+          "sha256": "3f07fd21b85f19eace3a2e2739fd4c35f5041edd45415303fa6f2653ae2fb88c"
+        },
+        {
+          "va": "0x184089564",
+          "rva": "0x4089564",
+          "fileOffset": 67665764,
+          "endExclusive": "0x18408959A",
+          "sha256": "a4d4e949bb76de0631ae9eb2da67eea16f2967fca138406c5fc670ef340f803a"
+        }
+      ],
+      "body": "_data[0] = default;\n        foreach (Material material in _materials)\n        {\n            if (material)\n            {\n                material.SetConstantBuffer(_nameID, (GraphicsBuffer)null, 0, _stride);\n            }\n        }\n        _materials.Clear();\n        _computeShaders.Clear();\n        if (_usedGlobal)\n        {\n            Shader.SetGlobalConstantBuffer(_nameID, (GraphicsBuffer)null, 0, _gpuBuffer.stride);\n        }\n        _usedGlobal = false;",
+      "sourceBodyNormalizedSha256": "dee4c9eb64bad80e415891694a5aee6b60fd1742b10c6d6538de87a66b8a2c5f",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x060019FC",
+      "dummyToken": "0x060019FC",
+      "methodIndex": 124477,
+      "typeDefinitionIndex": 19998,
+      "declaringType": "RenderStackStructure.Core.Collections.ConstantBuffer`1",
+      "sourceFile": "RenderStackStructure/Core/Collections/ConstantBuffer.cs",
+      "method": "Dispose",
+      "signature": "public void Dispose()",
+      "nativeRvas": [
+        "0x407FAE0",
+        "0x4082D70",
+        "0x4083BA0",
+        "0x40849C0",
+        "0x4085A50",
+        "0x4086AA0",
+        "0x40878D0",
+        "0x40886F0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184082D70",
+          "rva": "0x4082D70",
+          "fileOffset": 67639152,
+          "endExclusive": "0x184082DFD",
+          "sha256": "06226130dc61fb251e3aaae63e7f1ae3389998368cfa1e0a790123c5b7ee3468"
+        },
+        {
+          "va": "0x184083BA0",
+          "rva": "0x4083BA0",
+          "fileOffset": 67642784,
+          "endExclusive": "0x184083C2D",
+          "sha256": "a06afdd153ba9c704c1fe56fcba5c3887fae4ba12687c45339e8e4f5bcc51d6a"
+        },
+        {
+          "va": "0x1840849C0",
+          "rva": "0x40849C0",
+          "fileOffset": 67646400,
+          "endExclusive": "0x184084A4D",
+          "sha256": "072c1b8ee73e116e78e5c43efb45fbe4f63408baf3d559646dd351ec7b5a9220"
+        },
+        {
+          "va": "0x184085A50",
+          "rva": "0x4085A50",
+          "fileOffset": 67650640,
+          "endExclusive": "0x184085ADD",
+          "sha256": "001a14a56fe933f0a7d7a1851fe3f8ace94ba207d06984c37b3f420d3fbbecee"
+        },
+        {
+          "va": "0x184086AA0",
+          "rva": "0x4086AA0",
+          "fileOffset": 67654816,
+          "endExclusive": "0x184086B2D",
+          "sha256": "367eb4d28ebc6d72427e9132fb893110d7d9729d15fe3a826f1163337c3637e0"
+        },
+        {
+          "va": "0x1840878D0",
+          "rva": "0x40878D0",
+          "fileOffset": 67658448,
+          "endExclusive": "0x18408795D",
+          "sha256": "1a8e0ffe97a3a3926f656be420ed6d77a686b1cce428e5ce6e0367d2d17e182f"
+        },
+        {
+          "va": "0x1840886F0",
+          "rva": "0x40886F0",
+          "fileOffset": 67662064,
+          "endExclusive": "0x18408877D",
+          "sha256": "203c679c6310b602af5935efb7152d8d4840c91cff18283f99194abe344a8872"
+        },
+        {
+          "va": "0x18407FAE0",
+          "rva": "0x407FAE0",
+          "fileOffset": 67626208,
+          "endExclusive": "0x18407FB92",
+          "sha256": "05e36b56f5924c53a203fc619199766a5a19daec288306f83bee77be0dd8fd2a"
+        }
+      ],
+      "body": "if (IsValid)\n        {\n            Clear();\n            _gpuBuffer.Dispose();\n            _gpuBuffer = null;\n        }",
+      "sourceBodyNormalizedSha256": "7bccfe8a5257ff239c17eb287ad5ecf715e22d2e9c4174635c06cd2a15a2b937",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x060019FD",
+      "dummyToken": "0x060019FD",
+      "methodIndex": 124478,
+      "typeDefinitionIndex": 19998,
+      "declaringType": "RenderStackStructure.Core.Collections.ConstantBuffer`1",
+      "sourceFile": "RenderStackStructure/Core/Collections/ConstantBuffer.cs",
+      "method": "ThrowIfDisposed",
+      "signature": "private void ThrowIfDisposed()",
+      "nativeRvas": [
+        "0x407D770",
+        "0x407FBA0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x18407D770",
+          "rva": "0x407D770",
+          "fileOffset": 67617136,
+          "endExclusive": "0x18407D7E1",
+          "sha256": "251567cb74ed848d770683e2662ee295d5cb451dc4a841d9afab24ce7c590de4"
+        },
+        {
+          "va": "0x18407FBA0",
+          "rva": "0x407FBA0",
+          "fileOffset": 67626400,
+          "endExclusive": "0x18407FC2D",
+          "sha256": "3983333214162a62c048a0a82af9297e1789a8a9d799d3b7158875651d09fc9a"
+        }
+      ],
+      "body": "if (!IsValid)\n        {\n            throw new ObjectDisposedException(\"ConstantBuffer \" + _name);\n        }",
+      "sourceBodyNormalizedSha256": "c35099500bebf9a63138b2df405761fdf9dada83b6e9ceff5285f1f74d5fbc9c",
+      "status": "managed-verified"
+    }
+  ],
+  "sourceFiles": [
+    {
+      "sourceFile": "RenderStackStructure/Core/Collections/ConstantBuffer.cs",
+      "sha256": "74d006d35ea6049741a1eea9a8b7843c51ea0ee0489944bc2afffd5661165942"
+    }
+  ],
+  "reviewedTypes": [
+    {
+      "declaringType": "RenderStackStructure.Core.Collections.ConstantBuffer`1",
+      "typeDefinitionIndex": 19998,
+      "originalTypeToken": "0x020003D6",
+      "sourceFile": "RenderStackStructure/Core/Collections/ConstantBuffer.cs",
+      "fieldCount": 9,
+      "methodCount": 19,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    }
+  ],
+  "counts": {
+    "types": 1,
+    "methods": 19,
+    "fields": 9
+  },
+  "contractComparison": {
+    "status": "passed",
+    "types": 1,
+    "methods": 19,
+    "fields": 9,
+    "flagsAttributesConstraintsDefaultsCompared": true,
+    "originalFieldTokensBoundToExactNames": 9,
+    "nativeMetadataDefaultRepairs": [
+      {
+        "methodToken": "0x060019EF",
+        "parameterToken": "0x0800113F",
+        "parameter": "name",
+        "nativeDefault": {
+          "parameterIndex": 101240,
+          "typeIndex": 67908,
+          "dataIndex": -1,
+          "value": null,
+          "encoding": "kDefaultValueIndexNull"
+        },
+        "preservedParameterFlags": "0x1010",
+        "reason": "Original DummyDll omits Constant row, while original serialized metadata preserves this exact null/zero default. Only this comparison row is restored from native metadata; source emits the confirmed original default."
+      },
+      {
+        "methodToken": "0x060019EF",
+        "parameterToken": "0x08001140",
+        "parameter": "flags",
+        "nativeDefault": {
+          "parameterIndex": 101241,
+          "typeIndex": 56092,
+          "dataIndex": 786222,
+          "value": 0,
+          "rawBytes": "00",
+          "metadataFileOffset": 1849190
+        },
+        "preservedParameterFlags": "0x1010",
+        "reason": "Original DummyDll omits Constant row, while original serialized metadata preserves this exact null/zero default. Only this comparison row is restored from native metadata; source emits the confirmed original default."
+      }
+    ],
+    "negativeGuardChecks": [
+      {
+        "mutation": "type flags",
+        "status": "rejected"
+      },
+      {
+        "mutation": "type attributes",
+        "status": "rejected"
+      },
+      {
+        "mutation": "method flags",
+        "status": "rejected"
+      },
+      {
+        "mutation": "method attributes",
+        "status": "rejected"
+      },
+      {
+        "mutation": "field flags",
+        "status": "rejected"
+      },
+      {
+        "mutation": "generic constraints",
+        "status": "rejected"
+      },
+      {
+        "mutation": "constructor default",
+        "status": "rejected"
+      }
+    ],
+    "retainedContracts": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-constant-buffer\\final\\selected-contracts.json",
+      "bytes": 57177,
+      "sha256": "323f5bf7e2cdd74b3ae3675a753e03d67ac2b9b8a5549973b57d9f05a13d7e53"
+    },
+    "readerTemplate": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
+      "bytes": 3111,
+      "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad"
+    },
+    "derivedReader": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-constant-buffer\\final\\read-selected-contracts.ps1",
+      "bytes": 3474,
+      "sha256": "0ec65cfe800bb25004ac8a8e70f5d26f9c6c00941953f3810682351cee07fd0f"
+    },
+    "originalAssembly": {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\RenderStack.dll",
+      "bytes": 1561600,
+      "sha256": "fea0d755453c440ec23db5a812fc2c98a39b5ebb2c04ffbf00547992ad81b071"
+    },
+    "cecil": {
+      "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Mono.Cecil.dll",
+      "bytes": 361472,
+      "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf"
+    },
+    "verifierAssembly": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackConstantBuffer\\Release\\net9.0\\GameAssembly.RenderStackConstantBuffer.Verification.dll",
+      "bytes": 32256,
+      "sha256": "8bd159457500f0c5a919c77af287bd87936fdb2ef7a691693794914d10797269"
+    }
+  },
+  "managedVerification": {
+    "project": "tools/verify-renderstack-constant-buffer/VerifyRenderStackConstantBuffer.csproj",
+    "runs": [
+      {
+        "configuration": "Release",
+        "status": "passed",
+        "checks": 246,
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-constant-buffer\\final\\Release.log",
+          "bytes": 43,
+          "sha256": "0f5c6f7de1ced8911d101890035e4bc4fa3f7473a287aa51234615de7e543d1e"
+        }
+      },
+      {
+        "configuration": "Debug",
+        "status": "passed",
+        "checks": 246,
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-constant-buffer\\final\\Debug.log",
+          "bytes": 43,
+          "sha256": "0f5c6f7de1ced8911d101890035e4bc4fa3f7473a287aa51234615de7e543d1e"
+        }
+      }
+    ],
+    "scope": "Actual ConstantBuffer<T> and original IBindGraphicsBuffer/IDataGraphicsBuffer<T> declarations compile together. Unity GraphicsBuffer/Material/ComputeShader/Shader/CommandBuffer/MaterialPropertyBlock, native arrays and SizeOf are explicit managed recording fixtures; GPU and engine implementations are not executed."
+  },
+  "verificationInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\ConstantBuffer.cs",
+      "bytes": 10017,
+      "sha256": "74d006d35ea6049741a1eea9a8b7843c51ea0ee0489944bc2afffd5661165942"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-constant-buffer\\VerifyRenderStackConstantBuffer.csproj",
+      "bytes": 1450,
+      "sha256": "35b2bf0514c9b2db7dea214abc6999be960edb1afdbc65c9cde85eccaa4d40fb"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-constant-buffer\\Program.cs",
+      "bytes": 18735,
+      "sha256": "441dbeeb03ba2fae992240f2cd4f77e0bff65ca8d2ee17581725036c0ec81777"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-constant-buffer\\Fixtures.cs",
+      "bytes": 6080,
+      "sha256": "43b6a63360105e00c55640f3e9da71f23980c8ab881a43c92e059b720acf0176"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+      "bytes": 543,
+      "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_constant_buffer_recovery.py",
+      "bytes": 24336,
+      "sha256": "404b5a892f74cb26555a0b7f3a05322f9d2bd7937cdf4985d228fa94464d374b"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\IBindGraphicsBuffer.cs",
+      "bytes": 1065,
+      "sha256": "9f416e12385471cf76a64c6232af697cac5a7c0230c1244af51caf06a37defb0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\IDataGraphicsBuffer.cs",
+      "bytes": 707,
+      "sha256": "b63dba60bdc8a31c73fdae3869525a4097166967faae56d36ef6d2e9ff247184"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+      "bytes": 129803232,
+      "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+      "bytes": 26858220,
+      "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\registration-feasibility.json",
+      "bytes": 63458,
+      "sha256": "57d34abe93209b6654abae2fbfd5c4804dadf968c9c3191e3953dd099ffd11cc"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Mono.Cecil.dll",
+      "bytes": 361472,
+      "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\BepInEx\\core\\Iced.dll",
+      "bytes": 1896448,
+      "sha256": "f058c01321b4cdfc9b9151879e88e59571c8d0ba176fbcf95bc936a8f3d073ed"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\RenderStack.dll",
+      "bytes": 1561600,
+      "sha256": "fea0d755453c440ec23db5a812fc2c98a39b5ebb2c04ffbf00547992ad81b071"
+    },
+    {
+      "path": "C:\\Program Files\\dotnet\\shared\\Microsoft.NETCore.App\\9.0.23\\System.Private.CoreLib.dll",
+      "bytes": 15263528,
+      "sha256": "1e2f8f48e53076677792fff6685e4d9653ca3ce6a8817d242fdd597d7b2ce084"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_constant_buffer.py",
+      "bytes": 29422,
+      "sha256": "136f1cd1fdfb7468f71d02ed1c2682933616dc6c7aff757beea5a7838248c6cf"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_constant_buffer_eh.py",
+      "bytes": 6867,
+      "sha256": "b6a1260d9788bd698e092d79d340ba2f0ac6575d072ea0caf1bf6a15874e56f4"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_constant_buffer_dependencies.py",
+      "bytes": 7178,
+      "sha256": "176a99277e6b22da56b757e64ab2ff81aa214a6b4aed8dbd1d38bcecbdfe3b7d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_bindings.py",
+      "bytes": 22245,
+      "sha256": "587dfcb5741f61fd8e6fd6404f94024fbe4e6e5b1d6d049d7662fc63d0781999"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_choice_time_recovery.py",
+      "bytes": 10977,
+      "sha256": "0d84a4f97c23bc03872c378d6203b6e251b11ca6581dec1792f42a6e4facdf20"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_buffers_recovery.py",
+      "bytes": 16306,
+      "sha256": "4a5718837982f0d682179c2302fb8893469b3656b24752b642e440992cc7ffb0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_pool_tools_behavior.py",
+      "bytes": 16926,
+      "sha256": "58ecc063ba8f206bd326da380c2cbfe3b00037fab67738aa17bfd139d3e0e23d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_runtime_startup.py",
+      "bytes": 22186,
+      "sha256": "b43b645c2ff40f529ff0d3248c02236fa17fc43d31aff6a694b714fc305f1e93"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_type_contracts.py",
+      "bytes": 37495,
+      "sha256": "e86caec0a280c492feab04ecee6153c995bc03673e0d7118d7f79d13c6eb7235"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_metadata107.py",
+      "bytes": 23121,
+      "sha256": "e78f11bfc91f0953bf21d9eef02ee29e75f1415884fee910b35a2dbcc964249d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_registration.py",
+      "bytes": 18592,
+      "sha256": "51764729135a1c3a272e3adbee81d0c9243bee5fc9015e0d1a9da842e0b6fd6c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
+      "bytes": 3111,
+      "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\Prepare-AnimationReferences.ps1",
+      "bytes": 5202,
+      "sha256": "be1a3f95d7cca47f821c9dca3e433b22bdca7cb02de914d44e63895fa944f242"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
+      "bytes": 2359,
+      "sha256": "173bbdfa15b389ef4ac6375a476c68115abd338a390ca2b357982f01234a638d"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm\\GlobalMetadata.cpp",
+      "bytes": 85355,
+      "sha256": "903b8b4c24cf3499b32b082e6a1ae6369e40e6afc33861d0669f0f3711fc7df8"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-class-internals.h",
+      "bytes": 23078,
+      "sha256": "199634e996c4a65856b8bd232f0c5209f05c51be83274b5d511ccc3fe5231fef"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-metadata.h",
+      "bytes": 4213,
+      "sha256": "490425d72fb6ee00078a7c1b9ca75b60104144066e8618eb7083d7917324866e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Il2CppDummyDll.dll",
+      "bytes": 4096,
+      "sha256": "fffc96de4efbb3194876808d582ed4aa286826e3bf06392ab41375343930d390"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.CoreModule.dll",
+      "bytes": 1260544,
+      "sha256": "a122f983d2e52a2a9c2ed2c30aabdf307680974a3fc27cc5b615165fa1bcf9b9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.AnimationModule.dll",
+      "bytes": 84480,
+      "sha256": "69e7c291641a0c24223b31d9d99bf0572ea7c5202a1c8330ea6738ad3ab7cf54"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\Il2CppDummyDll.dll",
+      "bytes": 4096,
+      "sha256": "91961d0d474d649d1ef8c7a58591f31213e3652322f1f468f17e57f8c26509e9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\UnityEngine.CoreModule.dll",
+      "bytes": 1260544,
+      "sha256": "df73cc3973fdd37924aa3032fbe23ad8d69b7e902e53b55ca47d0c74e279e1c7"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\UnityEngine.AnimationModule.dll",
+      "bytes": 84480,
+      "sha256": "53555dcc879276ab1754e89dd5ac78af1cca040b9b8aea2fee61c98763788fa9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\reference-provenance.json",
+      "bytes": 3132,
+      "sha256": "dc16cc60c6d5259d50be1052ae6dcd8be6c14e7efd3e56f542395cf154ecf0eb"
+    }
+  ],
+  "generatedInputsRechecked": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_constant_buffer.py",
+      "bytes": 29422,
+      "sha256": "136f1cd1fdfb7468f71d02ed1c2682933616dc6c7aff757beea5a7838248c6cf"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
+      "bytes": 2359,
+      "sha256": "173bbdfa15b389ef4ac6375a476c68115abd338a390ca2b357982f01234a638d"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm\\GlobalMetadata.cpp",
+      "bytes": 85355,
+      "sha256": "903b8b4c24cf3499b32b082e6a1ae6369e40e6afc33861d0669f0f3711fc7df8"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-class-internals.h",
+      "bytes": 23078,
+      "sha256": "199634e996c4a65856b8bd232f0c5209f05c51be83274b5d511ccc3fe5231fef"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-metadata.h",
+      "bytes": 4213,
+      "sha256": "490425d72fb6ee00078a7c1b9ca75b60104144066e8618eb7083d7917324866e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-constant-buffer\\native\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\BepInEx\\core\\Iced.dll",
+      "bytes": 1896448,
+      "sha256": "f058c01321b4cdfc9b9151879e88e59571c8d0ba176fbcf95bc936a8f3d073ed"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_constant_buffer_dependencies.py",
+      "bytes": 7178,
+      "sha256": "176a99277e6b22da56b757e64ab2ff81aa214a6b4aed8dbd1d38bcecbdfe3b7d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_bindings.py",
+      "bytes": 22245,
+      "sha256": "587dfcb5741f61fd8e6fd6404f94024fbe4e6e5b1d6d049d7662fc63d0781999"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_constant_buffer_eh.py",
+      "bytes": 6867,
+      "sha256": "b6a1260d9788bd698e092d79d340ba2f0ac6575d072ea0caf1bf6a15874e56f4"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_buffers_recovery.py",
+      "bytes": 16306,
+      "sha256": "4a5718837982f0d682179c2302fb8893469b3656b24752b642e440992cc7ffb0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_pool_tools_behavior.py",
+      "bytes": 16926,
+      "sha256": "58ecc063ba8f206bd326da380c2cbfe3b00037fab67738aa17bfd139d3e0e23d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_runtime_startup.py",
+      "bytes": 22186,
+      "sha256": "b43b645c2ff40f529ff0d3248c02236fa17fc43d31aff6a694b714fc305f1e93"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_type_contracts.py",
+      "bytes": 37495,
+      "sha256": "e86caec0a280c492feab04ecee6153c995bc03673e0d7118d7f79d13c6eb7235"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_metadata107.py",
+      "bytes": 23121,
+      "sha256": "e78f11bfc91f0953bf21d9eef02ee29e75f1415884fee910b35a2dbcc964249d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_registration.py",
+      "bytes": 18592,
+      "sha256": "51764729135a1c3a272e3adbee81d0c9243bee5fc9015e0d1a9da842e0b6fd6c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-constant-buffer\\native\\bodies.json",
+      "bytes": 2676487,
+      "sha256": "7761e242aa0e1f0638136500b453b29022c494c37e20ae61922cd10f65f75eff"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-constant-buffer\\native\\call-bindings.json",
+      "bytes": 52766,
+      "sha256": "e39bd3f258a28bdbe4c82e5de04a2f563e28c38592f8ea9bf1a517d1c8a1cfae"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-constant-buffer\\native\\unity-icall-wrappers\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-constant-buffer\\native\\sdk-hashset\\read-hashset.ps1",
+      "bytes": 1351,
+      "sha256": "b3399b61d3d13ce284755ddce912df9551056b9bd5f97c656b21f812e37f266a"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-constant-buffer\\native\\sdk-hashset\\sdk-hashset-il.json",
+      "bytes": 7370,
+      "sha256": "e68a51daa6886af02eeed014d9fbe2dae3dfb503388d7ff3575f5f2cc02e4519"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-constant-buffer\\native\\eh\\184082A00\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-constant-buffer\\native\\eh\\184083840\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-constant-buffer\\native\\eh\\184084660\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-constant-buffer\\native\\eh\\1840856E0\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-constant-buffer\\native\\eh\\184086740\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-constant-buffer\\native\\eh\\184087570\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-constant-buffer\\native\\eh\\184088390\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-constant-buffer\\native\\eh\\184089220\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    }
+  ],
+  "currentRawRangesChecked": 221,
+  "inputConsistency": "All permanent inputs, including original PE/metadata/registration, readers/EH/headers, original DummyDLL/Cecil/Iced, contract template, Prepare and raw/derived annotations, source/project/fixtures and inspected SDK CoreLib are hashed before native collection and rechecked after all managed/contract checks. Retained native/metadata ranges and generated helper outputs are separately rechecked.",
+  "reviewDecisions": [
+    "IsValid checks only the managed GPU-buffer reference. Data always copies CPU array element0 first, then uploads the array only if that reference exists. Disposed CPU writes remain valid.",
+    "Private construction allocates both HashSets then one CPU element. Public construction defaults only a null name to typeof(T).Name, stores original SizeOf<T> stride, allocates Constant target512/count1, sets GPU name, stores name/flags, resolves nameID, then invokes Data setter. No extra failure cleanup is introduced.",
+    "Original serialized constructor defaults preserve null name and flags0 despite omitted DummyDLL Constant rows. Source emits those exact defaults while preserving parameter flags0x1010.",
+    "Open reads actual graphics-buffer usageFlags and locks one element only for exact LockBufferForWrite equality, otherwise returns default NativeArray. Close unconditionally requests UnlockBufferAfterWrite<T>(1). Neither adds ThrowIfDisposed.",
+    "Binding calls ThrowIfDisposed first. Material/compute registrations occur before external API invocation, even for null/duplicate values; global usage marks true only after successful command binding.",
+    "Material unbind removes tracking before external null-buffer binding; compute unbind does likewise, and the original registered Unity wrapper rejects its null GraphicsBuffer with ArgumentNullException(buffer). Command unbind gates on usedGlobal without clearing it; block unbind always invokes the external API.",
+    "Clear zeros CPU data, enumerates materials and skips Unity-null/destroyed entries, then clears both tracking sets. It does not individually unbind compute shaders or upload zero CPU data. Global clear queries actual GPU stride after sets clear, then resets usedGlobal only after the API succeeds.",
+    "Dispose checks reference validity, calls Clear, disposes GPU, then nulls the reference. Clear/dispose failures preserve earlier effects and keep the reference for subsequent attempts.",
+    "Eight registered Clear variants retain FH4 wrapper/thread-abort catches, IP states, continuations and cleanup action. Seven opaque ICALL keys are independently associated with original registered Unity wrapper instructions and metadata identities.",
+    "Original HashSet mutation/version helpers and installed SDK Remove/Clear IL are retained separately. Host BCL equality/enumeration and external reentrancy/concurrency equivalence are not claimed; no new source fields or runtime-private reflection is introduced.",
+    "Generic field-offset navigation placeholders remain unchanged. Seven concrete folded strides bind original value-type size records; the universal-sharing placeholder is explicitly distinct and resolves actual SizeOf<T> through RGCTX."
+  ],
+  "limitations": [
+    "No original native/client code or GPU operations execute. Recording fixtures establish selected source call/state/exception order, not external engine, GPU, driver, resource-handle, native array safety or allocator behavior.",
+    "Fixture exceptions are injected boundary failures; they do not assert additional real engine callback/reentrancy behavior. Concurrent or external mutation of tracking sets, SDK-versus-Mono HashSet enumeration details and collection ordering are not verified as equivalent.",
+    "Unity truthiness fixture covers null/destroyed material filtering only; complete native object lifetime and identity semantics remain external.",
+    "The generic constraint remains struct, including potentially managed-reference-containing structs. External SizeOf, graphics upload validity and unsupported layouts are not reimplemented.",
+    "Complete type coverage is limited to ConstantBuffer<T>; no neighboring collection, rendering pipeline or whole-assembly completion is claimed."
+  ]
+}

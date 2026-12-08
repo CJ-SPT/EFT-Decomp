@@ -108,6 +108,13 @@ def collect():
             item={'methodIndex':mi,**m,'tokenHex':f"0x{m['token']:08X}",
                 'returnTypeContract':c.describe_type(m['returnType']),
                 'parameters':[{**p,'typeContract':c.describe_type(p['typeIndex'])} for p in method_parameters(c.tables['parameters'],m)]}
+            defaults={row['parameterIndex']:row for row in c.tables['parameterDefaultValues']}
+            for local,p in enumerate(item['parameters']):
+                parameter_index=m['parameterStart']+local;p['parameterIndex']=parameter_index
+                if parameter_index in defaults:
+                    row=defaults[parameter_index]
+                    if row['dataIndex']!=-1:raise ValueError('Unexpected nonnull VolumeSystem parameter default')
+                    p['default']={**row,'value':None,'encoding':'kDefaultValueIndexNull'}
             tm.append(item);methods[mi]=item
         declarations.append({'typeDefinitionIndex':ti,**t,'fields':fields,'methods':tm})
     mappings,_=collect_registrations(pe,c,reg,set(methods))

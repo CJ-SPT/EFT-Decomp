@@ -15,13 +15,13 @@
   },
   "nativeEvidence": {
     "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-volume-system-native.json",
-    "bytes": 903462,
-    "sha256": "69c26d94982a0332b4e316e0274e2807946d6c1cd795e8ef4eab16c3d8df6277"
+    "bytes": 904507,
+    "sha256": "93726395352b0bbacf203ed45f8cbfd5959f9be63078a42113d2d556bc1738b1"
   },
   "proofTool": {
     "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_volume_system_recovery.py",
-    "bytes": 29231,
-    "sha256": "fad8500a871eb44e0ec7a9683ed041bd74de27d23b59c914e64aa97a0c8d6953"
+    "bytes": 30909,
+    "sha256": "48dcd892985e3e48707f71ac3a34aac7e896ab43ed36fdb840a792a4e166e727"
   },
   "methods": [
     {
@@ -344,7 +344,7 @@
       "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
       "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
       "method": ".ctor",
-      "signature": "[Address(RVA = \"0x4B47350\", Offset = \"0x4B45D50\", VA = \"0x184B47350\")]\n    public RenderStackVolumeSystem([Optional] Transform source)",
+      "signature": "[Address(RVA = \"0x4B47350\", Offset = \"0x4B45D50\", VA = \"0x184B47350\")]\n    public RenderStackVolumeSystem(Transform source = null)",
       "nativeRvas": [
         "0x4B47350"
       ],
@@ -928,7 +928,7 @@
   "sourceFiles": [
     {
       "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
-      "sha256": "28f22938df57b04dc2e37bdd1ae143cb948734fee0237a2e8fdaca0bfd948b27"
+      "sha256": "466d092dcb230b13922b41809bfcbb1bd1439df9503896490d8de791ae47bca7"
     }
   ],
   "reviewedTypes": [
@@ -957,8 +957,8 @@
     "nativeFieldOffsetsChecked": 30,
     "retainedContracts": {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-volume-system\\final\\selected-contracts.json",
-      "bytes": 161304,
-      "sha256": "91c2560d26b9d939fdf4d7d70fefdb91a574578d95d164c600f16c9eb24c5944"
+      "bytes": 161305,
+      "sha256": "cc1b04ba71df7cb05e1a022fe586c509299b12532bc197e72044e398bf280991"
     },
     "readerTemplate": {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
@@ -982,8 +982,8 @@
     },
     "verifierAssembly": {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackVolumeSystem\\Release\\net9.0\\GameAssembly.RenderStackVolumeSystem.Verification.dll",
-      "bytes": 49152,
-      "sha256": "1d8de35c466134015fd774b374a9e3083a465650d92bbfb31d224ce49efcdc38"
+      "bytes": 50176,
+      "sha256": "ce6e65bed118f66baf51b0d73b2960949091836fdfadfa4ca831b4507f3f7d5f"
     },
     "privateFieldNameRepresentations": [
       {
@@ -1011,14 +1011,23 @@
         "scope": "Preexisting private compiler event field spelling; original field Token association retained."
       }
     ],
-    "orphanOptionalDefaultFlag": {
+    "nativeMetadataDefaultRepair": {
       "methodToken": "0x06000F75",
+      "parameterToken": "0x08000896",
       "parameter": "source",
+      "nativeDefault": {
+        "parameterIndex": 99027,
+        "typeIndex": 69936,
+        "dataIndex": -1,
+        "value": null,
+        "encoding": "kDefaultValueIndexNull"
+      },
       "originalFlags": "0x1010",
-      "sourceFlags": "0x0010",
-      "originalConstantPresent": false,
-      "sourceConstantPresent": false,
-      "reason": "Original DummyDll has Optional|HasDefault without a Constant row. Existing [Optional] source preserves omission semantics; only orphan HasDefault is ignored in this one exact parameter comparison."
+      "sourceFlags": "0x1010",
+      "originalDummyConstantPresent": false,
+      "nativeMetadataDefaultPresent": true,
+      "sourceConstantPresent": true,
+      "reason": "Original serialized metadata proves an explicit null default. DummyDll omitted its Constant row; only this exact original comparison row is restored from native metadata, while source emits source=null and preserves flags0x1010."
     },
     "staticInitialization": "Original and reconstructed complete type retain exact BeforeFieldInit flag. Implicit compiler .cctor is bound by its unique exact original logical signature and exact2marker assignments/7ILinstructions.",
     "flagsAndAttributesCompared": true,
@@ -1042,6 +1051,10 @@
       {
         "mutation": "field flags",
         "status": "rejected"
+      },
+      {
+        "mutation": "constructor default",
+        "status": "rejected"
       }
     ]
   },
@@ -1051,21 +1064,21 @@
       {
         "configuration": "Release",
         "status": "passed",
-        "checks": 178,
+        "checks": 182,
         "log": {
           "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-volume-system\\final\\Release.log",
           "bytes": 41,
-          "sha256": "73b1adfe77a5092c72d47f87e1357b259782d6995e7e01ef70fc3987d88e52f4"
+          "sha256": "007d3da92df8de44891492d6cc7d89769735163c6172f2688b9cdb6524872042"
         }
       },
       {
         "configuration": "Debug",
         "status": "passed",
-        "checks": 178,
+        "checks": 182,
         "log": {
           "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-volume-system\\final\\Debug.log",
           "bytes": 41,
-          "sha256": "73b1adfe77a5092c72d47f87e1357b259782d6995e7e01ef70fc3987d88e52f4"
+          "sha256": "007d3da92df8de44891492d6cc7d89769735163c6172f2688b9cdb6524872042"
         }
       }
     ],
@@ -1074,8 +1087,8 @@
   "verificationInputs": [
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\RenderStackVolumeSystem.cs",
-      "bytes": 30544,
-      "sha256": "28f22938df57b04dc2e37bdd1ae143cb948734fee0237a2e8fdaca0bfd948b27"
+      "bytes": 30502,
+      "sha256": "466d092dcb230b13922b41809bfcbb1bd1439df9503896490d8de791ae47bca7"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-volume-system\\VerifyRenderStackVolumeSystem.csproj",
@@ -1084,8 +1097,8 @@
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-volume-system\\Program.cs",
-      "bytes": 29100,
-      "sha256": "64eb60078f3568acb7b28fe31cb654c5f572def7ae925f013cefed5a0211e109"
+      "bytes": 29758,
+      "sha256": "a3fe6a40acba9136970f592cfe7da856e7d93cb26e228a3f42a1f50ce93d8fd7"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-volume-system\\Fixtures.cs",
@@ -1099,8 +1112,8 @@
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_volume_system_recovery.py",
-      "bytes": 29231,
-      "sha256": "fad8500a871eb44e0ec7a9683ed041bd74de27d23b59c914e64aa97a0c8d6953"
+      "bytes": 30909,
+      "sha256": "48dcd892985e3e48707f71ac3a34aac7e896ab43ed36fdb840a792a4e166e727"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_choice_time_recovery.py",
@@ -1149,8 +1162,8 @@
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_volume_system.py",
-      "bytes": 28684,
-      "sha256": "d4dd1955b9291350d55bc29bf2d07a5bbf88c6dc090b08f36b31e8b684180664"
+      "bytes": 29240,
+      "sha256": "590bb789f9c4413b61d452591eabd09180a8fb45883ddf9edfd552a4780dcfce"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_volume_system_eh.py",
@@ -1159,8 +1172,8 @@
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_bindings.py",
-      "bytes": 21459,
-      "sha256": "4596239f1755f88aef959719d3fe959e22f6862d21cc8a977e55ed8d191aa312"
+      "bytes": 22245,
+      "sha256": "587dfcb5741f61fd8e6fd6404f94024fbe4e6e5b1d6d049d7662fc63d0781999"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_buffers_recovery.py",
@@ -1251,8 +1264,8 @@
   "nativeReaderInputsAfterCollectRechecked": [
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_volume_system.py",
-      "bytes": 28684,
-      "sha256": "d4dd1955b9291350d55bc29bf2d07a5bbf88c6dc090b08f36b31e8b684180664"
+      "bytes": 29240,
+      "sha256": "590bb789f9c4413b61d452591eabd09180a8fb45883ddf9edfd552a4780dcfce"
     },
     {
       "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
@@ -1286,8 +1299,8 @@
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_bindings.py",
-      "bytes": 21459,
-      "sha256": "4596239f1755f88aef959719d3fe959e22f6862d21cc8a977e55ed8d191aa312"
+      "bytes": 22245,
+      "sha256": "587dfcb5741f61fd8e6fd6404f94024fbe4e6e5b1d6d049d7662fc63d0781999"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_volume_system_eh.py",
@@ -1337,11 +1350,12 @@
     "Build installs a newly constructed PropertySet before full compilation, always disposes the previous set in finally, and retains earlier mutations on failure. The properties-only branch reuses spatial ranges. Prepare and final flag commits precede BuildComplete.",
     "Dispose marks disposed first, detaches camera callbacks, disposes spatial/query, unregisters volumes backwards, clears global and player callbacks, then disposes properties/errors and invokes Disposed before clearing events. Failure prevents retries and later cleanup.",
     "Original FH4 regions retain profiler/property cleanup actions, exact catch RTTI, handler funclets, IP states and continuations. Typed wrapper/native-thread-abort handlers implement C# cleanup propagation, not additional invented recovery catches.",
-    "Explicit source .cctor scaffold was converted to static field initializers to preserve original BeforeFieldInit. Its original token/address remain a clear provenance comment; compiler-generated method is independently signature/IL bound."
+    "Explicit source .cctor scaffold was converted to static field initializers to preserve original BeforeFieldInit. Its original token/address remain a clear provenance comment; compiler-generated method is independently signature/IL bound.",
+    "Original constructor source parameter has explicit metadata null default (parameterIndex99027,dataIndex-1). Source emits source=null and keeps Optional|HasDefault0x1010; only the missing DummyDll Constant comparison row is restored from this exact native default."
   ],
   "limitations": [
     "Original native/client code is inspected statically and never loaded or executed.",
-    "The178focused checks exercise actual System orchestration with recording boundaries. Full Unity/RenderStack integration, rendering, jobs, allocators, native object lifetime and external profiler behavior are not established.",
+    "Focused checks exercise actual System orchestration with recording boundaries. Full Unity/RenderStack integration, rendering, jobs, allocators, native object lifetime and external profiler behavior are not established.",
     "Unity object truth/equality fixture models selected live/destroyed/null cases only; it does not establish native object identities, instance-ID reuse or engine lifecycle behavior.",
     "The separate PropertySet/SpatialData/BlendQuery algorithms are identified boundaries here; their prior proofs remain independent, and this verifier does not claim full integrated pipeline equivalence.",
     "Complete type coverage also depends on the3existing accessor proofs. No whole-assembly completion or client execution is claimed."

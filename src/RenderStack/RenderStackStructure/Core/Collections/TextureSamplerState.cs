@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// REVIEWED GAME SOURCE. Native-backed texture list storage, descriptors and sampling.
+// Evidence: evidence/renderstack-texture-lists-recovery.json and renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -46,13 +46,27 @@ internal readonly struct TextureSamplerState
         float mipMapBias
     )
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001AEC token=0x6001AEC RVA=0x4A96BB0");
+        // Reimplemented token=0x06001AEC nativeRVA=0x4A96BB0.
+        // Evidence: evidence/renderstack-texture-lists-native.json.
+        Filter = filter;
+        WrapU = wrapU;
+        WrapV = wrapV;
+        WrapW = wrapW;
+        AnisoLevel = anisoLevel;
+        MipMapBias = mipMapBias;
     }
 
     [Token(Token = "0x6001AED")]
     [Address(RVA = "0x4A96BE0", Offset = "0x4A955E0", VA = "0x184A96BE0")]
     public void Apply(Texture texture)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001AED token=0x6001AED RVA=0x4A96BE0");
+        // Reimplemented token=0x06001AED nativeRVA=0x4A96BE0.
+        // Evidence: evidence/renderstack-texture-lists-native.json.
+        texture.filterMode = Filter;
+        texture.wrapModeU = WrapU;
+        texture.wrapModeV = WrapV;
+        texture.wrapModeW = WrapW;
+        texture.anisoLevel = AnisoLevel;
+        texture.mipMapBias = MipMapBias;
     }
 }

@@ -16,29 +16,29 @@
   },
   "nativeEvidence": {
     "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-volume-components-native.json",
-    "bytes": 718431,
-    "sha256": "4cedc407f6c6ed5d1948ea70f5a2960723fadbcc57ba0358a18321ae24e3971e"
+    "bytes": 721039,
+    "sha256": "6b6373473cf710262efde9ea501c1107fe78e4ff2fb44882a900f959baab3e10"
   },
   "proofTool": {
     "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_volume_components_recovery.py",
-    "bytes": 18507,
-    "sha256": "9d6de91fd9c00e6c4330440f7211a4447285a1e03bd6860183efe8a7b307efae"
+    "bytes": 19162,
+    "sha256": "84367fb33fe50cc5bdb12fbb2428a685daaa33f980caaa345b5860e8b6b3a226"
   },
   "sourcePublisher": {
     "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_volume_components_source.py",
-    "bytes": 7455,
-    "sha256": "ac8b55de68fcd5aa44a9d512dfd5eb0512759a41da41fb45d4ec5b9dd4f1b29d"
+    "bytes": 7663,
+    "sha256": "17621d6846cd69256b3554702e3fedabe61531985c0bcbe5097bda2fc0e9245d"
   },
   "verificationInputs": [
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_volume_components_recovery.py",
-      "bytes": 18507,
-      "sha256": "9d6de91fd9c00e6c4330440f7211a4447285a1e03bd6860183efe8a7b307efae"
+      "bytes": 19162,
+      "sha256": "84367fb33fe50cc5bdb12fbb2428a685daaa33f980caaa345b5860e8b6b3a226"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_volume_components_source.py",
-      "bytes": 7455,
-      "sha256": "ac8b55de68fcd5aa44a9d512dfd5eb0512759a41da41fb45d4ec5b9dd4f1b29d"
+      "bytes": 7663,
+      "sha256": "17621d6846cd69256b3554702e3fedabe61531985c0bcbe5097bda2fc0e9245d"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-volume-components\\VerifyRenderStackVolumeComponents.csproj",
@@ -52,8 +52,8 @@
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-volume-components\\Program.cs",
-      "bytes": 16500,
-      "sha256": "7760e61d6bae6a9642711d37e522dbb3e39d64919186fe8006bb4cbb1025b05b"
+      "bytes": 17746,
+      "sha256": "c86a287924421f267b1aa4563019cda9027b4e9b3b4c97c0a4c7e9fa89c51952"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
@@ -87,8 +87,8 @@
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\RenderStackVolumeZone.cs",
-      "bytes": 17077,
-      "sha256": "08f413f696e2e85370b2c2d9bf738773b15fe020ca51afdce4868f0fa3cc30f5"
+      "bytes": 17069,
+      "sha256": "418359c7741210a712f7d4201b8d682222dc4771216f6bb29b600153c485baa3"
     }
   ],
   "methods": [
@@ -378,7 +378,7 @@
       "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeZone",
       "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeZone.cs",
       "method": "Bind",
-      "signature": "[Address(RVA = \"0x4B4A780\", Offset = \"0x4B49180\", VA = \"0x184B4A780\")]\n    public void Bind([Optional] RenderStackVolume excluded)",
+      "signature": "[Address(RVA = \"0x4B4A780\", Offset = \"0x4B49180\", VA = \"0x184B4A780\")]\n    public void Bind(RenderStackVolume excluded = null)",
       "nativeRva": "0x4B4A780",
       "nativeBodies": [
         {
@@ -656,7 +656,7 @@
       "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeZone",
       "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeZone.cs",
       "method": "FindVolume",
-      "signature": "[Address(RVA = \"0x4B4B2B0\", Offset = \"0x4B49CB0\", VA = \"0x184B4B2B0\")]\n    private RenderStackVolume FindVolume([Optional] RenderStackVolume excluded)",
+      "signature": "[Address(RVA = \"0x4B4B2B0\", Offset = \"0x4B49CB0\", VA = \"0x184B4B2B0\")]\n    private RenderStackVolume FindVolume(RenderStackVolume excluded = null)",
       "nativeRva": "0x4B4B2B0",
       "nativeBodies": [
         {
@@ -785,8 +785,8 @@
     {
       "file": "RenderStackStructure/Volumes/RenderStackVolumeZone.cs",
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\RenderStackVolumeZone.cs",
-      "bytes": 17077,
-      "sha256": "08f413f696e2e85370b2c2d9bf738773b15fe020ca51afdce4868f0fa3cc30f5"
+      "bytes": 17069,
+      "sha256": "418359c7741210a712f7d4201b8d682222dc4771216f6bb29b600153c485baa3"
     }
   ],
   "reviewedTypes": [
@@ -844,22 +844,22 @@
     "runs": [
       {
         "configuration": "Release",
-        "checks": 262,
+        "checks": 267,
         "status": "passed",
         "log": {
           "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-volume-components\\final\\Release-verification.log",
           "bytes": 53,
-          "sha256": "e6ecd4039386097147b6f3c69bcd9cdfd7b319a2ce4fa05b3dedadcb8708fb3e"
+          "sha256": "b05518c290724c9b23b292c02d79088091d36e306093c138ba09043e7f796620"
         }
       },
       {
         "configuration": "Debug",
-        "checks": 262,
+        "checks": 267,
         "status": "passed",
         "log": {
           "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-volume-components\\final\\Debug-verification.log",
           "bytes": 53,
-          "sha256": "e6ecd4039386097147b6f3c69bcd9cdfd7b319a2ce4fa05b3dedadcb8708fb3e"
+          "sha256": "b05518c290724c9b23b292c02d79088091d36e306093c138ba09043e7f796620"
         }
       }
     ],
@@ -871,8 +871,8 @@
       },
       {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-volume-components\\Program.cs",
-        "bytes": 16500,
-        "sha256": "7760e61d6bae6a9642711d37e522dbb3e39d64919186fe8006bb4cbb1025b05b"
+        "bytes": 17746,
+        "sha256": "c86a287924421f267b1aa4563019cda9027b4e9b3b4c97c0a4c7e9fa89c51952"
       },
       {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-volume-components\\Fixtures.cs",
@@ -889,8 +889,8 @@
     "methods": 32,
     "details": {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-volume-components\\final\\selected-contracts.json",
-      "bytes": 98571,
-      "sha256": "d19bb48b24fc37254e23b1fb584e083a51cc39948e18a41fc4000f7da5252fb6"
+      "bytes": 98573,
+      "sha256": "cdab54a01f9f7f4267c840a1140ee63de485e1b4ff1b029e42efb148ea840fe0"
     },
     "readerTemplate": {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
@@ -902,7 +902,7 @@
       "bytes": 3429,
       "sha256": "bb3fad177bc0849b01af2eb777ba2d50799f9521f2f1518a25cf2a017cf4c1d3"
     },
-    "comparison": "Original DummyDll declarations independently compared through Mono.Cecil: logical names, parent, type/member/implementation flags, fields/constants, properties/events/accessors, parameter flags/names/defaults, constraints and all non-annotation attribute constructor signatures and raw blobs. Compiler physical tokens, bodies and method order are excluded; only the four exact documented C# representation aliases are normalized.",
+    "comparison": "Original DummyDll declarations independently compared through Mono.Cecil: logical names, parent, type/member/implementation flags, fields/constants, properties/events/accessors, parameter flags/names/defaults, constraints and all non-annotation attribute constructor signatures and raw blobs. Compiler physical tokens, bodies and method order are excluded. Only two exact private event-field aliases and two metadata-backed missing DummyDll Constant rows are represented differently; no flags are normalized.",
     "exactRepresentationAliases": [
       {
         "kind": "fieldName",
@@ -919,22 +919,34 @@
         "reason": "Original metadata gives the event and its compiler-generated private backing field the same name, which C# cannot declare. Only these two private field names are aliased; flags/types/attributes remain exact."
       },
       {
-        "kind": "orphanParameterHasDefault",
+        "kind": "metadataBackedDummyConstantRepair",
         "method": "System.Void RenderStackStructure.Volumes.RenderStackVolumeZone::Bind(RenderStackStructure.Volumes.RenderStackVolume)",
         "parameter": "excluded",
         "originalFlags": 4112,
-        "sourceFlags": 16,
-        "hasConstant": false,
-        "reason": "DummyDll has Optional|HasDefault with no Constant row. C# Optional reproduces optional omission while preserving the lack of a value; only the orphan HasDefault bit is normalized."
+        "sourceFlags": 4112,
+        "metadataDefault": {
+          "parameterIndex": 99042,
+          "typeIndex": 64493,
+          "dataIndex": -1,
+          "value": null,
+          "interpretation": "Original metadata explicitly encodes null default with dataIndex -1."
+        },
+        "reason": "Original metadata row dataIndex -1 explicitly encodes null. Only DummyDll missing Constant presence is repaired; flags and null value remain exact. Source uses = null, preserving reflection/default binder behavior."
       },
       {
-        "kind": "orphanParameterHasDefault",
+        "kind": "metadataBackedDummyConstantRepair",
         "method": "RenderStackStructure.Volumes.RenderStackVolume RenderStackStructure.Volumes.RenderStackVolumeZone::FindVolume(RenderStackStructure.Volumes.RenderStackVolume)",
         "parameter": "excluded",
         "originalFlags": 4112,
-        "sourceFlags": 16,
-        "hasConstant": false,
-        "reason": "DummyDll has Optional|HasDefault with no Constant row. C# Optional reproduces optional omission while preserving the lack of a value; only the orphan HasDefault bit is normalized."
+        "sourceFlags": 4112,
+        "metadataDefault": {
+          "parameterIndex": 99054,
+          "typeIndex": 64493,
+          "dataIndex": -1,
+          "value": null,
+          "interpretation": "Original metadata explicitly encodes null default with dataIndex -1."
+        },
+        "reason": "Original metadata row dataIndex -1 explicitly encodes null. Only DummyDll missing Constant presence is repaired; flags and null value remain exact. Source uses = null, preserving reflection/default binder behavior."
       }
     ],
     "nativeInstanceFieldOffsetsChecked": 7

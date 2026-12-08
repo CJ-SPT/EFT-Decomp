@@ -90,6 +90,7 @@ def collect():
     image=next(i for i in c.meta['images'] if i['name']=='RenderStack.dll')
     declarations=[]
     methods={}
+    parameter_defaults={row['parameterIndex']:row for row in c.tables['parameterDefaultValues']}
     for ti in range(image['typeStart'],image['typeStart']+image['typeCount']):
         t=c.tables['typeDefinitions'][ti]
         if t['token'] not in {0x02000250,0x02000253}:continue
@@ -103,7 +104,14 @@ def collect():
             if m['token'] not in {*range(0x0600101F, 0x06001023), *range(0x06001039, 0x06001044)}:continue
             item={'methodIndex':mi,**m,'tokenHex':f"0x{m['token']:08X}",
                 'returnTypeContract':c.describe_type(m['returnType']),
-                'parameters':[{**p,'typeContract':c.describe_type(p['typeIndex'])} for p in method_parameters(c.tables['parameters'],m)]}
+                'parameters':[{'parameterIndex':m['parameterStart']+local,**p,'typeContract':c.describe_type(p['typeIndex'])}
+                    for local,p in enumerate(method_parameters(c.tables['parameters'],m))]}
+            for parameter in item['parameters']:
+                default=parameter_defaults.get(parameter['parameterIndex'])
+                if default is not None:
+                    if default['dataIndex']!=-1:raise ValueError('Selected binding default needs an explicit nonnull decoder')
+                    parameter['metadataDefault']={**default,'typeContract':c.describe_type(default['typeIndex']),'value':None,
+                        'interpretation':'Original metadata dataIndex -1 explicitly encodes null; default type has ordinary attrs while parameter type carries Optional|HasDefault.'}
             tm.append(item);methods[mi]=item
         declarations.append({'typeDefinitionIndex':ti,**t,'fields':fields,'methods':tm})
     mappings,_=collect_registrations(pe,c,reg,set(methods))

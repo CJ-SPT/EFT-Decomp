@@ -305,6 +305,10 @@ internal static class Program
 
     private static void RegistrationAndLifecycle()
     {
+        ParameterInfo excluded = typeof(RenderStackVolume)
+            .GetMethod("BindZones", BindingFlags.Instance | BindingFlags.NonPublic)
+            .GetParameters()[0];
+        Check(excluded.IsOptional && excluded.HasDefaultValue && excluded.DefaultValue is null, "metadata explicit null default restored");
         RenderStackVolume volume = new RenderStackVolume();
         List<string> trace = new List<string>();
         RenderStackVolumeSystem old = new RenderStackVolumeSystem(),
@@ -388,6 +392,9 @@ internal static class Program
         };
         b.Binding = _ => trace.Add("bind-b");
         volume.Children = new[] { a, b };
+        Call(volume, "BindZones", Type.Missing);
+        Check(trace.SequenceEqual(new[] { "find-a", "bind-a", "find-b", "bind-b" }), "optional binder uses original null default");
+        trace.Clear();
         volume.Add(a);
         volume.Add(b);
         Action enabled = () => trace.Add("enabled");

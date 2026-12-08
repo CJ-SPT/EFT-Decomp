@@ -282,6 +282,7 @@ internal static unsafe class Program
         try
         {
             BurstCompiler.IsEnabled = false;
+            Defaults();
             Search();
             Updates();
             Scheduling();
@@ -292,5 +293,45 @@ internal static unsafe class Program
         {
             FixtureLog.Release();
         }
+    }
+
+    private static void Defaults()
+    {
+        ConstructorInfo ctor = typeof(FastBoundingSearch).GetConstructors().Single();
+        ParameterInfo[] parameters = ctor.GetParameters();
+        Check(
+            parameters[1].IsOptional && parameters[1].HasDefaultValue && parameters[1].DefaultValue.Equals(false),
+            "original inverse default"
+        );
+        Check(
+            parameters[2].IsOptional && parameters[2].HasDefaultValue && parameters[2].DefaultValue.Equals(Allocator.Persistent),
+            "original allocator default"
+        );
+        Check((int)parameters[1].Attributes == 0x1010 && (int)parameters[2].Attributes == 0x1010, "constructor Optional HasDefault flags");
+        MethodInfo schedule = typeof(FastBoundingSearch).GetMethod("ScheduleFind");
+        ParameterInfo dependency = schedule.GetParameters()[1];
+        Check(
+            dependency.IsOptional && dependency.HasDefaultValue && dependency.DefaultValue == null && (int)dependency.Attributes == 0x1010,
+            "JobHandle default metadata and flags"
+        );
+        using FastBoundingSearch omitted = new FastBoundingSearch(1);
+        Check(
+            (Allocator)Field(omitted, "_allocator") == Allocator.Persistent && !(bool)Field(omitted, "_inverseLogic"),
+            "omitted constructor defaults execute"
+        );
+        JobHandle empty = omitted.ScheduleFind(default);
+        Check(Field(empty, "Pending") == null && omitted.HitsCount == 0, "omitted empty dependency is default JobHandle");
+        omitted.Add(new float3(-1, -1, -1), new float3(1, 1, 1));
+        JobHandle pending = omitted.ScheduleFind(default);
+        Check(Field(pending, "Pending") != null && omitted.HitsCount == 0, "omitted dependency schedules deferred managed work");
+        pending.Complete();
+        Check(omitted.HitsCount == 1 && omitted.GetResults()[0] == 0, "default dependency completes query");
+        using FastBoundingSearch reflected = (FastBoundingSearch)ctor.Invoke(new object[] { 1, Type.Missing, Type.Missing });
+        Check(
+            (Allocator)Field(reflected, "_allocator") == Allocator.Persistent && !(bool)Field(reflected, "_inverseLogic"),
+            "reflection binder consumes original constructor defaults"
+        );
+        JobHandle reflectedDefault = (JobHandle)schedule.Invoke(reflected, new object[] { default(float3), Type.Missing });
+        Check(Field(reflectedDefault, "Pending") == null, "reflection binder consumes original struct default");
     }
 }

@@ -1,0 +1,2557 @@
+{
+  "schemaVersion": 1,
+  "assembly": "RenderStack",
+  "status": "managed-verified",
+  "scope": "All32 GraphicsList/NativeArrayUtils methods; two complete logical type contracts with447 generic registrations and166 original entry graphs.",
+  "binary": {
+    "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+    "bytes": 129803232,
+    "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+  },
+  "metadata": {
+    "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+    "bytes": 26858220,
+    "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+  },
+  "nativeEvidence": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-graphics-list-native.json",
+    "bytes": 313173,
+    "sha256": "8186967e956db38e89f6f17562d39ae3487bc476c2a708badcbeb00bce051a44"
+  },
+  "proofTool": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_graphics_list_recovery.py",
+    "bytes": 24828,
+    "sha256": "c4386f2968bdc4bc0faec32e4dba71fdece2809fbb8f630b97de46e44edcc140"
+  },
+  "methods": [
+    {
+      "originalToken": "0x06001A60",
+      "dummyToken": "0x06001A60",
+      "methodIndex": 124577,
+      "typeDefinitionIndex": 20020,
+      "declaringType": "RenderStackStructure.Core.Collections.GraphicsList`1",
+      "method": ".ctor",
+      "sourceFile": "RenderStackStructure/Core/Collections/GraphicsList.cs",
+      "nativeRvas": [
+        "0x3167280",
+        "0x318F6A0",
+        "0x3190530"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x183167280",
+          "rva": "0x3167280",
+          "fileOffset": 51797120,
+          "endExclusive": "0x183167385",
+          "sha256": "8bb07860b080779f344cb91bbba868e9b79d7a18976d6ef05d5cc91eb19ce0ea",
+          "ownerEntryVA": "0x183167280"
+        },
+        {
+          "va": "0x18318F6A0",
+          "rva": "0x318F6A0",
+          "fileOffset": 51962016,
+          "endExclusive": "0x18318F6C5",
+          "sha256": "93ecefc4b53d74f47d5fa0b79d4654d965ac93760ddd477eaf75f8e0d52c7847",
+          "ownerEntryVA": "0x18318F6A0"
+        },
+        {
+          "va": "0x183190530",
+          "rva": "0x3190530",
+          "fileOffset": 51965744,
+          "endExclusive": "0x183190554",
+          "sha256": "aa8c4611a961259e5f910ab37f56f47c5d938abb3f69619a2b5f4cff898077a4",
+          "ownerEntryVA": "0x183190530"
+        }
+      ],
+      "body": "if (initialCapacity < 0)\n        {\n            throw new ArgumentOutOfRangeException(\"initialCapacity\");\n        }\n        _target = target;\n        _capacityStep = 0;\n        int capacity = unchecked(initialCapacity - 1);\n        capacity |= capacity >> 16;\n        capacity |= capacity >> 8;\n        capacity |= capacity >> 4;\n        capacity |= capacity >> 2;\n        capacity |= capacity >> 1;\n        _data = new T[unchecked(capacity + 1)];\n        _gpuCapacity = 0;",
+      "sourceBodyNormalizedSha256": "ede23833b588aa265886abb118c8382625d9e65e8229c449d7c66e6d30537b9a",
+      "sourceRepresentation": "Original attributed method body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A61",
+      "dummyToken": "0x06001A61",
+      "methodIndex": 124578,
+      "typeDefinitionIndex": 20020,
+      "declaringType": "RenderStackStructure.Core.Collections.GraphicsList`1",
+      "method": ".ctor",
+      "sourceFile": "RenderStackStructure/Core/Collections/GraphicsList.cs",
+      "nativeRvas": [
+        "0x3167390",
+        "0x31674AD",
+        "0x318F6D0",
+        "0x318F7FD"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x183167390",
+          "rva": "0x3167390",
+          "fileOffset": 51797392,
+          "endExclusive": "0x1831674AC",
+          "sha256": "9cac9cd33080d82144f9bd1c9aaddab17ecaf2fd7dabe1087f68d8095c6c44eb",
+          "ownerEntryVA": "0x183167390"
+        },
+        {
+          "va": "0x1831674AD",
+          "rva": "0x31674AD",
+          "fileOffset": 51797677,
+          "endExclusive": "0x1831674EB",
+          "sha256": "2d5b7ef038d3417ed4b8bb4a3a5a047427440d814e3c0ded79922fd4cb40f40f",
+          "ownerEntryVA": "0x183167390"
+        },
+        {
+          "va": "0x18318F6D0",
+          "rva": "0x318F6D0",
+          "fileOffset": 51962064,
+          "endExclusive": "0x18318F7FC",
+          "sha256": "04cd66f85c67d05ea9ffd832a7df597c4af7f2fac55f81583c087e04763f153d",
+          "ownerEntryVA": "0x18318F6D0"
+        },
+        {
+          "va": "0x18318F7FD",
+          "rva": "0x318F7FD",
+          "fileOffset": 51962365,
+          "endExclusive": "0x18318F83B",
+          "sha256": "ba844bdcdeb2f1ad7942ae782595e5cd28c3aa16a288de300871c52aeb5b1e00",
+          "ownerEntryVA": "0x18318F6D0"
+        }
+      ],
+      "body": "if (initialCapacity < 0)\n        {\n            throw new ArgumentOutOfRangeException(\"initialCapacity\");\n        }\n        if (capacityStep < 0)\n        {\n            throw new ArgumentOutOfRangeException(\"capacityStep\");\n        }\n        _target = target;\n        _capacityStep = capacityStep;\n        if (capacityStep > 0)\n        {\n            _data = new T[RoundCapacity(initialCapacity)];\n        }\n        else\n        {\n            int capacity = unchecked(initialCapacity - 1);\n            capacity |= capacity >> 16;\n            capacity |= capacity >> 8;\n            capacity |= capacity >> 4;\n            capacity |= capacity >> 2;\n            capacity |= capacity >> 1;\n            _data = new T[unchecked(capacity + 1)];\n        }\n        _gpuCapacity = 0;",
+      "sourceBodyNormalizedSha256": "d9e5d1292076610f180fbbfe12f8189070fc77b88bfbed088d0e61a73b3bd170",
+      "sourceRepresentation": "Original attributed method body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A62",
+      "dummyToken": "0x06001A62",
+      "methodIndex": 124579,
+      "typeDefinitionIndex": 20020,
+      "declaringType": "RenderStackStructure.Core.Collections.GraphicsList`1",
+      "method": "get_Count",
+      "sourceFile": "RenderStackStructure/Core/Collections/GraphicsList.cs",
+      "nativeRvas": [
+        "0x871A50"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x180871A50",
+          "rva": "0x871A50",
+          "fileOffset": 8848464,
+          "endExclusive": "0x180871A54",
+          "sha256": "4d8bbabf4078fb522f1b7e5fa9e993af5e9c941d53117c673ecfde3a5feca5c7",
+          "ownerEntryVA": "0x180871A50"
+        }
+      ],
+      "body": "return _count;",
+      "sourceBodyNormalizedSha256": "d7f4b3c5b16cab87d58b5d9413f87c62f8ccbc84247223f399afdc49b2950ceb",
+      "sourceRepresentation": "Original attributed method body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A63",
+      "dummyToken": "0x06001A63",
+      "methodIndex": 124580,
+      "typeDefinitionIndex": 20020,
+      "declaringType": "RenderStackStructure.Core.Collections.GraphicsList`1",
+      "method": "get_Capacity",
+      "sourceFile": "RenderStackStructure/Core/Collections/GraphicsList.cs",
+      "nativeRvas": [
+        "0xA98AD0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x180A98AD0",
+          "rva": "0xA98AD0",
+          "fileOffset": 11105488,
+          "endExclusive": "0x180A98AEB",
+          "sha256": "aee3bca815bc1e0a6122b77b4a6ab7aefe8decf33dbf55701396aada5e027fb0",
+          "ownerEntryVA": "0x180A98AD0"
+        }
+      ],
+      "body": "return _data.Length;",
+      "sourceBodyNormalizedSha256": "1e724e023671c7b7bc126c8d6cf7dcda9ae2fdd7d1922456de423b0cc07d3275",
+      "sourceRepresentation": "Original attributed method body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A64",
+      "dummyToken": "0x06001A64",
+      "methodIndex": 124581,
+      "typeDefinitionIndex": 20020,
+      "declaringType": "RenderStackStructure.Core.Collections.GraphicsList`1",
+      "method": "get_GpuCapacity",
+      "sourceFile": "RenderStackStructure/Core/Collections/GraphicsList.cs",
+      "nativeRvas": [
+        "0x75EB90"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x18075EB90",
+          "rva": "0x75EB90",
+          "fileOffset": 7722384,
+          "endExclusive": "0x18075EB94",
+          "sha256": "f9ab56c764100f6de974a6afa5ca5ea00146ab6bd602328393ec5e4228c34b90",
+          "ownerEntryVA": "0x18075EB90"
+        }
+      ],
+      "body": "return _gpuCapacity;",
+      "sourceBodyNormalizedSha256": "6a75a48416b2659d6c711a08eae84badf86bfbb945366a11e58ae5d521648e5a",
+      "sourceRepresentation": "Original attributed method body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A65",
+      "dummyToken": "0x06001A65",
+      "methodIndex": 124582,
+      "typeDefinitionIndex": 20020,
+      "declaringType": "RenderStackStructure.Core.Collections.GraphicsList`1",
+      "method": "get_Buffer",
+      "sourceFile": "RenderStackStructure/Core/Collections/GraphicsList.cs",
+      "nativeRvas": [
+        "0x710A10"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x180710A10",
+          "rva": "0x710A10",
+          "fileOffset": 7402512,
+          "endExclusive": "0x180710A15",
+          "sha256": "8dd1a729f135c61d0575a363385037834e1c6af6f857a82d4cfa05db2b7cdcc7",
+          "ownerEntryVA": "0x180710A10"
+        }
+      ],
+      "body": "return _buffer;",
+      "sourceBodyNormalizedSha256": "557a40e4e865379acd6a03d4f2e5cbf2fa5835f440c0a7cbc243bb0c9e580faa",
+      "sourceRepresentation": "Original attributed method body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A66",
+      "dummyToken": "0x06001A66",
+      "methodIndex": 124583,
+      "typeDefinitionIndex": 20020,
+      "declaringType": "RenderStackStructure.Core.Collections.GraphicsList`1",
+      "method": "get_Target",
+      "sourceFile": "RenderStackStructure/Core/Collections/GraphicsList.cs",
+      "nativeRvas": [
+        "0x804E20"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x180804E20",
+          "rva": "0x804E20",
+          "fileOffset": 8402976,
+          "endExclusive": "0x180804E24",
+          "sha256": "74032ad0e931f3c4730df99da43479f9f5315cc898c7c8614278631cb2c16a62",
+          "ownerEntryVA": "0x180804E20"
+        }
+      ],
+      "body": "return _target;",
+      "sourceBodyNormalizedSha256": "70beb140fa25f11a3a94695ebefc593bdbd1971c1aa8a923dad11e4fd771853c",
+      "sourceRepresentation": "Original attributed method body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A67",
+      "dummyToken": "0x06001A67",
+      "methodIndex": 124584,
+      "typeDefinitionIndex": 20020,
+      "declaringType": "RenderStackStructure.Core.Collections.GraphicsList`1",
+      "method": "get_Item",
+      "sourceFile": "RenderStackStructure/Core/Collections/GraphicsList.cs",
+      "nativeRvas": [
+        "0x31674F0",
+        "0x3168190",
+        "0x318D090",
+        "0x318D700",
+        "0x318DE60",
+        "0x318E580",
+        "0x318EBD0",
+        "0x318F840",
+        "0x3190780",
+        "0x3190FA0",
+        "0x31917A0",
+        "0x3191FB0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1831674F0",
+          "rva": "0x31674F0",
+          "fileOffset": 51797744,
+          "endExclusive": "0x183167544",
+          "sha256": "7e80b166e173e617b5b6253e9e0f5d60b08b8b338529a1283365ab9acc1f2276",
+          "ownerEntryVA": "0x1831674F0"
+        },
+        {
+          "va": "0x183168190",
+          "rva": "0x3168190",
+          "fileOffset": 51800976,
+          "endExclusive": "0x183168210",
+          "sha256": "f6c0e3ebbac3448fd749de39f6bac2aa2b088c71bc375eea4d4fe60b1c31762a",
+          "ownerEntryVA": "0x183168190"
+        },
+        {
+          "va": "0x18318D090",
+          "rva": "0x318D090",
+          "fileOffset": 51952272,
+          "endExclusive": "0x18318D0D3",
+          "sha256": "f405cbb54a29abfac9ccfb431238bb5386b21932b2166eb450e1b3020a494ae1",
+          "ownerEntryVA": "0x18318D090"
+        },
+        {
+          "va": "0x18318D700",
+          "rva": "0x318D700",
+          "fileOffset": 51953920,
+          "endExclusive": "0x18318D776",
+          "sha256": "26f8f3a69ee7ac5a205be463e8bf625592d81c4a0204390a64bc1ec3666c95da",
+          "ownerEntryVA": "0x18318D700"
+        },
+        {
+          "va": "0x18318DE60",
+          "rva": "0x318DE60",
+          "fileOffset": 51955808,
+          "endExclusive": "0x18318DE8C",
+          "sha256": "39bf26d05fd4660a5d5ded01d3afcc1c2fc821a8b9b2a7af98e2143c5caae1f5",
+          "ownerEntryVA": "0x18318DE60"
+        },
+        {
+          "va": "0x18318E580",
+          "rva": "0x318E580",
+          "fileOffset": 51957632,
+          "endExclusive": "0x18318E5B9",
+          "sha256": "8d77fa62a1dc347ccbbeb33a67cc8f94bb66c3d24408018bcaf49b3dd18ed284",
+          "ownerEntryVA": "0x18318E580"
+        },
+        {
+          "va": "0x18318EBD0",
+          "rva": "0x318EBD0",
+          "fileOffset": 51959248,
+          "endExclusive": "0x18318EC25",
+          "sha256": "7058c6875b56f004f1476927dfa3b90d98fb20abb6d3cc1c6749de51a5fc43e3",
+          "ownerEntryVA": "0x18318EBD0"
+        },
+        {
+          "va": "0x18318F840",
+          "rva": "0x318F840",
+          "fileOffset": 51962432,
+          "endExclusive": "0x18318F8F6",
+          "sha256": "82f36d06c9eaa901eac135f76c062d54be72bb5ceb4cdaebfa576d9ea0153eb0",
+          "ownerEntryVA": "0x18318F840"
+        },
+        {
+          "va": "0x183190780",
+          "rva": "0x3190780",
+          "fileOffset": 51966336,
+          "endExclusive": "0x1831907AC",
+          "sha256": "954f7d06a50eee9030dbed5b7c9cf660f1b84d69ae34896d58bf500cc93e207d",
+          "ownerEntryVA": "0x183190780"
+        },
+        {
+          "va": "0x183190FA0",
+          "rva": "0x3190FA0",
+          "fileOffset": 51968416,
+          "endExclusive": "0x183190FCC",
+          "sha256": "b4e4cbc83b399c1d3bec56c3f3e5a3cb62d821272f101721cd2a57b2b3e81dbc",
+          "ownerEntryVA": "0x183190FA0"
+        },
+        {
+          "va": "0x1831917A0",
+          "rva": "0x31917A0",
+          "fileOffset": 51970464,
+          "endExclusive": "0x1831917CC",
+          "sha256": "ca4a88f3509de7416eadfdd7372ac01299d747f10ad0784f59ea838a336cb48e",
+          "ownerEntryVA": "0x1831917A0"
+        },
+        {
+          "va": "0x183191FB0",
+          "rva": "0x3191FB0",
+          "fileOffset": 51972528,
+          "endExclusive": "0x183191FDC",
+          "sha256": "8c26f4523b9aeb413ba1c8ed9793263311c78b1a08d1da49b64c14b851aa4157",
+          "ownerEntryVA": "0x183191FB0"
+        }
+      ],
+      "body": "return _data[index];",
+      "sourceBodyNormalizedSha256": "cbf680b512403f677acc85424be4f93b19e0fb67dd12c2b3adf46d11bc47c2bc",
+      "sourceRepresentation": "Original attributed method body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A68",
+      "dummyToken": "0x06001A68",
+      "methodIndex": 124585,
+      "typeDefinitionIndex": 20020,
+      "declaringType": "RenderStackStructure.Core.Collections.GraphicsList`1",
+      "method": "set_Item",
+      "sourceFile": "RenderStackStructure/Core/Collections/GraphicsList.cs",
+      "nativeRvas": [
+        "0x3167550",
+        "0x3168210",
+        "0x318D0E0",
+        "0x318D780",
+        "0x318DE90",
+        "0x318E5C0",
+        "0x318EC30",
+        "0x318F900",
+        "0x31907B0",
+        "0x3190FD0",
+        "0x31917D0",
+        "0x3191FE0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x183167550",
+          "rva": "0x3167550",
+          "fileOffset": 51797840,
+          "endExclusive": "0x1831675BA",
+          "sha256": "850144077f2d843900d6b56c2cd8d4ffbfe88d2790ab3b44747d5819066b97f9",
+          "ownerEntryVA": "0x183167550"
+        },
+        {
+          "va": "0x183168210",
+          "rva": "0x3168210",
+          "fileOffset": 51801104,
+          "endExclusive": "0x1831682A6",
+          "sha256": "b3e8f9af0ff74b71c503ac6db525608470442ba1a20c8308e196822efafcb245",
+          "ownerEntryVA": "0x183168210"
+        },
+        {
+          "va": "0x18318D0E0",
+          "rva": "0x318D0E0",
+          "fileOffset": 51952352,
+          "endExclusive": "0x18318D13E",
+          "sha256": "9a2172bd66527e9b92d0f42dbf153f7d131aec7d31c2f56e390d6b3d5d680154",
+          "ownerEntryVA": "0x18318D0E0"
+        },
+        {
+          "va": "0x18318D780",
+          "rva": "0x318D780",
+          "fileOffset": 51954048,
+          "endExclusive": "0x18318D80C",
+          "sha256": "9ea90adfa560f05a39976669d930fbb91683b541df831bdec6077ee35fd3163e",
+          "ownerEntryVA": "0x18318D780"
+        },
+        {
+          "va": "0x18318DE90",
+          "rva": "0x318DE90",
+          "fileOffset": 51955856,
+          "endExclusive": "0x18318DF28",
+          "sha256": "340cc51a701f0a3315cff7a5b6e90c0e005d9514902603f66a974ac9a21770be",
+          "ownerEntryVA": "0x18318DE90"
+        },
+        {
+          "va": "0x18318E5C0",
+          "rva": "0x318E5C0",
+          "fileOffset": 51957696,
+          "endExclusive": "0x18318E613",
+          "sha256": "819d8d3c54d58fbec1b41e165c4dffc9c763052f906d696edaecf9cea31b6437",
+          "ownerEntryVA": "0x18318E5C0"
+        },
+        {
+          "va": "0x18318EC30",
+          "rva": "0x318EC30",
+          "fileOffset": 51959344,
+          "endExclusive": "0x18318ECA2",
+          "sha256": "5da6d038eda3534fe171501eea2afac49e817925f275d5c498ba4ad034346902",
+          "ownerEntryVA": "0x18318EC30"
+        },
+        {
+          "va": "0x18318F900",
+          "rva": "0x318F900",
+          "fileOffset": 51962624,
+          "endExclusive": "0x18318FA34",
+          "sha256": "c5e0cca66941cc7cd883f62bb13128e9986a960944d33fcc3fff309845ce910c",
+          "ownerEntryVA": "0x18318F900"
+        },
+        {
+          "va": "0x1831907B0",
+          "rva": "0x31907B0",
+          "fileOffset": 51966384,
+          "endExclusive": "0x183190888",
+          "sha256": "e7b4ebc4b562aa1f76ce48743bb04666c00f25d03638626a6168c50f15b4e235",
+          "ownerEntryVA": "0x1831907B0"
+        },
+        {
+          "va": "0x183190FD0",
+          "rva": "0x3190FD0",
+          "fileOffset": 51968464,
+          "endExclusive": "0x18319109F",
+          "sha256": "5857fc342eff833611c773686b9da4ea8bc8bec032da36d787f75fc1121d2223",
+          "ownerEntryVA": "0x183190FD0"
+        },
+        {
+          "va": "0x1831917D0",
+          "rva": "0x31917D0",
+          "fileOffset": 51970512,
+          "endExclusive": "0x1831918A2",
+          "sha256": "84654b61c07444d2ed4a414be6b6d6661cee8d49fb45847a95bbba6d96b6bc4a",
+          "ownerEntryVA": "0x1831917D0"
+        },
+        {
+          "va": "0x183191FE0",
+          "rva": "0x3191FE0",
+          "fileOffset": 51972576,
+          "endExclusive": "0x18319208C",
+          "sha256": "6a25c2ed79b16926694f7574e8ff2e742c1648718ab890247c9c579f994c2802",
+          "ownerEntryVA": "0x183191FE0"
+        }
+      ],
+      "body": "MarkChanged(index);\n            _data[index] = value;",
+      "sourceBodyNormalizedSha256": "3fb636941b642cc113609217d562d3ba7088a4bd33f3048eca0f9c8f7f709839",
+      "sourceRepresentation": "Original attributed method body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A69",
+      "dummyToken": "0x06001A69",
+      "methodIndex": 124586,
+      "typeDefinitionIndex": 20020,
+      "declaringType": "RenderStackStructure.Core.Collections.GraphicsList`1",
+      "method": "GetRef",
+      "sourceFile": "RenderStackStructure/Core/Collections/GraphicsList.cs",
+      "nativeRvas": [
+        "0x31675C0",
+        "0x31682B0",
+        "0x318D140",
+        "0x318D810",
+        "0x318DF30",
+        "0x318E620",
+        "0x318ECB0",
+        "0x318FA40",
+        "0x3190890",
+        "0x31910A0",
+        "0x31918B0",
+        "0x3192090"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1831675C0",
+          "rva": "0x31675C0",
+          "fileOffset": 51797952,
+          "endExclusive": "0x18316760F",
+          "sha256": "4bbe5c103dabe91d04ccd54d1dce173852d41cbfdaa78c6507f91a00bd5d2379",
+          "ownerEntryVA": "0x1831675C0"
+        },
+        {
+          "va": "0x1831682B0",
+          "rva": "0x31682B0",
+          "fileOffset": 51801264,
+          "endExclusive": "0x1831682FB",
+          "sha256": "4328409a8dd3525f65a98917a9fccefc46e66804315771ba67f8f069d9d62223",
+          "ownerEntryVA": "0x1831682B0"
+        },
+        {
+          "va": "0x18318D140",
+          "rva": "0x318D140",
+          "fileOffset": 51952448,
+          "endExclusive": "0x18318D18A",
+          "sha256": "a4f0c0260bbc8db781083b37e5dc0e73bce1c34e5c9ed36c55f8fa4300b71d9f",
+          "ownerEntryVA": "0x18318D140"
+        },
+        {
+          "va": "0x18318D810",
+          "rva": "0x318D810",
+          "fileOffset": 51954192,
+          "endExclusive": "0x18318D85F",
+          "sha256": "189c0980d4592256267acd2a73e56bdf0d01a83d522c97a3fa41fa42878a53d4",
+          "ownerEntryVA": "0x18318D810"
+        },
+        {
+          "va": "0x18318DF30",
+          "rva": "0x318DF30",
+          "fileOffset": 51956016,
+          "endExclusive": "0x18318DF7B",
+          "sha256": "0e2a687cddaa3aa4dcbd14c28543c97e2f6c629decd0a8b15dfdc332ab224afa",
+          "ownerEntryVA": "0x18318DF30"
+        },
+        {
+          "va": "0x18318E620",
+          "rva": "0x318E620",
+          "fileOffset": 51957792,
+          "endExclusive": "0x18318E66B",
+          "sha256": "f95a116e5583039044d39b271ae3d9a007fd3bf65283c635b7a46f67ab45c732",
+          "ownerEntryVA": "0x18318E620"
+        },
+        {
+          "va": "0x18318ECB0",
+          "rva": "0x318ECB0",
+          "fileOffset": 51959472,
+          "endExclusive": "0x18318ECFB",
+          "sha256": "4a7e7833a4ecea6f845ef5d3df52fbea1ba7bd3581c4afea768fe3f000011e12",
+          "ownerEntryVA": "0x18318ECB0"
+        },
+        {
+          "va": "0x18318FA40",
+          "rva": "0x318FA40",
+          "fileOffset": 51962944,
+          "endExclusive": "0x18318FAA3",
+          "sha256": "f02c78c0a8198952f95f613e8481db7878e46c9054ddd73e5216ec6495ccb3e3",
+          "ownerEntryVA": "0x18318FA40"
+        },
+        {
+          "va": "0x183190890",
+          "rva": "0x3190890",
+          "fileOffset": 51966608,
+          "endExclusive": "0x1831908DE",
+          "sha256": "b0d952b62996b3de48e795666983a03eaf680e0b4623695235349fc7429165ee",
+          "ownerEntryVA": "0x183190890"
+        },
+        {
+          "va": "0x1831910A0",
+          "rva": "0x31910A0",
+          "fileOffset": 51968672,
+          "endExclusive": "0x1831910EF",
+          "sha256": "43ab710c41978f4bb372098b5daa27d2c26844d806fb21864147050b8932a67e",
+          "ownerEntryVA": "0x1831910A0"
+        },
+        {
+          "va": "0x1831918B0",
+          "rva": "0x31918B0",
+          "fileOffset": 51970736,
+          "endExclusive": "0x1831918FE",
+          "sha256": "6a16a80dddaa9746169d98ed8c4178e5931e39d13a18c15ec0bce66a80d0f752",
+          "ownerEntryVA": "0x1831918B0"
+        },
+        {
+          "va": "0x183192090",
+          "rva": "0x3192090",
+          "fileOffset": 51972752,
+          "endExclusive": "0x1831920DB",
+          "sha256": "269d7da97f4544e11b021302f35f57fdf48ba3bff3b30e5f512047e93fe85f3f",
+          "ownerEntryVA": "0x183192090"
+        }
+      ],
+      "body": "MarkChanged(index);\n        return ref _data[index];",
+      "sourceBodyNormalizedSha256": "3f9c724678c9aa7768d80ec1e12d943ba812cdf555276c2305c41ae35c7895cb",
+      "sourceRepresentation": "Original attributed method body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A6A",
+      "dummyToken": "0x06001A6A",
+      "methodIndex": 124587,
+      "typeDefinitionIndex": 20020,
+      "declaringType": "RenderStackStructure.Core.Collections.GraphicsList`1",
+      "method": "AsSpan",
+      "sourceFile": "RenderStackStructure/Core/Collections/GraphicsList.cs",
+      "nativeRvas": [
+        "0x3167610",
+        "0x3168300",
+        "0x318D190",
+        "0x318D860",
+        "0x318DF80",
+        "0x318E670",
+        "0x318ED00",
+        "0x318FAB0",
+        "0x31908E0",
+        "0x31910F0",
+        "0x3191900",
+        "0x31920E0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x183167610",
+          "rva": "0x3167610",
+          "fileOffset": 51798032,
+          "endExclusive": "0x1831676F3",
+          "sha256": "3f47c1eefb7c303ec2a1a17312f8c5436d34dfa8d2eef4663c808e00b53c6753",
+          "ownerEntryVA": "0x183167610"
+        },
+        {
+          "va": "0x183168300",
+          "rva": "0x3168300",
+          "fileOffset": 51801344,
+          "endExclusive": "0x1831683DF",
+          "sha256": "7232a0c354b0f1bbad8e2a9202fa3c8caea49de6b3754f134c593c2d7857f0ff",
+          "ownerEntryVA": "0x183168300"
+        },
+        {
+          "va": "0x18318D190",
+          "rva": "0x318D190",
+          "fileOffset": 51952528,
+          "endExclusive": "0x18318D26F",
+          "sha256": "89e57a8c75b76e44c6e35d79e5268589166cacad7096caf26337d711beef941c",
+          "ownerEntryVA": "0x18318D190"
+        },
+        {
+          "va": "0x18318D860",
+          "rva": "0x318D860",
+          "fileOffset": 51954272,
+          "endExclusive": "0x18318D943",
+          "sha256": "da75684a8c8002b1877a1eeae379d5476064461688437bfe5f6c8294a025a7f9",
+          "ownerEntryVA": "0x18318D860"
+        },
+        {
+          "va": "0x18318DF80",
+          "rva": "0x318DF80",
+          "fileOffset": 51956096,
+          "endExclusive": "0x18318E05F",
+          "sha256": "debe82c94d73e06d93606dc770fba872df43e97f4e6896939d142cf36188449e",
+          "ownerEntryVA": "0x18318DF80"
+        },
+        {
+          "va": "0x18318E670",
+          "rva": "0x318E670",
+          "fileOffset": 51957872,
+          "endExclusive": "0x18318E74F",
+          "sha256": "58928b6e7256ce6530cebecd570e5c4e60e4650642764a6fea0ccd0072a8e8bc",
+          "ownerEntryVA": "0x18318E670"
+        },
+        {
+          "va": "0x18318ED00",
+          "rva": "0x318ED00",
+          "fileOffset": 51959552,
+          "endExclusive": "0x18318EDE2",
+          "sha256": "e3c283c2abbd1dd38e9c53a96cc4e9eac7b8057a09242af69039990e62f830ce",
+          "ownerEntryVA": "0x18318ED00"
+        },
+        {
+          "va": "0x18318FAB0",
+          "rva": "0x318FAB0",
+          "fileOffset": 51963056,
+          "endExclusive": "0x18318FB5E",
+          "sha256": "ed2e14dd0efa5b9bdc0f80aa105fae8af34c4652abd477165698c3167885df40",
+          "ownerEntryVA": "0x18318FAB0"
+        },
+        {
+          "va": "0x1831908E0",
+          "rva": "0x31908E0",
+          "fileOffset": 51966688,
+          "endExclusive": "0x1831909C2",
+          "sha256": "7bd636de4636758f58eaceec6f2fa2f21caa016ca19c399182c744094676ee3d",
+          "ownerEntryVA": "0x1831908E0"
+        },
+        {
+          "va": "0x1831910F0",
+          "rva": "0x31910F0",
+          "fileOffset": 51968752,
+          "endExclusive": "0x1831911D3",
+          "sha256": "6087e5de22daca6cbe2d9b4ef11e0a1950abe70a8adca087c34d99faaaf71ed7",
+          "ownerEntryVA": "0x1831910F0"
+        },
+        {
+          "va": "0x183191900",
+          "rva": "0x3191900",
+          "fileOffset": 51970816,
+          "endExclusive": "0x1831919E2",
+          "sha256": "432760046ac46677676f5bc3c079892d5aed217e94965352afbf68bb02923df2",
+          "ownerEntryVA": "0x183191900"
+        },
+        {
+          "va": "0x1831920E0",
+          "rva": "0x31920E0",
+          "fileOffset": 51972832,
+          "endExclusive": "0x1831921C2",
+          "sha256": "922d653ac47e4772d2b5e8d5af59239cbaa64539ab08a171065d973cbd460357",
+          "ownerEntryVA": "0x1831920E0"
+        }
+      ],
+      "body": "MarkChanged(start);\n        MarkChanged(unchecked(start + count - 1));\n        return _data.AsSpan(start, count);",
+      "sourceBodyNormalizedSha256": "273676b8da7ad6ab24efed6831896dc862ab50b895df19e612e2b768e9723af9",
+      "sourceRepresentation": "Original attributed method body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A6B",
+      "dummyToken": "0x06001A6B",
+      "methodIndex": 124588,
+      "typeDefinitionIndex": 20020,
+      "declaringType": "RenderStackStructure.Core.Collections.GraphicsList`1",
+      "method": "AsSpan",
+      "sourceFile": "RenderStackStructure/Core/Collections/GraphicsList.cs",
+      "nativeRvas": [
+        "0x3167700",
+        "0x318FB60"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x183167700",
+          "rva": "0x3167700",
+          "fileOffset": 51798272,
+          "endExclusive": "0x1831677A3",
+          "sha256": "117961db1ee04bc3eccb148927ab039d65745ec64bd957e579bbad1007a239d0",
+          "ownerEntryVA": "0x183167700"
+        },
+        {
+          "va": "0x18318FB60",
+          "rva": "0x318FB60",
+          "fileOffset": 51963232,
+          "endExclusive": "0x18318FBE7",
+          "sha256": "af0e11c2b306cb27d3cfaa121ee162a01965e33fa7cc88265dad494f20484c6b",
+          "ownerEntryVA": "0x18318FB60"
+        }
+      ],
+      "body": "MarkChanged(0);\n        MarkChanged(unchecked(_count - 1));\n        return _data.AsSpan();",
+      "sourceBodyNormalizedSha256": "64c980f9581d0c6aa0b6d4e6c4740b136a895c73eff1ccb71852b11091da1575",
+      "sourceRepresentation": "Original attributed method body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A6C",
+      "dummyToken": "0x06001A6C",
+      "methodIndex": 124589,
+      "typeDefinitionIndex": 20020,
+      "declaringType": "RenderStackStructure.Core.Collections.GraphicsList`1",
+      "method": "AsReadOnlySpan",
+      "sourceFile": "RenderStackStructure/Core/Collections/GraphicsList.cs",
+      "nativeRvas": [
+        "0x31677B0",
+        "0x318FBF0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1831677B0",
+          "rva": "0x31677B0",
+          "fileOffset": 51798448,
+          "endExclusive": "0x18316785F",
+          "sha256": "e02aea2aeb37e459c24e8d061ea55926a169df4aad9b0fd430f015a46a3924d8",
+          "ownerEntryVA": "0x1831677B0"
+        },
+        {
+          "va": "0x18318FBF0",
+          "rva": "0x318FBF0",
+          "fileOffset": 51963376,
+          "endExclusive": "0x18318FC5F",
+          "sha256": "025646e11401a0e0ed09acdb29c4f795177aa4d566f583716ed224a86a1e5819",
+          "ownerEntryVA": "0x18318FBF0"
+        }
+      ],
+      "body": "return _data.AsSpan();",
+      "sourceBodyNormalizedSha256": "e959fc1f7aa445a39c39165716813bf0cdf55183c7d3132b6cff83e49a85fb61",
+      "sourceRepresentation": "Original attributed method body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A6D",
+      "dummyToken": "0x06001A6D",
+      "methodIndex": 124590,
+      "typeDefinitionIndex": 20020,
+      "declaringType": "RenderStackStructure.Core.Collections.GraphicsList`1",
+      "method": "AsReadOnlySpan",
+      "sourceFile": "RenderStackStructure/Core/Collections/GraphicsList.cs",
+      "nativeRvas": [
+        "0x3167860",
+        "0x31683E0",
+        "0x318D270",
+        "0x318D950",
+        "0x318E060",
+        "0x318E750",
+        "0x318EDF0",
+        "0x318FC60",
+        "0x31909D0",
+        "0x31911E0",
+        "0x31919F0",
+        "0x31921D0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x183167860",
+          "rva": "0x3167860",
+          "fileOffset": 51798624,
+          "endExclusive": "0x183167952",
+          "sha256": "67537a467448d02c8c80531fdef13439e301568638604ec564aa7d35e11f4459",
+          "ownerEntryVA": "0x183167860"
+        },
+        {
+          "va": "0x1831683E0",
+          "rva": "0x31683E0",
+          "fileOffset": 51801568,
+          "endExclusive": "0x1831684CE",
+          "sha256": "3cf7d8716d775ac9a7d4f3d086ee9d8fd44cf95eba1ef3aa986023e490b86bc1",
+          "ownerEntryVA": "0x1831683E0"
+        },
+        {
+          "va": "0x18318D270",
+          "rva": "0x318D270",
+          "fileOffset": 51952752,
+          "endExclusive": "0x18318D35D",
+          "sha256": "f25c5d3119a7249dd6aec778f38b019345b201e890d1323c6913217f4133f7fa",
+          "ownerEntryVA": "0x18318D270"
+        },
+        {
+          "va": "0x18318D950",
+          "rva": "0x318D950",
+          "fileOffset": 51954512,
+          "endExclusive": "0x18318DA42",
+          "sha256": "6d433156c5af3393b21a902adfc73ff3b62293efd02864abb2a499314c3347fb",
+          "ownerEntryVA": "0x18318D950"
+        },
+        {
+          "va": "0x18318E060",
+          "rva": "0x318E060",
+          "fileOffset": 51956320,
+          "endExclusive": "0x18318E14E",
+          "sha256": "ca6e9122f1d11a64dede4070719a206db9b979c15442e74666eed3d11ba6c76b",
+          "ownerEntryVA": "0x18318E060"
+        },
+        {
+          "va": "0x18318E750",
+          "rva": "0x318E750",
+          "fileOffset": 51958096,
+          "endExclusive": "0x18318E83E",
+          "sha256": "5ace07102c126a28bfd59a168c343d5738b4b4e64a921c8e40dc176f2fc5ff9c",
+          "ownerEntryVA": "0x18318E750"
+        },
+        {
+          "va": "0x18318EDF0",
+          "rva": "0x318EDF0",
+          "fileOffset": 51959792,
+          "endExclusive": "0x18318EEDE",
+          "sha256": "3b86c5cb555e1bba10754a2b753f824690b3bb8d72ff282d394095c317ef9ff8",
+          "ownerEntryVA": "0x18318EDF0"
+        },
+        {
+          "va": "0x18318FC60",
+          "rva": "0x318FC60",
+          "fileOffset": 51963488,
+          "endExclusive": "0x18318FCD6",
+          "sha256": "15899a7e6bb6050fcb3d1c70e2a015972ab30affef91d527e05d6fc8ba5b1550",
+          "ownerEntryVA": "0x18318FC60"
+        },
+        {
+          "va": "0x1831909D0",
+          "rva": "0x31909D0",
+          "fileOffset": 51966928,
+          "endExclusive": "0x183190AC1",
+          "sha256": "97820a1facf382e05e78083fd9e46148f8196baddabcf6d4a4773f61831d7f50",
+          "ownerEntryVA": "0x1831909D0"
+        },
+        {
+          "va": "0x1831911E0",
+          "rva": "0x31911E0",
+          "fileOffset": 51968992,
+          "endExclusive": "0x1831912D2",
+          "sha256": "a37d4190e9d9caece657f0b5f3e01d2e90bc7558fb04027450dfa00bb7d144ec",
+          "ownerEntryVA": "0x1831911E0"
+        },
+        {
+          "va": "0x1831919F0",
+          "rva": "0x31919F0",
+          "fileOffset": 51971056,
+          "endExclusive": "0x183191AE1",
+          "sha256": "75b18102bcc68e001e70019aab7688471cc85f3417c873b052384e2bd43308fc",
+          "ownerEntryVA": "0x1831919F0"
+        },
+        {
+          "va": "0x1831921D0",
+          "rva": "0x31921D0",
+          "fileOffset": 51973072,
+          "endExclusive": "0x1831922BE",
+          "sha256": "2d1694c1e6be87c80ec7037f9b159c895d0fb9a4b056eed78e7fc036248c4b32",
+          "ownerEntryVA": "0x1831921D0"
+        }
+      ],
+      "body": "return _data.AsSpan(start, count);",
+      "sourceBodyNormalizedSha256": "3d507799db465c720c00f302dd4ee01b2e7957a0f871f488a9186633d36a6430",
+      "sourceRepresentation": "Original attributed method body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A6E",
+      "dummyToken": "0x06001A6E",
+      "methodIndex": 124591,
+      "typeDefinitionIndex": 20020,
+      "declaringType": "RenderStackStructure.Core.Collections.GraphicsList`1",
+      "method": "Add",
+      "sourceFile": "RenderStackStructure/Core/Collections/GraphicsList.cs",
+      "nativeRvas": [
+        "0x3167960",
+        "0x31684D0",
+        "0x318D360",
+        "0x318DA50",
+        "0x318E150",
+        "0x318E840",
+        "0x318EEE0",
+        "0x318F390",
+        "0x318FCE0",
+        "0x3190AD0",
+        "0x31912E0",
+        "0x3191AF0",
+        "0x31922C0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x183167960",
+          "rva": "0x3167960",
+          "fileOffset": 51798880,
+          "endExclusive": "0x1831679F8",
+          "sha256": "b237783953a40c1ec4a96cc60bf0e0886d2baac5cb774277a8d2568d306c54e9",
+          "ownerEntryVA": "0x183167960"
+        },
+        {
+          "va": "0x1831684D0",
+          "rva": "0x31684D0",
+          "fileOffset": 51801808,
+          "endExclusive": "0x183168588",
+          "sha256": "705ffae252e90f731a1b35ac152e010c13e35352091c8a71ab100c7b09bf4182",
+          "ownerEntryVA": "0x1831684D0"
+        },
+        {
+          "va": "0x18318D360",
+          "rva": "0x318D360",
+          "fileOffset": 51952992,
+          "endExclusive": "0x18318D3EA",
+          "sha256": "e07d0066be3b7bc3c694ea47fac8686105964a451a52c89352e02907407e7d3b",
+          "ownerEntryVA": "0x18318D360"
+        },
+        {
+          "va": "0x18318DA50",
+          "rva": "0x318DA50",
+          "fileOffset": 51954768,
+          "endExclusive": "0x18318DB00",
+          "sha256": "599b88289068a61a9efab71f2e1a73d5442fd1214b01ade00b5db18bf8fcfeca",
+          "ownerEntryVA": "0x18318DA50"
+        },
+        {
+          "va": "0x18318E150",
+          "rva": "0x318E150",
+          "fileOffset": 51956560,
+          "endExclusive": "0x18318E20A",
+          "sha256": "8be696a0e7428f1991f144fc186747d54776ebb30b56d7450dc199de2210ad04",
+          "ownerEntryVA": "0x18318E150"
+        },
+        {
+          "va": "0x18318E840",
+          "rva": "0x318E840",
+          "fileOffset": 51958336,
+          "endExclusive": "0x18318E8C1",
+          "sha256": "f8b213da5956371ee52b6940cbeb6164711c57d6299e9c759f1d0eb2d47b3bef",
+          "ownerEntryVA": "0x18318E840"
+        },
+        {
+          "va": "0x18318EEE0",
+          "rva": "0x318EEE0",
+          "fileOffset": 51960032,
+          "endExclusive": "0x18318EFDE",
+          "sha256": "4673e06a9caeb4ae53074becc49cb61c63134fcc3d0ba48c2d6acddd980aedfa",
+          "ownerEntryVA": "0x18318EEE0"
+        },
+        {
+          "va": "0x18318F390",
+          "rva": "0x318F390",
+          "fileOffset": 51961232,
+          "endExclusive": "0x18318F475",
+          "sha256": "58a3d64573f2e91b3b8d60d0f8cf8701f42303e8c174a8ab0eb48fb71111c6a5",
+          "ownerEntryVA": "0x18318F390"
+        },
+        {
+          "va": "0x18318FCE0",
+          "rva": "0x318FCE0",
+          "fileOffset": 51963616,
+          "endExclusive": "0x18318FE45",
+          "sha256": "9de8745cfb745f89e524bfc6086d6a93d49f0aac8ed81e7c638f651b6f784df1",
+          "ownerEntryVA": "0x18318FCE0"
+        },
+        {
+          "va": "0x183190AD0",
+          "rva": "0x3190AD0",
+          "fileOffset": 51967184,
+          "endExclusive": "0x183190BD7",
+          "sha256": "89ab760a4d79f04e1c548a9d6e91d8742adf388793d71a3ee86ef606007cfea0",
+          "ownerEntryVA": "0x183190AD0"
+        },
+        {
+          "va": "0x1831912E0",
+          "rva": "0x31912E0",
+          "fileOffset": 51969248,
+          "endExclusive": "0x1831913DA",
+          "sha256": "32f01aa95a92e3f9b823d3d39cec4bff4452ff6ce00319937401f882daa225c2",
+          "ownerEntryVA": "0x1831912E0"
+        },
+        {
+          "va": "0x183191AF0",
+          "rva": "0x3191AF0",
+          "fileOffset": 51971312,
+          "endExclusive": "0x183191BEB",
+          "sha256": "5b4f4648b7684fd4da0fb7d2b774839836c2405f008d347d379999ec9b590afc",
+          "ownerEntryVA": "0x183191AF0"
+        },
+        {
+          "va": "0x1831922C0",
+          "rva": "0x31922C0",
+          "fileOffset": 51973312,
+          "endExclusive": "0x18319239E",
+          "sha256": "94c87d54fba3071d8568bb5e4cb6545813b7ecbeb122846d01a163320b09f809",
+          "ownerEntryVA": "0x1831922C0"
+        }
+      ],
+      "body": "EnsureCapacity(unchecked(_count + 1));\n        _data[_count] = item;\n        MarkChanged(_count);\n        _count = unchecked(_count + 1);\n        return true;",
+      "sourceBodyNormalizedSha256": "2d3c645bab7a5b1b9f7d162c55af70432e3c9a2fd2d3a45cea334d0ba6ba0b82",
+      "sourceRepresentation": "Original attributed method body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A6F",
+      "dummyToken": "0x06001A6F",
+      "methodIndex": 124592,
+      "typeDefinitionIndex": 20020,
+      "declaringType": "RenderStackStructure.Core.Collections.GraphicsList`1",
+      "method": "RemoveAt",
+      "sourceFile": "RenderStackStructure/Core/Collections/GraphicsList.cs",
+      "nativeRvas": [
+        "0x3167A00",
+        "0x3168590",
+        "0x318D3F0",
+        "0x318DB00",
+        "0x318E210",
+        "0x318E8D0",
+        "0x318EFE0",
+        "0x318FE50",
+        "0x3190BE0",
+        "0x31913E0",
+        "0x3191BF0",
+        "0x31923A0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x183167A00",
+          "rva": "0x3167A00",
+          "fileOffset": 51799040,
+          "endExclusive": "0x183167AA7",
+          "sha256": "8f5a88a9243d5bfd3990f5fb625829a5d8b8e31009e454f2be06661340c1c18d",
+          "ownerEntryVA": "0x183167A00"
+        },
+        {
+          "va": "0x183168590",
+          "rva": "0x3168590",
+          "fileOffset": 51802000,
+          "endExclusive": "0x183168673",
+          "sha256": "b4d735e79a2086eeed09b4baf723227f5e22a747de2145a15d7ce28c2093f75e",
+          "ownerEntryVA": "0x183168590"
+        },
+        {
+          "va": "0x18318D3F0",
+          "rva": "0x318D3F0",
+          "fileOffset": 51953136,
+          "endExclusive": "0x18318D47C",
+          "sha256": "82257fd8965a2aaa84e4813d776cf719fb1845c05fce5b505a3b5fe9ed9f1dd6",
+          "ownerEntryVA": "0x18318D3F0"
+        },
+        {
+          "va": "0x18318DB00",
+          "rva": "0x318DB00",
+          "fileOffset": 51954944,
+          "endExclusive": "0x18318DBD6",
+          "sha256": "e196ca16b1174b3ce1cbe7a1ee5926dc7ffa8eaff8921939420cc316839380ec",
+          "ownerEntryVA": "0x18318DB00"
+        },
+        {
+          "va": "0x18318E210",
+          "rva": "0x318E210",
+          "fileOffset": 51956752,
+          "endExclusive": "0x18318E2F5",
+          "sha256": "47216e5a9ed20d99bf41a8f4659ed4c10eba56c545d35b39124a98ff9266f4d0",
+          "ownerEntryVA": "0x18318E210"
+        },
+        {
+          "va": "0x18318E8D0",
+          "rva": "0x318E8D0",
+          "fileOffset": 51958480,
+          "endExclusive": "0x18318E94F",
+          "sha256": "a023b497aedf378ffbd67fe25710c865c69f3096c3062e5680f34eb60cc950c5",
+          "ownerEntryVA": "0x18318E8D0"
+        },
+        {
+          "va": "0x18318EFE0",
+          "rva": "0x318EFE0",
+          "fileOffset": 51960288,
+          "endExclusive": "0x18318F083",
+          "sha256": "f81979cd84fabe7b983b1b08a9e90fd2fd2dd6ed91701b94f47d819a24d42719",
+          "ownerEntryVA": "0x18318EFE0"
+        },
+        {
+          "va": "0x18318FE50",
+          "rva": "0x318FE50",
+          "fileOffset": 51963984,
+          "endExclusive": "0x18318FFD8",
+          "sha256": "f9b0fa6cb7b5f02c37e2310c3c9fe8d83cedf031a358fdd4483ffa3098287437",
+          "ownerEntryVA": "0x18318FE50"
+        },
+        {
+          "va": "0x183190BE0",
+          "rva": "0x3190BE0",
+          "fileOffset": 51967456,
+          "endExclusive": "0x183190D15",
+          "sha256": "b58115542f94f644e4d60f4900aeebe5fe8e5672b59aff0cb48284f4c57e2f59",
+          "ownerEntryVA": "0x183190BE0"
+        },
+        {
+          "va": "0x1831913E0",
+          "rva": "0x31913E0",
+          "fileOffset": 51969504,
+          "endExclusive": "0x183191514",
+          "sha256": "326abbd6e6b4023490d2c0ad0822e3a9a632f7bba4e643769423ea3c42ef33a2",
+          "ownerEntryVA": "0x1831913E0"
+        },
+        {
+          "va": "0x183191BF0",
+          "rva": "0x3191BF0",
+          "fileOffset": 51971568,
+          "endExclusive": "0x183191D28",
+          "sha256": "834df1af9112ddb994e47ffa86f0f0e4e22483da745d3264a8208aa11d449b16",
+          "ownerEntryVA": "0x183191BF0"
+        },
+        {
+          "va": "0x1831923A0",
+          "rva": "0x31923A0",
+          "fileOffset": 51973536,
+          "endExclusive": "0x1831924B9",
+          "sha256": "d6ae378c42c6788aca20ded00a16697e73b74f0fdd7ded537dfa9b140200c521",
+          "ownerEntryVA": "0x1831923A0"
+        }
+      ],
+      "body": "if (index >= _count)\n        {\n            return false;\n        }\n        if (index != unchecked(_count - 1))\n        {\n            _data[index] = _data[unchecked(_count - 1)];\n            MarkChanged(index);\n        }\n        _count = unchecked(_count - 1);\n        return true;",
+      "sourceBodyNormalizedSha256": "3ffc9a0b7daa57a6f828929bfaaa7ed95f18521d4c2dd9b0953b8df7789bb7c4",
+      "sourceRepresentation": "Original attributed method body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A70",
+      "dummyToken": "0x06001A70",
+      "methodIndex": 124593,
+      "typeDefinitionIndex": 20020,
+      "declaringType": "RenderStackStructure.Core.Collections.GraphicsList`1",
+      "method": "Clear",
+      "sourceFile": "RenderStackStructure/Core/Collections/GraphicsList.cs",
+      "nativeRvas": [
+        "0x3167AB0",
+        "0x318FFE0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x183167AB0",
+          "rva": "0x3167AB0",
+          "fileOffset": 51799216,
+          "endExclusive": "0x183167AC0",
+          "sha256": "d3fd9135b1d3b63e9308b7af92a6cb0be14587aa21de731e384c910ec26f33ae",
+          "ownerEntryVA": "0x183167AB0"
+        },
+        {
+          "va": "0x18318FFE0",
+          "rva": "0x318FFE0",
+          "fileOffset": 51964384,
+          "endExclusive": "0x18319000A",
+          "sha256": "795f22c9ee8502af0b2c6dd3dc2493d7e7a3899b74de27ddca8432b55a1a8661",
+          "ownerEntryVA": "0x18318FFE0"
+        }
+      ],
+      "body": "ResetChangeTracking();\n        _count = 0;",
+      "sourceBodyNormalizedSha256": "d7f4eacb3f1def8025de23091fac555fb8bd0755d50853b857ae365fab5b016c",
+      "sourceRepresentation": "Original attributed method body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A71",
+      "dummyToken": "0x06001A71",
+      "methodIndex": 124594,
+      "typeDefinitionIndex": 20020,
+      "declaringType": "RenderStackStructure.Core.Collections.GraphicsList`1",
+      "method": "UpdateIfNeeded",
+      "sourceFile": "RenderStackStructure/Core/Collections/GraphicsList.cs",
+      "nativeRvas": [
+        "0x3167AC0",
+        "0x3168680",
+        "0x318CE70",
+        "0x318D480",
+        "0x318DBE0",
+        "0x318E300",
+        "0x318E950",
+        "0x318F090",
+        "0x318F480",
+        "0x3190010",
+        "0x3190560",
+        "0x3190D20",
+        "0x3191520",
+        "0x3191D30",
+        "0x31924C0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x183167AC0",
+          "rva": "0x3167AC0",
+          "fileOffset": 51799232,
+          "endExclusive": "0x183167AEA",
+          "sha256": "8f3c6e171b061f4e0c5e205b5af9bfdbff0ced27bc235eb4f0edfd216c3846ce",
+          "ownerEntryVA": "0x183167AC0"
+        },
+        {
+          "va": "0x183168680",
+          "rva": "0x3168680",
+          "fileOffset": 51802240,
+          "endExclusive": "0x1831686AA",
+          "sha256": "8f3c6e171b061f4e0c5e205b5af9bfdbff0ced27bc235eb4f0edfd216c3846ce",
+          "ownerEntryVA": "0x183168680"
+        },
+        {
+          "va": "0x18318CE70",
+          "rva": "0x318CE70",
+          "fileOffset": 51951728,
+          "endExclusive": "0x18318CE9A",
+          "sha256": "8f3c6e171b061f4e0c5e205b5af9bfdbff0ced27bc235eb4f0edfd216c3846ce",
+          "ownerEntryVA": "0x18318CE70"
+        },
+        {
+          "va": "0x18318D480",
+          "rva": "0x318D480",
+          "fileOffset": 51953280,
+          "endExclusive": "0x18318D4AA",
+          "sha256": "8f3c6e171b061f4e0c5e205b5af9bfdbff0ced27bc235eb4f0edfd216c3846ce",
+          "ownerEntryVA": "0x18318D480"
+        },
+        {
+          "va": "0x18318DBE0",
+          "rva": "0x318DBE0",
+          "fileOffset": 51955168,
+          "endExclusive": "0x18318DC0A",
+          "sha256": "8f3c6e171b061f4e0c5e205b5af9bfdbff0ced27bc235eb4f0edfd216c3846ce",
+          "ownerEntryVA": "0x18318DBE0"
+        },
+        {
+          "va": "0x18318E300",
+          "rva": "0x318E300",
+          "fileOffset": 51956992,
+          "endExclusive": "0x18318E32A",
+          "sha256": "8f3c6e171b061f4e0c5e205b5af9bfdbff0ced27bc235eb4f0edfd216c3846ce",
+          "ownerEntryVA": "0x18318E300"
+        },
+        {
+          "va": "0x18318E950",
+          "rva": "0x318E950",
+          "fileOffset": 51958608,
+          "endExclusive": "0x18318E97A",
+          "sha256": "8f3c6e171b061f4e0c5e205b5af9bfdbff0ced27bc235eb4f0edfd216c3846ce",
+          "ownerEntryVA": "0x18318E950"
+        },
+        {
+          "va": "0x18318F090",
+          "rva": "0x318F090",
+          "fileOffset": 51960464,
+          "endExclusive": "0x18318F0BA",
+          "sha256": "8f3c6e171b061f4e0c5e205b5af9bfdbff0ced27bc235eb4f0edfd216c3846ce",
+          "ownerEntryVA": "0x18318F090"
+        },
+        {
+          "va": "0x18318F480",
+          "rva": "0x318F480",
+          "fileOffset": 51961472,
+          "endExclusive": "0x18318F4AA",
+          "sha256": "8f3c6e171b061f4e0c5e205b5af9bfdbff0ced27bc235eb4f0edfd216c3846ce",
+          "ownerEntryVA": "0x18318F480"
+        },
+        {
+          "va": "0x183190010",
+          "rva": "0x3190010",
+          "fileOffset": 51964432,
+          "endExclusive": "0x18319003E",
+          "sha256": "550580827394bf089063a8b1e56ef54f6bc22bd5912cc5d4bd245bccbb4e1ed3",
+          "ownerEntryVA": "0x183190010"
+        },
+        {
+          "va": "0x183190560",
+          "rva": "0x3190560",
+          "fileOffset": 51965792,
+          "endExclusive": "0x18319058A",
+          "sha256": "8f3c6e171b061f4e0c5e205b5af9bfdbff0ced27bc235eb4f0edfd216c3846ce",
+          "ownerEntryVA": "0x183190560"
+        },
+        {
+          "va": "0x183190D20",
+          "rva": "0x3190D20",
+          "fileOffset": 51967776,
+          "endExclusive": "0x183190D4A",
+          "sha256": "8f3c6e171b061f4e0c5e205b5af9bfdbff0ced27bc235eb4f0edfd216c3846ce",
+          "ownerEntryVA": "0x183190D20"
+        },
+        {
+          "va": "0x183191520",
+          "rva": "0x3191520",
+          "fileOffset": 51969824,
+          "endExclusive": "0x18319154A",
+          "sha256": "8f3c6e171b061f4e0c5e205b5af9bfdbff0ced27bc235eb4f0edfd216c3846ce",
+          "ownerEntryVA": "0x183191520"
+        },
+        {
+          "va": "0x183191D30",
+          "rva": "0x3191D30",
+          "fileOffset": 51971888,
+          "endExclusive": "0x183191D5A",
+          "sha256": "8f3c6e171b061f4e0c5e205b5af9bfdbff0ced27bc235eb4f0edfd216c3846ce",
+          "ownerEntryVA": "0x183191D30"
+        },
+        {
+          "va": "0x1831924C0",
+          "rva": "0x31924C0",
+          "fileOffset": 51973824,
+          "endExclusive": "0x1831924EA",
+          "sha256": "8f3c6e171b061f4e0c5e205b5af9bfdbff0ced27bc235eb4f0edfd216c3846ce",
+          "ownerEntryVA": "0x1831924C0"
+        }
+      ],
+      "body": "return UpdateIfNeeded(out _);",
+      "sourceBodyNormalizedSha256": "1affa4786c3d23c96accda76d16137b0f633f5d5d015b77a6ec534160a4da251",
+      "sourceRepresentation": "Original attributed method body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A72",
+      "dummyToken": "0x06001A72",
+      "methodIndex": 124595,
+      "typeDefinitionIndex": 20020,
+      "declaringType": "RenderStackStructure.Core.Collections.GraphicsList`1",
+      "method": "UpdateIfNeeded",
+      "sourceFile": "RenderStackStructure/Core/Collections/GraphicsList.cs",
+      "nativeRvas": [
+        "0x3167AF0",
+        "0x31686B0",
+        "0x318CEA0",
+        "0x318D4B0",
+        "0x318DC10",
+        "0x318E330",
+        "0x318E980",
+        "0x318F0C0",
+        "0x318F4B0",
+        "0x3190040",
+        "0x3190590",
+        "0x3190D50",
+        "0x3191550",
+        "0x3191D60",
+        "0x31924F0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x183167AF0",
+          "rva": "0x3167AF0",
+          "fileOffset": 51799280,
+          "endExclusive": "0x183167CD8",
+          "sha256": "c1cd79456b2e626b519dc5c9f2d3708847781217b607eb7320e8e186c0218528",
+          "ownerEntryVA": "0x183167AF0"
+        },
+        {
+          "va": "0x1831686B0",
+          "rva": "0x31686B0",
+          "fileOffset": 51802288,
+          "endExclusive": "0x183168898",
+          "sha256": "f46cda2f5cc7fc5db631d4ffc71940b94cb0ee93fae422f30b46e25f1f5a1cc7",
+          "ownerEntryVA": "0x1831686B0"
+        },
+        {
+          "va": "0x18318CEA0",
+          "rva": "0x318CEA0",
+          "fileOffset": 51951776,
+          "endExclusive": "0x18318D088",
+          "sha256": "250854a7ad9cedcfac9e4a5a6877c97dfb77ec1a71e2f740b676fb6f09d88aeb",
+          "ownerEntryVA": "0x18318CEA0"
+        },
+        {
+          "va": "0x18318D4B0",
+          "rva": "0x318D4B0",
+          "fileOffset": 51953328,
+          "endExclusive": "0x18318D698",
+          "sha256": "a3340007a95c8c002368b1486b1765e6c22e50c26f51e922a16ba01d781389b8",
+          "ownerEntryVA": "0x18318D4B0"
+        },
+        {
+          "va": "0x18318DC10",
+          "rva": "0x318DC10",
+          "fileOffset": 51955216,
+          "endExclusive": "0x18318DDF8",
+          "sha256": "7cc91624db9f8824fe4d7552fe74048568cccf50bc404aac66feff1401bdb199",
+          "ownerEntryVA": "0x18318DC10"
+        },
+        {
+          "va": "0x18318E330",
+          "rva": "0x318E330",
+          "fileOffset": 51957040,
+          "endExclusive": "0x18318E518",
+          "sha256": "6d0006f8206cf130fbff3d92391046f2e33ce9a4192d51c844549d6e78db59d6",
+          "ownerEntryVA": "0x18318E330"
+        },
+        {
+          "va": "0x18318E980",
+          "rva": "0x318E980",
+          "fileOffset": 51958656,
+          "endExclusive": "0x18318EB68",
+          "sha256": "3fe2821bdef72c34ac4fe6e68b8c51badddceee61293997a541653bdcb8a8029",
+          "ownerEntryVA": "0x18318E980"
+        },
+        {
+          "va": "0x18318F0C0",
+          "rva": "0x318F0C0",
+          "fileOffset": 51960512,
+          "endExclusive": "0x18318F2A8",
+          "sha256": "f595654ce8811b55297783ca5dc030d15a37303d5b9703beff49e70912e7aaa6",
+          "ownerEntryVA": "0x18318F0C0"
+        },
+        {
+          "va": "0x18318F4B0",
+          "rva": "0x318F4B0",
+          "fileOffset": 51961520,
+          "endExclusive": "0x18318F698",
+          "sha256": "d0a5d48e899cce8d2ad26b33ce2624d6b37ef3ed06f134ff36243ef8936cd601",
+          "ownerEntryVA": "0x18318F4B0"
+        },
+        {
+          "va": "0x183190040",
+          "rva": "0x3190040",
+          "fileOffset": 51964480,
+          "endExclusive": "0x18319029A",
+          "sha256": "7f4584263c242fffc7c694faabf2940259825d37505652eef7b86c8f5d6656ca",
+          "ownerEntryVA": "0x183190040"
+        },
+        {
+          "va": "0x183190590",
+          "rva": "0x3190590",
+          "fileOffset": 51965840,
+          "endExclusive": "0x183190778",
+          "sha256": "e8e753c554f13c967ec5d62174258ebe7ddcda37a9076250d7babf5c083dd7f6",
+          "ownerEntryVA": "0x183190590"
+        },
+        {
+          "va": "0x183190D50",
+          "rva": "0x3190D50",
+          "fileOffset": 51967824,
+          "endExclusive": "0x183190F38",
+          "sha256": "7297b33acf8fe2ad96df26c20e0d87539bb9545a4a4c30024551a715cc2dab06",
+          "ownerEntryVA": "0x183190D50"
+        },
+        {
+          "va": "0x183191550",
+          "rva": "0x3191550",
+          "fileOffset": 51969872,
+          "endExclusive": "0x183191738",
+          "sha256": "0329a7de2a5085adb976d454cabd3dc3194a621c7321bf4de60b35bbac7ec0b2",
+          "ownerEntryVA": "0x183191550"
+        },
+        {
+          "va": "0x183191D60",
+          "rva": "0x3191D60",
+          "fileOffset": 51971936,
+          "endExclusive": "0x183191F48",
+          "sha256": "9a422d1a1df357e508f59f2d1b5800e08a6122f7b9f8feaf37a6c46df0cad748",
+          "ownerEntryVA": "0x183191D60"
+        },
+        {
+          "va": "0x1831924F0",
+          "rva": "0x31924F0",
+          "fileOffset": 51973872,
+          "endExclusive": "0x1831926D8",
+          "sha256": "df45b9a1a7a1a19e49a90dd8c56a62985a446409fedb87064c3f304838d31a6c",
+          "ownerEntryVA": "0x1831924F0"
+        }
+      ],
+      "body": "gpuBufferHasChanged = false;\n        if (_count != 0)\n        {\n            if (_buffer == null || _gpuCapacity < _data.Length)\n            {\n                _buffer?.Dispose();\n                _gpuCapacity = _data.Length;\n                _buffer = new GraphicsBuffer(_target, _gpuCapacity, _stride);\n                _changedStart = 0;\n                _changedEnd = unchecked(_count - 1);\n                gpuBufferHasChanged = true;\n            }\n            if (IsChanged(out int start, out int count))\n            {\n                _buffer.SetData(_data, start, start, count);\n                ResetChangeTracking();\n                return true;\n            }\n        }\n        ResetChangeTracking();\n        return false;",
+      "sourceBodyNormalizedSha256": "d3871893d93d091a480cd46938a250e211c5db75ba72f3f19a3ace507721538b",
+      "sourceRepresentation": "Original attributed method body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A73",
+      "dummyToken": "0x06001A73",
+      "methodIndex": 124596,
+      "typeDefinitionIndex": 20020,
+      "declaringType": "RenderStackStructure.Core.Collections.GraphicsList`1",
+      "method": "IsChanged",
+      "sourceFile": "RenderStackStructure/Core/Collections/GraphicsList.cs",
+      "nativeRvas": [
+        "0x3167CE0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x183167CE0",
+          "rva": "0x3167CE0",
+          "fileOffset": 51799776,
+          "endExclusive": "0x183167D1E",
+          "sha256": "69be8575dd743334199d391eea525bc5fcdef127cb69b060300c52920ef056f5",
+          "ownerEntryVA": "0x183167CE0"
+        }
+      ],
+      "body": "start = -1;\n        count = 0;\n        if (_changedStart >= 0)\n        {\n            start = _changedStart;\n            if (start < _count)\n            {\n                int end = _changedEnd < _count ? _changedEnd : unchecked(_count - 1);\n                count = unchecked(end - start + 1);\n                return count > 0;\n            }\n        }\n        return false;",
+      "sourceBodyNormalizedSha256": "138fa56e9384bcc786ff74001bd230acd9ec3913c512bf60e1573259e207f5c0",
+      "sourceRepresentation": "Original attributed method body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A74",
+      "dummyToken": "0x06001A74",
+      "methodIndex": 124597,
+      "typeDefinitionIndex": 20020,
+      "declaringType": "RenderStackStructure.Core.Collections.GraphicsList`1",
+      "method": "Dispose",
+      "sourceFile": "RenderStackStructure/Core/Collections/GraphicsList.cs",
+      "nativeRvas": [
+        "0x3167D20",
+        "0x31902A0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x183167D20",
+          "rva": "0x3167D20",
+          "fileOffset": 51799840,
+          "endExclusive": "0x183167E79",
+          "sha256": "14870a637050c9c992653d0c544b1f4695fac8bd44d7e4a8acfcefd2220e1546",
+          "ownerEntryVA": "0x183167D20"
+        },
+        {
+          "va": "0x1831902A0",
+          "rva": "0x31902A0",
+          "fileOffset": 51965088,
+          "endExclusive": "0x1831903D8",
+          "sha256": "a61fc179b403a70d1af2f1c983bbb959e39bcb1865f0a1160df2ff67af679263",
+          "ownerEntryVA": "0x1831902A0"
+        }
+      ],
+      "body": "if (_disposed)\n        {\n            return;\n        }\n        _disposed = true;\n        _buffer?.Dispose();\n        _buffer = null;\n        _data = Array.Empty<T>();\n        _gpuCapacity = 0;\n        _count = 0;\n        ResetChangeTracking();",
+      "sourceBodyNormalizedSha256": "4e0261dc2b4567a0c22d6a480d845f299c2e4ef7dbf82e7541c6d74e3d77c4d0",
+      "sourceRepresentation": "Original attributed method body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A75",
+      "dummyToken": "0x06001A75",
+      "methodIndex": 124598,
+      "typeDefinitionIndex": 20020,
+      "declaringType": "RenderStackStructure.Core.Collections.GraphicsList`1",
+      "method": "EnsureCapacity",
+      "sourceFile": "RenderStackStructure/Core/Collections/GraphicsList.cs",
+      "nativeRvas": [
+        "0x22510",
+        "0x3167E80",
+        "0x318F2B0",
+        "0x31903E0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x183167E80",
+          "rva": "0x3167E80",
+          "fileOffset": 51800192,
+          "endExclusive": "0x183168018",
+          "sha256": "cc78cd497018b2a6f98ed84d50ea8b1ce201879ad95ebada26bccc087bfd9230",
+          "ownerEntryVA": "0x183167E80"
+        },
+        {
+          "va": "0x180022510",
+          "rva": "0x22510",
+          "fileOffset": 137488,
+          "endExclusive": "0x180022651",
+          "sha256": "e62824700b4874baafcaa63743ed252b617d9e53cb0027310c712afb36c759dd",
+          "ownerEntryVA": "0x18318F2B0"
+        },
+        {
+          "va": "0x18318F2B0",
+          "rva": "0x318F2B0",
+          "fileOffset": 51961008,
+          "endExclusive": "0x18318F32F",
+          "sha256": "4be713e25342c2d77e000e241c1c9e0b15996c8856b07cafabffc6a3c2a6ec35",
+          "ownerEntryVA": "0x18318F2B0"
+        },
+        {
+          "va": "0x1831903E0",
+          "rva": "0x31903E0",
+          "fileOffset": 51965408,
+          "endExclusive": "0x18319048A",
+          "sha256": "0eef1112813868df23a7829804b5b8a470d46698d05f47974308cb57e2d19c60",
+          "ownerEntryVA": "0x1831903E0"
+        }
+      ],
+      "body": "if (_data.Length >= required)\n        {\n            return;\n        }\n        int capacity = _capacityStep > 0 ? RoundCapacity(required) : _data.Length;\n        while (capacity < required)\n        {\n            capacity = unchecked(capacity * 2);\n        }\n        Array.Resize(ref _data, capacity);",
+      "sourceBodyNormalizedSha256": "b79b3cb54b73f17a925150ff5d1df4784f2548eb2b48b0f9dedb8e2a374b830f",
+      "sourceRepresentation": "Original attributed method body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A76",
+      "dummyToken": "0x06001A76",
+      "methodIndex": 124599,
+      "typeDefinitionIndex": 20020,
+      "declaringType": "RenderStackStructure.Core.Collections.GraphicsList`1",
+      "method": "RoundCapacity",
+      "sourceFile": "RenderStackStructure/Core/Collections/GraphicsList.cs",
+      "nativeRvas": [
+        "0x3168020"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x183168020",
+          "rva": "0x3168020",
+          "fileOffset": 51800608,
+          "endExclusive": "0x183168041",
+          "sha256": "e23f147d593758a908bd4a57b209bc308bf5a5e6ee0793c86119627752ae064d",
+          "ownerEntryVA": "0x183168020"
+        }
+      ],
+      "body": "int previous = unchecked(required - 1);\n        int capacity = unchecked(previous - previous % _capacityStep + _capacityStep);\n        return _capacityStep > capacity ? _capacityStep : capacity;",
+      "sourceBodyNormalizedSha256": "36e0ba87e0582faa3b4e98fc0e24de0dba7041337f9802757705f8e7856ebfed",
+      "sourceRepresentation": "Original attributed method body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A77",
+      "dummyToken": "0x06001A77",
+      "methodIndex": 124600,
+      "typeDefinitionIndex": 20020,
+      "declaringType": "RenderStackStructure.Core.Collections.GraphicsList`1",
+      "method": "MarkChanged",
+      "sourceFile": "RenderStackStructure/Core/Collections/GraphicsList.cs",
+      "nativeRvas": [
+        "0x3168050"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x183168050",
+          "rva": "0x3168050",
+          "fileOffset": 51800656,
+          "endExclusive": "0x18316806A",
+          "sha256": "52519940f186e3f0739333efcd0a9b3cca2390c625eec85e77df01251f66c0cf",
+          "ownerEntryVA": "0x183168050"
+        }
+      ],
+      "body": "if (_changedStart == -1)\n        {\n            _changedStart = index;\n        }\n        if (index < _changedStart)\n        {\n            _changedStart = index;\n        }\n        if (index > _changedEnd)\n        {\n            _changedEnd = index;\n        }",
+      "sourceBodyNormalizedSha256": "51779df7d9b39cba3411adfb73c15f057e258b43e2885668d01c811589f77d63",
+      "sourceRepresentation": "Original attributed method body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A78",
+      "dummyToken": "0x06001A78",
+      "methodIndex": 124601,
+      "typeDefinitionIndex": 20020,
+      "declaringType": "RenderStackStructure.Core.Collections.GraphicsList`1",
+      "method": "ResetChangeTracking",
+      "sourceFile": "RenderStackStructure/Core/Collections/GraphicsList.cs",
+      "nativeRvas": [
+        "0x3168070"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x183168070",
+          "rva": "0x3168070",
+          "fileOffset": 51800688,
+          "endExclusive": "0x183168079",
+          "sha256": "c45c0b8a33c9db98a14cf75b78ba56e6f0652edb3300c4bf598bc14d2efe0b32",
+          "ownerEntryVA": "0x183168070"
+        }
+      ],
+      "body": "_changedStart = -1;\n        _changedEnd = -1;",
+      "sourceBodyNormalizedSha256": "8ea6d79bda7aa4f169d8ad6b3bf1b57f82a8303132d65eee1d0ecfab6bdcffb4",
+      "sourceRepresentation": "Original attributed method body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A79",
+      "dummyToken": "0x06001A79",
+      "methodIndex": 124602,
+      "typeDefinitionIndex": 20020,
+      "declaringType": "RenderStackStructure.Core.Collections.GraphicsList`1",
+      "method": "ThrowIfDisposed",
+      "sourceFile": "RenderStackStructure/Core/Collections/GraphicsList.cs",
+      "nativeRvas": [
+        "0x3168080"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x183168080",
+          "rva": "0x3168080",
+          "fileOffset": 51800704,
+          "endExclusive": "0x1831680D6",
+          "sha256": "84b09e6460a32a9cde657b727dc81565f4c661b253f58abb61753e222a869987",
+          "ownerEntryVA": "0x183168080"
+        }
+      ],
+      "body": "if (_disposed)\n        {\n            throw new ObjectDisposedException(\"GraphicsList\");\n        }",
+      "sourceBodyNormalizedSha256": "1ab5654310b4b2a9dee01c360ecbafcd585976133d8314d75d939d298722fd79",
+      "sourceRepresentation": "Original attributed method body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A7A",
+      "dummyToken": "0x06001A7A",
+      "methodIndex": 124603,
+      "typeDefinitionIndex": 20020,
+      "declaringType": "RenderStackStructure.Core.Collections.GraphicsList`1",
+      "method": "DebugCheckIndex",
+      "sourceFile": "RenderStackStructure/Core/Collections/GraphicsList.cs",
+      "nativeRvas": [
+        "0x31680E0",
+        "0x316812E"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1831680E0",
+          "rva": "0x31680E0",
+          "fileOffset": 51800800,
+          "endExclusive": "0x183168129",
+          "sha256": "5c85cfe585b7862d45cf2f34c93f5bf3406c90e6109e3b8736bbbc0c62e65a97",
+          "ownerEntryVA": "0x1831680E0"
+        },
+        {
+          "va": "0x18316812E",
+          "rva": "0x316812E",
+          "fileOffset": 51800878,
+          "endExclusive": "0x18316812F",
+          "sha256": "ae3f4619b0413d70d3004b9131c3752153074e45725be13b9a148978895e359e",
+          "ownerEntryVA": "0x1831680E0"
+        }
+      ],
+      "body": "if (index >= count)\n        {\n            throw new ArgumentOutOfRangeException(paramName);\n        }",
+      "sourceBodyNormalizedSha256": "81c3895b41927a5e2d0b88cb96fb19d8573feca0e785b8572020e27aaf60cdda",
+      "sourceRepresentation": "Original attributed method body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A7B",
+      "dummyToken": "0x06001A7B",
+      "methodIndex": 124604,
+      "typeDefinitionIndex": 20020,
+      "declaringType": "RenderStackStructure.Core.Collections.GraphicsList`1",
+      "method": ".cctor",
+      "sourceFile": "RenderStackStructure/Core/Collections/GraphicsList.cs",
+      "nativeRvas": [
+        "0x3168130",
+        "0x31688A0",
+        "0x318D6A0",
+        "0x318DE00",
+        "0x318E520",
+        "0x318EB70",
+        "0x318F330",
+        "0x3190490",
+        "0x3190F40",
+        "0x3191740",
+        "0x3191F50",
+        "0x31926E0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x183168130",
+          "rva": "0x3168130",
+          "fileOffset": 51800880,
+          "endExclusive": "0x183168181",
+          "sha256": "06f4df08bbaaa73e626ab04623e08bf8212eff43c9e8b7d8cddc711bec4234d9",
+          "ownerEntryVA": "0x183168130"
+        },
+        {
+          "va": "0x1831688A0",
+          "rva": "0x31688A0",
+          "fileOffset": 51802784,
+          "endExclusive": "0x1831688F1",
+          "sha256": "937ac5d4da4a457f3ee92036e096b0981447d9033b5e3c67d6cf87e22cb829ee",
+          "ownerEntryVA": "0x1831688A0"
+        },
+        {
+          "va": "0x18318D6A0",
+          "rva": "0x318D6A0",
+          "fileOffset": 51953824,
+          "endExclusive": "0x18318D6F1",
+          "sha256": "8a510ec4ee54c1ee9026a9bd73bf59c3c5bcde02b380e17223c8c522f5f503cc",
+          "ownerEntryVA": "0x18318D6A0"
+        },
+        {
+          "va": "0x18318DE00",
+          "rva": "0x318DE00",
+          "fileOffset": 51955712,
+          "endExclusive": "0x18318DE51",
+          "sha256": "01c6e314a0d03ec0e8aa825074ce41f866ce5d2b6d1d7206f4ea62dc389868bb",
+          "ownerEntryVA": "0x18318DE00"
+        },
+        {
+          "va": "0x18318E520",
+          "rva": "0x318E520",
+          "fileOffset": 51957536,
+          "endExclusive": "0x18318E571",
+          "sha256": "834fbcfcead43332d8f1212e586983d32c1d3b632b5a86968a98ea1e8aed2b49",
+          "ownerEntryVA": "0x18318E520"
+        },
+        {
+          "va": "0x18318EB70",
+          "rva": "0x318EB70",
+          "fileOffset": 51959152,
+          "endExclusive": "0x18318EBC1",
+          "sha256": "bab0fb9e23699545a4ffa34f38fb31ef3c3e416551242ae7c43f3e50ead189b8",
+          "ownerEntryVA": "0x18318EB70"
+        },
+        {
+          "va": "0x18318F330",
+          "rva": "0x318F330",
+          "fileOffset": 51961136,
+          "endExclusive": "0x18318F381",
+          "sha256": "6ca8a1a6f99925ad125204af6979f739caa86495727a2698eca25edb99e8b87e",
+          "ownerEntryVA": "0x18318F330"
+        },
+        {
+          "va": "0x183190490",
+          "rva": "0x3190490",
+          "fileOffset": 51965584,
+          "endExclusive": "0x183190521",
+          "sha256": "2107aa2992f1660ddb3708aff85da50eaf1a4fd7502f01c82ff1f04ee96572e0",
+          "ownerEntryVA": "0x183190490"
+        },
+        {
+          "va": "0x183190F40",
+          "rva": "0x3190F40",
+          "fileOffset": 51968320,
+          "endExclusive": "0x183190F91",
+          "sha256": "650d5bf7f812d7f74d67795a157b940d83e7e2de416ff030e99b1ffc2165ac46",
+          "ownerEntryVA": "0x183190F40"
+        },
+        {
+          "va": "0x183191740",
+          "rva": "0x3191740",
+          "fileOffset": 51970368,
+          "endExclusive": "0x183191791",
+          "sha256": "b95446c9f1d77b245b8ecf23a254414d563960dd82bec9c323b0cfda4e7bd3ce",
+          "ownerEntryVA": "0x183191740"
+        },
+        {
+          "va": "0x183191F50",
+          "rva": "0x3191F50",
+          "fileOffset": 51972432,
+          "endExclusive": "0x183191FA1",
+          "sha256": "f5d48c48ffa63a7586a10f641b14988bac1c0533382f924a9c4fc91ab0e41c2b",
+          "ownerEntryVA": "0x183191F50"
+        },
+        {
+          "va": "0x1831926E0",
+          "rva": "0x31926E0",
+          "fileOffset": 51974368,
+          "endExclusive": "0x183192731",
+          "sha256": "7bd98edd7e790400e0caab9e8831af70db99a057959d2463dae02998b3795fc7",
+          "ownerEntryVA": "0x1831926E0"
+        }
+      ],
+      "body": "_stride = UnsafeUtility.SizeOf<T>();",
+      "sourceBodyNormalizedSha256": "8819e1aac1cf690c2319793ffa72ee17c486c4d60e80c02a4dfd648c86fc965f",
+      "sourceRepresentation": "Implicit static field initializer; BeforeFieldInit and exact generated cctor IL independently checked.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A7C",
+      "dummyToken": "0x06001A7C",
+      "methodIndex": 124605,
+      "typeDefinitionIndex": 20021,
+      "declaringType": "RenderStackStructure.Core.Collections.NativeArrayUtils",
+      "method": "NextCapacity",
+      "sourceFile": "RenderStackStructure/Core/Collections/NativeArrayUtils.cs",
+      "nativeRvas": [
+        "0x4A8E950"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8E950",
+          "rva": "0x4A8E950",
+          "fileOffset": 78173008,
+          "endExclusive": "0x184A8E9BD",
+          "sha256": "a9f1ead3cbd2d93d28acf9d90b4be378814b1b03dd44b8fb32d3e9c59e9a1510",
+          "ownerEntryVA": "0x184A8E950"
+        }
+      ],
+      "body": "int capacity = current > minCapacity ? current : minCapacity;\n        while (capacity < required)\n        {\n            capacity = unchecked(capacity * 2);\n        }\n        return capacity;",
+      "sourceBodyNormalizedSha256": "69936543100ed7f9c61cf10fee38d8ffc40c8bff6dc022d11779f09a50905f1f",
+      "sourceRepresentation": "Original attributed method body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A7D",
+      "dummyToken": "0x06001A7D",
+      "methodIndex": 124606,
+      "typeDefinitionIndex": 20021,
+      "declaringType": "RenderStackStructure.Core.Collections.NativeArrayUtils",
+      "method": "EnsureCapacity",
+      "sourceFile": "RenderStackStructure/Core/Collections/NativeArrayUtils.cs",
+      "nativeRvas": [
+        "0x2C0B270",
+        "0x2C0B410",
+        "0x2C0B4A0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x182C0B270",
+          "rva": "0x2C0B270",
+          "fileOffset": 46177392,
+          "endExclusive": "0x182C0B402",
+          "sha256": "d50dc609da9d09656ef1f47ccdc1e0c37aae63716a3b8754b36e85f8a83de445",
+          "ownerEntryVA": "0x182C0B270"
+        },
+        {
+          "va": "0x182C0B410",
+          "rva": "0x2C0B410",
+          "fileOffset": 46177808,
+          "endExclusive": "0x182C0B496",
+          "sha256": "e511221451100f7da7c6428c9eff016ac4b3344121711799a22a024d7ff21cb1",
+          "ownerEntryVA": "0x182C0B410"
+        },
+        {
+          "va": "0x182C0B4A0",
+          "rva": "0x2C0B4A0",
+          "fileOffset": 46177952,
+          "endExclusive": "0x182C0B572",
+          "sha256": "ab2741c44e3b593e44ca2b7e2c2c75dd125526ed776c568a68401a8c6e1d60d9",
+          "ownerEntryVA": "0x182C0B4A0"
+        }
+      ],
+      "body": "if (array.IsCreated && array.Length >= required)\n        {\n            return;\n        }\n        Resize(ref array, required, array.IsCreated ? array.Length : 0, allocator, options);",
+      "sourceBodyNormalizedSha256": "9f10dbd7ea543a5d3a1bc95d5bb2eed1eff73d756b714b3ebc67a47e9ed18a98",
+      "sourceRepresentation": "Original attributed method body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A7E",
+      "dummyToken": "0x06001A7E",
+      "methodIndex": 124607,
+      "typeDefinitionIndex": 20021,
+      "declaringType": "RenderStackStructure.Core.Collections.NativeArrayUtils",
+      "method": "Resize",
+      "sourceFile": "RenderStackStructure/Core/Collections/NativeArrayUtils.cs",
+      "nativeRvas": [
+        "0x2C0B580",
+        "0x2C0B6F0",
+        "0x2C0B860",
+        "0x2C0B9D0",
+        "0x2C0BB50",
+        "0x2C0BCC0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x182C0B580",
+          "rva": "0x2C0B580",
+          "fileOffset": 46178176,
+          "endExclusive": "0x182C0B6ED",
+          "sha256": "c48ba35b1b49517be2640bf3752b1065e622ed32f2d7a99f1c184b63e5d15806",
+          "ownerEntryVA": "0x182C0B580"
+        },
+        {
+          "va": "0x182C0B6F0",
+          "rva": "0x2C0B6F0",
+          "fileOffset": 46178544,
+          "endExclusive": "0x182C0B85A",
+          "sha256": "8d0510281481e3bec604680e50032d47695998c610776f37384e664ffd13cad9",
+          "ownerEntryVA": "0x182C0B6F0"
+        },
+        {
+          "va": "0x182C0B860",
+          "rva": "0x2C0B860",
+          "fileOffset": 46178912,
+          "endExclusive": "0x182C0B9CD",
+          "sha256": "51b0cfbb5b955d450fd29d5ec89969e10be0e47ac4f22c315275a07b5419c780",
+          "ownerEntryVA": "0x182C0B860"
+        },
+        {
+          "va": "0x182C0B9D0",
+          "rva": "0x2C0B9D0",
+          "fileOffset": 46179280,
+          "endExclusive": "0x182C0BB41",
+          "sha256": "1abb675b49ffcc9a134180d0e3c9c3e453fe7e5b6c5b1092e3896ca10f6c1bef",
+          "ownerEntryVA": "0x182C0B9D0"
+        },
+        {
+          "va": "0x182C0BB50",
+          "rva": "0x2C0BB50",
+          "fileOffset": 46179664,
+          "endExclusive": "0x182C0BCBA",
+          "sha256": "8be27172d4a052c3164b9632e809363b3833211616fd77852b62565847d2a1d9",
+          "ownerEntryVA": "0x182C0BB50"
+        },
+        {
+          "va": "0x182C0BCC0",
+          "rva": "0x2C0BCC0",
+          "fileOffset": 46180032,
+          "endExclusive": "0x182C0BE30",
+          "sha256": "14713c97a622eaceb64c937f8e642ffc441191edc1d2ac19a8b57be775bb54c3",
+          "ownerEntryVA": "0x182C0BCC0"
+        }
+      ],
+      "body": "NativeArray<T> replacement = new NativeArray<T>(capacity, allocator, options);\n        if (array.IsCreated)\n        {\n            if (copyCount > 0)\n            {\n                int count = Math.Min(Math.Min(copyCount, array.Length), replacement.Length);\n                NativeArray<T>.Copy(array, replacement, count);\n            }\n            array.Dispose();\n        }\n        array = replacement;",
+      "sourceBodyNormalizedSha256": "613754a78182147feb3de53fd34b7557a73301fc70912fee01f2f84040bf2737",
+      "sourceRepresentation": "Original attributed method body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A7F",
+      "dummyToken": "0x06001A7F",
+      "methodIndex": 124608,
+      "typeDefinitionIndex": 20021,
+      "declaringType": "RenderStackStructure.Core.Collections.NativeArrayUtils",
+      "method": "Dispose",
+      "sourceFile": "RenderStackStructure/Core/Collections/NativeArrayUtils.cs",
+      "nativeRvas": [
+        "0x2C0B1C0",
+        "0x2C0B210"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x182C0B1C0",
+          "rva": "0x2C0B1C0",
+          "fileOffset": 46177216,
+          "endExclusive": "0x182C0B206",
+          "sha256": "fbbacdd6494cb0655c17b02ef1e5286ab2f8000a6c48abb204de48ade96cbb76",
+          "ownerEntryVA": "0x182C0B1C0"
+        },
+        {
+          "va": "0x182C0B210",
+          "rva": "0x2C0B210",
+          "fileOffset": 46177296,
+          "endExclusive": "0x182C0B267",
+          "sha256": "939b253a9814d880255a1f81ca05e3486748ccb64433cd23e75bc7097d2ecf4b",
+          "ownerEntryVA": "0x182C0B210"
+        }
+      ],
+      "body": "if (array.IsCreated)\n        {\n            array.Dispose();\n        }\n        array = default;",
+      "sourceBodyNormalizedSha256": "d569596a86bd76e812a8d13fbda97bbfc241086471139a653fd7375b3e93664a",
+      "sourceRepresentation": "Original attributed method body.",
+      "status": "managed-verified"
+    }
+  ],
+  "sourceFiles": [
+    {
+      "sourceFile": "RenderStackStructure/Core/Collections/GraphicsList.cs",
+      "sha256": "7db5d04ad7b877abbaf087b5c6054fbfdd285a5b6a7fb85c3ce564f287235c95"
+    },
+    {
+      "sourceFile": "RenderStackStructure/Core/Collections/NativeArrayUtils.cs",
+      "sha256": "d72d060ce42101b757897c9c7895a4f1e557d1e23f5782bd71e40d322e9872c7"
+    }
+  ],
+  "reviewedTypes": [
+    {
+      "declaringType": "RenderStackStructure.Core.Collections.GraphicsList`1",
+      "typeDefinitionIndex": 20020,
+      "originalTypeToken": "0x020003EC",
+      "sourceFile": "RenderStackStructure/Core/Collections/GraphicsList.cs",
+      "fieldCount": 11,
+      "methodCount": 28,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.Core.Collections.NativeArrayUtils",
+      "typeDefinitionIndex": 20021,
+      "originalTypeToken": "0x020003ED",
+      "sourceFile": "RenderStackStructure/Core/Collections/NativeArrayUtils.cs",
+      "fieldCount": 0,
+      "methodCount": 4,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    }
+  ],
+  "contractComparison": {
+    "status": "passed",
+    "types": 2,
+    "methods": 32,
+    "fields": 11,
+    "retainedContracts": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-graphics-list\\final\\selected-contracts.json",
+      "bytes": 97833,
+      "sha256": "e4d87a13df25114228da308c2f638ef7f32eca84e436db4c41be19c05215f053"
+    },
+    "readerTemplate": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
+      "bytes": 3111,
+      "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad"
+    },
+    "derivedReader": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-graphics-list\\final\\read-selected-contracts.ps1",
+      "bytes": 3278,
+      "sha256": "cd93756c9a6a6d2bfbd9903aa574595cb6c7a489e353fc27fd8c0028c2568ea4"
+    },
+    "originalAssembly": {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\RenderStack.dll",
+      "bytes": 1561600,
+      "sha256": "fea0d755453c440ec23db5a812fc2c98a39b5ebb2c04ffbf00547992ad81b071"
+    },
+    "verifierAssembly": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackGraphicsList\\Release\\net9.0\\GameAssembly.RenderStackGraphicsList.Verification.dll",
+      "bytes": 35328,
+      "sha256": "49c4f29999b3db2361376269720ae7f865aff627523e22789a39bfb4a4b91d8f"
+    },
+    "cecil": {
+      "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Mono.Cecil.dll",
+      "bytes": 361472,
+      "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf"
+    },
+    "scope": "Complete types: exact type/member flags, base/interfaces, generic declarations/constraints, field/property constants/types/attributes, method signatures/implementation flags/parameter names/types/flags/defaults/attributes. Only physical compiler tokens/body IL and declaration order excluded.",
+    "dummyMissingParameterConstants": [
+      {
+        "methodToken": "0x06001A60",
+        "methodSignature": "System.Void RenderStackStructure.Core.Collections.GraphicsList`1::.ctor(System.Int32,UnityEngine.GraphicsBuffer/Target)",
+        "parameter": "target",
+        "dummyConstantPresent": false,
+        "originalMetadataDefault": {
+          "parameterIndex": 101451,
+          "typeIndex": 56092,
+          "dataIndex": 786259,
+          "originalMethodToken": "0x06001A60",
+          "parameter": "target",
+          "originalParameterToken": "0x08001200",
+          "parameterType": {
+            "index": 79535,
+            "kind": "VALUETYPE",
+            "attrs": "0x1010",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 23475,
+            "name": "Target",
+            "namespace": "",
+            "image": "UnityEngine.CoreModule.dll",
+            "declaringType": {
+              "index": 52148,
+              "kind": "CLASS",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "typeDefinitionIndex": 23479,
+              "name": "GraphicsBuffer",
+              "namespace": "UnityEngine",
+              "image": "UnityEngine.CoreModule.dll"
+            }
+          },
+          "constantType": {
+            "index": 56092,
+            "kind": "I4",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17452,
+            "name": "Int32",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          },
+          "value": 16,
+          "metadataFileOffset": 1849227,
+          "rawBytes": "20"
+        },
+        "sourceConstant": 16,
+        "scope": "Repair only this exact missing DummyDll Constant using the independently decoded original metadata parameterDefaultValues row; Optional|HasDefault flags remain unchanged."
+      },
+      {
+        "methodToken": "0x06001A7D",
+        "methodSignature": "System.Void RenderStackStructure.Core.Collections.NativeArrayUtils::EnsureCapacity(Unity.Collections.NativeArray`1<T>&,System.Int32,Unity.Collections.Allocator,Unity.Collections.NativeArrayOptions)",
+        "parameter": "options",
+        "dummyConstantPresent": false,
+        "originalMetadataDefault": {
+          "parameterIndex": 101480,
+          "typeIndex": 56092,
+          "dataIndex": 786263,
+          "originalMethodToken": "0x06001A7D",
+          "parameter": "options",
+          "originalParameterToken": "0x0800121D",
+          "parameterType": {
+            "index": 59831,
+            "kind": "VALUETYPE",
+            "attrs": "0x1010",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 23320,
+            "name": "NativeArrayOptions",
+            "namespace": "Unity.Collections",
+            "image": "UnityEngine.CoreModule.dll"
+          },
+          "constantType": {
+            "index": 56092,
+            "kind": "I4",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17452,
+            "name": "Int32",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          },
+          "value": 0,
+          "metadataFileOffset": 1849231,
+          "rawBytes": "00"
+        },
+        "sourceConstant": 0,
+        "scope": "Repair only this exact missing DummyDll Constant using the independently decoded original metadata parameterDefaultValues row; Optional|HasDefault flags remain unchanged."
+      },
+      {
+        "methodToken": "0x06001A7E",
+        "methodSignature": "System.Void RenderStackStructure.Core.Collections.NativeArrayUtils::Resize(Unity.Collections.NativeArray`1<T>&,System.Int32,System.Int32,Unity.Collections.Allocator,Unity.Collections.NativeArrayOptions)",
+        "parameter": "options",
+        "dummyConstantPresent": false,
+        "originalMetadataDefault": {
+          "parameterIndex": 101485,
+          "typeIndex": 56092,
+          "dataIndex": 786264,
+          "originalMethodToken": "0x06001A7E",
+          "parameter": "options",
+          "originalParameterToken": "0x08001222",
+          "parameterType": {
+            "index": 59831,
+            "kind": "VALUETYPE",
+            "attrs": "0x1010",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 23320,
+            "name": "NativeArrayOptions",
+            "namespace": "Unity.Collections",
+            "image": "UnityEngine.CoreModule.dll"
+          },
+          "constantType": {
+            "index": 56092,
+            "kind": "I4",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17452,
+            "name": "Int32",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          },
+          "value": 0,
+          "metadataFileOffset": 1849232,
+          "rawBytes": "00"
+        },
+        "sourceConstant": 0,
+        "scope": "Repair only this exact missing DummyDll Constant using the independently decoded original metadata parameterDefaultValues row; Optional|HasDefault flags remain unchanged."
+      }
+    ],
+    "normalization": "Only the three listed missing DummyDll Constant rows are supplied from exact original metadata default rows. All original Optional|HasDefault flags remain exact. No field/signature/typeflag/attribute normalization.",
+    "staticInitialization": "Original native metadata and independently compared Cecil type flags retain BeforeFieldInit. An implicit compiler cctor assigns UnsafeUtility.SizeOf<T>() to the readonly stride field; exact3ILinstructions and generic target signature are checked."
+  },
+  "counts": {
+    "methods": 32,
+    "types": 2,
+    "fields": 11,
+    "unknownSelectedBodies": 0,
+    "genericMappings": 447,
+    "nativeEntries": 166
+  },
+  "nativeNonterminationWitnesses": [
+    {
+      "ownerEntryVA": "0x183167E80",
+      "loopVA": "0x183167ED8",
+      "instructions": [
+        "add ebx,ebx",
+        "cmp ebx,r9d",
+        "jl short 0000000183167ED8h"
+      ],
+      "notExecuted": "Zero initial growth candidate with positive requirement remains zero forever. Overflow into negative values can also fail to terminate. No guard is invented in managed source."
+    },
+    {
+      "ownerEntryVA": "0x184A8E950",
+      "loopVA": "0x184A8E9A5",
+      "instructions": [
+        "add ebx,ebx",
+        "cmp ebx,edi",
+        "jl short 0000000184A8E9A5h"
+      ],
+      "notExecuted": "Zero initial growth candidate with positive requirement remains zero forever. Overflow into negative values can also fail to terminate. No guard is invented in managed source."
+    }
+  ],
+  "managedVerification": {
+    "project": "tools/verify-renderstack-graphics-list/VerifyRenderStackGraphicsList.csproj",
+    "runs": [
+      {
+        "configuration": "Release",
+        "status": "passed",
+        "checks": 976,
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-graphics-list\\final\\Release.log",
+          "bytes": 41,
+          "sha256": "20676a452cb898c3909db21897ce7bebdbd1e388625875d663ace19ce6e8b808"
+        }
+      },
+      {
+        "configuration": "Debug",
+        "status": "passed",
+        "checks": 976,
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-graphics-list\\final\\Debug.log",
+          "bytes": 41,
+          "sha256": "20676a452cb898c3909db21897ce7bebdbd1e388625875d663ace19ce6e8b808"
+        }
+      }
+    ],
+    "sourceInputs": [
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_graphics_list_recovery.py",
+        "bytes": 24828,
+        "sha256": "c4386f2968bdc4bc0faec32e4dba71fdece2809fbb8f630b97de46e44edcc140"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-graphics-list\\VerifyRenderStackGraphicsList.csproj",
+        "bytes": 1366,
+        "sha256": "e7bb4dc93efc352ed98d9cf4377acb4bdc0753513c6daed227578d4342487cd1"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+        "bytes": 543,
+        "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\.type-reference-map.json",
+        "bytes": 331719,
+        "sha256": "bd7ff6a4c3551bcfdb809dd562a0cca578c1b635b63d8f81b0ead4c398133a2c"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\registration-feasibility.json",
+        "bytes": 63458,
+        "sha256": "57d34abe93209b6654abae2fbfd5c4804dadf968c9c3191e3953dd099ffd11cc"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+        "bytes": 129803232,
+        "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+        "bytes": 26858220,
+        "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\RenderStack.dll",
+        "bytes": 1561600,
+        "sha256": "fea0d755453c440ec23db5a812fc2c98a39b5ebb2c04ffbf00547992ad81b071"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Mono.Cecil.dll",
+        "bytes": 361472,
+        "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\BepInEx\\core\\Iced.dll",
+        "bytes": 1896448,
+        "sha256": "f058c01321b4cdfc9b9151879e88e59571c8d0ba176fbcf95bc936a8f3d073ed"
+      },
+      {
+        "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
+        "bytes": 2359,
+        "sha256": "173bbdfa15b389ef4ac6375a476c68115abd338a390ca2b357982f01234a638d"
+      },
+      {
+        "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm\\GlobalMetadata.cpp",
+        "bytes": 85355,
+        "sha256": "903b8b4c24cf3499b32b082e6a1ae6369e40e6afc33861d0669f0f3711fc7df8"
+      },
+      {
+        "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-class-internals.h",
+        "bytes": 23078,
+        "sha256": "199634e996c4a65856b8bd232f0c5209f05c51be83274b5d511ccc3fe5231fef"
+      },
+      {
+        "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-metadata.h",
+        "bytes": 4213,
+        "sha256": "490425d72fb6ee00078a7c1b9ca75b60104144066e8618eb7083d7917324866e"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_graphics_list.py",
+        "bytes": 29795,
+        "sha256": "bdd2da01ceef0a0b92f696397353556c7a42addf52c99944b37bc048cbb4aaef"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_buffers_recovery.py",
+        "bytes": 16306,
+        "sha256": "4a5718837982f0d682179c2302fb8893469b3656b24752b642e440992cc7ffb0"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_pool_tools_behavior.py",
+        "bytes": 16926,
+        "sha256": "58ecc063ba8f206bd326da380c2cbfe3b00037fab67738aa17bfd139d3e0e23d"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_runtime_startup.py",
+        "bytes": 22186,
+        "sha256": "b43b645c2ff40f529ff0d3248c02236fa17fc43d31aff6a694b714fc305f1e93"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_type_contracts.py",
+        "bytes": 37495,
+        "sha256": "e86caec0a280c492feab04ecee6153c995bc03673e0d7118d7f79d13c6eb7235"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_metadata107.py",
+        "bytes": 23121,
+        "sha256": "e78f11bfc91f0953bf21d9eef02ee29e75f1415884fee910b35a2dbcc964249d"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_registration.py",
+        "bytes": 18592,
+        "sha256": "51764729135a1c3a272e3adbee81d0c9243bee5fc9015e0d1a9da842e0b6fd6c"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\recover_renderstack_volumes.py",
+        "bytes": 11602,
+        "sha256": "bb35268a970447cac641ac7b0196ded11d76cfc4848ca6a7b22a607a3821d69d"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
+        "bytes": 3111,
+        "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\Prepare-AnimationReferences.ps1",
+        "bytes": 5202,
+        "sha256": "be1a3f95d7cca47f821c9dca3e433b22bdca7cb02de914d44e63895fa944f242"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\GraphicsList.cs",
+        "bytes": 14714,
+        "sha256": "7db5d04ad7b877abbaf087b5c6054fbfdd285a5b6a7fb85c3ce564f287235c95"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\NativeArrayUtils.cs",
+        "bytes": 3022,
+        "sha256": "d72d060ce42101b757897c9c7895a4f1e557d1e23f5782bd71e40d322e9872c7"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-graphics-list\\Fixtures.cs",
+        "bytes": 4820,
+        "sha256": "060de0df67a29d3274865b577c79d1a3ccf3471809a9b3865ab8343185331da9"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-graphics-list\\Program.cs",
+        "bytes": 22124,
+        "sha256": "93915e7bcbd85079b86d5b39216c445b8992589b0709c7754a1ee7ba6716eb61"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-graphics-list\\VerifyRenderStackGraphicsList.csproj",
+        "bytes": 1366,
+        "sha256": "e7bb4dc93efc352ed98d9cf4377acb4bdc0753513c6daed227578d4342487cd1"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Il2CppDummyDll.dll",
+        "bytes": 4096,
+        "sha256": "fffc96de4efbb3194876808d582ed4aa286826e3bf06392ab41375343930d390"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.CoreModule.dll",
+        "bytes": 1260544,
+        "sha256": "a122f983d2e52a2a9c2ed2c30aabdf307680974a3fc27cc5b615165fa1bcf9b9"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.AnimationModule.dll",
+        "bytes": 84480,
+        "sha256": "69e7c291641a0c24223b31d9d99bf0572ea7c5202a1c8330ea6738ad3ab7cf54"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\Il2CppDummyDll.dll",
+        "bytes": 4096,
+        "sha256": "91961d0d474d649d1ef8c7a58591f31213e3652322f1f468f17e57f8c26509e9"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\UnityEngine.CoreModule.dll",
+        "bytes": 1260544,
+        "sha256": "df73cc3973fdd37924aa3032fbe23ad8d69b7e902e53b55ca47d0c74e279e1c7"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\UnityEngine.AnimationModule.dll",
+        "bytes": 84480,
+        "sha256": "53555dcc879276ab1754e89dd5ac78af1cca040b9b8aea2fee61c98763788fa9"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\reference-provenance.json",
+        "bytes": 3132,
+        "sha256": "dc16cc60c6d5259d50be1052ae6dcd8be6c14e7efd3e56f542395cf154ecf0eb"
+      }
+    ],
+    "fixtureBoundary": "Actual GraphicsList<T> and NativeArrayUtils source execute together in one project; typed buffers/NativeArrays and sizeof are explicit external Unity fixtures. GraphicsBuffer records allocation/upload/disposal and injectable failures. NativeArray records exact length/copy/dispose order using host arrays. No original native or GPU code executes."
+  },
+  "verificationInputConsistency": "All permanent source/tool/PE/metadata/registration/header/original/prepared-reference/contract/Cecil/Iced inputs captured before collect and rehashed after all checks; freshly regenerated decoder/retained-analysis identities are checked separately. Every retained original body is rebound to current binary file ranges before and after managed verification.",
+  "limitations": [
+    "No original native/client/GPU/engine execution. Complete RenderStack rendering or Unity ABI/runtime compatibility is not established.",
+    "Original generic definition field-offset table entries are allzero placeholders. Observed native instance accesses use target0x10,capacityStep0x14,data0x18,buffer0x20,gpuCapacity0x28,count0x2C,changedStart0x30,changedEnd0x34,disposed0x38; original zero annotations are preserved and not claimed as native runtime layout proof.",
+    "Zero-capacity/default-step growth and pathological overflowing doubling loops can fail to terminate. Static closed-loop witnesses are retained; those cases are deliberately not run or replaced by new guards.",
+    "The inspected native image omits conditional DEBUG call sites. Declared ThrowIfDisposed/DebugCheckIndex helper bodies and Conditional attributes are recovered/tested independently; unobserved calls are not invented.",
+    "Fixtures observe only caller-visible GPU/NativeArray argument and failure order. GPU validation, blittability, allocator safety, upload timing, device loss and external exception details remain dependencies.",
+    "Managed generic tests cover int/16/48/64/76/128-byte values and a struct containing an object reference. All original concrete/fullyshared native variants are retained for static review; tests do not execute those originals.",
+    "Unregistered helper bodies are tied to retained caller RGCTX and exact code, not invented original method identities. Opaque engine lookup keys remain literal and are tied to metadata-bound GraphicsBuffer wrappers."
+  ]
+}

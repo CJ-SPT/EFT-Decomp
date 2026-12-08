@@ -379,8 +379,8 @@ public sealed class FastBoundingSearch : IDisposable
     [Address(RVA = "0x4A89520", Offset = "0x4A87F20", VA = "0x184A89520")]
     public FastBoundingSearch(
         int capacity,
-        [Optional] [DefaultParameterValue(false)] bool inverseLogic,
-        [Optional] [MetadataOffset(Offset = "0x1C3768")] Allocator allocator
+        bool inverseLogic = false,
+        [MetadataOffset(Offset = "0x1C3768")] Allocator allocator = Allocator.Persistent
     )
     {
         // Reimplemented token=0x06001A0E nativeRVA=0x4A89520.
@@ -526,7 +526,7 @@ public sealed class FastBoundingSearch : IDisposable
 
     [Token(Token = "0x6001A18")]
     [Address(RVA = "0x4A89DD0", Offset = "0x4A887D0", VA = "0x184A89DD0")]
-    public JobHandle ScheduleFind(float3 point, [Optional] JobHandle dep)
+    public JobHandle ScheduleFind(float3 point, JobHandle dep = default)
     {
         // Reimplemented token=0x06001A18 nativeRVA=0x4A89DD0.
         // Evidence: evidence/renderstack-bounding-search-native.json.

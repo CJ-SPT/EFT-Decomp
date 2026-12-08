@@ -90,6 +90,10 @@ def collect():
     image=next(i for i in c.meta['images'] if i['name']=='RenderStack.dll')
     declarations=[]
     methods={}
+    default_section=c.meta['sections']['parameterDefaultValues']
+    default_stride=default_section['size']//default_section['count']
+    defaults={row['parameterIndex']:(index,row) for index,row in enumerate(c.tables['parameterDefaultValues'])}
+
     for ti in range(image['typeStart'],image['typeStart']+image['typeCount']):
         t=c.tables['typeDefinitions'][ti]
         if t['token'] not in {0x02000229}:continue
@@ -107,6 +111,14 @@ def collect():
             item={'methodIndex':mi,**m,'tokenHex':f"0x{m['token']:08X}",
                 'returnTypeContract':c.describe_type(m['returnType']),
                 'parameters':[{**p,'typeContract':c.describe_type(p['typeIndex'])} for p in method_parameters(c.tables['parameters'],m)]}
+            for position,parameter in enumerate(item['parameters']):
+                parameter_index=m['parameterStart']+position;parameter['parameterIndex']=parameter_index
+                if parameter_index in defaults:
+                    default_index,row=defaults[parameter_index]
+                    if row['dataIndex']!=-1:raise ValueError('Volume base has unexpected non-null optional default')
+                    offset=default_section['offset']+default_index*default_stride
+                    raw=c.metadata[offset:offset+default_stride]
+                    parameter['default']={**row,'value':None,'encoding':'kDefaultValueIndexNull','defaultTableIndex':default_index,'metadataFileOffset':offset,'rawDefaultRowBytes':raw.hex(),'sha256':hashlib.sha256(raw).hexdigest(),'typeContract':c.describe_type(row['typeIndex'])}
             tm.append(item);methods[mi]=item
         declarations.append({'typeDefinitionIndex':ti,**t,'fields':fields,'methods':tm})
     mappings,_=collect_registrations(pe,c,reg,set(methods))
@@ -306,6 +318,10 @@ def collect():
                 entry['method']=describe_method(mi);entry['classArguments']=arguments(ci);entry['methodArguments']=arguments(mii)
             entries.append(entry)
         generic_contexts.append({'originalToken':f'0x{token:08X}','entries':entries})
+    null_default_header=(header.parent/'il2cpp-metadata.h').read_text()
+    null_default_reader=(header.parent/'vm/GlobalMetadata.cpp').read_text()
+    if 'kDefaultValueIndexNull = -1' not in null_default_header or '*isExplicitlySetNullDefaultValue = entry.dataIndex == kDefaultValueIndexNull;' not in null_default_reader:
+        raise ValueError('Reference runtime explicit-null default interpretation differs')
     constants=[]
     offset=pe.offset(0x186A1F308,4)
     constants.append({'va':'0x186A1F308','fileOffset':offset,'rawBytes':pe.data[offset:offset+4].hex(),'value':struct.unpack_from('<f',pe.data,offset)[0],'role':'Clamp01 upper bound'})

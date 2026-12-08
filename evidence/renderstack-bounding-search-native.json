@@ -19,8 +19,8 @@
   "readerInputs": [
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_bounding_search.py",
-      "bytes": 20648,
-      "sha256": "3137d39a6809683e288db0a27aefb588ef105dd41184e7d14598d5442e490517"
+      "bytes": 21558,
+      "sha256": "22a134f8ae94dbda6c7ac0bff6c17764919f408b96b420de972eed571e44916e"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_type_contracts.py",
@@ -6004,6 +6004,107 @@
       "nativeVA": "0x184A8AF30",
       "nativeRva": "0x4A8AF30",
       "pointerFileOffset": 122940128
+    }
+  ],
+  "parameterDefaults": [
+    {
+      "parameterIndex": 101263,
+      "typeIndex": 41695,
+      "dataIndex": 786223,
+      "originalMethodToken": "0x06001A0E",
+      "parameter": "inverseLogic",
+      "originalParameterToken": "0x08001156",
+      "value": 0,
+      "rawBytes": "00",
+      "parameterType": {
+        "index": 41720,
+        "kind": "BOOLEAN",
+        "attrs": "0x1010",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17388,
+        "name": "Boolean",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "constantType": {
+        "index": 41695,
+        "kind": "BOOLEAN",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17388,
+        "name": "Boolean",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "metadataFileOffset": 1849191
+    },
+    {
+      "parameterIndex": 101264,
+      "typeIndex": 56092,
+      "dataIndex": 786224,
+      "originalMethodToken": "0x06001A0E",
+      "parameter": "allocator",
+      "originalParameterToken": "0x08001157",
+      "value": 4,
+      "rawBytes": "08",
+      "parameterType": {
+        "index": 39118,
+        "kind": "VALUETYPE",
+        "attrs": "0x1010",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 23318,
+        "name": "Allocator",
+        "namespace": "Unity.Collections",
+        "image": "UnityEngine.CoreModule.dll"
+      },
+      "constantType": {
+        "index": 56092,
+        "kind": "I4",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17452,
+        "name": "Int32",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "metadataFileOffset": 1849192
+    },
+    {
+      "parameterIndex": 101275,
+      "typeIndex": 56781,
+      "dataIndex": -1,
+      "originalMethodToken": "0x06001A18",
+      "parameter": "dep",
+      "originalParameterToken": "0x08001162",
+      "value": null,
+      "rawBytes": "",
+      "parameterType": {
+        "index": 56785,
+        "kind": "VALUETYPE",
+        "attrs": "0x1010",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 23261,
+        "name": "JobHandle",
+        "namespace": "Unity.Jobs",
+        "image": "UnityEngine.CoreModule.dll"
+      },
+      "constantType": {
+        "index": 56781,
+        "kind": "VALUETYPE",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 23261,
+        "name": "JobHandle",
+        "namespace": "Unity.Jobs",
+        "image": "UnityEngine.CoreModule.dll"
+      },
+      "metadataFileOffset": null
     }
   ],
   "nativeBodies": [

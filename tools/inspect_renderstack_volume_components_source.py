@@ -155,11 +155,13 @@ def main():
         if args.apply:
             text = text.replace('// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.\n// Evidence: evidence/renderstack-leaf-accessors-recovery.json.', '// REVIEWED GAME SOURCE. Volume component behavior recovered from native code.\n// Evidence: evidence/renderstack-volume-components-recovery.json and renderstack-leaf-accessors-recovery.json.')
             if source.name == 'RenderStackVolumeZone.cs':
-                text = text.replace('using System.Runtime.InteropServices;\n', 'using System.Runtime.InteropServices;\nusing System.Threading;\n')
+                if 'using System.Threading;' not in text:
+                    text = text.replace('using System.Runtime.InteropServices;\n', 'using System.Runtime.InteropServices;\nusing System.Threading;\n')
                 text = text.replace('private Vector4 _bottomOpacity;', 'private Vector4 _bottomOpacity = Vector4.one;').replace('private Vector4 _topOpacity;', 'private Vector4 _topOpacity = Vector4.one;')
+                text = text.replace('[Optional] RenderStackVolume excluded', 'RenderStackVolume excluded = null')
             if source.name == 'RenderStackPlayerVolume.cs':
                 text = text.replace('private float _weight;', 'private float _weight = 1f;')
-            source.write_text(text)
+            source.write_text(text, encoding='utf-8', newline='\n')
     print(f'RENDERSTACK_VOLUME_COMPONENTS_SOURCE_OK methods={len(BODIES)} applied={args.apply}')
 
 
