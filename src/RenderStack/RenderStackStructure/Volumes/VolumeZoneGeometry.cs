@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// Reviewed zone geometry reconstructed from matching native artifacts.
+// See evidence/renderstack-zone-geometry-recovery.json for provenance and verification limits.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -77,7 +77,17 @@ internal static class VolumeZoneGeometry
             float4 topOpacity
         )
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001075 token=0x6001075 RVA=0x4B56B50");
+            // Reimplemented token=0x06001075 nativeRVA=0x4B56B50.
+            // Evidence: evidence/renderstack-zone-geometry-native.json.
+            WorldToLocal = worldToLocal;
+            Min = min;
+            Max = max;
+            Scale = scale;
+            WorldVolume = worldVolume;
+            InvBlendDistanceSq = invBlendDistanceSq;
+            BottomOpacity = bottomOpacity;
+            TopOpacity = topOpacity;
+            AllOpaque = math.all(bottomOpacity == 1f) && math.all(topOpacity == 1f) ? (byte)1 : (byte)0;
         }
     }
 
@@ -85,7 +95,12 @@ internal static class VolumeZoneGeometry
     [Address(RVA = "0x4B55F50", Offset = "0x4B54950", VA = "0x184B55F50")]
     public static Error GetError(Matrix4x4 localToWorld, float blendDistance)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600106F token=0x600106F RVA=0x4B55F50");
+        // Reimplemented token=0x0600106F nativeRVA=0x4B55F50.
+        // Evidence: evidence/renderstack-zone-geometry-native.json.
+        float4x4 matrix = localToWorld;
+        float determinant = math.determinant(matrix);
+        float3 scale = GetScale(matrix);
+        return GetError(matrix, blendDistance, determinant, scale);
     }
 
     [Token(Token = "0x6001070")]
@@ -100,34 +115,75 @@ internal static class VolumeZoneGeometry
         out Error error
     )
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001070 token=0x6001070 RVA=0x4B56230");
+        // Reimplemented token=0x06001070 nativeRVA=0x4B56230.
+        // Evidence: evidence/renderstack-zone-geometry-native.json.
+        data = default;
+        float determinant = math.determinant(localToWorld);
+        float3 scale = GetScale(localToWorld);
+        Error validation = GetError(localToWorld, blendDistance, determinant, scale);
+        if (validation != Error.None)
+        {
+            error = validation;
+            return false;
+        }
+        float3 extents = (math.abs(localToWorld.c0.xyz) + math.abs(localToWorld.c1.xyz) + math.abs(localToWorld.c2.xyz)) * 0.5f;
+        float3 min = localToWorld.c3.xyz - extents - blendDistance;
+        float3 max = localToWorld.c3.xyz + extents + blendDistance;
+        float invBlendDistanceSq = blendDistance > 0f ? 1f / (blendDistance * blendDistance) : 0f;
+        data = new Data(worldToLocal, min, max, scale, math.abs(determinant), invBlendDistanceSq, bottomOpacity, topOpacity);
+        error = Error.None;
+        return true;
     }
 
     [Token(Token = "0x6001071")]
     [Address(RVA = "0x4B56830", Offset = "0x4B55230", VA = "0x184B56830")]
     public static string Message(Error error)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001071 token=0x6001071 RVA=0x4B56830");
+        // Reimplemented token=0x06001071 nativeRVA=0x4B56830.
+        // Evidence: evidence/renderstack-zone-geometry-native.json.
+        return error switch
+        {
+            Error.DegenerateTransform => "a degenerate transform",
+            Error.ShearedTransform => "a sheared transform",
+            _ => "invalid data",
+        };
     }
 
     [Token(Token = "0x6001072")]
     [Address(RVA = "0x4B568B0", Offset = "0x4B552B0", VA = "0x184B568B0")]
     private static Error GetError(float4x4 localToWorld, float blendDistance, float determinant, float3 scale)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001072 token=0x6001072 RVA=0x4B568B0");
+        // Reimplemented token=0x06001072 nativeRVA=0x4B568B0.
+        // Evidence: evidence/renderstack-zone-geometry-native.json.
+        if (determinant == 0f)
+        {
+            return Error.DegenerateTransform;
+        }
+        if (blendDistance > 0f && !IsOrthogonal(localToWorld, scale))
+        {
+            return Error.ShearedTransform;
+        }
+        return Error.None;
     }
 
     [Token(Token = "0x6001073")]
     [Address(RVA = "0x4B56930", Offset = "0x4B55330", VA = "0x184B56930")]
     private static bool IsOrthogonal(float4x4 matrix, float3 scale)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001073 token=0x6001073 RVA=0x4B56930");
+        // Reimplemented token=0x06001073 nativeRVA=0x4B56930.
+        // Evidence: evidence/renderstack-zone-geometry-native.json.
+        float3 x = matrix.c0.xyz / scale.x;
+        float3 y = matrix.c1.xyz / scale.y;
+        float3 z = matrix.c2.xyz / scale.z;
+        return math.abs(math.dot(x, y)) <= 0.001f && math.abs(math.dot(x, z)) <= 0.001f && math.abs(math.dot(y, z)) <= 0.001f;
     }
 
     [Token(Token = "0x6001074")]
     [Address(RVA = "0x4B56A90", Offset = "0x4B55490", VA = "0x184B56A90")]
     private static float3 GetScale(float4x4 matrix)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001074 token=0x6001074 RVA=0x4B56A90");
+        // Reimplemented token=0x06001074 nativeRVA=0x4B56A90.
+        // Evidence: evidence/renderstack-zone-geometry-native.json.
+        return new float3(math.length(matrix.c0.xyz), math.length(matrix.c1.xyz), math.length(matrix.c2.xyz));
     }
 }

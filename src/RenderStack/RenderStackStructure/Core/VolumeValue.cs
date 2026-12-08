@@ -1,9 +1,10 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// Reviewed generic volume-value behavior reconstructed from matching native artifacts.
+// Evidence: evidence/renderstack-volume-value-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
 using System.Runtime.CompilerServices;
+using System.Threading;
 using Il2CppDummyDll;
 
 namespace RenderStackStructure.Core;
@@ -53,16 +54,41 @@ public sealed class VolumeValue<T>
     public T Baseline
     {
         [Token(Token = "0x60019C7")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019C7 token=0x60019C7 RVA=unavailable"); }
+        get
+        {
+            // Reimplemented token=0x060019C7; native variants in evidence/renderstack-volume-value-native.json.
+            // Evidence: evidence/renderstack-volume-value-recovery.json.
+            return _baseline;
+        }
         [Token(Token = "0x60019C8")]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019C8 token=0x60019C8 RVA=unavailable"); }
+        set
+        {
+            // Reimplemented token=0x060019C8; native variants in evidence/renderstack-volume-value-native.json.
+            // Evidence: evidence/renderstack-volume-value-recovery.json.
+            _normalize(ref value);
+            if (_baseline.Equals(value))
+            {
+                return;
+            }
+            _baseline = value;
+            if (_bindings == 0 || !_applied)
+            {
+                SetCurrent(in value);
+            }
+            m_BaselineChanged?.Invoke();
+        }
     }
 
     [Token(Token = "0x1700094E")]
     public ref readonly T Current
     {
         [Token(Token = "0x60019C9")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019C9 token=0x60019C9 RVA=unavailable"); }
+        get
+        {
+            // Reimplemented token=0x060019C9; native variants in evidence/renderstack-volume-value-native.json.
+            // Evidence: evidence/renderstack-volume-value-recovery.json.
+            return ref _current;
+        }
     }
 
     [Token(Token = "0x14000020")]
@@ -70,10 +96,34 @@ public sealed class VolumeValue<T>
     {
         [Token(Token = "0x60019CA")]
         [CompilerGenerated]
-        add { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019CA token=0x60019CA RVA=unavailable"); }
+        add
+        {
+            // Reimplemented token=0x060019CA; native variants in evidence/renderstack-volume-value-native.json.
+            // Evidence: evidence/renderstack-volume-value-recovery.json.
+            Action observed = m_BaselineChanged;
+            Action expected;
+            do
+            {
+                expected = observed;
+                Action updated = (Action)Delegate.Combine(expected, value);
+                observed = Interlocked.CompareExchange(ref m_BaselineChanged, updated, expected);
+            } while (!ReferenceEquals(observed, expected));
+        }
         [Token(Token = "0x60019CB")]
         [CompilerGenerated]
-        remove { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019CB token=0x60019CB RVA=unavailable"); }
+        remove
+        {
+            // Reimplemented token=0x060019CB; native variants in evidence/renderstack-volume-value-native.json.
+            // Evidence: evidence/renderstack-volume-value-recovery.json.
+            Action observed = m_BaselineChanged;
+            Action expected;
+            do
+            {
+                expected = observed;
+                Action updated = (Action)Delegate.Remove(expected, value);
+                observed = Interlocked.CompareExchange(ref m_BaselineChanged, updated, expected);
+            } while (!ReferenceEquals(observed, expected));
+        }
     }
 
     [Token(Token = "0x14000021")]
@@ -81,51 +131,109 @@ public sealed class VolumeValue<T>
     {
         [Token(Token = "0x60019CC")]
         [CompilerGenerated]
-        add { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019CC token=0x60019CC RVA=unavailable"); }
+        add
+        {
+            // Reimplemented token=0x060019CC; native variants in evidence/renderstack-volume-value-native.json.
+            // Evidence: evidence/renderstack-volume-value-recovery.json.
+            Action observed = m_CurrentChanged;
+            Action expected;
+            do
+            {
+                expected = observed;
+                Action updated = (Action)Delegate.Combine(expected, value);
+                observed = Interlocked.CompareExchange(ref m_CurrentChanged, updated, expected);
+            } while (!ReferenceEquals(observed, expected));
+        }
         [Token(Token = "0x60019CD")]
         [CompilerGenerated]
-        remove { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019CD token=0x60019CD RVA=unavailable"); }
+        remove
+        {
+            // Reimplemented token=0x060019CD; native variants in evidence/renderstack-volume-value-native.json.
+            // Evidence: evidence/renderstack-volume-value-recovery.json.
+            Action observed = m_CurrentChanged;
+            Action expected;
+            do
+            {
+                expected = observed;
+                Action updated = (Action)Delegate.Remove(expected, value);
+                observed = Interlocked.CompareExchange(ref m_CurrentChanged, updated, expected);
+            } while (!ReferenceEquals(observed, expected));
+        }
     }
 
     [Token(Token = "0x60019CE")]
     public VolumeValue(T value, Normalizer normalize)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019CE token=0x60019CE RVA=unavailable");
+        // Reimplemented token=0x060019CE; native variants in evidence/renderstack-volume-value-native.json.
+        // Evidence: evidence/renderstack-volume-value-recovery.json.
+        _normalize = normalize ?? throw new ArgumentNullException(nameof(normalize));
+        _normalize(ref value);
+        _baseline = value;
+        _current = value;
     }
 
     [Token(Token = "0x60019CF")]
     internal void Bind()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019CF token=0x60019CF RVA=unavailable");
+        // Reimplemented token=0x060019CF; native variants in evidence/renderstack-volume-value-native.json.
+        // Evidence: evidence/renderstack-volume-value-recovery.json.
+        _bindings = unchecked(_bindings + 1);
     }
 
     [Token(Token = "0x60019D0")]
     internal void Unbind()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019D0 token=0x60019D0 RVA=unavailable");
+        // Reimplemented token=0x060019D0; native variants in evidence/renderstack-volume-value-native.json.
+        // Evidence: evidence/renderstack-volume-value-recovery.json.
+        if (_bindings == 0)
+        {
+            throw new InvalidOperationException("Volume value is not bound");
+        }
+        _bindings = unchecked(_bindings - 1);
+        if (_bindings == 0)
+        {
+            _applied = false;
+            SetCurrent(in _baseline);
+        }
     }
 
     [Token(Token = "0x60019D1")]
     internal void Stage()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019D1 token=0x60019D1 RVA=unavailable");
+        // Reimplemented token=0x060019D1; native variants in evidence/renderstack-volume-value-native.json.
+        // Evidence: evidence/renderstack-volume-value-recovery.json.
+        Staged = _baseline;
     }
 
     [Token(Token = "0x60019D2")]
     internal void ApplyStaged()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019D2 token=0x60019D2 RVA=unavailable");
+        // Reimplemented token=0x060019D2; native variants in evidence/renderstack-volume-value-native.json.
+        // Evidence: evidence/renderstack-volume-value-recovery.json.
+        _normalize(ref Staged);
+        _applied = true;
+        SetCurrent(in Staged);
     }
 
     [Token(Token = "0x60019D3")]
     internal void Dispose()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019D3 token=0x60019D3 RVA=unavailable");
+        // Reimplemented token=0x060019D3; native variants in evidence/renderstack-volume-value-native.json.
+        // Evidence: evidence/renderstack-volume-value-recovery.json.
+        m_BaselineChanged = null;
+        m_CurrentChanged = null;
     }
 
     [Token(Token = "0x60019D4")]
     private void SetCurrent(in T value)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019D4 token=0x60019D4 RVA=unavailable");
+        // Reimplemented token=0x060019D4; native variants in evidence/renderstack-volume-value-native.json.
+        // Evidence: evidence/renderstack-volume-value-recovery.json.
+        if (_current.Equals(value))
+        {
+            return;
+        }
+        _current = value;
+        m_CurrentChanged?.Invoke();
     }
 }

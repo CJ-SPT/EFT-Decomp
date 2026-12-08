@@ -1,0 +1,4991 @@
+{
+  "schemaVersion": 1,
+  "assembly": "RenderStack",
+  "status": "managed-verified",
+  "validationStatus": "passed",
+  "scope": "Fifteen original generic methods covering volume bindings, source collection, baseline subscriptions and typed resolution.",
+  "binary": {
+    "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+    "bytes": 129803232,
+    "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+  },
+  "metadata": {
+    "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+    "bytes": 26858220,
+    "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+  },
+  "nativeEvidence": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-bindings-native.json",
+    "bytes": 1687073,
+    "sha256": "fa81451c1401935bff9e2f316fe3444821e28e6e6b9ba560ea816f7f9d50f02f"
+  },
+  "proofTool": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_bindings_recovery.py",
+    "bytes": 13667,
+    "sha256": "ebd5fd00a5944ac3ed7b37ac3c1cc995e1aaf5aa09a919b12f22a637e4a62ed2"
+  },
+  "methods": [
+    {
+      "originalToken": "0x06001039",
+      "dummyToken": "0x06001039",
+      "methodIndex": 121978,
+      "typeDefinitionIndex": 19610,
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertyState/Binding`1",
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertyState.cs",
+      "method": ".ctor",
+      "nativeRvas": [
+        "0x3E7E590",
+        "0x3E93FB0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x183E7E590",
+          "rva": "0x3E7E590",
+          "fileOffset": 65523600,
+          "endExclusive": "0x183E7E838",
+          "sha256": "ece8c722ca313757c524b10fd09636d6340c31088fc9f1576f69aba16392fea7",
+          "ownerEntryVA": "0x183E7E590",
+          "methodIndices": [
+            121978
+          ],
+          "mappingCount": 30
+        },
+        {
+          "va": "0x183E93FB0",
+          "rva": "0x3E93FB0",
+          "fileOffset": 65612208,
+          "endExclusive": "0x183E94223",
+          "sha256": "4ec06836950fcaefe818e33dfe078f72d37ba37bfbae47ff9c2d866060b226fc",
+          "ownerEntryVA": "0x183E93FB0",
+          "methodIndices": [
+            121978
+          ],
+          "mappingCount": 1
+        }
+      ],
+      "body": "_values = new List<VolumeValue<T>>();\n_entries = Array.Empty<VolumeValue<T>>();\n_owner = owner;\n_resolve = resolve;\n_collect = collect;\n_select = select;",
+      "sourceBodyTokensSha256": "282690eb6ae8a46752ae4efa77049c776538d18af07542bcb8289f63c55acac5",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600103A",
+      "dummyToken": "0x0600103A",
+      "methodIndex": 121979,
+      "typeDefinitionIndex": 19610,
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertyState/Binding`1",
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertyState.cs",
+      "method": "RenderStackStructure.Volumes.VolumePropertyState.IBinding.SetEnabled",
+      "nativeRvas": [
+        "0x3E7E840",
+        "0x3E7F490",
+        "0x3E7FFE0",
+        "0x3E80C20",
+        "0x3E81770",
+        "0x3E823B0",
+        "0x3E82E90",
+        "0x3E83B50",
+        "0x3E847A0",
+        "0x3E854D0",
+        "0x3E86120",
+        "0x3E881D0",
+        "0x3E88C70",
+        "0x3E8B5F0",
+        "0x3E8C230",
+        "0x3E8D840",
+        "0x3E8E340",
+        "0x3E8EDE0",
+        "0x3E903E0",
+        "0x3E91030",
+        "0x3E91CB0",
+        "0x3E92910",
+        "0x3E93510",
+        "0x3E94230"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x183E7E840",
+          "rva": "0x3E7E840",
+          "fileOffset": 65524288,
+          "endExclusive": "0x183E7E8DD",
+          "sha256": "8ab8124d17ba1f089dab05327ce467a0459ef93785684ef0f387b652d846cf89",
+          "ownerEntryVA": "0x183E7E840",
+          "methodIndices": [
+            121979
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E7F490",
+          "rva": "0x3E7F490",
+          "fileOffset": 65527440,
+          "endExclusive": "0x183E7F52D",
+          "sha256": "c15294830be11cf3a13413acd88aa7bfbea70e3770d0d949ed44b0216681b835",
+          "ownerEntryVA": "0x183E7F490",
+          "methodIndices": [
+            121979
+          ],
+          "mappingCount": 2
+        },
+        {
+          "va": "0x183E7FFE0",
+          "rva": "0x3E7FFE0",
+          "fileOffset": 65530336,
+          "endExclusive": "0x183E8007D",
+          "sha256": "5d281821dde114b8edba3538efffdc9e82735c2f0602f487a0025d8517db86ee",
+          "ownerEntryVA": "0x183E7FFE0",
+          "methodIndices": [
+            121979
+          ],
+          "mappingCount": 4
+        },
+        {
+          "va": "0x183E80C20",
+          "rva": "0x3E80C20",
+          "fileOffset": 65533472,
+          "endExclusive": "0x183E80CBD",
+          "sha256": "7c7f11f3456ccea0ebc5f9bda4c5b427eba218779ae5261ef4e256cdb0233ab0",
+          "ownerEntryVA": "0x183E80C20",
+          "methodIndices": [
+            121979
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E81770",
+          "rva": "0x3E81770",
+          "fileOffset": 65536368,
+          "endExclusive": "0x183E8180D",
+          "sha256": "d314482dee569cfa91ddb6f85f2937b76f7d554ee908a657af0fbcbdd966e5c5",
+          "ownerEntryVA": "0x183E81770",
+          "methodIndices": [
+            121979
+          ],
+          "mappingCount": 3
+        },
+        {
+          "va": "0x183E823B0",
+          "rva": "0x3E823B0",
+          "fileOffset": 65539504,
+          "endExclusive": "0x183E8244D",
+          "sha256": "0b50a1ea858f5f68935def44fbca7bc3369569d4dabbedb997baa1cd6b6b82af",
+          "ownerEntryVA": "0x183E823B0",
+          "methodIndices": [
+            121979
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E82E90",
+          "rva": "0x3E82E90",
+          "fileOffset": 65542288,
+          "endExclusive": "0x183E82F30",
+          "sha256": "be5302593cd173c80f67e67e6fd3e375a56957582f1ba1103a1776dd7317a3e6",
+          "ownerEntryVA": "0x183E82E90",
+          "methodIndices": [
+            121979
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E83B50",
+          "rva": "0x3E83B50",
+          "fileOffset": 65545552,
+          "endExclusive": "0x183E83BED",
+          "sha256": "09e2eb6d1ca08ec3bbd3fbcb6f826159b3c919c04158b0b64aed19df277af0dc",
+          "ownerEntryVA": "0x183E83B50",
+          "methodIndices": [
+            121979
+          ],
+          "mappingCount": 2
+        },
+        {
+          "va": "0x183E847A0",
+          "rva": "0x3E847A0",
+          "fileOffset": 65548704,
+          "endExclusive": "0x183E84840",
+          "sha256": "9270fa5946fd3e8a7e4d187eb2da8fa127b5bbd407f9de0915e76204532b2531",
+          "ownerEntryVA": "0x183E847A0",
+          "methodIndices": [
+            121979
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E854D0",
+          "rva": "0x3E854D0",
+          "fileOffset": 65552080,
+          "endExclusive": "0x183E8556D",
+          "sha256": "237b130fd27f85a302a81247892895ec2b051897faf31e2fe04f32b23a173cd5",
+          "ownerEntryVA": "0x183E854D0",
+          "methodIndices": [
+            121979
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E86120",
+          "rva": "0x3E86120",
+          "fileOffset": 65555232,
+          "endExclusive": "0x183E861C0",
+          "sha256": "72f255f4cda8a651919b9f876c38baf8b1b90c49aaa707de6043d71956727c06",
+          "ownerEntryVA": "0x183E86120",
+          "methodIndices": [
+            121979
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E881D0",
+          "rva": "0x3E881D0",
+          "fileOffset": 65563600,
+          "endExclusive": "0x183E8826D",
+          "sha256": "ff0e481914f7288870e1c0403730594efddf23eecc789245e681878acc38e051",
+          "ownerEntryVA": "0x183E881D0",
+          "methodIndices": [
+            121979
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E88C70",
+          "rva": "0x3E88C70",
+          "fileOffset": 65566320,
+          "endExclusive": "0x183E88D10",
+          "sha256": "2faed9d994f415aa8b924f691c2f12a81c2704d20d0b0512b8b4ac0f8ac9c975",
+          "ownerEntryVA": "0x183E88C70",
+          "methodIndices": [
+            121979
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8B5F0",
+          "rva": "0x3E8B5F0",
+          "fileOffset": 65576944,
+          "endExclusive": "0x183E8B690",
+          "sha256": "9d09d09dd80af544f97a00fe2ff9ead157c182447305179b09266d4f88d8759e",
+          "ownerEntryVA": "0x183E8B5F0",
+          "methodIndices": [
+            121979
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8C230",
+          "rva": "0x3E8C230",
+          "fileOffset": 65580080,
+          "endExclusive": "0x183E8C2CD",
+          "sha256": "ec0a46a0733e2467038b15f663452021e61993b036ef25be60d5a1ad2df8fc7a",
+          "ownerEntryVA": "0x183E8C230",
+          "methodIndices": [
+            121979
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8D840",
+          "rva": "0x3E8D840",
+          "fileOffset": 65585728,
+          "endExclusive": "0x183E8D8DD",
+          "sha256": "8af5bd0adb3503f89913266d0041fb527f12c8dc4f8e850fd0748915c0cf6f98",
+          "ownerEntryVA": "0x183E8D840",
+          "methodIndices": [
+            121979
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8E340",
+          "rva": "0x3E8E340",
+          "fileOffset": 65588544,
+          "endExclusive": "0x183E8E3DD",
+          "sha256": "1d3d484a0f2bf4cd75d642efc36b6f107da459562cb7e9c922f69ca697eb2b08",
+          "ownerEntryVA": "0x183E8E340",
+          "methodIndices": [
+            121979
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8EDE0",
+          "rva": "0x3E8EDE0",
+          "fileOffset": 65591264,
+          "endExclusive": "0x183E8EE80",
+          "sha256": "57427b6cabecbd4a59896e9fba7216ab0f933b2e4e6628d4888764c4166061d8",
+          "ownerEntryVA": "0x183E8EDE0",
+          "methodIndices": [
+            121979
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E903E0",
+          "rva": "0x3E903E0",
+          "fileOffset": 65596896,
+          "endExclusive": "0x183E9047D",
+          "sha256": "a19617e1c18338c280d237f2c1ceb0a335434fce5121081adb781e275715226c",
+          "ownerEntryVA": "0x183E903E0",
+          "methodIndices": [
+            121979
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E91030",
+          "rva": "0x3E91030",
+          "fileOffset": 65600048,
+          "endExclusive": "0x183E910D0",
+          "sha256": "f525bb2919f0145ce31ab0138ee339fda88514d5ceb81f97fc1091b04a6375fa",
+          "ownerEntryVA": "0x183E91030",
+          "methodIndices": [
+            121979
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E91CB0",
+          "rva": "0x3E91CB0",
+          "fileOffset": 65603248,
+          "endExclusive": "0x183E91D4D",
+          "sha256": "2c3efa9359754a7315aea15d12e790da5ddd6f3d7fa658586c33a13cfa6fe0d0",
+          "ownerEntryVA": "0x183E91CB0",
+          "methodIndices": [
+            121979
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E92910",
+          "rva": "0x3E92910",
+          "fileOffset": 65606416,
+          "endExclusive": "0x183E929AD",
+          "sha256": "dc86abe1a6e1657550fcd187456fe8e8fd15790a786c1700d36f51cbedf3a027",
+          "ownerEntryVA": "0x183E92910",
+          "methodIndices": [
+            121979
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E93510",
+          "rva": "0x3E93510",
+          "fileOffset": 65609488,
+          "endExclusive": "0x183E935AD",
+          "sha256": "393e9b78f5cc57516f27118a48dea6b1ceefa70c5538506457033e69e516452b",
+          "ownerEntryVA": "0x183E93510",
+          "methodIndices": [
+            121979
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E94230",
+          "rva": "0x3E94230",
+          "fileOffset": 65612848,
+          "endExclusive": "0x183E942CE",
+          "sha256": "534ff25c26dac3f4e872b6348ef9c2e962a6869c79f98ad414c2425a20baa717",
+          "ownerEntryVA": "0x183E94230",
+          "methodIndices": [
+            121979
+          ],
+          "mappingCount": 1
+        }
+      ],
+      "body": "foreach (VolumeValue<T> value in _entries)\n{\n    if (enabled)\n    {\n        value.Bind();\n    }\n    else\n    {\n        value.Unbind();\n    }\n}",
+      "sourceBodyTokensSha256": "21294cb8a24a1996c19bd541490d8840f1c6a1cab0ea89220cf294178b72abf5",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600103B",
+      "dummyToken": "0x0600103B",
+      "methodIndex": 121980,
+      "typeDefinitionIndex": 19610,
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertyState/Binding`1",
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertyState.cs",
+      "method": "SetSource",
+      "nativeRvas": [
+        "0x3E7E8E0",
+        "0x3E7F530",
+        "0x3E80080",
+        "0x3E80CC0",
+        "0x3E81810",
+        "0x3E82450",
+        "0x3E82F30",
+        "0x3E83BF0",
+        "0x3E84840",
+        "0x3E85570",
+        "0x3E861C0",
+        "0x3E86D90",
+        "0x3E877B0",
+        "0x3E88270",
+        "0x3E88D10",
+        "0x3E898F0",
+        "0x3E8A260",
+        "0x3E8ABD0",
+        "0x3E8B690",
+        "0x3E8C2D0",
+        "0x3E8CE20",
+        "0x3E8D8E0",
+        "0x3E8E3E0",
+        "0x3E8EE80",
+        "0x3E8F9C0",
+        "0x3E90480",
+        "0x3E910D0",
+        "0x3E91D50",
+        "0x3E929B0",
+        "0x3E935B0",
+        "0x3E942D0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x183E7E8E0",
+          "rva": "0x3E7E8E0",
+          "fileOffset": 65524448,
+          "endExclusive": "0x183E7E9B7",
+          "sha256": "131b94eb8417deb32101a7ec9e63e0062faf2323db7ca0cfdbe08e2bbfd8c585",
+          "ownerEntryVA": "0x183E7E8E0",
+          "methodIndices": [
+            121980
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E7F530",
+          "rva": "0x3E7F530",
+          "fileOffset": 65527600,
+          "endExclusive": "0x183E7F607",
+          "sha256": "730d6d67a90d7e531bdee2e8518337c6ec24169520f05589f4ce237827a431f1",
+          "ownerEntryVA": "0x183E7F530",
+          "methodIndices": [
+            121980
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E80080",
+          "rva": "0x3E80080",
+          "fileOffset": 65530496,
+          "endExclusive": "0x183E80157",
+          "sha256": "d94ad19d908db67834e181393d5290e354cf3c89d045b0abc1373502d0881f11",
+          "ownerEntryVA": "0x183E80080",
+          "methodIndices": [
+            121980
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E80CC0",
+          "rva": "0x3E80CC0",
+          "fileOffset": 65533632,
+          "endExclusive": "0x183E80D97",
+          "sha256": "553f71fa9c2df21fef4e62bfe46904773c53a9b12e2b4ee182715ea6406b5f17",
+          "ownerEntryVA": "0x183E80CC0",
+          "methodIndices": [
+            121980
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E81810",
+          "rva": "0x3E81810",
+          "fileOffset": 65536528,
+          "endExclusive": "0x183E818E7",
+          "sha256": "98796ea2a51a5cd3661b47a10375ba14f2032525ebb517d9d524780b763ad269",
+          "ownerEntryVA": "0x183E81810",
+          "methodIndices": [
+            121980
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E82450",
+          "rva": "0x3E82450",
+          "fileOffset": 65539664,
+          "endExclusive": "0x183E82527",
+          "sha256": "495f6c99eb8714dbdd6232c2ec62b4bacc1e480ce2f9d56cd6c06c65c25aa0b1",
+          "ownerEntryVA": "0x183E82450",
+          "methodIndices": [
+            121980
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E82F30",
+          "rva": "0x3E82F30",
+          "fileOffset": 65542448,
+          "endExclusive": "0x183E83007",
+          "sha256": "3c65cdb084271ceebb0c7a9d29a3cb9d56ef245410a5c853969185d21318764f",
+          "ownerEntryVA": "0x183E82F30",
+          "methodIndices": [
+            121980
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E83BF0",
+          "rva": "0x3E83BF0",
+          "fileOffset": 65545712,
+          "endExclusive": "0x183E83CC7",
+          "sha256": "3ee5e471191674dc0ea7cce059037f0a38fe8072612201546af7a1feb4e669c1",
+          "ownerEntryVA": "0x183E83BF0",
+          "methodIndices": [
+            121980
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E84840",
+          "rva": "0x3E84840",
+          "fileOffset": 65548864,
+          "endExclusive": "0x183E84917",
+          "sha256": "7b5776afe8a6dbf79bbe616db5bcbb562ae59954036008ac2269b682b56b9fef",
+          "ownerEntryVA": "0x183E84840",
+          "methodIndices": [
+            121980
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E85570",
+          "rva": "0x3E85570",
+          "fileOffset": 65552240,
+          "endExclusive": "0x183E85647",
+          "sha256": "4a8028e358a5e4bcd63e5062f744725d0a91736ed02af422e3435f44fd90606d",
+          "ownerEntryVA": "0x183E85570",
+          "methodIndices": [
+            121980
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E861C0",
+          "rva": "0x3E861C0",
+          "fileOffset": 65555392,
+          "endExclusive": "0x183E86297",
+          "sha256": "5a1e2f903ee63c49f1a5558c8ee085218e866bfc13cfd3e07111db720fd4be0f",
+          "ownerEntryVA": "0x183E861C0",
+          "methodIndices": [
+            121980
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E86D90",
+          "rva": "0x3E86D90",
+          "fileOffset": 65558416,
+          "endExclusive": "0x183E86E67",
+          "sha256": "20ea9448cea2b41fd865a657830372a53f91d5ddbeb6d7adbd19f1102e4456d6",
+          "ownerEntryVA": "0x183E86D90",
+          "methodIndices": [
+            121980
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E877B0",
+          "rva": "0x3E877B0",
+          "fileOffset": 65561008,
+          "endExclusive": "0x183E87887",
+          "sha256": "a6817d2dbaa113b3bedf66b10e54d65c6e45cb7cdc1e3b15bbc74fb5cbcfa65b",
+          "ownerEntryVA": "0x183E877B0",
+          "methodIndices": [
+            121980
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E88270",
+          "rva": "0x3E88270",
+          "fileOffset": 65563760,
+          "endExclusive": "0x183E88347",
+          "sha256": "4a8e06941c13a473540690023d65b23e18199d576f6b963213bdc87b934efc96",
+          "ownerEntryVA": "0x183E88270",
+          "methodIndices": [
+            121980
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E88D10",
+          "rva": "0x3E88D10",
+          "fileOffset": 65566480,
+          "endExclusive": "0x183E88DE7",
+          "sha256": "60963ec40494fa4832d76d72b8d00f4bac246aae0766966691c75f1b2ee19ae9",
+          "ownerEntryVA": "0x183E88D10",
+          "methodIndices": [
+            121980
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E898F0",
+          "rva": "0x3E898F0",
+          "fileOffset": 65569520,
+          "endExclusive": "0x183E899C7",
+          "sha256": "a1192fa7191aa66601e307c3b84c4ca6dba4753891018e162fae9fc9f7a13bf6",
+          "ownerEntryVA": "0x183E898F0",
+          "methodIndices": [
+            121980
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8A260",
+          "rva": "0x3E8A260",
+          "fileOffset": 65571936,
+          "endExclusive": "0x183E8A337",
+          "sha256": "32c68053a3bb445a6747880adc92c52b53d505d9554cffffeaad97e8568b5a7e",
+          "ownerEntryVA": "0x183E8A260",
+          "methodIndices": [
+            121980
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8ABD0",
+          "rva": "0x3E8ABD0",
+          "fileOffset": 65574352,
+          "endExclusive": "0x183E8ACA7",
+          "sha256": "a69264f1983b3ba86b8f1effe31bf3e65f4e2c575814c71ad17429ee4aac1856",
+          "ownerEntryVA": "0x183E8ABD0",
+          "methodIndices": [
+            121980
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8B690",
+          "rva": "0x3E8B690",
+          "fileOffset": 65577104,
+          "endExclusive": "0x183E8B767",
+          "sha256": "892a1b41023a940026a42d1bde7ef55b93ba5a8d79d8b55f3e97d7344300b520",
+          "ownerEntryVA": "0x183E8B690",
+          "methodIndices": [
+            121980
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8C2D0",
+          "rva": "0x3E8C2D0",
+          "fileOffset": 65580240,
+          "endExclusive": "0x183E8C3A7",
+          "sha256": "7a903263d56dc8faf0d0be0e97a97caf9aa2e24ef8dcd9d1f229f095f6c2e28b",
+          "ownerEntryVA": "0x183E8C2D0",
+          "methodIndices": [
+            121980
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8CE20",
+          "rva": "0x3E8CE20",
+          "fileOffset": 65583136,
+          "endExclusive": "0x183E8CEF7",
+          "sha256": "939d47cf584c8cca38628e5824a54553d408ebffaa7548efa6ccf7683d7e4685",
+          "ownerEntryVA": "0x183E8CE20",
+          "methodIndices": [
+            121980
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8D8E0",
+          "rva": "0x3E8D8E0",
+          "fileOffset": 65585888,
+          "endExclusive": "0x183E8D9B7",
+          "sha256": "41522062fbc207b0f74de3dc4e93b60cd176efc562ae4adfe6cfd4360d09f22d",
+          "ownerEntryVA": "0x183E8D8E0",
+          "methodIndices": [
+            121980
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8E3E0",
+          "rva": "0x3E8E3E0",
+          "fileOffset": 65588704,
+          "endExclusive": "0x183E8E4B7",
+          "sha256": "404d9114480ead6eda092d4eb1720ec76ef8ca0837f097a8de30d645d87a8407",
+          "ownerEntryVA": "0x183E8E3E0",
+          "methodIndices": [
+            121980
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8EE80",
+          "rva": "0x3E8EE80",
+          "fileOffset": 65591424,
+          "endExclusive": "0x183E8EF57",
+          "sha256": "a7173bcd726afb5e21020e08d34e6650ba210eb1a1ec527e789e3a88619fbce2",
+          "ownerEntryVA": "0x183E8EE80",
+          "methodIndices": [
+            121980
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8F9C0",
+          "rva": "0x3E8F9C0",
+          "fileOffset": 65594304,
+          "endExclusive": "0x183E8FA97",
+          "sha256": "586d9e32c75c359bd7a3cde73111425c31d563e1ef825baffbc9e7b34a0d5a1c",
+          "ownerEntryVA": "0x183E8F9C0",
+          "methodIndices": [
+            121980
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E90480",
+          "rva": "0x3E90480",
+          "fileOffset": 65597056,
+          "endExclusive": "0x183E90557",
+          "sha256": "f0fffb71497b13749fd81321990197430a4c4382cd09cc41ddfa525d006d36f4",
+          "ownerEntryVA": "0x183E90480",
+          "methodIndices": [
+            121980
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E910D0",
+          "rva": "0x3E910D0",
+          "fileOffset": 65600208,
+          "endExclusive": "0x183E911A7",
+          "sha256": "7537b7148da1f9c0292bc354f32268e1e9c5f35e6a0d44128ef4bb046686232c",
+          "ownerEntryVA": "0x183E910D0",
+          "methodIndices": [
+            121980
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E91D50",
+          "rva": "0x3E91D50",
+          "fileOffset": 65603408,
+          "endExclusive": "0x183E91E27",
+          "sha256": "4f02bbac051840bd4757e0413ed5d2a65bae0a632717897115041e62d5a02e0e",
+          "ownerEntryVA": "0x183E91D50",
+          "methodIndices": [
+            121980
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E929B0",
+          "rva": "0x3E929B0",
+          "fileOffset": 65606576,
+          "endExclusive": "0x183E92A87",
+          "sha256": "968cb0cb19d040ca4ab8ae57ad231ec2921a2dc68fc3c1098375521138254073",
+          "ownerEntryVA": "0x183E929B0",
+          "methodIndices": [
+            121980
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E935B0",
+          "rva": "0x3E935B0",
+          "fileOffset": 65609648,
+          "endExclusive": "0x183E93687",
+          "sha256": "221199c03a40b9296385c9e0e44df6ecea55d1fa7f81d8fc7f664287eeecda8a",
+          "ownerEntryVA": "0x183E935B0",
+          "methodIndices": [
+            121980
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E942D0",
+          "rva": "0x3E942D0",
+          "fileOffset": 65613008,
+          "endExclusive": "0x183E94367",
+          "sha256": "6c8f718f16182aa49c7bef75edfabdfadf6eb8988fd6e5e2978bbed594d92cfb",
+          "ownerEntryVA": "0x183E942D0",
+          "methodIndices": [
+            121980
+          ],
+          "mappingCount": 1
+        }
+      ],
+      "body": "_values.Clear();\nif (value != null)\n{\n    _values.Add(value);\n}\nBindValues();",
+      "sourceBodyTokensSha256": "cd462a70673ce6e8a370ab596bab78de1da3be19a87e676325a1554f1023ed54",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600103C",
+      "dummyToken": "0x0600103C",
+      "methodIndex": 121981,
+      "typeDefinitionIndex": 19610,
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertyState/Binding`1",
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertyState.cs",
+      "method": "RenderStackStructure.Volumes.VolumePropertyState.IBinding.Bind",
+      "nativeRvas": [
+        "0x3E7E9C0",
+        "0x3E7F610",
+        "0x3E80160",
+        "0x3E80DA0",
+        "0x3E818F0",
+        "0x3E82530",
+        "0x3E83010",
+        "0x3E83CD0",
+        "0x3E84920",
+        "0x3E85650",
+        "0x3E862A0",
+        "0x3E86E70",
+        "0x3E87890",
+        "0x3E88350",
+        "0x3E88DF0",
+        "0x3E899D0",
+        "0x3E8A340",
+        "0x3E8ACB0",
+        "0x3E8B770",
+        "0x3E8C3B0",
+        "0x3E8CF00",
+        "0x3E8D9C0",
+        "0x3E8E4C0",
+        "0x3E8EF60",
+        "0x3E8FAA0",
+        "0x3E90560",
+        "0x3E911B0",
+        "0x3E91E30",
+        "0x3E92A90",
+        "0x3E93690",
+        "0x3E94370"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x183E7E9C0",
+          "rva": "0x3E7E9C0",
+          "fileOffset": 65524672,
+          "endExclusive": "0x183E7EA93",
+          "sha256": "2cbd8a8746fff01fa94c53edba607f6de4f056ea7579ca43f4b45fe4721f6699",
+          "ownerEntryVA": "0x183E7E9C0",
+          "methodIndices": [
+            121981
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E7F610",
+          "rva": "0x3E7F610",
+          "fileOffset": 65527824,
+          "endExclusive": "0x183E7F6E3",
+          "sha256": "db204c234daf7d21972227ff3c8915c513c904310c4aafe6faf33fe15a79a230",
+          "ownerEntryVA": "0x183E7F610",
+          "methodIndices": [
+            121981
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E80160",
+          "rva": "0x3E80160",
+          "fileOffset": 65530720,
+          "endExclusive": "0x183E80233",
+          "sha256": "4243ae61db62dc27c682091a966a6613fe5badc63344fa031b97c6f2363e363b",
+          "ownerEntryVA": "0x183E80160",
+          "methodIndices": [
+            121981
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E80DA0",
+          "rva": "0x3E80DA0",
+          "fileOffset": 65533856,
+          "endExclusive": "0x183E80E73",
+          "sha256": "895614efd4adfbeee18ba254601d42db30ef5f0ab4788c24e5794d759c05a70a",
+          "ownerEntryVA": "0x183E80DA0",
+          "methodIndices": [
+            121981
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E818F0",
+          "rva": "0x3E818F0",
+          "fileOffset": 65536752,
+          "endExclusive": "0x183E819C3",
+          "sha256": "1fb98497e9e2128fc350628ee30baad0d340898b281d00e56fd443a0ee94a59f",
+          "ownerEntryVA": "0x183E818F0",
+          "methodIndices": [
+            121981
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E82530",
+          "rva": "0x3E82530",
+          "fileOffset": 65539888,
+          "endExclusive": "0x183E82603",
+          "sha256": "4db6250c8a1f86071684fcc62d2f9df99071b3abeb9b666e44ef6dfd642ebe62",
+          "ownerEntryVA": "0x183E82530",
+          "methodIndices": [
+            121981
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E83010",
+          "rva": "0x3E83010",
+          "fileOffset": 65542672,
+          "endExclusive": "0x183E830E3",
+          "sha256": "a25729df1c1515cb67cc21986ff40ee532cb54e8a3ce7702ea42774eea503905",
+          "ownerEntryVA": "0x183E83010",
+          "methodIndices": [
+            121981
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E83CD0",
+          "rva": "0x3E83CD0",
+          "fileOffset": 65545936,
+          "endExclusive": "0x183E83DA3",
+          "sha256": "ec30641237e24e1c75eb2fbc5a52a6095148ff20ed5873dff256079a9c1ee7c2",
+          "ownerEntryVA": "0x183E83CD0",
+          "methodIndices": [
+            121981
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E84920",
+          "rva": "0x3E84920",
+          "fileOffset": 65549088,
+          "endExclusive": "0x183E849F3",
+          "sha256": "f668cb46e002b745e3c74aea94cfd5c241cc6cfdaf76d6ce70ebc2205e9515ac",
+          "ownerEntryVA": "0x183E84920",
+          "methodIndices": [
+            121981
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E85650",
+          "rva": "0x3E85650",
+          "fileOffset": 65552464,
+          "endExclusive": "0x183E85723",
+          "sha256": "c3d7c7f3b30c28de428b7104bd78db2e9548ac3af576f5c251baa4e9e4f60407",
+          "ownerEntryVA": "0x183E85650",
+          "methodIndices": [
+            121981
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E862A0",
+          "rva": "0x3E862A0",
+          "fileOffset": 65555616,
+          "endExclusive": "0x183E86373",
+          "sha256": "cae6a32f115285683e93c12ea20f345ced1dbf404ac82f3512bad8cad04b73b8",
+          "ownerEntryVA": "0x183E862A0",
+          "methodIndices": [
+            121981
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E86E70",
+          "rva": "0x3E86E70",
+          "fileOffset": 65558640,
+          "endExclusive": "0x183E86F43",
+          "sha256": "dc08fc45fc9e38b4a5bc25966aaf0ef64f576b5b09c0ccbeaecb47d071c11271",
+          "ownerEntryVA": "0x183E86E70",
+          "methodIndices": [
+            121981
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E87890",
+          "rva": "0x3E87890",
+          "fileOffset": 65561232,
+          "endExclusive": "0x183E87963",
+          "sha256": "4d0c5267f06053477966a9bcdfa5e1776c53ffc081f484a99cfd008ec341201c",
+          "ownerEntryVA": "0x183E87890",
+          "methodIndices": [
+            121981
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E88350",
+          "rva": "0x3E88350",
+          "fileOffset": 65563984,
+          "endExclusive": "0x183E88423",
+          "sha256": "ff4aab0c25dcc2d287826d6426e9edf31fc8d9e6975f06c375638ddec6e2a481",
+          "ownerEntryVA": "0x183E88350",
+          "methodIndices": [
+            121981
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E88DF0",
+          "rva": "0x3E88DF0",
+          "fileOffset": 65566704,
+          "endExclusive": "0x183E88EC3",
+          "sha256": "50bf5ef2618a93eb4adf904f305bed252fc9db9521757eec14073080bbb3d08e",
+          "ownerEntryVA": "0x183E88DF0",
+          "methodIndices": [
+            121981
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E899D0",
+          "rva": "0x3E899D0",
+          "fileOffset": 65569744,
+          "endExclusive": "0x183E89AA3",
+          "sha256": "b8062f9c150efa505fe462d7d2debc3a892fe30151f64156491061afec71b84b",
+          "ownerEntryVA": "0x183E899D0",
+          "methodIndices": [
+            121981
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8A340",
+          "rva": "0x3E8A340",
+          "fileOffset": 65572160,
+          "endExclusive": "0x183E8A413",
+          "sha256": "766e65ccaa8a47e4ff8c8150e62f3a40a3c8b6b33f2a6df58fc04b245647c1a9",
+          "ownerEntryVA": "0x183E8A340",
+          "methodIndices": [
+            121981
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8ACB0",
+          "rva": "0x3E8ACB0",
+          "fileOffset": 65574576,
+          "endExclusive": "0x183E8AD83",
+          "sha256": "278716152091bbd44457972bed054832dbc8e6f66eee8962aab1e4f9f201bace",
+          "ownerEntryVA": "0x183E8ACB0",
+          "methodIndices": [
+            121981
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8B770",
+          "rva": "0x3E8B770",
+          "fileOffset": 65577328,
+          "endExclusive": "0x183E8B843",
+          "sha256": "6542dfbe16177d55c675097b9a3a54b8566a3ed81004159b9d1ab14a1d557404",
+          "ownerEntryVA": "0x183E8B770",
+          "methodIndices": [
+            121981
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8C3B0",
+          "rva": "0x3E8C3B0",
+          "fileOffset": 65580464,
+          "endExclusive": "0x183E8C483",
+          "sha256": "cc6cb79685f142cdc7a0854d60007319a9d9b17ab91d50e48642f5d4f1556ba1",
+          "ownerEntryVA": "0x183E8C3B0",
+          "methodIndices": [
+            121981
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8CF00",
+          "rva": "0x3E8CF00",
+          "fileOffset": 65583360,
+          "endExclusive": "0x183E8CFD3",
+          "sha256": "f754a8eebfbf6824d2768774968a8678f03b13302f2fd83e810e97f7f0460cd4",
+          "ownerEntryVA": "0x183E8CF00",
+          "methodIndices": [
+            121981
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8D9C0",
+          "rva": "0x3E8D9C0",
+          "fileOffset": 65586112,
+          "endExclusive": "0x183E8DA93",
+          "sha256": "433f81e589fb999e3b9ee5f502ece6ef5cd1d74dbffe756c9f913a34552c332f",
+          "ownerEntryVA": "0x183E8D9C0",
+          "methodIndices": [
+            121981
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8E4C0",
+          "rva": "0x3E8E4C0",
+          "fileOffset": 65588928,
+          "endExclusive": "0x183E8E593",
+          "sha256": "441866cf2bbcfa3dbe971a8750c3a22bb92c69971a3c56f0e91b0229c17d7719",
+          "ownerEntryVA": "0x183E8E4C0",
+          "methodIndices": [
+            121981
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8EF60",
+          "rva": "0x3E8EF60",
+          "fileOffset": 65591648,
+          "endExclusive": "0x183E8F033",
+          "sha256": "8d764eec642cafed85c204a7b8b98c8fd8f60d4d9f99db1ceb5dc93286c60105",
+          "ownerEntryVA": "0x183E8EF60",
+          "methodIndices": [
+            121981
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8FAA0",
+          "rva": "0x3E8FAA0",
+          "fileOffset": 65594528,
+          "endExclusive": "0x183E8FB73",
+          "sha256": "5e2f326f69cbebbf8ba7c314e275e14d569798c45a88a523db79451d17d4305d",
+          "ownerEntryVA": "0x183E8FAA0",
+          "methodIndices": [
+            121981
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E90560",
+          "rva": "0x3E90560",
+          "fileOffset": 65597280,
+          "endExclusive": "0x183E90633",
+          "sha256": "831c016859f20b4c0f02206641ed993cb4bb5aa09497ccb2a57f5baf83253b77",
+          "ownerEntryVA": "0x183E90560",
+          "methodIndices": [
+            121981
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E911B0",
+          "rva": "0x3E911B0",
+          "fileOffset": 65600432,
+          "endExclusive": "0x183E91283",
+          "sha256": "35234ad3dd7fd329b8e88e56dfbcd9f26ce2002dc6016fcb28bd2e49b6595b1c",
+          "ownerEntryVA": "0x183E911B0",
+          "methodIndices": [
+            121981
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E91E30",
+          "rva": "0x3E91E30",
+          "fileOffset": 65603632,
+          "endExclusive": "0x183E91F03",
+          "sha256": "e619b8eb1a80986b53303274b742f77817687a679f75de5e23f6d028cfa89adc",
+          "ownerEntryVA": "0x183E91E30",
+          "methodIndices": [
+            121981
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E92A90",
+          "rva": "0x3E92A90",
+          "fileOffset": 65606800,
+          "endExclusive": "0x183E92B63",
+          "sha256": "374d1fe52d2dbcdaf448e0f1059d4a09f3fea4729aba8fd2e24213ca65ed41a1",
+          "ownerEntryVA": "0x183E92A90",
+          "methodIndices": [
+            121981
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E93690",
+          "rva": "0x3E93690",
+          "fileOffset": 65609872,
+          "endExclusive": "0x183E93763",
+          "sha256": "d5f765f924fd332bee6131e3120a961ce0e1dfb6b22f406b43880543488d5aff",
+          "ownerEntryVA": "0x183E93690",
+          "methodIndices": [
+            121981
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E94370",
+          "rva": "0x3E94370",
+          "fileOffset": 65613168,
+          "endExclusive": "0x183E94452",
+          "sha256": "320a1637752546d4c1f46fc38e9ef3244661138cd5b3a3a82b8a225cfdbce5f8",
+          "ownerEntryVA": "0x183E94370",
+          "methodIndices": [
+            121981
+          ],
+          "mappingCount": 1
+        }
+      ],
+      "body": "if (_collect == null)\n{\n    ((IBinding)this).Refresh(stack);\n    return;\n}\n_values.Clear();\n_collect(stack, _values);\nBindValues();",
+      "sourceBodyTokensSha256": "c425d4072e87574008a8a971229cb0ca929d0db7bb3492f66edb5fb193798374",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600103D",
+      "dummyToken": "0x0600103D",
+      "methodIndex": 121982,
+      "typeDefinitionIndex": 19610,
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertyState/Binding`1",
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertyState.cs",
+      "method": "RenderStackStructure.Volumes.VolumePropertyState.IBinding.Refresh",
+      "nativeRvas": [
+        "0x3E7EAA0",
+        "0x3E7F6F0",
+        "0x3E80240",
+        "0x3E80E80",
+        "0x3E819D0",
+        "0x3E82610",
+        "0x3E830F0",
+        "0x3E83DB0",
+        "0x3E84A00",
+        "0x3E85730",
+        "0x3E86380",
+        "0x3E86F50",
+        "0x3E87970",
+        "0x3E88430",
+        "0x3E88ED0",
+        "0x3E89AB0",
+        "0x3E8A420",
+        "0x3E8AD90",
+        "0x3E8B850",
+        "0x3E8C490",
+        "0x3E8CFE0",
+        "0x3E8DAA0",
+        "0x3E8E5A0",
+        "0x3E8F040",
+        "0x3E8FB80",
+        "0x3E90640",
+        "0x3E91290",
+        "0x3E91F10",
+        "0x3E92B70",
+        "0x3E93770",
+        "0x3E94460",
+        "0x3E7EB9F",
+        "0x3E7EABB",
+        "0x3E7F7EF",
+        "0x3E7F70B",
+        "0x3E8033F",
+        "0x3E8025B",
+        "0x3E80F7F",
+        "0x3E80E9B",
+        "0x3E81ACF",
+        "0x3E819EB",
+        "0x3E831EF",
+        "0x3E8310B",
+        "0x3E83EAF",
+        "0x3E83DCB",
+        "0x3E84AFF",
+        "0x3E84A1B",
+        "0x3E8582F",
+        "0x3E8574B",
+        "0x3E8647F",
+        "0x3E8639B",
+        "0x3E8704F",
+        "0x3E86F6B",
+        "0x3E87A6F",
+        "0x3E8798B",
+        "0x3E88FCF",
+        "0x3E88EEB",
+        "0x3E8AE8F",
+        "0x3E8ADAB",
+        "0x3E8D0DF",
+        "0x3E8CFFB",
+        "0x3E8FC7F",
+        "0x3E8FB9B",
+        "0x3E9073F",
+        "0x3E9065B",
+        "0x3E9138F",
+        "0x3E912AB",
+        "0x3E9200F",
+        "0x3E91F2B",
+        "0x3E92C6F",
+        "0x3E92B8B",
+        "0x3E7EBAA",
+        "0x3E7F7FA",
+        "0x3E8034A",
+        "0x3E80F8A",
+        "0x3E81ADA",
+        "0x3E831FA",
+        "0x3E83EBA",
+        "0x3E84B0A",
+        "0x3E8583A",
+        "0x3E8648A",
+        "0x3E8705A",
+        "0x3E87A7A",
+        "0x3E88FDA",
+        "0x3E8AE9A",
+        "0x3E8D0EA",
+        "0x3E8FC8A",
+        "0x3E9074A",
+        "0x3E9139A",
+        "0x3E9201A",
+        "0x3E92C7A"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x183E7EAA0",
+          "rva": "0x3E7EAA0",
+          "fileOffset": 65524896,
+          "endExclusive": "0x183E7EABB",
+          "sha256": "3039e3934f720b787d767472c1591c00f7cdd796c36b660176857988931bd184",
+          "ownerEntryVA": "0x183E7EAA0",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E7F6F0",
+          "rva": "0x3E7F6F0",
+          "fileOffset": 65528048,
+          "endExclusive": "0x183E7F70B",
+          "sha256": "3039e3934f720b787d767472c1591c00f7cdd796c36b660176857988931bd184",
+          "ownerEntryVA": "0x183E7F6F0",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E80240",
+          "rva": "0x3E80240",
+          "fileOffset": 65530944,
+          "endExclusive": "0x183E8025B",
+          "sha256": "3039e3934f720b787d767472c1591c00f7cdd796c36b660176857988931bd184",
+          "ownerEntryVA": "0x183E80240",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E80E80",
+          "rva": "0x3E80E80",
+          "fileOffset": 65534080,
+          "endExclusive": "0x183E80E9B",
+          "sha256": "3039e3934f720b787d767472c1591c00f7cdd796c36b660176857988931bd184",
+          "ownerEntryVA": "0x183E80E80",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E819D0",
+          "rva": "0x3E819D0",
+          "fileOffset": 65536976,
+          "endExclusive": "0x183E819EB",
+          "sha256": "3039e3934f720b787d767472c1591c00f7cdd796c36b660176857988931bd184",
+          "ownerEntryVA": "0x183E819D0",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E82610",
+          "rva": "0x3E82610",
+          "fileOffset": 65540112,
+          "endExclusive": "0x183E8266A",
+          "sha256": "00bd72f54cf13403dff9aa1ff25e1ee66816768b0de56b53876e1e49ab6e54af",
+          "ownerEntryVA": "0x183E82610",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E830F0",
+          "rva": "0x3E830F0",
+          "fileOffset": 65542896,
+          "endExclusive": "0x183E8310B",
+          "sha256": "3039e3934f720b787d767472c1591c00f7cdd796c36b660176857988931bd184",
+          "ownerEntryVA": "0x183E830F0",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E83DB0",
+          "rva": "0x3E83DB0",
+          "fileOffset": 65546160,
+          "endExclusive": "0x183E83DCB",
+          "sha256": "3039e3934f720b787d767472c1591c00f7cdd796c36b660176857988931bd184",
+          "ownerEntryVA": "0x183E83DB0",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E84A00",
+          "rva": "0x3E84A00",
+          "fileOffset": 65549312,
+          "endExclusive": "0x183E84A1B",
+          "sha256": "3039e3934f720b787d767472c1591c00f7cdd796c36b660176857988931bd184",
+          "ownerEntryVA": "0x183E84A00",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E85730",
+          "rva": "0x3E85730",
+          "fileOffset": 65552688,
+          "endExclusive": "0x183E8574B",
+          "sha256": "3039e3934f720b787d767472c1591c00f7cdd796c36b660176857988931bd184",
+          "ownerEntryVA": "0x183E85730",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E86380",
+          "rva": "0x3E86380",
+          "fileOffset": 65555840,
+          "endExclusive": "0x183E8639B",
+          "sha256": "3039e3934f720b787d767472c1591c00f7cdd796c36b660176857988931bd184",
+          "ownerEntryVA": "0x183E86380",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E86F50",
+          "rva": "0x3E86F50",
+          "fileOffset": 65558864,
+          "endExclusive": "0x183E86F6B",
+          "sha256": "3039e3934f720b787d767472c1591c00f7cdd796c36b660176857988931bd184",
+          "ownerEntryVA": "0x183E86F50",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E87970",
+          "rva": "0x3E87970",
+          "fileOffset": 65561456,
+          "endExclusive": "0x183E8798B",
+          "sha256": "3039e3934f720b787d767472c1591c00f7cdd796c36b660176857988931bd184",
+          "ownerEntryVA": "0x183E87970",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E88430",
+          "rva": "0x3E88430",
+          "fileOffset": 65564208,
+          "endExclusive": "0x183E8848A",
+          "sha256": "56310977cdba9be5b98e80c55bae06e42b0e06cb8ec77363fff8958df3379a02",
+          "ownerEntryVA": "0x183E88430",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E88ED0",
+          "rva": "0x3E88ED0",
+          "fileOffset": 65566928,
+          "endExclusive": "0x183E88EEB",
+          "sha256": "3039e3934f720b787d767472c1591c00f7cdd796c36b660176857988931bd184",
+          "ownerEntryVA": "0x183E88ED0",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E89AB0",
+          "rva": "0x3E89AB0",
+          "fileOffset": 65569968,
+          "endExclusive": "0x183E89B0A",
+          "sha256": "a50d0d91bdcc0d1982bb3df1ce218ccaca89dad99104a34f87ef9a8970408ab4",
+          "ownerEntryVA": "0x183E89AB0",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8A420",
+          "rva": "0x3E8A420",
+          "fileOffset": 65572384,
+          "endExclusive": "0x183E8A47A",
+          "sha256": "e287580932f776a0842ccfe3090494687b527adba82d7748c4c0b007cb51e745",
+          "ownerEntryVA": "0x183E8A420",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8AD90",
+          "rva": "0x3E8AD90",
+          "fileOffset": 65574800,
+          "endExclusive": "0x183E8ADAB",
+          "sha256": "3039e3934f720b787d767472c1591c00f7cdd796c36b660176857988931bd184",
+          "ownerEntryVA": "0x183E8AD90",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8B850",
+          "rva": "0x3E8B850",
+          "fileOffset": 65577552,
+          "endExclusive": "0x183E8B8AA",
+          "sha256": "807213e27dafc6e595ad89819d0613f16214a3d98db2f2fd2dcaee1a657eb3d1",
+          "ownerEntryVA": "0x183E8B850",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8C490",
+          "rva": "0x3E8C490",
+          "fileOffset": 65580688,
+          "endExclusive": "0x183E8C4EA",
+          "sha256": "68a0780e4d2e8ad36faca70946ac92a24cd7bd9a6937d7fcddcc92da370cf26e",
+          "ownerEntryVA": "0x183E8C490",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8CFE0",
+          "rva": "0x3E8CFE0",
+          "fileOffset": 65583584,
+          "endExclusive": "0x183E8CFFB",
+          "sha256": "3039e3934f720b787d767472c1591c00f7cdd796c36b660176857988931bd184",
+          "ownerEntryVA": "0x183E8CFE0",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8DAA0",
+          "rva": "0x3E8DAA0",
+          "fileOffset": 65586336,
+          "endExclusive": "0x183E8DAFA",
+          "sha256": "fe49737aa2824daa49fd9f3b17f8346d9820fee31d137272d11c3d0c6e88160c",
+          "ownerEntryVA": "0x183E8DAA0",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8E5A0",
+          "rva": "0x3E8E5A0",
+          "fileOffset": 65589152,
+          "endExclusive": "0x183E8E5FA",
+          "sha256": "b135c1de39838548df03a9b1741c8bdd4dec7e522864b9ff4a32bc8ed5c3cd08",
+          "ownerEntryVA": "0x183E8E5A0",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8F040",
+          "rva": "0x3E8F040",
+          "fileOffset": 65591872,
+          "endExclusive": "0x183E8F09A",
+          "sha256": "5dc4c27f16afffa57f65f986cc016e36e4aa5928e9a6edd0e11b41b576297ce0",
+          "ownerEntryVA": "0x183E8F040",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8FB80",
+          "rva": "0x3E8FB80",
+          "fileOffset": 65594752,
+          "endExclusive": "0x183E8FB9B",
+          "sha256": "3039e3934f720b787d767472c1591c00f7cdd796c36b660176857988931bd184",
+          "ownerEntryVA": "0x183E8FB80",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E90640",
+          "rva": "0x3E90640",
+          "fileOffset": 65597504,
+          "endExclusive": "0x183E9065B",
+          "sha256": "3039e3934f720b787d767472c1591c00f7cdd796c36b660176857988931bd184",
+          "ownerEntryVA": "0x183E90640",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E91290",
+          "rva": "0x3E91290",
+          "fileOffset": 65600656,
+          "endExclusive": "0x183E912AB",
+          "sha256": "3039e3934f720b787d767472c1591c00f7cdd796c36b660176857988931bd184",
+          "ownerEntryVA": "0x183E91290",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E91F10",
+          "rva": "0x3E91F10",
+          "fileOffset": 65603856,
+          "endExclusive": "0x183E91F2B",
+          "sha256": "3039e3934f720b787d767472c1591c00f7cdd796c36b660176857988931bd184",
+          "ownerEntryVA": "0x183E91F10",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E92B70",
+          "rva": "0x3E92B70",
+          "fileOffset": 65607024,
+          "endExclusive": "0x183E92B8B",
+          "sha256": "3039e3934f720b787d767472c1591c00f7cdd796c36b660176857988931bd184",
+          "ownerEntryVA": "0x183E92B70",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E93770",
+          "rva": "0x3E93770",
+          "fileOffset": 65610096,
+          "endExclusive": "0x183E937CA",
+          "sha256": "cbcd91ded6cb6938b265c63c20f05cd1d344ffda56620fe15ea564f316fca126",
+          "ownerEntryVA": "0x183E93770",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E94460",
+          "rva": "0x3E94460",
+          "fileOffset": 65613408,
+          "endExclusive": "0x183E944DB",
+          "sha256": "67b4cb32018f9be358ba19a2d66a40821475d342b9629021c9248788bd7b9574",
+          "ownerEntryVA": "0x183E94460",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E7EB9F",
+          "rva": "0x3E7EB9F",
+          "fileOffset": 65525151,
+          "endExclusive": "0x183E7EBAA",
+          "sha256": "7b621aeee727a734a4b5db938934795acfb76e2edd49165530a760bac9d9d13f",
+          "ownerEntryVA": "0x183E7EAA0",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E7EABB",
+          "rva": "0x3E7EABB",
+          "fileOffset": 65524923,
+          "endExclusive": "0x183E7EB9F",
+          "sha256": "99da2012dca5a87c477b8d4868579ced5e9dd03b4a06d4a93a69e7b4eb896ed2",
+          "ownerEntryVA": "0x183E7EAA0",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E7F7EF",
+          "rva": "0x3E7F7EF",
+          "fileOffset": 65528303,
+          "endExclusive": "0x183E7F7FA",
+          "sha256": "7b621aeee727a734a4b5db938934795acfb76e2edd49165530a760bac9d9d13f",
+          "ownerEntryVA": "0x183E7F6F0",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E7F70B",
+          "rva": "0x3E7F70B",
+          "fileOffset": 65528075,
+          "endExclusive": "0x183E7F7EF",
+          "sha256": "744e4f68dd6838dbfad680199e90ad652f90640940b6e22fcf7f04f456691c6a",
+          "ownerEntryVA": "0x183E7F6F0",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8033F",
+          "rva": "0x3E8033F",
+          "fileOffset": 65531199,
+          "endExclusive": "0x183E8034A",
+          "sha256": "7b621aeee727a734a4b5db938934795acfb76e2edd49165530a760bac9d9d13f",
+          "ownerEntryVA": "0x183E80240",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8025B",
+          "rva": "0x3E8025B",
+          "fileOffset": 65530971,
+          "endExclusive": "0x183E8033F",
+          "sha256": "7ea1f47be7565b645b5702ae7b734d06e3ce877ab7b31879dce1d263db9663f1",
+          "ownerEntryVA": "0x183E80240",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E80F7F",
+          "rva": "0x3E80F7F",
+          "fileOffset": 65534335,
+          "endExclusive": "0x183E80F8A",
+          "sha256": "7b621aeee727a734a4b5db938934795acfb76e2edd49165530a760bac9d9d13f",
+          "ownerEntryVA": "0x183E80E80",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E80E9B",
+          "rva": "0x3E80E9B",
+          "fileOffset": 65534107,
+          "endExclusive": "0x183E80F7F",
+          "sha256": "e93323d9e775fe854a02d56eb1ce8289bf05841ea18c1c6108e17978e709c33e",
+          "ownerEntryVA": "0x183E80E80",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E81ACF",
+          "rva": "0x3E81ACF",
+          "fileOffset": 65537231,
+          "endExclusive": "0x183E81ADA",
+          "sha256": "7b621aeee727a734a4b5db938934795acfb76e2edd49165530a760bac9d9d13f",
+          "ownerEntryVA": "0x183E819D0",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E819EB",
+          "rva": "0x3E819EB",
+          "fileOffset": 65537003,
+          "endExclusive": "0x183E81ACF",
+          "sha256": "7f3fa5d9e8994f3962b1434be68cad49a903879608ac366c137da317505f03f1",
+          "ownerEntryVA": "0x183E819D0",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E831EF",
+          "rva": "0x3E831EF",
+          "fileOffset": 65543151,
+          "endExclusive": "0x183E831FA",
+          "sha256": "7b621aeee727a734a4b5db938934795acfb76e2edd49165530a760bac9d9d13f",
+          "ownerEntryVA": "0x183E830F0",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8310B",
+          "rva": "0x3E8310B",
+          "fileOffset": 65542923,
+          "endExclusive": "0x183E831EF",
+          "sha256": "1e8d5200e154377df47906f8e177a6179fc47d6c9a3f383cc8ac8ab659846863",
+          "ownerEntryVA": "0x183E830F0",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E83EAF",
+          "rva": "0x3E83EAF",
+          "fileOffset": 65546415,
+          "endExclusive": "0x183E83EBA",
+          "sha256": "7b621aeee727a734a4b5db938934795acfb76e2edd49165530a760bac9d9d13f",
+          "ownerEntryVA": "0x183E83DB0",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E83DCB",
+          "rva": "0x3E83DCB",
+          "fileOffset": 65546187,
+          "endExclusive": "0x183E83EAF",
+          "sha256": "0f7377aca69fa58727618908c6c7127433f21120fbe6041fafd5e6e904e7f2d9",
+          "ownerEntryVA": "0x183E83DB0",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E84AFF",
+          "rva": "0x3E84AFF",
+          "fileOffset": 65549567,
+          "endExclusive": "0x183E84B0A",
+          "sha256": "7b621aeee727a734a4b5db938934795acfb76e2edd49165530a760bac9d9d13f",
+          "ownerEntryVA": "0x183E84A00",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E84A1B",
+          "rva": "0x3E84A1B",
+          "fileOffset": 65549339,
+          "endExclusive": "0x183E84AFF",
+          "sha256": "cb1bbde0d0506ae72cf391718e9cb7b4e02258d61ac6e9270b3dc2bf001c0445",
+          "ownerEntryVA": "0x183E84A00",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8582F",
+          "rva": "0x3E8582F",
+          "fileOffset": 65552943,
+          "endExclusive": "0x183E8583A",
+          "sha256": "7b621aeee727a734a4b5db938934795acfb76e2edd49165530a760bac9d9d13f",
+          "ownerEntryVA": "0x183E85730",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8574B",
+          "rva": "0x3E8574B",
+          "fileOffset": 65552715,
+          "endExclusive": "0x183E8582F",
+          "sha256": "188f3a27871b60b971df51609be98ba7c9c0b2c1ae1c59434beff2d6669cd61f",
+          "ownerEntryVA": "0x183E85730",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8647F",
+          "rva": "0x3E8647F",
+          "fileOffset": 65556095,
+          "endExclusive": "0x183E8648A",
+          "sha256": "7b621aeee727a734a4b5db938934795acfb76e2edd49165530a760bac9d9d13f",
+          "ownerEntryVA": "0x183E86380",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8639B",
+          "rva": "0x3E8639B",
+          "fileOffset": 65555867,
+          "endExclusive": "0x183E8647F",
+          "sha256": "5ad9648348e04c301fe8bef4505e691f820726a37a67837a82f699ca9b8fea83",
+          "ownerEntryVA": "0x183E86380",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8704F",
+          "rva": "0x3E8704F",
+          "fileOffset": 65559119,
+          "endExclusive": "0x183E8705A",
+          "sha256": "7b621aeee727a734a4b5db938934795acfb76e2edd49165530a760bac9d9d13f",
+          "ownerEntryVA": "0x183E86F50",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E86F6B",
+          "rva": "0x3E86F6B",
+          "fileOffset": 65558891,
+          "endExclusive": "0x183E8704F",
+          "sha256": "8581fa06813b2a1941ca7674342f6bc09a5a5339e58092ec805c92807af70f57",
+          "ownerEntryVA": "0x183E86F50",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E87A6F",
+          "rva": "0x3E87A6F",
+          "fileOffset": 65561711,
+          "endExclusive": "0x183E87A7A",
+          "sha256": "7b621aeee727a734a4b5db938934795acfb76e2edd49165530a760bac9d9d13f",
+          "ownerEntryVA": "0x183E87970",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8798B",
+          "rva": "0x3E8798B",
+          "fileOffset": 65561483,
+          "endExclusive": "0x183E87A6F",
+          "sha256": "67b56606b1b84a75d38be9f2ccdc68ef1d1f978512644420a8ac38db0f75b3a1",
+          "ownerEntryVA": "0x183E87970",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E88FCF",
+          "rva": "0x3E88FCF",
+          "fileOffset": 65567183,
+          "endExclusive": "0x183E88FDA",
+          "sha256": "7b621aeee727a734a4b5db938934795acfb76e2edd49165530a760bac9d9d13f",
+          "ownerEntryVA": "0x183E88ED0",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E88EEB",
+          "rva": "0x3E88EEB",
+          "fileOffset": 65566955,
+          "endExclusive": "0x183E88FCF",
+          "sha256": "a6a65d2423f3756f3032f2574d3bb7eea1dde6e2ed1bef5cfa86ad26043c86ef",
+          "ownerEntryVA": "0x183E88ED0",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8AE8F",
+          "rva": "0x3E8AE8F",
+          "fileOffset": 65575055,
+          "endExclusive": "0x183E8AE9A",
+          "sha256": "7b621aeee727a734a4b5db938934795acfb76e2edd49165530a760bac9d9d13f",
+          "ownerEntryVA": "0x183E8AD90",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8ADAB",
+          "rva": "0x3E8ADAB",
+          "fileOffset": 65574827,
+          "endExclusive": "0x183E8AE8F",
+          "sha256": "c3e284d9f8a936c18bceace1d39f85054a0cfe2d402f8c111719dc57100d2cb1",
+          "ownerEntryVA": "0x183E8AD90",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8D0DF",
+          "rva": "0x3E8D0DF",
+          "fileOffset": 65583839,
+          "endExclusive": "0x183E8D0EA",
+          "sha256": "7b621aeee727a734a4b5db938934795acfb76e2edd49165530a760bac9d9d13f",
+          "ownerEntryVA": "0x183E8CFE0",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8CFFB",
+          "rva": "0x3E8CFFB",
+          "fileOffset": 65583611,
+          "endExclusive": "0x183E8D0DF",
+          "sha256": "f73d349c939df4be93bd52baad64345e2328fb33c1602a7495f24c527f2eed7b",
+          "ownerEntryVA": "0x183E8CFE0",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8FC7F",
+          "rva": "0x3E8FC7F",
+          "fileOffset": 65595007,
+          "endExclusive": "0x183E8FC8A",
+          "sha256": "7b621aeee727a734a4b5db938934795acfb76e2edd49165530a760bac9d9d13f",
+          "ownerEntryVA": "0x183E8FB80",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8FB9B",
+          "rva": "0x3E8FB9B",
+          "fileOffset": 65594779,
+          "endExclusive": "0x183E8FC7F",
+          "sha256": "64164a44d83781925f27eeee6836dc31b0b89c72650e25830d36dfd1d8c71805",
+          "ownerEntryVA": "0x183E8FB80",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E9073F",
+          "rva": "0x3E9073F",
+          "fileOffset": 65597759,
+          "endExclusive": "0x183E9074A",
+          "sha256": "7b621aeee727a734a4b5db938934795acfb76e2edd49165530a760bac9d9d13f",
+          "ownerEntryVA": "0x183E90640",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E9065B",
+          "rva": "0x3E9065B",
+          "fileOffset": 65597531,
+          "endExclusive": "0x183E9073F",
+          "sha256": "24bc8af8f099395836a27043b2b97d0569a7bad1494c16fc2267e7e26491d247",
+          "ownerEntryVA": "0x183E90640",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E9138F",
+          "rva": "0x3E9138F",
+          "fileOffset": 65600911,
+          "endExclusive": "0x183E9139A",
+          "sha256": "7b621aeee727a734a4b5db938934795acfb76e2edd49165530a760bac9d9d13f",
+          "ownerEntryVA": "0x183E91290",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E912AB",
+          "rva": "0x3E912AB",
+          "fileOffset": 65600683,
+          "endExclusive": "0x183E9138F",
+          "sha256": "3d2e6ebbb34ab99ed214919cae909ebaa39e55ecd90e14a7290372adcac54733",
+          "ownerEntryVA": "0x183E91290",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E9200F",
+          "rva": "0x3E9200F",
+          "fileOffset": 65604111,
+          "endExclusive": "0x183E9201A",
+          "sha256": "7b621aeee727a734a4b5db938934795acfb76e2edd49165530a760bac9d9d13f",
+          "ownerEntryVA": "0x183E91F10",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E91F2B",
+          "rva": "0x3E91F2B",
+          "fileOffset": 65603883,
+          "endExclusive": "0x183E9200F",
+          "sha256": "f5b6848f63569c27eefabacc16c72269c8763e31cfa3a9ed66d72f9dcf03ee6a",
+          "ownerEntryVA": "0x183E91F10",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E92C6F",
+          "rva": "0x3E92C6F",
+          "fileOffset": 65607279,
+          "endExclusive": "0x183E92C7A",
+          "sha256": "7b621aeee727a734a4b5db938934795acfb76e2edd49165530a760bac9d9d13f",
+          "ownerEntryVA": "0x183E92B70",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E92B8B",
+          "rva": "0x3E92B8B",
+          "fileOffset": 65607051,
+          "endExclusive": "0x183E92C6F",
+          "sha256": "06ce5dc708e49a59cbc03d1593cd51ff6d3a12477f217dcb74ddebb1a2fbef8f",
+          "ownerEntryVA": "0x183E92B70",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E7EBAA",
+          "rva": "0x3E7EBAA",
+          "fileOffset": 65525162,
+          "endExclusive": "0x183E7EBB0",
+          "sha256": "6c70492a2b13b766617d30e8abd8f5502b52d8b39e5e74eb353e057b6276b00e",
+          "ownerEntryVA": "0x183E7EAA0",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E7F7FA",
+          "rva": "0x3E7F7FA",
+          "fileOffset": 65528314,
+          "endExclusive": "0x183E7F800",
+          "sha256": "a48f87bbf5ea9ee1120371d45f525bad24d2575e10c34ce776e4981ab3a24eec",
+          "ownerEntryVA": "0x183E7F6F0",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8034A",
+          "rva": "0x3E8034A",
+          "fileOffset": 65531210,
+          "endExclusive": "0x183E80350",
+          "sha256": "5462ca2d53833a065d9fb0551ddf12fd00af04342cddbe49a06318b73450599d",
+          "ownerEntryVA": "0x183E80240",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E80F8A",
+          "rva": "0x3E80F8A",
+          "fileOffset": 65534346,
+          "endExclusive": "0x183E80F90",
+          "sha256": "58283c810309a6c9d9647625c4af12cc1a4fe8c4ba62e3907f6c05bbe1d4253b",
+          "ownerEntryVA": "0x183E80E80",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E81ADA",
+          "rva": "0x3E81ADA",
+          "fileOffset": 65537242,
+          "endExclusive": "0x183E81AE0",
+          "sha256": "a2e53a33f08030e090656e451cca5c7e289a2dfdb23dc46eac677013d72e79f4",
+          "ownerEntryVA": "0x183E819D0",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E831FA",
+          "rva": "0x3E831FA",
+          "fileOffset": 65543162,
+          "endExclusive": "0x183E83200",
+          "sha256": "b2cc36aa5152f191b6a4552686cd2fedc589e6627ff2400afce09e46d71a16ec",
+          "ownerEntryVA": "0x183E830F0",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E83EBA",
+          "rva": "0x3E83EBA",
+          "fileOffset": 65546426,
+          "endExclusive": "0x183E83EC0",
+          "sha256": "f43dc503a8c4f57b189d609c0cc929c51c9db1f8477c8420fd59677ff1e75308",
+          "ownerEntryVA": "0x183E83DB0",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E84B0A",
+          "rva": "0x3E84B0A",
+          "fileOffset": 65549578,
+          "endExclusive": "0x183E84B10",
+          "sha256": "0b0b0d4419524c61aba3376dc4178251a705be94025a48718c55731cd39b05bb",
+          "ownerEntryVA": "0x183E84A00",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8583A",
+          "rva": "0x3E8583A",
+          "fileOffset": 65552954,
+          "endExclusive": "0x183E85840",
+          "sha256": "cbeb5cf23b360a0666b4b76f8d3e8eccd1db041430871411013330d399b6fa84",
+          "ownerEntryVA": "0x183E85730",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8648A",
+          "rva": "0x3E8648A",
+          "fileOffset": 65556106,
+          "endExclusive": "0x183E86490",
+          "sha256": "0750320c9eeeafa120b1cfd21667284b58a79c361fb1e7023945596a39209d36",
+          "ownerEntryVA": "0x183E86380",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8705A",
+          "rva": "0x3E8705A",
+          "fileOffset": 65559130,
+          "endExclusive": "0x183E87060",
+          "sha256": "e800c4726e22670357c0757ab6cdc2ef926b58aaaa68e8e68d91fc73a76c2ef3",
+          "ownerEntryVA": "0x183E86F50",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E87A7A",
+          "rva": "0x3E87A7A",
+          "fileOffset": 65561722,
+          "endExclusive": "0x183E87A80",
+          "sha256": "055303c11b949834a3ab174d64dedd88291813ff3147e166cb3a4db0f0383f7e",
+          "ownerEntryVA": "0x183E87970",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E88FDA",
+          "rva": "0x3E88FDA",
+          "fileOffset": 65567194,
+          "endExclusive": "0x183E88FE0",
+          "sha256": "10c42abbe55f98a927cb03afc1033c0e7c19ea3af0fcf1585e251d9de261a0e7",
+          "ownerEntryVA": "0x183E88ED0",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8AE9A",
+          "rva": "0x3E8AE9A",
+          "fileOffset": 65575066,
+          "endExclusive": "0x183E8AEA0",
+          "sha256": "0dfecec9b5534643eab39ef4bb783d104d68819a02d23676ba9ec755e8c4a31e",
+          "ownerEntryVA": "0x183E8AD90",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8D0EA",
+          "rva": "0x3E8D0EA",
+          "fileOffset": 65583850,
+          "endExclusive": "0x183E8D0F0",
+          "sha256": "935192438088a721339ec83bcaf66295ce98408ad60d17cb2e05aa0cf3b8da33",
+          "ownerEntryVA": "0x183E8CFE0",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8FC8A",
+          "rva": "0x3E8FC8A",
+          "fileOffset": 65595018,
+          "endExclusive": "0x183E8FC90",
+          "sha256": "d361de59f8aa9609904403a348a0554cb5c5fd49a29a61571dfa6b04dd02044e",
+          "ownerEntryVA": "0x183E8FB80",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E9074A",
+          "rva": "0x3E9074A",
+          "fileOffset": 65597770,
+          "endExclusive": "0x183E90750",
+          "sha256": "ef8d07dbd25c4ef05b5d4f56fe1df7c4838f0c617d0b1ac5ccff0f54dfc291d0",
+          "ownerEntryVA": "0x183E90640",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E9139A",
+          "rva": "0x3E9139A",
+          "fileOffset": 65600922,
+          "endExclusive": "0x183E913A0",
+          "sha256": "8af5145e79b2975409dba592dd8e69e7966ecb7225c17740a5ab082df04c59df",
+          "ownerEntryVA": "0x183E91290",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E9201A",
+          "rva": "0x3E9201A",
+          "fileOffset": 65604122,
+          "endExclusive": "0x183E92020",
+          "sha256": "be9058d609024eea4d7efa5fb82ceea167462a619ca3e8011f4ee72755e8730f",
+          "ownerEntryVA": "0x183E91F10",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E92C7A",
+          "rva": "0x3E92C7A",
+          "fileOffset": 65607290,
+          "endExclusive": "0x183E92C80",
+          "sha256": "5f17b297efb73bc679f9ee21f85ca61a9f943937ec482bab1fb78f18e242ddf7",
+          "ownerEntryVA": "0x183E92B70",
+          "methodIndices": [
+            121982
+          ],
+          "mappingCount": 1
+        }
+      ],
+      "body": "if (_select != null)\n{\n    SetSource(stack != null ? _select(stack) : null);\n}",
+      "sourceBodyTokensSha256": "513552e008737ab08efda49fb45da8c2a87cf45f2ae0948035b5bf6a3d6f13a3",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600103E",
+      "dummyToken": "0x0600103E",
+      "methodIndex": 121983,
+      "typeDefinitionIndex": 19610,
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertyState/Binding`1",
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertyState.cs",
+      "method": "RenderStackStructure.Volumes.VolumePropertyState.IBinding.Stage",
+      "nativeRvas": [
+        "0x3E7EBB0",
+        "0x3E80350",
+        "0x3E81AE0",
+        "0x3E83200",
+        "0x3E83EC0",
+        "0x3E84B10",
+        "0x3E85840",
+        "0x3E86490",
+        "0x3E88FE0",
+        "0x3E8B8B0",
+        "0x3E8C4F0",
+        "0x3E8F0A0",
+        "0x3E90750",
+        "0x3E913A0",
+        "0x3E92020",
+        "0x3E92C80",
+        "0x3E944E0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x183E7EBB0",
+          "rva": "0x3E7EBB0",
+          "fileOffset": 65525168,
+          "endExclusive": "0x183E7EC02",
+          "sha256": "92ade20d55b47ad6ebc085d50d31efe0ececfbdf78abf412c6d60506d7b5a807",
+          "ownerEntryVA": "0x183E7EBB0",
+          "methodIndices": [
+            121983
+          ],
+          "mappingCount": 5
+        },
+        {
+          "va": "0x183E80350",
+          "rva": "0x3E80350",
+          "fileOffset": 65531216,
+          "endExclusive": "0x183E8039A",
+          "sha256": "ce04adf8c6d7b843dd4cdd144f4028bbd27d68c0eeaeb3a5df054e13a550dbfb",
+          "ownerEntryVA": "0x183E80350",
+          "methodIndices": [
+            121983
+          ],
+          "mappingCount": 6
+        },
+        {
+          "va": "0x183E81AE0",
+          "rva": "0x3E81AE0",
+          "fileOffset": 65537248,
+          "endExclusive": "0x183E81B2C",
+          "sha256": "e540d55b47d965bf79258fbec11bcd7e4d9c2e9d7be63bdfeea6cbda95b8b089",
+          "ownerEntryVA": "0x183E81AE0",
+          "methodIndices": [
+            121983
+          ],
+          "mappingCount": 4
+        },
+        {
+          "va": "0x183E83200",
+          "rva": "0x3E83200",
+          "fileOffset": 65543168,
+          "endExclusive": "0x183E832AF",
+          "sha256": "420a9bf886a46cb6b98311a9453cb61c525a7d340978a86e49aebc94f4d179b5",
+          "ownerEntryVA": "0x183E83200",
+          "methodIndices": [
+            121983
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E83EC0",
+          "rva": "0x3E83EC0",
+          "fileOffset": 65546432,
+          "endExclusive": "0x183E83F14",
+          "sha256": "7b6053afb22c120946e40e1827d21cf1cec8f1dde168794258a0b16e526f736f",
+          "ownerEntryVA": "0x183E83EC0",
+          "methodIndices": [
+            121983
+          ],
+          "mappingCount": 2
+        },
+        {
+          "va": "0x183E84B10",
+          "rva": "0x3E84B10",
+          "fileOffset": 65549584,
+          "endExclusive": "0x183E84C24",
+          "sha256": "a8368735cf315a35a11188082d3276b554e59381a77ae2dc4141d3fb7bc695d2",
+          "ownerEntryVA": "0x183E84B10",
+          "methodIndices": [
+            121983
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E85840",
+          "rva": "0x3E85840",
+          "fileOffset": 65552960,
+          "endExclusive": "0x183E8589C",
+          "sha256": "285880689a7c69a268652abb891c7b9bc596bea1b438b2d6bb2fa88bd9feb656",
+          "ownerEntryVA": "0x183E85840",
+          "methodIndices": [
+            121983
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E86490",
+          "rva": "0x3E86490",
+          "fileOffset": 65556112,
+          "endExclusive": "0x183E864F0",
+          "sha256": "7fcf96074b4222fa29e03b5b61d46f02de03dd849e2ce9360258066ecafeb126",
+          "ownerEntryVA": "0x183E86490",
+          "methodIndices": [
+            121983
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E88FE0",
+          "rva": "0x3E88FE0",
+          "fileOffset": 65567200,
+          "endExclusive": "0x183E8904D",
+          "sha256": "fa7ae2011d842f1bac4b9d4f80cf769dd63d9dfc5bb07d54e5343a43393f3517",
+          "ownerEntryVA": "0x183E88FE0",
+          "methodIndices": [
+            121983
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8B8B0",
+          "rva": "0x3E8B8B0",
+          "fileOffset": 65577648,
+          "endExclusive": "0x183E8B990",
+          "sha256": "8f5aec933b06530d77e35663319efe6089d14d9163b56244d7783dd7e77351bb",
+          "ownerEntryVA": "0x183E8B8B0",
+          "methodIndices": [
+            121983
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8C4F0",
+          "rva": "0x3E8C4F0",
+          "fileOffset": 65580784,
+          "endExclusive": "0x183E8C53C",
+          "sha256": "3b58952d808f44cb061006fb31fb0a86986aa1025862d63106733d792e19089f",
+          "ownerEntryVA": "0x183E8C4F0",
+          "methodIndices": [
+            121983
+          ],
+          "mappingCount": 2
+        },
+        {
+          "va": "0x183E8F0A0",
+          "rva": "0x3E8F0A0",
+          "fileOffset": 65591968,
+          "endExclusive": "0x183E8F11E",
+          "sha256": "af893d91f0cf604b9da4b40ca8d638432877dbc851dae08a94eeb2b710ffaa95",
+          "ownerEntryVA": "0x183E8F0A0",
+          "methodIndices": [
+            121983
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E90750",
+          "rva": "0x3E90750",
+          "fileOffset": 65597776,
+          "endExclusive": "0x183E907A4",
+          "sha256": "5559bb64500ac37ec8c61bd1f8bb52332356475e2a84e47988cbec162c0db501",
+          "ownerEntryVA": "0x183E90750",
+          "methodIndices": [
+            121983
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E913A0",
+          "rva": "0x3E913A0",
+          "fileOffset": 65600928,
+          "endExclusive": "0x183E9140E",
+          "sha256": "9d4d50bfc7414d8e213092ef588aa4ccb50b1dca8bd5f7c28a03e16e9df863c4",
+          "ownerEntryVA": "0x183E913A0",
+          "methodIndices": [
+            121983
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E92020",
+          "rva": "0x3E92020",
+          "fileOffset": 65604128,
+          "endExclusive": "0x183E92072",
+          "sha256": "ba1c50c25e1045c202bcfd7d3a5235195e21a32bc32b2d69796bda388e546f22",
+          "ownerEntryVA": "0x183E92020",
+          "methodIndices": [
+            121983
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E92C80",
+          "rva": "0x3E92C80",
+          "fileOffset": 65607296,
+          "endExclusive": "0x183E92D22",
+          "sha256": "55cefde35a2f47d9b549a785cac5f8ddbd3802cdd55d91ce955e50a95a037612",
+          "ownerEntryVA": "0x183E92C80",
+          "methodIndices": [
+            121983
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E944E0",
+          "rva": "0x3E944E0",
+          "fileOffset": 65613536,
+          "endExclusive": "0x183E9455C",
+          "sha256": "1411326fb909ce045d89c85f94ae844a481b326fb0fc3da47232d5bb56b519e7",
+          "ownerEntryVA": "0x183E944E0",
+          "methodIndices": [
+            121983
+          ],
+          "mappingCount": 1
+        }
+      ],
+      "body": "foreach (VolumeValue<T> value in _entries)\n{\n    value.Stage();\n}",
+      "sourceBodyTokensSha256": "3dba636c8fa3ec2147127ae8bd07db7ded44b79bd3c7c858192f21af0edfd0e3",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600103F",
+      "dummyToken": "0x0600103F",
+      "methodIndex": 121984,
+      "typeDefinitionIndex": 19610,
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertyState/Binding`1",
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertyState.cs",
+      "method": "RenderStackStructure.Volumes.VolumePropertyState.IBinding.Evaluate",
+      "nativeRvas": [
+        "0x3E7EC10",
+        "0x3E803A0",
+        "0x3E81B30",
+        "0x3E832B0",
+        "0x3E83F20",
+        "0x3E84C30",
+        "0x3E858A0",
+        "0x3E864F0",
+        "0x3E89050",
+        "0x3E8B990",
+        "0x3E8C540",
+        "0x3E8F120",
+        "0x3E907B0",
+        "0x3E91410",
+        "0x3E92080",
+        "0x3E94560"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x183E7EC10",
+          "rva": "0x3E7EC10",
+          "fileOffset": 65525264,
+          "endExclusive": "0x183E7ECA2",
+          "sha256": "ae42f7827be960529d971a252d87587ba20dcaea0de6071c3ac91394d29fa58e",
+          "ownerEntryVA": "0x183E7EC10",
+          "methodIndices": [
+            121984
+          ],
+          "mappingCount": 5
+        },
+        {
+          "va": "0x183E803A0",
+          "rva": "0x3E803A0",
+          "fileOffset": 65531296,
+          "endExclusive": "0x183E80432",
+          "sha256": "fca5360394e86addff6d39cacc3cfdc3e76bccaa63e3b09fda12dc7ff85b4efe",
+          "ownerEntryVA": "0x183E803A0",
+          "methodIndices": [
+            121984
+          ],
+          "mappingCount": 6
+        },
+        {
+          "va": "0x183E81B30",
+          "rva": "0x3E81B30",
+          "fileOffset": 65537328,
+          "endExclusive": "0x183E81BC2",
+          "sha256": "10d2d2153d204f857eb7b7a2826a4a1d131283620888d3154acbd9e514695989",
+          "ownerEntryVA": "0x183E81B30",
+          "methodIndices": [
+            121984
+          ],
+          "mappingCount": 4
+        },
+        {
+          "va": "0x183E832B0",
+          "rva": "0x3E832B0",
+          "fileOffset": 65543344,
+          "endExclusive": "0x183E83342",
+          "sha256": "fd165c10c8aff902d8f81d4fb000e924aa726718a0fbcfb2c8128470d43df6dd",
+          "ownerEntryVA": "0x183E832B0",
+          "methodIndices": [
+            121984
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E83F20",
+          "rva": "0x3E83F20",
+          "fileOffset": 65546528,
+          "endExclusive": "0x183E83FB2",
+          "sha256": "362d8734dba688b7edc6072b8a1cb7e2e9d9f04cbb4c8a6615d8311d2b88e189",
+          "ownerEntryVA": "0x183E83F20",
+          "methodIndices": [
+            121984
+          ],
+          "mappingCount": 2
+        },
+        {
+          "va": "0x183E84C30",
+          "rva": "0x3E84C30",
+          "fileOffset": 65549872,
+          "endExclusive": "0x183E84CC5",
+          "sha256": "6128003f199b6f3c50ed30aa88b92c7cf3330436f796bf116b569055d7e737b1",
+          "ownerEntryVA": "0x183E84C30",
+          "methodIndices": [
+            121984
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E858A0",
+          "rva": "0x3E858A0",
+          "fileOffset": 65553056,
+          "endExclusive": "0x183E85932",
+          "sha256": "640d1c7750a13270548cc4e7c5bf37b549d60a2e360487d14c182890a66e7e34",
+          "ownerEntryVA": "0x183E858A0",
+          "methodIndices": [
+            121984
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E864F0",
+          "rva": "0x3E864F0",
+          "fileOffset": 65556208,
+          "endExclusive": "0x183E86582",
+          "sha256": "34d757d2a69b102234b4193a299c1dbc2b4f187f9a38248d67dd26189eea04d0",
+          "ownerEntryVA": "0x183E864F0",
+          "methodIndices": [
+            121984
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E89050",
+          "rva": "0x3E89050",
+          "fileOffset": 65567312,
+          "endExclusive": "0x183E890E2",
+          "sha256": "ed79ad59c005ab090e3461c9fec43280b65f8618ef87ff21dec48bb42c3f3041",
+          "ownerEntryVA": "0x183E89050",
+          "methodIndices": [
+            121984
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8B990",
+          "rva": "0x3E8B990",
+          "fileOffset": 65577872,
+          "endExclusive": "0x183E8BA25",
+          "sha256": "be0d98b70bb2d35cdcc92eae5ee8c3afd91e43d2e95579bd1e74308fddeb756d",
+          "ownerEntryVA": "0x183E8B990",
+          "methodIndices": [
+            121984
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8C540",
+          "rva": "0x3E8C540",
+          "fileOffset": 65580864,
+          "endExclusive": "0x183E8C5D2",
+          "sha256": "850e70c66523b977159b3c34e099c2a42d3adf177fb0a1bc3ea7e1b165ecc239",
+          "ownerEntryVA": "0x183E8C540",
+          "methodIndices": [
+            121984
+          ],
+          "mappingCount": 2
+        },
+        {
+          "va": "0x183E8F120",
+          "rva": "0x3E8F120",
+          "fileOffset": 65592096,
+          "endExclusive": "0x183E8F1B5",
+          "sha256": "742d66824261654eaf9e653158e5e234a340b48ac15ef456cf23f7af8f8c290d",
+          "ownerEntryVA": "0x183E8F120",
+          "methodIndices": [
+            121984
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E907B0",
+          "rva": "0x3E907B0",
+          "fileOffset": 65597872,
+          "endExclusive": "0x183E90842",
+          "sha256": "c4a5a558eb19ef3346b5cccd1ceb173f4e106b6352b885c1f6df8bc453833b24",
+          "ownerEntryVA": "0x183E907B0",
+          "methodIndices": [
+            121984
+          ],
+          "mappingCount": 2
+        },
+        {
+          "va": "0x183E91410",
+          "rva": "0x3E91410",
+          "fileOffset": 65601040,
+          "endExclusive": "0x183E914A2",
+          "sha256": "88521d3e9abd939cc96a0a65d053bad14377fc2096aaa92bbeee858467465771",
+          "ownerEntryVA": "0x183E91410",
+          "methodIndices": [
+            121984
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E92080",
+          "rva": "0x3E92080",
+          "fileOffset": 65604224,
+          "endExclusive": "0x183E92112",
+          "sha256": "eceec38ff389f5318363420208e540b42f749cf1090ef4d81472f8f4a0502d4a",
+          "ownerEntryVA": "0x183E92080",
+          "methodIndices": [
+            121984
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E94560",
+          "rva": "0x3E94560",
+          "fileOffset": 65613664,
+          "endExclusive": "0x183E94622",
+          "sha256": "34f25031abf89fde735416448e7c15e852adc84628384ac89ed8d94688d45802",
+          "ownerEntryVA": "0x183E94560",
+          "methodIndices": [
+            121984
+          ],
+          "mappingCount": 1
+        }
+      ],
+      "body": "foreach (VolumeValue<T> value in _entries)\n{\n    _resolve(state, ref value.Staged);\n}",
+      "sourceBodyTokensSha256": "a384ff3b24c3fdc468018fe0800067e477a4ee6027c6e277e3d5e4418133d1d6",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001040",
+      "dummyToken": "0x06001040",
+      "methodIndex": 121985,
+      "typeDefinitionIndex": 19610,
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertyState/Binding`1",
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertyState.cs",
+      "method": "RenderStackStructure.Volumes.VolumePropertyState.IBinding.Apply",
+      "nativeRvas": [
+        "0x3E7ECB0",
+        "0x3E7F800",
+        "0x3E80440",
+        "0x3E80F90",
+        "0x3E81BD0",
+        "0x3E82670",
+        "0x3E83350",
+        "0x3E83FC0",
+        "0x3E84CD0",
+        "0x3E85940",
+        "0x3E86590",
+        "0x3E88490",
+        "0x3E890F0",
+        "0x3E8BA30",
+        "0x3E8C5E0",
+        "0x3E8DB00",
+        "0x3E8E600",
+        "0x3E8F1C0",
+        "0x3E90850",
+        "0x3E914B0",
+        "0x3E92120",
+        "0x3E92D30",
+        "0x3E937D0",
+        "0x3E94630"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x183E7ECB0",
+          "rva": "0x3E7ECB0",
+          "fileOffset": 65525424,
+          "endExclusive": "0x183E7ED3F",
+          "sha256": "4667745a050c989c6434bcc1fc5229d48d26cdfec501dab5bd7013f947d53963",
+          "ownerEntryVA": "0x183E7ECB0",
+          "methodIndices": [
+            121985
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E7F800",
+          "rva": "0x3E7F800",
+          "fileOffset": 65528320,
+          "endExclusive": "0x183E7F88F",
+          "sha256": "c3bb8ba6e60fd82b975e00e7ea108f73a2bc2e102fa16deb4e4ce544eac421ff",
+          "ownerEntryVA": "0x183E7F800",
+          "methodIndices": [
+            121985
+          ],
+          "mappingCount": 2
+        },
+        {
+          "va": "0x183E80440",
+          "rva": "0x3E80440",
+          "fileOffset": 65531456,
+          "endExclusive": "0x183E804CF",
+          "sha256": "1c7de181718ad1fc7fc765239048cded98980970f985371343b8628952ce7902",
+          "ownerEntryVA": "0x183E80440",
+          "methodIndices": [
+            121985
+          ],
+          "mappingCount": 4
+        },
+        {
+          "va": "0x183E80F90",
+          "rva": "0x3E80F90",
+          "fileOffset": 65534352,
+          "endExclusive": "0x183E8101F",
+          "sha256": "2a0d558dce1deb9b94489b442e4a89aec753d692a3113ab26452dd1bbf303773",
+          "ownerEntryVA": "0x183E80F90",
+          "methodIndices": [
+            121985
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E81BD0",
+          "rva": "0x3E81BD0",
+          "fileOffset": 65537488,
+          "endExclusive": "0x183E81C5F",
+          "sha256": "a47786f4ac41250622fbc09c66549ccea1b3c8c6f07a087721cda158bc0e9534",
+          "ownerEntryVA": "0x183E81BD0",
+          "methodIndices": [
+            121985
+          ],
+          "mappingCount": 3
+        },
+        {
+          "va": "0x183E82670",
+          "rva": "0x3E82670",
+          "fileOffset": 65540208,
+          "endExclusive": "0x183E8273A",
+          "sha256": "7fd9e75ea9e73c92e70efd0f91a3e6be18e15348b43a713cf943096a3894f227",
+          "ownerEntryVA": "0x183E82670",
+          "methodIndices": [
+            121985
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E83350",
+          "rva": "0x3E83350",
+          "fileOffset": 65543504,
+          "endExclusive": "0x183E833E5",
+          "sha256": "c748bea9ea8598f2ea1e572340ddecab81f2ce95e76dd8309606e7deb5001572",
+          "ownerEntryVA": "0x183E83350",
+          "methodIndices": [
+            121985
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E83FC0",
+          "rva": "0x3E83FC0",
+          "fileOffset": 65546688,
+          "endExclusive": "0x183E8404F",
+          "sha256": "1aa4ac6da1c7f7a409d2a1ce153f74914967a691f1c6019d9c5989822689d980",
+          "ownerEntryVA": "0x183E83FC0",
+          "methodIndices": [
+            121985
+          ],
+          "mappingCount": 2
+        },
+        {
+          "va": "0x183E84CD0",
+          "rva": "0x3E84CD0",
+          "fileOffset": 65550032,
+          "endExclusive": "0x183E84D6B",
+          "sha256": "656cca90a37da1ef6680dc19e88b37d906441c9708e8683f09c3f87b85eea284",
+          "ownerEntryVA": "0x183E84CD0",
+          "methodIndices": [
+            121985
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E85940",
+          "rva": "0x3E85940",
+          "fileOffset": 65553216,
+          "endExclusive": "0x183E859CF",
+          "sha256": "4a152a4f3a321014a458dc696659ef25724ea44f31a142d9e67db4bbd76dd90e",
+          "ownerEntryVA": "0x183E85940",
+          "methodIndices": [
+            121985
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E86590",
+          "rva": "0x3E86590",
+          "fileOffset": 65556368,
+          "endExclusive": "0x183E86625",
+          "sha256": "556854f648aa1ab0bca0ae1efb7814f9183db6d157fe9ee8ded9c6daefd5e29c",
+          "ownerEntryVA": "0x183E86590",
+          "methodIndices": [
+            121985
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E88490",
+          "rva": "0x3E88490",
+          "fileOffset": 65564304,
+          "endExclusive": "0x183E8851F",
+          "sha256": "ac3d3a6abbf724859cd96df3647a43d4bea96db97a9eb917f04b97e264646066",
+          "ownerEntryVA": "0x183E88490",
+          "methodIndices": [
+            121985
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E890F0",
+          "rva": "0x3E890F0",
+          "fileOffset": 65567472,
+          "endExclusive": "0x183E89185",
+          "sha256": "d92aceb9fc76e2e4eebe18e639f15a2976879e54c82d896d172d9510d742cffa",
+          "ownerEntryVA": "0x183E890F0",
+          "methodIndices": [
+            121985
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8BA30",
+          "rva": "0x3E8BA30",
+          "fileOffset": 65578032,
+          "endExclusive": "0x183E8BACB",
+          "sha256": "297971b1f40220b984834971e86f2c1201fe2d09cad99e78e57c0295641c0c1d",
+          "ownerEntryVA": "0x183E8BA30",
+          "methodIndices": [
+            121985
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8C5E0",
+          "rva": "0x3E8C5E0",
+          "fileOffset": 65581024,
+          "endExclusive": "0x183E8C6C5",
+          "sha256": "84105522a29bb154af38e931c9a8bacf3b0aec8b23e1c89c907d3c743eabbeb7",
+          "ownerEntryVA": "0x183E8C5E0",
+          "methodIndices": [
+            121985
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8DB00",
+          "rva": "0x3E8DB00",
+          "fileOffset": 65586432,
+          "endExclusive": "0x183E8DBE6",
+          "sha256": "471ffafd5689ca81fcee027225bbe0eb6782a4ab9b6deaebb487aeb4bf6b59ac",
+          "ownerEntryVA": "0x183E8DB00",
+          "methodIndices": [
+            121985
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8E600",
+          "rva": "0x3E8E600",
+          "fileOffset": 65589248,
+          "endExclusive": "0x183E8E68F",
+          "sha256": "498663a74be01e429d9fd390951be4dbab5404a953964b78b0365bd50095ff63",
+          "ownerEntryVA": "0x183E8E600",
+          "methodIndices": [
+            121985
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8F1C0",
+          "rva": "0x3E8F1C0",
+          "fileOffset": 65592256,
+          "endExclusive": "0x183E8F25B",
+          "sha256": "a3092c2cb99f48149bab91f8453161a05fcbae2bd583ad3bbb9fa4dd3885e9a2",
+          "ownerEntryVA": "0x183E8F1C0",
+          "methodIndices": [
+            121985
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E90850",
+          "rva": "0x3E90850",
+          "fileOffset": 65598032,
+          "endExclusive": "0x183E908DF",
+          "sha256": "efbfe6e95915f85b1d715fe0193c372837a3264510b0da8d698a392ff392bb08",
+          "ownerEntryVA": "0x183E90850",
+          "methodIndices": [
+            121985
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E914B0",
+          "rva": "0x3E914B0",
+          "fileOffset": 65601200,
+          "endExclusive": "0x183E91545",
+          "sha256": "b17776e33bc828a9de5aa3e72585e1d5cf47c692932a9086bb25311e3b1f4cdb",
+          "ownerEntryVA": "0x183E914B0",
+          "methodIndices": [
+            121985
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E92120",
+          "rva": "0x3E92120",
+          "fileOffset": 65604384,
+          "endExclusive": "0x183E921AF",
+          "sha256": "edc16175916f8dd64491b9634b68d67ed5674dd143f39368cda5b67c76096df2",
+          "ownerEntryVA": "0x183E92120",
+          "methodIndices": [
+            121985
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E92D30",
+          "rva": "0x3E92D30",
+          "fileOffset": 65607472,
+          "endExclusive": "0x183E92DBF",
+          "sha256": "825df7bb6d9b9ffc86c43d99130487b786779da12ea4a6202bccc21348ba089a",
+          "ownerEntryVA": "0x183E92D30",
+          "methodIndices": [
+            121985
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E937D0",
+          "rva": "0x3E937D0",
+          "fileOffset": 65610192,
+          "endExclusive": "0x183E9385F",
+          "sha256": "adaf7adbe3d142d6a76289958bac47f542a7f48d8511f26a03f550462f51594c",
+          "ownerEntryVA": "0x183E937D0",
+          "methodIndices": [
+            121985
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E94630",
+          "rva": "0x3E94630",
+          "fileOffset": 65613872,
+          "endExclusive": "0x183E946AC",
+          "sha256": "bd86e7d926acd18a02ad2342e732dc2d1e9bf1d0f1db4fcd75a85b05fdced74c",
+          "ownerEntryVA": "0x183E94630",
+          "methodIndices": [
+            121985
+          ],
+          "mappingCount": 1
+        }
+      ],
+      "body": "foreach (VolumeValue<T> value in _entries)\n{\n    value.ApplyStaged();\n}",
+      "sourceBodyTokensSha256": "4564787534185d64117cff942853b193d2126006aaa47f1ef136d7e7bce93bd4",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001041",
+      "dummyToken": "0x06001041",
+      "methodIndex": 121986,
+      "typeDefinitionIndex": 19610,
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertyState/Binding`1",
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertyState.cs",
+      "method": "RenderStackStructure.Volumes.VolumePropertyState.IBinding.Dispose",
+      "nativeRvas": [
+        "0x3E7ED40",
+        "0x3E7F890",
+        "0x3E804D0",
+        "0x3E81020",
+        "0x3E81C60",
+        "0x3E82740",
+        "0x3E833F0",
+        "0x3E84050",
+        "0x3E84D70",
+        "0x3E859D0",
+        "0x3E86630",
+        "0x3E87060",
+        "0x3E87A80",
+        "0x3E88520",
+        "0x3E89190",
+        "0x3E89B10",
+        "0x3E8A480",
+        "0x3E8AEA0",
+        "0x3E8BAD0",
+        "0x3E8C6D0",
+        "0x3E8D0F0",
+        "0x3E8DBF0",
+        "0x3E8E690",
+        "0x3E8F260",
+        "0x3E8FC90",
+        "0x3E908E0",
+        "0x3E91550",
+        "0x3E921B0",
+        "0x3E92DC0",
+        "0x3E93860",
+        "0x3E946B0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x183E7ED40",
+          "rva": "0x3E7ED40",
+          "fileOffset": 65525568,
+          "endExclusive": "0x183E7EE92",
+          "sha256": "e1c82a607265067985efca59caceaf3c9a6c506853a789378f39702ec6b8c4be",
+          "ownerEntryVA": "0x183E7ED40",
+          "methodIndices": [
+            121986
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E7F890",
+          "rva": "0x3E7F890",
+          "fileOffset": 65528464,
+          "endExclusive": "0x183E7F9E2",
+          "sha256": "3fb75b6a9b3b0a17d93065ee24db417214490c288c5114c85dacf288fa8228f0",
+          "ownerEntryVA": "0x183E7F890",
+          "methodIndices": [
+            121986
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E804D0",
+          "rva": "0x3E804D0",
+          "fileOffset": 65531600,
+          "endExclusive": "0x183E80622",
+          "sha256": "b206ed00e1f6fa6cbbfd609b14a707eb5a6eabde13963eb6fe0e17e7bc0c4279",
+          "ownerEntryVA": "0x183E804D0",
+          "methodIndices": [
+            121986
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E81020",
+          "rva": "0x3E81020",
+          "fileOffset": 65534496,
+          "endExclusive": "0x183E81172",
+          "sha256": "e7407b7fbcdd343cda6976852f161b82b7e76774d5de60f7118001d1c86171ce",
+          "ownerEntryVA": "0x183E81020",
+          "methodIndices": [
+            121986
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E81C60",
+          "rva": "0x3E81C60",
+          "fileOffset": 65537632,
+          "endExclusive": "0x183E81DB2",
+          "sha256": "890630cf4662b5ce2f4685c44c8fec707ef11606d14df81305eaf1accd8a6d44",
+          "ownerEntryVA": "0x183E81C60",
+          "methodIndices": [
+            121986
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E82740",
+          "rva": "0x3E82740",
+          "fileOffset": 65540416,
+          "endExclusive": "0x183E82892",
+          "sha256": "2de243a6451d9545cf3c116a11df13454ca6012c7c76613fb35c08a25b7ab3b2",
+          "ownerEntryVA": "0x183E82740",
+          "methodIndices": [
+            121986
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E833F0",
+          "rva": "0x3E833F0",
+          "fileOffset": 65543664,
+          "endExclusive": "0x183E83542",
+          "sha256": "0022bde0d1b5a678d7e4d44dbc5b7c4c68338ae9ace01495db3eb45fbff8b663",
+          "ownerEntryVA": "0x183E833F0",
+          "methodIndices": [
+            121986
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E84050",
+          "rva": "0x3E84050",
+          "fileOffset": 65546832,
+          "endExclusive": "0x183E841A2",
+          "sha256": "a3e9d0bc351ac2c7ed9d64eb6f0634589553575a139ed86ae95b7310812d22d5",
+          "ownerEntryVA": "0x183E84050",
+          "methodIndices": [
+            121986
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E84D70",
+          "rva": "0x3E84D70",
+          "fileOffset": 65550192,
+          "endExclusive": "0x183E84EC2",
+          "sha256": "c6e4204948ceed9ffd0f3f10eb87afd62a58718eb8716f180f408ae77f8f2a66",
+          "ownerEntryVA": "0x183E84D70",
+          "methodIndices": [
+            121986
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E859D0",
+          "rva": "0x3E859D0",
+          "fileOffset": 65553360,
+          "endExclusive": "0x183E85B22",
+          "sha256": "0578604557d4ba81419d7dca84242ac2a05d9cdeadcf0596d6eb96c7c67d4d39",
+          "ownerEntryVA": "0x183E859D0",
+          "methodIndices": [
+            121986
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E86630",
+          "rva": "0x3E86630",
+          "fileOffset": 65556528,
+          "endExclusive": "0x183E86782",
+          "sha256": "ce6551282c795e1f51f7dcd227eb7c1d1277e4ab97fde15c3a487db43601a612",
+          "ownerEntryVA": "0x183E86630",
+          "methodIndices": [
+            121986
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E87060",
+          "rva": "0x3E87060",
+          "fileOffset": 65559136,
+          "endExclusive": "0x183E871B2",
+          "sha256": "04b4c9913ad71a8dec9e44362f94ccafd341f387863a540f43ea046e7677b08b",
+          "ownerEntryVA": "0x183E87060",
+          "methodIndices": [
+            121986
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E87A80",
+          "rva": "0x3E87A80",
+          "fileOffset": 65561728,
+          "endExclusive": "0x183E87BD2",
+          "sha256": "7b6ebf5b4bc970918fd588cc35b087ca18059c7ebb63049f709ecc282349652b",
+          "ownerEntryVA": "0x183E87A80",
+          "methodIndices": [
+            121986
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E88520",
+          "rva": "0x3E88520",
+          "fileOffset": 65564448,
+          "endExclusive": "0x183E88672",
+          "sha256": "32766f87e7b7fd7fb9c2e3d93b3dc157dc577a87d2ab60641f4beb5bf34a1d71",
+          "ownerEntryVA": "0x183E88520",
+          "methodIndices": [
+            121986
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E89190",
+          "rva": "0x3E89190",
+          "fileOffset": 65567632,
+          "endExclusive": "0x183E892E2",
+          "sha256": "3e07559018958f652886e2cf0c968b26dabc2e31d7231d78bc88063346c05fec",
+          "ownerEntryVA": "0x183E89190",
+          "methodIndices": [
+            121986
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E89B10",
+          "rva": "0x3E89B10",
+          "fileOffset": 65570064,
+          "endExclusive": "0x183E89C62",
+          "sha256": "3d700ff28ef4108f985d6fc1968a66805b8d177afc2899c559ca9925c4493bea",
+          "ownerEntryVA": "0x183E89B10",
+          "methodIndices": [
+            121986
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8A480",
+          "rva": "0x3E8A480",
+          "fileOffset": 65572480,
+          "endExclusive": "0x183E8A5D2",
+          "sha256": "04340f6ad07407e0fa6c9f07d347a0364b7be1303daae940657aee18dbc45b2c",
+          "ownerEntryVA": "0x183E8A480",
+          "methodIndices": [
+            121986
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8AEA0",
+          "rva": "0x3E8AEA0",
+          "fileOffset": 65575072,
+          "endExclusive": "0x183E8AFF2",
+          "sha256": "5a96b56e96af6da53ddcf4975a5b6d90d3a4daf91161b167df9f99bddbc1ccc7",
+          "ownerEntryVA": "0x183E8AEA0",
+          "methodIndices": [
+            121986
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8BAD0",
+          "rva": "0x3E8BAD0",
+          "fileOffset": 65578192,
+          "endExclusive": "0x183E8BC22",
+          "sha256": "c8e0c32c9212b749ce8cc3903f50f86adf735f95a185a7d8fc2356c4368ea807",
+          "ownerEntryVA": "0x183E8BAD0",
+          "methodIndices": [
+            121986
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8C6D0",
+          "rva": "0x3E8C6D0",
+          "fileOffset": 65581264,
+          "endExclusive": "0x183E8C822",
+          "sha256": "fedc6e033b5cbac01458138cb16492c2b362086f9485d03e98d91bf03a41c4c0",
+          "ownerEntryVA": "0x183E8C6D0",
+          "methodIndices": [
+            121986
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8D0F0",
+          "rva": "0x3E8D0F0",
+          "fileOffset": 65583856,
+          "endExclusive": "0x183E8D242",
+          "sha256": "06e3ec92df485cc1a08c9ecfb293fd779d29ca0e502e2d75f6c15d542335b859",
+          "ownerEntryVA": "0x183E8D0F0",
+          "methodIndices": [
+            121986
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8DBF0",
+          "rva": "0x3E8DBF0",
+          "fileOffset": 65586672,
+          "endExclusive": "0x183E8DD42",
+          "sha256": "6817acf8f7e8a78b9cb3798093d1dd5bc690323f0259b02ed660f975dbb366f7",
+          "ownerEntryVA": "0x183E8DBF0",
+          "methodIndices": [
+            121986
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8E690",
+          "rva": "0x3E8E690",
+          "fileOffset": 65589392,
+          "endExclusive": "0x183E8E7E2",
+          "sha256": "d93b79c507bf43c310d1bfcd0c1cd36f4747b0821bc978eb26fb48a822292ef8",
+          "ownerEntryVA": "0x183E8E690",
+          "methodIndices": [
+            121986
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8F260",
+          "rva": "0x3E8F260",
+          "fileOffset": 65592416,
+          "endExclusive": "0x183E8F3B2",
+          "sha256": "dc1f00f22e0aaffde2a0b080166fd22ce9c79a14343c7b7ff929ab86cfb1be99",
+          "ownerEntryVA": "0x183E8F260",
+          "methodIndices": [
+            121986
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8FC90",
+          "rva": "0x3E8FC90",
+          "fileOffset": 65595024,
+          "endExclusive": "0x183E8FDE2",
+          "sha256": "36eabf5de3e47a9101ac7af23ac376b8a3c1cc95e539fd0f19252abf04490720",
+          "ownerEntryVA": "0x183E8FC90",
+          "methodIndices": [
+            121986
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E908E0",
+          "rva": "0x3E908E0",
+          "fileOffset": 65598176,
+          "endExclusive": "0x183E90A32",
+          "sha256": "bed8f3500f5148c6a5073b525a35620f9bd762ed066d3da8e1b5735648c4b4f9",
+          "ownerEntryVA": "0x183E908E0",
+          "methodIndices": [
+            121986
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E91550",
+          "rva": "0x3E91550",
+          "fileOffset": 65601360,
+          "endExclusive": "0x183E916A2",
+          "sha256": "088d3792d72b2f91c58676c24aaf22afa310df782732624cef821537d8f3a0e4",
+          "ownerEntryVA": "0x183E91550",
+          "methodIndices": [
+            121986
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E921B0",
+          "rva": "0x3E921B0",
+          "fileOffset": 65604528,
+          "endExclusive": "0x183E92302",
+          "sha256": "f0027c100a2d64f38cb950e53d38ca220d1c950199f18da6f0bb5a92d9775be1",
+          "ownerEntryVA": "0x183E921B0",
+          "methodIndices": [
+            121986
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E92DC0",
+          "rva": "0x3E92DC0",
+          "fileOffset": 65607616,
+          "endExclusive": "0x183E92F12",
+          "sha256": "6a754de63284531e73687b8e04c96aa37b2b84e71c5f09e4646ce4ae84632276",
+          "ownerEntryVA": "0x183E92DC0",
+          "methodIndices": [
+            121986
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E93860",
+          "rva": "0x3E93860",
+          "fileOffset": 65610336,
+          "endExclusive": "0x183E939B2",
+          "sha256": "38f5c018a92286163eb40413e1be420265db5a9185d0ba8e3744db79d65275fe",
+          "ownerEntryVA": "0x183E93860",
+          "methodIndices": [
+            121986
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E946B0",
+          "rva": "0x3E946B0",
+          "fileOffset": 65614000,
+          "endExclusive": "0x183E947C5",
+          "sha256": "0db670c2cdbb2b6da227fed24c57e1d153a0c537cb42e95b9921dc4d01d74e41",
+          "ownerEntryVA": "0x183E946B0",
+          "methodIndices": [
+            121986
+          ],
+          "mappingCount": 1
+        }
+      ],
+      "body": "foreach (VolumeValue<T> value in _entries)\n{\n    Unbind(value);\n}\n_entries = Array.Empty<VolumeValue<T>>();\n_values.Clear();",
+      "sourceBodyTokensSha256": "b0d399159a45526990120f28f23b9f39c1e8b54970bebf71e32d56a2b5acae70",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001042",
+      "dummyToken": "0x06001042",
+      "methodIndex": 121987,
+      "typeDefinitionIndex": 19610,
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertyState/Binding`1",
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertyState.cs",
+      "method": "BindValues",
+      "nativeRvas": [
+        "0x3E7EEA0",
+        "0x3E7F9F0",
+        "0x3E80630",
+        "0x3E81180",
+        "0x3E81DC0",
+        "0x3E828A0",
+        "0x3E83550",
+        "0x3E841B0",
+        "0x3E84ED0",
+        "0x3E85B30",
+        "0x3E86790",
+        "0x3E871C0",
+        "0x3E87BE0",
+        "0x3E88680",
+        "0x3E892F0",
+        "0x3E89C70",
+        "0x3E8A5E0",
+        "0x3E8B000",
+        "0x3E8BC30",
+        "0x3E8C830",
+        "0x3E8D250",
+        "0x3E8DD50",
+        "0x3E8E7F0",
+        "0x3E8F3C0",
+        "0x3E8FDF0",
+        "0x3E90A40",
+        "0x3E916B0",
+        "0x3E92310",
+        "0x3E92F20",
+        "0x3E939C0",
+        "0x3E947D0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x183E7EEA0",
+          "rva": "0x3E7EEA0",
+          "fileOffset": 65525920,
+          "endExclusive": "0x183E7F2FE",
+          "sha256": "02183d8ec631ea97e4c21b30098a612f55913b9a5353b7a63c60af4f588dce64",
+          "ownerEntryVA": "0x183E7EEA0",
+          "methodIndices": [
+            121987
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E7F9F0",
+          "rva": "0x3E7F9F0",
+          "fileOffset": 65528816,
+          "endExclusive": "0x183E7FE4E",
+          "sha256": "2b9fa15323bdfade849a29096065832e06cc7a94d91ae4b0979951b3259f87ad",
+          "ownerEntryVA": "0x183E7F9F0",
+          "methodIndices": [
+            121987
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E80630",
+          "rva": "0x3E80630",
+          "fileOffset": 65531952,
+          "endExclusive": "0x183E80A8E",
+          "sha256": "a1cb1a887abc22caa067a967985d61bc2c4a0935b765a7e174d13b6431525d59",
+          "ownerEntryVA": "0x183E80630",
+          "methodIndices": [
+            121987
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E81180",
+          "rva": "0x3E81180",
+          "fileOffset": 65534848,
+          "endExclusive": "0x183E815DE",
+          "sha256": "0b3511b415f26c24c87aa787c679c0c60691a4ee726e08e4c283d4ecdd341d8c",
+          "ownerEntryVA": "0x183E81180",
+          "methodIndices": [
+            121987
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E81DC0",
+          "rva": "0x3E81DC0",
+          "fileOffset": 65537984,
+          "endExclusive": "0x183E8221E",
+          "sha256": "b9fa6f539c604a71be2a1bcaac8725ccf62017c6594562d27cb9beb1fcf1102b",
+          "ownerEntryVA": "0x183E81DC0",
+          "methodIndices": [
+            121987
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E828A0",
+          "rva": "0x3E828A0",
+          "fileOffset": 65540768,
+          "endExclusive": "0x183E82CFE",
+          "sha256": "5b54248f3127c60fc307950ee9d99223e70a2513812994ebe95f7cc7de2a92bd",
+          "ownerEntryVA": "0x183E828A0",
+          "methodIndices": [
+            121987
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E83550",
+          "rva": "0x3E83550",
+          "fileOffset": 65544016,
+          "endExclusive": "0x183E839AE",
+          "sha256": "bfd1aca949bbb0950c66432c655c66d0566048e7cfb8ceac0ed3f55d63227fcb",
+          "ownerEntryVA": "0x183E83550",
+          "methodIndices": [
+            121987
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E841B0",
+          "rva": "0x3E841B0",
+          "fileOffset": 65547184,
+          "endExclusive": "0x183E8460E",
+          "sha256": "54d4cb0a75c5c0e5945ad6bf5262d4d228502b40946b60a3ce87f060b2a5d500",
+          "ownerEntryVA": "0x183E841B0",
+          "methodIndices": [
+            121987
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E84ED0",
+          "rva": "0x3E84ED0",
+          "fileOffset": 65550544,
+          "endExclusive": "0x183E8532E",
+          "sha256": "ef785b6a3d19b63016b6a93d0a6d44b5b7d4159ab987d10136b743f01d7de818",
+          "ownerEntryVA": "0x183E84ED0",
+          "methodIndices": [
+            121987
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E85B30",
+          "rva": "0x3E85B30",
+          "fileOffset": 65553712,
+          "endExclusive": "0x183E85F8E",
+          "sha256": "2d30033e79e3c56123e3bc43f8d35923f8c43305f09203a78ff28c96cf322cbd",
+          "ownerEntryVA": "0x183E85B30",
+          "methodIndices": [
+            121987
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E86790",
+          "rva": "0x3E86790",
+          "fileOffset": 65556880,
+          "endExclusive": "0x183E86BEE",
+          "sha256": "6592d167baa8db5c2cfc42f3c4fb4516a52ba062f64e3c160b4d16502bb18c30",
+          "ownerEntryVA": "0x183E86790",
+          "methodIndices": [
+            121987
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E871C0",
+          "rva": "0x3E871C0",
+          "fileOffset": 65559488,
+          "endExclusive": "0x183E8761E",
+          "sha256": "f5a22896591a5958942102f860b5eeb20dbdf04d08ff72f462fa366ec94219a9",
+          "ownerEntryVA": "0x183E871C0",
+          "methodIndices": [
+            121987
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E87BE0",
+          "rva": "0x3E87BE0",
+          "fileOffset": 65562080,
+          "endExclusive": "0x183E8803E",
+          "sha256": "c7abf5c9c58c59efbc55ee193d544203f4f39d0a33a40a86f457a1d44730ff35",
+          "ownerEntryVA": "0x183E87BE0",
+          "methodIndices": [
+            121987
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E88680",
+          "rva": "0x3E88680",
+          "fileOffset": 65564800,
+          "endExclusive": "0x183E88ADE",
+          "sha256": "a605db5b46ff6e445c66a1f502c14a075aa5af7d98c23397f10dee9827ac9d48",
+          "ownerEntryVA": "0x183E88680",
+          "methodIndices": [
+            121987
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E892F0",
+          "rva": "0x3E892F0",
+          "fileOffset": 65567984,
+          "endExclusive": "0x183E8974E",
+          "sha256": "34d9da4c5f2473e6cf49a542d44078895477f905c6b0d09e644156a51403aa3e",
+          "ownerEntryVA": "0x183E892F0",
+          "methodIndices": [
+            121987
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E89C70",
+          "rva": "0x3E89C70",
+          "fileOffset": 65570416,
+          "endExclusive": "0x183E8A0CE",
+          "sha256": "ccd20ba92dbedce232ae34fa5b8067db0660a869ba60f9391153fba42b386769",
+          "ownerEntryVA": "0x183E89C70",
+          "methodIndices": [
+            121987
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8A5E0",
+          "rva": "0x3E8A5E0",
+          "fileOffset": 65572832,
+          "endExclusive": "0x183E8AA3E",
+          "sha256": "d39fa904a61468cca88fc3742179797e45ada724394f19026ef060bcae3ddf14",
+          "ownerEntryVA": "0x183E8A5E0",
+          "methodIndices": [
+            121987
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8B000",
+          "rva": "0x3E8B000",
+          "fileOffset": 65575424,
+          "endExclusive": "0x183E8B45E",
+          "sha256": "dd5a298228fccb1b4b66159cbbf599045a24150de82d80d7c278a962aed36a29",
+          "ownerEntryVA": "0x183E8B000",
+          "methodIndices": [
+            121987
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8BC30",
+          "rva": "0x3E8BC30",
+          "fileOffset": 65578544,
+          "endExclusive": "0x183E8C08E",
+          "sha256": "14546527d8d2bb5ef0ae90f26286d51189fad3e34c456f88ded2adc0b25659b2",
+          "ownerEntryVA": "0x183E8BC30",
+          "methodIndices": [
+            121987
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8C830",
+          "rva": "0x3E8C830",
+          "fileOffset": 65581616,
+          "endExclusive": "0x183E8CC8E",
+          "sha256": "3ebb752eb4098b9c94afb709db1e48b849a88f4fa64dd35a5d9cefcd8faf1558",
+          "ownerEntryVA": "0x183E8C830",
+          "methodIndices": [
+            121987
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8D250",
+          "rva": "0x3E8D250",
+          "fileOffset": 65584208,
+          "endExclusive": "0x183E8D6AE",
+          "sha256": "1ad93a6d2cf8a57f9332eeedac28a7dd40608f8d301f5083f77f762f30eaebf6",
+          "ownerEntryVA": "0x183E8D250",
+          "methodIndices": [
+            121987
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8DD50",
+          "rva": "0x3E8DD50",
+          "fileOffset": 65587024,
+          "endExclusive": "0x183E8E1AE",
+          "sha256": "3d1a6b9a4cf07e5efc18b88458cbb373dea0e5f5c51bde56bb32dfa237eca8a0",
+          "ownerEntryVA": "0x183E8DD50",
+          "methodIndices": [
+            121987
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8E7F0",
+          "rva": "0x3E8E7F0",
+          "fileOffset": 65589744,
+          "endExclusive": "0x183E8EC4E",
+          "sha256": "0f871fd930398075b15f782fb33dfd32b0b0142fc4a45e834a5b826e5fbc5972",
+          "ownerEntryVA": "0x183E8E7F0",
+          "methodIndices": [
+            121987
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8F3C0",
+          "rva": "0x3E8F3C0",
+          "fileOffset": 65592768,
+          "endExclusive": "0x183E8F81E",
+          "sha256": "1baea7e10286dceee9f3939b6e08adb6b55217f85996d616ccbdf6d97604c1cf",
+          "ownerEntryVA": "0x183E8F3C0",
+          "methodIndices": [
+            121987
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8FDF0",
+          "rva": "0x3E8FDF0",
+          "fileOffset": 65595376,
+          "endExclusive": "0x183E9024E",
+          "sha256": "80b18934af363410773cf07d348c7b61cabe2c972434f43d9b3f720be15dd126",
+          "ownerEntryVA": "0x183E8FDF0",
+          "methodIndices": [
+            121987
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E90A40",
+          "rva": "0x3E90A40",
+          "fileOffset": 65598528,
+          "endExclusive": "0x183E90E9E",
+          "sha256": "65d7546df97309424703550e610fb1c7908ce24b1d387aabf2175cc0001fa7ac",
+          "ownerEntryVA": "0x183E90A40",
+          "methodIndices": [
+            121987
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E916B0",
+          "rva": "0x3E916B0",
+          "fileOffset": 65601712,
+          "endExclusive": "0x183E91B0E",
+          "sha256": "18e25a17513ee910893e109f51b17addb80838674b293fc337cee54f4cec31d5",
+          "ownerEntryVA": "0x183E916B0",
+          "methodIndices": [
+            121987
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E92310",
+          "rva": "0x3E92310",
+          "fileOffset": 65604880,
+          "endExclusive": "0x183E9276E",
+          "sha256": "b8f5aecc1d035da73637bf3ab485f7d9f205807236c233694ef44edab1a96ef9",
+          "ownerEntryVA": "0x183E92310",
+          "methodIndices": [
+            121987
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E92F20",
+          "rva": "0x3E92F20",
+          "fileOffset": 65607968,
+          "endExclusive": "0x183E9337E",
+          "sha256": "916eadf2229f6fd65b2c0cf2bcd76703037f77b647e992b978bf09074af7832b",
+          "ownerEntryVA": "0x183E92F20",
+          "methodIndices": [
+            121987
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E939C0",
+          "rva": "0x3E939C0",
+          "fileOffset": 65610688,
+          "endExclusive": "0x183E93E1E",
+          "sha256": "b7ab3ea1ce75bcb55a4997d8ad6d2d8dea35c16a0e156c7ea14fdcdc86ab1f96",
+          "ownerEntryVA": "0x183E939C0",
+          "methodIndices": [
+            121987
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E947D0",
+          "rva": "0x3E947D0",
+          "fileOffset": 65614288,
+          "endExclusive": "0x183E94CF4",
+          "sha256": "cb97d268f568b429bc2f727eb0dde5ee223c52a28d05e74d2ab140f2acce4034",
+          "ownerEntryVA": "0x183E947D0",
+          "methodIndices": [
+            121987
+          ],
+          "mappingCount": 1
+        }
+      ],
+      "body": "for (int i = 0; i < _values.Count; i++)\n{\n    if (_values[i] == null || _values.IndexOf(_values[i]) != i)\n    {\n        _values.RemoveAt(i--);\n    }\n}\nbool unchanged = _values.Count == _entries.Length;\nif (unchanged)\n{\n    for (int i = 0; i < _values.Count; i++)\n    {\n        unchanged = _values[i] == _entries[i];\n        if (!unchanged)\n        {\n            break;\n        }\n    }\n}\nif (unchanged)\n{\n    return;\n}\nVolumeValue<T>[] entries = _values.ToArray();\nforeach (VolumeValue<T> value in entries)\n{\n    if (Array.IndexOf(_entries, value) < 0)\n    {\n        if (_owner.Enabled)\n        {\n            value.Bind();\n        }\n        value.BaselineChanged += _owner.OnBaselineChanged;\n    }\n}\nforeach (VolumeValue<T> value in _entries)\n{\n    if (!_values.Contains(value))\n    {\n        Unbind(value);\n    }\n}\n_entries = entries;\n_owner.OnBaselineChanged();",
+      "sourceBodyTokensSha256": "c48e7e3f73bcfb79c0f97f37c90ece08cba84a01d32b74d51828ece658121af0",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001043",
+      "dummyToken": "0x06001043",
+      "methodIndex": 121988,
+      "typeDefinitionIndex": 19610,
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertyState/Binding`1",
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertyState.cs",
+      "method": "Unbind",
+      "nativeRvas": [
+        "0x3E7F300",
+        "0x3E7FE50",
+        "0x3E80A90",
+        "0x3E815E0",
+        "0x3E82220",
+        "0x3E82D00",
+        "0x3E839B0",
+        "0x3E84610",
+        "0x3E85330",
+        "0x3E85F90",
+        "0x3E86BF0",
+        "0x3E87620",
+        "0x3E88040",
+        "0x3E88AE0",
+        "0x3E89750",
+        "0x3E8A0D0",
+        "0x3E8AA40",
+        "0x3E8B460",
+        "0x3E8C090",
+        "0x3E8CC90",
+        "0x3E8D6B0",
+        "0x3E8E1B0",
+        "0x3E8EC50",
+        "0x3E8F820",
+        "0x3E90250",
+        "0x3E90EA0",
+        "0x3E91B10",
+        "0x3E92770",
+        "0x3E93380",
+        "0x3E93E20",
+        "0x3E94D00"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x183E7F300",
+          "rva": "0x3E7F300",
+          "fileOffset": 65527040,
+          "endExclusive": "0x183E7F48D",
+          "sha256": "cdb450a9ce54976d825f7b503508931451548e5855e13ad7a7398682c557b612",
+          "ownerEntryVA": "0x183E7F300",
+          "methodIndices": [
+            121988
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E7FE50",
+          "rva": "0x3E7FE50",
+          "fileOffset": 65529936,
+          "endExclusive": "0x183E7FFDD",
+          "sha256": "3896d3b164e914fcb5931a8f51edefcff8566e4cf5e4066e31cd9e3097ee63b7",
+          "ownerEntryVA": "0x183E7FE50",
+          "methodIndices": [
+            121988
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E80A90",
+          "rva": "0x3E80A90",
+          "fileOffset": 65533072,
+          "endExclusive": "0x183E80C1D",
+          "sha256": "7afc31f8fad244b88ba72002c06ba93a044c095781431d9dce3c1e1834aa34d4",
+          "ownerEntryVA": "0x183E80A90",
+          "methodIndices": [
+            121988
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E815E0",
+          "rva": "0x3E815E0",
+          "fileOffset": 65535968,
+          "endExclusive": "0x183E8176D",
+          "sha256": "8dc6d42462b688edeb823889a4bef3584990f57cf0dac50410ace1ef12be76b1",
+          "ownerEntryVA": "0x183E815E0",
+          "methodIndices": [
+            121988
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E82220",
+          "rva": "0x3E82220",
+          "fileOffset": 65539104,
+          "endExclusive": "0x183E823AD",
+          "sha256": "cdc21e151b9d0745cbce56053eec8883d1db6602da6eb81bac2de32f4fcb4809",
+          "ownerEntryVA": "0x183E82220",
+          "methodIndices": [
+            121988
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E82D00",
+          "rva": "0x3E82D00",
+          "fileOffset": 65541888,
+          "endExclusive": "0x183E82E8D",
+          "sha256": "f1c84b05ee77fbb850cac2242261a8cbff8c6f3fb165d6cf72171b02777e6e88",
+          "ownerEntryVA": "0x183E82D00",
+          "methodIndices": [
+            121988
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E839B0",
+          "rva": "0x3E839B0",
+          "fileOffset": 65545136,
+          "endExclusive": "0x183E83B4D",
+          "sha256": "0337f12263bf25be734e84126dd0cac9bab231706182b82544af290f88b6ea1c",
+          "ownerEntryVA": "0x183E839B0",
+          "methodIndices": [
+            121988
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E84610",
+          "rva": "0x3E84610",
+          "fileOffset": 65548304,
+          "endExclusive": "0x183E8479D",
+          "sha256": "eb6d0a8f020ecfcefb83edf76e5057057c3d2c99652480cb7eb7b3bd341b08c9",
+          "ownerEntryVA": "0x183E84610",
+          "methodIndices": [
+            121988
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E85330",
+          "rva": "0x3E85330",
+          "fileOffset": 65551664,
+          "endExclusive": "0x183E854CD",
+          "sha256": "69f8d806769fe989527a43ba04dd87318f0044f17d6c504f5ef4967d69d077c6",
+          "ownerEntryVA": "0x183E85330",
+          "methodIndices": [
+            121988
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E85F90",
+          "rva": "0x3E85F90",
+          "fileOffset": 65554832,
+          "endExclusive": "0x183E8611D",
+          "sha256": "2747c5ce48f1be46a341568a3a53db4866223ba18680ef2c70bf14da4803c95e",
+          "ownerEntryVA": "0x183E85F90",
+          "methodIndices": [
+            121988
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E86BF0",
+          "rva": "0x3E86BF0",
+          "fileOffset": 65558000,
+          "endExclusive": "0x183E86D8D",
+          "sha256": "428678158f77d7b11762185f767875d48f4fd6273d7afc5c813e6e9570ca3537",
+          "ownerEntryVA": "0x183E86BF0",
+          "methodIndices": [
+            121988
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E87620",
+          "rva": "0x3E87620",
+          "fileOffset": 65560608,
+          "endExclusive": "0x183E877AD",
+          "sha256": "d93c2f68a15c8230d3517945600c1279c34ab621ce9a0c1ef28165b4b6492838",
+          "ownerEntryVA": "0x183E87620",
+          "methodIndices": [
+            121988
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E88040",
+          "rva": "0x3E88040",
+          "fileOffset": 65563200,
+          "endExclusive": "0x183E881CD",
+          "sha256": "d82f4593e37e5952a24f79cfb56063e5d7f280319ac6b2eb3cf6a02dc99de755",
+          "ownerEntryVA": "0x183E88040",
+          "methodIndices": [
+            121988
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E88AE0",
+          "rva": "0x3E88AE0",
+          "fileOffset": 65565920,
+          "endExclusive": "0x183E88C6D",
+          "sha256": "d47df457c1bd3a1a32dad378d812a19a47f3654d046d71a3abc2ec11c1b26811",
+          "ownerEntryVA": "0x183E88AE0",
+          "methodIndices": [
+            121988
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E89750",
+          "rva": "0x3E89750",
+          "fileOffset": 65569104,
+          "endExclusive": "0x183E898ED",
+          "sha256": "2c49098e8ac0d52b9375d3140f41d271b6d4f8d1f373064731934c3ab189c798",
+          "ownerEntryVA": "0x183E89750",
+          "methodIndices": [
+            121988
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8A0D0",
+          "rva": "0x3E8A0D0",
+          "fileOffset": 65571536,
+          "endExclusive": "0x183E8A25D",
+          "sha256": "3b939036b0061d0dcff1726e93c81116f5cb4b841375fe48afe51a3537580e2e",
+          "ownerEntryVA": "0x183E8A0D0",
+          "methodIndices": [
+            121988
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8AA40",
+          "rva": "0x3E8AA40",
+          "fileOffset": 65573952,
+          "endExclusive": "0x183E8ABCD",
+          "sha256": "73cf81ddb9ac249a1b2a6b536a5b038e4056f1235adfe9f474c00c8508ed048b",
+          "ownerEntryVA": "0x183E8AA40",
+          "methodIndices": [
+            121988
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8B460",
+          "rva": "0x3E8B460",
+          "fileOffset": 65576544,
+          "endExclusive": "0x183E8B5ED",
+          "sha256": "6bdd7b5b07a5f0f6ae7f838cae46800c8154fb8236d5f99534047c22f351a1fc",
+          "ownerEntryVA": "0x183E8B460",
+          "methodIndices": [
+            121988
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8C090",
+          "rva": "0x3E8C090",
+          "fileOffset": 65579664,
+          "endExclusive": "0x183E8C22D",
+          "sha256": "53c2683f6a4f627d0491b5e36776477cb4e6b7a500a1ab81dbc6a3931ec5bdc1",
+          "ownerEntryVA": "0x183E8C090",
+          "methodIndices": [
+            121988
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8CC90",
+          "rva": "0x3E8CC90",
+          "fileOffset": 65582736,
+          "endExclusive": "0x183E8CE1D",
+          "sha256": "da6870e7bdb99ce5a8ff88904939248164b14fcd82752af7a193d7ac57a33de7",
+          "ownerEntryVA": "0x183E8CC90",
+          "methodIndices": [
+            121988
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8D6B0",
+          "rva": "0x3E8D6B0",
+          "fileOffset": 65585328,
+          "endExclusive": "0x183E8D83D",
+          "sha256": "00402ffbd20041c134b15b667466e75aadae2491c833a5c60811878e19b81762",
+          "ownerEntryVA": "0x183E8D6B0",
+          "methodIndices": [
+            121988
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8E1B0",
+          "rva": "0x3E8E1B0",
+          "fileOffset": 65588144,
+          "endExclusive": "0x183E8E33D",
+          "sha256": "b9820ae5e64cdd3c3b599e8efd3dd99369d2172ab6ee1d7ac9f359c65ab45158",
+          "ownerEntryVA": "0x183E8E1B0",
+          "methodIndices": [
+            121988
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8EC50",
+          "rva": "0x3E8EC50",
+          "fileOffset": 65590864,
+          "endExclusive": "0x183E8EDDD",
+          "sha256": "ac473e205293d7e6d9acd06ccdc44fccb1f53ca0cf3c38245190abd1a5c38b43",
+          "ownerEntryVA": "0x183E8EC50",
+          "methodIndices": [
+            121988
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E8F820",
+          "rva": "0x3E8F820",
+          "fileOffset": 65593888,
+          "endExclusive": "0x183E8F9BD",
+          "sha256": "af56f94435738b7f927e58eab20333166e4a093c7cb48b14ca950e589bbf5da3",
+          "ownerEntryVA": "0x183E8F820",
+          "methodIndices": [
+            121988
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E90250",
+          "rva": "0x3E90250",
+          "fileOffset": 65596496,
+          "endExclusive": "0x183E903DD",
+          "sha256": "82f30d150e566ad1d754ecfef33d9e1fbd53548b07d7a990c7706daa0b0cfa0d",
+          "ownerEntryVA": "0x183E90250",
+          "methodIndices": [
+            121988
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E90EA0",
+          "rva": "0x3E90EA0",
+          "fileOffset": 65599648,
+          "endExclusive": "0x183E9102D",
+          "sha256": "ffb05ee6b6aac42599dff410928d928d02fa23a0d1e46a765f5db934963436dc",
+          "ownerEntryVA": "0x183E90EA0",
+          "methodIndices": [
+            121988
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E91B10",
+          "rva": "0x3E91B10",
+          "fileOffset": 65602832,
+          "endExclusive": "0x183E91CAD",
+          "sha256": "eae4bc7fdc130d67251bb2a08224212c6f38c11457a1ff95667212aca94e2b50",
+          "ownerEntryVA": "0x183E91B10",
+          "methodIndices": [
+            121988
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E92770",
+          "rva": "0x3E92770",
+          "fileOffset": 65606000,
+          "endExclusive": "0x183E9290D",
+          "sha256": "7f93df0b3417b7bdd5c1dd75b137d1c2cdd95b8f6bacf056dd73cfc8182a5528",
+          "ownerEntryVA": "0x183E92770",
+          "methodIndices": [
+            121988
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E93380",
+          "rva": "0x3E93380",
+          "fileOffset": 65609088,
+          "endExclusive": "0x183E9350D",
+          "sha256": "d340a55a52f553724a2e15672ee80a7f66a80ae2b8ada5b000f640ea0332be64",
+          "ownerEntryVA": "0x183E93380",
+          "methodIndices": [
+            121988
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E93E20",
+          "rva": "0x3E93E20",
+          "fileOffset": 65611808,
+          "endExclusive": "0x183E93FAD",
+          "sha256": "1b0fe9bc22395c66e3858c6c5595643c88a33e889cf5b1c152e8d1ad93ea203e",
+          "ownerEntryVA": "0x183E93E20",
+          "methodIndices": [
+            121988
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183E94D00",
+          "rva": "0x3E94D00",
+          "fileOffset": 65615616,
+          "endExclusive": "0x183E94DE7",
+          "sha256": "79d102d2fc74aca5bc3b2396bd6b84e8d5744ce7fec2505173200bb20223a564",
+          "ownerEntryVA": "0x183E94D00",
+          "methodIndices": [
+            121988
+          ],
+          "mappingCount": 1
+        }
+      ],
+      "body": "value.BaselineChanged -= _owner.OnBaselineChanged;\nif (_owner.Enabled)\n{\n    value.Unbind();\n}",
+      "sourceBodyTokensSha256": "88105f26c4ca89563615e80c3fe49a75c646968d9c9a2bc06f4a12e49522498b",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600101F",
+      "dummyToken": "0x0600101F",
+      "methodIndex": 121952,
+      "typeDefinitionIndex": 19611,
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertyState",
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertyState.cs",
+      "method": "Add",
+      "nativeRvas": [
+        "0x2D2E890",
+        "0x2D2E960",
+        "0x2D2EA30",
+        "0x2D2EB00",
+        "0x2D2EBD0",
+        "0x2D2ECA0",
+        "0x2D2EE20",
+        "0x2D2EEF0",
+        "0x2D2EFC0",
+        "0x2D2F090",
+        "0x2D2F2E0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x182D2E890",
+          "rva": "0x2D2E890",
+          "fileOffset": 47370896,
+          "endExclusive": "0x182D2E95D",
+          "sha256": "17a8d8833356988f466df2c45b247ed947058cc8b275fd3f3aeb5e93fff8af16",
+          "ownerEntryVA": "0x182D2E890",
+          "methodIndices": [
+            121952
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182D2E960",
+          "rva": "0x2D2E960",
+          "fileOffset": 47371104,
+          "endExclusive": "0x182D2EA2D",
+          "sha256": "0288d148474964e35ad406bb2e5205162fb130e9b3f1a687ddbef4a8c60f5a95",
+          "ownerEntryVA": "0x182D2E960",
+          "methodIndices": [
+            121952
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182D2EA30",
+          "rva": "0x2D2EA30",
+          "fileOffset": 47371312,
+          "endExclusive": "0x182D2EAFD",
+          "sha256": "638f2690804d1a7f242ad8aeb786380110f75602a9b19e57d94e69f91f9d7680",
+          "ownerEntryVA": "0x182D2EA30",
+          "methodIndices": [
+            121952
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182D2EB00",
+          "rva": "0x2D2EB00",
+          "fileOffset": 47371520,
+          "endExclusive": "0x182D2EBCD",
+          "sha256": "5ae810bd12e87c18a537ed2136744afbdc7d008421e776236bdc31da7a8e63c2",
+          "ownerEntryVA": "0x182D2EB00",
+          "methodIndices": [
+            121952
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182D2EBD0",
+          "rva": "0x2D2EBD0",
+          "fileOffset": 47371728,
+          "endExclusive": "0x182D2EC9D",
+          "sha256": "ac1a0a1f573949132902f7d166cde0fd7ca3c7e6060f1865e8d5a9a3dffc26e2",
+          "ownerEntryVA": "0x182D2EBD0",
+          "methodIndices": [
+            121952
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182D2ECA0",
+          "rva": "0x2D2ECA0",
+          "fileOffset": 47371936,
+          "endExclusive": "0x182D2ED6D",
+          "sha256": "890c68ec13656bed76d3a3ea2659d45fb0993bd9b4556487f039fd9ef63d4831",
+          "ownerEntryVA": "0x182D2ECA0",
+          "methodIndices": [
+            121952
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182D2EE20",
+          "rva": "0x2D2EE20",
+          "fileOffset": 47372320,
+          "endExclusive": "0x182D2EEED",
+          "sha256": "e0871111e9880f34d87a1674cfbcc60738f67f80b4565d54900d964803bb620c",
+          "ownerEntryVA": "0x182D2EE20",
+          "methodIndices": [
+            121952
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182D2EEF0",
+          "rva": "0x2D2EEF0",
+          "fileOffset": 47372528,
+          "endExclusive": "0x182D2EFBD",
+          "sha256": "1d098b40777e0e5bb593eedbcc37d393eea2b27d5f2decd54e86405f04fcac69",
+          "ownerEntryVA": "0x182D2EEF0",
+          "methodIndices": [
+            121952
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182D2EFC0",
+          "rva": "0x2D2EFC0",
+          "fileOffset": 47372736,
+          "endExclusive": "0x182D2F08D",
+          "sha256": "be42c1a2621e4cdb2aaa328382373fd95ac2ceb0fc4fef755e5b0a54b782fc7b",
+          "ownerEntryVA": "0x182D2EFC0",
+          "methodIndices": [
+            121952
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182D2F090",
+          "rva": "0x2D2F090",
+          "fileOffset": 47372944,
+          "endExclusive": "0x182D2F15D",
+          "sha256": "3f5968789f8005b63ccf62298eef481c37a06d3f100cc27754e536c9e488291d",
+          "ownerEntryVA": "0x182D2F090",
+          "methodIndices": [
+            121952
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182D2F2E0",
+          "rva": "0x2D2F2E0",
+          "fileOffset": 47373536,
+          "endExclusive": "0x182D2F3AE",
+          "sha256": "86c49fe5d7c87575a452d82ca75b3f9f8d4953d4c76fd820f26111b5a98c0f4f",
+          "ownerEntryVA": "0x182D2F2E0",
+          "methodIndices": [
+            121952
+          ],
+          "mappingCount": 1
+        }
+      ],
+      "body": "Binding<T> binding = new Binding<T>(this, resolve);\nbinding.SetSource(value);\n_bindings.Add(binding);",
+      "sourceBodyTokensSha256": "d9c38104d7cec3846e1861de705a30d6e5100e9d437dc59d96bb9cdfcfc25f65",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001020",
+      "dummyToken": "0x06001020",
+      "methodIndex": 121953,
+      "typeDefinitionIndex": 19611,
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertyState",
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertyState.cs",
+      "method": "Add",
+      "nativeRvas": [
+        "0x2D2E7D0",
+        "0x2D2F220"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x182D2E7D0",
+          "rva": "0x2D2E7D0",
+          "fileOffset": 47370704,
+          "endExclusive": "0x182D2E884",
+          "sha256": "80a3c2c90ac71d1483de87b6d03283c82496265b3f95d52f5f5e6de9b7b25b42",
+          "ownerEntryVA": "0x182D2E7D0",
+          "methodIndices": [
+            121953
+          ],
+          "mappingCount": 21
+        },
+        {
+          "va": "0x182D2F220",
+          "rva": "0x2D2F220",
+          "fileOffset": 47373344,
+          "endExclusive": "0x182D2F2D5",
+          "sha256": "3ae8282d873eb8d572db2d0462805eb74580a196fb1d733be90a22ff3ad5d1e6",
+          "ownerEntryVA": "0x182D2F220",
+          "methodIndices": [
+            121953
+          ],
+          "mappingCount": 1
+        }
+      ],
+      "body": "_bindings.Add(new Binding<T>(this, resolve, collect));",
+      "sourceBodyTokensSha256": "2ae3566f13a3dce1cae956aa072ef61964b484ecec053f37b1fde933a756f8d7",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001021",
+      "dummyToken": "0x06001021",
+      "methodIndex": 121954,
+      "typeDefinitionIndex": 19611,
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertyState",
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertyState.cs",
+      "method": "Add",
+      "nativeRvas": [
+        "0x2D2ED70",
+        "0x2D2F160"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x182D2ED70",
+          "rva": "0x2D2ED70",
+          "fileOffset": 47372144,
+          "endExclusive": "0x182D2EE20",
+          "sha256": "771c8750a78042ac708b990234ad50fc8e310e1cb0ba483b1de28a891b387681",
+          "ownerEntryVA": "0x182D2ED70",
+          "methodIndices": [
+            121954
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182D2F160",
+          "rva": "0x2D2F160",
+          "fileOffset": 47373152,
+          "endExclusive": "0x182D2F211",
+          "sha256": "cc93e70e7c9ead99d58d207399584d4a92681d90f290a51128608485a4ab1936",
+          "ownerEntryVA": "0x182D2F160",
+          "methodIndices": [
+            121954
+          ],
+          "mappingCount": 1
+        }
+      ],
+      "body": "_bindings.Add(new Binding<T>(this, resolve, select: select));",
+      "sourceBodyTokensSha256": "71de92f31f20789229616a207e306abbb24f54c6ad79278eaf9a088250e45484",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001022",
+      "dummyToken": "0x06001022",
+      "methodIndex": 121955,
+      "typeDefinitionIndex": 19611,
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertyState",
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertyState.cs",
+      "method": "Resolve",
+      "nativeRvas": [
+        "0x2D2F3B0",
+        "0x2D2F510",
+        "0x2D2F690",
+        "0x2D2F830",
+        "0x2D2F990",
+        "0x2D2FAF0",
+        "0x2D2FC50",
+        "0x2D2FD80"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x182D2F3B0",
+          "rva": "0x2D2F3B0",
+          "fileOffset": 47373744,
+          "endExclusive": "0x182D2F50E",
+          "sha256": "02e6a1fc4a39c118e2bf29a1505ca63f76ad626c32e2aad5cd1075478d338a2c",
+          "ownerEntryVA": "0x182D2F3B0",
+          "methodIndices": [
+            121955
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182D2F510",
+          "rva": "0x2D2F510",
+          "fileOffset": 47374096,
+          "endExclusive": "0x182D2F68A",
+          "sha256": "d405e9e7c54f198f214d3c6eecdb7b88dde25ccf280481ddc92da7690b2e732b",
+          "ownerEntryVA": "0x182D2F510",
+          "methodIndices": [
+            121955
+          ],
+          "mappingCount": 2
+        },
+        {
+          "va": "0x182D2F690",
+          "rva": "0x2D2F690",
+          "fileOffset": 47374480,
+          "endExclusive": "0x182D2F82D",
+          "sha256": "0d6716bbd2588a14592508e85640e3398672f0140b3e9e8946350dadbf89b156",
+          "ownerEntryVA": "0x182D2F690",
+          "methodIndices": [
+            121955
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182D2F830",
+          "rva": "0x2D2F830",
+          "fileOffset": 47374896,
+          "endExclusive": "0x182D2F98A",
+          "sha256": "3b2b4c60382fd850b2d9d03c7ae318d93231179e5f3f3224d1593796a82666d3",
+          "ownerEntryVA": "0x182D2F830",
+          "methodIndices": [
+            121955
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182D2F990",
+          "rva": "0x2D2F990",
+          "fileOffset": 47375248,
+          "endExclusive": "0x182D2FAEE",
+          "sha256": "8aa6bd2909b9bcf15198c30df5ebd92db0c8878faa7071635aa201cdd76a724d",
+          "ownerEntryVA": "0x182D2F990",
+          "methodIndices": [
+            121955
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182D2FAF0",
+          "rva": "0x2D2FAF0",
+          "fileOffset": 47375600,
+          "endExclusive": "0x182D2FC4C",
+          "sha256": "f961d2327b7ad4b2d17d61ec7113d27002b25f4396edb8207e6c0ba4e92506f1",
+          "ownerEntryVA": "0x182D2FAF0",
+          "methodIndices": [
+            121955
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182D2FC50",
+          "rva": "0x2D2FC50",
+          "fileOffset": 47375952,
+          "endExclusive": "0x182D2FD7A",
+          "sha256": "d784ec5dcee25347776e5e754e3e5060215f6726e3195af653738e8528f48e16",
+          "ownerEntryVA": "0x182D2FC50",
+          "methodIndices": [
+            121955
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x182D2FD80",
+          "rva": "0x2D2FD80",
+          "fileOffset": 47376256,
+          "endExclusive": "0x182D2FEDC",
+          "sha256": "d5f7ad6a1fffa7106aee65b0a7c75cf49657cceb5d338dc2aabc7536869fcaed",
+          "ownerEntryVA": "0x182D2FD80",
+          "methodIndices": [
+            121955
+          ],
+          "mappingCount": 1
+        }
+      ],
+      "body": "return parameter.Resolve(this, baseline);",
+      "sourceBodyTokensSha256": "c3cb937fe68679aa976f814b9a63819aeecf94be761e6eddcbb8552575a804d5",
+      "status": "managed-verified"
+    }
+  ],
+  "sourceFiles": [
+    {
+      "file": "RenderStackStructure/Volumes/VolumePropertyState.cs",
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumePropertyState.cs",
+      "bytes": 18520,
+      "sha256": "15c574fdbe5478be7b0c32417b610148e5d981bf80e85ac458aaa8f1c06ebf81"
+    }
+  ],
+  "managedVerification": {
+    "project": "tools/verify-renderstack-bindings/VerifyRenderStackBindings.csproj",
+    "runs": [
+      {
+        "configuration": "Release",
+        "checks": 71,
+        "status": "passed",
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bindings\\final\\Release-verification.log",
+          "bytes": 43,
+          "sha256": "34de10f873c7e99a19558b87918b6ffb53135a14e890e1b47618099f18ae30a8"
+        }
+      },
+      {
+        "configuration": "Debug",
+        "checks": 71,
+        "status": "passed",
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bindings\\final\\Debug-verification.log",
+          "bytes": 43,
+          "sha256": "34de10f873c7e99a19558b87918b6ffb53135a14e890e1b47618099f18ae30a8"
+        }
+      }
+    ],
+    "sourceFiles": [
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-bindings\\VerifyRenderStackBindings.csproj",
+        "bytes": 2070,
+        "sha256": "88627521dc2b1176e2e9715398abd522e8ae3de4d84a9d49b454172f8dc632ad"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-bindings\\Program.cs",
+        "bytes": 19449,
+        "sha256": "97402333c7861068e32ac13c880b103f0849bc8e3ad526c2b01de1afa4a7ff9f"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-bindings\\Fixtures.cs",
+        "bytes": 2614,
+        "sha256": "a7315d0a63df76ad64eeb8a342905a76c2603113f504946e0986f5e4f5a066a7"
+      }
+    ],
+    "dependencyFixtures": "Actual VolumePropertyState, VolumeValue, VolumeParameter, VolumeLinearParameter, VolumeFloat, VolumeChoice and VolumeTime source executes together. Explicit fixtures supply Unity data/math and the property/stack boundary."
+  },
+  "contractComparison": {
+    "status": "passed",
+    "scope": "Selected generic method signatures, logical flags/defaults, generic constraints and seven original IBinding slots; no complete-type claim.",
+    "methods": 15,
+    "bindingInterfaceMethods": 7,
+    "fieldOffsetsChecked": 0,
+    "retainedContracts": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bindings\\final\\selected-contracts.json",
+      "bytes": 167058,
+      "sha256": "dfeb59c2c0ca92476aaffbbdc06da545988ac28d1347ae7b60ced2f80c58941d"
+    },
+    "readerTemplate": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
+      "bytes": 3111,
+      "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad"
+    },
+    "derivedReader": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bindings\\final\\read-selected-contracts.ps1",
+      "bytes": 3493,
+      "sha256": "68d4cbb0607d144d6e7c70fe8baf7292626604faae59773059845b5a2356c6a7"
+    }
+  },
+  "reviewDecisions": [
+    "The three Add overloads create and append bindings; direct-value Add establishes its source before appending. Collector/selector Add defer source lookup until binding/refresh.",
+    "Binding construction allocates an empty list and empty array before storing owner, resolver, collector and selector.",
+    "SetEnabled invokes Bind or Unbind for each captured entry. Stage, Evaluate and Apply traverse captured arrays and preserve callback failures and ref staged-value mutations.",
+    "Bind prioritizes the collector. Without one it calls interface Refresh; Refresh invokes the selector only for a nonnull stack and then SetSource.",
+    "BindValues removes nulls/duplicates, compares ordered reference identity, binds/subscribes additions before releasing removals, then replaces entries and dirties owner. Failures preserve preceding partial effects.",
+    "Unbind removes the owner baseline event before conditionally releasing the value. Dispose clears entries/list only after all releases succeed.",
+    "Typed Resolve delegates to the original parameter resolver, retaining null, bounds and generic-state cast failures."
+  ],
+  "representationRepairs": [],
+  "metadataRepresentationDifferences": [
+    {
+      "originalMethodToken": "0x06001039",
+      "parameter": "collect",
+      "originalFlags": "0x1010",
+      "recoveredFlags": "0x0010",
+      "constantRowsPresent": false,
+      "meaning": "Original extracted dummy sets HasDefault without a Constant row. C# preserves Optional but cannot emit the orphan HasDefault bit; nullable callback omission behavior is preserved."
+    },
+    {
+      "originalMethodToken": "0x06001039",
+      "parameter": "select",
+      "originalFlags": "0x1010",
+      "recoveredFlags": "0x0010",
+      "constantRowsPresent": false,
+      "meaning": "Original extracted dummy sets HasDefault without a Constant row. C# preserves Optional but cannot emit the orphan HasDefault bit; nullable callback omission behavior is preserved."
+    }
+  ],
+  "actualSourceDependencies": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\VolumeValue.cs",
+      "bytes": 8138,
+      "sha256": "ecca669862aeb761062daf8eafb84ed23ac88ffbe4273a085da131f0afa7ccf6"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeParameter.cs",
+      "bytes": 11388,
+      "sha256": "2742e52183ecbb00bcea563d816f3ffe49fa4a36882a7433500165383485f14e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeLinearParameter.cs",
+      "bytes": 4450,
+      "sha256": "8126426a37b9b809369e67b3e0ad820d71d30ece69272664bb46a05b56498447"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeFloat.cs",
+      "bytes": 1710,
+      "sha256": "51c647449ecb0d744a3360f2171ef8e750cf5d1a410c0b96ad380ce87af82a4d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeChoice.cs",
+      "bytes": 5282,
+      "sha256": "87fb2228f78972e1c805a2d571c0a95b4e24a5d3a7f35e5443f9f7fed5ba0701"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeTime.cs",
+      "bytes": 5393,
+      "sha256": "da1c0322a7f79df67f93316bdda9039ba333d4d35eb3c9ebcc79e987af864ef4"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\RenderStackVolumeOperation.cs",
+      "bytes": 473,
+      "sha256": "aee09967b7dfbb2015d1df2b3de07bc64f33427b878b96e654021ffedc06ebd9"
+    }
+  ],
+  "limitations": [
+    "Original client/native code was read as bytes and never loaded or executed.",
+    "The actual binding, value and parameter source executes together with explicit Unity data/math and property/stack fixtures; complete RenderStack compilation/rendering is not established.",
+    "Fifteen original generic definitions are promoted once each; 385 registered instantiations and shared/specialized native entries do not increase original method counts.",
+    "Generic source retains original zero FieldOffset placeholders; concrete value layouts are interpreted from retained native variants and original generic-context contracts rather than claiming one universal offset for T.",
+    "Native allocation exhaustion, runtime GC write barriers and arbitrary unregistered AOT instantiations are not executed.",
+    "Only selected concrete methods are promoted; enclosing types/assembly remain mixed."
+  ]
+}

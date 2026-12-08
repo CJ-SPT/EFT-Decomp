@@ -5,7 +5,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
-from check_source_workspace import checked_mixed_members, checked_partition, checked_bcl_scopes, checked_file_record, inspect_method_states
+from check_source_workspace import checked_mixed_members, checked_partition, checked_bcl_scopes, checked_file_record, inspect_method_states, checked_math_implementation, checked_implementation_boundary
 
 
 class MethodStatesTests(unittest.TestCase):
@@ -69,6 +69,40 @@ class MethodStatesTests(unittest.TestCase):
 
 
 class SourceProtectionTests(unittest.TestCase):
+    def test_source_cannot_import_implementation_through_verifier_chain(self):
+        projects = {"game": "src/Game/Game.csproj", "middle": "tools/verify-other/Other.csproj", "math": "tools/verify-math/Math.csproj"}
+        for graph in [{"game": ["math"]}, {"game": ["middle"], "middle": ["math"]}]:
+            with self.assertRaisesRegex(ValueError, "enters a game project's dependency closure"):
+                checked_implementation_boundary(projects, graph, {"math"})
+
+    def test_verifier_can_use_math_while_source_cycle_stays_separate(self):
+        projects = {"game": "src/Game/Game.csproj", "other": "src/Other/Other.csproj", "test": "tools/verify-other/Other.csproj", "math": "tools/verify-math/Math.csproj"}
+        checked_implementation_boundary(projects, {"game": ["other"], "other": ["game"], "test": ["game", "math"]}, {"math"})
+
+    def test_math_implementation_permission_does_not_extend_to_game_projects(self):
+        root = Path("example-root").resolve()
+        with self.assertRaisesRegex(ValueError, "unsupported managed math implementation reference scope"):
+            checked_math_implementation(root, root / "evidence/renderstack-math-reference-contracts.json",
+                                        root / "src/RenderStack/RenderStack.csproj", {})
+
+    def test_math_implementation_proof_cannot_be_redirected(self):
+        root = Path("example-root").resolve()
+        with self.assertRaisesRegex(ValueError, "unsupported managed math implementation reference scope"):
+            checked_math_implementation(root, root / "evidence/other.json",
+                                        root / "tools/verify-renderstack-zone-geometry/VerifyRenderStackZoneGeometry.csproj", {})
+
+    def test_math_implementation_requires_passed_il_derived_contract(self):
+        import json
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            proof = root / "evidence/renderstack-math-reference-contracts.json"
+            proof.parent.mkdir()
+            project = root / "tools/verify-renderstack-zone-geometry/VerifyRenderStackZoneGeometry.csproj"
+            for value in [{"status": "failed", "requiredApiFromVerifierIL": True}, {"status": "passed"}]:
+                proof.write_text(json.dumps(value), encoding="utf-8")
+                with self.assertRaisesRegex(ValueError, "lacks a passed required-API comparison"):
+                    checked_math_implementation(root, proof, project, {})
+
     def test_only_framework_scopes_can_be_retargeted(self):
         checked_bcl_scopes(['mscorlib, Version=4.0.0.0','System.Private.CoreLib, Version=8.0.0.0'])
         with self.assertRaisesRegex(ValueError,"non-permitted"):

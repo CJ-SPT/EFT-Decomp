@@ -116,6 +116,63 @@ def checked_derivation(root, proof_path, catalog):
         "originalIdentityCountAdded":0,"implementationVerified":False}
 
 
+def checked_math_implementation(root, proof_path, project_path, catalog):
+    """Replay the selected API/layout comparison for the isolated geometry verifier.
+
+    These are existing managed math implementations. Their selected contracts
+    are checked against original client API DLLs; external implementation
+    equivalence and permission for game source projects are not inferred.
+    """
+    project = root / "tools/verify-renderstack-zone-geometry/VerifyRenderStackZoneGeometry.csproj"
+    if project_path.resolve() != project.resolve() or proof_path.resolve() != (root / "evidence/renderstack-math-reference-contracts.json").resolve():
+        raise ValueError("unsupported managed math implementation reference scope")
+    proof = load(proof_path)
+    if proof.get("status") != "passed" or proof.get("requiredApiFromVerifierIL") is not True:
+        raise ValueError("managed math reference proof lacks a passed required-API comparison")
+    helper = root / "tools/verify_renderstack_math_references.ps1"
+    checked_file_record(proof["tool"], helper)
+    checked_file_record(proof["cecil"], root.parent.parent / "SPT_Runtime/Mono.Cecil.dll")
+    checked_file_record(proof["verifierProject"], project)
+    checked_file_record(proof["verifierAssembly"], root / "out/managed/VerifyRenderStackZoneGeometry/Release/net9.0/GameAssembly.RenderStackZoneGeometry.Verification.dll")
+    rows = {row["assembly"]: row for row in proof["references"]}
+    if set(rows) != {"UnityEngine.CoreModule", "UnityEngine.MathematicsModule"} or len(rows) != len(proof["references"]):
+        raise ValueError("unsupported/duplicate managed math implementation identities")
+    for name, row in rows.items():
+        original = Path(catalog[name]["path"])
+        if not original.is_absolute():
+            original = root / original
+        checked_file_record(row["original"], original)
+        if row["original"]["sha256"] != catalog[name]["sha256"]:
+            raise ValueError("math API origin differs from raw DLL catalog")
+        checked_file_record(row["implementation"], Path(row["implementation"]["path"]))
+    process = subprocess.run(["pwsh", "-NoProfile", "-File", str(helper), "-VerifyExisting"],
+                             cwd=root, capture_output=True, text=True, timeout=60)
+    if process.returncode:
+        raise ValueError("managed math API/layout replay failed: " + process.stderr.strip())
+    verified = json.loads(process.stdout)
+    if verified.get("status") != "passed":
+        raise ValueError("managed math API/layout replay did not pass")
+    return {"provenance": identity(proof_path), "verifier": identity(helper), "references": rows,
+            "verification": verified, "originalIdentityCountAdded": 0, "implementationBehaviorEquivalent": False}
+
+
+def checked_implementation_boundary(projects, references, implementation_projects):
+    """A verifier-only implementation cannot enter any game project's closure."""
+    for project, relative in projects.items():
+        if not relative.startswith("src/"):
+            continue
+        pending = list(references.get(project, []))
+        seen = set()
+        while pending:
+            target = pending.pop()
+            if target in seen:
+                continue
+            seen.add(target)
+            if target in implementation_projects:
+                raise ValueError("verifier-only implementation enters a game project's dependency closure")
+            pending.extend(references.get(target, []))
+
+
 def marker_views(directory):
     primary, auxiliary = Counter(), Counter()
     files = 0
@@ -315,6 +372,7 @@ def inspect(root):
     # Build.0 entry. Inspect that transitive boundary as well.
     references = {}
     derivations = {}
+    implementations = {}
     for path, xml in project_xml.items():
         targets = []
         for row in xml.findall(".//ProjectReference"):
@@ -344,6 +402,19 @@ def inspect(root):
                 continue
             if target!=declared.resolve():
                 origin=row.findtext("OriginalHintPath")
+                implementation_proof=row.findtext("ImplementationReferenceProvenance")
+                if implementation_proof:
+                    if projects[path] != "tools/verify-renderstack-zone-geometry/VerifyRenderStackZoneGeometry.csproj" or dependency_name not in {"UnityEngine.CoreModule", "UnityEngine.MathematicsModule"}:
+                        raise ValueError("unsupported managed math implementation reference scope")
+                    if not origin or (path.parent/origin.replace("\\","/")).resolve()!=declared.resolve():
+                        raise ValueError("implementation reference OriginalHintPath differs from catalog")
+                    proof_path=(path.parent/implementation_proof.replace("\\","/")).resolve()
+                    if proof_path not in implementations:
+                        implementations[proof_path]=checked_math_implementation(root,proof_path,path,dll_published)
+                    approved=implementations[proof_path]["references"][dependency_name]
+                    if target!=Path(approved["implementation"]["path"]).resolve():
+                        raise ValueError("implementation HintPath differs from verified input")
+                    continue
                 provenance=row.findtext("ReferenceProvenance")
                 if not origin or not provenance or dependency_name not in DERIVED_IDENTITIES:
                     raise ValueError(f"external dependency HintPath differs from catalog without narrow proof: {dependency_name}")
@@ -355,6 +426,9 @@ def inspect(root):
                 approved=derivations[proof_path]["references"][dependency_name]
                 if target!=Path(approved["derived"]["path"]).resolve():
                     raise ValueError(f"derived HintPath differs from verified output: {dependency_name}")
+    if implementations:
+        checked_implementation_boundary(projects,references,
+            {(root / "tools/verify-renderstack-zone-geometry/VerifyRenderStackZoneGeometry.csproj").resolve()})
     closure = set(build_projects)
     queue = list(closure)
     while queue:
@@ -511,6 +585,7 @@ def inspect(root):
         "currentOriginalProjects":originals,"perAssemblyMethodStates":per_assembly,
         "externalDllReferences":checked_dlls,
         "derivedCompileReferenceProofs":list(derivations.values()),
+        "selectedImplementationReferenceProofs":list(implementations.values()),
         "allOriginalMetadataTotals":{key:sum(a["counts"][key] for a in original_images.values()) for key in ("types","methods","fields")},
         "sourceMetadataTotals":{key:sum(a["counts"][key] for a in expected.values()) for key in ("types","methods","fields")},
         "dllMetadataTotals":{key:sum(original_images[name]["counts"][key] for name in dll_names) for key in ("types","methods","fields")},

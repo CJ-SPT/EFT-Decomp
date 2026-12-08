@@ -45,9 +45,25 @@ namespace RenderStackStructure.Volumes
         }
     }
 
-    public class VolumeParameter<T> : VolumeParameter { }
+    public class VolumeParameter<T> : VolumeParameter
+    {
+        internal T Resolve(VolumePropertyState state, T baseline) => throw new NotImplementedException("Unused generic fixture");
+    }
 
-    public class VolumeValue<T> { }
+    public class VolumeValue<T>
+        where T : struct, IEquatable<T>
+    {
+        internal T Staged;
+        internal event Action BaselineChanged;
+
+        internal void Bind() => throw new NotImplementedException("Unused generic fixture");
+
+        internal void Unbind() => throw new NotImplementedException("Unused generic fixture");
+
+        internal void Stage() => throw new NotImplementedException("Unused generic fixture");
+
+        internal void ApplyStaged() => throw new NotImplementedException("Unused generic fixture");
+    }
 
     public sealed class RenderStackVolumeProperty
     {

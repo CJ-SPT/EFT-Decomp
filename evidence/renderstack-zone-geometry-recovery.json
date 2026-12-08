@@ -1,0 +1,411 @@
+{
+  "schemaVersion": 1,
+  "assembly": "RenderStack",
+  "status": "managed-verified",
+  "scope": "Seven native-backed zone geometry bodies and three independently compared logical type declarations, including the nested byte enum and readonly data struct.",
+  "binary": {
+    "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+    "bytes": 129803232,
+    "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+  },
+  "metadata": {
+    "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+    "bytes": 26858220,
+    "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+  },
+  "nativeEvidence": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-zone-geometry-native.json",
+    "bytes": 408923,
+    "sha256": "0a192eef9cb25215060d9c1927d24112eeffc41ba7393defcaf4c424fe00917a"
+  },
+  "proofTool": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_zone_geometry_recovery.py",
+    "bytes": 13749,
+    "sha256": "3f7c795740a97b4e3388f6c6cd6b1f06224aaf5f8d34c98365f3d01ee015c2eb"
+  },
+  "methods": [
+    {
+      "originalToken": "0x06001075",
+      "dummyToken": "0x06001075",
+      "methodIndex": 122038,
+      "typeDefinitionIndex": 19624,
+      "declaringType": "RenderStackStructure.Volumes.VolumeZoneGeometry/Data",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeZoneGeometry.cs",
+      "method": ".ctor",
+      "signature": "[Address(RVA = \"0x4B56B50\", Offset = \"0x4B55550\", VA = \"0x184B56B50\")]\n        public Data(\n            float4x4 worldToLocal,\n            float3 min,\n            float3 max,\n            float3 scale,\n            float worldVolume,\n            float invBlendDistanceSq,\n            float4 bottomOpacity,\n            float4 topOpacity\n        )",
+      "nativeRva": "0x4B56B50",
+      "nativeBodies": [
+        {
+          "va": "0x184B56B50",
+          "rva": "0x4B56B50",
+          "fileOffset": 78992720,
+          "endExclusive": "0x184B56D0D",
+          "sha256": "67681bad7e90d86595e5597d589864146f9522e5d25111f336d532dd655045ca"
+        }
+      ],
+      "body": "WorldToLocal = worldToLocal;\n            Min = min;\n            Max = max;\n            Scale = scale;\n            WorldVolume = worldVolume;\n            InvBlendDistanceSq = invBlendDistanceSq;\n            BottomOpacity = bottomOpacity;\n            TopOpacity = topOpacity;\n            AllOpaque = math.all(bottomOpacity == 1f) && math.all(topOpacity == 1f) ? (byte)1 : (byte)0;",
+      "behavior": "Copy all constructor arguments without normalization. AllOpaque is byte1 exactly when all eight bottom/top components compare equal to1f, otherwise byte0.",
+      "status": "managed-verified",
+      "sourceBodyNormalizedSha256": "a65816fadcf45566f59712c6487665a154c322bb157808547ca2a3177e07955d"
+    },
+    {
+      "originalToken": "0x0600106F",
+      "dummyToken": "0x0600106F",
+      "methodIndex": 122032,
+      "typeDefinitionIndex": 19625,
+      "declaringType": "RenderStackStructure.Volumes.VolumeZoneGeometry",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeZoneGeometry.cs",
+      "method": "GetError",
+      "signature": "[Address(RVA = \"0x4B55F50\", Offset = \"0x4B54950\", VA = \"0x184B55F50\")]\n    public static Error GetError(Matrix4x4 localToWorld, float blendDistance)",
+      "nativeRva": "0x4B55F50",
+      "nativeBodies": [
+        {
+          "va": "0x184B55F50",
+          "rva": "0x4B55F50",
+          "fileOffset": 78989648,
+          "endExclusive": "0x184B56221",
+          "sha256": "eddfeac6294e48fb4585ee07d4b0db24657236c7aa8c16b0f6e4c7b3656eae33"
+        }
+      ],
+      "body": "float4x4 matrix = localToWorld;\n        float determinant = math.determinant(matrix);\n        float3 scale = GetScale(matrix);\n        return GetError(matrix, blendDistance, determinant, scale);",
+      "behavior": "Convert Matrix4x4 columns to float4x4, compute full determinant and XYZ column lengths, then apply determinant-zero and conditional shear rules.",
+      "status": "managed-verified",
+      "sourceBodyNormalizedSha256": "b0b2007c771a7e69559feb567ce5d57474aad436b39bf9c58fd2c38823878cb5"
+    },
+    {
+      "originalToken": "0x06001070",
+      "dummyToken": "0x06001070",
+      "methodIndex": 122033,
+      "typeDefinitionIndex": 19625,
+      "declaringType": "RenderStackStructure.Volumes.VolumeZoneGeometry",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeZoneGeometry.cs",
+      "method": "TryCreate",
+      "signature": "[Address(RVA = \"0x4B56230\", Offset = \"0x4B54C30\", VA = \"0x184B56230\")]\n    public static bool TryCreate(\n        float4x4 localToWorld,\n        float4x4 worldToLocal,\n        float blendDistance,\n        float4 bottomOpacity,\n        float4 topOpacity,\n        out Data data,\n        out Error error\n    )",
+      "nativeRva": "0x4B56230",
+      "nativeBodies": [
+        {
+          "va": "0x184B56230",
+          "rva": "0x4B56230",
+          "fileOffset": 78990384,
+          "endExclusive": "0x184B563EB",
+          "sha256": "671192fc461ba729a048810343bf4c1434b0561f4aa3654fd2d5ddad23e21f5d"
+        },
+        {
+          "va": "0x184B567F0",
+          "rva": "0x4B567F0",
+          "fileOffset": 78991856,
+          "endExclusive": "0x184B5682A",
+          "sha256": "b04786624a8e732850a6e8ad501540160b91e764d71f42c53f3f37483df3bd03"
+        },
+        {
+          "va": "0x184B563EB",
+          "rva": "0x4B563EB",
+          "fileOffset": 78990827,
+          "endExclusive": "0x184B565B0",
+          "sha256": "10882a9c218368365671f6ac31f26f22513d4de1281c3a63e615772c496472e3"
+        },
+        {
+          "va": "0x184B565B0",
+          "rva": "0x4B565B0",
+          "fileOffset": 78991280,
+          "endExclusive": "0x184B56682",
+          "sha256": "fc914df41bd4ab76c1b60e032bfb9b497b0f0d6d106fdaa4c5113dbc4d6c5a91"
+        },
+        {
+          "va": "0x184B56682",
+          "rva": "0x4B56682",
+          "fileOffset": 78991490,
+          "endExclusive": "0x184B567F0",
+          "sha256": "0ee5eecb8710235c6bc9584f4c20e3191905e86dbf9e6a821f4511e521e8a545"
+        }
+      ],
+      "body": "data = default;\n        float determinant = math.determinant(localToWorld);\n        float3 scale = GetScale(localToWorld);\n        Error validation = GetError(localToWorld, blendDistance, determinant, scale);\n        if (validation != Error.None)\n        {\n            error = validation;\n            return false;\n        }\n        float3 extents = (math.abs(localToWorld.c0.xyz) + math.abs(localToWorld.c1.xyz) + math.abs(localToWorld.c2.xyz)) * 0.5f;\n        float3 min = localToWorld.c3.xyz - extents - blendDistance;\n        float3 max = localToWorld.c3.xyz + extents + blendDistance;\n        float invBlendDistanceSq = blendDistance > 0f ? 1f / (blendDistance * blendDistance) : 0f;\n        data = new Data(worldToLocal, min, max, scale, math.abs(determinant), invBlendDistanceSq, bottomOpacity, topOpacity);\n        error = Error.None;\n        return true;",
+      "behavior": "Clear out Data first. Return false with degeneracy or positive-blend shear error; otherwise preserve caller inverse, compute world AABB from absolute basis sums and raw blend distance, preserve positive scale lengths, absolute full4x4 determinant and positive-only inverse blend square.",
+      "status": "managed-verified",
+      "sourceBodyNormalizedSha256": "5236849904540f4cb76f7d269e20202f35b0aeef4d81ecbde2075a99fbc6f487"
+    },
+    {
+      "originalToken": "0x06001071",
+      "dummyToken": "0x06001071",
+      "methodIndex": 122034,
+      "typeDefinitionIndex": 19625,
+      "declaringType": "RenderStackStructure.Volumes.VolumeZoneGeometry",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeZoneGeometry.cs",
+      "method": "Message",
+      "signature": "[Address(RVA = \"0x4B56830\", Offset = \"0x4B55230\", VA = \"0x184B56830\")]\n    public static string Message(Error error)",
+      "nativeRva": "0x4B56830",
+      "nativeBodies": [
+        {
+          "va": "0x184B56830",
+          "rva": "0x4B56830",
+          "fileOffset": 78991920,
+          "endExclusive": "0x184B568A6",
+          "sha256": "d54e4319660885809a56f5f5c7f84a6953b058093e1fb70c8db5edbc5ebfc4a8"
+        }
+      ],
+      "body": "return error switch\n        {\n            Error.DegenerateTransform => \"a degenerate transform\",\n            Error.ShearedTransform => \"a sheared transform\",\n            _ => \"invalid data\",\n        };",
+      "behavior": "Return metadata-bound degenerate/sheared messages for exact error bytes1/2 and invalid data for every other byte.",
+      "status": "managed-verified",
+      "sourceBodyNormalizedSha256": "af651dcfe7d213317d08dc4adebaf140542afb8bd1b5fbe4e25c8f8d0fa9ae45"
+    },
+    {
+      "originalToken": "0x06001072",
+      "dummyToken": "0x06001072",
+      "methodIndex": 122035,
+      "typeDefinitionIndex": 19625,
+      "declaringType": "RenderStackStructure.Volumes.VolumeZoneGeometry",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeZoneGeometry.cs",
+      "method": "GetError",
+      "signature": "[Address(RVA = \"0x4B568B0\", Offset = \"0x4B552B0\", VA = \"0x184B568B0\")]\n    private static Error GetError(float4x4 localToWorld, float blendDistance, float determinant, float3 scale)",
+      "nativeRva": "0x4B568B0",
+      "nativeBodies": [
+        {
+          "va": "0x184B568B0",
+          "rva": "0x4B568B0",
+          "fileOffset": 78992048,
+          "endExclusive": "0x184B5692D",
+          "sha256": "75cc6eb3ac8ad263cd1f7d5d5ffb82de7cb7438620c02e726b44ca1715590f7e"
+        }
+      ],
+      "body": "if (determinant == 0f)\n        {\n            return Error.DegenerateTransform;\n        }\n        if (blendDistance > 0f && !IsOrthogonal(localToWorld, scale))\n        {\n            return Error.ShearedTransform;\n        }\n        return Error.None;",
+      "behavior": "Only determinant equal to signed zero is degenerate. Only strictly positive blend distance tests orthogonality. Nonfinite values retain ordered comparison semantics.",
+      "status": "managed-verified",
+      "sourceBodyNormalizedSha256": "0f24592e6b349ca88544ce7bb4c9dc6ac12b0320f3963ebaed199617b40fe194"
+    },
+    {
+      "originalToken": "0x06001073",
+      "dummyToken": "0x06001073",
+      "methodIndex": 122036,
+      "typeDefinitionIndex": 19625,
+      "declaringType": "RenderStackStructure.Volumes.VolumeZoneGeometry",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeZoneGeometry.cs",
+      "method": "IsOrthogonal",
+      "signature": "[Address(RVA = \"0x4B56930\", Offset = \"0x4B55330\", VA = \"0x184B56930\")]\n    private static bool IsOrthogonal(float4x4 matrix, float3 scale)",
+      "nativeRva": "0x4B56930",
+      "nativeBodies": [
+        {
+          "va": "0x184B56930",
+          "rva": "0x4B56930",
+          "fileOffset": 78992176,
+          "endExclusive": "0x184B56A87",
+          "sha256": "38c60a94d5bc7fbabcd28603db39c8a08f14cfd8f1caa5ed9bf68dbf751b4d92"
+        }
+      ],
+      "body": "float3 x = matrix.c0.xyz / scale.x;\n        float3 y = matrix.c1.xyz / scale.y;\n        float3 z = matrix.c2.xyz / scale.z;\n        return math.abs(math.dot(x, y)) <= 0.001f && math.abs(math.dot(x, z)) <= 0.001f && math.abs(math.dot(y, z)) <= 0.001f;",
+      "behavior": "Divide each XYZ basis column by its supplied scale. Require each absolute normalized pair dot product to be ordered <=0.001f, short-circuiting in XY/XZ/YZ order.",
+      "status": "managed-verified",
+      "sourceBodyNormalizedSha256": "3f404826527cee504d7817fdeb5fb021c1f2525cf7b9f6b396c2e23c15af587c"
+    },
+    {
+      "originalToken": "0x06001074",
+      "dummyToken": "0x06001074",
+      "methodIndex": 122037,
+      "typeDefinitionIndex": 19625,
+      "declaringType": "RenderStackStructure.Volumes.VolumeZoneGeometry",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeZoneGeometry.cs",
+      "method": "GetScale",
+      "signature": "[Address(RVA = \"0x4B56A90\", Offset = \"0x4B55490\", VA = \"0x184B56A90\")]\n    private static float3 GetScale(float4x4 matrix)",
+      "nativeRva": "0x4B56A90",
+      "nativeBodies": [
+        {
+          "va": "0x184B56A90",
+          "rva": "0x4B56A90",
+          "fileOffset": 78992528,
+          "endExclusive": "0x184B56B4D",
+          "sha256": "84dc765b47114b05db6f67319ba8c521a78bbe4ef6464af3d762954c3c0cf0bc"
+        }
+      ],
+      "body": "return new float3(math.length(matrix.c0.xyz), math.length(matrix.c1.xyz), math.length(matrix.c2.xyz));",
+      "behavior": "Return lengths of first three column XYZ values; ignore translation and fourth components.",
+      "status": "managed-verified",
+      "sourceBodyNormalizedSha256": "df57ba2354e096fc8f94a5481906776641c76ad167cf91cf24b7f0b6729511fb"
+    }
+  ],
+  "sourceFiles": [
+    {
+      "sourceFile": "RenderStackStructure/Volumes/VolumeZoneGeometry.cs",
+      "sha256": "ad5878a35ad0a29eea5982dfc8202894705160e2d7ae73827a787cc18cd6d544"
+    }
+  ],
+  "reviewedTypes": [
+    {
+      "declaringType": "RenderStackStructure.Volumes.VolumeZoneGeometry/Error",
+      "typeDefinitionIndex": 19623,
+      "originalTypeToken": "0x02000260",
+      "fieldCount": 4,
+      "methodCount": 0,
+      "sourceFile": "RenderStackStructure/Volumes/VolumeZoneGeometry.cs",
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.Volumes.VolumeZoneGeometry/Data",
+      "typeDefinitionIndex": 19624,
+      "originalTypeToken": "0x02000261",
+      "fieldCount": 9,
+      "methodCount": 1,
+      "sourceFile": "RenderStackStructure/Volumes/VolumeZoneGeometry.cs",
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.Volumes.VolumeZoneGeometry",
+      "typeDefinitionIndex": 19625,
+      "originalTypeToken": "0x0200025F",
+      "fieldCount": 0,
+      "methodCount": 6,
+      "sourceFile": "RenderStackStructure/Volumes/VolumeZoneGeometry.cs",
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    }
+  ],
+  "counts": {
+    "types": 3,
+    "fields": 13,
+    "methods": 7,
+    "unknownBodiesInSelectedTypes": 0
+  },
+  "managedVerification": {
+    "project": "tools/verify-renderstack-zone-geometry/VerifyRenderStackZoneGeometry.csproj",
+    "runs": [
+      {
+        "configuration": "Release",
+        "status": "passed",
+        "checks": 878,
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-zone-geometry\\final\\Release.log",
+          "bytes": 41,
+          "sha256": "523fa16fb7b815a492eadb8e755717e27ad98f969a2079c7ee12ae277b079581"
+        }
+      },
+      {
+        "configuration": "Debug",
+        "status": "passed",
+        "checks": 878,
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-zone-geometry\\final\\Debug.log",
+          "bytes": 41,
+          "sha256": "523fa16fb7b815a492eadb8e755717e27ad98f969a2079c7ee12ae277b079581"
+        }
+      }
+    ],
+    "dependencies": [
+      {
+        "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\Managed\\UnityEngine\\UnityEngine.CoreModule.dll",
+        "bytes": 2150912,
+        "sha256": "a4b055a4653a5688cc18ebec8a83834f4d3d744d1ac53dde6a9010a1d3dddc39"
+      },
+      {
+        "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\Managed\\UnityEngine\\UnityEngine.MathematicsModule.dll",
+        "bytes": 732672,
+        "sha256": "f45118a005fe10c43713889352d3b362fa08adcc0e04012c8283a952db40cc12"
+      }
+    ],
+    "dependencyExecution": "Existing Unity6000.5.7f1 editor DLLs supply real managed float vectors/matrices and pure math. No fixture types are substituted; no engine or original client process is launched."
+  },
+  "contractComparison": {
+    "status": "passed",
+    "types": 3,
+    "methods": 7,
+    "fields": 13,
+    "nativeFieldOffsetsChecked": 9,
+    "retainedContracts": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-zone-geometry\\final\\selected-contracts.json",
+      "bytes": 47606,
+      "sha256": "cf907e3122ea681f04a3423e83c065d23d65c5a9169a035c5b394a420e949b61"
+    },
+    "readerTemplate": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
+      "bytes": 3111,
+      "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad"
+    },
+    "derivedReader": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-zone-geometry\\final\\read-selected-contracts.ps1",
+      "bytes": 3310,
+      "sha256": "7ba9c83b1fcc976ad1df481bf71898927218140229ace5c3c1bfd383f8ea4657"
+    }
+  },
+  "verificationInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_zone_geometry_recovery.py",
+      "bytes": 13749,
+      "sha256": "3f7c795740a97b4e3388f6c6cd6b1f06224aaf5f8d34c98365f3d01ee015c2eb"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_zone_geometry.py",
+      "bytes": 12586,
+      "sha256": "cb73bdcff4f2d04fd0e3ae852c42571a43b6d50b0fe3f057607f75af6d078095"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\recover_renderstack_volumes.py",
+      "bytes": 11602,
+      "sha256": "bb35268a970447cac641ac7b0196ded11d76cfc4848ca6a7b22a607a3821d69d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-zone-geometry\\VerifyRenderStackZoneGeometry.csproj",
+      "bytes": 1922,
+      "sha256": "d73b812a1dc62f3d7be66c1d3f2f3cce0ded27d45f00055e28a9b74446875edf"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-zone-geometry\\Program.cs",
+      "bytes": 16354,
+      "sha256": "27aedcb4e212a4317510970b4392ded7ac96a8807b089127ffa2e96d9a3ddbbd"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+      "bytes": 543,
+      "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\Managed\\UnityEngine\\UnityEngine.CoreModule.dll",
+      "bytes": 2150912,
+      "sha256": "a4b055a4653a5688cc18ebec8a83834f4d3d744d1ac53dde6a9010a1d3dddc39"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\Managed\\UnityEngine\\UnityEngine.MathematicsModule.dll",
+      "bytes": 732672,
+      "sha256": "f45118a005fe10c43713889352d3b362fa08adcc0e04012c8283a952db40cc12"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\RenderStack.dll",
+      "bytes": 1561600,
+      "sha256": "fea0d755453c440ec23db5a812fc2c98a39b5ebb2c04ffbf00547992ad81b071"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
+      "bytes": 3111,
+      "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\Il2CppDummyDll.dll",
+      "bytes": 4096,
+      "sha256": "91961d0d474d649d1ef8c7a58591f31213e3652322f1f468f17e57f8c26509e9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\Prepare-AnimationReferences.ps1",
+      "bytes": 5202,
+      "sha256": "be1a3f95d7cca47f821c9dca3e433b22bdca7cb02de914d44e63895fa944f242"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\reference-provenance.json",
+      "bytes": 3132,
+      "sha256": "dc16cc60c6d5259d50be1052ae6dcd8be6c14e7efd3e56f542395cf154ecf0eb"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Mono.Cecil.dll",
+      "bytes": 361472,
+      "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeZoneGeometry.cs",
+      "bytes": 6808,
+      "sha256": "ad5878a35ad0a29eea5982dfc8202894705160e2d7ae73827a787cc18cd6d544"
+    }
+  ],
+  "limitations": [
+    "Original game/native code is read as bytes and not loaded or executed. Full RenderStack compilation or rendering is not established.",
+    "Managed checks use existing editor Unity math/CoreModule artifacts, recorded by hashes. Their full binary equivalence to game dependencies is not established; selected arithmetic and dependency call identities are corroborated by retained original native bodies.",
+    "Managed JIT floating-point environment, NaN payload selection during arithmetic and exact original native code generation are not established. Constructor copy bit patterns and field layout are tested separately.",
+    "The native square-root helper normal path is retained; its negative-input runtime helper and class initialization are external. Geometry squares nonnegative finite components before square root; nonfinite arithmetic follows managed dependency behavior."
+  ]
+}

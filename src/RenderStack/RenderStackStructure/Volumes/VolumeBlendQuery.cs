@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// REVIEWED GAME SOURCE. Volume query and blending behavior recovered from native code.
+// Evidence: evidence/renderstack-blend-query-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -8,6 +8,7 @@ using Il2CppDummyDll;
 using RenderStackStructure.Core.Collections;
 using Unity.Burst;
 using Unity.Collections;
+using Unity.Collections.LowLevel.Unsafe;
 using Unity.Jobs;
 using Unity.Mathematics;
 
@@ -59,7 +60,9 @@ internal sealed class VolumeBlendQuery : IDisposable
             [Address(RVA = "0x4B4DFC0", Offset = "0x4B4C9C0", VA = "0x184B4DFC0", Slot = "4")]
             public int Compare(ActiveVolumeData left, ActiveVolumeData right)
             {
-                throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FC9 token=0x6000FC9 RVA=0x4B4DFC0");
+                // Reimplemented token=0x06000FC9 nativeRVA=0x4B4DFC0.
+                // Evidence: evidence/renderstack-blend-query-native.json.
+                return CompareActiveVolumes(left, right);
             }
         }
 
@@ -137,56 +140,225 @@ internal sealed class VolumeBlendQuery : IDisposable
         [Address(RVA = "0x4B4D300", Offset = "0x4B4BD00", VA = "0x184B4D300", Slot = "4")]
         public void Execute()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FC1 token=0x6000FC1 RVA=0x4B4D300");
+            // Reimplemented token=0x06000FC1 nativeRVA=0x4B4D300.
+            // Evidence: evidence/renderstack-blend-query-native.json.
+            if (QueryZones)
+            {
+                FindVolumes();
+            }
+            CollectBlends(ActiveVolumeCount[0]);
         }
 
         [Token(Token = "0x6000FC2")]
         [Address(RVA = "0x4B4D330", Offset = "0x4B4BD30", VA = "0x184B4D330")]
-        private void FindVolumes()
+        private unsafe void FindVolumes()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FC2 token=0x6000FC2 RVA=0x4B4D330");
+            // Reimplemented token=0x06000FC2 nativeRVA=0x4B4D330.
+            // Evidence: evidence/renderstack-blend-query-native.json.
+            for (int i = 0; i < ActiveVolumeCount[0]; i++)
+            {
+                ActiveZones[ActiveVolumes[i].Index] = new ActiveZoneData
+                {
+                    WorldVolume = -1f,
+                    Opacity = 0f,
+                    ZoneIndex = int.MaxValue,
+                };
+            }
+            int count = 0;
+            for (int i = 0; i < VolumeHitCount; i++)
+            {
+                VolumeSpatialData.VolumeData volume = Volumes[VolumeHits[i]];
+                int end = unchecked(volume.ZoneStart + volume.ZoneCount);
+                for (int zone = volume.ZoneStart; zone < end; zone++)
+                {
+                    if (Contains(ZoneBounds[zone]))
+                    {
+                        AddZone(zone, ref count);
+                    }
+                }
+            }
+            for (int i = 0; i < count; i++)
+            {
+                int index = ActiveVolumes[i].Index;
+                ActiveVolumes[i] = new ActiveVolumeData
+                {
+                    Index = index,
+                    Priority = Volumes[index].Priority,
+                    WorldVolume = ActiveZones[index].WorldVolume,
+                };
+            }
+            if (count > 1 && !IsSorted(count))
+            {
+                NativeSortExtension.Sort((ActiveVolumeData*)ActiveVolumes.GetUnsafePtr(), count, new ActiveVolumeComparer());
+            }
+            ActiveVolumeCount[0] = count;
         }
 
         [Token(Token = "0x6000FC3")]
         [Address(RVA = "0x4B4D610", Offset = "0x4B4C010", VA = "0x184B4D610")]
         private void AddZone(int zoneIndex, ref int count)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FC3 token=0x6000FC3 RVA=0x4B4D610");
+            // Reimplemented token=0x06000FC3 nativeRVA=0x4B4D610.
+            // Evidence: evidence/renderstack-blend-query-native.json.
+            VolumeSpatialData.ZoneData zone = Zones[zoneIndex];
+            ActiveZoneData previous = ActiveZones[zone.VolumeIndex];
+            bool first = previous.WorldVolume < 0f;
+            if (
+                !first
+                && (
+                    zone.WorldVolume > previous.WorldVolume
+                    || (zone.WorldVolume == previous.WorldVolume && zone.ZoneIndex >= previous.ZoneIndex)
+                )
+            )
+            {
+                return;
+            }
+            float3 localPosition = math.transform(zone.WorldToLocal, Position);
+            float edge = EdgeOpacity(localPosition, zone.Scale, zone.InvBlendDistanceSq);
+            if (edge < 0f)
+            {
+                return;
+            }
+            if (first)
+            {
+                ActiveVolumes[count++] = new ActiveVolumeData { Index = zone.VolumeIndex };
+            }
+            float opacity = zone.AllOpaque != 0 ? 1f : Opacity(in zone, localPosition);
+            ActiveZones[zone.VolumeIndex] = new ActiveZoneData
+            {
+                WorldVolume = zone.WorldVolume,
+                Opacity = opacity * edge,
+                ZoneIndex = zone.ZoneIndex,
+            };
         }
 
         [Token(Token = "0x6000FC4")]
         [Address(RVA = "0x4B4D970", Offset = "0x4B4C370", VA = "0x184B4D970")]
         private bool Contains(FastBoundingSearch.Aabb bounds)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FC4 token=0x6000FC4 RVA=0x4B4D970");
+            // Reimplemented token=0x06000FC4 nativeRVA=0x4B4D970.
+            // Evidence: evidence/renderstack-blend-query-native.json.
+            return Position.x >= bounds.Min.x
+                && Position.y >= bounds.Min.y
+                && Position.z >= bounds.Min.z
+                && bounds.Max.x >= Position.x
+                && bounds.Max.y >= Position.y
+                && bounds.Max.z >= Position.z;
         }
 
         [Token(Token = "0x6000FC5")]
         [Address(RVA = "0x4B4D9F0", Offset = "0x4B4C3F0", VA = "0x184B4D9F0")]
         private bool IsSorted(int count)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FC5 token=0x6000FC5 RVA=0x4B4D9F0");
+            // Reimplemented token=0x06000FC5 nativeRVA=0x4B4D9F0.
+            // Evidence: evidence/renderstack-blend-query-native.json.
+            for (int i = 1; i < count; i++)
+            {
+                if (CompareActiveVolumes(ActiveVolumes[i - 1], ActiveVolumes[i]) > 0)
+                {
+                    return false;
+                }
+            }
+            return true;
         }
 
         [Token(Token = "0x6000FC6")]
         [Address(RVA = "0x4B4DAE0", Offset = "0x4B4C4E0", VA = "0x184B4DAE0")]
         private void CollectBlends(int volumeCount)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FC6 token=0x6000FC6 RVA=0x4B4DAE0");
+            // Reimplemented token=0x06000FC6 nativeRVA=0x4B4DAE0.
+            // Evidence: evidence/renderstack-blend-query-native.json.
+            for (int i = 0; i < ClosedMasks.Length; i++)
+            {
+                ClosedMasks[i] = 0;
+            }
+            int openFieldCount = UsedFieldCount;
+            if (openFieldCount == 0)
+            {
+                return;
+            }
+            for (int i = 0; i < Players.Length; i++)
+            {
+                PlayerLayer player = Players[i];
+                CollectRange(player.Start, player.Count, player.Weight, ref openFieldCount);
+            }
+            for (int i = 0; i < volumeCount; i++)
+            {
+                if (openFieldCount == 0)
+                {
+                    return;
+                }
+                int index = ActiveVolumes[i].Index;
+                float opacity = ActiveZones[index].Opacity;
+                if (opacity <= 0f)
+                {
+                    continue;
+                }
+                VolumeSpatialData.VolumeData volume = Volumes[index];
+                CollectRange(volume.PropertyStart, volume.PropertyCount, opacity, ref openFieldCount);
+            }
+            CollectRange(GlobalRange.Start, GlobalRange.Count, 1f, ref openFieldCount);
         }
 
         [Token(Token = "0x6000FC7")]
         [Address(RVA = "0x4B4DC60", Offset = "0x4B4C660", VA = "0x184B4DC60")]
         private void CollectRange(int start, int count, float opacity, ref int openFieldCount)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FC7 token=0x6000FC7 RVA=0x4B4DC60");
+            // Reimplemented token=0x06000FC7 nativeRVA=0x4B4DC60.
+            // Evidence: evidence/renderstack-blend-query-native.json.
+            if (opacity <= 0f || openFieldCount == 0)
+            {
+                return;
+            }
+            int end = unchecked(start + count);
+            for (int i = start; i < end; i++)
+            {
+                VolumePropertySet.PropertyData property = Properties[i];
+                uint open = ~ClosedMasks[property.StateIndex];
+                uint setMask = property.SetMask & open;
+                uint addMask = property.AddMask & open;
+                if (opacity <= 0.5f)
+                {
+                    setMask &= ~property.DiscreteMask;
+                }
+                if ((setMask | addMask) == 0)
+                {
+                    continue;
+                }
+                Blends.AddNoResize(
+                    new BlendData
+                    {
+                        PropertyIndex = i,
+                        StateIndex = property.StateIndex,
+                        SetMask = setMask,
+                        AddMask = addMask,
+                        Opacity = opacity,
+                    }
+                );
+                uint closeMask = opacity >= 1f ? setMask : setMask & property.DiscreteMask;
+                ClosedMasks[property.StateIndex] |= closeMask;
+                openFieldCount = unchecked(openFieldCount - math.countbits(closeMask));
+                if (openFieldCount == 0)
+                {
+                    break;
+                }
+            }
         }
 
         [Token(Token = "0x6000FC8")]
         [Address(RVA = "0x4B4DE80", Offset = "0x4B4C880", VA = "0x184B4DE80")]
         private static float Opacity(in VolumeSpatialData.ZoneData zone, float3 localPosition)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FC8 token=0x6000FC8 RVA=0x4B4DE80");
+            // Reimplemented token=0x06000FC8 nativeRVA=0x4B4DE80.
+            // Evidence: evidence/renderstack-blend-query-native.json.
+            float3 position = math.saturate(localPosition + 0.5f);
+            float bottomNear = zone.BottomOpacity.x + (zone.BottomOpacity.y - zone.BottomOpacity.x) * position.x;
+            float bottomFar = zone.BottomOpacity.z + (zone.BottomOpacity.w - zone.BottomOpacity.z) * position.x;
+            float topNear = zone.TopOpacity.x + (zone.TopOpacity.y - zone.TopOpacity.x) * position.x;
+            float topFar = zone.TopOpacity.z + (zone.TopOpacity.w - zone.TopOpacity.z) * position.x;
+            float bottom = bottomNear + (bottomFar - bottomNear) * position.z;
+            float top = topNear + (topFar - topNear) * position.z;
+            return bottom + (top - bottom) * position.y;
         }
     }
 
@@ -209,7 +381,9 @@ internal sealed class VolumeBlendQuery : IDisposable
         [Address(RVA = "0x4B4E090", Offset = "0x4B4CA90", VA = "0x184B4E090", Slot = "4")]
         public bool Equals(PlayerLayer other)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FCA token=0x6000FCA RVA=0x4B4E090");
+            // Reimplemented token=0x06000FCA nativeRVA=0x4B4E090.
+            // Evidence: evidence/renderstack-blend-query-native.json.
+            return Start == other.Start && Count == other.Count && Weight == other.Weight;
         }
     }
 
@@ -266,55 +440,177 @@ internal sealed class VolumeBlendQuery : IDisposable
     {
         [Token(Token = "0x6000FBB")]
         [Address(RVA = "0x7226E0", Offset = "0x7210E0", VA = "0x1807226E0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FBB token=0x6000FBB RVA=0x7226E0"); }
+        get
+        {
+            // Reimplemented token=0x06000FBB nativeRVA=0x7226E0.
+            // Evidence: evidence/renderstack-blend-query-native.json.
+            return _blends;
+        }
     }
 
     [Token(Token = "0x6000FB9")]
     [Address(RVA = "0x4B4C370", Offset = "0x4B4AD70", VA = "0x184B4C370")]
     private static int CompareActiveVolumes(ActiveVolumeData left, ActiveVolumeData right)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FB9 token=0x6000FB9 RVA=0x4B4C370");
+        // Reimplemented token=0x06000FB9 nativeRVA=0x4B4C370.
+        // Evidence: evidence/renderstack-blend-query-native.json.
+        if (left.Priority != right.Priority)
+        {
+            return left.Priority > right.Priority ? -1 : 1;
+        }
+        if (left.WorldVolume == right.WorldVolume)
+        {
+            return left.Index.CompareTo(right.Index);
+        }
+        return left.WorldVolume < right.WorldVolume ? -1 : 1;
     }
 
     [Token(Token = "0x6000FBA")]
     [Address(RVA = "0x4B4C3D0", Offset = "0x4B4ADD0", VA = "0x184B4C3D0")]
     private static float EdgeOpacity(float3 localPosition, float3 scale, float invBlendDistanceSq)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FBA token=0x6000FBA RVA=0x4B4C3D0");
+        // Reimplemented token=0x06000FBA nativeRVA=0x4B4C3D0.
+        // Evidence: evidence/renderstack-blend-query-native.json.
+        float3 outside = math.abs(localPosition) - 0.5f;
+        if (invBlendDistanceSq <= 0f)
+        {
+            return outside.x > 0f || outside.y > 0f || outside.z > 0f ? -1f : 1f;
+        }
+        float3 distance = math.max(outside, 0f) * scale;
+        float distanceSq = ((distance.y * distance.y + distance.x * distance.x) + distance.z * distance.z) * invBlendDistanceSq;
+        return distanceSq > 1f ? -1f : 1f - (float)Math.Sqrt(distanceSq);
     }
 
     [Token(Token = "0x6000FBC")]
     [Address(RVA = "0x4B4C520", Offset = "0x4B4AF20", VA = "0x184B4C520")]
     public void Prepare(int volumeCount, int stateCount, int propertyCount, bool resetZones)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FBC token=0x6000FBC RVA=0x4B4C520");
+        // Reimplemented token=0x06000FBC nativeRVA=0x4B4C520.
+        // Evidence: evidence/renderstack-blend-query-native.json.
+        if (!_activeZones.IsCreated || _activeZones.Length != volumeCount)
+        {
+            NativeArrayUtils.Resize(ref _activeZones, volumeCount, 0, Allocator.Persistent, NativeArrayOptions.UninitializedMemory);
+            NativeArrayUtils.Resize(ref _activeVolumes, volumeCount, 0, Allocator.Persistent, NativeArrayOptions.UninitializedMemory);
+        }
+        if (!_activeCount.IsCreated)
+        {
+            _activeCount = new NativeArray<int>(1, Allocator.Persistent, NativeArrayOptions.ClearMemory);
+        }
+        if (!_players.IsCreated)
+        {
+            _players = new NativeList<PlayerLayer>(Allocator.Persistent);
+        }
+        if (!_closedMasks.IsCreated || _closedMasks.Length != stateCount)
+        {
+            NativeArrayUtils.Resize(ref _closedMasks, stateCount, 0, Allocator.Persistent, NativeArrayOptions.UninitializedMemory);
+        }
+        if (_blends.IsCreated)
+        {
+            _blends.Clear();
+            if (_blends.Capacity < propertyCount)
+            {
+                _blends.Capacity = propertyCount;
+            }
+        }
+        else
+        {
+            _blends = new NativeList<BlendData>(propertyCount, Allocator.Persistent);
+        }
+        if (resetZones)
+        {
+            for (int i = 0; i < _activeZones.Length; i++)
+            {
+                _activeZones[i] = new ActiveZoneData
+                {
+                    WorldVolume = -1f,
+                    Opacity = 0f,
+                    ZoneIndex = int.MaxValue,
+                };
+            }
+            _activeCount[0] = 0;
+        }
     }
 
     [Token(Token = "0x6000FBD")]
     [Address(RVA = "0x4B4CA60", Offset = "0x4B4B460", VA = "0x184B4CA60")]
     public bool SetPlayers(IReadOnlyList<VolumePropertySet.PlayerRange> players)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FBD token=0x6000FBD RVA=0x4B4CA60");
+        // Reimplemented token=0x06000FBD nativeRVA=0x4B4CA60.
+        // Evidence: evidence/renderstack-blend-query-native.json.
+        int previousCount = _players.Length;
+        bool changed = previousCount != players.Count;
+        _players.Resize(players.Count, NativeArrayOptions.UninitializedMemory);
+        for (int i = 0; i < players.Count; i++)
+        {
+            VolumePropertySet.PlayerRange player = players[i];
+            PlayerLayer layer = new PlayerLayer
+            {
+                Start = player.Range.Start,
+                Count = player.Range.Count,
+                Weight = player.Volume.Weight,
+            };
+            changed |= !layer.Equals(_players[i]);
+            _players[i] = layer;
+        }
+        return changed;
     }
 
     [Token(Token = "0x6000FBE")]
     [Address(RVA = "0x4B4CDC0", Offset = "0x4B4B7C0", VA = "0x184B4CDC0")]
     public void Resolve(VolumeSpatialData spatial, VolumePropertySet properties, float3 position, int hitCount, bool queryZones)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FBE token=0x6000FBE RVA=0x4B4CDC0");
+        // Reimplemented token=0x06000FBE nativeRVA=0x4B4CDC0.
+        // Evidence: evidence/renderstack-blend-query-native.json.
+        _blends.Clear();
+        ResolveJob job = new ResolveJob
+        {
+            Position = position,
+            GlobalRange = properties.GlobalRange,
+            Players = _players.AsArray(),
+            QueryZones = queryZones,
+            VolumeHitCount = hitCount,
+            VolumeHits = spatial.Hits,
+            Volumes = spatial.Volumes,
+            Zones = spatial.Zones,
+            Properties = properties.Data,
+            ZoneBounds = spatial.ZoneBounds,
+            ActiveZones = _activeZones,
+            ActiveVolumes = _activeVolumes,
+            ActiveVolumeCount = _activeCount,
+            ClosedMasks = _closedMasks,
+            UsedFieldCount = properties.FieldCount,
+            Blends = _blends,
+        };
+        job.Run();
     }
 
     [Token(Token = "0x6000FBF")]
     [Address(RVA = "0x4B4D130", Offset = "0x4B4BB30", VA = "0x184B4D130", Slot = "4")]
     public void Dispose()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FBF token=0x6000FBF RVA=0x4B4D130");
+        // Reimplemented token=0x06000FBF nativeRVA=0x4B4D130.
+        // Evidence: evidence/renderstack-blend-query-native.json.
+        NativeArrayUtils.Dispose(ref _activeZones);
+        NativeArrayUtils.Dispose(ref _activeVolumes);
+        NativeArrayUtils.Dispose(ref _activeCount);
+        NativeArrayUtils.Dispose(ref _closedMasks);
+        if (_blends.IsCreated)
+        {
+            _blends.Dispose();
+        }
+        _blends = default;
+        if (_players.IsCreated)
+        {
+            _players.Dispose();
+        }
+        _players = default;
     }
 
     [Token(Token = "0x6000FC0")]
     [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
     public VolumeBlendQuery()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FC0 token=0x6000FC0 RVA=0x6C2000");
+        // Reimplemented token=0x06000FC0 nativeRVA=0x6C2000.
+        // Evidence: evidence/renderstack-blend-query-native.json.
     }
 }

@@ -1,0 +1,1686 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "scope": "Verifier-only selected external API and numeric data layout comparison; implementation files remain unmodified.",
+  "verifierProject": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-zone-geometry\\VerifyRenderStackZoneGeometry.csproj",
+    "sha256": "d73b812a1dc62f3d7be66c1d3f2f3cce0ded27d45f00055e28a9b74446875edf",
+    "sizeBytes": 1922
+  },
+  "verifierAssembly": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackZoneGeometry\\Release\\net9.0\\GameAssembly.RenderStackZoneGeometry.Verification.dll",
+    "sha256": "6417be50ad45fe5e1ae3b6e67c0fa30e7a35d36db59ce94b97fafe3c6f3640bc",
+    "sizeBytes": 23040
+  },
+  "verifierSources": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeZoneGeometry.cs",
+      "sha256": "ad5878a35ad0a29eea5982dfc8202894705160e2d7ae73827a787cc18cd6d544",
+      "sizeBytes": 6808
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-zone-geometry\\Program.cs",
+      "sha256": "27aedcb4e212a4317510970b4392ded7ac96a8807b089127ffa2e96d9a3ddbbd",
+      "sizeBytes": 16354
+    }
+  ],
+  "buildProperties": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+    "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66",
+    "sizeBytes": 543
+  },
+  "tool": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify_renderstack_math_references.ps1",
+    "sha256": "b9d9d981ed2205cfb6a515bb3a43aeb40dce9ccf5a48b3e0ade1b0b3edbf7059",
+    "sizeBytes": 20347
+  },
+  "cecil": {
+    "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Mono.Cecil.dll",
+    "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf",
+    "sizeBytes": 361472
+  },
+  "requiredApiFromVerifierIL": true,
+  "behaviorEquivalenceVerified": false,
+  "references": [
+    {
+      "assembly": "UnityEngine.CoreModule",
+      "original": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.CoreModule.dll",
+        "sha256": "a122f983d2e52a2a9c2ed2c30aabdf307680974a3fc27cc5b615165fa1bcf9b9",
+        "sizeBytes": 1260544,
+        "identity": "UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+      },
+      "implementation": {
+        "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\Managed\\UnityEngine\\UnityEngine.CoreModule.dll",
+        "sha256": "a4b055a4653a5688cc18ebec8a83834f4d3d744d1ac53dde6a9010a1d3dddc39",
+        "sizeBytes": 2150912,
+        "identity": "UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+      },
+      "requiredTypes": [
+        {
+          "name": "UnityEngine.Matrix4x4",
+          "status": "matched-selected-type-and-layout",
+          "shape": {
+            "name": "UnityEngine.Matrix4x4",
+            "visibility": 1,
+            "valueType": true,
+            "enum": false,
+            "interface": false,
+            "abstract": false,
+            "sealed": true,
+            "baseType": "System.ValueType",
+            "baseTypeAssemblyScope": null,
+            "layout": 8,
+            "packingSize": -1,
+            "classSize": -1,
+            "genericParameters": []
+          },
+          "layout": {
+            "sizeBytes": 64,
+            "alignment": 4,
+            "packingSize": 8,
+            "instanceFields": [
+              {
+                "name": "m00",
+                "type": "System.Single",
+                "offset": 0,
+                "sizeBytes": 4
+              },
+              {
+                "name": "m10",
+                "type": "System.Single",
+                "offset": 4,
+                "sizeBytes": 4
+              },
+              {
+                "name": "m20",
+                "type": "System.Single",
+                "offset": 8,
+                "sizeBytes": 4
+              },
+              {
+                "name": "m30",
+                "type": "System.Single",
+                "offset": 12,
+                "sizeBytes": 4
+              },
+              {
+                "name": "m01",
+                "type": "System.Single",
+                "offset": 16,
+                "sizeBytes": 4
+              },
+              {
+                "name": "m11",
+                "type": "System.Single",
+                "offset": 20,
+                "sizeBytes": 4
+              },
+              {
+                "name": "m21",
+                "type": "System.Single",
+                "offset": 24,
+                "sizeBytes": 4
+              },
+              {
+                "name": "m31",
+                "type": "System.Single",
+                "offset": 28,
+                "sizeBytes": 4
+              },
+              {
+                "name": "m02",
+                "type": "System.Single",
+                "offset": 32,
+                "sizeBytes": 4
+              },
+              {
+                "name": "m12",
+                "type": "System.Single",
+                "offset": 36,
+                "sizeBytes": 4
+              },
+              {
+                "name": "m22",
+                "type": "System.Single",
+                "offset": 40,
+                "sizeBytes": 4
+              },
+              {
+                "name": "m32",
+                "type": "System.Single",
+                "offset": 44,
+                "sizeBytes": 4
+              },
+              {
+                "name": "m03",
+                "type": "System.Single",
+                "offset": 48,
+                "sizeBytes": 4
+              },
+              {
+                "name": "m13",
+                "type": "System.Single",
+                "offset": 52,
+                "sizeBytes": 4
+              },
+              {
+                "name": "m23",
+                "type": "System.Single",
+                "offset": 56,
+                "sizeBytes": 4
+              },
+              {
+                "name": "m33",
+                "type": "System.Single",
+                "offset": 60,
+                "sizeBytes": 4
+              }
+            ]
+          }
+        }
+      ],
+      "requiredMethods": [
+        {
+          "signature": "Unity.Mathematics.float4x4 UnityEngine.Matrix4x4::op_Implicit(UnityEngine.Matrix4x4)",
+          "status": "matched-selected-method",
+          "shape": {
+            "name": "op_Implicit",
+            "declaringType": "UnityEngine.Matrix4x4",
+            "returnType": "Unity.Mathematics.float4x4",
+            "returnTypeAssemblyScope": "UnityEngine.MathematicsModule",
+            "visibility": 6,
+            "hasThis": false,
+            "explicitThis": false,
+            "callingConvention": 0,
+            "genericParameters": [],
+            "parameters": [
+              {
+                "type": "UnityEngine.Matrix4x4",
+                "typeAssemblyScope": "UnityEngine.CoreModule",
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              }
+            ]
+          }
+        }
+      ],
+      "requiredFields": [
+        {
+          "signature": "System.Single UnityEngine.Matrix4x4::m00",
+          "status": "matched-selected-field",
+          "shape": {
+            "name": "m00",
+            "declaringType": "UnityEngine.Matrix4x4",
+            "type": "System.Single",
+            "typeAssemblyScope": null,
+            "visibility": 6,
+            "static": false,
+            "initOnly": false,
+            "literal": false,
+            "hasConstant": false,
+            "constant": null
+          }
+        },
+        {
+          "signature": "System.Single UnityEngine.Matrix4x4::m01",
+          "status": "matched-selected-field",
+          "shape": {
+            "name": "m01",
+            "declaringType": "UnityEngine.Matrix4x4",
+            "type": "System.Single",
+            "typeAssemblyScope": null,
+            "visibility": 6,
+            "static": false,
+            "initOnly": false,
+            "literal": false,
+            "hasConstant": false,
+            "constant": null
+          }
+        },
+        {
+          "signature": "System.Single UnityEngine.Matrix4x4::m02",
+          "status": "matched-selected-field",
+          "shape": {
+            "name": "m02",
+            "declaringType": "UnityEngine.Matrix4x4",
+            "type": "System.Single",
+            "typeAssemblyScope": null,
+            "visibility": 6,
+            "static": false,
+            "initOnly": false,
+            "literal": false,
+            "hasConstant": false,
+            "constant": null
+          }
+        },
+        {
+          "signature": "System.Single UnityEngine.Matrix4x4::m03",
+          "status": "matched-selected-field",
+          "shape": {
+            "name": "m03",
+            "declaringType": "UnityEngine.Matrix4x4",
+            "type": "System.Single",
+            "typeAssemblyScope": null,
+            "visibility": 6,
+            "static": false,
+            "initOnly": false,
+            "literal": false,
+            "hasConstant": false,
+            "constant": null
+          }
+        },
+        {
+          "signature": "System.Single UnityEngine.Matrix4x4::m10",
+          "status": "matched-selected-field",
+          "shape": {
+            "name": "m10",
+            "declaringType": "UnityEngine.Matrix4x4",
+            "type": "System.Single",
+            "typeAssemblyScope": null,
+            "visibility": 6,
+            "static": false,
+            "initOnly": false,
+            "literal": false,
+            "hasConstant": false,
+            "constant": null
+          }
+        },
+        {
+          "signature": "System.Single UnityEngine.Matrix4x4::m11",
+          "status": "matched-selected-field",
+          "shape": {
+            "name": "m11",
+            "declaringType": "UnityEngine.Matrix4x4",
+            "type": "System.Single",
+            "typeAssemblyScope": null,
+            "visibility": 6,
+            "static": false,
+            "initOnly": false,
+            "literal": false,
+            "hasConstant": false,
+            "constant": null
+          }
+        },
+        {
+          "signature": "System.Single UnityEngine.Matrix4x4::m12",
+          "status": "matched-selected-field",
+          "shape": {
+            "name": "m12",
+            "declaringType": "UnityEngine.Matrix4x4",
+            "type": "System.Single",
+            "typeAssemblyScope": null,
+            "visibility": 6,
+            "static": false,
+            "initOnly": false,
+            "literal": false,
+            "hasConstant": false,
+            "constant": null
+          }
+        },
+        {
+          "signature": "System.Single UnityEngine.Matrix4x4::m13",
+          "status": "matched-selected-field",
+          "shape": {
+            "name": "m13",
+            "declaringType": "UnityEngine.Matrix4x4",
+            "type": "System.Single",
+            "typeAssemblyScope": null,
+            "visibility": 6,
+            "static": false,
+            "initOnly": false,
+            "literal": false,
+            "hasConstant": false,
+            "constant": null
+          }
+        },
+        {
+          "signature": "System.Single UnityEngine.Matrix4x4::m20",
+          "status": "matched-selected-field",
+          "shape": {
+            "name": "m20",
+            "declaringType": "UnityEngine.Matrix4x4",
+            "type": "System.Single",
+            "typeAssemblyScope": null,
+            "visibility": 6,
+            "static": false,
+            "initOnly": false,
+            "literal": false,
+            "hasConstant": false,
+            "constant": null
+          }
+        },
+        {
+          "signature": "System.Single UnityEngine.Matrix4x4::m21",
+          "status": "matched-selected-field",
+          "shape": {
+            "name": "m21",
+            "declaringType": "UnityEngine.Matrix4x4",
+            "type": "System.Single",
+            "typeAssemblyScope": null,
+            "visibility": 6,
+            "static": false,
+            "initOnly": false,
+            "literal": false,
+            "hasConstant": false,
+            "constant": null
+          }
+        },
+        {
+          "signature": "System.Single UnityEngine.Matrix4x4::m22",
+          "status": "matched-selected-field",
+          "shape": {
+            "name": "m22",
+            "declaringType": "UnityEngine.Matrix4x4",
+            "type": "System.Single",
+            "typeAssemblyScope": null,
+            "visibility": 6,
+            "static": false,
+            "initOnly": false,
+            "literal": false,
+            "hasConstant": false,
+            "constant": null
+          }
+        },
+        {
+          "signature": "System.Single UnityEngine.Matrix4x4::m23",
+          "status": "matched-selected-field",
+          "shape": {
+            "name": "m23",
+            "declaringType": "UnityEngine.Matrix4x4",
+            "type": "System.Single",
+            "typeAssemblyScope": null,
+            "visibility": 6,
+            "static": false,
+            "initOnly": false,
+            "literal": false,
+            "hasConstant": false,
+            "constant": null
+          }
+        },
+        {
+          "signature": "System.Single UnityEngine.Matrix4x4::m30",
+          "status": "matched-selected-field",
+          "shape": {
+            "name": "m30",
+            "declaringType": "UnityEngine.Matrix4x4",
+            "type": "System.Single",
+            "typeAssemblyScope": null,
+            "visibility": 6,
+            "static": false,
+            "initOnly": false,
+            "literal": false,
+            "hasConstant": false,
+            "constant": null
+          }
+        },
+        {
+          "signature": "System.Single UnityEngine.Matrix4x4::m31",
+          "status": "matched-selected-field",
+          "shape": {
+            "name": "m31",
+            "declaringType": "UnityEngine.Matrix4x4",
+            "type": "System.Single",
+            "typeAssemblyScope": null,
+            "visibility": 6,
+            "static": false,
+            "initOnly": false,
+            "literal": false,
+            "hasConstant": false,
+            "constant": null
+          }
+        },
+        {
+          "signature": "System.Single UnityEngine.Matrix4x4::m32",
+          "status": "matched-selected-field",
+          "shape": {
+            "name": "m32",
+            "declaringType": "UnityEngine.Matrix4x4",
+            "type": "System.Single",
+            "typeAssemblyScope": null,
+            "visibility": 6,
+            "static": false,
+            "initOnly": false,
+            "literal": false,
+            "hasConstant": false,
+            "constant": null
+          }
+        },
+        {
+          "signature": "System.Single UnityEngine.Matrix4x4::m33",
+          "status": "matched-selected-field",
+          "shape": {
+            "name": "m33",
+            "declaringType": "UnityEngine.Matrix4x4",
+            "type": "System.Single",
+            "typeAssemblyScope": null,
+            "visibility": 6,
+            "static": false,
+            "initOnly": false,
+            "literal": false,
+            "hasConstant": false,
+            "constant": null
+          }
+        }
+      ]
+    },
+    {
+      "assembly": "UnityEngine.MathematicsModule",
+      "original": {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.MathematicsModule.dll",
+        "sha256": "a61be51340470865287e82aa1a9fa1ecfc38723cd78fb8f184bdb39e91c19e73",
+        "sizeBytes": 55808,
+        "identity": "UnityEngine.MathematicsModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+      },
+      "implementation": {
+        "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\Managed\\UnityEngine\\UnityEngine.MathematicsModule.dll",
+        "sha256": "f45118a005fe10c43713889352d3b362fa08adcc0e04012c8283a952db40cc12",
+        "sizeBytes": 732672,
+        "identity": "UnityEngine.MathematicsModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+      },
+      "requiredTypes": [
+        {
+          "name": "Unity.Mathematics.bool3",
+          "status": "matched-selected-type-and-layout",
+          "shape": {
+            "name": "Unity.Mathematics.bool3",
+            "visibility": 1,
+            "valueType": true,
+            "enum": false,
+            "interface": false,
+            "abstract": false,
+            "sealed": true,
+            "baseType": "System.ValueType",
+            "baseTypeAssemblyScope": null,
+            "layout": 8,
+            "packingSize": -1,
+            "classSize": -1,
+            "genericParameters": []
+          },
+          "layout": {
+            "sizeBytes": 3,
+            "alignment": 1,
+            "packingSize": 8,
+            "instanceFields": [
+              {
+                "name": "x",
+                "type": "System.Boolean",
+                "offset": 0,
+                "sizeBytes": 1
+              },
+              {
+                "name": "y",
+                "type": "System.Boolean",
+                "offset": 1,
+                "sizeBytes": 1
+              },
+              {
+                "name": "z",
+                "type": "System.Boolean",
+                "offset": 2,
+                "sizeBytes": 1
+              }
+            ]
+          }
+        },
+        {
+          "name": "Unity.Mathematics.bool4",
+          "status": "matched-selected-type-and-layout",
+          "shape": {
+            "name": "Unity.Mathematics.bool4",
+            "visibility": 1,
+            "valueType": true,
+            "enum": false,
+            "interface": false,
+            "abstract": false,
+            "sealed": true,
+            "baseType": "System.ValueType",
+            "baseTypeAssemblyScope": null,
+            "layout": 8,
+            "packingSize": -1,
+            "classSize": -1,
+            "genericParameters": []
+          },
+          "layout": {
+            "sizeBytes": 4,
+            "alignment": 1,
+            "packingSize": 8,
+            "instanceFields": [
+              {
+                "name": "x",
+                "type": "System.Boolean",
+                "offset": 0,
+                "sizeBytes": 1
+              },
+              {
+                "name": "y",
+                "type": "System.Boolean",
+                "offset": 1,
+                "sizeBytes": 1
+              },
+              {
+                "name": "z",
+                "type": "System.Boolean",
+                "offset": 2,
+                "sizeBytes": 1
+              },
+              {
+                "name": "w",
+                "type": "System.Boolean",
+                "offset": 3,
+                "sizeBytes": 1
+              }
+            ]
+          }
+        },
+        {
+          "name": "Unity.Mathematics.float3",
+          "status": "matched-selected-type-and-layout",
+          "shape": {
+            "name": "Unity.Mathematics.float3",
+            "visibility": 1,
+            "valueType": true,
+            "enum": false,
+            "interface": false,
+            "abstract": false,
+            "sealed": true,
+            "baseType": "System.ValueType",
+            "baseTypeAssemblyScope": null,
+            "layout": 8,
+            "packingSize": -1,
+            "classSize": -1,
+            "genericParameters": []
+          },
+          "layout": {
+            "sizeBytes": 12,
+            "alignment": 4,
+            "packingSize": 8,
+            "instanceFields": [
+              {
+                "name": "x",
+                "type": "System.Single",
+                "offset": 0,
+                "sizeBytes": 4
+              },
+              {
+                "name": "y",
+                "type": "System.Single",
+                "offset": 4,
+                "sizeBytes": 4
+              },
+              {
+                "name": "z",
+                "type": "System.Single",
+                "offset": 8,
+                "sizeBytes": 4
+              }
+            ]
+          }
+        },
+        {
+          "name": "Unity.Mathematics.float4",
+          "status": "matched-selected-type-and-layout",
+          "shape": {
+            "name": "Unity.Mathematics.float4",
+            "visibility": 1,
+            "valueType": true,
+            "enum": false,
+            "interface": false,
+            "abstract": false,
+            "sealed": true,
+            "baseType": "System.ValueType",
+            "baseTypeAssemblyScope": null,
+            "layout": 8,
+            "packingSize": -1,
+            "classSize": -1,
+            "genericParameters": []
+          },
+          "layout": {
+            "sizeBytes": 16,
+            "alignment": 4,
+            "packingSize": 8,
+            "instanceFields": [
+              {
+                "name": "x",
+                "type": "System.Single",
+                "offset": 0,
+                "sizeBytes": 4
+              },
+              {
+                "name": "y",
+                "type": "System.Single",
+                "offset": 4,
+                "sizeBytes": 4
+              },
+              {
+                "name": "z",
+                "type": "System.Single",
+                "offset": 8,
+                "sizeBytes": 4
+              },
+              {
+                "name": "w",
+                "type": "System.Single",
+                "offset": 12,
+                "sizeBytes": 4
+              }
+            ]
+          }
+        },
+        {
+          "name": "Unity.Mathematics.float4x4",
+          "status": "matched-selected-type-and-layout",
+          "shape": {
+            "name": "Unity.Mathematics.float4x4",
+            "visibility": 1,
+            "valueType": true,
+            "enum": false,
+            "interface": false,
+            "abstract": false,
+            "sealed": true,
+            "baseType": "System.ValueType",
+            "baseTypeAssemblyScope": null,
+            "layout": 8,
+            "packingSize": -1,
+            "classSize": -1,
+            "genericParameters": []
+          },
+          "layout": {
+            "sizeBytes": 64,
+            "alignment": 4,
+            "packingSize": 8,
+            "instanceFields": [
+              {
+                "name": "c0",
+                "type": "Unity.Mathematics.float4",
+                "offset": 0,
+                "sizeBytes": 16
+              },
+              {
+                "name": "c1",
+                "type": "Unity.Mathematics.float4",
+                "offset": 16,
+                "sizeBytes": 16
+              },
+              {
+                "name": "c2",
+                "type": "Unity.Mathematics.float4",
+                "offset": 32,
+                "sizeBytes": 16
+              },
+              {
+                "name": "c3",
+                "type": "Unity.Mathematics.float4",
+                "offset": 48,
+                "sizeBytes": 16
+              }
+            ]
+          }
+        },
+        {
+          "name": "Unity.Mathematics.math",
+          "status": "matched-selected-type-and-layout",
+          "shape": {
+            "name": "Unity.Mathematics.math",
+            "visibility": 1,
+            "valueType": false,
+            "enum": false,
+            "interface": false,
+            "abstract": true,
+            "sealed": true,
+            "baseType": "System.Object",
+            "baseTypeAssemblyScope": null,
+            "layout": 0,
+            "packingSize": -1,
+            "classSize": -1,
+            "genericParameters": []
+          },
+          "layout": null
+        }
+      ],
+      "requiredMethods": [
+        {
+          "signature": "System.Boolean Unity.Mathematics.math::all(Unity.Mathematics.bool3)",
+          "status": "matched-selected-method",
+          "shape": {
+            "name": "all",
+            "declaringType": "Unity.Mathematics.math",
+            "returnType": "System.Boolean",
+            "returnTypeAssemblyScope": null,
+            "visibility": 6,
+            "hasThis": false,
+            "explicitThis": false,
+            "callingConvention": 0,
+            "genericParameters": [],
+            "parameters": [
+              {
+                "type": "Unity.Mathematics.bool3",
+                "typeAssemblyScope": "UnityEngine.MathematicsModule",
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              }
+            ]
+          }
+        },
+        {
+          "signature": "System.Boolean Unity.Mathematics.math::all(Unity.Mathematics.bool4)",
+          "status": "matched-selected-method",
+          "shape": {
+            "name": "all",
+            "declaringType": "Unity.Mathematics.math",
+            "returnType": "System.Boolean",
+            "returnTypeAssemblyScope": null,
+            "visibility": 6,
+            "hasThis": false,
+            "explicitThis": false,
+            "callingConvention": 0,
+            "genericParameters": [],
+            "parameters": [
+              {
+                "type": "Unity.Mathematics.bool4",
+                "typeAssemblyScope": "UnityEngine.MathematicsModule",
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              }
+            ]
+          }
+        },
+        {
+          "signature": "System.Single Unity.Mathematics.math::abs(System.Single)",
+          "status": "matched-selected-method",
+          "shape": {
+            "name": "abs",
+            "declaringType": "Unity.Mathematics.math",
+            "returnType": "System.Single",
+            "returnTypeAssemblyScope": null,
+            "visibility": 6,
+            "hasThis": false,
+            "explicitThis": false,
+            "callingConvention": 0,
+            "genericParameters": [],
+            "parameters": [
+              {
+                "type": "System.Single",
+                "typeAssemblyScope": null,
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              }
+            ]
+          }
+        },
+        {
+          "signature": "System.Single Unity.Mathematics.math::determinant(Unity.Mathematics.float4x4)",
+          "status": "matched-selected-method",
+          "shape": {
+            "name": "determinant",
+            "declaringType": "Unity.Mathematics.math",
+            "returnType": "System.Single",
+            "returnTypeAssemblyScope": null,
+            "visibility": 6,
+            "hasThis": false,
+            "explicitThis": false,
+            "callingConvention": 0,
+            "genericParameters": [],
+            "parameters": [
+              {
+                "type": "Unity.Mathematics.float4x4",
+                "typeAssemblyScope": "UnityEngine.MathematicsModule",
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              }
+            ]
+          }
+        },
+        {
+          "signature": "System.Single Unity.Mathematics.math::dot(Unity.Mathematics.float3,Unity.Mathematics.float3)",
+          "status": "matched-selected-method",
+          "shape": {
+            "name": "dot",
+            "declaringType": "Unity.Mathematics.math",
+            "returnType": "System.Single",
+            "returnTypeAssemblyScope": null,
+            "visibility": 6,
+            "hasThis": false,
+            "explicitThis": false,
+            "callingConvention": 0,
+            "genericParameters": [],
+            "parameters": [
+              {
+                "type": "Unity.Mathematics.float3",
+                "typeAssemblyScope": "UnityEngine.MathematicsModule",
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              },
+              {
+                "type": "Unity.Mathematics.float3",
+                "typeAssemblyScope": "UnityEngine.MathematicsModule",
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              }
+            ]
+          }
+        },
+        {
+          "signature": "System.Single Unity.Mathematics.math::length(Unity.Mathematics.float3)",
+          "status": "matched-selected-method",
+          "shape": {
+            "name": "length",
+            "declaringType": "Unity.Mathematics.math",
+            "returnType": "System.Single",
+            "returnTypeAssemblyScope": null,
+            "visibility": 6,
+            "hasThis": false,
+            "explicitThis": false,
+            "callingConvention": 0,
+            "genericParameters": [],
+            "parameters": [
+              {
+                "type": "Unity.Mathematics.float3",
+                "typeAssemblyScope": "UnityEngine.MathematicsModule",
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              }
+            ]
+          }
+        },
+        {
+          "signature": "System.Void Unity.Mathematics.float3::.ctor(System.Single,System.Single,System.Single)",
+          "status": "matched-selected-method",
+          "shape": {
+            "name": ".ctor",
+            "declaringType": "Unity.Mathematics.float3",
+            "returnType": "System.Void",
+            "returnTypeAssemblyScope": null,
+            "visibility": 6,
+            "hasThis": true,
+            "explicitThis": false,
+            "callingConvention": 0,
+            "genericParameters": [],
+            "parameters": [
+              {
+                "type": "System.Single",
+                "typeAssemblyScope": null,
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              },
+              {
+                "type": "System.Single",
+                "typeAssemblyScope": null,
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              },
+              {
+                "type": "System.Single",
+                "typeAssemblyScope": null,
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              }
+            ]
+          }
+        },
+        {
+          "signature": "System.Void Unity.Mathematics.float3::.ctor(System.Single)",
+          "status": "matched-selected-method",
+          "shape": {
+            "name": ".ctor",
+            "declaringType": "Unity.Mathematics.float3",
+            "returnType": "System.Void",
+            "returnTypeAssemblyScope": null,
+            "visibility": 6,
+            "hasThis": true,
+            "explicitThis": false,
+            "callingConvention": 0,
+            "genericParameters": [],
+            "parameters": [
+              {
+                "type": "System.Single",
+                "typeAssemblyScope": null,
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              }
+            ]
+          }
+        },
+        {
+          "signature": "System.Void Unity.Mathematics.float4::.ctor(System.Single,System.Single,System.Single,System.Single)",
+          "status": "matched-selected-method",
+          "shape": {
+            "name": ".ctor",
+            "declaringType": "Unity.Mathematics.float4",
+            "returnType": "System.Void",
+            "returnTypeAssemblyScope": null,
+            "visibility": 6,
+            "hasThis": true,
+            "explicitThis": false,
+            "callingConvention": 0,
+            "genericParameters": [],
+            "parameters": [
+              {
+                "type": "System.Single",
+                "typeAssemblyScope": null,
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              },
+              {
+                "type": "System.Single",
+                "typeAssemblyScope": null,
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              },
+              {
+                "type": "System.Single",
+                "typeAssemblyScope": null,
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              },
+              {
+                "type": "System.Single",
+                "typeAssemblyScope": null,
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              }
+            ]
+          }
+        },
+        {
+          "signature": "System.Void Unity.Mathematics.float4::.ctor(System.Single)",
+          "status": "matched-selected-method",
+          "shape": {
+            "name": ".ctor",
+            "declaringType": "Unity.Mathematics.float4",
+            "returnType": "System.Void",
+            "returnTypeAssemblyScope": null,
+            "visibility": 6,
+            "hasThis": true,
+            "explicitThis": false,
+            "callingConvention": 0,
+            "genericParameters": [],
+            "parameters": [
+              {
+                "type": "System.Single",
+                "typeAssemblyScope": null,
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              }
+            ]
+          }
+        },
+        {
+          "signature": "System.Void Unity.Mathematics.float4x4::.ctor(Unity.Mathematics.float4,Unity.Mathematics.float4,Unity.Mathematics.float4,Unity.Mathematics.float4)",
+          "status": "matched-selected-method",
+          "shape": {
+            "name": ".ctor",
+            "declaringType": "Unity.Mathematics.float4x4",
+            "returnType": "System.Void",
+            "returnTypeAssemblyScope": null,
+            "visibility": 6,
+            "hasThis": true,
+            "explicitThis": false,
+            "callingConvention": 0,
+            "genericParameters": [],
+            "parameters": [
+              {
+                "type": "Unity.Mathematics.float4",
+                "typeAssemblyScope": "UnityEngine.MathematicsModule",
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              },
+              {
+                "type": "Unity.Mathematics.float4",
+                "typeAssemblyScope": "UnityEngine.MathematicsModule",
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              },
+              {
+                "type": "Unity.Mathematics.float4",
+                "typeAssemblyScope": "UnityEngine.MathematicsModule",
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              },
+              {
+                "type": "Unity.Mathematics.float4",
+                "typeAssemblyScope": "UnityEngine.MathematicsModule",
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              }
+            ]
+          }
+        },
+        {
+          "signature": "Unity.Mathematics.bool3 Unity.Mathematics.float3::op_GreaterThanOrEqual(Unity.Mathematics.float3,Unity.Mathematics.float3)",
+          "status": "matched-selected-method",
+          "shape": {
+            "name": "op_GreaterThanOrEqual",
+            "declaringType": "Unity.Mathematics.float3",
+            "returnType": "Unity.Mathematics.bool3",
+            "returnTypeAssemblyScope": "UnityEngine.MathematicsModule",
+            "visibility": 6,
+            "hasThis": false,
+            "explicitThis": false,
+            "callingConvention": 0,
+            "genericParameters": [],
+            "parameters": [
+              {
+                "type": "Unity.Mathematics.float3",
+                "typeAssemblyScope": "UnityEngine.MathematicsModule",
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              },
+              {
+                "type": "Unity.Mathematics.float3",
+                "typeAssemblyScope": "UnityEngine.MathematicsModule",
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              }
+            ]
+          }
+        },
+        {
+          "signature": "Unity.Mathematics.bool3 Unity.Mathematics.float3::op_LessThanOrEqual(Unity.Mathematics.float3,Unity.Mathematics.float3)",
+          "status": "matched-selected-method",
+          "shape": {
+            "name": "op_LessThanOrEqual",
+            "declaringType": "Unity.Mathematics.float3",
+            "returnType": "Unity.Mathematics.bool3",
+            "returnTypeAssemblyScope": "UnityEngine.MathematicsModule",
+            "visibility": 6,
+            "hasThis": false,
+            "explicitThis": false,
+            "callingConvention": 0,
+            "genericParameters": [],
+            "parameters": [
+              {
+                "type": "Unity.Mathematics.float3",
+                "typeAssemblyScope": "UnityEngine.MathematicsModule",
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              },
+              {
+                "type": "Unity.Mathematics.float3",
+                "typeAssemblyScope": "UnityEngine.MathematicsModule",
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              }
+            ]
+          }
+        },
+        {
+          "signature": "Unity.Mathematics.bool4 Unity.Mathematics.float4::op_Equality(Unity.Mathematics.float4,System.Single)",
+          "status": "matched-selected-method",
+          "shape": {
+            "name": "op_Equality",
+            "declaringType": "Unity.Mathematics.float4",
+            "returnType": "Unity.Mathematics.bool4",
+            "returnTypeAssemblyScope": "UnityEngine.MathematicsModule",
+            "visibility": 6,
+            "hasThis": false,
+            "explicitThis": false,
+            "callingConvention": 0,
+            "genericParameters": [],
+            "parameters": [
+              {
+                "type": "Unity.Mathematics.float4",
+                "typeAssemblyScope": "UnityEngine.MathematicsModule",
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              },
+              {
+                "type": "System.Single",
+                "typeAssemblyScope": null,
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              }
+            ]
+          }
+        },
+        {
+          "signature": "Unity.Mathematics.float3 Unity.Mathematics.float3::op_Addition(Unity.Mathematics.float3,System.Single)",
+          "status": "matched-selected-method",
+          "shape": {
+            "name": "op_Addition",
+            "declaringType": "Unity.Mathematics.float3",
+            "returnType": "Unity.Mathematics.float3",
+            "returnTypeAssemblyScope": "UnityEngine.MathematicsModule",
+            "visibility": 6,
+            "hasThis": false,
+            "explicitThis": false,
+            "callingConvention": 0,
+            "genericParameters": [],
+            "parameters": [
+              {
+                "type": "Unity.Mathematics.float3",
+                "typeAssemblyScope": "UnityEngine.MathematicsModule",
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              },
+              {
+                "type": "System.Single",
+                "typeAssemblyScope": null,
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              }
+            ]
+          }
+        },
+        {
+          "signature": "Unity.Mathematics.float3 Unity.Mathematics.float3::op_Addition(Unity.Mathematics.float3,Unity.Mathematics.float3)",
+          "status": "matched-selected-method",
+          "shape": {
+            "name": "op_Addition",
+            "declaringType": "Unity.Mathematics.float3",
+            "returnType": "Unity.Mathematics.float3",
+            "returnTypeAssemblyScope": "UnityEngine.MathematicsModule",
+            "visibility": 6,
+            "hasThis": false,
+            "explicitThis": false,
+            "callingConvention": 0,
+            "genericParameters": [],
+            "parameters": [
+              {
+                "type": "Unity.Mathematics.float3",
+                "typeAssemblyScope": "UnityEngine.MathematicsModule",
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              },
+              {
+                "type": "Unity.Mathematics.float3",
+                "typeAssemblyScope": "UnityEngine.MathematicsModule",
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              }
+            ]
+          }
+        },
+        {
+          "signature": "Unity.Mathematics.float3 Unity.Mathematics.float3::op_Division(Unity.Mathematics.float3,System.Single)",
+          "status": "matched-selected-method",
+          "shape": {
+            "name": "op_Division",
+            "declaringType": "Unity.Mathematics.float3",
+            "returnType": "Unity.Mathematics.float3",
+            "returnTypeAssemblyScope": "UnityEngine.MathematicsModule",
+            "visibility": 6,
+            "hasThis": false,
+            "explicitThis": false,
+            "callingConvention": 0,
+            "genericParameters": [],
+            "parameters": [
+              {
+                "type": "Unity.Mathematics.float3",
+                "typeAssemblyScope": "UnityEngine.MathematicsModule",
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              },
+              {
+                "type": "System.Single",
+                "typeAssemblyScope": null,
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              }
+            ]
+          }
+        },
+        {
+          "signature": "Unity.Mathematics.float3 Unity.Mathematics.float3::op_Multiply(Unity.Mathematics.float3,System.Single)",
+          "status": "matched-selected-method",
+          "shape": {
+            "name": "op_Multiply",
+            "declaringType": "Unity.Mathematics.float3",
+            "returnType": "Unity.Mathematics.float3",
+            "returnTypeAssemblyScope": "UnityEngine.MathematicsModule",
+            "visibility": 6,
+            "hasThis": false,
+            "explicitThis": false,
+            "callingConvention": 0,
+            "genericParameters": [],
+            "parameters": [
+              {
+                "type": "Unity.Mathematics.float3",
+                "typeAssemblyScope": "UnityEngine.MathematicsModule",
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              },
+              {
+                "type": "System.Single",
+                "typeAssemblyScope": null,
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              }
+            ]
+          }
+        },
+        {
+          "signature": "Unity.Mathematics.float3 Unity.Mathematics.float3::op_Subtraction(Unity.Mathematics.float3,System.Single)",
+          "status": "matched-selected-method",
+          "shape": {
+            "name": "op_Subtraction",
+            "declaringType": "Unity.Mathematics.float3",
+            "returnType": "Unity.Mathematics.float3",
+            "returnTypeAssemblyScope": "UnityEngine.MathematicsModule",
+            "visibility": 6,
+            "hasThis": false,
+            "explicitThis": false,
+            "callingConvention": 0,
+            "genericParameters": [],
+            "parameters": [
+              {
+                "type": "Unity.Mathematics.float3",
+                "typeAssemblyScope": "UnityEngine.MathematicsModule",
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              },
+              {
+                "type": "System.Single",
+                "typeAssemblyScope": null,
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              }
+            ]
+          }
+        },
+        {
+          "signature": "Unity.Mathematics.float3 Unity.Mathematics.float3::op_Subtraction(Unity.Mathematics.float3,Unity.Mathematics.float3)",
+          "status": "matched-selected-method",
+          "shape": {
+            "name": "op_Subtraction",
+            "declaringType": "Unity.Mathematics.float3",
+            "returnType": "Unity.Mathematics.float3",
+            "returnTypeAssemblyScope": "UnityEngine.MathematicsModule",
+            "visibility": 6,
+            "hasThis": false,
+            "explicitThis": false,
+            "callingConvention": 0,
+            "genericParameters": [],
+            "parameters": [
+              {
+                "type": "Unity.Mathematics.float3",
+                "typeAssemblyScope": "UnityEngine.MathematicsModule",
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              },
+              {
+                "type": "Unity.Mathematics.float3",
+                "typeAssemblyScope": "UnityEngine.MathematicsModule",
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              }
+            ]
+          }
+        },
+        {
+          "signature": "Unity.Mathematics.float3 Unity.Mathematics.float4::get_xyz()",
+          "status": "matched-selected-method",
+          "shape": {
+            "name": "get_xyz",
+            "declaringType": "Unity.Mathematics.float4",
+            "returnType": "Unity.Mathematics.float3",
+            "returnTypeAssemblyScope": "UnityEngine.MathematicsModule",
+            "visibility": 6,
+            "hasThis": true,
+            "explicitThis": false,
+            "callingConvention": 0,
+            "genericParameters": [],
+            "parameters": []
+          }
+        },
+        {
+          "signature": "Unity.Mathematics.float3 Unity.Mathematics.math::abs(Unity.Mathematics.float3)",
+          "status": "matched-selected-method",
+          "shape": {
+            "name": "abs",
+            "declaringType": "Unity.Mathematics.math",
+            "returnType": "Unity.Mathematics.float3",
+            "returnTypeAssemblyScope": "UnityEngine.MathematicsModule",
+            "visibility": 6,
+            "hasThis": false,
+            "explicitThis": false,
+            "callingConvention": 0,
+            "genericParameters": [],
+            "parameters": [
+              {
+                "type": "Unity.Mathematics.float3",
+                "typeAssemblyScope": "UnityEngine.MathematicsModule",
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              }
+            ]
+          }
+        },
+        {
+          "signature": "Unity.Mathematics.float3 Unity.Mathematics.math::transform(Unity.Mathematics.float4x4,Unity.Mathematics.float3)",
+          "status": "matched-selected-method",
+          "shape": {
+            "name": "transform",
+            "declaringType": "Unity.Mathematics.math",
+            "returnType": "Unity.Mathematics.float3",
+            "returnTypeAssemblyScope": "UnityEngine.MathematicsModule",
+            "visibility": 6,
+            "hasThis": false,
+            "explicitThis": false,
+            "callingConvention": 0,
+            "genericParameters": [],
+            "parameters": [
+              {
+                "type": "Unity.Mathematics.float4x4",
+                "typeAssemblyScope": "UnityEngine.MathematicsModule",
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              },
+              {
+                "type": "Unity.Mathematics.float3",
+                "typeAssemblyScope": "UnityEngine.MathematicsModule",
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              }
+            ]
+          }
+        },
+        {
+          "signature": "Unity.Mathematics.float4 Unity.Mathematics.float4::op_Implicit(System.Single)",
+          "status": "matched-selected-method",
+          "shape": {
+            "name": "op_Implicit",
+            "declaringType": "Unity.Mathematics.float4",
+            "returnType": "Unity.Mathematics.float4",
+            "returnTypeAssemblyScope": "UnityEngine.MathematicsModule",
+            "visibility": 6,
+            "hasThis": false,
+            "explicitThis": false,
+            "callingConvention": 0,
+            "genericParameters": [],
+            "parameters": [
+              {
+                "type": "System.Single",
+                "typeAssemblyScope": null,
+                "flags": 0,
+                "hasConstant": false,
+                "constant": null
+              }
+            ]
+          }
+        }
+      ],
+      "requiredFields": [
+        {
+          "signature": "System.Single Unity.Mathematics.float3::x",
+          "status": "matched-selected-field",
+          "shape": {
+            "name": "x",
+            "declaringType": "Unity.Mathematics.float3",
+            "type": "System.Single",
+            "typeAssemblyScope": null,
+            "visibility": 6,
+            "static": false,
+            "initOnly": false,
+            "literal": false,
+            "hasConstant": false,
+            "constant": null
+          }
+        },
+        {
+          "signature": "System.Single Unity.Mathematics.float3::y",
+          "status": "matched-selected-field",
+          "shape": {
+            "name": "y",
+            "declaringType": "Unity.Mathematics.float3",
+            "type": "System.Single",
+            "typeAssemblyScope": null,
+            "visibility": 6,
+            "static": false,
+            "initOnly": false,
+            "literal": false,
+            "hasConstant": false,
+            "constant": null
+          }
+        },
+        {
+          "signature": "System.Single Unity.Mathematics.float3::z",
+          "status": "matched-selected-field",
+          "shape": {
+            "name": "z",
+            "declaringType": "Unity.Mathematics.float3",
+            "type": "System.Single",
+            "typeAssemblyScope": null,
+            "visibility": 6,
+            "static": false,
+            "initOnly": false,
+            "literal": false,
+            "hasConstant": false,
+            "constant": null
+          }
+        },
+        {
+          "signature": "System.Single Unity.Mathematics.float4::w",
+          "status": "matched-selected-field",
+          "shape": {
+            "name": "w",
+            "declaringType": "Unity.Mathematics.float4",
+            "type": "System.Single",
+            "typeAssemblyScope": null,
+            "visibility": 6,
+            "static": false,
+            "initOnly": false,
+            "literal": false,
+            "hasConstant": false,
+            "constant": null
+          }
+        },
+        {
+          "signature": "System.Single Unity.Mathematics.float4::x",
+          "status": "matched-selected-field",
+          "shape": {
+            "name": "x",
+            "declaringType": "Unity.Mathematics.float4",
+            "type": "System.Single",
+            "typeAssemblyScope": null,
+            "visibility": 6,
+            "static": false,
+            "initOnly": false,
+            "literal": false,
+            "hasConstant": false,
+            "constant": null
+          }
+        },
+        {
+          "signature": "System.Single Unity.Mathematics.float4::y",
+          "status": "matched-selected-field",
+          "shape": {
+            "name": "y",
+            "declaringType": "Unity.Mathematics.float4",
+            "type": "System.Single",
+            "typeAssemblyScope": null,
+            "visibility": 6,
+            "static": false,
+            "initOnly": false,
+            "literal": false,
+            "hasConstant": false,
+            "constant": null
+          }
+        },
+        {
+          "signature": "System.Single Unity.Mathematics.float4::z",
+          "status": "matched-selected-field",
+          "shape": {
+            "name": "z",
+            "declaringType": "Unity.Mathematics.float4",
+            "type": "System.Single",
+            "typeAssemblyScope": null,
+            "visibility": 6,
+            "static": false,
+            "initOnly": false,
+            "literal": false,
+            "hasConstant": false,
+            "constant": null
+          }
+        },
+        {
+          "signature": "Unity.Mathematics.float4 Unity.Mathematics.float4x4::c0",
+          "status": "matched-selected-field",
+          "shape": {
+            "name": "c0",
+            "declaringType": "Unity.Mathematics.float4x4",
+            "type": "Unity.Mathematics.float4",
+            "typeAssemblyScope": "UnityEngine.MathematicsModule",
+            "visibility": 6,
+            "static": false,
+            "initOnly": false,
+            "literal": false,
+            "hasConstant": false,
+            "constant": null
+          }
+        },
+        {
+          "signature": "Unity.Mathematics.float4 Unity.Mathematics.float4x4::c1",
+          "status": "matched-selected-field",
+          "shape": {
+            "name": "c1",
+            "declaringType": "Unity.Mathematics.float4x4",
+            "type": "Unity.Mathematics.float4",
+            "typeAssemblyScope": "UnityEngine.MathematicsModule",
+            "visibility": 6,
+            "static": false,
+            "initOnly": false,
+            "literal": false,
+            "hasConstant": false,
+            "constant": null
+          }
+        },
+        {
+          "signature": "Unity.Mathematics.float4 Unity.Mathematics.float4x4::c2",
+          "status": "matched-selected-field",
+          "shape": {
+            "name": "c2",
+            "declaringType": "Unity.Mathematics.float4x4",
+            "type": "Unity.Mathematics.float4",
+            "typeAssemblyScope": "UnityEngine.MathematicsModule",
+            "visibility": 6,
+            "static": false,
+            "initOnly": false,
+            "literal": false,
+            "hasConstant": false,
+            "constant": null
+          }
+        },
+        {
+          "signature": "Unity.Mathematics.float4 Unity.Mathematics.float4x4::c3",
+          "status": "matched-selected-field",
+          "shape": {
+            "name": "c3",
+            "declaringType": "Unity.Mathematics.float4x4",
+            "type": "Unity.Mathematics.float4",
+            "typeAssemblyScope": "UnityEngine.MathematicsModule",
+            "visibility": 6,
+            "static": false,
+            "initOnly": false,
+            "literal": false,
+            "hasConstant": false,
+            "constant": null
+          }
+        },
+        {
+          "signature": "Unity.Mathematics.float4x4 Unity.Mathematics.float4x4::identity",
+          "status": "matched-selected-field",
+          "shape": {
+            "name": "identity",
+            "declaringType": "Unity.Mathematics.float4x4",
+            "type": "Unity.Mathematics.float4x4",
+            "typeAssemblyScope": "UnityEngine.MathematicsModule",
+            "visibility": 6,
+            "static": true,
+            "initOnly": true,
+            "literal": false,
+            "hasConstant": false,
+            "constant": null
+          }
+        }
+      ]
+    }
+  ],
+  "buildVerification": {
+    "configuration": "Release",
+    "noIncremental": true,
+    "verifierExecuted": false,
+    "sourceInputs": [
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-zone-geometry\\VerifyRenderStackZoneGeometry.csproj",
+        "sha256": "d73b812a1dc62f3d7be66c1d3f2f3cce0ded27d45f00055e28a9b74446875edf",
+        "sizeBytes": 1922
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+        "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66",
+        "sizeBytes": 543
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-zone-geometry\\Program.cs",
+        "sha256": "27aedcb4e212a4317510970b4392ded7ac96a8807b089127ffa2e96d9a3ddbbd",
+        "sizeBytes": 16354
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeZoneGeometry.cs",
+        "sha256": "ad5878a35ad0a29eea5982dfc8202894705160e2d7ae73827a787cc18cd6d544",
+        "sizeBytes": 6808
+      }
+    ],
+    "verifierAssembly": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackZoneGeometry\\Release\\net9.0\\GameAssembly.RenderStackZoneGeometry.Verification.dll",
+      "sha256": "6417be50ad45fe5e1ae3b6e67c0fa30e7a35d36db59ce94b97fafe3c6f3640bc",
+      "sizeBytes": 23040
+    }
+  },
+  "counts": {
+    "assemblies": 2,
+    "types": 7,
+    "methods": 25,
+    "fields": 28
+  },
+  "limitations": [
+    "Only external APIs/types directly referenced by the compiled geometry verifier IL and recursive numeric instance layouts are compared; unused members and complete assembly APIs are not claimed equivalent.",
+    "Matching signatures, field order, constants and computed sequential/explicit numeric layout do not establish identical external method behavior or identical original code generation.",
+    "The implementation DLLs are independently identified editor artifacts. Original game, Unity native engine and unverified code are not launched by this audit.",
+    "BCL assembly scope names are excluded from logical type signatures; referenced Unity assembly names and complete original/implementation file identities are retained.",
+    "Computed numeric layouts use managed scalar sizes, declared packing and original dummy FieldOffset annotations when present. Runtime marshalling layouts and platform-dependent object layouts are outside scope."
+  ]
+}

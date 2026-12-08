@@ -77,67 +77,180 @@ internal sealed class VolumePropertyState : IDisposable
             [Optional] Func<RenderStack, VolumeValue<T>> select
         )
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001039 token=0x6001039 RVA=unavailable");
+            // Reimplemented token=0x06001039; native variants in evidence/renderstack-bindings-native.json.
+            // Evidence: evidence/renderstack-bindings-recovery.json.
+            _values = new List<VolumeValue<T>>();
+            _entries = Array.Empty<VolumeValue<T>>();
+            _owner = owner;
+            _resolve = resolve;
+            _collect = collect;
+            _select = select;
         }
 
         [Token(Token = "0x600103A")]
         void IBinding.SetEnabled(bool enabled)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600103A token=0x600103A RVA=unavailable");
+            // Reimplemented token=0x0600103A; native variants in evidence/renderstack-bindings-native.json.
+            // Evidence: evidence/renderstack-bindings-recovery.json.
+            foreach (VolumeValue<T> value in _entries)
+            {
+                if (enabled)
+                {
+                    value.Bind();
+                }
+                else
+                {
+                    value.Unbind();
+                }
+            }
         }
 
         [Token(Token = "0x600103B")]
         public void SetSource(VolumeValue<T> value)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600103B token=0x600103B RVA=unavailable");
+            // Reimplemented token=0x0600103B; native variants in evidence/renderstack-bindings-native.json.
+            // Evidence: evidence/renderstack-bindings-recovery.json.
+            _values.Clear();
+            if (value != null)
+            {
+                _values.Add(value);
+            }
+            BindValues();
         }
 
         [Token(Token = "0x600103C")]
         void IBinding.Bind(RenderStack stack)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600103C token=0x600103C RVA=unavailable");
+            // Reimplemented token=0x0600103C; native variants in evidence/renderstack-bindings-native.json.
+            // Evidence: evidence/renderstack-bindings-recovery.json.
+            if (_collect == null)
+            {
+                ((IBinding)this).Refresh(stack);
+                return;
+            }
+            _values.Clear();
+            _collect(stack, _values);
+            BindValues();
         }
 
         [Token(Token = "0x600103D")]
         void IBinding.Refresh(RenderStack stack)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600103D token=0x600103D RVA=unavailable");
+            // Reimplemented token=0x0600103D; native variants in evidence/renderstack-bindings-native.json.
+            // Evidence: evidence/renderstack-bindings-recovery.json.
+            if (_select != null)
+            {
+                SetSource(stack != null ? _select(stack) : null);
+            }
         }
 
         [Token(Token = "0x600103E")]
         void IBinding.Stage()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600103E token=0x600103E RVA=unavailable");
+            // Reimplemented token=0x0600103E; native variants in evidence/renderstack-bindings-native.json.
+            // Evidence: evidence/renderstack-bindings-recovery.json.
+            foreach (VolumeValue<T> value in _entries)
+            {
+                value.Stage();
+            }
         }
 
         [Token(Token = "0x600103F")]
         void IBinding.Evaluate(VolumePropertyState state)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600103F token=0x600103F RVA=unavailable");
+            // Reimplemented token=0x0600103F; native variants in evidence/renderstack-bindings-native.json.
+            // Evidence: evidence/renderstack-bindings-recovery.json.
+            foreach (VolumeValue<T> value in _entries)
+            {
+                _resolve(state, ref value.Staged);
+            }
         }
 
         [Token(Token = "0x6001040")]
         void IBinding.Apply()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001040 token=0x6001040 RVA=unavailable");
+            // Reimplemented token=0x06001040; native variants in evidence/renderstack-bindings-native.json.
+            // Evidence: evidence/renderstack-bindings-recovery.json.
+            foreach (VolumeValue<T> value in _entries)
+            {
+                value.ApplyStaged();
+            }
         }
 
         [Token(Token = "0x6001041")]
         void IBinding.Dispose()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001041 token=0x6001041 RVA=unavailable");
+            // Reimplemented token=0x06001041; native variants in evidence/renderstack-bindings-native.json.
+            // Evidence: evidence/renderstack-bindings-recovery.json.
+            foreach (VolumeValue<T> value in _entries)
+            {
+                Unbind(value);
+            }
+            _entries = Array.Empty<VolumeValue<T>>();
+            _values.Clear();
         }
 
         [Token(Token = "0x6001042")]
         private void BindValues()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001042 token=0x6001042 RVA=unavailable");
+            // Reimplemented token=0x06001042; native variants in evidence/renderstack-bindings-native.json.
+            // Evidence: evidence/renderstack-bindings-recovery.json.
+            for (int i = 0; i < _values.Count; i++)
+            {
+                if (_values[i] == null || _values.IndexOf(_values[i]) != i)
+                {
+                    _values.RemoveAt(i--);
+                }
+            }
+            bool unchanged = _values.Count == _entries.Length;
+            if (unchanged)
+            {
+                for (int i = 0; i < _values.Count; i++)
+                {
+                    unchanged = _values[i] == _entries[i];
+                    if (!unchanged)
+                    {
+                        break;
+                    }
+                }
+            }
+            if (unchanged)
+            {
+                return;
+            }
+            VolumeValue<T>[] entries = _values.ToArray();
+            foreach (VolumeValue<T> value in entries)
+            {
+                if (Array.IndexOf(_entries, value) < 0)
+                {
+                    if (_owner.Enabled)
+                    {
+                        value.Bind();
+                    }
+                    value.BaselineChanged += _owner.OnBaselineChanged;
+                }
+            }
+            foreach (VolumeValue<T> value in _entries)
+            {
+                if (!_values.Contains(value))
+                {
+                    Unbind(value);
+                }
+            }
+            _entries = entries;
+            _owner.OnBaselineChanged();
         }
 
         [Token(Token = "0x6001043")]
         private void Unbind(VolumeValue<T> value)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001043 token=0x6001043 RVA=unavailable");
+            // Reimplemented token=0x06001043; native variants in evidence/renderstack-bindings-native.json.
+            // Evidence: evidence/renderstack-bindings-recovery.json.
+            value.BaselineChanged -= _owner.OnBaselineChanged;
+            if (_owner.Enabled)
+            {
+                value.Unbind();
+            }
         }
     }
 
@@ -244,27 +357,37 @@ internal sealed class VolumePropertyState : IDisposable
     public void Add<T>(VolumeValue<T> value, Resolver<T> resolve)
         where T : struct, IEquatable<T>
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600101F token=0x600101F RVA=unavailable");
+        // Reimplemented token=0x0600101F; native variants in evidence/renderstack-bindings-native.json.
+        // Evidence: evidence/renderstack-bindings-recovery.json.
+        Binding<T> binding = new Binding<T>(this, resolve);
+        binding.SetSource(value);
+        _bindings.Add(binding);
     }
 
     [Token(Token = "0x6001020")]
     public void Add<T>(Resolver<T> resolve, Action<RenderStack, List<VolumeValue<T>>> collect)
         where T : struct, IEquatable<T>
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001020 token=0x6001020 RVA=unavailable");
+        // Reimplemented token=0x06001020; native variants in evidence/renderstack-bindings-native.json.
+        // Evidence: evidence/renderstack-bindings-recovery.json.
+        _bindings.Add(new Binding<T>(this, resolve, collect));
     }
 
     [Token(Token = "0x6001021")]
     public void Add<T>(Func<RenderStack, VolumeValue<T>> select, Resolver<T> resolve)
         where T : struct, IEquatable<T>
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001021 token=0x6001021 RVA=unavailable");
+        // Reimplemented token=0x06001021; native variants in evidence/renderstack-bindings-native.json.
+        // Evidence: evidence/renderstack-bindings-recovery.json.
+        _bindings.Add(new Binding<T>(this, resolve, select: select));
     }
 
     [Token(Token = "0x6001022")]
     public T Resolve<T>(VolumeParameter<T> parameter, T baseline)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001022 token=0x6001022 RVA=unavailable");
+        // Reimplemented token=0x06001022; native variants in evidence/renderstack-bindings-native.json.
+        // Evidence: evidence/renderstack-bindings-recovery.json.
+        return parameter.Resolve(this, baseline);
     }
 
     [Token(Token = "0x6001023")]

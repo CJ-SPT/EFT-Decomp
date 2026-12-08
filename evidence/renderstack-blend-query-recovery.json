@@ -1,0 +1,818 @@
+{
+  "schemaVersion": 1,
+  "assembly": "RenderStack",
+  "status": "managed-verified",
+  "validationStatus": "passed",
+  "scope": "Complete selected VolumeBlendQuery managed closure: eighteen original bodies across seven logical types, with original declarations and static native evidence.",
+  "binary": {
+    "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+    "bytes": 129803232,
+    "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+  },
+  "metadata": {
+    "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+    "bytes": 26858220,
+    "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+  },
+  "nativeEvidence": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-blend-query-native.json",
+    "bytes": 864407,
+    "sha256": "9672c54025d84451e9a3c9781912673b3bb3230193c9e6faf0be017c968bbfeb"
+  },
+  "proofTool": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_blend_query_recovery.py",
+    "bytes": 16559,
+    "sha256": "9ad879c8051a2eee95433448f7d03ef87c6e83cb180da2166e21ad82e344ce8b"
+  },
+  "sourcePublisher": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\recover_renderstack_blend_query.py",
+    "bytes": 13089,
+    "sha256": "7c144c21d5748ddef2ab072032636efc635911e446ba5ffa622d93f85262b41e"
+  },
+  "methods": [
+    {
+      "originalToken": "0x06000FC9",
+      "dummyToken": "0x06000FC9",
+      "methodIndex": 121866,
+      "typeDefinitionIndex": 19587,
+      "declaringType": "RenderStackStructure.Volumes.VolumeBlendQuery/ResolveJob/ActiveVolumeComparer",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeBlendQuery.cs",
+      "method": "Compare",
+      "signature": "[Address(RVA = \"0x4B4DFC0\", Offset = \"0x4B4C9C0\", VA = \"0x184B4DFC0\", Slot = \"4\")]\n            public int Compare(ActiveVolumeData left, ActiveVolumeData right)",
+      "nativeRva": "0x4B4DFC0",
+      "nativeBodies": [
+        {
+          "va": "0x184B4DFC0",
+          "rva": "0x4B4DFC0",
+          "fileOffset": 78956992,
+          "endExclusive": "0x184B4E090",
+          "sha256": "e06e5f827a9d09fdf90b41e5d9e40bffdbcc0c167a7b39355e861098ddc22fbb"
+        }
+      ],
+      "body": "return CompareActiveVolumes(left, right);",
+      "sourceBodyNormalizedSha256": "bcb39944f962e8d351ac1b1cced55d388dcb228e56a1caac6ab84e3999f64f4e",
+      "status": "managed-verified",
+      "behavior": "Use the same priority/size/index ordering for native sorting."
+    },
+    {
+      "originalToken": "0x06000FC1",
+      "dummyToken": "0x06000FC1",
+      "methodIndex": 121858,
+      "typeDefinitionIndex": 19588,
+      "declaringType": "RenderStackStructure.Volumes.VolumeBlendQuery/ResolveJob",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeBlendQuery.cs",
+      "method": "Execute",
+      "signature": "[Address(RVA = \"0x4B4D300\", Offset = \"0x4B4BD00\", VA = \"0x184B4D300\", Slot = \"4\")]\n        public void Execute()",
+      "nativeRva": "0x4B4D300",
+      "nativeBodies": [
+        {
+          "va": "0x184B4D300",
+          "rva": "0x4B4D300",
+          "fileOffset": 78953728,
+          "endExclusive": "0x184B4D32F",
+          "sha256": "34ce31f79f35a9fc6905fd96282734e3d6645a471792d33c07d55c4376b25190"
+        }
+      ],
+      "body": "if (QueryZones)\n            {\n                FindVolumes();\n            }\n            CollectBlends(ActiveVolumeCount[0]);",
+      "sourceBodyNormalizedSha256": "4cf66f7faafea90aa3dacbc8866132739018b258d9cd6e884a3eede350df9edf",
+      "status": "managed-verified",
+      "behavior": "Refresh active volume selection only when QueryZones is nonzero, then collect from the current cached active-volume count."
+    },
+    {
+      "originalToken": "0x06000FC2",
+      "dummyToken": "0x06000FC2",
+      "methodIndex": 121859,
+      "typeDefinitionIndex": 19588,
+      "declaringType": "RenderStackStructure.Volumes.VolumeBlendQuery/ResolveJob",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeBlendQuery.cs",
+      "method": "FindVolumes",
+      "signature": "[Address(RVA = \"0x4B4D330\", Offset = \"0x4B4BD30\", VA = \"0x184B4D330\")]\n        private unsafe void FindVolumes()",
+      "nativeRva": "0x4B4D330",
+      "nativeBodies": [
+        {
+          "va": "0x184B4D330",
+          "rva": "0x4B4D330",
+          "fileOffset": 78953776,
+          "endExclusive": "0x184B4D3E5",
+          "sha256": "6f8725c33477f9857a3ca322dd1d629f3d9c84fd2b6c139663d22e45cbf65acf"
+        },
+        {
+          "va": "0x184B4D4C4",
+          "rva": "0x4B4D4C4",
+          "fileOffset": 78954180,
+          "endExclusive": "0x184B4D601",
+          "sha256": "560e19e591f1c3845eb21206102c19be7c5960739f0b3cac13c6c4c2aace4297"
+        },
+        {
+          "va": "0x184B4D3E5",
+          "rva": "0x4B4D3E5",
+          "fileOffset": 78953957,
+          "endExclusive": "0x184B4D4C4",
+          "sha256": "be137503ce8ab51b526c449887ea95aae76b8f63098f94ee107c9c0e1fa9ff56"
+        }
+      ],
+      "body": "for (int i = 0; i < ActiveVolumeCount[0]; i++)\n            {\n                ActiveZones[ActiveVolumes[i].Index] = new ActiveZoneData\n                {\n                    WorldVolume = -1f,\n                    Opacity = 0f,\n                    ZoneIndex = int.MaxValue,\n                };\n            }\n            int count = 0;\n            for (int i = 0; i < VolumeHitCount; i++)\n            {\n                VolumeSpatialData.VolumeData volume = Volumes[VolumeHits[i]];\n                int end = unchecked(volume.ZoneStart + volume.ZoneCount);\n                for (int zone = volume.ZoneStart; zone < end; zone++)\n                {\n                    if (Contains(ZoneBounds[zone]))\n                    {\n                        AddZone(zone, ref count);\n                    }\n                }\n            }\n            for (int i = 0; i < count; i++)\n            {\n                int index = ActiveVolumes[i].Index;\n                ActiveVolumes[i] = new ActiveVolumeData\n                {\n                    Index = index,\n                    Priority = Volumes[index].Priority,\n                    WorldVolume = ActiveZones[index].WorldVolume,\n                };\n            }\n            if (count > 1 && !IsSorted(count))\n            {\n                NativeSortExtension.Sort((ActiveVolumeData*)ActiveVolumes.GetUnsafePtr(), count, new ActiveVolumeComparer());\n            }\n            ActiveVolumeCount[0] = count;",
+      "sourceBodyNormalizedSha256": "2b5ae3e69bb27c98c3e96b8cc963b4b82be9d7aa923614e4701139b3872ce0d7",
+      "status": "managed-verified",
+      "behavior": "Clear only previously active zone slots; inspect caller-counted hit volumes and their wrapped-end zone ranges. Admit inclusive AABBs, select zones, populate priority/size sort data and sort only an unsorted prefix longer than one; publish active count after sorting."
+    },
+    {
+      "originalToken": "0x06000FC3",
+      "dummyToken": "0x06000FC3",
+      "methodIndex": 121860,
+      "typeDefinitionIndex": 19588,
+      "declaringType": "RenderStackStructure.Volumes.VolumeBlendQuery/ResolveJob",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeBlendQuery.cs",
+      "method": "AddZone",
+      "signature": "[Address(RVA = \"0x4B4D610\", Offset = \"0x4B4C010\", VA = \"0x184B4D610\")]\n        private void AddZone(int zoneIndex, ref int count)",
+      "nativeRva": "0x4B4D610",
+      "nativeBodies": [
+        {
+          "va": "0x184B4D610",
+          "rva": "0x4B4D610",
+          "fileOffset": 78954512,
+          "endExclusive": "0x184B4D70D",
+          "sha256": "62520afbaa70721b8a20b9e5865122e5b9b8d4f06325e6a1bdfe566151cda9b4"
+        },
+        {
+          "va": "0x184B4D949",
+          "rva": "0x4B4D949",
+          "fileOffset": 78955337,
+          "endExclusive": "0x184B4D96C",
+          "sha256": "b096356a3b3765140928d719fabeed7737881fb81628769ea9cc5f629b769f80"
+        },
+        {
+          "va": "0x184B4D70D",
+          "rva": "0x4B4D70D",
+          "fileOffset": 78954765,
+          "endExclusive": "0x184B4D758",
+          "sha256": "c87b8fb65b8b390f09cb523587d33aa41008017f67196f3030ea585ecf462590"
+        },
+        {
+          "va": "0x184B4D758",
+          "rva": "0x4B4D758",
+          "fileOffset": 78954840,
+          "endExclusive": "0x184B4D863",
+          "sha256": "1cb5a5bc4fc16ae0d495bc2eda58b653bf252dde8baeedf310a97a19ff670f4c"
+        },
+        {
+          "va": "0x184B4D931",
+          "rva": "0x4B4D931",
+          "fileOffset": 78955313,
+          "endExclusive": "0x184B4D949",
+          "sha256": "597a3ec7e682468ae5496c24cb5f4bd77f6731cae31e403151ee02e9d6aff68c"
+        },
+        {
+          "va": "0x184B4D863",
+          "rva": "0x4B4D863",
+          "fileOffset": 78955107,
+          "endExclusive": "0x184B4D931",
+          "sha256": "6e561f26f7c8809b2986309f6d4af7c7ae82125603065ae4b4d8d27a05aa7126"
+        }
+      ],
+      "body": "VolumeSpatialData.ZoneData zone = Zones[zoneIndex];\n            ActiveZoneData previous = ActiveZones[zone.VolumeIndex];\n            bool first = previous.WorldVolume < 0f;\n            if (\n                !first\n                && (\n                    zone.WorldVolume > previous.WorldVolume\n                    || (zone.WorldVolume == previous.WorldVolume && zone.ZoneIndex >= previous.ZoneIndex)\n                )\n            )\n            {\n                return;\n            }\n            float3 localPosition = math.transform(zone.WorldToLocal, Position);\n            float edge = EdgeOpacity(localPosition, zone.Scale, zone.InvBlendDistanceSq);\n            if (edge < 0f)\n            {\n                return;\n            }\n            if (first)\n            {\n                ActiveVolumes[count++] = new ActiveVolumeData { Index = zone.VolumeIndex };\n            }\n            float opacity = zone.AllOpaque != 0 ? 1f : Opacity(in zone, localPosition);\n            ActiveZones[zone.VolumeIndex] = new ActiveZoneData\n            {\n                WorldVolume = zone.WorldVolume,\n                Opacity = opacity * edge,\n                ZoneIndex = zone.ZoneIndex,\n            };",
+      "sourceBodyNormalizedSha256": "069ba43e937cf7478b88e9c2b313c918da304b1edcf0549c584e83f1aef3444c",
+      "status": "managed-verified",
+      "behavior": "For one volume choose the smallest eligible world-volume zone, breaking equal size by lower ZoneIndex. An outside candidate does not replace the previous zone. Admit edge opacity zero and NaN, append a volume only on first eligibility, and multiply edge opacity by trilinear opacity unless AllOpaque is any nonzero byte."
+    },
+    {
+      "originalToken": "0x06000FC4",
+      "dummyToken": "0x06000FC4",
+      "methodIndex": 121861,
+      "typeDefinitionIndex": 19588,
+      "declaringType": "RenderStackStructure.Volumes.VolumeBlendQuery/ResolveJob",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeBlendQuery.cs",
+      "method": "Contains",
+      "signature": "[Address(RVA = \"0x4B4D970\", Offset = \"0x4B4C370\", VA = \"0x184B4D970\")]\n        private bool Contains(FastBoundingSearch.Aabb bounds)",
+      "nativeRva": "0x4B4D970",
+      "nativeBodies": [
+        {
+          "va": "0x184B4D970",
+          "rva": "0x4B4D970",
+          "fileOffset": 78955376,
+          "endExclusive": "0x184B4D9E6",
+          "sha256": "c9621c74753f81dcba05356459d65e1d4036c9386dd673b4b066e9f2bfaf7171"
+        }
+      ],
+      "body": "return Position.x >= bounds.Min.x\n                && Position.y >= bounds.Min.y\n                && Position.z >= bounds.Min.z\n                && bounds.Max.x >= Position.x\n                && bounds.Max.y >= Position.y\n                && bounds.Max.z >= Position.z;",
+      "sourceBodyNormalizedSha256": "41613c137cd6e49f7a474361c6ade44d40f3f18fc2b3bcb25252faf6b03c907d",
+      "status": "managed-verified",
+      "behavior": "Inclusive ordered containment on all three coordinates; unordered position or bound comparisons fail."
+    },
+    {
+      "originalToken": "0x06000FC5",
+      "dummyToken": "0x06000FC5",
+      "methodIndex": 121862,
+      "typeDefinitionIndex": 19588,
+      "declaringType": "RenderStackStructure.Volumes.VolumeBlendQuery/ResolveJob",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeBlendQuery.cs",
+      "method": "IsSorted",
+      "signature": "[Address(RVA = \"0x4B4D9F0\", Offset = \"0x4B4C3F0\", VA = \"0x184B4D9F0\")]\n        private bool IsSorted(int count)",
+      "nativeRva": "0x4B4D9F0",
+      "nativeBodies": [
+        {
+          "va": "0x184B4D9F0",
+          "rva": "0x4B4D9F0",
+          "fileOffset": 78955504,
+          "endExclusive": "0x184B4DAD9",
+          "sha256": "a89f7cdd71b6a91b8bd63d9d9767ad390e5d45931ce0cd96b61b960548af02c0"
+        }
+      ],
+      "body": "for (int i = 1; i < count; i++)\n            {\n                if (CompareActiveVolumes(ActiveVolumes[i - 1], ActiveVolumes[i]) > 0)\n                {\n                    return false;\n                }\n            }\n            return true;",
+      "sourceBodyNormalizedSha256": "1774fbe0a5a027995a78b04761acbd6e20609d87dcbac8cc70e0a6eee1bc64c3",
+      "status": "managed-verified",
+      "behavior": "Check adjacent active-volume comparisons, returning false for the first positive comparison; count at most one is sorted."
+    },
+    {
+      "originalToken": "0x06000FC6",
+      "dummyToken": "0x06000FC6",
+      "methodIndex": 121863,
+      "typeDefinitionIndex": 19588,
+      "declaringType": "RenderStackStructure.Volumes.VolumeBlendQuery/ResolveJob",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeBlendQuery.cs",
+      "method": "CollectBlends",
+      "signature": "[Address(RVA = \"0x4B4DAE0\", Offset = \"0x4B4C4E0\", VA = \"0x184B4DAE0\")]\n        private void CollectBlends(int volumeCount)",
+      "nativeRva": "0x4B4DAE0",
+      "nativeBodies": [
+        {
+          "va": "0x184B4DAE0",
+          "rva": "0x4B4DAE0",
+          "fileOffset": 78955744,
+          "endExclusive": "0x184B4DB20",
+          "sha256": "42dcfe2e26dcd9ed253676f228429a401b675cf6e7959044a638e7d29d6f88a4"
+        },
+        {
+          "va": "0x184B4DC50",
+          "rva": "0x4B4DC50",
+          "fileOffset": 78956112,
+          "endExclusive": "0x184B4DC57",
+          "sha256": "0f86bf98c1959b534ef21752494f73a9f5eefa7dd4ac96f38c7fc8f63aa20a05"
+        },
+        {
+          "va": "0x184B4DB20",
+          "rva": "0x4B4DB20",
+          "fileOffset": 78955808,
+          "endExclusive": "0x184B4DC50",
+          "sha256": "c582f474a75b544c55205a6ccbce7165e168e22362ca0a7f561188be87e8dad1"
+        }
+      ],
+      "body": "for (int i = 0; i < ClosedMasks.Length; i++)\n            {\n                ClosedMasks[i] = 0;\n            }\n            int openFieldCount = UsedFieldCount;\n            if (openFieldCount == 0)\n            {\n                return;\n            }\n            for (int i = 0; i < Players.Length; i++)\n            {\n                PlayerLayer player = Players[i];\n                CollectRange(player.Start, player.Count, player.Weight, ref openFieldCount);\n            }\n            for (int i = 0; i < volumeCount; i++)\n            {\n                if (openFieldCount == 0)\n                {\n                    return;\n                }\n                int index = ActiveVolumes[i].Index;\n                float opacity = ActiveZones[index].Opacity;\n                if (opacity <= 0f)\n                {\n                    continue;\n                }\n                VolumeSpatialData.VolumeData volume = Volumes[index];\n                CollectRange(volume.PropertyStart, volume.PropertyCount, opacity, ref openFieldCount);\n            }\n            CollectRange(GlobalRange.Start, GlobalRange.Count, 1f, ref openFieldCount);",
+      "sourceBodyNormalizedSha256": "e5771b4258c2f6b66d5c989f984b1b1da960a1dbc3f246711145b7aec9d573ad",
+      "status": "managed-verified",
+      "behavior": "Zero all closed masks before the zero-field early return. Traverse players in input order, sorted zones and then the global range at full opacity. Stop zone traversal when all fields close, skip nonpositive zone opacity and preserve cached-zone use."
+    },
+    {
+      "originalToken": "0x06000FC7",
+      "dummyToken": "0x06000FC7",
+      "methodIndex": 121864,
+      "typeDefinitionIndex": 19588,
+      "declaringType": "RenderStackStructure.Volumes.VolumeBlendQuery/ResolveJob",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeBlendQuery.cs",
+      "method": "CollectRange",
+      "signature": "[Address(RVA = \"0x4B4DC60\", Offset = \"0x4B4C660\", VA = \"0x184B4DC60\")]\n        private void CollectRange(int start, int count, float opacity, ref int openFieldCount)",
+      "nativeRva": "0x4B4DC60",
+      "nativeBodies": [
+        {
+          "va": "0x184B4DC60",
+          "rva": "0x4B4DC60",
+          "fileOffset": 78956128,
+          "endExclusive": "0x184B4DCB7",
+          "sha256": "9067573e853d58187fcd6cccb10d75084ec77f898ead9fdd23a06edddb722070"
+        },
+        {
+          "va": "0x184B4DE60",
+          "rva": "0x4B4DE60",
+          "fileOffset": 78956640,
+          "endExclusive": "0x184B4DE74",
+          "sha256": "7fdd5cc9343945c38f56e096efe7f157f71503900933b513e9d486251dd0c4ff"
+        },
+        {
+          "va": "0x184B4DCB7",
+          "rva": "0x4B4DCB7",
+          "fileOffset": 78956215,
+          "endExclusive": "0x184B4DCD1",
+          "sha256": "43aa9656e09abf4d9e183270c2a3fb325ce25f07254a6c42d157231815c87f50"
+        },
+        {
+          "va": "0x184B4DE58",
+          "rva": "0x4B4DE58",
+          "fileOffset": 78956632,
+          "endExclusive": "0x184B4DE60",
+          "sha256": "8802703d2f54842f496caf3474d9cb13624b30e80292f3d8646363e8fb084e92"
+        },
+        {
+          "va": "0x184B4DCD1",
+          "rva": "0x4B4DCD1",
+          "fileOffset": 78956241,
+          "endExclusive": "0x184B4DCF3",
+          "sha256": "0ae335b91bf2f1f412c4bb12e3fc8c98402e75a50da5cf19f9a32945dfb20ed8"
+        },
+        {
+          "va": "0x184B4DE48",
+          "rva": "0x4B4DE48",
+          "fileOffset": 78956616,
+          "endExclusive": "0x184B4DE58",
+          "sha256": "41a41cc2cb5e452d526009d43af881809c5a031b555bd06da9b5f6eca13a76f2"
+        },
+        {
+          "va": "0x184B4DCF3",
+          "rva": "0x4B4DCF3",
+          "fileOffset": 78956275,
+          "endExclusive": "0x184B4DE48",
+          "sha256": "560398940bebf4eefb1802b5e992c3dc786aee3039c51f6d86a80278dd573b3f"
+        }
+      ],
+      "body": "if (opacity <= 0f || openFieldCount == 0)\n            {\n                return;\n            }\n            int end = unchecked(start + count);\n            for (int i = start; i < end; i++)\n            {\n                VolumePropertySet.PropertyData property = Properties[i];\n                uint open = ~ClosedMasks[property.StateIndex];\n                uint setMask = property.SetMask & open;\n                uint addMask = property.AddMask & open;\n                if (opacity <= 0.5f)\n                {\n                    setMask &= ~property.DiscreteMask;\n                }\n                if ((setMask | addMask) == 0)\n                {\n                    continue;\n                }\n                Blends.AddNoResize(\n                    new BlendData\n                    {\n                        PropertyIndex = i,\n                        StateIndex = property.StateIndex,\n                        SetMask = setMask,\n                        AddMask = addMask,\n                        Opacity = opacity,\n                    }\n                );\n                uint closeMask = opacity >= 1f ? setMask : setMask & property.DiscreteMask;\n                ClosedMasks[property.StateIndex] |= closeMask;\n                openFieldCount = unchecked(openFieldCount - math.countbits(closeMask));\n                if (openFieldCount == 0)\n                {\n                    break;\n                }\n            }",
+      "sourceBodyNormalizedSha256": "d9137bf84a109797391e70378684e15ade2e1a842bff1d05ac4e0887fbc0f975",
+      "status": "managed-verified",
+      "behavior": "Filter set and additive masks by open state fields. Remove discrete set bits at opacity at most one-half, append surviving blends before closing fields, close all set bits at opacity at least one or just discrete set bits otherwise, subtract their population count and stop exactly at zero. Preserve NaN branches, wrapping range end and append-before-mask-update order."
+    },
+    {
+      "originalToken": "0x06000FC8",
+      "dummyToken": "0x06000FC8",
+      "methodIndex": 121865,
+      "typeDefinitionIndex": 19588,
+      "declaringType": "RenderStackStructure.Volumes.VolumeBlendQuery/ResolveJob",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeBlendQuery.cs",
+      "method": "Opacity",
+      "signature": "[Address(RVA = \"0x4B4DE80\", Offset = \"0x4B4C880\", VA = \"0x184B4DE80\")]\n        private static float Opacity(in VolumeSpatialData.ZoneData zone, float3 localPosition)",
+      "nativeRva": "0x4B4DE80",
+      "nativeBodies": [
+        {
+          "va": "0x184B4DE80",
+          "rva": "0x4B4DE80",
+          "fileOffset": 78956672,
+          "endExclusive": "0x184B4DFBA",
+          "sha256": "5a3436cf616dad67b2266d353148ca882c86c57f650d1ecf0802590dca5d29ee"
+        }
+      ],
+      "body": "float3 position = math.saturate(localPosition + 0.5f);\n            float bottomNear = zone.BottomOpacity.x + (zone.BottomOpacity.y - zone.BottomOpacity.x) * position.x;\n            float bottomFar = zone.BottomOpacity.z + (zone.BottomOpacity.w - zone.BottomOpacity.z) * position.x;\n            float topNear = zone.TopOpacity.x + (zone.TopOpacity.y - zone.TopOpacity.x) * position.x;\n            float topFar = zone.TopOpacity.z + (zone.TopOpacity.w - zone.TopOpacity.z) * position.x;\n            float bottom = bottomNear + (bottomFar - bottomNear) * position.z;\n            float top = topNear + (topFar - topNear) * position.z;\n            return bottom + (top - bottom) * position.y;",
+      "sourceBodyNormalizedSha256": "765d6b2304ba58eea84a9045faf2edc5fb527f06252bd6dba096601d16aa3bd7",
+      "status": "managed-verified",
+      "behavior": "Clamp local coordinates plus one-half, mapping unordered coordinates to one, and interpolate x then z on bottom/top corner values before interpolating y. Preserve unclamped opacity values and single-precision arithmetic order."
+    },
+    {
+      "originalToken": "0x06000FCA",
+      "dummyToken": "0x06000FCA",
+      "methodIndex": 121867,
+      "typeDefinitionIndex": 19589,
+      "declaringType": "RenderStackStructure.Volumes.VolumeBlendQuery/PlayerLayer",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeBlendQuery.cs",
+      "method": "Equals",
+      "signature": "[Address(RVA = \"0x4B4E090\", Offset = \"0x4B4CA90\", VA = \"0x184B4E090\", Slot = \"4\")]\n        public bool Equals(PlayerLayer other)",
+      "nativeRva": "0x4B4E090",
+      "nativeBodies": [
+        {
+          "va": "0x184B4E090",
+          "rva": "0x4B4E090",
+          "fileOffset": 78957200,
+          "endExclusive": "0x184B4E0B1",
+          "sha256": "9c2f8feec3f81e4b619ca9701c7fc591723b5568eaed413461bcdea78711560a"
+        }
+      ],
+      "body": "return Start == other.Start && Count == other.Count && Weight == other.Weight;",
+      "sourceBodyNormalizedSha256": "2953fadecd0af2ec5089a8522c24c0872d36e62f82c9f134e1c49074e6c29624",
+      "status": "managed-verified",
+      "behavior": "Compare start and count exactly and weight with ordered float equality; NaN is unequal and signed zeros compare equal."
+    },
+    {
+      "originalToken": "0x06000FB9",
+      "dummyToken": "0x06000FB9",
+      "methodIndex": 121850,
+      "typeDefinitionIndex": 19591,
+      "declaringType": "RenderStackStructure.Volumes.VolumeBlendQuery",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeBlendQuery.cs",
+      "method": "CompareActiveVolumes",
+      "signature": "[Address(RVA = \"0x4B4C370\", Offset = \"0x4B4AD70\", VA = \"0x184B4C370\")]\n    private static int CompareActiveVolumes(ActiveVolumeData left, ActiveVolumeData right)",
+      "nativeRva": "0x4B4C370",
+      "nativeBodies": [
+        {
+          "va": "0x184B4C370",
+          "rva": "0x4B4C370",
+          "fileOffset": 78949744,
+          "endExclusive": "0x184B4C3C9",
+          "sha256": "835f548b110068da0d21cb241fbbdcf91ba57bd96a8eee4d1bfd9281c406297d"
+        }
+      ],
+      "body": "if (left.Priority != right.Priority)\n        {\n            return left.Priority > right.Priority ? -1 : 1;\n        }\n        if (left.WorldVolume == right.WorldVolume)\n        {\n            return left.Index.CompareTo(right.Index);\n        }\n        return left.WorldVolume < right.WorldVolume ? -1 : 1;",
+      "sourceBodyNormalizedSha256": "3f3a6d0fbcd2470069d18d6f41c3f266391cacde63790d07b708c029c87560ba",
+      "status": "managed-verified",
+      "behavior": "Order priority descending, world volume ascending and then volume index ascending. Unordered unequal world volumes return positive one, including two NaNs."
+    },
+    {
+      "originalToken": "0x06000FBA",
+      "dummyToken": "0x06000FBA",
+      "methodIndex": 121851,
+      "typeDefinitionIndex": 19591,
+      "declaringType": "RenderStackStructure.Volumes.VolumeBlendQuery",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeBlendQuery.cs",
+      "method": "EdgeOpacity",
+      "signature": "[Address(RVA = \"0x4B4C3D0\", Offset = \"0x4B4ADD0\", VA = \"0x184B4C3D0\")]\n    private static float EdgeOpacity(float3 localPosition, float3 scale, float invBlendDistanceSq)",
+      "nativeRva": "0x4B4C3D0",
+      "nativeBodies": [
+        {
+          "va": "0x184B4C3D0",
+          "rva": "0x4B4C3D0",
+          "fileOffset": 78949840,
+          "endExclusive": "0x184B4C432",
+          "sha256": "9ed8af894f7126401073443c4b64428c6ff57ff5fb19befd86949ffa19862403"
+        },
+        {
+          "va": "0x184B4C4EC",
+          "rva": "0x4B4C4EC",
+          "fileOffset": 78950124,
+          "endExclusive": "0x184B4C51F",
+          "sha256": "d25baecf1aa837fded8cd7940848f32757003891a07108dfa8f4773d7bf5fc0e"
+        },
+        {
+          "va": "0x184B4C432",
+          "rva": "0x4B4C432",
+          "fileOffset": 78949938,
+          "endExclusive": "0x184B4C4D3",
+          "sha256": "aae5e8b3ffcb14d88dce70a4131f2ecdaf6ffe2073a946ea9de9dd487e5df89c"
+        },
+        {
+          "va": "0x184B4C4D3",
+          "rva": "0x4B4C4D3",
+          "fileOffset": 78950099,
+          "endExclusive": "0x184B4C4EC",
+          "sha256": "3831c842c531e8ea00f6ef7d8ef346ad4b8ad46a53a90d5ac84762ddef88fb18"
+        }
+      ],
+      "body": "float3 outside = math.abs(localPosition) - 0.5f;\n        if (invBlendDistanceSq <= 0f)\n        {\n            return outside.x > 0f || outside.y > 0f || outside.z > 0f ? -1f : 1f;\n        }\n        float3 distance = math.max(outside, 0f) * scale;\n        float distanceSq = ((distance.y * distance.y + distance.x * distance.x) + distance.z * distance.z) * invBlendDistanceSq;\n        return distanceSq > 1f ? -1f : 1f - (float)Math.Sqrt(distanceSq);",
+      "sourceBodyNormalizedSha256": "9ed1612e780513a476c037fc5d17f63db7fb050b07ac2f9bcbb362ee2dcce294",
+      "status": "managed-verified",
+      "behavior": "Compute distance outside the centered half-unit box in world-scale units. Nonpositive inverse blend distance gives hard inclusion or negative-one rejection. Otherwise reject squared distance greater than one and return one minus the float-rounded double square root. Preserve native max-with-zero and unordered cases."
+    },
+    {
+      "originalToken": "0x06000FBB",
+      "dummyToken": "0x06000FBB",
+      "methodIndex": 121852,
+      "typeDefinitionIndex": 19591,
+      "declaringType": "RenderStackStructure.Volumes.VolumeBlendQuery",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeBlendQuery.cs",
+      "method": "get_Blends",
+      "signature": "[Address(RVA = \"0x7226E0\", Offset = \"0x7210E0\", VA = \"0x1807226E0\")]\n        get",
+      "nativeRva": "0x7226E0",
+      "nativeBodies": [
+        {
+          "va": "0x1807226E0",
+          "rva": "0x7226E0",
+          "fileOffset": 7475424,
+          "endExclusive": "0x1807226E5",
+          "sha256": "348f66ab6477e09117e6c12cb0678a98b055b77b3de62353f9326ab99e0c27f9"
+        }
+      ],
+      "body": "return _blends;",
+      "sourceBodyNormalizedSha256": "9244384047dfc9e67e1683e1664cd1b5c5b45b6837c67e3cb2bec160203260fd",
+      "status": "managed-verified",
+      "behavior": "Return the existing shared NativeList<BlendData> value."
+    },
+    {
+      "originalToken": "0x06000FBC",
+      "dummyToken": "0x06000FBC",
+      "methodIndex": 121853,
+      "typeDefinitionIndex": 19591,
+      "declaringType": "RenderStackStructure.Volumes.VolumeBlendQuery",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeBlendQuery.cs",
+      "method": "Prepare",
+      "signature": "[Address(RVA = \"0x4B4C520\", Offset = \"0x4B4AF20\", VA = \"0x184B4C520\")]\n    public void Prepare(int volumeCount, int stateCount, int propertyCount, bool resetZones)",
+      "nativeRva": "0x4B4C520",
+      "nativeBodies": [
+        {
+          "va": "0x184B4C520",
+          "rva": "0x4B4C520",
+          "fileOffset": 78950176,
+          "endExclusive": "0x184B4C536",
+          "sha256": "b8733635d08a28a0eb2d2186e51e5cf2c5a03197079fb2be0e6e2b41debeea4f"
+        },
+        {
+          "va": "0x184B4C536",
+          "rva": "0x4B4C536",
+          "fileOffset": 78950198,
+          "endExclusive": "0x184B4C541",
+          "sha256": "f5e47187380da123fc8ae8318cb0ea8ad6fac6bf2ac9c3a2aa0c98c5f07133e9"
+        },
+        {
+          "va": "0x184B4C541",
+          "rva": "0x4B4C541",
+          "fileOffset": 78950209,
+          "endExclusive": "0x184B4C64F",
+          "sha256": "f7c1b382613c6a377b2377b0987a8ebbe89087b0b5292c2a0626dc98d0e582a5"
+        },
+        {
+          "va": "0x184B4C64F",
+          "rva": "0x4B4C64F",
+          "fileOffset": 78950479,
+          "endExclusive": "0x184B4C676",
+          "sha256": "a12345927ea311d5d5cbc048972aecae2c5df1d4aced36642a9876bf53efd727"
+        },
+        {
+          "va": "0x184B4C826",
+          "rva": "0x4B4C826",
+          "fileOffset": 78950950,
+          "endExclusive": "0x184B4C945",
+          "sha256": "5f611a71c1eaec7822a7f5960f0279451b11f93009b76066c2a2b3219b64c7d2"
+        },
+        {
+          "va": "0x184B4C676",
+          "rva": "0x4B4C676",
+          "fileOffset": 78950518,
+          "endExclusive": "0x184B4C826",
+          "sha256": "67ae75a309298eb4cc15d73de900bb8f134a029db3cb850330648e4ba5814ce6"
+        },
+        {
+          "va": "0x184B4C945",
+          "rva": "0x4B4C945",
+          "fileOffset": 78951237,
+          "endExclusive": "0x184B4CA0C",
+          "sha256": "bde0fbf5eb9d9834ea07b63aa3bd2bc811e0fe46ec03dca6d8ae1912bd6691a7"
+        },
+        {
+          "va": "0x184B4CA0C",
+          "rva": "0x4B4CA0C",
+          "fileOffset": 78951436,
+          "endExclusive": "0x184B4CA5D",
+          "sha256": "dc60ce83c975d6528418463d3d3229baa08059a1518763ca31a173b771e8d829"
+        }
+      ],
+      "body": "if (!_activeZones.IsCreated || _activeZones.Length != volumeCount)\n        {\n            NativeArrayUtils.Resize(ref _activeZones, volumeCount, 0, Allocator.Persistent, NativeArrayOptions.UninitializedMemory);\n            NativeArrayUtils.Resize(ref _activeVolumes, volumeCount, 0, Allocator.Persistent, NativeArrayOptions.UninitializedMemory);\n        }\n        if (!_activeCount.IsCreated)\n        {\n            _activeCount = new NativeArray<int>(1, Allocator.Persistent, NativeArrayOptions.ClearMemory);\n        }\n        if (!_players.IsCreated)\n        {\n            _players = new NativeList<PlayerLayer>(Allocator.Persistent);\n        }\n        if (!_closedMasks.IsCreated || _closedMasks.Length != stateCount)\n        {\n            NativeArrayUtils.Resize(ref _closedMasks, stateCount, 0, Allocator.Persistent, NativeArrayOptions.UninitializedMemory);\n        }\n        if (_blends.IsCreated)\n        {\n            _blends.Clear();\n            if (_blends.Capacity < propertyCount)\n            {\n                _blends.Capacity = propertyCount;\n            }\n        }\n        else\n        {\n            _blends = new NativeList<BlendData>(propertyCount, Allocator.Persistent);\n        }\n        if (resetZones)\n        {\n            for (int i = 0; i < _activeZones.Length; i++)\n            {\n                _activeZones[i] = new ActiveZoneData\n                {\n                    WorldVolume = -1f,\n                    Opacity = 0f,\n                    ZoneIndex = int.MaxValue,\n                };\n            }\n            _activeCount[0] = 0;\n        }",
+      "sourceBodyNormalizedSha256": "391a3625ab2288da3acb36effba012324498c3634d9cafc24ce52c8885e56c0c",
+      "status": "managed-verified",
+      "behavior": "Resize zone and volume buffers together when the zone buffer is absent or has a different volume count; copy no old entries. Create count/player buffers as needed, resize state masks, clear and grow blends, and optionally reset every zone sentinel and cached count. Preserve dependency-call and publication order."
+    },
+    {
+      "originalToken": "0x06000FBD",
+      "dummyToken": "0x06000FBD",
+      "methodIndex": 121854,
+      "typeDefinitionIndex": 19591,
+      "declaringType": "RenderStackStructure.Volumes.VolumeBlendQuery",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeBlendQuery.cs",
+      "method": "SetPlayers",
+      "signature": "[Address(RVA = \"0x4B4CA60\", Offset = \"0x4B4B460\", VA = \"0x184B4CA60\")]\n    public bool SetPlayers(IReadOnlyList<VolumePropertySet.PlayerRange> players)",
+      "nativeRva": "0x4B4CA60",
+      "nativeBodies": [
+        {
+          "va": "0x184B4CA60",
+          "rva": "0x4B4CA60",
+          "fileOffset": 78951520,
+          "endExclusive": "0x184B4CDBF",
+          "sha256": "c799cbae692f6f76fb5d1b1f83138fbb1063cdc0e9b550c110024889e248ff98"
+        }
+      ],
+      "body": "int previousCount = _players.Length;\n        bool changed = previousCount != players.Count;\n        _players.Resize(players.Count, NativeArrayOptions.UninitializedMemory);\n        for (int i = 0; i < players.Count; i++)\n        {\n            VolumePropertySet.PlayerRange player = players[i];\n            PlayerLayer layer = new PlayerLayer\n            {\n                Start = player.Range.Start,\n                Count = player.Range.Count,\n                Weight = player.Volume.Weight,\n            };\n            changed |= !layer.Equals(_players[i]);\n            _players[i] = layer;\n        }\n        return changed;",
+      "sourceBodyNormalizedSha256": "79839eb021ec72a6667305f1470d4e21a123dd8e9c72c24de922e2593ed699c8",
+      "status": "managed-verified",
+      "behavior": "Read old player count, compare incoming count, resize without clearing, then repeatedly query input Count and indexer. Compare start/count/weight and always write each layer. NaN weight is unequal to itself; earlier changes survive later indexer failures."
+    },
+    {
+      "originalToken": "0x06000FBE",
+      "dummyToken": "0x06000FBE",
+      "methodIndex": 121855,
+      "typeDefinitionIndex": 19591,
+      "declaringType": "RenderStackStructure.Volumes.VolumeBlendQuery",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeBlendQuery.cs",
+      "method": "Resolve",
+      "signature": "[Address(RVA = \"0x4B4CDC0\", Offset = \"0x4B4B7C0\", VA = \"0x184B4CDC0\")]\n    public void Resolve(VolumeSpatialData spatial, VolumePropertySet properties, float3 position, int hitCount, bool queryZones)",
+      "nativeRva": "0x4B4CDC0",
+      "nativeBodies": [
+        {
+          "va": "0x184B4CDC0",
+          "rva": "0x4B4CDC0",
+          "fileOffset": 78952384,
+          "endExclusive": "0x184B4CEA9",
+          "sha256": "82072aaea2c882be6e4dbef1a6529685ebcf2442742e0381f7d900f3a17df218"
+        },
+        {
+          "va": "0x184B4CF0D",
+          "rva": "0x4B4CF0D",
+          "fileOffset": 78952717,
+          "endExclusive": "0x184B4D12E",
+          "sha256": "02bd617f1dc2d6a366401f27194dc6935142d4fba78deb032e7d63a05ce3853f"
+        },
+        {
+          "va": "0x184B4CEA9",
+          "rva": "0x4B4CEA9",
+          "fileOffset": 78952617,
+          "endExclusive": "0x184B4CF0D",
+          "sha256": "7763a301522f9dbfdd476e5be7441b03e2617e270a2e1c53a8a28ffa109fdcbe"
+        }
+      ],
+      "body": "_blends.Clear();\n        ResolveJob job = new ResolveJob\n        {\n            Position = position,\n            GlobalRange = properties.GlobalRange,\n            Players = _players.AsArray(),\n            QueryZones = queryZones,\n            VolumeHitCount = hitCount,\n            VolumeHits = spatial.Hits,\n            Volumes = spatial.Volumes,\n            Zones = spatial.Zones,\n            Properties = properties.Data,\n            ZoneBounds = spatial.ZoneBounds,\n            ActiveZones = _activeZones,\n            ActiveVolumes = _activeVolumes,\n            ActiveVolumeCount = _activeCount,\n            ClosedMasks = _closedMasks,\n            UsedFieldCount = properties.FieldCount,\n            Blends = _blends,\n        };\n        job.Run();",
+      "sourceBodyNormalizedSha256": "ddf6a97d45e9394b701b1b819e0ef284d341c3fafd38e3afa7f2af62ea5b31a1",
+      "status": "managed-verified",
+      "behavior": "Clear blends before reading dependencies, populate the resolve job in observed dependency order and invoke synchronous IJobExtensions.Run."
+    },
+    {
+      "originalToken": "0x06000FBF",
+      "dummyToken": "0x06000FBF",
+      "methodIndex": 121856,
+      "typeDefinitionIndex": 19591,
+      "declaringType": "RenderStackStructure.Volumes.VolumeBlendQuery",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeBlendQuery.cs",
+      "method": "Dispose",
+      "signature": "[Address(RVA = \"0x4B4D130\", Offset = \"0x4B4BB30\", VA = \"0x184B4D130\", Slot = \"4\")]\n    public void Dispose()",
+      "nativeRva": "0x4B4D130",
+      "nativeBodies": [
+        {
+          "va": "0x184B4D130",
+          "rva": "0x4B4D130",
+          "fileOffset": 78953264,
+          "endExclusive": "0x184B4D2FB",
+          "sha256": "f9161e21576ea8df0319f9f5ea947f914439258981260a6d3fa1b55194004e28"
+        }
+      ],
+      "body": "NativeArrayUtils.Dispose(ref _activeZones);\n        NativeArrayUtils.Dispose(ref _activeVolumes);\n        NativeArrayUtils.Dispose(ref _activeCount);\n        NativeArrayUtils.Dispose(ref _closedMasks);\n        if (_blends.IsCreated)\n        {\n            _blends.Dispose();\n        }\n        _blends = default;\n        if (_players.IsCreated)\n        {\n            _players.Dispose();\n        }\n        _players = default;",
+      "sourceBodyNormalizedSha256": "9a571b3e906de018009b6857df05f49b180f123c0316a963c262c012a037f202",
+      "status": "managed-verified",
+      "behavior": "Dispose zone, volume, count and mask arrays in order, then conditionally dispose and explicitly clear blend and player list handles."
+    },
+    {
+      "originalToken": "0x06000FC0",
+      "dummyToken": "0x06000FC0",
+      "methodIndex": 121857,
+      "typeDefinitionIndex": 19591,
+      "declaringType": "RenderStackStructure.Volumes.VolumeBlendQuery",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeBlendQuery.cs",
+      "method": ".ctor",
+      "signature": "[Address(RVA = \"0x6C2000\", Offset = \"0x6C0A00\", VA = \"0x1806C2000\")]\n    public VolumeBlendQuery()",
+      "nativeRva": "0x6C2000",
+      "nativeBodies": [
+        {
+          "va": "0x1806C2000",
+          "rva": "0x6C2000",
+          "fileOffset": 7080448,
+          "endExclusive": "0x1806C2003",
+          "sha256": "b6cbececf1b07e74f37d57710c68c31f0b92cb08d51093252b321b07542e177b"
+        }
+      ],
+      "body": "",
+      "sourceBodyNormalizedSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "managed-verified",
+      "behavior": "Empty managed constructor; all resource handles retain default initialization."
+    }
+  ],
+  "sourceFiles": [
+    {
+      "file": "RenderStackStructure/Volumes/VolumeBlendQuery.cs",
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeBlendQuery.cs",
+      "bytes": 22614,
+      "sha256": "bea1f16e9dfa65cbb82e5d391382a8f1a802340ac6aeb2b82132c891210d7bd7"
+    }
+  ],
+  "reviewedTypes": [
+    {
+      "declaringType": "RenderStackStructure.Volumes.VolumeBlendQuery/ActiveZoneData",
+      "typeDefinitionIndex": 19585,
+      "originalTypeToken": "0x0200023A",
+      "fieldCount": 3,
+      "methodCount": 0,
+      "sourceFile": "RenderStackStructure/Volumes/VolumeBlendQuery.cs",
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.Volumes.VolumeBlendQuery/ActiveVolumeData",
+      "typeDefinitionIndex": 19586,
+      "originalTypeToken": "0x0200023B",
+      "fieldCount": 3,
+      "methodCount": 0,
+      "sourceFile": "RenderStackStructure/Volumes/VolumeBlendQuery.cs",
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.Volumes.VolumeBlendQuery/ResolveJob/ActiveVolumeComparer",
+      "typeDefinitionIndex": 19587,
+      "originalTypeToken": "0x0200023D",
+      "fieldCount": 0,
+      "methodCount": 1,
+      "sourceFile": "RenderStackStructure/Volumes/VolumeBlendQuery.cs",
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.Volumes.VolumeBlendQuery/ResolveJob",
+      "typeDefinitionIndex": 19588,
+      "originalTypeToken": "0x0200023C",
+      "fieldCount": 16,
+      "methodCount": 8,
+      "sourceFile": "RenderStackStructure/Volumes/VolumeBlendQuery.cs",
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.Volumes.VolumeBlendQuery/PlayerLayer",
+      "typeDefinitionIndex": 19589,
+      "originalTypeToken": "0x0200023E",
+      "fieldCount": 3,
+      "methodCount": 1,
+      "sourceFile": "RenderStackStructure/Volumes/VolumeBlendQuery.cs",
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.Volumes.VolumeBlendQuery/BlendData",
+      "typeDefinitionIndex": 19590,
+      "originalTypeToken": "0x0200023F",
+      "fieldCount": 5,
+      "methodCount": 0,
+      "sourceFile": "RenderStackStructure/Volumes/VolumeBlendQuery.cs",
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.Volumes.VolumeBlendQuery",
+      "typeDefinitionIndex": 19591,
+      "originalTypeToken": "0x02000239",
+      "fieldCount": 6,
+      "methodCount": 8,
+      "sourceFile": "RenderStackStructure/Volumes/VolumeBlendQuery.cs",
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    }
+  ],
+  "counts": {
+    "types": 7,
+    "fields": 36,
+    "methods": 18,
+    "unknownBodiesInSelectedTypes": 0,
+    "nativeFragments": 45,
+    "retainedDependencyBodies": 1
+  },
+  "managedVerification": {
+    "project": "tools/verify-renderstack-blend-query/VerifyRenderStackBlendQuery.csproj",
+    "runs": [
+      {
+        "configuration": "Release",
+        "checks": 8910,
+        "status": "passed",
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-blend-query\\final\\Release-verification.log",
+          "bytes": 48,
+          "sha256": "f00447e7f082baff47d87796cd3f6136540a92e1f2a98df75ed3bdbcd1442911"
+        }
+      },
+      {
+        "configuration": "Debug",
+        "checks": 8910,
+        "status": "passed",
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-blend-query\\final\\Debug-verification.log",
+          "bytes": 48,
+          "sha256": "f00447e7f082baff47d87796cd3f6136540a92e1f2a98df75ed3bdbcd1442911"
+        }
+      }
+    ],
+    "sourceFiles": [
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-blend-query\\VerifyRenderStackBlendQuery.csproj",
+        "bytes": 1197,
+        "sha256": "6b38dd0caa3d75e74dd2ace3230ebae9271ebafc97c72993ae987fd2c9f503e6"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-blend-query\\Program.cs",
+        "bytes": 31289,
+        "sha256": "287870b00622abfc107aa7b86d8965b8b71312a6691a0efd9d2e12aa23069766"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-blend-query\\Fixtures.cs",
+        "bytes": 11961,
+        "sha256": "505bfbb82aa32c1c5d788eab7673ee34f3c14cdefc5850b88dc8ea6ab7423847"
+      }
+    ],
+    "dependencyFixtures": "Explicit pinned NativeArray buffers, shared NativeList storage, finite-order pointer sorting, synchronous job runner, mathematics and volume-data/resize fixtures. No Unity or enclosing volume-system implementation is claimed."
+  },
+  "contractComparison": {
+    "status": "passed",
+    "types": 7,
+    "fields": 36,
+    "methods": 18,
+    "details": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-blend-query\\final\\selected-contracts.json",
+      "bytes": 137647,
+      "sha256": "1633b27efeff49aab40128024b4db7110e08c89bcfd2ecabf408f0c7f7a05a32"
+    },
+    "readerTemplate": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
+      "bytes": 3111,
+      "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad"
+    },
+    "derivedReader": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-blend-query\\final\\read-selected-contracts.ps1",
+      "bytes": 4148,
+      "sha256": "bd6ca9323aff1c4197e8391e568515c43da089b8e97153a1baf4e9bce34620e5"
+    },
+    "methodOrderNormalization": "Compare logical members by full signature; compiler-assigned method order and physical tokens are not original source-layout claims.",
+    "fixtureNormalization": "BurstCompileAttribute constructor signature and decoded argument/property/field names, types and values are compared; only assembly qualification of fixture-defined enum argument types is normalized. Other non-annotation custom attribute blobs remain byte-exact.",
+    "nativeFieldOffsetsChecked": 36
+  },
+  "limitations": [
+    "Original client/native code was inspected as bytes and was never loaded or executed. Static recovered behavior is not observed client rendering.",
+    "The actual selected source is compiled and executed with clearly identified dependency fixtures, not the complete RenderStack assembly or Unity runtime.",
+    "Sort fixtures use .NET span sorting on finite total-order data. Native sort results for inconsistent NaN comparers, concurrent changes, invalid/aliasing native buffers, allocator exhaustion and extreme buffer sizes are not claimed.",
+    "NativeArrayUtils Resize/Dispose and engine/native collection internals remain dependency calls. Fixtures verify caller argument/order and ordinary effects rather than recovering those external implementations.",
+    "Uninitialized new native entries are not assigned invented original values; checks rely on explicit reset or already initialized cache state.",
+    "Annotation tokens identify original members; verifier physical metadata tokens are compiler-assigned."
+  ]
+}
