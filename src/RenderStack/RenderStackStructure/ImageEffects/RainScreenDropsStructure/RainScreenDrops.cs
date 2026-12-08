@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -100,11 +100,21 @@ public class RainScreenDrops : IImageEffect
         [Token(Token = "0x60001F2")]
         [Address(RVA = "0x8BBC40", Offset = "0x8BA640", VA = "0x1808BBC40", Slot = "4")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001F2 token=0x60001F2 RVA=0x8BBC40"); }
+        get
+        {
+            // Reimplemented token=0x060001F2 nativeRVA=0x8BBC40.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.IsEnabled__BackingField;
+        }
         [Token(Token = "0x60001F3")]
         [Address(RVA = "0x9624D0", Offset = "0x960ED0", VA = "0x1809624D0", Slot = "5")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001F3 token=0x60001F3 RVA=0x9624D0"); }
+        set
+        {
+            // Reimplemented token=0x060001F3 nativeRVA=0x9624D0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.IsEnabled__BackingField = value;
+        }
     }
 
     [Token(Token = "0x170000CD")]
@@ -112,7 +122,12 @@ public class RainScreenDrops : IImageEffect
     {
         [Token(Token = "0x60001F4")]
         [Address(RVA = "0x715F40", Offset = "0x714940", VA = "0x180715F40")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001F4 token=0x60001F4 RVA=0x715F40"); }
+        get
+        {
+            // Reimplemented token=0x060001F4 nativeRVA=0x715F40.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._intensity;
+        }
         [Token(Token = "0x60001F5")]
         [Address(RVA = "0x4A0E580", Offset = "0x4A0CF80", VA = "0x184A0E580")]
         set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001F5 token=0x60001F5 RVA=0x4A0E580"); }

@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -86,7 +86,12 @@ public sealed class ImpostorsResourcesAsset : ScriptableObject
     {
         [Token(Token = "0x6000D26")]
         [Address(RVA = "0x8B9A90", Offset = "0x8B8490", VA = "0x1808B9A90")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000D26 token=0x6000D26 RVA=0x8B9A90"); }
+        get
+        {
+            // Reimplemented token=0x06000D26 nativeRVA=0x8B9A90.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._texelDensity;
+        }
     }
 
     [Token(Token = "0x17000587")]
@@ -94,7 +99,12 @@ public sealed class ImpostorsResourcesAsset : ScriptableObject
     {
         [Token(Token = "0x6000D27")]
         [Address(RVA = "0x7DDD20", Offset = "0x7DC720", VA = "0x1807DDD20")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000D27 token=0x6000D27 RVA=0x7DDD20"); }
+        get
+        {
+            // Reimplemented token=0x06000D27 nativeRVA=0x7DDD20.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._minFrameResolution;
+        }
     }
 
     [Token(Token = "0x17000588")]
@@ -102,7 +112,12 @@ public sealed class ImpostorsResourcesAsset : ScriptableObject
     {
         [Token(Token = "0x6000D28")]
         [Address(RVA = "0x8093C0", Offset = "0x807DC0", VA = "0x1808093C0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000D28 token=0x6000D28 RVA=0x8093C0"); }
+        get
+        {
+            // Reimplemented token=0x06000D28 nativeRVA=0x8093C0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._maxFrameResolution;
+        }
     }
 
     [Token(Token = "0x17000589")]
@@ -110,7 +125,12 @@ public sealed class ImpostorsResourcesAsset : ScriptableObject
     {
         [Token(Token = "0x6000D29")]
         [Address(RVA = "0x70EAE0", Offset = "0x70D4E0", VA = "0x18070EAE0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000D29 token=0x6000D29 RVA=0x70EAE0"); }
+        get
+        {
+            // Reimplemented token=0x06000D29 nativeRVA=0x70EAE0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._frameCount;
+        }
     }
 
     [Token(Token = "0x1700058A")]
@@ -118,7 +138,12 @@ public sealed class ImpostorsResourcesAsset : ScriptableObject
     {
         [Token(Token = "0x6000D2A")]
         [Address(RVA = "0x75EB90", Offset = "0x75D590", VA = "0x18075EB90")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000D2A token=0x6000D2A RVA=0x75EB90"); }
+        get
+        {
+            // Reimplemented token=0x06000D2A nativeRVA=0x75EB90.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._padding;
+        }
     }
 
     [Token(Token = "0x1700058B")]
@@ -126,7 +151,12 @@ public sealed class ImpostorsResourcesAsset : ScriptableObject
     {
         [Token(Token = "0x6000D2B")]
         [Address(RVA = "0x871A50", Offset = "0x870450", VA = "0x180871A50")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000D2B token=0x6000D2B RVA=0x871A50"); }
+        get
+        {
+            // Reimplemented token=0x06000D2B nativeRVA=0x871A50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._supersample;
+        }
     }
 
     [Token(Token = "0x1700058C")]
@@ -134,7 +164,12 @@ public sealed class ImpostorsResourcesAsset : ScriptableObject
     {
         [Token(Token = "0x6000D2C")]
         [Address(RVA = "0x7C63F0", Offset = "0x7C4DF0", VA = "0x1807C63F0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000D2C token=0x6000D2C RVA=0x7C63F0"); }
+        get
+        {
+            // Reimplemented token=0x06000D2C nativeRVA=0x7C63F0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._sourceLod;
+        }
     }
 
     [Token(Token = "0x1700058D")]
@@ -142,7 +177,12 @@ public sealed class ImpostorsResourcesAsset : ScriptableObject
     {
         [Token(Token = "0x6000D2D")]
         [Address(RVA = "0xCE5970", Offset = "0xCE4370", VA = "0x180CE5970")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000D2D token=0x6000D2D RVA=0xCE5970"); }
+        get
+        {
+            // Reimplemented token=0x06000D2D nativeRVA=0xCE5970.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._barkOcclusion;
+        }
     }
 
     [Token(Token = "0x1700058E")]
@@ -150,7 +190,12 @@ public sealed class ImpostorsResourcesAsset : ScriptableObject
     {
         [Token(Token = "0x6000D2E")]
         [Address(RVA = "0x715F00", Offset = "0x714900", VA = "0x180715F00")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000D2E token=0x6000D2E RVA=0x715F00"); }
+        get
+        {
+            // Reimplemented token=0x06000D2E nativeRVA=0x715F00.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._barkThreshold;
+        }
     }
 
     [Token(Token = "0x1700058F")]
@@ -158,7 +203,12 @@ public sealed class ImpostorsResourcesAsset : ScriptableObject
     {
         [Token(Token = "0x6000D2F")]
         [Address(RVA = "0x715F20", Offset = "0x714920", VA = "0x180715F20")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000D2F token=0x6000D2F RVA=0x715F20"); }
+        get
+        {
+            // Reimplemented token=0x06000D2F nativeRVA=0x715F20.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._minLeafShare;
+        }
     }
 
     [Token(Token = "0x6000D30")]

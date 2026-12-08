@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -38,7 +38,12 @@ public class SunParameters
     {
         [Token(Token = "0x6000B37")]
         [Address(RVA = "0x747140", Offset = "0x745B40", VA = "0x180747140")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000B37 token=0x6000B37 RVA=0x747140"); }
+        get
+        {
+            // Reimplemented token=0x06000B37 nativeRVA=0x747140.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._meshColor;
+        }
     }
 
     [Token(Token = "0x170004BD")]
@@ -46,7 +51,12 @@ public class SunParameters
     {
         [Token(Token = "0x6000B38")]
         [Address(RVA = "0x8B9A90", Offset = "0x8B8490", VA = "0x1808B9A90")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000B38 token=0x6000B38 RVA=0x8B9A90"); }
+        get
+        {
+            // Reimplemented token=0x06000B38 nativeRVA=0x8B9A90.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._meshSize;
+        }
     }
 
     [Token(Token = "0x170004BE")]
@@ -54,7 +64,12 @@ public class SunParameters
     {
         [Token(Token = "0x6000B39")]
         [Address(RVA = "0x8ADD10", Offset = "0x8AC710", VA = "0x1808ADD10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000B39 token=0x6000B39 RVA=0x8ADD10"); }
+        get
+        {
+            // Reimplemented token=0x06000B39 nativeRVA=0x8ADD10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._meshBrightness;
+        }
     }
 
     [Token(Token = "0x170004BF")]
@@ -62,7 +77,12 @@ public class SunParameters
     {
         [Token(Token = "0x6000B3A")]
         [Address(RVA = "0x7D5CA0", Offset = "0x7D46A0", VA = "0x1807D5CA0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000B3A token=0x6000B3A RVA=0x7D5CA0"); }
+        get
+        {
+            // Reimplemented token=0x06000B3A nativeRVA=0x7D5CA0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._meshContrast;
+        }
     }
 
     [Token(Token = "0x6000B3B")]

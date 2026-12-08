@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -113,7 +113,12 @@ public sealed class PbrSkyVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000DEF")]
         [Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000DEF token=0x6000DEF RVA=0x765DD0"); }
+        get
+        {
+            // Reimplemented token=0x06000DEF nativeRVA=0x765DD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._scatteringBrightness;
+        }
     }
 
     [Token(Token = "0x170005CE")]
@@ -121,7 +126,12 @@ public sealed class PbrSkyVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000DF0")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000DF0 token=0x6000DF0 RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x06000DF0 nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._dayLightIntensity;
+        }
     }
 
     [Token(Token = "0x170005CF")]
@@ -129,7 +139,12 @@ public sealed class PbrSkyVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000DF1")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000DF1 token=0x6000DF1 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x06000DF1 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._nightLightIntensity;
+        }
     }
 
     [Token(Token = "0x170005D0")]
@@ -137,7 +152,12 @@ public sealed class PbrSkyVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000DF2")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000DF2 token=0x6000DF2 RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x06000DF2 nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._indoorBlend;
+        }
     }
 
     [Token(Token = "0x170005D1")]
@@ -145,7 +165,12 @@ public sealed class PbrSkyVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000DF3")]
         [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000DF3 token=0x6000DF3 RVA=0x72C150"); }
+        get
+        {
+            // Reimplemented token=0x06000DF3 nativeRVA=0x72C150.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._indoorColor;
+        }
     }
 
     [Token(Token = "0x170005D2")]
@@ -161,7 +186,12 @@ public sealed class PbrSkyVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000DF5")]
         [Address(RVA = "0x718780", Offset = "0x717180", VA = "0x180718780")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000DF5 token=0x6000DF5 RVA=0x718780"); }
+        get
+        {
+            // Reimplemented token=0x06000DF5 nativeRVA=0x718780.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._forwardAmbient;
+        }
     }
 
     [Token(Token = "0x170005D4")]
@@ -169,7 +199,12 @@ public sealed class PbrSkyVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000DF6")]
         [Address(RVA = "0x7226E0", Offset = "0x7210E0", VA = "0x1807226E0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000DF6 token=0x6000DF6 RVA=0x7226E0"); }
+        get
+        {
+            // Reimplemented token=0x06000DF6 nativeRVA=0x7226E0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._backwardAmbient;
+        }
     }
 
     [Token(Token = "0x170005D5")]
@@ -177,7 +212,12 @@ public sealed class PbrSkyVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000DF7")]
         [Address(RVA = "0x722750", Offset = "0x721150", VA = "0x180722750")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000DF7 token=0x6000DF7 RVA=0x722750"); }
+        get
+        {
+            // Reimplemented token=0x06000DF7 nativeRVA=0x722750.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._sideAmbient;
+        }
     }
 
     [Token(Token = "0x170005D6")]
@@ -185,7 +225,12 @@ public sealed class PbrSkyVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000DF8")]
         [Address(RVA = "0x7227C0", Offset = "0x7211C0", VA = "0x1807227C0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000DF8 token=0x6000DF8 RVA=0x7227C0"); }
+        get
+        {
+            // Reimplemented token=0x06000DF8 nativeRVA=0x7227C0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._bounceAmbient;
+        }
     }
 
     [Token(Token = "0x170005D7")]
@@ -193,7 +238,12 @@ public sealed class PbrSkyVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000DF9")]
         [Address(RVA = "0x722830", Offset = "0x721230", VA = "0x180722830")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000DF9 token=0x6000DF9 RVA=0x722830"); }
+        get
+        {
+            // Reimplemented token=0x06000DF9 nativeRVA=0x722830.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._addAmbient;
+        }
     }
 
     [Token(Token = "0x170005D8")]
@@ -201,7 +251,12 @@ public sealed class PbrSkyVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000DFA")]
         [Address(RVA = "0x6F3AD0", Offset = "0x6F24D0", VA = "0x1806F3AD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000DFA token=0x6000DFA RVA=0x6F3AD0"); }
+        get
+        {
+            // Reimplemented token=0x06000DFA nativeRVA=0x6F3AD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._addTopAmbient;
+        }
     }
 
     [Token(Token = "0x170005D9")]
@@ -209,7 +264,12 @@ public sealed class PbrSkyVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000DFB")]
         [Address(RVA = "0x722900", Offset = "0x721300", VA = "0x180722900")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000DFB token=0x6000DFB RVA=0x722900"); }
+        get
+        {
+            // Reimplemented token=0x06000DFB nativeRVA=0x722900.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._lightColor;
+        }
     }
 
     [Token(Token = "0x6000DFC")]

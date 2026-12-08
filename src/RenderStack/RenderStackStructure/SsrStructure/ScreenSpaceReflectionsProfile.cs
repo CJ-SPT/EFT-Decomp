@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -84,7 +84,12 @@ public sealed class ScreenSpaceReflectionsProfile : FeatureProfile<ScreenSpaceRe
     {
         [Token(Token = "0x6000978")]
         [Address(RVA = "0x6C3750", Offset = "0x6C2150", VA = "0x1806C3750")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000978 token=0x6000978 RVA=0x6C3750"); }
+        get
+        {
+            // Reimplemented token=0x06000978 nativeRVA=0x6C3750.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._isEnabled;
+        }
     }
 
     [Token(Token = "0x170003F4")]
@@ -92,7 +97,12 @@ public sealed class ScreenSpaceReflectionsProfile : FeatureProfile<ScreenSpaceRe
     {
         [Token(Token = "0x6000979")]
         [Address(RVA = "0x8CD1E0", Offset = "0x8CBBE0", VA = "0x1808CD1E0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000979 token=0x6000979 RVA=0x8CD1E0"); }
+        get
+        {
+            // Reimplemented token=0x06000979 nativeRVA=0x8CD1E0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._maximumMarchDistance;
+        }
     }
 
     [Token(Token = "0x170003F5")]
@@ -100,7 +110,12 @@ public sealed class ScreenSpaceReflectionsProfile : FeatureProfile<ScreenSpaceRe
     {
         [Token(Token = "0x600097A")]
         [Address(RVA = "0x8BCB50", Offset = "0x8BB550", VA = "0x1808BCB50")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600097A token=0x600097A RVA=0x8BCB50"); }
+        get
+        {
+            // Reimplemented token=0x0600097A nativeRVA=0x8BCB50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._distanceFade;
+        }
     }
 
     [Token(Token = "0x170003F6")]
@@ -108,7 +123,12 @@ public sealed class ScreenSpaceReflectionsProfile : FeatureProfile<ScreenSpaceRe
     {
         [Token(Token = "0x600097B")]
         [Address(RVA = "0x8E9200", Offset = "0x8E7C00", VA = "0x1808E9200")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600097B token=0x600097B RVA=0x8E9200"); }
+        get
+        {
+            // Reimplemented token=0x0600097B nativeRVA=0x8E9200.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._vignette;
+        }
     }
 
     [Token(Token = "0x170003F7")]
@@ -116,7 +136,12 @@ public sealed class ScreenSpaceReflectionsProfile : FeatureProfile<ScreenSpaceRe
     {
         [Token(Token = "0x600097C")]
         [Address(RVA = "0x8AF510", Offset = "0x8ADF10", VA = "0x1808AF510")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600097C token=0x600097C RVA=0x8AF510"); }
+        get
+        {
+            // Reimplemented token=0x0600097C nativeRVA=0x8AF510.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._angleRejection;
+        }
     }
 
     [Token(Token = "0x170003F8")]
@@ -124,7 +149,12 @@ public sealed class ScreenSpaceReflectionsProfile : FeatureProfile<ScreenSpaceRe
     {
         [Token(Token = "0x600097D")]
         [Address(RVA = "0xCE5970", Offset = "0xCE4370", VA = "0x180CE5970")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600097D token=0x600097D RVA=0xCE5970"); }
+        get
+        {
+            // Reimplemented token=0x0600097D nativeRVA=0xCE5970.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._cutOffThreshold;
+        }
     }
 
     [Token(Token = "0x170003F9")]
@@ -132,7 +162,12 @@ public sealed class ScreenSpaceReflectionsProfile : FeatureProfile<ScreenSpaceRe
     {
         [Token(Token = "0x600097E")]
         [Address(RVA = "0x7226E0", Offset = "0x7210E0", VA = "0x1807226E0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600097E token=0x600097E RVA=0x7226E0"); }
+        get
+        {
+            // Reimplemented token=0x0600097E nativeRVA=0x7226E0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._injectionPoint;
+        }
     }
 
     [Token(Token = "0x170003FA")]
@@ -140,7 +175,12 @@ public sealed class ScreenSpaceReflectionsProfile : FeatureProfile<ScreenSpaceRe
     {
         [Token(Token = "0x600097F")]
         [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600097F token=0x600097F RVA=0x72C150"); }
+        get
+        {
+            // Reimplemented token=0x0600097F nativeRVA=0x72C150.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shader;
+        }
     }
 
     [Token(Token = "0x170003FB")]
@@ -148,7 +188,12 @@ public sealed class ScreenSpaceReflectionsProfile : FeatureProfile<ScreenSpaceRe
     {
         [Token(Token = "0x6000980")]
         [Address(RVA = "0x7397A0", Offset = "0x7381A0", VA = "0x1807397A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000980 token=0x6000980 RVA=0x7397A0"); }
+        get
+        {
+            // Reimplemented token=0x06000980 nativeRVA=0x7397A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._gaussianDownsample;
+        }
     }
 
     [Token(Token = "0x170003FC")]
@@ -156,7 +201,12 @@ public sealed class ScreenSpaceReflectionsProfile : FeatureProfile<ScreenSpaceRe
     {
         [Token(Token = "0x6000981")]
         [Address(RVA = "0x718780", Offset = "0x717180", VA = "0x180718780")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000981 token=0x6000981 RVA=0x718780"); }
+        get
+        {
+            // Reimplemented token=0x06000981 nativeRVA=0x718780.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._blueNoise256;
+        }
     }
 
     [Token(Token = "0x170003FD")]
@@ -164,7 +214,12 @@ public sealed class ScreenSpaceReflectionsProfile : FeatureProfile<ScreenSpaceRe
     {
         [Token(Token = "0x6000982")]
         [Address(RVA = "0x722750", Offset = "0x721150", VA = "0x180722750")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000982 token=0x6000982 RVA=0x722750"); }
+        get
+        {
+            // Reimplemented token=0x06000982 nativeRVA=0x722750.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._qualitySettings;
+        }
     }
 
     [Token(Token = "0x6000983")]

@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -103,11 +103,21 @@ public class RainScreenDropsPlacer
         [Token(Token = "0x6000200")]
         [Address(RVA = "0x7262B0", Offset = "0x724CB0", VA = "0x1807262B0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000200 token=0x6000200 RVA=0x7262B0"); }
+        get
+        {
+            // Reimplemented token=0x06000200 nativeRVA=0x7262B0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Intensity__BackingField;
+        }
         [Token(Token = "0x6000201")]
         [Address(RVA = "0x7262C0", Offset = "0x724CC0", VA = "0x1807262C0")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000201 token=0x6000201 RVA=0x7262C0"); }
+        set
+        {
+            // Reimplemented token=0x06000201 nativeRVA=0x7262C0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.Intensity__BackingField = value;
+        }
     }
 
     [Token(Token = "0x170000D0")]
@@ -116,11 +126,21 @@ public class RainScreenDropsPlacer
         [Token(Token = "0x6000202")]
         [Address(RVA = "0xA53B50", Offset = "0xA52550", VA = "0x180A53B50")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000202 token=0x6000202 RVA=0xA53B50"); }
+        get
+        {
+            // Reimplemented token=0x06000202 nativeRVA=0xA53B50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.IsCameraUnderRain__BackingField;
+        }
         [Token(Token = "0x6000203")]
         [Address(RVA = "0xA53B60", Offset = "0xA52560", VA = "0x180A53B60")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000203 token=0x6000203 RVA=0xA53B60"); }
+        set
+        {
+            // Reimplemented token=0x06000203 nativeRVA=0xA53B60.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.IsCameraUnderRain__BackingField = value;
+        }
     }
 
     [Token(Token = "0x6000204")]

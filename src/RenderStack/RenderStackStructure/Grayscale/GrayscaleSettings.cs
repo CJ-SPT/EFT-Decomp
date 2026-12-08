@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -27,7 +27,12 @@ public class GrayscaleSettings
     {
         [Token(Token = "0x60010D1")]
         [Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060010D1 token=0x60010D1 RVA=0x765DD0"); }
+        get
+        {
+            // Reimplemented token=0x060010D1 nativeRVA=0x765DD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shader;
+        }
     }
 
     [Token(Token = "0x170006A8")]
@@ -35,7 +40,12 @@ public class GrayscaleSettings
     {
         [Token(Token = "0x60010D2")]
         [Address(RVA = "0x7262B0", Offset = "0x724CB0", VA = "0x1807262B0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060010D2 token=0x60010D2 RVA=0x7262B0"); }
+        get
+        {
+            // Reimplemented token=0x060010D2 nativeRVA=0x7262B0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._colorMultiplier;
+        }
     }
 
     [Token(Token = "0x60010D3")]

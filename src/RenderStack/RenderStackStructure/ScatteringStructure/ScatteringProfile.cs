@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -79,7 +79,12 @@ public class ScatteringProfile : FeatureProfile<Scattering>
     {
         [Token(Token = "0x60009FE")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060009FE token=0x60009FE RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x060009FE nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._injectionPoint;
+        }
     }
 
     [Token(Token = "0x17000426")]
@@ -87,7 +92,12 @@ public class ScatteringProfile : FeatureProfile<Scattering>
     {
         [Token(Token = "0x60009FF")]
         [Address(RVA = "0x90B210", Offset = "0x909C10", VA = "0x18090B210")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060009FF token=0x60009FF RVA=0x90B210"); }
+        get
+        {
+            // Reimplemented token=0x060009FF nativeRVA=0x90B210.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._lighten;
+        }
     }
 
     [Token(Token = "0x17000427")]
@@ -95,7 +105,12 @@ public class ScatteringProfile : FeatureProfile<Scattering>
     {
         [Token(Token = "0x6000A00")]
         [Address(RVA = "0xD45950", Offset = "0xD44350", VA = "0x180D45950")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000A00 token=0x6000A00 RVA=0xD45950"); }
+        get
+        {
+            // Reimplemented token=0x06000A00 nativeRVA=0xD45950.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._indoorFog;
+        }
     }
 
     [Token(Token = "0x17000428")]
@@ -103,7 +118,12 @@ public class ScatteringProfile : FeatureProfile<Scattering>
     {
         [Token(Token = "0x6000A01")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000A01 token=0x6000A01 RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x06000A01 nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._scatteringShader;
+        }
     }
 
     [Token(Token = "0x17000429")]
@@ -111,7 +131,12 @@ public class ScatteringProfile : FeatureProfile<Scattering>
     {
         [Token(Token = "0x6000A02")]
         [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000A02 token=0x6000A02 RVA=0x72C150"); }
+        get
+        {
+            // Reimplemented token=0x06000A02 nativeRVA=0x72C150.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._ditheringTexture;
+        }
     }
 
     [Token(Token = "0x1700042A")]
@@ -119,7 +144,12 @@ public class ScatteringProfile : FeatureProfile<Scattering>
     {
         [Token(Token = "0x6000A03")]
         [Address(RVA = "0x715F40", Offset = "0x714940", VA = "0x180715F40")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000A03 token=0x6000A03 RVA=0x715F40"); }
+        get
+        {
+            // Reimplemented token=0x06000A03 nativeRVA=0x715F40.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._globalDensity;
+        }
     }
 
     [Token(Token = "0x1700042B")]
@@ -127,7 +157,12 @@ public class ScatteringProfile : FeatureProfile<Scattering>
     {
         [Token(Token = "0x6000A04")]
         [Address(RVA = "0xE16DA0", Offset = "0xE157A0", VA = "0x180E16DA0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000A04 token=0x6000A04 RVA=0xE16DA0"); }
+        get
+        {
+            // Reimplemented token=0x06000A04 nativeRVA=0xE16DA0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._heightFalloff;
+        }
     }
 
     [Token(Token = "0x1700042C")]
@@ -135,7 +170,12 @@ public class ScatteringProfile : FeatureProfile<Scattering>
     {
         [Token(Token = "0x6000A05")]
         [Address(RVA = "0xCCD1F0", Offset = "0xCCBBF0", VA = "0x180CCD1F0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000A05 token=0x6000A05 RVA=0xCCD1F0"); }
+        get
+        {
+            // Reimplemented token=0x06000A05 nativeRVA=0xCCD1F0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._sunriseGlow;
+        }
     }
 
     [Token(Token = "0x1700042D")]
@@ -143,7 +183,12 @@ public class ScatteringProfile : FeatureProfile<Scattering>
     {
         [Token(Token = "0x6000A06")]
         [Address(RVA = "0xE486D0", Offset = "0xE470D0", VA = "0x180E486D0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000A06 token=0x6000A06 RVA=0xE486D0"); }
+        get
+        {
+            // Reimplemented token=0x06000A06 nativeRVA=0xE486D0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._zeroLevel;
+        }
     }
 
     [Token(Token = "0x6000A07")]

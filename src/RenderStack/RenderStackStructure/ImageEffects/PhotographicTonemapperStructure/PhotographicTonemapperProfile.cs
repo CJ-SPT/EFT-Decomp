@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -59,7 +59,12 @@ public class PhotographicTonemapperProfile : ImageEffectProfile<PhotographicTone
     {
         [Token(Token = "0x600026A")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600026A token=0x600026A RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x0600026A nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shader;
+        }
     }
 
     [Token(Token = "0x17000108")]
@@ -67,7 +72,12 @@ public class PhotographicTonemapperProfile : ImageEffectProfile<PhotographicTone
     {
         [Token(Token = "0x600026B")]
         [Address(RVA = "0x7C63F0", Offset = "0x7C4DF0", VA = "0x1807C63F0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600026B token=0x600026B RVA=0x7C63F0"); }
+        get
+        {
+            // Reimplemented token=0x0600026B nativeRVA=0x7C63F0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._mode;
+        }
     }
 
     [Token(Token = "0x17000109")]
@@ -75,7 +85,12 @@ public class PhotographicTonemapperProfile : ImageEffectProfile<PhotographicTone
     {
         [Token(Token = "0x600026C")]
         [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600026C token=0x600026C RVA=0x72C150"); }
+        get
+        {
+            // Reimplemented token=0x0600026C nativeRVA=0x72C150.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._curve;
+        }
     }
 
     [Token(Token = "0x1700010A")]
@@ -83,7 +98,12 @@ public class PhotographicTonemapperProfile : ImageEffectProfile<PhotographicTone
     {
         [Token(Token = "0x600026D")]
         [Address(RVA = "0x715F40", Offset = "0x714940", VA = "0x180715F40")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600026D token=0x600026D RVA=0x715F40"); }
+        get
+        {
+            // Reimplemented token=0x0600026D nativeRVA=0x715F40.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._exposure;
+        }
     }
 
     [Token(Token = "0x1700010B")]
@@ -91,7 +111,12 @@ public class PhotographicTonemapperProfile : ImageEffectProfile<PhotographicTone
     {
         [Token(Token = "0x600026E")]
         [Address(RVA = "0xE16DA0", Offset = "0xE157A0", VA = "0x180E16DA0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600026E token=0x600026E RVA=0xE16DA0"); }
+        get
+        {
+            // Reimplemented token=0x0600026E nativeRVA=0xE16DA0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._middleGrey;
+        }
     }
 
     [Token(Token = "0x1700010C")]
@@ -99,7 +124,12 @@ public class PhotographicTonemapperProfile : ImageEffectProfile<PhotographicTone
     {
         [Token(Token = "0x600026F")]
         [Address(RVA = "0xCCD1F0", Offset = "0xCCBBF0", VA = "0x180CCD1F0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600026F token=0x600026F RVA=0xCCD1F0"); }
+        get
+        {
+            // Reimplemented token=0x0600026F nativeRVA=0xCCD1F0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._white;
+        }
     }
 
     [Token(Token = "0x1700010D")]
@@ -107,7 +137,12 @@ public class PhotographicTonemapperProfile : ImageEffectProfile<PhotographicTone
     {
         [Token(Token = "0x6000270")]
         [Address(RVA = "0xE486D0", Offset = "0xE470D0", VA = "0x180E486D0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000270 token=0x6000270 RVA=0xE486D0"); }
+        get
+        {
+            // Reimplemented token=0x06000270 nativeRVA=0xE486D0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._adaptionSpeed;
+        }
     }
 
     [Token(Token = "0x1700010E")]
@@ -115,7 +150,12 @@ public class PhotographicTonemapperProfile : ImageEffectProfile<PhotographicTone
     {
         [Token(Token = "0x6000271")]
         [Address(RVA = "0x70EAD0", Offset = "0x70D4D0", VA = "0x18070EAD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000271 token=0x6000271 RVA=0x70EAD0"); }
+        get
+        {
+            // Reimplemented token=0x06000271 nativeRVA=0x70EAD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._adaptiveTextureSize;
+        }
     }
 
     [Token(Token = "0x6000272")]

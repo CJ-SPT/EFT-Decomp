@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -44,7 +44,12 @@ public sealed class TubeLightProfile : FeatureProfile<TubeLightFeature>
     {
         [Token(Token = "0x600161E")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600161E token=0x600161E RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x0600161E nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._injectionPoint;
+        }
     }
 
     [Token(Token = "0x17000826")]
@@ -52,7 +57,12 @@ public sealed class TubeLightProfile : FeatureProfile<TubeLightFeature>
     {
         [Token(Token = "0x600161F")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600161F token=0x600161F RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x0600161F nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shader;
+        }
     }
 
     [Token(Token = "0x17000827")]
@@ -60,7 +70,12 @@ public sealed class TubeLightProfile : FeatureProfile<TubeLightFeature>
     {
         [Token(Token = "0x6001620")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001620 token=0x6001620 RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x06001620 nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._mesh;
+        }
     }
 
     [Token(Token = "0x17000828")]
@@ -68,7 +83,12 @@ public sealed class TubeLightProfile : FeatureProfile<TubeLightFeature>
     {
         [Token(Token = "0x6001621")]
         [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001621 token=0x6001621 RVA=0x72C150"); }
+        get
+        {
+            // Reimplemented token=0x06001621 nativeRVA=0x72C150.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._opticCameraType;
+        }
     }
 
     [Token(Token = "0x17000829")]
@@ -76,7 +96,12 @@ public sealed class TubeLightProfile : FeatureProfile<TubeLightFeature>
     {
         [Token(Token = "0x6001622")]
         [Address(RVA = "0x756830", Offset = "0x755230", VA = "0x180756830")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001622 token=0x6001622 RVA=0x756830"); }
+        get
+        {
+            // Reimplemented token=0x06001622 nativeRVA=0x756830.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._enabledInstancing;
+        }
     }
 
     [Token(Token = "0x6001623")]

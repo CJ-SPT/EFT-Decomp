@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -262,7 +262,12 @@ public sealed class AreaLight : BaseLight
     {
         [Token(Token = "0x600154C")]
         [Address(RVA = "0x1F44940", Offset = "0x1F43340", VA = "0x181F44940")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600154C token=0x600154C RVA=0x1F44940"); }
+        get
+        {
+            // Reimplemented token=0x0600154C nativeRVA=0x1F44940.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._isCached;
+        }
     }
 
     [Token(Token = "0x17000801")]

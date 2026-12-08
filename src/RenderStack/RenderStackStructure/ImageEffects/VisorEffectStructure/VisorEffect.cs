@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -144,11 +144,21 @@ public class VisorEffect : IImageEffect
         [Token(Token = "0x60000B1")]
         [Address(RVA = "0x8C8230", Offset = "0x8C6C30", VA = "0x1808C8230", Slot = "4")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000B1 token=0x60000B1 RVA=0x8C8230"); }
+        get
+        {
+            // Reimplemented token=0x060000B1 nativeRVA=0x8C8230.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.IsEnabled__BackingField;
+        }
         [Token(Token = "0x60000B2")]
         [Address(RVA = "0x7A4C60", Offset = "0x7A3660", VA = "0x1807A4C60", Slot = "5")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000B2 token=0x60000B2 RVA=0x7A4C60"); }
+        set
+        {
+            // Reimplemented token=0x060000B2 nativeRVA=0x7A4C60.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.IsEnabled__BackingField = value;
+        }
     }
 
     [Token(Token = "0x1700003F")]
@@ -157,11 +167,21 @@ public class VisorEffect : IImageEffect
         [Token(Token = "0x60000B3")]
         [Address(RVA = "0x78D420", Offset = "0x78BE20", VA = "0x18078D420")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000B3 token=0x60000B3 RVA=0x78D420"); }
+        get
+        {
+            // Reimplemented token=0x060000B3 nativeRVA=0x78D420.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Intensity__BackingField;
+        }
         [Token(Token = "0x60000B4")]
         [Address(RVA = "0xFBB7E0", Offset = "0xFBA1E0", VA = "0x180FBB7E0")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000B4 token=0x60000B4 RVA=0xFBB7E0"); }
+        set
+        {
+            // Reimplemented token=0x060000B4 nativeRVA=0xFBB7E0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.Intensity__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000040")]
@@ -170,11 +190,21 @@ public class VisorEffect : IImageEffect
         [Token(Token = "0x60000B5")]
         [Address(RVA = "0xBE6AB0", Offset = "0xBE54B0", VA = "0x180BE6AB0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000B5 token=0x60000B5 RVA=0xBE6AB0"); }
+        get
+        {
+            // Reimplemented token=0x060000B5 nativeRVA=0xBE6AB0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Velocity__BackingField;
+        }
         [Token(Token = "0x60000B6")]
         [Address(RVA = "0xFBB7F0", Offset = "0xFBA1F0", VA = "0x180FBB7F0")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000B6 token=0x60000B6 RVA=0xFBB7F0"); }
+        set
+        {
+            // Reimplemented token=0x060000B6 nativeRVA=0xFBB7F0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.Velocity__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000041")]
@@ -183,11 +213,21 @@ public class VisorEffect : IImageEffect
         [Token(Token = "0x60000B7")]
         [Address(RVA = "0xBE6AC0", Offset = "0xBE54C0", VA = "0x180BE6AC0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000B7 token=0x60000B7 RVA=0xBE6AC0"); }
+        get
+        {
+            // Reimplemented token=0x060000B7 nativeRVA=0xBE6AC0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.StepFrequency__BackingField;
+        }
         [Token(Token = "0x60000B8")]
         [Address(RVA = "0xFBB800", Offset = "0xFBA200", VA = "0x180FBB800")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000B8 token=0x60000B8 RVA=0xFBB800"); }
+        set
+        {
+            // Reimplemented token=0x060000B8 nativeRVA=0xFBB800.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.StepFrequency__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000042")]
@@ -195,7 +235,12 @@ public class VisorEffect : IImageEffect
     {
         [Token(Token = "0x60000B9")]
         [Address(RVA = "0x90B210", Offset = "0x909C10", VA = "0x18090B210")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000B9 token=0x60000B9 RVA=0x90B210"); }
+        get
+        {
+            // Reimplemented token=0x060000B9 nativeRVA=0x90B210.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._visible;
+        }
         [Token(Token = "0x60000BA")]
         [Address(RVA = "0x49F9060", Offset = "0x49F7A60", VA = "0x1849F9060")]
         set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000BA token=0x60000BA RVA=0x49F9060"); }

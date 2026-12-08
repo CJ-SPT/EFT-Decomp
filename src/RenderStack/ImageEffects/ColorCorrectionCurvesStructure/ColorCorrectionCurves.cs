@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -64,7 +64,12 @@ public class ColorCorrectionCurves : IImageEffect
     {
         [Token(Token = "0x6000015")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000015 token=0x6000015 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x06000015 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._value;
+        }
     }
 
     [Token(Token = "0x17000008")]

@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -39,7 +39,12 @@ public class GlobalReflectionProfile : FeatureProfile<GlobalReflection>
     {
         [Token(Token = "0x60010DF")]
         [Address(RVA = "0x8093C0", Offset = "0x807DC0", VA = "0x1808093C0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060010DF token=0x60010DF RVA=0x8093C0"); }
+        get
+        {
+            // Reimplemented token=0x060010DF nativeRVA=0x8093C0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._resolution;
+        }
     }
 
     [Token(Token = "0x170006AB")]
@@ -55,7 +60,12 @@ public class GlobalReflectionProfile : FeatureProfile<GlobalReflection>
     {
         [Token(Token = "0x60010E1")]
         [Address(RVA = "0x8AF510", Offset = "0x8ADF10", VA = "0x1808AF510")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060010E1 token=0x60010E1 RVA=0x8AF510"); }
+        get
+        {
+            // Reimplemented token=0x060010E1 nativeRVA=0x8AF510.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._renderDelay;
+        }
     }
 
     [Token(Token = "0x170006AD")]
@@ -63,7 +73,12 @@ public class GlobalReflectionProfile : FeatureProfile<GlobalReflection>
     {
         [Token(Token = "0x60010E2")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060010E2 token=0x60010E2 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x060010E2 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._cameraType;
+        }
     }
 
     [Token(Token = "0x60010E3")]

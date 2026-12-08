@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -91,7 +91,12 @@ public class FlareLight : RenderStackObject
     {
         [Token(Token = "0x6001189")]
         [Address(RVA = "0x8BCB50", Offset = "0x8BB550", VA = "0x1808BCB50")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001189 token=0x6001189 RVA=0x8BCB50"); }
+        get
+        {
+            // Reimplemented token=0x06001189 nativeRVA=0x8BCB50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._cullDistance;
+        }
     }
 
     [Token(Token = "0x170006F8")]
@@ -99,7 +104,12 @@ public class FlareLight : RenderStackObject
     {
         [Token(Token = "0x600118A")]
         [Address(RVA = "0x8CD1E0", Offset = "0x8CBBE0", VA = "0x1808CD1E0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600118A token=0x600118A RVA=0x8CD1E0"); }
+        get
+        {
+            // Reimplemented token=0x0600118A nativeRVA=0x8CD1E0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._totalAlpha;
+        }
     }
 
     [Token(Token = "0x170006F9")]
@@ -107,7 +117,12 @@ public class FlareLight : RenderStackObject
     {
         [Token(Token = "0x600118B")]
         [Address(RVA = "0x7D5CA0", Offset = "0x7D46A0", VA = "0x1807D5CA0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600118B token=0x600118B RVA=0x7D5CA0"); }
+        get
+        {
+            // Reimplemented token=0x0600118B nativeRVA=0x7D5CA0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._totalScale;
+        }
     }
 
     [Token(Token = "0x170006FA")]

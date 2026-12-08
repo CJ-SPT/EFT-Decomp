@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -84,11 +84,21 @@ public class ScreenWater : IImageEffect
         [Token(Token = "0x60001DD")]
         [Address(RVA = "0x756830", Offset = "0x755230", VA = "0x180756830", Slot = "4")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001DD token=0x60001DD RVA=0x756830"); }
+        get
+        {
+            // Reimplemented token=0x060001DD nativeRVA=0x756830.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.IsEnabled__BackingField;
+        }
         [Token(Token = "0x60001DE")]
         [Address(RVA = "0x756840", Offset = "0x755240", VA = "0x180756840", Slot = "5")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001DE token=0x60001DE RVA=0x756840"); }
+        set
+        {
+            // Reimplemented token=0x060001DE nativeRVA=0x756840.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.IsEnabled__BackingField = value;
+        }
     }
 
     [Token(Token = "0x60001DF")]

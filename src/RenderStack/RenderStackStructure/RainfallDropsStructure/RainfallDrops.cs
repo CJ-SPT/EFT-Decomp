@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -119,7 +119,12 @@ public class RainfallDrops : IRainfallDrops, IFeature
         [Token(Token = "0x6000A49")]
         [Address(RVA = "0x722750", Offset = "0x721150", VA = "0x180722750")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000A49 token=0x6000A49 RVA=0x722750"); }
+        get
+        {
+            // Reimplemented token=0x06000A49 nativeRVA=0x722750.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Profile__BackingField;
+        }
     }
 
     [Token(Token = "0x17000445")]
@@ -128,11 +133,21 @@ public class RainfallDrops : IRainfallDrops, IFeature
         [Token(Token = "0x6000A4A")]
         [Address(RVA = "0x8C8230", Offset = "0x8C6C30", VA = "0x1808C8230")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000A4A token=0x6000A4A RVA=0x8C8230"); }
+        get
+        {
+            // Reimplemented token=0x06000A4A nativeRVA=0x8C8230.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Enabled__BackingField;
+        }
         [Token(Token = "0x6000A4B")]
         [Address(RVA = "0x7A4C60", Offset = "0x7A3660", VA = "0x1807A4C60")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000A4B token=0x6000A4B RVA=0x7A4C60"); }
+        set
+        {
+            // Reimplemented token=0x06000A4B nativeRVA=0x7A4C60.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.Enabled__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000446")]
@@ -140,7 +155,12 @@ public class RainfallDrops : IRainfallDrops, IFeature
     {
         [Token(Token = "0x6000A4C")]
         [Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0", Slot = "4")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000A4C token=0x6000A4C RVA=0x765DD0"); }
+        get
+        {
+            // Reimplemented token=0x06000A4C nativeRVA=0x765DD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._value;
+        }
     }
 
     [Token(Token = "0x17000447")]
@@ -148,7 +168,12 @@ public class RainfallDrops : IRainfallDrops, IFeature
     {
         [Token(Token = "0x6000A4D")]
         [Address(RVA = "0x715F00", Offset = "0x714900", VA = "0x180715F00", Slot = "5")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000A4D token=0x6000A4D RVA=0x715F00"); }
+        get
+        {
+            // Reimplemented token=0x06000A4D nativeRVA=0x715F00.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._minAmbientAdditionCoef;
+        }
         [Token(Token = "0x6000A4E")]
         [Address(RVA = "0x4AFEC80", Offset = "0x4AFD680", VA = "0x184AFEC80", Slot = "6")]
         set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000A4E token=0x6000A4E RVA=0x4AFEC80"); }

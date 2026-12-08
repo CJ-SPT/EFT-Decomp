@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -76,7 +76,12 @@ public class DesaturateProfile : ImageEffectProfile<Desaturate>
     {
         [Token(Token = "0x6000459")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000459 token=0x6000459 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x06000459 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shader;
+        }
     }
 
     [Token(Token = "0x170001E4")]
@@ -84,7 +89,12 @@ public class DesaturateProfile : ImageEffectProfile<Desaturate>
     {
         [Token(Token = "0x600045A")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600045A token=0x600045A RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x0600045A nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._textureRamp;
+        }
     }
 
     [Token(Token = "0x170001E5")]
@@ -92,7 +102,12 @@ public class DesaturateProfile : ImageEffectProfile<Desaturate>
     {
         [Token(Token = "0x600045B")]
         [Address(RVA = "0x715F00", Offset = "0x714900", VA = "0x180715F00")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600045B token=0x600045B RVA=0x715F00"); }
+        get
+        {
+            // Reimplemented token=0x0600045B nativeRVA=0x715F00.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._rampOffsetR;
+        }
     }
 
     [Token(Token = "0x170001E6")]
@@ -100,7 +115,12 @@ public class DesaturateProfile : ImageEffectProfile<Desaturate>
     {
         [Token(Token = "0x600045C")]
         [Address(RVA = "0x715F20", Offset = "0x714920", VA = "0x180715F20")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600045C token=0x600045C RVA=0x715F20"); }
+        get
+        {
+            // Reimplemented token=0x0600045C nativeRVA=0x715F20.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._rampOffsetG;
+        }
     }
 
     [Token(Token = "0x170001E7")]
@@ -108,7 +128,12 @@ public class DesaturateProfile : ImageEffectProfile<Desaturate>
     {
         [Token(Token = "0x600045D")]
         [Address(RVA = "0x715F40", Offset = "0x714940", VA = "0x180715F40")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600045D token=0x600045D RVA=0x715F40"); }
+        get
+        {
+            // Reimplemented token=0x0600045D nativeRVA=0x715F40.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._rampOffsetB;
+        }
     }
 
     [Token(Token = "0x170001E8")]
@@ -116,7 +141,12 @@ public class DesaturateProfile : ImageEffectProfile<Desaturate>
     {
         [Token(Token = "0x600045E")]
         [Address(RVA = "0xE16DA0", Offset = "0xE157A0", VA = "0x180E16DA0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600045E token=0x600045E RVA=0xE16DA0"); }
+        get
+        {
+            // Reimplemented token=0x0600045E nativeRVA=0xE16DA0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._weatherDesaturate;
+        }
     }
 
     [Token(Token = "0x170001E9")]
@@ -124,7 +154,12 @@ public class DesaturateProfile : ImageEffectProfile<Desaturate>
     {
         [Token(Token = "0x600045F")]
         [Address(RVA = "0xCCD1F0", Offset = "0xCCBBF0", VA = "0x180CCD1F0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600045F token=0x600045F RVA=0xCCD1F0"); }
+        get
+        {
+            // Reimplemented token=0x0600045F nativeRVA=0xCCD1F0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._healthDesaturate;
+        }
     }
 
     [Token(Token = "0x170001EA")]
@@ -132,7 +167,12 @@ public class DesaturateProfile : ImageEffectProfile<Desaturate>
     {
         [Token(Token = "0x6000460")]
         [Address(RVA = "0xE486D0", Offset = "0xE470D0", VA = "0x180E486D0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000460 token=0x6000460 RVA=0xE486D0"); }
+        get
+        {
+            // Reimplemented token=0x06000460 nativeRVA=0xE486D0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._maskDesaturate;
+        }
     }
 
     [Token(Token = "0x170001EB")]
@@ -148,7 +188,12 @@ public class DesaturateProfile : ImageEffectProfile<Desaturate>
     {
         [Token(Token = "0x6000462")]
         [Address(RVA = "0x927B40", Offset = "0x926540", VA = "0x180927B40")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000462 token=0x6000462 RVA=0x927B40"); }
+        get
+        {
+            // Reimplemented token=0x06000462 nativeRVA=0x927B40.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._radius;
+        }
     }
 
     [Token(Token = "0x170001ED")]
@@ -156,7 +201,12 @@ public class DesaturateProfile : ImageEffectProfile<Desaturate>
     {
         [Token(Token = "0x6000463")]
         [Address(RVA = "0xBE6B20", Offset = "0xBE5520", VA = "0x180BE6B20")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000463 token=0x6000463 RVA=0xBE6B20"); }
+        get
+        {
+            // Reimplemented token=0x06000463 nativeRVA=0xBE6B20.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._radiusFalloff;
+        }
     }
 
     [Token(Token = "0x6000464")]

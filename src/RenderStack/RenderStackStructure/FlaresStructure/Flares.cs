@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -34,7 +34,12 @@ public class Flares : IFlares, IRenderStackObjectHost<FlareLight>, IRenderStackO
     {
         [Token(Token = "0x6001131")]
         [Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001131 token=0x6001131 RVA=0x765DD0"); }
+        get
+        {
+            // Reimplemented token=0x06001131 nativeRVA=0x765DD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._lightStorage;
+        }
     }
 
     [Token(Token = "0x170006DD")]
@@ -42,7 +47,12 @@ public class Flares : IFlares, IRenderStackObjectHost<FlareLight>, IRenderStackO
     {
         [Token(Token = "0x6001132")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001132 token=0x6001132 RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x06001132 nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._batches;
+        }
     }
 
     [Token(Token = "0x6001133")]

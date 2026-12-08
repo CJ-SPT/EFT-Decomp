@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -49,7 +49,12 @@ public class NightParameters
     {
         [Token(Token = "0x6000B2A")]
         [Address(RVA = "0x747140", Offset = "0x745B40", VA = "0x180747140")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000B2A token=0x6000B2A RVA=0x747140"); }
+        get
+        {
+            // Reimplemented token=0x06000B2A nativeRVA=0x747140.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._skyColor;
+        }
     }
 
     [Token(Token = "0x170004B3")]
@@ -57,7 +62,12 @@ public class NightParameters
     {
         [Token(Token = "0x6000B2B")]
         [Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000B2B token=0x6000B2B RVA=0x765DD0"); }
+        get
+        {
+            // Reimplemented token=0x06000B2B nativeRVA=0x765DD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._lightColor;
+        }
     }
 
     [Token(Token = "0x170004B4")]
@@ -65,7 +75,12 @@ public class NightParameters
     {
         [Token(Token = "0x6000B2C")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000B2C token=0x6000B2C RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x06000B2C nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._ambientColor;
+        }
     }
 
     [Token(Token = "0x170004B5")]
@@ -73,7 +88,12 @@ public class NightParameters
     {
         [Token(Token = "0x6000B2D")]
         [Address(RVA = "0x8BCB50", Offset = "0x8BB550", VA = "0x1808BCB50")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000B2D token=0x6000B2D RVA=0x8BCB50"); }
+        get
+        {
+            // Reimplemented token=0x06000B2D nativeRVA=0x8BCB50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._lightIntensity;
+        }
     }
 
     [Token(Token = "0x170004B6")]
@@ -81,7 +101,12 @@ public class NightParameters
     {
         [Token(Token = "0x6000B2E")]
         [Address(RVA = "0x8E9200", Offset = "0x8E7C00", VA = "0x1808E9200")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000B2E token=0x6000B2E RVA=0x8E9200"); }
+        get
+        {
+            // Reimplemented token=0x06000B2E nativeRVA=0x8E9200.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shadowStrength;
+        }
     }
 
     [Token(Token = "0x6000B2F")]

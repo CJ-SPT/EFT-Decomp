@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -127,7 +127,12 @@ public class TearsEffectProfile : ImageEffectProfile<TearsEffect>
     {
         [Token(Token = "0x60001B9")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001B9 token=0x60001B9 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x060001B9 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shader;
+        }
     }
 
     [Token(Token = "0x170000AD")]
@@ -135,7 +140,12 @@ public class TearsEffectProfile : ImageEffectProfile<TearsEffect>
     {
         [Token(Token = "0x60001BA")]
         [Address(RVA = "0x8AF510", Offset = "0x8ADF10", VA = "0x1808AF510")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001BA token=0x60001BA RVA=0x8AF510"); }
+        get
+        {
+            // Reimplemented token=0x060001BA nativeRVA=0x8AF510.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._strength;
+        }
     }
 
     [Token(Token = "0x170000AE")]
@@ -143,7 +153,12 @@ public class TearsEffectProfile : ImageEffectProfile<TearsEffect>
     {
         [Token(Token = "0x60001BB")]
         [Address(RVA = "0xCE5970", Offset = "0xCE4370", VA = "0x180CE5970")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001BB token=0x60001BB RVA=0xCE5970"); }
+        get
+        {
+            // Reimplemented token=0x060001BB nativeRVA=0xCE5970.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._strengthChangeSpeed;
+        }
     }
 
     [Token(Token = "0x170000AF")]
@@ -151,7 +166,12 @@ public class TearsEffectProfile : ImageEffectProfile<TearsEffect>
     {
         [Token(Token = "0x60001BC")]
         [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001BC token=0x60001BC RVA=0x72C150"); }
+        get
+        {
+            // Reimplemented token=0x060001BC nativeRVA=0x72C150.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._distortionTexture;
+        }
     }
 
     [Token(Token = "0x170000B0")]
@@ -175,7 +195,12 @@ public class TearsEffectProfile : ImageEffectProfile<TearsEffect>
     {
         [Token(Token = "0x60001BF")]
         [Address(RVA = "0x8613C0", Offset = "0x85FDC0", VA = "0x1808613C0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001BF token=0x60001BF RVA=0x8613C0"); }
+        get
+        {
+            // Reimplemented token=0x060001BF nativeRVA=0x8613C0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._distortionPowerR;
+        }
     }
 
     [Token(Token = "0x170000B3")]
@@ -183,7 +208,12 @@ public class TearsEffectProfile : ImageEffectProfile<TearsEffect>
     {
         [Token(Token = "0x60001C0")]
         [Address(RVA = "0x927B30", Offset = "0x926530", VA = "0x180927B30")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001C0 token=0x60001C0 RVA=0x927B30"); }
+        get
+        {
+            // Reimplemented token=0x060001C0 nativeRVA=0x927B30.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._distortionPowerG;
+        }
     }
 
     [Token(Token = "0x170000B4")]
@@ -191,7 +221,12 @@ public class TearsEffectProfile : ImageEffectProfile<TearsEffect>
     {
         [Token(Token = "0x60001C1")]
         [Address(RVA = "0x927B40", Offset = "0x926540", VA = "0x180927B40")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001C1 token=0x60001C1 RVA=0x927B40"); }
+        get
+        {
+            // Reimplemented token=0x060001C1 nativeRVA=0x927B40.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._centerOfView;
+        }
     }
 
     [Token(Token = "0x170000B5")]
@@ -199,7 +234,12 @@ public class TearsEffectProfile : ImageEffectProfile<TearsEffect>
     {
         [Token(Token = "0x60001C2")]
         [Address(RVA = "0x72A890", Offset = "0x729290", VA = "0x18072A890")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001C2 token=0x60001C2 RVA=0x72A890"); }
+        get
+        {
+            // Reimplemented token=0x060001C2 nativeRVA=0x72A890.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._enableVignette;
+        }
     }
 
     [Token(Token = "0x170000B6")]
@@ -207,7 +247,12 @@ public class TearsEffectProfile : ImageEffectProfile<TearsEffect>
     {
         [Token(Token = "0x60001C3")]
         [Address(RVA = "0x7227C0", Offset = "0x7211C0", VA = "0x1807227C0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001C3 token=0x60001C3 RVA=0x7227C0"); }
+        get
+        {
+            // Reimplemented token=0x060001C3 nativeRVA=0x7227C0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._vignetteNoiseTexture;
+        }
     }
 
     [Token(Token = "0x170000B7")]
@@ -247,7 +292,12 @@ public class TearsEffectProfile : ImageEffectProfile<TearsEffect>
     {
         [Token(Token = "0x60001C8")]
         [Address(RVA = "0x14A1320", Offset = "0x149FD20", VA = "0x1814A1320")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001C8 token=0x60001C8 RVA=0x14A1320"); }
+        get
+        {
+            // Reimplemented token=0x060001C8 nativeRVA=0x14A1320.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._vignetteRadius;
+        }
     }
 
     [Token(Token = "0x170000BC")]
@@ -263,7 +313,12 @@ public class TearsEffectProfile : ImageEffectProfile<TearsEffect>
     {
         [Token(Token = "0x60001CA")]
         [Address(RVA = "0x87D260", Offset = "0x87BC60", VA = "0x18087D260")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001CA token=0x60001CA RVA=0x87D260"); }
+        get
+        {
+            // Reimplemented token=0x060001CA nativeRVA=0x87D260.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._vignetteBlinkingSpeed;
+        }
     }
 
     [Token(Token = "0x170000BE")]
@@ -271,7 +326,12 @@ public class TearsEffectProfile : ImageEffectProfile<TearsEffect>
     {
         [Token(Token = "0x60001CB")]
         [Address(RVA = "0x72C2D0", Offset = "0x72ACD0", VA = "0x18072C2D0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001CB token=0x60001CB RVA=0x72C2D0"); }
+        get
+        {
+            // Reimplemented token=0x060001CB nativeRVA=0x72C2D0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._vignetteBlinkingContrast;
+        }
     }
 
     [Token(Token = "0x60001CC")]

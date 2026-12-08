@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -76,11 +76,21 @@ public class DeathFade : IImageEffect
         [Token(Token = "0x60004A9")]
         [Address(RVA = "0x7187F0", Offset = "0x7171F0", VA = "0x1807187F0", Slot = "4")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060004A9 token=0x60004A9 RVA=0x7187F0"); }
+        get
+        {
+            // Reimplemented token=0x060004A9 nativeRVA=0x7187F0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.IsEnabled__BackingField;
+        }
         [Token(Token = "0x60004AA")]
         [Address(RVA = "0x718800", Offset = "0x717200", VA = "0x180718800", Slot = "5")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060004AA token=0x60004AA RVA=0x718800"); }
+        set
+        {
+            // Reimplemented token=0x060004AA nativeRVA=0x718800.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.IsEnabled__BackingField = value;
+        }
     }
 
     [Token(Token = "0x60004AB")]

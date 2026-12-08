@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -97,7 +97,12 @@ public sealed class GlitchParameters
         [Token(Token = "0x600089E")]
         [Address(RVA = "0x7262B0", Offset = "0x724CB0", VA = "0x1807262B0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600089E token=0x600089E RVA=0x7262B0"); }
+        get
+        {
+            // Reimplemented token=0x0600089E nativeRVA=0x7262B0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.DigitalMistakeIntensity__BackingField;
+        }
     }
 
     [Token(Token = "0x170003AA")]
@@ -106,7 +111,12 @@ public sealed class GlitchParameters
         [Token(Token = "0x600089F")]
         [Address(RVA = "0xA52A40", Offset = "0xA51440", VA = "0x180A52A40")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600089F token=0x600089F RVA=0xA52A40"); }
+        get
+        {
+            // Reimplemented token=0x0600089F nativeRVA=0xA52A40.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.DigitalMistakeFrequency__BackingField;
+        }
     }
 
     [Token(Token = "0x170003AB")]
@@ -115,7 +125,12 @@ public sealed class GlitchParameters
         [Token(Token = "0x60008A0")]
         [Address(RVA = "0x8B9A90", Offset = "0x8B8490", VA = "0x1808B9A90")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060008A0 token=0x60008A0 RVA=0x8B9A90"); }
+        get
+        {
+            // Reimplemented token=0x060008A0 nativeRVA=0x8B9A90.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.VerticalFlipIntensity__BackingField;
+        }
     }
 
     [Token(Token = "0x170003AC")]
@@ -124,7 +139,12 @@ public sealed class GlitchParameters
         [Token(Token = "0x60008A1")]
         [Address(RVA = "0x8ADD10", Offset = "0x8AC710", VA = "0x1808ADD10")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060008A1 token=0x60008A1 RVA=0x8ADD10"); }
+        get
+        {
+            // Reimplemented token=0x060008A1 nativeRVA=0x8ADD10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.VerticalFlipFrequency__BackingField;
+        }
     }
 
     [Token(Token = "0x170003AD")]
@@ -133,7 +153,12 @@ public sealed class GlitchParameters
         [Token(Token = "0x60008A2")]
         [Address(RVA = "0x7D5CA0", Offset = "0x7D46A0", VA = "0x1807D5CA0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060008A2 token=0x60008A2 RVA=0x7D5CA0"); }
+        get
+        {
+            // Reimplemented token=0x060008A2 nativeRVA=0x7D5CA0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.ColorSwitchIntensity__BackingField;
+        }
     }
 
     [Token(Token = "0x170003AE")]
@@ -142,7 +167,12 @@ public sealed class GlitchParameters
         [Token(Token = "0x60008A3")]
         [Address(RVA = "0x8CD1E0", Offset = "0x8CBBE0", VA = "0x1808CD1E0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060008A3 token=0x60008A3 RVA=0x8CD1E0"); }
+        get
+        {
+            // Reimplemented token=0x060008A3 nativeRVA=0x8CD1E0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.ColorSwitchFrequency__BackingField;
+        }
     }
 
     [Token(Token = "0x170003AF")]
@@ -151,7 +181,12 @@ public sealed class GlitchParameters
         [Token(Token = "0x60008A4")]
         [Address(RVA = "0x8BCB50", Offset = "0x8BB550", VA = "0x1808BCB50")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060008A4 token=0x60008A4 RVA=0x8BCB50"); }
+        get
+        {
+            // Reimplemented token=0x060008A4 nativeRVA=0x8BCB50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.VerticalJumpCoef__BackingField;
+        }
     }
 
     [Token(Token = "0x170003B0")]
@@ -160,7 +195,12 @@ public sealed class GlitchParameters
         [Token(Token = "0x60008A5")]
         [Address(RVA = "0x8E9200", Offset = "0x8E7C00", VA = "0x1808E9200")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060008A5 token=0x60008A5 RVA=0x8E9200"); }
+        get
+        {
+            // Reimplemented token=0x060008A5 nativeRVA=0x8E9200.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.VerticalJumpFrequency__BackingField;
+        }
     }
 
     [Token(Token = "0x170003B1")]
@@ -169,7 +209,12 @@ public sealed class GlitchParameters
         [Token(Token = "0x60008A6")]
         [Address(RVA = "0x8AF510", Offset = "0x8ADF10", VA = "0x1808AF510")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060008A6 token=0x60008A6 RVA=0x8AF510"); }
+        get
+        {
+            // Reimplemented token=0x060008A6 nativeRVA=0x8AF510.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.VerticalJumpTimeScale__BackingField;
+        }
     }
 
     [Token(Token = "0x170003B2")]
@@ -178,7 +223,12 @@ public sealed class GlitchParameters
         [Token(Token = "0x60008A7")]
         [Address(RVA = "0xCE5970", Offset = "0xCE4370", VA = "0x180CE5970")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060008A7 token=0x60008A7 RVA=0xCE5970"); }
+        get
+        {
+            // Reimplemented token=0x060008A7 nativeRVA=0xCE5970.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.ScanLineJitterCoef__BackingField;
+        }
     }
 
     [Token(Token = "0x170003B3")]
@@ -187,7 +237,12 @@ public sealed class GlitchParameters
         [Token(Token = "0x60008A8")]
         [Address(RVA = "0x715F00", Offset = "0x714900", VA = "0x180715F00")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060008A8 token=0x60008A8 RVA=0x715F00"); }
+        get
+        {
+            // Reimplemented token=0x060008A8 nativeRVA=0x715F00.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.ScanLineJitterFrequency__BackingField;
+        }
     }
 
     [Token(Token = "0x170003B4")]
@@ -196,7 +251,12 @@ public sealed class GlitchParameters
         [Token(Token = "0x60008A9")]
         [Address(RVA = "0x715F20", Offset = "0x714920", VA = "0x180715F20")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060008A9 token=0x60008A9 RVA=0x715F20"); }
+        get
+        {
+            // Reimplemented token=0x060008A9 nativeRVA=0x715F20.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.HorizontalShake__BackingField;
+        }
     }
 
     [Token(Token = "0x170003B5")]
@@ -205,7 +265,12 @@ public sealed class GlitchParameters
         [Token(Token = "0x60008AA")]
         [Address(RVA = "0x715F40", Offset = "0x714940", VA = "0x180715F40")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060008AA token=0x60008AA RVA=0x715F40"); }
+        get
+        {
+            // Reimplemented token=0x060008AA nativeRVA=0x715F40.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.HorizontalShakeFrequency__BackingField;
+        }
     }
 
     [Token(Token = "0x170003B6")]
@@ -214,7 +279,12 @@ public sealed class GlitchParameters
         [Token(Token = "0x60008AB")]
         [Address(RVA = "0xE16DA0", Offset = "0xE157A0", VA = "0x180E16DA0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060008AB token=0x60008AB RVA=0xE16DA0"); }
+        get
+        {
+            // Reimplemented token=0x060008AB nativeRVA=0xE16DA0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.ColorDriftCoef__BackingField;
+        }
     }
 
     [Token(Token = "0x170003B7")]
@@ -223,7 +293,12 @@ public sealed class GlitchParameters
         [Token(Token = "0x60008AC")]
         [Address(RVA = "0xCCD1F0", Offset = "0xCCBBF0", VA = "0x180CCD1F0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060008AC token=0x60008AC RVA=0xCCD1F0"); }
+        get
+        {
+            // Reimplemented token=0x060008AC nativeRVA=0xCCD1F0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.ColorDriftFrequency__BackingField;
+        }
     }
 
     [Token(Token = "0x170003B8")]
@@ -232,7 +307,12 @@ public sealed class GlitchParameters
         [Token(Token = "0x60008AD")]
         [Address(RVA = "0xE486D0", Offset = "0xE470D0", VA = "0x180E486D0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060008AD token=0x60008AD RVA=0xE486D0"); }
+        get
+        {
+            // Reimplemented token=0x060008AD nativeRVA=0xE486D0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.MaxColorDrift__BackingField;
+        }
     }
 
     [Token(Token = "0x60008AE")]

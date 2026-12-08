@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -29,7 +29,12 @@ public class WaterObject : RenderStackObject<WaterObject, IWater>
     {
         [Token(Token = "0x6000745")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000745 token=0x6000745 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x06000745 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._renderer;
+        }
     }
 
     [Token(Token = "0x17000313")]
@@ -45,7 +50,12 @@ public class WaterObject : RenderStackObject<WaterObject, IWater>
     {
         [Token(Token = "0x6000747")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000747 token=0x6000747 RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x06000747 nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._propertyBlock;
+        }
     }
 
     [Token(Token = "0x17000315")]

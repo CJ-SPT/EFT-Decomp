@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -91,7 +91,12 @@ public sealed class UiBloomVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000ED3")]
         [Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000ED3 token=0x6000ED3 RVA=0x765DD0"); }
+        get
+        {
+            // Reimplemented token=0x06000ED3 nativeRVA=0x765DD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._enabled;
+        }
     }
 
     [Token(Token = "0x1700062F")]
@@ -99,7 +104,12 @@ public sealed class UiBloomVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000ED4")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000ED4 token=0x6000ED4 RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x06000ED4 nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._intensity;
+        }
     }
 
     [Token(Token = "0x17000630")]
@@ -107,7 +117,12 @@ public sealed class UiBloomVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000ED5")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000ED5 token=0x6000ED5 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x06000ED5 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._threshold;
+        }
     }
 
     [Token(Token = "0x17000631")]
@@ -115,7 +130,12 @@ public sealed class UiBloomVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000ED6")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000ED6 token=0x6000ED6 RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x06000ED6 nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._spread;
+        }
     }
 
     [Token(Token = "0x17000632")]
@@ -123,7 +143,12 @@ public sealed class UiBloomVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000ED7")]
         [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000ED7 token=0x6000ED7 RVA=0x72C150"); }
+        get
+        {
+            // Reimplemented token=0x06000ED7 nativeRVA=0x72C150.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._lensFlareIntensity;
+        }
     }
 
     [Token(Token = "0x17000633")]
@@ -131,7 +156,12 @@ public sealed class UiBloomVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000ED8")]
         [Address(RVA = "0x7397A0", Offset = "0x7381A0", VA = "0x1807397A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000ED8 token=0x6000ED8 RVA=0x7397A0"); }
+        get
+        {
+            // Reimplemented token=0x06000ED8 nativeRVA=0x7397A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._lensFlareThreshold;
+        }
     }
 
     [Token(Token = "0x6000ED9")]

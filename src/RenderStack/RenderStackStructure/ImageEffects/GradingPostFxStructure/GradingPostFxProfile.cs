@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -99,7 +99,12 @@ public class GradingPostFxProfile : ImageEffectProfile<GradingPostFx>
     {
         [Token(Token = "0x600034D")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600034D token=0x600034D RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x0600034D nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shader;
+        }
     }
 
     [Token(Token = "0x17000162")]
@@ -123,7 +128,12 @@ public class GradingPostFxProfile : ImageEffectProfile<GradingPostFx>
     {
         [Token(Token = "0x6000350")]
         [Address(RVA = "0x8AF510", Offset = "0x8ADF10", VA = "0x1808AF510")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000350 token=0x6000350 RVA=0x8AF510"); }
+        get
+        {
+            // Reimplemented token=0x06000350 nativeRVA=0x8AF510.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._weatherDesaturate;
+        }
     }
 
     [Token(Token = "0x17000165")]
@@ -131,7 +141,12 @@ public class GradingPostFxProfile : ImageEffectProfile<GradingPostFx>
     {
         [Token(Token = "0x6000351")]
         [Address(RVA = "0xCCD1F0", Offset = "0xCCBBF0", VA = "0x180CCD1F0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000351 token=0x6000351 RVA=0xCCD1F0"); }
+        get
+        {
+            // Reimplemented token=0x06000351 nativeRVA=0xCCD1F0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._clarity;
+        }
     }
 
     [Token(Token = "0x17000166")]
@@ -139,7 +154,12 @@ public class GradingPostFxProfile : ImageEffectProfile<GradingPostFx>
     {
         [Token(Token = "0x6000352")]
         [Address(RVA = "0xE486D0", Offset = "0xE470D0", VA = "0x180E486D0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000352 token=0x6000352 RVA=0xE486D0"); }
+        get
+        {
+            // Reimplemented token=0x06000352 nativeRVA=0xE486D0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._brightness;
+        }
     }
 
     [Token(Token = "0x17000167")]
@@ -147,7 +167,12 @@ public class GradingPostFxProfile : ImageEffectProfile<GradingPostFx>
     {
         [Token(Token = "0x6000353")]
         [Address(RVA = "0x8613C0", Offset = "0x85FDC0", VA = "0x1808613C0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000353 token=0x6000353 RVA=0x8613C0"); }
+        get
+        {
+            // Reimplemented token=0x06000353 nativeRVA=0x8613C0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._lumaSharpen;
+        }
     }
 
     [Token(Token = "0x17000168")]
@@ -155,7 +180,12 @@ public class GradingPostFxProfile : ImageEffectProfile<GradingPostFx>
     {
         [Token(Token = "0x6000354")]
         [Address(RVA = "0x927B30", Offset = "0x926530", VA = "0x180927B30")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000354 token=0x6000354 RVA=0x927B30"); }
+        get
+        {
+            // Reimplemented token=0x06000354 nativeRVA=0x927B30.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._adaptiveSharpen;
+        }
     }
 
     [Token(Token = "0x17000169")]
@@ -163,7 +193,12 @@ public class GradingPostFxProfile : ImageEffectProfile<GradingPostFx>
     {
         [Token(Token = "0x6000355")]
         [Address(RVA = "0xCB3470", Offset = "0xCB1E70", VA = "0x180CB3470")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000355 token=0x6000355 RVA=0xCB3470"); }
+        get
+        {
+            // Reimplemented token=0x06000355 nativeRVA=0xCB3470.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._filter;
+        }
     }
 
     [Token(Token = "0x1700016A")]
@@ -171,7 +206,12 @@ public class GradingPostFxProfile : ImageEffectProfile<GradingPostFx>
     {
         [Token(Token = "0x6000356")]
         [Address(RVA = "0xBE6B20", Offset = "0xBE5520", VA = "0x180BE6B20")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000356 token=0x6000356 RVA=0xBE6B20"); }
+        get
+        {
+            // Reimplemented token=0x06000356 nativeRVA=0xBE6B20.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._filterAmount;
+        }
     }
 
     [Token(Token = "0x1700016B")]
@@ -179,7 +219,12 @@ public class GradingPostFxProfile : ImageEffectProfile<GradingPostFx>
     {
         [Token(Token = "0x6000357")]
         [Address(RVA = "0xBE6AA0", Offset = "0xBE54A0", VA = "0x180BE6AA0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000357 token=0x6000357 RVA=0xBE6AA0"); }
+        get
+        {
+            // Reimplemented token=0x06000357 nativeRVA=0xBE6AA0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._saturation;
+        }
     }
 
     [Token(Token = "0x1700016C")]
@@ -187,7 +232,12 @@ public class GradingPostFxProfile : ImageEffectProfile<GradingPostFx>
     {
         [Token(Token = "0x6000358")]
         [Address(RVA = "0x78D420", Offset = "0x78BE20", VA = "0x18078D420")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000358 token=0x6000358 RVA=0x78D420"); }
+        get
+        {
+            // Reimplemented token=0x06000358 nativeRVA=0x78D420.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._colourfulness;
+        }
     }
 
     [Token(Token = "0x1700016D")]
@@ -195,7 +245,12 @@ public class GradingPostFxProfile : ImageEffectProfile<GradingPostFx>
     {
         [Token(Token = "0x6000359")]
         [Address(RVA = "0x739D10", Offset = "0x738710", VA = "0x180739D10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000359 token=0x6000359 RVA=0x739D10"); }
+        get
+        {
+            // Reimplemented token=0x06000359 nativeRVA=0x739D10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._colorBlindMode;
+        }
     }
 
     [Token(Token = "0x1700016E")]
@@ -203,7 +258,12 @@ public class GradingPostFxProfile : ImageEffectProfile<GradingPostFx>
     {
         [Token(Token = "0x600035A")]
         [Address(RVA = "0xBE6AC0", Offset = "0xBE54C0", VA = "0x180BE6AC0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600035A token=0x600035A RVA=0xBE6AC0"); }
+        get
+        {
+            // Reimplemented token=0x0600035A nativeRVA=0xBE6AC0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._colorBlindAmount;
+        }
     }
 
     [Token(Token = "0x600035B")]

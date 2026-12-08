@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -164,7 +164,12 @@ internal sealed class VolumePropertySet : IDisposable
         [Token(Token = "0x6001003")]
         [Address(RVA = "0x7227C0", Offset = "0x7211C0", VA = "0x1807227C0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001003 token=0x6001003 RVA=0x7227C0"); }
+        get
+        {
+            // Reimplemented token=0x06001003 nativeRVA=0x7227C0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Ranges__BackingField;
+        }
         [Token(Token = "0x6001004")]
         [Address(RVA = "0x7227D0", Offset = "0x7211D0", VA = "0x1807227D0")]
         [CompilerGenerated]
@@ -214,11 +219,21 @@ internal sealed class VolumePropertySet : IDisposable
         [Token(Token = "0x600100A")]
         [Address(RVA = "0xFCDD40", Offset = "0xFCC740", VA = "0x180FCDD40")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600100A token=0x600100A RVA=0xFCDD40"); }
+        get
+        {
+            // Reimplemented token=0x0600100A nativeRVA=0xFCDD40.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.FieldCount__BackingField;
+        }
         [Token(Token = "0x600100B")]
         [Address(RVA = "0xFCDD50", Offset = "0xFCC750", VA = "0x180FCDD50")]
         [CompilerGenerated]
-        private set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600100B token=0x600100B RVA=0xFCDD50"); }
+        private set
+        {
+            // Reimplemented token=0x0600100B nativeRVA=0xFCDD50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.FieldCount__BackingField = value;
+        }
     }
 
     [Token(Token = "0x600100C")]

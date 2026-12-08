@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -79,7 +79,12 @@ public class RainfallDropsProfile : FeatureProfile<RainfallDrops>
     {
         [Token(Token = "0x6000A65")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000A65 token=0x6000A65 RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x06000A65 nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._material;
+        }
     }
 
     [Token(Token = "0x1700044B")]
@@ -87,7 +92,12 @@ public class RainfallDropsProfile : FeatureProfile<RainfallDrops>
     {
         [Token(Token = "0x6000A66")]
         [Address(RVA = "0x8BCB50", Offset = "0x8BB550", VA = "0x1808BCB50")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000A66 token=0x6000A66 RVA=0x8BCB50"); }
+        get
+        {
+            // Reimplemented token=0x06000A66 nativeRVA=0x8BCB50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._intensityThreshold;
+        }
     }
 
     [Token(Token = "0x1700044C")]
@@ -95,7 +105,12 @@ public class RainfallDropsProfile : FeatureProfile<RainfallDrops>
     {
         [Token(Token = "0x6000A67")]
         [Address(RVA = "0x871A50", Offset = "0x870450", VA = "0x180871A50")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000A67 token=0x6000A67 RVA=0x871A50"); }
+        get
+        {
+            // Reimplemented token=0x06000A67 nativeRVA=0x871A50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._count;
+        }
     }
 
     [Token(Token = "0x1700044D")]
@@ -143,7 +158,12 @@ public class RainfallDropsProfile : FeatureProfile<RainfallDrops>
     {
         [Token(Token = "0x6000A6D")]
         [Address(RVA = "0x927B40", Offset = "0x926540", VA = "0x180927B40")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000A6D token=0x6000A6D RVA=0x927B40"); }
+        get
+        {
+            // Reimplemented token=0x06000A6D nativeRVA=0x927B40.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._dropsAlphaClose;
+        }
     }
 
     [Token(Token = "0x17000453")]
@@ -151,7 +171,12 @@ public class RainfallDropsProfile : FeatureProfile<RainfallDrops>
     {
         [Token(Token = "0x6000A6E")]
         [Address(RVA = "0xBE6B20", Offset = "0xBE5520", VA = "0x180BE6B20")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000A6E token=0x6000A6E RVA=0xBE6B20"); }
+        get
+        {
+            // Reimplemented token=0x06000A6E nativeRVA=0xBE6B20.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._minAmbient;
+        }
     }
 
     [Token(Token = "0x17000454")]
@@ -159,7 +184,12 @@ public class RainfallDropsProfile : FeatureProfile<RainfallDrops>
     {
         [Token(Token = "0x6000A6F")]
         [Address(RVA = "0xBE6AA0", Offset = "0xBE54A0", VA = "0x180BE6AA0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000A6F token=0x6000A6F RVA=0xBE6AA0"); }
+        get
+        {
+            // Reimplemented token=0x06000A6F nativeRVA=0xBE6AA0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._sideSpeed;
+        }
     }
 
     [Token(Token = "0x6000A70")]

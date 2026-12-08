@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -72,11 +72,21 @@ public sealed class ThermalVisionStateParameters
         [Token(Token = "0x6000876")]
         [Address(RVA = "0x804E20", Offset = "0x803820", VA = "0x180804E20")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000876 token=0x6000876 RVA=0x804E20"); }
+        get
+        {
+            // Reimplemented token=0x06000876 nativeRVA=0x804E20.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.CurrentRampPalette__BackingField;
+        }
         [Token(Token = "0x6000877")]
         [Address(RVA = "0x6C2010", Offset = "0x6C0A10", VA = "0x1806C2010")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000877 token=0x6000877 RVA=0x6C2010"); }
+        set
+        {
+            // Reimplemented token=0x06000877 nativeRVA=0x6C2010.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.CurrentRampPalette__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000393")]
@@ -85,11 +95,21 @@ public sealed class ThermalVisionStateParameters
         [Token(Token = "0x6000878")]
         [Address(RVA = "0xA52A40", Offset = "0xA51440", VA = "0x180A52A40")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000878 token=0x6000878 RVA=0xA52A40"); }
+        get
+        {
+            // Reimplemented token=0x06000878 nativeRVA=0xA52A40.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.DepthFade__BackingField;
+        }
         [Token(Token = "0x6000879")]
         [Address(RVA = "0xA52A50", Offset = "0xA51450", VA = "0x180A52A50")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000879 token=0x6000879 RVA=0xA52A50"); }
+        set
+        {
+            // Reimplemented token=0x06000879 nativeRVA=0xA52A50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.DepthFade__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000394")]
@@ -98,7 +118,12 @@ public sealed class ThermalVisionStateParameters
         [Token(Token = "0x600087A")]
         [Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600087A token=0x600087A RVA=0x765DD0"); }
+        get
+        {
+            // Reimplemented token=0x0600087A nativeRVA=0x765DD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.ValuesCoefs__BackingField;
+        }
         [Token(Token = "0x600087B")]
         [Address(RVA = "0x759C30", Offset = "0x758630", VA = "0x180759C30")]
         [CompilerGenerated]
@@ -111,11 +136,21 @@ public sealed class ThermalVisionStateParameters
         [Token(Token = "0x600087C")]
         [Address(RVA = "0x6C3750", Offset = "0x6C2150", VA = "0x1806C3750")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600087C token=0x600087C RVA=0x6C3750"); }
+        get
+        {
+            // Reimplemented token=0x0600087C nativeRVA=0x6C3750.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.IsNoisy__BackingField;
+        }
         [Token(Token = "0x600087D")]
         [Address(RVA = "0x6C3760", Offset = "0x6C2160", VA = "0x1806C3760")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600087D token=0x600087D RVA=0x6C3760"); }
+        set
+        {
+            // Reimplemented token=0x0600087D nativeRVA=0x6C3760.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.IsNoisy__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000396")]
@@ -124,11 +159,21 @@ public sealed class ThermalVisionStateParameters
         [Token(Token = "0x600087E")]
         [Address(RVA = "0x8CD1E0", Offset = "0x8CBBE0", VA = "0x1808CD1E0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600087E token=0x600087E RVA=0x8CD1E0"); }
+        get
+        {
+            // Reimplemented token=0x0600087E nativeRVA=0x8CD1E0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.NoiseIntensity__BackingField;
+        }
         [Token(Token = "0x600087F")]
         [Address(RVA = "0x8CD380", Offset = "0x8CBD80", VA = "0x1808CD380")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600087F token=0x600087F RVA=0x8CD380"); }
+        set
+        {
+            // Reimplemented token=0x0600087F nativeRVA=0x8CD380.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.NoiseIntensity__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000397")]
@@ -137,11 +182,21 @@ public sealed class ThermalVisionStateParameters
         [Token(Token = "0x6000880")]
         [Address(RVA = "0x90B210", Offset = "0x909C10", VA = "0x18090B210")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000880 token=0x6000880 RVA=0x90B210"); }
+        get
+        {
+            // Reimplemented token=0x06000880 nativeRVA=0x90B210.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.IsFpsStuck__BackingField;
+        }
         [Token(Token = "0x6000881")]
         [Address(RVA = "0x90B200", Offset = "0x909C00", VA = "0x18090B200")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000881 token=0x6000881 RVA=0x90B200"); }
+        set
+        {
+            // Reimplemented token=0x06000881 nativeRVA=0x90B200.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.IsFpsStuck__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000398")]
@@ -150,11 +205,21 @@ public sealed class ThermalVisionStateParameters
         [Token(Token = "0x6000882")]
         [Address(RVA = "0xD45950", Offset = "0xD44350", VA = "0x180D45950")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000882 token=0x6000882 RVA=0xD45950"); }
+        get
+        {
+            // Reimplemented token=0x06000882 nativeRVA=0xD45950.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.IsGlitch__BackingField;
+        }
         [Token(Token = "0x6000883")]
         [Address(RVA = "0xD45960", Offset = "0xD44360", VA = "0x180D45960")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000883 token=0x6000883 RVA=0xD45960"); }
+        set
+        {
+            // Reimplemented token=0x06000883 nativeRVA=0xD45960.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.IsGlitch__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000399")]
@@ -163,11 +228,21 @@ public sealed class ThermalVisionStateParameters
         [Token(Token = "0x6000884")]
         [Address(RVA = "0x4480A00", Offset = "0x447F400", VA = "0x184480A00")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000884 token=0x6000884 RVA=0x4480A00"); }
+        get
+        {
+            // Reimplemented token=0x06000884 nativeRVA=0x4480A00.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.IsMotionBlurred__BackingField;
+        }
         [Token(Token = "0x6000885")]
         [Address(RVA = "0x4480A10", Offset = "0x447F410", VA = "0x184480A10")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000885 token=0x6000885 RVA=0x4480A10"); }
+        set
+        {
+            // Reimplemented token=0x06000885 nativeRVA=0x4480A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.IsMotionBlurred__BackingField = value;
+        }
     }
 
     [Token(Token = "0x1700039A")]
@@ -176,11 +251,21 @@ public sealed class ThermalVisionStateParameters
         [Token(Token = "0x6000886")]
         [Address(RVA = "0x4AE21C0", Offset = "0x4AE0BC0", VA = "0x184AE21C0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000886 token=0x6000886 RVA=0x4AE21C0"); }
+        get
+        {
+            // Reimplemented token=0x06000886 nativeRVA=0x4AE21C0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.IsPixelated__BackingField;
+        }
         [Token(Token = "0x6000887")]
         [Address(RVA = "0x4AE22F0", Offset = "0x4AE0CF0", VA = "0x184AE22F0")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000887 token=0x6000887 RVA=0x4AE22F0"); }
+        set
+        {
+            // Reimplemented token=0x06000887 nativeRVA=0x4AE22F0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.IsPixelated__BackingField = value;
+        }
     }
 
     [Token(Token = "0x1700039B")]
@@ -189,11 +274,21 @@ public sealed class ThermalVisionStateParameters
         [Token(Token = "0x6000888")]
         [Address(RVA = "0x8E9200", Offset = "0x8E7C00", VA = "0x1808E9200")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000888 token=0x6000888 RVA=0x8E9200"); }
+        get
+        {
+            // Reimplemented token=0x06000888 nativeRVA=0x8E9200.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.BlockCount__BackingField;
+        }
         [Token(Token = "0x6000889")]
         [Address(RVA = "0x8E9210", Offset = "0x8E7C10", VA = "0x1808E9210")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000889 token=0x6000889 RVA=0x8E9210"); }
+        set
+        {
+            // Reimplemented token=0x06000889 nativeRVA=0x8E9210.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.BlockCount__BackingField = value;
+        }
     }
 
     [Token(Token = "0x1700039C")]
@@ -202,7 +297,12 @@ public sealed class ThermalVisionStateParameters
         [Token(Token = "0x600088A")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600088A token=0x600088A RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x0600088A nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Overrides__BackingField;
+        }
         [Token(Token = "0x600088B")]
         [Address(RVA = "0x7D5EE0", Offset = "0x7D48E0", VA = "0x1807D5EE0")]
         [CompilerGenerated]

@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -37,7 +37,12 @@ public class DistortRenderer : RenderStackObject<DistortRenderer, IDistortion>
         [Token(Token = "0x60011A1")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060011A1 token=0x60011A1 RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x060011A1 nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Renderer__BackingField;
+        }
         [Token(Token = "0x60011A2")]
         [Address(RVA = "0x7D5EE0", Offset = "0x7D48E0", VA = "0x1807D5EE0")]
         [CompilerGenerated]
@@ -50,7 +55,12 @@ public class DistortRenderer : RenderStackObject<DistortRenderer, IDistortion>
         [Token(Token = "0x60011A3")]
         [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060011A3 token=0x60011A3 RVA=0x72C150"); }
+        get
+        {
+            // Reimplemented token=0x060011A3 nativeRVA=0x72C150.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.MaterialToRender__BackingField;
+        }
         [Token(Token = "0x60011A4")]
         [Address(RVA = "0x72C160", Offset = "0x72AB60", VA = "0x18072C160")]
         [CompilerGenerated]

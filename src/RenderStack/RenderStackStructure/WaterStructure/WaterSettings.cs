@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -235,7 +235,12 @@ public class WaterSettings : IWaterSettings
     {
         [Token(Token = "0x600075A")]
         [Address(RVA = "0x747140", Offset = "0x745B40", VA = "0x180747140")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600075A token=0x600075A RVA=0x747140"); }
+        get
+        {
+            // Reimplemented token=0x0600075A nativeRVA=0x747140.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shader;
+        }
     }
 
     [Token(Token = "0x1700031E")]
@@ -243,7 +248,12 @@ public class WaterSettings : IWaterSettings
     {
         [Token(Token = "0x600075B")]
         [Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600075B token=0x600075B RVA=0x765DD0"); }
+        get
+        {
+            // Reimplemented token=0x0600075B nativeRVA=0x765DD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._rippleTexture;
+        }
     }
 
     [Token(Token = "0x1700031F")]
@@ -251,7 +261,12 @@ public class WaterSettings : IWaterSettings
     {
         [Token(Token = "0x600075C")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600075C token=0x600075C RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x0600075C nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._normals;
+        }
     }
 
     [Token(Token = "0x17000320")]
@@ -259,7 +274,12 @@ public class WaterSettings : IWaterSettings
     {
         [Token(Token = "0x600075D")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600075D token=0x600075D RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x0600075D nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._normalsDetails;
+        }
     }
 
     [Token(Token = "0x17000321")]
@@ -267,7 +287,12 @@ public class WaterSettings : IWaterSettings
     {
         [Token(Token = "0x600075E")]
         [Address(RVA = "0x715F00", Offset = "0x714900", VA = "0x180715F00")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600075E token=0x600075E RVA=0x715F00"); }
+        get
+        {
+            // Reimplemented token=0x0600075E nativeRVA=0x715F00.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._normalsDetailsMipMapBias;
+        }
     }
 
     [Token(Token = "0x17000322")]
@@ -275,7 +300,12 @@ public class WaterSettings : IWaterSettings
     {
         [Token(Token = "0x600075F")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600075F token=0x600075F RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x0600075F nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._foam;
+        }
     }
 
     [Token(Token = "0x17000323")]
@@ -283,7 +313,12 @@ public class WaterSettings : IWaterSettings
     {
         [Token(Token = "0x6000760")]
         [Address(RVA = "0x7397A0", Offset = "0x7381A0", VA = "0x1807397A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000760 token=0x6000760 RVA=0x7397A0"); }
+        get
+        {
+            // Reimplemented token=0x06000760 nativeRVA=0x7397A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._normalsA;
+        }
     }
 
     [Token(Token = "0x17000324")]
@@ -291,7 +326,12 @@ public class WaterSettings : IWaterSettings
     {
         [Token(Token = "0x6000761")]
         [Address(RVA = "0x718780", Offset = "0x717180", VA = "0x180718780")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000761 token=0x6000761 RVA=0x718780"); }
+        get
+        {
+            // Reimplemented token=0x06000761 nativeRVA=0x718780.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._normalsB;
+        }
     }
 
     [Token(Token = "0x17000325")]
@@ -299,7 +339,12 @@ public class WaterSettings : IWaterSettings
     {
         [Token(Token = "0x6000762")]
         [Address(RVA = "0x7226E0", Offset = "0x7210E0", VA = "0x1807226E0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000762 token=0x6000762 RVA=0x7226E0"); }
+        get
+        {
+            // Reimplemented token=0x06000762 nativeRVA=0x7226E0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._normalsDetails0;
+        }
     }
 
     [Token(Token = "0x17000326")]
@@ -307,7 +352,12 @@ public class WaterSettings : IWaterSettings
     {
         [Token(Token = "0x6000763")]
         [Address(RVA = "0x722750", Offset = "0x721150", VA = "0x180722750")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000763 token=0x6000763 RVA=0x722750"); }
+        get
+        {
+            // Reimplemented token=0x06000763 nativeRVA=0x722750.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._foamA;
+        }
     }
 
     [Token(Token = "0x17000327")]
@@ -315,7 +365,12 @@ public class WaterSettings : IWaterSettings
     {
         [Token(Token = "0x6000764")]
         [Address(RVA = "0x7227C0", Offset = "0x7211C0", VA = "0x1807227C0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000764 token=0x6000764 RVA=0x7227C0"); }
+        get
+        {
+            // Reimplemented token=0x06000764 nativeRVA=0x7227C0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._foamB;
+        }
     }
 
     [Token(Token = "0x17000328")]
@@ -323,7 +378,12 @@ public class WaterSettings : IWaterSettings
     {
         [Token(Token = "0x6000765")]
         [Address(RVA = "0xBE6AB0", Offset = "0xBE54B0", VA = "0x180BE6AB0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000765 token=0x6000765 RVA=0xBE6AB0"); }
+        get
+        {
+            // Reimplemented token=0x06000765 nativeRVA=0xBE6AB0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._edgeFadeDepth;
+        }
     }
 
     [Token(Token = "0x17000329")]
@@ -331,7 +391,12 @@ public class WaterSettings : IWaterSettings
     {
         [Token(Token = "0x6000766")]
         [Address(RVA = "0xBE6AC0", Offset = "0xBE54C0", VA = "0x180BE6AC0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000766 token=0x6000766 RVA=0xBE6AC0"); }
+        get
+        {
+            // Reimplemented token=0x06000766 nativeRVA=0xBE6AC0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._borderFade;
+        }
     }
 
     [Token(Token = "0x1700032A")]
@@ -339,7 +404,12 @@ public class WaterSettings : IWaterSettings
     {
         [Token(Token = "0x6000767")]
         [Address(RVA = "0xA6F990", Offset = "0xA6E390", VA = "0x180A6F990")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000767 token=0x6000767 RVA=0xA6F990"); }
+        get
+        {
+            // Reimplemented token=0x06000767 nativeRVA=0xA6F990.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._borderFadeDistStart;
+        }
     }
 
     [Token(Token = "0x1700032B")]
@@ -347,7 +417,12 @@ public class WaterSettings : IWaterSettings
     {
         [Token(Token = "0x6000768")]
         [Address(RVA = "0xBE6AD0", Offset = "0xBE54D0", VA = "0x180BE6AD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000768 token=0x6000768 RVA=0xBE6AD0"); }
+        get
+        {
+            // Reimplemented token=0x06000768 nativeRVA=0xBE6AD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._borderFadeDistRange;
+        }
     }
 
     [Token(Token = "0x1700032C")]
@@ -355,7 +430,12 @@ public class WaterSettings : IWaterSettings
     {
         [Token(Token = "0x6000769")]
         [Address(RVA = "0xBE6AE0", Offset = "0xBE54E0", VA = "0x180BE6AE0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000769 token=0x6000769 RVA=0xBE6AE0"); }
+        get
+        {
+            // Reimplemented token=0x06000769 nativeRVA=0xBE6AE0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._depthFade;
+        }
     }
 
     [Token(Token = "0x1700032D")]
@@ -363,7 +443,12 @@ public class WaterSettings : IWaterSettings
     {
         [Token(Token = "0x600076A")]
         [Address(RVA = "0xBE6AF0", Offset = "0xBE54F0", VA = "0x180BE6AF0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600076A token=0x600076A RVA=0xBE6AF0"); }
+        get
+        {
+            // Reimplemented token=0x0600076A nativeRVA=0xBE6AF0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._depthColorFade;
+        }
     }
 
     [Token(Token = "0x1700032E")]
@@ -371,7 +456,12 @@ public class WaterSettings : IWaterSettings
     {
         [Token(Token = "0x600076B")]
         [Address(RVA = "0xBE6B00", Offset = "0xBE5500", VA = "0x180BE6B00")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600076B token=0x600076B RVA=0xBE6B00"); }
+        get
+        {
+            // Reimplemented token=0x0600076B nativeRVA=0xBE6B00.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._depthRefractions;
+        }
     }
 
     [Token(Token = "0x1700032F")]
@@ -395,7 +485,12 @@ public class WaterSettings : IWaterSettings
     {
         [Token(Token = "0x600076E")]
         [Address(RVA = "0x87D260", Offset = "0x87BC60", VA = "0x18087D260")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600076E token=0x600076E RVA=0x87D260"); }
+        get
+        {
+            // Reimplemented token=0x0600076E nativeRVA=0x87D260.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._bumpiness;
+        }
     }
 
     [Token(Token = "0x17000332")]
@@ -403,7 +498,12 @@ public class WaterSettings : IWaterSettings
     {
         [Token(Token = "0x600076F")]
         [Address(RVA = "0x72C2D0", Offset = "0x72ACD0", VA = "0x18072C2D0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600076F token=0x600076F RVA=0x72C2D0"); }
+        get
+        {
+            // Reimplemented token=0x0600076F nativeRVA=0x72C2D0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._rippleScale;
+        }
     }
 
     [Token(Token = "0x17000333")]
@@ -411,7 +511,12 @@ public class WaterSettings : IWaterSettings
     {
         [Token(Token = "0x6000770")]
         [Address(RVA = "0x71BCE0", Offset = "0x71A6E0", VA = "0x18071BCE0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000770 token=0x6000770 RVA=0x71BCE0"); }
+        get
+        {
+            // Reimplemented token=0x06000770 nativeRVA=0x71BCE0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._rippleBumpness;
+        }
     }
 
     [Token(Token = "0x17000334")]
@@ -419,7 +524,12 @@ public class WaterSettings : IWaterSettings
     {
         [Token(Token = "0x6000771")]
         [Address(RVA = "0x71BCF0", Offset = "0x71A6F0", VA = "0x18071BCF0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000771 token=0x6000771 RVA=0x71BCF0"); }
+        get
+        {
+            // Reimplemented token=0x06000771 nativeRVA=0x71BCF0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._foamSize;
+        }
     }
 
     [Token(Token = "0x17000335")]
@@ -427,7 +537,12 @@ public class WaterSettings : IWaterSettings
     {
         [Token(Token = "0x6000772")]
         [Address(RVA = "0x8B3470", Offset = "0x8B1E70", VA = "0x1808B3470")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000772 token=0x6000772 RVA=0x8B3470"); }
+        get
+        {
+            // Reimplemented token=0x06000772 nativeRVA=0x8B3470.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._foamIntensity;
+        }
     }
 
     [Token(Token = "0x17000336")]
@@ -443,7 +558,12 @@ public class WaterSettings : IWaterSettings
     {
         [Token(Token = "0x6000774")]
         [Address(RVA = "0x12DDB50", Offset = "0x12DC550", VA = "0x1812DDB50")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000774 token=0x6000774 RVA=0x12DDB50"); }
+        get
+        {
+            // Reimplemented token=0x06000774 nativeRVA=0x12DDB50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._fresnelIntensity;
+        }
     }
 
     [Token(Token = "0x17000338")]
@@ -451,7 +571,12 @@ public class WaterSettings : IWaterSettings
     {
         [Token(Token = "0x6000775")]
         [Address(RVA = "0xFCDAD0", Offset = "0xFCC4D0", VA = "0x180FCDAD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000775 token=0x6000775 RVA=0xFCDAD0"); }
+        get
+        {
+            // Reimplemented token=0x06000775 nativeRVA=0xFCDAD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._fresnelPower;
+        }
     }
 
     [Token(Token = "0x17000339")]
@@ -475,7 +600,12 @@ public class WaterSettings : IWaterSettings
     {
         [Token(Token = "0x6000778")]
         [Address(RVA = "0x1526BE0", Offset = "0x15255E0", VA = "0x181526BE0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000778 token=0x6000778 RVA=0x1526BE0"); }
+        get
+        {
+            // Reimplemented token=0x06000778 nativeRVA=0x1526BE0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._additionalCubemapReflectionMinWetting;
+        }
     }
 
     [Token(Token = "0x1700033C")]
@@ -483,7 +613,12 @@ public class WaterSettings : IWaterSettings
     {
         [Token(Token = "0x6000779")]
         [Address(RVA = "0xD2D6B0", Offset = "0xD2C0B0", VA = "0x180D2D6B0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000779 token=0x6000779 RVA=0xD2D6B0"); }
+        get
+        {
+            // Reimplemented token=0x06000779 nativeRVA=0xD2D6B0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._additionalCubemapReflectionMaxWetting;
+        }
     }
 
     [Token(Token = "0x1700033D")]
@@ -491,7 +626,12 @@ public class WaterSettings : IWaterSettings
     {
         [Token(Token = "0x600077A")]
         [Address(RVA = "0x722DE0", Offset = "0x7217E0", VA = "0x180722DE0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600077A token=0x600077A RVA=0x722DE0"); }
+        get
+        {
+            // Reimplemented token=0x0600077A nativeRVA=0x722DE0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._reflectionWettingFunc;
+        }
     }
 
     [Token(Token = "0x600077B")]

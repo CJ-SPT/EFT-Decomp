@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -98,7 +98,12 @@ public sealed class DepthOfFieldVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000E6F")]
         [Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E6F token=0x6000E6F RVA=0x765DD0"); }
+        get
+        {
+            // Reimplemented token=0x06000E6F nativeRVA=0x765DD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._enabled;
+        }
     }
 
     [Token(Token = "0x1700060A")]
@@ -106,7 +111,12 @@ public sealed class DepthOfFieldVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000E70")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E70 token=0x6000E70 RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x06000E70 nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._focusDistance;
+        }
     }
 
     [Token(Token = "0x1700060B")]
@@ -114,7 +124,12 @@ public sealed class DepthOfFieldVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000E71")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E71 token=0x6000E71 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x06000E71 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._focusRange;
+        }
     }
 
     [Token(Token = "0x1700060C")]
@@ -122,7 +137,12 @@ public sealed class DepthOfFieldVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000E72")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E72 token=0x6000E72 RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x06000E72 nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._aperture;
+        }
     }
 
     [Token(Token = "0x1700060D")]
@@ -130,7 +150,12 @@ public sealed class DepthOfFieldVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000E73")]
         [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E73 token=0x6000E73 RVA=0x72C150"); }
+        get
+        {
+            // Reimplemented token=0x06000E73 nativeRVA=0x72C150.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._maxBlur;
+        }
     }
 
     [Token(Token = "0x1700060E")]
@@ -138,7 +163,12 @@ public sealed class DepthOfFieldVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000E74")]
         [Address(RVA = "0x7397A0", Offset = "0x7381A0", VA = "0x1807397A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E74 token=0x6000E74 RVA=0x7397A0"); }
+        get
+        {
+            // Reimplemented token=0x06000E74 nativeRVA=0x7397A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._nearBlur;
+        }
     }
 
     [Token(Token = "0x1700060F")]
@@ -146,7 +176,12 @@ public sealed class DepthOfFieldVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000E75")]
         [Address(RVA = "0x718780", Offset = "0x717180", VA = "0x180718780")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E75 token=0x6000E75 RVA=0x718780"); }
+        get
+        {
+            // Reimplemented token=0x06000E75 nativeRVA=0x718780.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._foregroundOverlap;
+        }
     }
 
     [Token(Token = "0x6000E76")]

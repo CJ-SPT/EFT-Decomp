@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -47,7 +47,12 @@ public class Settings
     {
         [Token(Token = "0x600107B")]
         [Address(RVA = "0x804E20", Offset = "0x803820", VA = "0x180804E20")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600107B token=0x600107B RVA=0x804E20"); }
+        get
+        {
+            // Reimplemented token=0x0600107B nativeRVA=0x804E20.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._quality;
+        }
     }
 
     [Token(Token = "0x1700068B")]
@@ -55,7 +60,12 @@ public class Settings
     {
         [Token(Token = "0x600107C")]
         [Address(RVA = "0xA52A40", Offset = "0xA51440", VA = "0x180A52A40")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600107C token=0x600107C RVA=0xA52A40"); }
+        get
+        {
+            // Reimplemented token=0x0600107C nativeRVA=0xA52A40.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._radius;
+        }
     }
 
     [Token(Token = "0x1700068C")]
@@ -63,7 +73,12 @@ public class Settings
     {
         [Token(Token = "0x600107D")]
         [Address(RVA = "0x8B9A90", Offset = "0x8B8490", VA = "0x1808B9A90")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600107D token=0x600107D RVA=0x8B9A90"); }
+        get
+        {
+            // Reimplemented token=0x0600107D nativeRVA=0x8B9A90.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._maxRadiusPixels;
+        }
     }
 
     [Token(Token = "0x1700068D")]
@@ -71,7 +86,12 @@ public class Settings
     {
         [Token(Token = "0x600107E")]
         [Address(RVA = "0x7DDD20", Offset = "0x7DC720", VA = "0x1807DDD20")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600107E token=0x600107E RVA=0x7DDD20"); }
+        get
+        {
+            // Reimplemented token=0x0600107E nativeRVA=0x7DDD20.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._blurAmount;
+        }
     }
 
     [Token(Token = "0x1700068E")]
@@ -79,7 +99,12 @@ public class Settings
     {
         [Token(Token = "0x600107F")]
         [Address(RVA = "0x6C3750", Offset = "0x6C2150", VA = "0x1806C3750")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600107F token=0x600107F RVA=0x6C3750"); }
+        get
+        {
+            // Reimplemented token=0x0600107F nativeRVA=0x6C3750.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._downsample;
+        }
     }
 
     [Token(Token = "0x1700068F")]
@@ -87,7 +112,12 @@ public class Settings
     {
         [Token(Token = "0x6001080")]
         [Address(RVA = "0x6C3770", Offset = "0x6C2170", VA = "0x1806C3770")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001080 token=0x6001080 RVA=0x6C3770"); }
+        get
+        {
+            // Reimplemented token=0x06001080 nativeRVA=0x6C3770.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._colorBleedingEnabled;
+        }
     }
 
     [Token(Token = "0x6001081")]

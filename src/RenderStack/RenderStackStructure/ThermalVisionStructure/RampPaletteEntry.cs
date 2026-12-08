@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -28,7 +28,12 @@ public sealed class RampPaletteEntry
         [Token(Token = "0x60008AF")]
         [Address(RVA = "0x804E20", Offset = "0x803820", VA = "0x180804E20")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060008AF token=0x60008AF RVA=0x804E20"); }
+        get
+        {
+            // Reimplemented token=0x060008AF nativeRVA=0x804E20.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.SelectablePalette__BackingField;
+        }
     }
 
     [Token(Token = "0x170003BA")]
@@ -37,7 +42,12 @@ public sealed class RampPaletteEntry
         [Token(Token = "0x60008B0")]
         [Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060008B0 token=0x60008B0 RVA=0x765DD0"); }
+        get
+        {
+            // Reimplemented token=0x060008B0 nativeRVA=0x765DD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Texture__BackingField;
+        }
     }
 
     [Token(Token = "0x60008B1")]

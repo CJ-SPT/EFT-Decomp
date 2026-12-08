@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -34,7 +34,12 @@ public class CameraInfo
         [Token(Token = "0x600184E")]
         [Address(RVA = "0x747140", Offset = "0x745B40", VA = "0x180747140")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600184E token=0x600184E RVA=0x747140"); }
+        get
+        {
+            // Reimplemented token=0x0600184E nativeRVA=0x747140.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Presenter__BackingField;
+        }
     }
 
     [Token(Token = "0x170008F9")]
@@ -43,7 +48,12 @@ public class CameraInfo
         [Token(Token = "0x600184F")]
         [Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600184F token=0x600184F RVA=0x765DD0"); }
+        get
+        {
+            // Reimplemented token=0x0600184F nativeRVA=0x765DD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Camera__BackingField;
+        }
     }
 
     [Token(Token = "0x170008FA")]
@@ -52,7 +62,12 @@ public class CameraInfo
         [Token(Token = "0x6001850")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001850 token=0x6001850 RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x06001850 nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.CameraType__BackingField;
+        }
     }
 
     [Token(Token = "0x6001851")]

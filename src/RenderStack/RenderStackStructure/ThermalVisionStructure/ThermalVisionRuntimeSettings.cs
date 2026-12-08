@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -49,7 +49,12 @@ internal sealed class ThermalVisionRuntimeSettings
         [Token(Token = "0x600085D")]
         [Address(RVA = "0x747140", Offset = "0x745B40", VA = "0x180747140")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600085D token=0x600085D RVA=0x747140"); }
+        get
+        {
+            // Reimplemented token=0x0600085D nativeRVA=0x747140.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.StuckFps__BackingField;
+        }
     }
 
     [Token(Token = "0x17000382")]
@@ -58,7 +63,12 @@ internal sealed class ThermalVisionRuntimeSettings
         [Token(Token = "0x600085E")]
         [Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600085E token=0x600085E RVA=0x765DD0"); }
+        get
+        {
+            // Reimplemented token=0x0600085E nativeRVA=0x765DD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.MotionBlur__BackingField;
+        }
     }
 
     [Token(Token = "0x17000383")]
@@ -67,7 +77,12 @@ internal sealed class ThermalVisionRuntimeSettings
         [Token(Token = "0x600085F")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600085F token=0x600085F RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x0600085F nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Glitch__BackingField;
+        }
     }
 
     [Token(Token = "0x17000384")]
@@ -76,7 +91,12 @@ internal sealed class ThermalVisionRuntimeSettings
         [Token(Token = "0x6000860")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000860 token=0x6000860 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x06000860 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Unsharp__BackingField;
+        }
     }
 
     [Token(Token = "0x17000385")]
@@ -85,7 +105,12 @@ internal sealed class ThermalVisionRuntimeSettings
         [Token(Token = "0x6000861")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000861 token=0x6000861 RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x06000861 nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Pixelation__BackingField;
+        }
     }
 
     [Token(Token = "0x17000386")]
@@ -94,7 +119,12 @@ internal sealed class ThermalVisionRuntimeSettings
         [Token(Token = "0x6000862")]
         [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000862 token=0x6000862 RVA=0x72C150"); }
+        get
+        {
+            // Reimplemented token=0x06000862 nativeRVA=0x72C150.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.RampTexture__BackingField;
+        }
     }
 
     [Token(Token = "0x6000863")]

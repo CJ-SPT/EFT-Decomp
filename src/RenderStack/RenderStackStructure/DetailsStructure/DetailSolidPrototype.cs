@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -51,7 +51,12 @@ public sealed class DetailSolidPrototype : DetailPrototypeAsset, IDetailBillboar
     {
         [Token(Token = "0x6001310")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001310 token=0x6001310 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x06001310 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._albedo;
+        }
     }
 
     [Token(Token = "0x17000771")]
@@ -59,7 +64,12 @@ public sealed class DetailSolidPrototype : DetailPrototypeAsset, IDetailBillboar
     {
         [Token(Token = "0x6001311")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001311 token=0x6001311 RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x06001311 nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._normalMap;
+        }
     }
 
     [Token(Token = "0x17000772")]
@@ -75,7 +85,12 @@ public sealed class DetailSolidPrototype : DetailPrototypeAsset, IDetailBillboar
     {
         [Token(Token = "0x6001313")]
         [Address(RVA = "0xCCD1F0", Offset = "0xCCBBF0", VA = "0x180CCD1F0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001313 token=0x6001313 RVA=0xCCD1F0"); }
+        get
+        {
+            // Reimplemented token=0x06001313 nativeRVA=0xCCD1F0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._cutoff;
+        }
     }
 
     [Token(Token = "0x17000774")]
@@ -83,7 +98,12 @@ public sealed class DetailSolidPrototype : DetailPrototypeAsset, IDetailBillboar
     {
         [Token(Token = "0x6001314")]
         [Address(RVA = "0xE486D0", Offset = "0xE470D0", VA = "0x180E486D0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001314 token=0x6001314 RVA=0xE486D0"); }
+        get
+        {
+            // Reimplemented token=0x06001314 nativeRVA=0xE486D0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._smoothness;
+        }
     }
 
     [Token(Token = "0x17000775")]
@@ -91,7 +111,12 @@ public sealed class DetailSolidPrototype : DetailPrototypeAsset, IDetailBillboar
     {
         [Token(Token = "0x6001315")]
         [Address(RVA = "0x8613C0", Offset = "0x85FDC0", VA = "0x1808613C0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001315 token=0x6001315 RVA=0x8613C0"); }
+        get
+        {
+            // Reimplemented token=0x06001315 nativeRVA=0x8613C0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._metallic;
+        }
     }
 
     [Token(Token = "0x17000776")]
@@ -115,7 +140,12 @@ public sealed class DetailSolidPrototype : DetailPrototypeAsset, IDetailBillboar
     {
         [Token(Token = "0x6001318")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0", Slot = "7")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001318 token=0x6001318 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x06001318 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._albedo;
+        }
     }
 
     [Token(Token = "0x17000779")]
@@ -123,7 +153,12 @@ public sealed class DetailSolidPrototype : DetailPrototypeAsset, IDetailBillboar
     {
         [Token(Token = "0x6001319")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0", Slot = "9")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001319 token=0x6001319 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x06001319 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._albedo;
+        }
     }
 
     [Token(Token = "0x1700077A")]
@@ -139,7 +174,12 @@ public sealed class DetailSolidPrototype : DetailPrototypeAsset, IDetailBillboar
     {
         [Token(Token = "0x600131B")]
         [Address(RVA = "0xCCD1F0", Offset = "0xCCBBF0", VA = "0x180CCD1F0", Slot = "11")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600131B token=0x600131B RVA=0xCCD1F0"); }
+        get
+        {
+            // Reimplemented token=0x0600131B nativeRVA=0xCCD1F0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._cutoff;
+        }
     }
 
     [Token(Token = "0x600131C")]

@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -41,11 +41,21 @@ public class InfectionEffect : IImageEffect
         [Token(Token = "0x60002DA")]
         [Address(RVA = "0x90B210", Offset = "0x909C10", VA = "0x18090B210", Slot = "4")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002DA token=0x60002DA RVA=0x90B210"); }
+        get
+        {
+            // Reimplemented token=0x060002DA nativeRVA=0x90B210.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.IsEnabled__BackingField;
+        }
         [Token(Token = "0x60002DB")]
         [Address(RVA = "0x90B200", Offset = "0x909C00", VA = "0x18090B200", Slot = "5")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002DB token=0x60002DB RVA=0x90B200"); }
+        set
+        {
+            // Reimplemented token=0x060002DB nativeRVA=0x90B200.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.IsEnabled__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000132")]
@@ -54,11 +64,21 @@ public class InfectionEffect : IImageEffect
         [Token(Token = "0x60002DC")]
         [Address(RVA = "0x8E9200", Offset = "0x8E7C00", VA = "0x1808E9200")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002DC token=0x60002DC RVA=0x8E9200"); }
+        get
+        {
+            // Reimplemented token=0x060002DC nativeRVA=0x8E9200.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.EffectValue__BackingField;
+        }
         [Token(Token = "0x60002DD")]
         [Address(RVA = "0x8E9210", Offset = "0x8E7C10", VA = "0x1808E9210")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002DD token=0x60002DD RVA=0x8E9210"); }
+        set
+        {
+            // Reimplemented token=0x060002DD nativeRVA=0x8E9210.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.EffectValue__BackingField = value;
+        }
     }
 
     [Token(Token = "0x60002DE")]

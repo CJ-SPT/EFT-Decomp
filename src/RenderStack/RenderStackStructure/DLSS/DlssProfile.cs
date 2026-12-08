@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -38,7 +38,12 @@ public class DlssProfile : UpscalerSettings
     {
         [Token(Token = "0x60017FC")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060017FC token=0x60017FC RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x060017FC nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._copyShader;
+        }
     }
 
     [Token(Token = "0x170008DE")]
@@ -46,7 +51,12 @@ public class DlssProfile : UpscalerSettings
     {
         [Token(Token = "0x60017FD")]
         [Address(RVA = "0x70EAD0", Offset = "0x70D4D0", VA = "0x18070EAD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060017FD token=0x60017FD RVA=0x70EAD0"); }
+        get
+        {
+            // Reimplemented token=0x060017FD nativeRVA=0x70EAD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._quality;
+        }
     }
 
     [Token(Token = "0x170008DF")]
@@ -54,7 +64,12 @@ public class DlssProfile : UpscalerSettings
     {
         [Token(Token = "0x60017FE")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060017FE token=0x60017FE RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x060017FE nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._injectionPoint;
+        }
     }
 
     [Token(Token = "0x170008E0")]
@@ -62,7 +77,12 @@ public class DlssProfile : UpscalerSettings
     {
         [Token(Token = "0x60017FF")]
         [Address(RVA = "0x8AF510", Offset = "0x8ADF10", VA = "0x1808AF510")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060017FF token=0x60017FF RVA=0x8AF510"); }
+        get
+        {
+            // Reimplemented token=0x060017FF nativeRVA=0x8AF510.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._jitterSpread;
+        }
     }
 
     [Token(Token = "0x6001800")]

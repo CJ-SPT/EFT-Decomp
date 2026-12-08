@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -95,7 +95,12 @@ public class CameraRenderer
         [Token(Token = "0x6001984")]
         [Address(RVA = "0x7226E0", Offset = "0x7210E0", VA = "0x1807226E0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001984 token=0x6001984 RVA=0x7226E0"); }
+        get
+        {
+            // Reimplemented token=0x06001984 nativeRVA=0x7226E0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Fov__BackingField;
+        }
     }
 
     [Token(Token = "0x1700093F")]

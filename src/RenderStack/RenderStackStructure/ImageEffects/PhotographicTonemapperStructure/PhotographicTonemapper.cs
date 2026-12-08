@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -102,11 +102,21 @@ public class PhotographicTonemapper : IImageEffect
         [Token(Token = "0x600024D")]
         [Address(RVA = "0x756830", Offset = "0x755230", VA = "0x180756830", Slot = "4")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600024D token=0x600024D RVA=0x756830"); }
+        get
+        {
+            // Reimplemented token=0x0600024D nativeRVA=0x756830.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.IsEnabled__BackingField;
+        }
         [Token(Token = "0x600024E")]
         [Address(RVA = "0x756840", Offset = "0x755240", VA = "0x180756840", Slot = "5")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600024E token=0x600024E RVA=0x756840"); }
+        set
+        {
+            // Reimplemented token=0x0600024E nativeRVA=0x756840.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.IsEnabled__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000101")]
@@ -115,11 +125,21 @@ public class PhotographicTonemapper : IImageEffect
         [Token(Token = "0x600024F")]
         [Address(RVA = "0xE16DA0", Offset = "0xE157A0", VA = "0x180E16DA0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600024F token=0x600024F RVA=0xE16DA0"); }
+        get
+        {
+            // Reimplemented token=0x0600024F nativeRVA=0xE16DA0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Exposure__BackingField;
+        }
         [Token(Token = "0x6000250")]
         [Address(RVA = "0xE16DB0", Offset = "0xE157B0", VA = "0x180E16DB0")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000250 token=0x6000250 RVA=0xE16DB0"); }
+        set
+        {
+            // Reimplemented token=0x06000250 nativeRVA=0xE16DB0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.Exposure__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000102")]
@@ -128,11 +148,21 @@ public class PhotographicTonemapper : IImageEffect
         [Token(Token = "0x6000251")]
         [Address(RVA = "0xCCD1F0", Offset = "0xCCBBF0", VA = "0x180CCD1F0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000251 token=0x6000251 RVA=0xCCD1F0"); }
+        get
+        {
+            // Reimplemented token=0x06000251 nativeRVA=0xCCD1F0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.MiddleGrey__BackingField;
+        }
         [Token(Token = "0x6000252")]
         [Address(RVA = "0xE16DC0", Offset = "0xE157C0", VA = "0x180E16DC0")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000252 token=0x6000252 RVA=0xE16DC0"); }
+        set
+        {
+            // Reimplemented token=0x06000252 nativeRVA=0xE16DC0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.MiddleGrey__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000103")]
@@ -141,11 +171,21 @@ public class PhotographicTonemapper : IImageEffect
         [Token(Token = "0x6000253")]
         [Address(RVA = "0xE486D0", Offset = "0xE470D0", VA = "0x180E486D0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000253 token=0x6000253 RVA=0xE486D0"); }
+        get
+        {
+            // Reimplemented token=0x06000253 nativeRVA=0xE486D0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.White__BackingField;
+        }
         [Token(Token = "0x6000254")]
         [Address(RVA = "0xE486E0", Offset = "0xE470E0", VA = "0x180E486E0")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000254 token=0x6000254 RVA=0xE486E0"); }
+        set
+        {
+            // Reimplemented token=0x06000254 nativeRVA=0xE486E0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.White__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000104")]
@@ -154,11 +194,21 @@ public class PhotographicTonemapper : IImageEffect
         [Token(Token = "0x6000255")]
         [Address(RVA = "0x8613C0", Offset = "0x85FDC0", VA = "0x1808613C0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000255 token=0x6000255 RVA=0x8613C0"); }
+        get
+        {
+            // Reimplemented token=0x06000255 nativeRVA=0x8613C0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.AdaptionSpeed__BackingField;
+        }
         [Token(Token = "0x6000256")]
         [Address(RVA = "0x8A9140", Offset = "0x8A7B40", VA = "0x1808A9140")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000256 token=0x6000256 RVA=0x8A9140"); }
+        set
+        {
+            // Reimplemented token=0x06000256 nativeRVA=0x8A9140.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.AdaptionSpeed__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000105")]
@@ -167,11 +217,21 @@ public class PhotographicTonemapper : IImageEffect
         [Token(Token = "0x6000257")]
         [Address(RVA = "0xDBE320", Offset = "0xDBCD20", VA = "0x180DBE320")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000257 token=0x6000257 RVA=0xDBE320"); }
+        get
+        {
+            // Reimplemented token=0x06000257 nativeRVA=0xDBE320.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.AdaptiveTextureSize__BackingField;
+        }
         [Token(Token = "0x6000258")]
         [Address(RVA = "0xDBE330", Offset = "0xDBCD30", VA = "0x180DBE330")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000258 token=0x6000258 RVA=0xDBE330"); }
+        set
+        {
+            // Reimplemented token=0x06000258 nativeRVA=0xDBE330.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.AdaptiveTextureSize__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000106")]
@@ -180,11 +240,21 @@ public class PhotographicTonemapper : IImageEffect
         [Token(Token = "0x6000259")]
         [Address(RVA = "0xCB3470", Offset = "0xCB1E70", VA = "0x180CB3470")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000259 token=0x6000259 RVA=0xCB3470"); }
+        get
+        {
+            // Reimplemented token=0x06000259 nativeRVA=0xCB3470.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Mode__BackingField;
+        }
         [Token(Token = "0x600025A")]
         [Address(RVA = "0xCC40B0", Offset = "0xCC2AB0", VA = "0x180CC40B0")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600025A token=0x600025A RVA=0xCC40B0"); }
+        set
+        {
+            // Reimplemented token=0x0600025A nativeRVA=0xCC40B0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.Mode__BackingField = value;
+        }
     }
 
     [Token(Token = "0x600025B")]

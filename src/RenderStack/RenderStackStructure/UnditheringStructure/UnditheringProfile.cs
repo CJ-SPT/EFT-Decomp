@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -34,7 +34,12 @@ public class UnditheringProfile : FeatureProfile<Undithering>
     {
         [Token(Token = "0x600081C")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600081C token=0x600081C RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x0600081C nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shader;
+        }
     }
 
     [Token(Token = "0x1700036D")]
@@ -42,7 +47,12 @@ public class UnditheringProfile : FeatureProfile<Undithering>
     {
         [Token(Token = "0x600081D")]
         [Address(RVA = "0x70EAC0", Offset = "0x70D4C0", VA = "0x18070EAC0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600081D token=0x600081D RVA=0x70EAC0"); }
+        get
+        {
+            // Reimplemented token=0x0600081D nativeRVA=0x70EAC0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._distortion;
+        }
     }
 
     [Token(Token = "0x1700036E")]
@@ -50,7 +60,12 @@ public class UnditheringProfile : FeatureProfile<Undithering>
     {
         [Token(Token = "0x600081E")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600081E token=0x600081E RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x0600081E nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._injectionPoint;
+        }
     }
 
     [Token(Token = "0x600081F")]

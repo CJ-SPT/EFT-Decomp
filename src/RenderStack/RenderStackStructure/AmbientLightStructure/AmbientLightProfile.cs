@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -49,7 +49,12 @@ public class AmbientLightProfile : FeatureProfile<AmbientLight>
     {
         [Token(Token = "0x600172F")]
         [Address(RVA = "0x8AF510", Offset = "0x8ADF10", VA = "0x1808AF510")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600172F token=0x600172F RVA=0x8AF510"); }
+        get
+        {
+            // Reimplemented token=0x0600172F nativeRVA=0x8AF510.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._ambientBlur;
+        }
     }
 
     [Token(Token = "0x1700087F")]
@@ -57,7 +62,12 @@ public class AmbientLightProfile : FeatureProfile<AmbientLight>
     {
         [Token(Token = "0x6001730")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001730 token=0x6001730 RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x06001730 nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shader;
+        }
     }
 
     [Token(Token = "0x17000880")]
@@ -65,7 +75,12 @@ public class AmbientLightProfile : FeatureProfile<AmbientLight>
     {
         [Token(Token = "0x6001731")]
         [Address(RVA = "0xCE5970", Offset = "0xCE4370", VA = "0x180CE5970")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001731 token=0x6001731 RVA=0xCE5970"); }
+        get
+        {
+            // Reimplemented token=0x06001731 nativeRVA=0xCE5970.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._reflectionIntensity;
+        }
     }
 
     [Token(Token = "0x17000881")]
@@ -73,7 +88,12 @@ public class AmbientLightProfile : FeatureProfile<AmbientLight>
     {
         [Token(Token = "0x6001732")]
         [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001732 token=0x6001732 RVA=0x72C150"); }
+        get
+        {
+            // Reimplemented token=0x06001732 nativeRVA=0x72C150.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._reflectionWettingCurve;
+        }
     }
 
     [Token(Token = "0x17000882")]
@@ -81,7 +101,12 @@ public class AmbientLightProfile : FeatureProfile<AmbientLight>
     {
         [Token(Token = "0x6001733")]
         [Address(RVA = "0x715F40", Offset = "0x714940", VA = "0x180715F40")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001733 token=0x6001733 RVA=0x715F40"); }
+        get
+        {
+            // Reimplemented token=0x06001733 nativeRVA=0x715F40.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._reflectionBottomShade;
+        }
     }
 
     [Token(Token = "0x17000883")]
@@ -89,7 +114,12 @@ public class AmbientLightProfile : FeatureProfile<AmbientLight>
     {
         [Token(Token = "0x6001734")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001734 token=0x6001734 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x06001734 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._injectionPoint;
+        }
     }
 
     [Token(Token = "0x6001735")]

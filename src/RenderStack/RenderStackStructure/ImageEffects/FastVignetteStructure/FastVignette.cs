@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -65,11 +65,21 @@ public class FastVignette : IImageEffect
         [Token(Token = "0x6000398")]
         [Address(RVA = "0x6C3560", Offset = "0x6C1F60", VA = "0x1806C3560", Slot = "4")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000398 token=0x6000398 RVA=0x6C3560"); }
+        get
+        {
+            // Reimplemented token=0x06000398 nativeRVA=0x6C3560.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.IsEnabled__BackingField;
+        }
         [Token(Token = "0x6000399")]
         [Address(RVA = "0x6C3570", Offset = "0x6C1F70", VA = "0x1806C3570", Slot = "5")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000399 token=0x6000399 RVA=0x6C3570"); }
+        set
+        {
+            // Reimplemented token=0x06000399 nativeRVA=0x6C3570.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.IsEnabled__BackingField = value;
+        }
     }
 
     [Token(Token = "0x1700018C")]
@@ -91,11 +101,21 @@ public class FastVignette : IImageEffect
         [Token(Token = "0x600039C")]
         [Address(RVA = "0x8AF510", Offset = "0x8ADF10", VA = "0x1808AF510")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600039C token=0x600039C RVA=0x8AF510"); }
+        get
+        {
+            // Reimplemented token=0x0600039C nativeRVA=0x8AF510.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Sharpness__BackingField;
+        }
         [Token(Token = "0x600039D")]
         [Address(RVA = "0x8AF520", Offset = "0x8ADF20", VA = "0x1808AF520")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600039D token=0x600039D RVA=0x8AF520"); }
+        set
+        {
+            // Reimplemented token=0x0600039D nativeRVA=0x8AF520.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.Sharpness__BackingField = value;
+        }
     }
 
     [Token(Token = "0x1700018E")]
@@ -104,11 +124,21 @@ public class FastVignette : IImageEffect
         [Token(Token = "0x600039E")]
         [Address(RVA = "0xCE5970", Offset = "0xCE4370", VA = "0x180CE5970")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600039E token=0x600039E RVA=0xCE5970"); }
+        get
+        {
+            // Reimplemented token=0x0600039E nativeRVA=0xCE5970.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Darkness__BackingField;
+        }
         [Token(Token = "0x600039F")]
         [Address(RVA = "0xE7E640", Offset = "0xE7D040", VA = "0x180E7E640")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600039F token=0x600039F RVA=0xE7E640"); }
+        set
+        {
+            // Reimplemented token=0x0600039F nativeRVA=0xE7E640.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.Darkness__BackingField = value;
+        }
     }
 
     [Token(Token = "0x1700018F")]
@@ -117,11 +147,21 @@ public class FastVignette : IImageEffect
         [Token(Token = "0x60003A0")]
         [Address(RVA = "0x73CB70", Offset = "0x73B570", VA = "0x18073CB70")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003A0 token=0x60003A0 RVA=0x73CB70"); }
+        get
+        {
+            // Reimplemented token=0x060003A0 nativeRVA=0x73CB70.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Desaturate__BackingField;
+        }
         [Token(Token = "0x60003A1")]
         [Address(RVA = "0x73CB80", Offset = "0x73B580", VA = "0x18073CB80")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003A1 token=0x60003A1 RVA=0x73CB80"); }
+        set
+        {
+            // Reimplemented token=0x060003A1 nativeRVA=0x73CB80.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.Desaturate__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000190")]
@@ -130,7 +170,12 @@ public class FastVignette : IImageEffect
         [Token(Token = "0x60003A2")]
         [Address(RVA = "0x7397A0", Offset = "0x7381A0", VA = "0x1807397A0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003A2 token=0x60003A2 RVA=0x7397A0"); }
+        get
+        {
+            // Reimplemented token=0x060003A2 nativeRVA=0x7397A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Flicker__BackingField;
+        }
         [Token(Token = "0x60003A3")]
         [Address(RVA = "0x7397B0", Offset = "0x7381B0", VA = "0x1807397B0")]
         [CompilerGenerated]

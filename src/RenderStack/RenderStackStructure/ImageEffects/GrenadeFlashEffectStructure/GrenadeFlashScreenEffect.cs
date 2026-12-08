@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -46,7 +46,12 @@ public class GrenadeFlashScreenEffect : IImageEffect
     {
         [Token(Token = "0x600030B")]
         [Address(RVA = "0x6C3750", Offset = "0x6C2150", VA = "0x1806C3750", Slot = "4")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600030B token=0x600030B RVA=0x6C3750"); }
+        get
+        {
+            // Reimplemented token=0x0600030B nativeRVA=0x6C3750.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._isEnabled;
+        }
         [Token(Token = "0x600030C")]
         [Address(RVA = "0x4A1AA80", Offset = "0x4A19480", VA = "0x184A1AA80", Slot = "5")]
         set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600030C token=0x600030C RVA=0x4A1AA80"); }
@@ -58,11 +63,21 @@ public class GrenadeFlashScreenEffect : IImageEffect
         [Token(Token = "0x600030D")]
         [Address(RVA = "0x8CD1E0", Offset = "0x8CBBE0", VA = "0x1808CD1E0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600030D token=0x600030D RVA=0x8CD1E0"); }
+        get
+        {
+            // Reimplemented token=0x0600030D nativeRVA=0x8CD1E0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.EffectStrength__BackingField;
+        }
         [Token(Token = "0x600030E")]
         [Address(RVA = "0x8CD380", Offset = "0x8CBD80", VA = "0x1808CD380")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600030E token=0x600030E RVA=0x8CD380"); }
+        set
+        {
+            // Reimplemented token=0x0600030E nativeRVA=0x8CD380.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.EffectStrength__BackingField = value;
+        }
     }
 
     [Token(Token = "0x600030F")]

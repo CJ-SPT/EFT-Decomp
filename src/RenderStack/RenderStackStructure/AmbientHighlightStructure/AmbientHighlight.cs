@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -48,7 +48,12 @@ public class AmbientHighlight : IAmbientHighlight, IFeature
         [Token(Token = "0x6001744")]
         [Address(RVA = "0x702D30", Offset = "0x701730", VA = "0x180702D30")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001744 token=0x6001744 RVA=0x702D30"); }
+        get
+        {
+            // Reimplemented token=0x06001744 nativeRVA=0x702D30.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Profile__BackingField;
+        }
     }
 
     [Token(Token = "0x17000888")]
@@ -57,11 +62,21 @@ public class AmbientHighlight : IAmbientHighlight, IFeature
         [Token(Token = "0x6001745")]
         [Address(RVA = "0x14A1320", Offset = "0x149FD20", VA = "0x1814A1320")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001745 token=0x6001745 RVA=0x14A1320"); }
+        get
+        {
+            // Reimplemented token=0x06001745 nativeRVA=0x14A1320.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.SunHeight__BackingField;
+        }
         [Token(Token = "0x6001746")]
         [Address(RVA = "0x4A5D410", Offset = "0x4A5BE10", VA = "0x184A5D410")]
         [CompilerGenerated]
-        private set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001746 token=0x6001746 RVA=0x4A5D410"); }
+        private set
+        {
+            // Reimplemented token=0x06001746 nativeRVA=0x4A5D410.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.SunHeight__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000889")]
@@ -70,11 +85,21 @@ public class AmbientHighlight : IAmbientHighlight, IFeature
         [Token(Token = "0x6001747")]
         [Address(RVA = "0xDC9A00", Offset = "0xDC8400", VA = "0x180DC9A00", Slot = "4")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001747 token=0x6001747 RVA=0xDC9A00"); }
+        get
+        {
+            // Reimplemented token=0x06001747 nativeRVA=0xDC9A00.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.UseFullHarmonics__BackingField;
+        }
         [Token(Token = "0x6001748")]
         [Address(RVA = "0x1894780", Offset = "0x1893180", VA = "0x181894780", Slot = "5")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001748 token=0x6001748 RVA=0x1894780"); }
+        set
+        {
+            // Reimplemented token=0x06001748 nativeRVA=0x1894780.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.UseFullHarmonics__BackingField = value;
+        }
     }
 
     [Token(Token = "0x1700088A")]

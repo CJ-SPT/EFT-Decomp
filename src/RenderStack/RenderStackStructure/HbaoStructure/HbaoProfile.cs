@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -59,7 +59,12 @@ public class HbaoProfile : FeatureProfile<HbaoFeature>
     {
         [Token(Token = "0x600108F")]
         [Address(RVA = "0x6C3750", Offset = "0x6C2150", VA = "0x1806C3750")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600108F token=0x600108F RVA=0x6C3750"); }
+        get
+        {
+            // Reimplemented token=0x0600108F nativeRVA=0x6C3750.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._enabled;
+        }
     }
 
     [Token(Token = "0x17000694")]
@@ -67,7 +72,12 @@ public class HbaoProfile : FeatureProfile<HbaoFeature>
     {
         [Token(Token = "0x6001090")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001090 token=0x6001090 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x06001090 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shader;
+        }
     }
 
     [Token(Token = "0x17000695")]
@@ -107,7 +117,12 @@ public class HbaoProfile : FeatureProfile<HbaoFeature>
     {
         [Token(Token = "0x6001095")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001095 token=0x6001095 RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x06001095 nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._injectionPoint;
+        }
     }
 
     [Token(Token = "0x1700069A")]
@@ -115,7 +130,12 @@ public class HbaoProfile : FeatureProfile<HbaoFeature>
     {
         [Token(Token = "0x6001096")]
         [Address(RVA = "0x702D30", Offset = "0x701730", VA = "0x180702D30")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001096 token=0x6001096 RVA=0x702D30"); }
+        get
+        {
+            // Reimplemented token=0x06001096 nativeRVA=0x702D30.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._qualitySettings;
+        }
     }
 
     [Token(Token = "0x6001097")]

@@ -1,0 +1,1966 @@
+{
+  "schemaVersion": 1,
+  "assembly": "RenderStack",
+  "status": "managed-verified",
+  "scope": "43 concrete volume parameter, linear state, packing and mask bodies; 6 abstract declarations preserved.",
+  "binary": {
+    "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+    "bytes": 129803232,
+    "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+  },
+  "metadata": {
+    "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+    "bytes": 26858220,
+    "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+  },
+  "nativeEvidence": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-volumes-native.json",
+    "bytes": 161864,
+    "sha256": "af7d577f63a4e475d38d5730ec251ee74f928345ab40ecd9275010de36a1776f"
+  },
+  "reader": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\recover_renderstack_volumes.py",
+    "bytes": 11602,
+    "sha256": "bb35268a970447cac641ac7b0196ded11d76cfc4848ca6a7b22a607a3821d69d"
+  },
+  "methods": [
+    {
+      "originalToken": "0x06000FD7",
+      "dummyToken": "0x06000FD7",
+      "methodIndex": 121880,
+      "typeDefinitionIndex": 19594,
+      "declaringType": "RenderStackStructure.Volumes.VolumeColor",
+      "method": ".ctor",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeColor.cs",
+      "body": "",
+      "behavior": "Delegate to the original base constructor.",
+      "nativeBodies": [
+        {
+          "va": "0x184B4E0C0",
+          "rva": "0x4B4E0C0",
+          "fileOffset": 78957248,
+          "endExclusive": "0x184B4E128",
+          "sha256": "0b6f95afe91139a84ef76cca05bd0296c2fbe52c3b4c9a08c3677043c526bb54",
+          "ownerEntryVA": "0x184B4E0C0",
+          "methodIndices": [
+            121880
+          ],
+          "mappingCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FD8",
+      "dummyToken": "0x06000FD8",
+      "methodIndex": 121881,
+      "typeDefinitionIndex": 19594,
+      "declaringType": "RenderStackStructure.Volumes.VolumeColor",
+      "method": "Pack",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeColor.cs",
+      "body": "return new Vector4(value.r, value.g, value.b, value.a);",
+      "behavior": "return new Vector4(value.r, value.g, value.b, value.a);",
+      "nativeBodies": [
+        {
+          "va": "0x184B4E130",
+          "rva": "0x4B4E130",
+          "fileOffset": 78957360,
+          "endExclusive": "0x184B4E174",
+          "sha256": "072e90eb93b893afec107edc9e57e787cd9ab0c9812d3290c2554a36e22ce354",
+          "ownerEntryVA": "0x184B4E130",
+          "methodIndices": [
+            121881,
+            121882
+          ],
+          "mappingCount": 2
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FD9",
+      "dummyToken": "0x06000FD9",
+      "methodIndex": 121882,
+      "typeDefinitionIndex": 19594,
+      "declaringType": "RenderStackStructure.Volumes.VolumeColor",
+      "method": "Unpack",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeColor.cs",
+      "body": "return new Color(value.x, value.y, value.z, value.w);",
+      "behavior": "return new Color(value.x, value.y, value.z, value.w);",
+      "nativeBodies": [
+        {
+          "va": "0x184B4E130",
+          "rva": "0x4B4E130",
+          "fileOffset": 78957360,
+          "endExclusive": "0x184B4E174",
+          "sha256": "072e90eb93b893afec107edc9e57e787cd9ab0c9812d3290c2554a36e22ce354",
+          "ownerEntryVA": "0x184B4E130",
+          "methodIndices": [
+            121881,
+            121882
+          ],
+          "mappingCount": 2
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FDA",
+      "dummyToken": "0x06000FDA",
+      "methodIndex": 121883,
+      "typeDefinitionIndex": 19595,
+      "declaringType": "RenderStackStructure.Volumes.VolumeFloat",
+      "method": ".ctor",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeFloat.cs",
+      "body": "",
+      "behavior": "Delegate to the original base constructor.",
+      "nativeBodies": [
+        {
+          "va": "0x184B4E180",
+          "rva": "0x4B4E180",
+          "fileOffset": 78957440,
+          "endExclusive": "0x184B4E1E5",
+          "sha256": "5c222cf36d282c4d63962ad4956e1c27faa5c107a6d406bb5bf6b0f60830fa8f",
+          "ownerEntryVA": "0x184B4E180",
+          "methodIndices": [
+            121883
+          ],
+          "mappingCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FDB",
+      "dummyToken": "0x06000FDB",
+      "methodIndex": 121884,
+      "typeDefinitionIndex": 19595,
+      "declaringType": "RenderStackStructure.Volumes.VolumeFloat",
+      "method": "Pack",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeFloat.cs",
+      "body": "return new Vector4(value, 0f, 0f, 0f);",
+      "behavior": "return new Vector4(value, 0f, 0f, 0f);",
+      "nativeBodies": [
+        {
+          "va": "0x184B4E1F0",
+          "rva": "0x4B4E1F0",
+          "fileOffset": 78957552,
+          "endExclusive": "0x184B4E201",
+          "sha256": "3c4c1c1f59b2fd96bec9efa234f65204cb9c8b02819bd968c6c9ae2c5e68fee0",
+          "ownerEntryVA": "0x184B4E1F0",
+          "methodIndices": [
+            121884
+          ],
+          "mappingCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FDC",
+      "dummyToken": "0x06000FDC",
+      "methodIndex": 121885,
+      "typeDefinitionIndex": 19595,
+      "declaringType": "RenderStackStructure.Volumes.VolumeFloat",
+      "method": "Unpack",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeFloat.cs",
+      "body": "return value.x;",
+      "behavior": "return value.x;",
+      "nativeBodies": [
+        {
+          "va": "0x180E4A840",
+          "rva": "0xE4A840",
+          "fileOffset": 14979648,
+          "endExclusive": "0x180E4A845",
+          "sha256": "93a3fd45a0b92fb225df2d3aeb02d452734235683ff9b076367d0176f552ed52",
+          "ownerEntryVA": "0x180E4A840",
+          "methodIndices": [
+            121885
+          ],
+          "mappingCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FE2",
+      "dummyToken": "0x06000FE2",
+      "methodIndex": 121891,
+      "typeDefinitionIndex": 19596,
+      "declaringType": ".LinearState",
+      "method": "get_Scale",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeLinearParameter.cs",
+      "body": "return _scale;",
+      "behavior": "return _scale;",
+      "nativeBodies": [
+        {
+          "va": "0x1807D5CA0",
+          "rva": "0x7D5CA0",
+          "fileOffset": 8210080,
+          "endExclusive": "0x1807D5CA6",
+          "sha256": "994ca71f0ff571e79223926146d74cc9b8a6ea7fb6d453f7fc201064fd1d24e1",
+          "ownerEntryVA": "0x1807D5CA0",
+          "methodIndices": [
+            121891
+          ],
+          "mappingCount": 5
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FE3",
+      "dummyToken": "0x06000FE3",
+      "methodIndex": 121892,
+      "typeDefinitionIndex": 19596,
+      "declaringType": ".LinearState",
+      "method": ".ctor",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeLinearParameter.cs",
+      "body": "_scale = 1f;\n_parameter = parameter;",
+      "behavior": "_scale = 1f;\n_parameter = parameter;",
+      "nativeBodies": [
+        {
+          "va": "0x183315D40",
+          "rva": "0x3315D40",
+          "fileOffset": 53561152,
+          "endExclusive": "0x183315D94",
+          "sha256": "aa5517789a19d79d0f206b917b3f3f9199d5d42979f493a078e2120152703405",
+          "ownerEntryVA": "0x183315D40",
+          "methodIndices": [
+            121892
+          ],
+          "mappingCount": 4
+        },
+        {
+          "va": "0x183316880",
+          "rva": "0x3316880",
+          "fileOffset": 53564032,
+          "endExclusive": "0x1833168FE",
+          "sha256": "592a53f6980bae9ffd123a44afe1581de3aa2f7462498c6c4a6460ab8b10c9c3",
+          "ownerEntryVA": "0x183316880",
+          "methodIndices": [
+            121892
+          ],
+          "mappingCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FE4",
+      "dummyToken": "0x06000FE4",
+      "methodIndex": 121893,
+      "typeDefinitionIndex": 19596,
+      "declaringType": ".LinearState",
+      "method": "Reset",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeLinearParameter.cs",
+      "body": "base.Reset();\n_scale = 1f;\n_offset = default;",
+      "behavior": "base.Reset();\n_scale = 1f;\n_offset = default;",
+      "nativeBodies": [
+        {
+          "va": "0x183315DA0",
+          "rva": "0x3315DA0",
+          "fileOffset": 53561248,
+          "endExclusive": "0x183315DC6",
+          "sha256": "0c2dfaf3d0faafb14d1f0c57b1dc7024396e69f79efd3ad0d0524d494e3aa474",
+          "ownerEntryVA": "0x183315DA0",
+          "methodIndices": [
+            121893
+          ],
+          "mappingCount": 5
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FE5",
+      "dummyToken": "0x06000FE5",
+      "methodIndex": 121894,
+      "typeDefinitionIndex": 19596,
+      "declaringType": ".LinearState",
+      "method": "Accumulate",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeLinearParameter.cs",
+      "body": "Vector4 value = _parameter.Pack(((VolumeParameter<T>)parameter).Value);\nif (add)\n{\n    _offset = value * opacity + _offset;\n}\nelse\n{\n    float remaining = 1f - opacity;\n    _scale = remaining * _scale;\n    _offset = value * opacity + _offset * remaining;\n}",
+      "behavior": "Vector4 value = _parameter.Pack(((VolumeParameter<T>)parameter).Value);\nif (add)\n{\n    _offset = value * opacity + _offset;\n}\nelse\n{\n    float remaining = 1f - opacity;\n    _scale = remaining * _scale;\n    _offset = value * opacity + _offset * remaining;\n}",
+      "nativeBodies": [
+        {
+          "va": "0x183315DD0",
+          "rva": "0x3315DD0",
+          "fileOffset": 53561296,
+          "endExclusive": "0x183315EC8",
+          "sha256": "64114fc3e517acb626f8f16ecf4365cfb18257ae0ee558586b4fd71b8cd78373",
+          "ownerEntryVA": "0x183315DD0",
+          "methodIndices": [
+            121894
+          ],
+          "mappingCount": 2
+        },
+        {
+          "va": "0x183316170",
+          "rva": "0x3316170",
+          "fileOffset": 53562224,
+          "endExclusive": "0x183316264",
+          "sha256": "9019939f9e34649b9dc0579ac7bb3baae386b806f6f79fd22310892c4cfcba9b",
+          "ownerEntryVA": "0x183316170",
+          "methodIndices": [
+            121894
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x1833164F0",
+          "rva": "0x33164F0",
+          "fileOffset": 53563120,
+          "endExclusive": "0x1833165F1",
+          "sha256": "3fe1221aaebdb85f800bbd800524818d6863f70110ec40de0031202f357cb851",
+          "ownerEntryVA": "0x1833164F0",
+          "methodIndices": [
+            121894
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183316900",
+          "rva": "0x3316900",
+          "fileOffset": 53564160,
+          "endExclusive": "0x183316BD3",
+          "sha256": "9a6ab1af78cf5c0a505835c1fc75a80419a83ee06a7b9409939fadb511a53777",
+          "ownerEntryVA": "0x183316900",
+          "methodIndices": [
+            121894
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183316030",
+          "rva": "0x3316030",
+          "fileOffset": 53561904,
+          "endExclusive": "0x18331604E",
+          "sha256": "2b9d7d6c259889bee1c6d9a423fad5411b1eb8d5f027ddd665cc5c447b7e5545",
+          "ownerEntryVA": "0x183315DD0",
+          "methodIndices": [
+            121894
+          ],
+          "mappingCount": 2
+        },
+        {
+          "va": "0x183315EC8",
+          "rva": "0x3315EC8",
+          "fileOffset": 53561544,
+          "endExclusive": "0x183315EF1",
+          "sha256": "b686593ba55ab84af1f0f052ea7b6ab0a8a3c5ef187ef8214e025ad49970fe81",
+          "ownerEntryVA": "0x183315DD0",
+          "methodIndices": [
+            121894
+          ],
+          "mappingCount": 2
+        },
+        {
+          "va": "0x1833163C7",
+          "rva": "0x33163C7",
+          "fileOffset": 53562823,
+          "endExclusive": "0x1833163E5",
+          "sha256": "e0a371b8db6f75374cb2d3cbf3028ced4f5b74736e361f6700cecfbbffa1bb3e",
+          "ownerEntryVA": "0x183316170",
+          "methodIndices": [
+            121894
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183316264",
+          "rva": "0x3316264",
+          "fileOffset": 53562468,
+          "endExclusive": "0x183316288",
+          "sha256": "a16c53bbf2737f741f085da8c353e8bb03b3b74f5f10ea78d6e6a4921e2c433c",
+          "ownerEntryVA": "0x183316170",
+          "methodIndices": [
+            121894
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183316754",
+          "rva": "0x3316754",
+          "fileOffset": 53563732,
+          "endExclusive": "0x183316772",
+          "sha256": "b8bf1ffe0badcf6620eb047f0b5fb1e90b7dd036af21d6716e966966d7f8515b",
+          "ownerEntryVA": "0x1833164F0",
+          "methodIndices": [
+            121894
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x1833165F1",
+          "rva": "0x33165F1",
+          "fileOffset": 53563377,
+          "endExclusive": "0x183316615",
+          "sha256": "a16c53bbf2737f741f085da8c353e8bb03b3b74f5f10ea78d6e6a4921e2c433c",
+          "ownerEntryVA": "0x1833164F0",
+          "methodIndices": [
+            121894
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183315FBF",
+          "rva": "0x3315FBF",
+          "fileOffset": 53561791,
+          "endExclusive": "0x183316030",
+          "sha256": "fc15024ffdfcc6994ac5634f11c900cefb1791ac96a30a19ca05e1d36cb4cd77",
+          "ownerEntryVA": "0x183315DD0",
+          "methodIndices": [
+            121894
+          ],
+          "mappingCount": 2
+        },
+        {
+          "va": "0x183315EF1",
+          "rva": "0x3315EF1",
+          "fileOffset": 53561585,
+          "endExclusive": "0x183315F9A",
+          "sha256": "41c34b110ebc49725ab77f77609b72b095c162f86de9bc05760221aec932538b",
+          "ownerEntryVA": "0x183315DD0",
+          "methodIndices": [
+            121894
+          ],
+          "mappingCount": 2
+        },
+        {
+          "va": "0x183316356",
+          "rva": "0x3316356",
+          "fileOffset": 53562710,
+          "endExclusive": "0x1833163C7",
+          "sha256": "fc15024ffdfcc6994ac5634f11c900cefb1791ac96a30a19ca05e1d36cb4cd77",
+          "ownerEntryVA": "0x183316170",
+          "methodIndices": [
+            121894
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183316288",
+          "rva": "0x3316288",
+          "fileOffset": 53562504,
+          "endExclusive": "0x183316331",
+          "sha256": "b7230027f5a2383793c03520be17fd47b08883633330060fc5c92ac7c099ca98",
+          "ownerEntryVA": "0x183316170",
+          "methodIndices": [
+            121894
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x1833166E3",
+          "rva": "0x33166E3",
+          "fileOffset": 53563619,
+          "endExclusive": "0x183316754",
+          "sha256": "fc15024ffdfcc6994ac5634f11c900cefb1791ac96a30a19ca05e1d36cb4cd77",
+          "ownerEntryVA": "0x1833164F0",
+          "methodIndices": [
+            121894
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183316615",
+          "rva": "0x3316615",
+          "fileOffset": 53563413,
+          "endExclusive": "0x1833166BE",
+          "sha256": "51587c476829675f85534f0f22c261995af20b540e11cb2fc2669ec060177141",
+          "ownerEntryVA": "0x1833164F0",
+          "methodIndices": [
+            121894
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183315F9A",
+          "rva": "0x3315F9A",
+          "fileOffset": 53561754,
+          "endExclusive": "0x183315FBF",
+          "sha256": "489bc4a66c802ea667e261e65184b92205e543bc1238adc9ebe994261151fbba",
+          "ownerEntryVA": "0x183315DD0",
+          "methodIndices": [
+            121894
+          ],
+          "mappingCount": 2
+        },
+        {
+          "va": "0x183316331",
+          "rva": "0x3316331",
+          "fileOffset": 53562673,
+          "endExclusive": "0x183316356",
+          "sha256": "bd6e1fc031ab2e0ab117a014ca2085a1d6d3d06bbfb8c59b85185439e25b49a7",
+          "ownerEntryVA": "0x183316170",
+          "methodIndices": [
+            121894
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x1833166BE",
+          "rva": "0x33166BE",
+          "fileOffset": 53563582,
+          "endExclusive": "0x1833166E3",
+          "sha256": "bd6e1fc031ab2e0ab117a014ca2085a1d6d3d06bbfb8c59b85185439e25b49a7",
+          "ownerEntryVA": "0x1833164F0",
+          "methodIndices": [
+            121894
+          ],
+          "mappingCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FE6",
+      "dummyToken": "0x06000FE6",
+      "methodIndex": 121895,
+      "typeDefinitionIndex": 19596,
+      "declaringType": ".LinearState",
+      "method": "Resolve",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeLinearParameter.cs",
+      "body": "return _parameter.Unpack(_parameter.Pack(baseline) * _scale + _offset);",
+      "behavior": "return _parameter.Unpack(_parameter.Pack(baseline) * _scale + _offset);",
+      "nativeBodies": [
+        {
+          "va": "0x183316050",
+          "rva": "0x3316050",
+          "fileOffset": 53561936,
+          "endExclusive": "0x183316086",
+          "sha256": "e8c3db21f516c5ff17b7320b50d93413a3d42b00ed4f2367a6ddd489ee272c54",
+          "ownerEntryVA": "0x183316050",
+          "methodIndices": [
+            121895
+          ],
+          "mappingCount": 2
+        },
+        {
+          "va": "0x1833163F0",
+          "rva": "0x33163F0",
+          "fileOffset": 53562864,
+          "endExclusive": "0x183316415",
+          "sha256": "3827babc9379f74fb08e1ee9029087b09e5f3e2eb9da94d52e0c6df06abc7ba2",
+          "ownerEntryVA": "0x1833163F0",
+          "methodIndices": [
+            121895
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183316780",
+          "rva": "0x3316780",
+          "fileOffset": 53563776,
+          "endExclusive": "0x1833167AA",
+          "sha256": "95a93700a5ebdedfa70cc242416a28d2f07b4cbc0f8512441f9eb3004e7a36f0",
+          "ownerEntryVA": "0x183316780",
+          "methodIndices": [
+            121895
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183316BE0",
+          "rva": "0x3316BE0",
+          "fileOffset": 53564896,
+          "endExclusive": "0x183316DAC",
+          "sha256": "409adf9451c416f108a3151ec74563f9982a7ee0c18abf613634c83a4cb49f5e",
+          "ownerEntryVA": "0x183316BE0",
+          "methodIndices": [
+            121895
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183316168",
+          "rva": "0x3316168",
+          "fileOffset": 53562216,
+          "endExclusive": "0x18331616E",
+          "sha256": "587e532287285ab3a97384bff8004f61ad6f1986080849640d9369341bd39585",
+          "ownerEntryVA": "0x183316050",
+          "methodIndices": [
+            121895
+          ],
+          "mappingCount": 2
+        },
+        {
+          "va": "0x183316086",
+          "rva": "0x3316086",
+          "fileOffset": 53561990,
+          "endExclusive": "0x183316168",
+          "sha256": "db2b6f644ad043fe622ee4f9c989e3d53bf3c86e42fc66339bbbbfaa815d52d1",
+          "ownerEntryVA": "0x183316050",
+          "methodIndices": [
+            121895
+          ],
+          "mappingCount": 2
+        },
+        {
+          "va": "0x1833164E2",
+          "rva": "0x33164E2",
+          "fileOffset": 53563106,
+          "endExclusive": "0x1833164E8",
+          "sha256": "f9ea3bc0288d0af26a2b45e66310ff41ee09839e9c91c7d2a87b15a1f0d848fb",
+          "ownerEntryVA": "0x1833163F0",
+          "methodIndices": [
+            121895
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183316415",
+          "rva": "0x3316415",
+          "fileOffset": 53562901,
+          "endExclusive": "0x1833164E2",
+          "sha256": "13c97c2404f2855477e08a33f7d25b6f1c278d39555b2cefebc578e783dfe515",
+          "ownerEntryVA": "0x1833163F0",
+          "methodIndices": [
+            121895
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183316879",
+          "rva": "0x3316879",
+          "fileOffset": 53564025,
+          "endExclusive": "0x18331687F",
+          "sha256": "71c0e71a891b8b66edd244aa7d89ebccbfd1dfe5d23d622ba9de8075958725cf",
+          "ownerEntryVA": "0x183316780",
+          "methodIndices": [
+            121895
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x1833167AA",
+          "rva": "0x33167AA",
+          "fileOffset": 53563818,
+          "endExclusive": "0x183316879",
+          "sha256": "d30a18ca5fe8381bcae0083a1b2994f73cf1f91b3deb305dbe07ddc4be126ed2",
+          "ownerEntryVA": "0x183316780",
+          "methodIndices": [
+            121895
+          ],
+          "mappingCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FDD",
+      "dummyToken": "0x06000FDD",
+      "methodIndex": 121886,
+      "typeDefinitionIndex": 19597,
+      "declaringType": "RenderStackStructure.Volumes.VolumeLinearParameter`1",
+      "method": ".ctor",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeLinearParameter.cs",
+      "body": "",
+      "behavior": "Delegate to the original base constructor.",
+      "nativeBodies": [
+        {
+          "va": "0x183C70340",
+          "rva": "0x3C70340",
+          "fileOffset": 63368512,
+          "endExclusive": "0x183C70350",
+          "sha256": "00c174d1d22f914194c14d9b35404abc11e1ec9d586353cbd04787ef72d2280d",
+          "ownerEntryVA": "0x183C70340",
+          "methodIndices": [
+            121886,
+            121917
+          ],
+          "mappingCount": 4
+        },
+        {
+          "va": "0x183C706A0",
+          "rva": "0x3C706A0",
+          "fileOffset": 63369376,
+          "endExclusive": "0x183C706AE",
+          "sha256": "5337e0b27e0169ea213ca35ad6208266d0da565249e086b2c82200eaab7c4664",
+          "ownerEntryVA": "0x183C706A0",
+          "methodIndices": [
+            121886,
+            121917
+          ],
+          "mappingCount": 2
+        },
+        {
+          "va": "0x183C70960",
+          "rva": "0x3C70960",
+          "fileOffset": 63370080,
+          "endExclusive": "0x183C7096D",
+          "sha256": "939cbbbd47709da2c90fa4b96af37446a0088a92cb4147160b347d77a1e33a16",
+          "ownerEntryVA": "0x183C70960",
+          "methodIndices": [
+            121886,
+            121917
+          ],
+          "mappingCount": 2
+        },
+        {
+          "va": "0x183C70C60",
+          "rva": "0x3C70C60",
+          "fileOffset": 63370848,
+          "endExclusive": "0x183C70D65",
+          "sha256": "6014970f9479a00c63f9ca18dc8a066d627194a169a617841712b1f2d970b77a",
+          "ownerEntryVA": "0x183C70C60",
+          "methodIndices": [
+            121886
+          ],
+          "mappingCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FDE",
+      "dummyToken": "0x06000FDE",
+      "methodIndex": 121887,
+      "typeDefinitionIndex": 19597,
+      "declaringType": "RenderStackStructure.Volumes.VolumeLinearParameter`1",
+      "method": "CreateState",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeLinearParameter.cs",
+      "body": "return new LinearState(this);",
+      "behavior": "return new LinearState(this);",
+      "nativeBodies": [
+        {
+          "va": "0x183C70350",
+          "rva": "0x3C70350",
+          "fileOffset": 63368528,
+          "endExclusive": "0x183C703CC",
+          "sha256": "51e0e3094fdb05f8887156927c4fa91e40b0ac8bbbe187abe7dd6323cdca1b9d",
+          "ownerEntryVA": "0x183C70350",
+          "methodIndices": [
+            121887
+          ],
+          "mappingCount": 4
+        },
+        {
+          "va": "0x183C70D70",
+          "rva": "0x3C70D70",
+          "fileOffset": 63371120,
+          "endExclusive": "0x183C70DCA",
+          "sha256": "46dab4ae2254fc739c2204c772d68a4ed1f46dfdc66b7e546d7517f3225e67ce",
+          "ownerEntryVA": "0x183C70D70",
+          "methodIndices": [
+            121887
+          ],
+          "mappingCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FDF",
+      "dummyToken": "0x06000FDF",
+      "methodIndex": 121888,
+      "typeDefinitionIndex": 19597,
+      "declaringType": "RenderStackStructure.Volumes.VolumeLinearParameter`1",
+      "method": "LerpInternal",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeLinearParameter.cs",
+      "body": "Vector4 from = Pack(((VolumeParameter<T>)start).Value);\nVector4 to = Pack(((VolumeParameter<T>)end).Value);\nValue = Unpack(Vector4.LerpUnclamped(from, to, t));",
+      "behavior": "Vector4 from = Pack(((VolumeParameter<T>)start).Value);\nVector4 to = Pack(((VolumeParameter<T>)end).Value);\nValue = Unpack(Vector4.LerpUnclamped(from, to, t));",
+      "nativeBodies": [
+        {
+          "va": "0x183C703D0",
+          "rva": "0x3C703D0",
+          "fileOffset": 63368656,
+          "endExclusive": "0x183C7069C",
+          "sha256": "91ad1305cf1bc87c044a0d771d3076dc0e1936acb4dbe9b2a7a3a91820d1582a",
+          "ownerEntryVA": "0x183C703D0",
+          "methodIndices": [
+            121888
+          ],
+          "mappingCount": 2
+        },
+        {
+          "va": "0x183C706B0",
+          "rva": "0x3C706B0",
+          "fileOffset": 63369392,
+          "endExclusive": "0x183C70960",
+          "sha256": "8e47724a05716ffa60d212a8e719e83b14323eb2c385ab3e959472f60019d02a",
+          "ownerEntryVA": "0x183C706B0",
+          "methodIndices": [
+            121888
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183C70970",
+          "rva": "0x3C70970",
+          "fileOffset": 63370096,
+          "endExclusive": "0x183C70C5A",
+          "sha256": "c4d04c32c9caaa65b658c67894b0fb34a3de53afeacff3fa821438c94ca84402",
+          "ownerEntryVA": "0x183C70970",
+          "methodIndices": [
+            121888
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183C70DD0",
+          "rva": "0x3C70DD0",
+          "fileOffset": 63371216,
+          "endExclusive": "0x183C711F0",
+          "sha256": "93798ed61025223eee8a81585f9b1df461618d154c5c8b04d7ec6094661c9458",
+          "ownerEntryVA": "0x183C70DD0",
+          "methodIndices": [
+            121888
+          ],
+          "mappingCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FF3",
+      "dummyToken": "0x06000FF3",
+      "methodIndex": 121908,
+      "typeDefinitionIndex": 19598,
+      "declaringType": ".State",
+      "method": "get_Active",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeParameter.cs",
+      "body": "return Active__BackingField;",
+      "behavior": "return Active__BackingField;",
+      "nativeBodies": [
+        {
+          "va": "0x180805030",
+          "rva": "0x805030",
+          "fileOffset": 8403504,
+          "endExclusive": "0x180805035",
+          "sha256": "0c9a9058ca329de094f9781a80b2a824d55ef3a30ee752602cd90653f00b832c",
+          "ownerEntryVA": "0x180805030",
+          "methodIndices": [
+            121896,
+            121908
+          ],
+          "mappingCount": 2
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FF4",
+      "dummyToken": "0x06000FF4",
+      "methodIndex": 121909,
+      "typeDefinitionIndex": 19598,
+      "declaringType": ".State",
+      "method": "set_Active",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeParameter.cs",
+      "body": "Active__BackingField = value;",
+      "behavior": "Active__BackingField = value;",
+      "nativeBodies": [
+        {
+          "va": "0x180805040",
+          "rva": "0x805040",
+          "fileOffset": 8403520,
+          "endExclusive": "0x180805044",
+          "sha256": "58fe1e82336f83a497f332af7b8969520db58aa636e1f67822bb1e7699c22b3a",
+          "ownerEntryVA": "0x180805040",
+          "methodIndices": [
+            121897,
+            121909
+          ],
+          "mappingCount": 2
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FF5",
+      "dummyToken": "0x06000FF5",
+      "methodIndex": 121910,
+      "typeDefinitionIndex": 19598,
+      "declaringType": ".State",
+      "method": "get_Scale",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeParameter.cs",
+      "body": "return 1f;",
+      "behavior": "return 1f;",
+      "nativeBodies": [
+        {
+          "va": "0x1806C37D0",
+          "rva": "0x6C37D0",
+          "fileOffset": 7086544,
+          "endExclusive": "0x1806C37D9",
+          "sha256": "f3a0fccde67fc76d14a840fc5a1ce4c7aaf314715aba7e50af397760702cca09",
+          "ownerEntryVA": "0x1806C37D0",
+          "methodIndices": [
+            121910
+          ],
+          "mappingCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FF6",
+      "dummyToken": "0x06000FF6",
+      "methodIndex": 121911,
+      "typeDefinitionIndex": 19598,
+      "declaringType": ".State",
+      "method": "Reset",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeParameter.cs",
+      "body": "Active = false;",
+      "behavior": "Active = false;",
+      "nativeBodies": [
+        {
+          "va": "0x180F0B7E0",
+          "rva": "0xF0B7E0",
+          "fileOffset": 15770080,
+          "endExclusive": "0x180F0B7E5",
+          "sha256": "1f4ce9035447f37d443397d5f84bfbae7182064d15824ad8fdd06552c364b202",
+          "ownerEntryVA": "0x180F0B7E0",
+          "methodIndices": [
+            121911
+          ],
+          "mappingCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FF7",
+      "dummyToken": "0x06000FF7",
+      "methodIndex": 121912,
+      "typeDefinitionIndex": 19598,
+      "declaringType": ".State",
+      "method": "Blend",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeParameter.cs",
+      "body": "if (Active || opacity > 0f)\n{\n    Active = true;\n}\nelse\n{\n    Active = false;\n}\nAccumulate(parameter, opacity, add);",
+      "behavior": "if (Active || opacity > 0f)\n{\n    Active = true;\n}\nelse\n{\n    Active = false;\n}\nAccumulate(parameter, opacity, add);",
+      "nativeBodies": [
+        {
+          "va": "0x184B4E3A0",
+          "rva": "0x4B4E3A0",
+          "fileOffset": 78957984,
+          "endExclusive": "0x184B4E3D3",
+          "sha256": "7fb7339a9d838ba881f5b4c08badecd41c4bfa622e4cf126775cf89bf9f40ddd",
+          "ownerEntryVA": "0x184B4E3A0",
+          "methodIndices": [
+            121912
+          ],
+          "mappingCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FF9",
+      "dummyToken": "0x06000FF9",
+      "methodIndex": 121914,
+      "typeDefinitionIndex": 19598,
+      "declaringType": ".State",
+      "method": ".ctor",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeParameter.cs",
+      "body": "",
+      "behavior": "No additional work.",
+      "nativeBodies": [
+        {
+          "va": "0x1806C2000",
+          "rva": "0x6C2000",
+          "fileOffset": 7080448,
+          "endExclusive": "0x1806C2003",
+          "sha256": "b6cbececf1b07e74f37d57710c68c31f0b92cb08d51093252b321b07542e177b",
+          "ownerEntryVA": "0x1806C2000",
+          "methodIndices": [
+            121914,
+            121920
+          ],
+          "mappingCount": 10
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FE7",
+      "dummyToken": "0x06000FE7",
+      "methodIndex": 121896,
+      "typeDefinitionIndex": 19599,
+      "declaringType": "RenderStackStructure.Volumes.VolumeParameter",
+      "method": "get_Override",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeParameter.cs",
+      "body": "return _override;",
+      "behavior": "return _override;",
+      "nativeBodies": [
+        {
+          "va": "0x180805030",
+          "rva": "0x805030",
+          "fileOffset": 8403504,
+          "endExclusive": "0x180805035",
+          "sha256": "0c9a9058ca329de094f9781a80b2a824d55ef3a30ee752602cd90653f00b832c",
+          "ownerEntryVA": "0x180805030",
+          "methodIndices": [
+            121896,
+            121908
+          ],
+          "mappingCount": 2
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FE8",
+      "dummyToken": "0x06000FE8",
+      "methodIndex": 121897,
+      "typeDefinitionIndex": 19599,
+      "declaringType": "RenderStackStructure.Volumes.VolumeParameter",
+      "method": "set_Override",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeParameter.cs",
+      "body": "_override = value;",
+      "behavior": "_override = value;",
+      "nativeBodies": [
+        {
+          "va": "0x180805040",
+          "rva": "0x805040",
+          "fileOffset": 8403520,
+          "endExclusive": "0x180805044",
+          "sha256": "58fe1e82336f83a497f332af7b8969520db58aa636e1f67822bb1e7699c22b3a",
+          "ownerEntryVA": "0x180805040",
+          "methodIndices": [
+            121897,
+            121909
+          ],
+          "mappingCount": 2
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FE9",
+      "dummyToken": "0x06000FE9",
+      "methodIndex": 121898,
+      "typeDefinitionIndex": 19599,
+      "declaringType": "RenderStackStructure.Volumes.VolumeParameter",
+      "method": "get_Operation",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeParameter.cs",
+      "body": "return _operation;",
+      "behavior": "return _operation;",
+      "nativeBodies": [
+        {
+          "va": "0x180DBB600",
+          "rva": "0xDBB600",
+          "fileOffset": 14393344,
+          "endExclusive": "0x180DBB605",
+          "sha256": "416c37b60b396e3233dbb4e45b91060aca9becaa60628ff32765173cf4cedd71",
+          "ownerEntryVA": "0x180DBB600",
+          "methodIndices": [
+            121898
+          ],
+          "mappingCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FEA",
+      "dummyToken": "0x06000FEA",
+      "methodIndex": 121899,
+      "typeDefinitionIndex": 19599,
+      "declaringType": "RenderStackStructure.Volumes.VolumeParameter",
+      "method": "set_Operation",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeParameter.cs",
+      "body": "if (value == RenderStackVolumeOperation.Add && IsChoice)\n{\n    throw new ArgumentException(\"[rs] Choice parameters support only Set\", nameof(value));\n}\n_operation = value;",
+      "behavior": "if (value == RenderStackVolumeOperation.Add && IsChoice)\n{\n    throw new ArgumentException(\"[rs] Choice parameters support only Set\", nameof(value));\n}\n_operation = value;",
+      "nativeBodies": [
+        {
+          "va": "0x184B4E210",
+          "rva": "0x4B4E210",
+          "fileOffset": 78957584,
+          "endExclusive": "0x184B4E2A6",
+          "sha256": "2a391cccc9d607d430cad1d860bd474184e583e007463cbf11b5a71e16124374",
+          "ownerEntryVA": "0x184B4E210",
+          "methodIndices": [
+            121899
+          ],
+          "mappingCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FEB",
+      "dummyToken": "0x06000FEB",
+      "methodIndex": 121900,
+      "typeDefinitionIndex": 19599,
+      "declaringType": "RenderStackStructure.Volumes.VolumeParameter",
+      "method": "get_IsChoice",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeParameter.cs",
+      "body": "return false;",
+      "behavior": "return false;",
+      "nativeBodies": [
+        {
+          "va": "0x1806C3680",
+          "rva": "0x6C3680",
+          "fileOffset": 7086208,
+          "endExclusive": "0x1806C3683",
+          "sha256": "01cb47d078b4841b8408ec4fe278efa83115c6f6e101972987507d2b2b57dcf0",
+          "ownerEntryVA": "0x1806C3680",
+          "methodIndices": [
+            121900
+          ],
+          "mappingCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FEC",
+      "dummyToken": "0x06000FEC",
+      "methodIndex": 121901,
+      "typeDefinitionIndex": 19599,
+      "declaringType": "RenderStackStructure.Volumes.VolumeParameter",
+      "method": "get_Index",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeParameter.cs",
+      "body": "return Index__BackingField;",
+      "behavior": "return Index__BackingField;",
+      "nativeBodies": [
+        {
+          "va": "0x180871A20",
+          "rva": "0x871A20",
+          "fileOffset": 8848416,
+          "endExclusive": "0x180871A24",
+          "sha256": "01d3abacb68aac3537badfe563d0e21d0244fb61db1d805bcef8f455407fad96",
+          "ownerEntryVA": "0x180871A20",
+          "methodIndices": [
+            121901
+          ],
+          "mappingCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FED",
+      "dummyToken": "0x06000FED",
+      "methodIndex": 121902,
+      "typeDefinitionIndex": 19599,
+      "declaringType": "RenderStackStructure.Volumes.VolumeParameter",
+      "method": "set_Index",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeParameter.cs",
+      "body": "Index__BackingField = value;",
+      "behavior": "Index__BackingField = value;",
+      "nativeBodies": [
+        {
+          "va": "0x180871A30",
+          "rva": "0x871A30",
+          "fileOffset": 8848432,
+          "endExclusive": "0x180871A34",
+          "sha256": "3e701ee47c2f883b8c0442e03f0f2272f3f29b54115acef09dc6903e7f9aa5a5",
+          "ownerEntryVA": "0x180871A30",
+          "methodIndices": [
+            121902
+          ],
+          "mappingCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FEE",
+      "dummyToken": "0x06000FEE",
+      "methodIndex": 121903,
+      "typeDefinitionIndex": 19599,
+      "declaringType": "RenderStackStructure.Volumes.VolumeParameter",
+      "method": ".ctor",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeParameter.cs",
+      "body": "_override = @override;\n_operation = operation;",
+      "behavior": "_override = @override;\n_operation = operation;",
+      "nativeBodies": [
+        {
+          "va": "0x184562970",
+          "rva": "0x4562970",
+          "fileOffset": 72749936,
+          "endExclusive": "0x184562978",
+          "sha256": "0f2c47f1af9006b7cf80b53b2a5ff972baaaf5581a06f518c5777d3ce1c112b8",
+          "ownerEntryVA": "0x184562970",
+          "methodIndices": [
+            121903
+          ],
+          "mappingCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FF0",
+      "dummyToken": "0x06000FF0",
+      "methodIndex": 121905,
+      "typeDefinitionIndex": 19599,
+      "declaringType": "RenderStackStructure.Volumes.VolumeParameter",
+      "method": "Lerp",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeParameter.cs",
+      "body": "bool previousOverride = _override;\nRenderStackVolumeOperation previousOperation = _operation;\nVolumeParameter selected = t < 0.5f ? start : end;\nif (selected != null && selected._override)\n{\n    _override = true;\n}\nelse\n{\n    _override = false;\n}\nif (_override)\n{\n    _operation = selected._operation;\n    if (Overrides(start, _operation) && Overrides(end, _operation))\n    {\n        LerpInternal(start, end, t);\n    }\n    else\n    {\n        LerpInternal(selected, selected, 0f);\n    }\n}\nreturn _override != previousOverride || _operation != previousOperation;",
+      "behavior": "bool previousOverride = _override;\nRenderStackVolumeOperation previousOperation = _operation;\nVolumeParameter selected = t < 0.5f ? start : end;\nif (selected != null && selected._override)\n{\n    _override = true;\n}\nelse\n{\n    _override = false;\n}\nif (_override)\n{\n    _operation = selected._operation;\n    if (Overrides(start, _operation) && Overrides(end, _operation))\n    {\n        LerpInternal(start, end, t);\n    }\n    else\n    {\n        LerpInternal(selected, selected, 0f);\n    }\n}\nreturn _override != previousOverride || _operation != previousOperation;",
+      "nativeBodies": [
+        {
+          "va": "0x184B4E2B0",
+          "rva": "0x4B4E2B0",
+          "fileOffset": 78957744,
+          "endExclusive": "0x184B4E37A",
+          "sha256": "533bbd8fcdb6624a6caa10bb1870d49c74362acbf281e7e7c4b85676ca1c49da",
+          "ownerEntryVA": "0x184B4E2B0",
+          "methodIndices": [
+            121905
+          ],
+          "mappingCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FF2",
+      "dummyToken": "0x06000FF2",
+      "methodIndex": 121907,
+      "typeDefinitionIndex": 19599,
+      "declaringType": "RenderStackStructure.Volumes.VolumeParameter",
+      "method": "Overrides",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeParameter.cs",
+      "body": "return parameter != null && parameter._override && parameter._operation == operation;",
+      "behavior": "return parameter != null && parameter._override && parameter._operation == operation;",
+      "nativeBodies": [
+        {
+          "va": "0x184B4E380",
+          "rva": "0x4B4E380",
+          "fileOffset": 78957952,
+          "endExclusive": "0x184B4E395",
+          "sha256": "14cdb4b9935b8f03a1759129f44766780e1f81a795d682dba8b9c600558e2427",
+          "ownerEntryVA": "0x184B4E380",
+          "methodIndices": [
+            121907
+          ],
+          "mappingCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FFF",
+      "dummyToken": "0x06000FFF",
+      "methodIndex": 121920,
+      "typeDefinitionIndex": 19600,
+      "declaringType": ".State",
+      "method": ".ctor",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeParameter.cs",
+      "body": "",
+      "behavior": "No additional work.",
+      "nativeBodies": [
+        {
+          "va": "0x1806C2000",
+          "rva": "0x6C2000",
+          "fileOffset": 7080448,
+          "endExclusive": "0x1806C2003",
+          "sha256": "b6cbececf1b07e74f37d57710c68c31f0b92cb08d51093252b321b07542e177b",
+          "ownerEntryVA": "0x1806C2000",
+          "methodIndices": [
+            121914,
+            121920
+          ],
+          "mappingCount": 10
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FFA",
+      "dummyToken": "0x06000FFA",
+      "methodIndex": 121915,
+      "typeDefinitionIndex": 19601,
+      "declaringType": "RenderStackStructure.Volumes.VolumeParameter`1",
+      "method": "get_Value",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeParameter.cs",
+      "body": "return _value;",
+      "behavior": "return _value;",
+      "nativeBodies": [
+        {
+          "va": "0x180760320",
+          "rva": "0x760320",
+          "fileOffset": 7728416,
+          "endExclusive": "0x180760335",
+          "sha256": "bb116c4acbb885d555523445c118b4e9d12b6c82085da0d8cf708f0306c4ad30",
+          "ownerEntryVA": "0x180760320",
+          "methodIndices": [
+            121915
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x180765DD0",
+          "rva": "0x765DD0",
+          "fileOffset": 7751632,
+          "endExclusive": "0x180765DD5",
+          "sha256": "0c6b8858e139e1a255688dfc8b1fca61c89ccea689e8da8bcd4276a9918f1dbe",
+          "ownerEntryVA": "0x180765DD0",
+          "methodIndices": [
+            121915
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x18076CF50",
+          "rva": "0x76CF50",
+          "fileOffset": 7780688,
+          "endExclusive": "0x18076CF5B",
+          "sha256": "31024f7b14adb18898233773bcb8eb68fbcd76f866750731f3a0f6294aa16346",
+          "ownerEntryVA": "0x18076CF50",
+          "methodIndices": [
+            121915
+          ],
+          "mappingCount": 2
+        },
+        {
+          "va": "0x18078F5F0",
+          "rva": "0x78F5F0",
+          "fileOffset": 7921648,
+          "endExclusive": "0x18078F5F4",
+          "sha256": "38058506e8e859d5be73a33baa621352c08ea01f2224ee170173253757193941",
+          "ownerEntryVA": "0x18078F5F0",
+          "methodIndices": [
+            121915
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x1808B9A90",
+          "rva": "0x8B9A90",
+          "fileOffset": 9143440,
+          "endExclusive": "0x1808B9A96",
+          "sha256": "8f5a7adee00be24c128040498a98f15f2d8660f1f1b858464927c5cb2421a662",
+          "ownerEntryVA": "0x1808B9A90",
+          "methodIndices": [
+            121915
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x1808BBC40",
+          "rva": "0x8BBC40",
+          "fileOffset": 9152064,
+          "endExclusive": "0x1808BBC45",
+          "sha256": "2a0c05b547620f32eb862e23015183656e25ac55b8febeff3e039f8d8292e3c8",
+          "ownerEntryVA": "0x1808BBC40",
+          "methodIndices": [
+            121915
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x1810EF090",
+          "rva": "0x10EF090",
+          "fileOffset": 17750672,
+          "endExclusive": "0x1810EF0A3",
+          "sha256": "969089c40c4a6f9fb708f9d756ab6f11d956cb320744d1a2c7032940c082b184",
+          "ownerEntryVA": "0x1810EF090",
+          "methodIndices": [
+            121915
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x1830A7530",
+          "rva": "0x30A7530",
+          "fileOffset": 51011376,
+          "endExclusive": "0x1830A75DC",
+          "sha256": "fadd8a68c0d94e61886b9b14301305188b699b39666eb44e9fa4be2d376e39a2",
+          "ownerEntryVA": "0x1830A7530",
+          "methodIndices": [
+            121915
+          ],
+          "mappingCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FFB",
+      "dummyToken": "0x06000FFB",
+      "methodIndex": 121916,
+      "typeDefinitionIndex": 19601,
+      "declaringType": "RenderStackStructure.Volumes.VolumeParameter`1",
+      "method": "set_Value",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeParameter.cs",
+      "body": "_value = value;",
+      "behavior": "_value = value;",
+      "nativeBodies": [
+        {
+          "va": "0x180759C30",
+          "rva": "0x759C30",
+          "fileOffset": 7702064,
+          "endExclusive": "0x180759C82",
+          "sha256": "58fe0b7fd1a34da0f41caee8c5f4b8dcf0a41e77dd994bd7b6d9284d8f901e89",
+          "ownerEntryVA": "0x180759C30",
+          "methodIndices": [
+            121916
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x1807D6760",
+          "rva": "0x7D6760",
+          "fileOffset": 8212832,
+          "endExclusive": "0x1807D6764",
+          "sha256": "61c0057b461fa7383c0683f7603ad1454f0c40a6fcdf98cba1a1a51da1d1c61f",
+          "ownerEntryVA": "0x1807D6760",
+          "methodIndices": [
+            121916
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x1808B9AA0",
+          "rva": "0x8B9AA0",
+          "fileOffset": 9143456,
+          "endExclusive": "0x1808B9AA6",
+          "sha256": "47b2890a6434955448e9fc1fb83c5db8684e0f944aaba13f384de57ec4ac0315",
+          "ownerEntryVA": "0x1808B9AA0",
+          "methodIndices": [
+            121916
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x1809624D0",
+          "rva": "0x9624D0",
+          "fileOffset": 9834192,
+          "endExclusive": "0x1809624D4",
+          "sha256": "00f0221b6c29272492cab94245da51bd5373975042e171537595abe1bed326b1",
+          "ownerEntryVA": "0x1809624D0",
+          "methodIndices": [
+            121916
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x180E105A0",
+          "rva": "0xE105A0",
+          "fileOffset": 14741408,
+          "endExclusive": "0x180E105A5",
+          "sha256": "25365e736a811b71ea81d8408fcb21b14ee852485420d2a78cfb0b328c342601",
+          "ownerEntryVA": "0x180E105A0",
+          "methodIndices": [
+            121916
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x1816FE910",
+          "rva": "0x16FE910",
+          "fileOffset": 24105744,
+          "endExclusive": "0x1816FE918",
+          "sha256": "0e798ecb36f1e1d6e4b07414335ce3ff8b6a635196be0b5d7f2943ce9761c695",
+          "ownerEntryVA": "0x1816FE910",
+          "methodIndices": [
+            121916
+          ],
+          "mappingCount": 2
+        },
+        {
+          "va": "0x1830A75E0",
+          "rva": "0x30A75E0",
+          "fileOffset": 51011552,
+          "endExclusive": "0x1830A7695",
+          "sha256": "079f29f54763bb31bf908e6bec294a33c392831f749418e1c6cabc16f1f4c98d",
+          "ownerEntryVA": "0x1830A75E0",
+          "methodIndices": [
+            121916
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183C71490",
+          "rva": "0x3C71490",
+          "fileOffset": 63372944,
+          "endExclusive": "0x183C714F2",
+          "sha256": "34acb1ba7404e664e90bf5d51e7c98e6006c7c571ea59a3041026494df41d558",
+          "ownerEntryVA": "0x183C71490",
+          "methodIndices": [
+            121916
+          ],
+          "mappingCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FFC",
+      "dummyToken": "0x06000FFC",
+      "methodIndex": 121917,
+      "typeDefinitionIndex": 19601,
+      "declaringType": "RenderStackStructure.Volumes.VolumeParameter`1",
+      "method": ".ctor",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeParameter.cs",
+      "body": "_value = value;",
+      "behavior": "_value = value;",
+      "nativeBodies": [
+        {
+          "va": "0x183C70340",
+          "rva": "0x3C70340",
+          "fileOffset": 63368512,
+          "endExclusive": "0x183C70350",
+          "sha256": "00c174d1d22f914194c14d9b35404abc11e1ec9d586353cbd04787ef72d2280d",
+          "ownerEntryVA": "0x183C70340",
+          "methodIndices": [
+            121886,
+            121917
+          ],
+          "mappingCount": 4
+        },
+        {
+          "va": "0x183C706A0",
+          "rva": "0x3C706A0",
+          "fileOffset": 63369376,
+          "endExclusive": "0x183C706AE",
+          "sha256": "5337e0b27e0169ea213ca35ad6208266d0da565249e086b2c82200eaab7c4664",
+          "ownerEntryVA": "0x183C706A0",
+          "methodIndices": [
+            121886,
+            121917
+          ],
+          "mappingCount": 2
+        },
+        {
+          "va": "0x183C70960",
+          "rva": "0x3C70960",
+          "fileOffset": 63370080,
+          "endExclusive": "0x183C7096D",
+          "sha256": "939cbbbd47709da2c90fa4b96af37446a0088a92cb4147160b347d77a1e33a16",
+          "ownerEntryVA": "0x183C70960",
+          "methodIndices": [
+            121886,
+            121917
+          ],
+          "mappingCount": 2
+        },
+        {
+          "va": "0x183C711F0",
+          "rva": "0x3C711F0",
+          "fileOffset": 63372272,
+          "endExclusive": "0x183C711FC",
+          "sha256": "a5d1a1cd3551f4adb60ef48e5a1927590d1a15869bbc6a02f391f46f74228206",
+          "ownerEntryVA": "0x183C711F0",
+          "methodIndices": [
+            121917
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183C71500",
+          "rva": "0x3C71500",
+          "fileOffset": 63373056,
+          "endExclusive": "0x183C71564",
+          "sha256": "bbd66f1eac9e66eb52faf7e6acd58bf697401560d2f9d0c21076a3ae50cf15d0",
+          "ownerEntryVA": "0x183C71500",
+          "methodIndices": [
+            121917
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183C71940",
+          "rva": "0x3C71940",
+          "fileOffset": 63374144,
+          "endExclusive": "0x183C71992",
+          "sha256": "fd2222e3e06b2f9df5669ce2a6d9f1c17add69a79ce1871c6235413683ec225c",
+          "ownerEntryVA": "0x183C71940",
+          "methodIndices": [
+            121917
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183C71AD0",
+          "rva": "0x3C71AD0",
+          "fileOffset": 63374544,
+          "endExclusive": "0x183C71B98",
+          "sha256": "b193bf293ac7f134f1542cd05a096ebcb4368bbf79f304f024bff14d407e1956",
+          "ownerEntryVA": "0x183C71AD0",
+          "methodIndices": [
+            121917
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183C71DB0",
+          "rva": "0x3C71DB0",
+          "fileOffset": 63375280,
+          "endExclusive": "0x183C71DBC",
+          "sha256": "c127a62ea50199e7be9da0979189ce4d2a829c65f10a677adb2d045b85c34486",
+          "ownerEntryVA": "0x183C71DB0",
+          "methodIndices": [
+            121917
+          ],
+          "mappingCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000FFD",
+      "dummyToken": "0x06000FFD",
+      "methodIndex": 121918,
+      "typeDefinitionIndex": 19601,
+      "declaringType": "RenderStackStructure.Volumes.VolumeParameter`1",
+      "method": "Resolve",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeParameter.cs",
+      "body": "return ((State)state[this]).Resolve(baseline);",
+      "behavior": "return ((State)state[this]).Resolve(baseline);",
+      "nativeBodies": [
+        {
+          "va": "0x183C71200",
+          "rva": "0x3C71200",
+          "fileOffset": 63372288,
+          "endExclusive": "0x183C7132B",
+          "sha256": "8bb2972bf8fbb2e21baecc03cf13ef1ce34aa7af7e934d455eb442b295755eaf",
+          "ownerEntryVA": "0x183C71200",
+          "methodIndices": [
+            121918
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183C71330",
+          "rva": "0x3C71330",
+          "fileOffset": 63372592,
+          "endExclusive": "0x183C71481",
+          "sha256": "d303dd984947e858dd29df0e3ba3a81c39fdfa53a6c07a4dc442b23d2b7371ed",
+          "ownerEntryVA": "0x183C71330",
+          "methodIndices": [
+            121918
+          ],
+          "mappingCount": 2
+        },
+        {
+          "va": "0x183C71570",
+          "rva": "0x3C71570",
+          "fileOffset": 63373168,
+          "endExclusive": "0x183C716DC",
+          "sha256": "bf8dc43ebd1b1d333cf1e86553e375ddb3a0af1770a3c0cf9a6ff6526dd7b493",
+          "ownerEntryVA": "0x183C71570",
+          "methodIndices": [
+            121918
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183C716E0",
+          "rva": "0x3C716E0",
+          "fileOffset": 63373536,
+          "endExclusive": "0x183C71809",
+          "sha256": "02bb73fd721be8f37bd3856faf95b5ad0aa5b4033f551de1c4cc0bf699aff153",
+          "ownerEntryVA": "0x183C716E0",
+          "methodIndices": [
+            121918
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183C71810",
+          "rva": "0x3C71810",
+          "fileOffset": 63373840,
+          "endExclusive": "0x183C7193D",
+          "sha256": "8503c55db8dec2dbc5540f49a598d83db2fb42efbffc83369984d7a3abb890bc",
+          "ownerEntryVA": "0x183C71810",
+          "methodIndices": [
+            121918
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183C719A0",
+          "rva": "0x3C719A0",
+          "fileOffset": 63374240,
+          "endExclusive": "0x183C71AC9",
+          "sha256": "645b9478b8722193cbf500a2c4ff9b3f42f48980f2e7f51c5af07f1d965f38e7",
+          "ownerEntryVA": "0x183C719A0",
+          "methodIndices": [
+            121918
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183C71BA0",
+          "rva": "0x3C71BA0",
+          "fileOffset": 63374752,
+          "endExclusive": "0x183C71DA7",
+          "sha256": "7bb7b04484b90974ef79e29511fc4efbea4e1194212d7f4bb4e8ca40993b89ec",
+          "ownerEntryVA": "0x183C71BA0",
+          "methodIndices": [
+            121918
+          ],
+          "mappingCount": 1
+        },
+        {
+          "va": "0x183C71DC0",
+          "rva": "0x3C71DC0",
+          "fileOffset": 63375296,
+          "endExclusive": "0x183C71EE8",
+          "sha256": "330a213fbc5a4b8677281ec39dba1e0ec297075769f742d80b8d9831888c4b3a",
+          "ownerEntryVA": "0x183C71DC0",
+          "methodIndices": [
+            121918
+          ],
+          "mappingCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06001000",
+      "dummyToken": "0x06001000",
+      "methodIndex": 121921,
+      "typeDefinitionIndex": 19602,
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertyMask",
+      "method": ".ctor",
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertyMask.cs",
+      "body": "Override = @override;\nAdd = add;\nDiscrete = discrete;",
+      "behavior": "Override = @override;\nAdd = add;\nDiscrete = discrete;",
+      "nativeBodies": [
+        {
+          "va": "0x18149F2A0",
+          "rva": "0x149F2A0",
+          "fileOffset": 21617824,
+          "endExclusive": "0x18149F2AB",
+          "sha256": "153c06a72d82e22e62d616dd014b256b3405f172ae01911c2f94669714d851bc",
+          "ownerEntryVA": "0x18149F2A0",
+          "methodIndices": [
+            121921
+          ],
+          "mappingCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06001001",
+      "dummyToken": "0x06001001",
+      "methodIndex": 121922,
+      "typeDefinitionIndex": 19602,
+      "declaringType": "RenderStackStructure.Volumes.VolumePropertyMask",
+      "method": "op_BitwiseOr",
+      "sourceFile": "RenderStackStructure/Volumes/VolumePropertyMask.cs",
+      "body": "return new VolumePropertyMask(left.Override | right.Override, left.Add | right.Add, left.Discrete | right.Discrete);",
+      "behavior": "return new VolumePropertyMask(left.Override | right.Override, left.Add | right.Add, left.Discrete | right.Discrete);",
+      "nativeBodies": [
+        {
+          "va": "0x184B4E3E0",
+          "rva": "0x4B4E3E0",
+          "fileOffset": 78958048,
+          "endExclusive": "0x184B4E3FF",
+          "sha256": "1b179e04182863155b855aaab4c84bf40a1b601b4070943fb9b4f8814ec9f044",
+          "ownerEntryVA": "0x184B4E3E0",
+          "methodIndices": [
+            121922
+          ],
+          "mappingCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06001069",
+      "dummyToken": "0x06001069",
+      "methodIndex": 122026,
+      "typeDefinitionIndex": 19621,
+      "declaringType": "RenderStackStructure.Volumes.VolumeVector2",
+      "method": ".ctor",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeVector2.cs",
+      "body": "",
+      "behavior": "Delegate to the original base constructor.",
+      "nativeBodies": [
+        {
+          "va": "0x184B55E20",
+          "rva": "0x4B55E20",
+          "fileOffset": 78989344,
+          "endExclusive": "0x184B55E87",
+          "sha256": "e337043b6afa2bad064e26f00d89f6673716833ee8b816679fa624490fd7fd85",
+          "ownerEntryVA": "0x184B55E20",
+          "methodIndices": [
+            122026
+          ],
+          "mappingCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x0600106A",
+      "dummyToken": "0x0600106A",
+      "methodIndex": 122027,
+      "typeDefinitionIndex": 19621,
+      "declaringType": "RenderStackStructure.Volumes.VolumeVector2",
+      "method": "Pack",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeVector2.cs",
+      "body": "return new Vector4(value.x, value.y, 0f, 0f);",
+      "behavior": "return new Vector4(value.x, value.y, 0f, 0f);",
+      "nativeBodies": [
+        {
+          "va": "0x184B55E90",
+          "rva": "0x4B55E90",
+          "fileOffset": 78989456,
+          "endExclusive": "0x184B55EB4",
+          "sha256": "d23c137f51e76c079707a65d5de052c7f6546a79b93728ae707227242c45be27",
+          "ownerEntryVA": "0x184B55E90",
+          "methodIndices": [
+            122027
+          ],
+          "mappingCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x0600106B",
+      "dummyToken": "0x0600106B",
+      "methodIndex": 122028,
+      "typeDefinitionIndex": 19621,
+      "declaringType": "RenderStackStructure.Volumes.VolumeVector2",
+      "method": "Unpack",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeVector2.cs",
+      "body": "return new Vector2(value.x, value.y);",
+      "behavior": "return new Vector2(value.x, value.y);",
+      "nativeBodies": [
+        {
+          "va": "0x184B55EC0",
+          "rva": "0x4B55EC0",
+          "fileOffset": 78989504,
+          "endExclusive": "0x184B55ED3",
+          "sha256": "3c058ac698b9798dd4973b20dcb3ff9fc9372f74f753a763a713bcdf6a51b413",
+          "ownerEntryVA": "0x184B55EC0",
+          "methodIndices": [
+            122028
+          ],
+          "mappingCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x0600106C",
+      "dummyToken": "0x0600106C",
+      "methodIndex": 122029,
+      "typeDefinitionIndex": 19622,
+      "declaringType": "RenderStackStructure.Volumes.VolumeVector4",
+      "method": ".ctor",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeVector4.cs",
+      "body": "",
+      "behavior": "Delegate to the original base constructor.",
+      "nativeBodies": [
+        {
+          "va": "0x184B55EE0",
+          "rva": "0x4B55EE0",
+          "fileOffset": 78989536,
+          "endExclusive": "0x184B55F48",
+          "sha256": "e7e53fede3506f73214a1a0830db95deae26eb80315000698408a5164648b5b3",
+          "ownerEntryVA": "0x184B55EE0",
+          "methodIndices": [
+            122029
+          ],
+          "mappingCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x0600106D",
+      "dummyToken": "0x0600106D",
+      "methodIndex": 122030,
+      "typeDefinitionIndex": 19622,
+      "declaringType": "RenderStackStructure.Volumes.VolumeVector4",
+      "method": "Pack",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeVector4.cs",
+      "body": "return value;",
+      "behavior": "return value;",
+      "nativeBodies": [
+        {
+          "va": "0x182D86E30",
+          "rva": "0x2D86E30",
+          "fileOffset": 47732784,
+          "endExclusive": "0x182D86E3B",
+          "sha256": "15a578b33fd4ae2d152fff8c91b29e67ce35a02240cbb5092b69bb6a841a62a5",
+          "ownerEntryVA": "0x182D86E30",
+          "methodIndices": [
+            122030,
+            122031
+          ],
+          "mappingCount": 2
+        }
+      ]
+    },
+    {
+      "originalToken": "0x0600106E",
+      "dummyToken": "0x0600106E",
+      "methodIndex": 122031,
+      "typeDefinitionIndex": 19622,
+      "declaringType": "RenderStackStructure.Volumes.VolumeVector4",
+      "method": "Unpack",
+      "sourceFile": "RenderStackStructure/Volumes/VolumeVector4.cs",
+      "body": "return value;",
+      "behavior": "return value;",
+      "nativeBodies": [
+        {
+          "va": "0x182D86E30",
+          "rva": "0x2D86E30",
+          "fileOffset": 47732784,
+          "endExclusive": "0x182D86E3B",
+          "sha256": "15a578b33fd4ae2d152fff8c91b29e67ce35a02240cbb5092b69bb6a841a62a5",
+          "ownerEntryVA": "0x182D86E30",
+          "methodIndices": [
+            122030,
+            122031
+          ],
+          "mappingCount": 2
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeColor.cs",
+      "bytes": 1767,
+      "sha256": "2febda40173ea3ec4e162688caabe9ee89297b731969067b570a6de4aadbb366"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeFloat.cs",
+      "bytes": 1710,
+      "sha256": "51c647449ecb0d744a3360f2171ef8e750cf5d1a410c0b96ad380ce87af82a4d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeLinearParameter.cs",
+      "bytes": 4450,
+      "sha256": "8126426a37b9b809369e67b3e0ad820d71d30ece69272664bb46a05b56498447"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeParameter.cs",
+      "bytes": 11388,
+      "sha256": "2742e52183ecbb00bcea563d816f3ffe49fa4a36882a7433500165383485f14e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumePropertyMask.cs",
+      "bytes": 1681,
+      "sha256": "4578714d51a974ecce5039c49df9dc39bdb04576592c03c369a509787ad97667"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeVector2.cs",
+      "bytes": 1753,
+      "sha256": "c887b3c3f1b78f12f9fef13f7fb9f7337e0d4212d6058d07ae14dd718c477c3f"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\VolumeVector4.cs",
+      "bytes": 1697,
+      "sha256": "e439c726dfef74f93678c2808344776625c09dbc0583fc6d380fca254fbd812b"
+    }
+  ],
+  "managedVerifications": [
+    {
+      "configuration": "Release",
+      "checks": 2581,
+      "log": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-volumes\\verification\\Release.log",
+        "bytes": 36,
+        "sha256": "70a0da4a4cc6c321ad816327114c67f4a6a1b1ecfb284f1a24be114923d90838"
+      }
+    },
+    {
+      "configuration": "Debug",
+      "checks": 2581,
+      "log": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-volumes\\verification\\Debug.log",
+        "bytes": 36,
+        "sha256": "70a0da4a4cc6c321ad816327114c67f4a6a1b1ecfb284f1a24be114923d90838"
+      }
+    }
+  ],
+  "verificationInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-volumes\\Program.cs",
+      "bytes": 23566,
+      "sha256": "091e750a988d819aecfb1800154368523c57e9d8dac095810b2867688900611c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-volumes\\Fixtures.cs",
+      "bytes": 2075,
+      "sha256": "d667b8b9f2882d0b938b4283ef9556797c9219f316b1b8dab7d6730d1f23846c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-volumes\\VerifyRenderStackVolumes.csproj",
+      "bytes": 2078,
+      "sha256": "4799ce7586aa9cd9f232e324682d15706462367ed5d01a3d9ebeea582dda0ed0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\RenderStackVolumeOperation.cs",
+      "bytes": 473,
+      "sha256": "aee09967b7dfbb2015d1df2b3de07bc64f33427b878b96e654021ffedc06ebd9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\Prepare-AnimationReferences.ps1",
+      "bytes": 5202,
+      "sha256": "be1a3f95d7cca47f821c9dca3e433b22bdca7cb02de914d44e63895fa944f242"
+    }
+  ],
+  "limitations": [
+    "Offline native reconstruction; original game and Unity runtime not executed.",
+    "Actual selected source executes with explicit Unity value/attribute and VolumePropertyState lookup fixtures.",
+    "Focused verification does not recover VolumePropertyState or the enclosing RenderStack assembly.",
+    "Managed JIT arithmetic can reorder commutative operations; exact arithmetic NaN payload selection and floating-point environment identity are not guaranteed. Copy/packing bit patterns are verified separately.",
+    "Generic native variants include fully shared runtime machinery; C# expresses their managed generic contract."
+  ]
+}

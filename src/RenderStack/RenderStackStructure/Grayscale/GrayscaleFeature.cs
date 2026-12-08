@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -56,11 +56,21 @@ public class GrayscaleFeature : IGrayscale, IFeature
         [Token(Token = "0x60010B8")]
         [Address(RVA = "0x8BCB50", Offset = "0x8BB550", VA = "0x1808BCB50", Slot = "4")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060010B8 token=0x60010B8 RVA=0x8BCB50"); }
+        get
+        {
+            // Reimplemented token=0x060010B8 nativeRVA=0x8BCB50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.ChangeSpeed__BackingField;
+        }
         [Token(Token = "0x60010B9")]
         [Address(RVA = "0x8BCB60", Offset = "0x8BB560", VA = "0x1808BCB60", Slot = "5")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060010B9 token=0x60010B9 RVA=0x8BCB60"); }
+        set
+        {
+            // Reimplemented token=0x060010B9 nativeRVA=0x8BCB60.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.ChangeSpeed__BackingField = value;
+        }
     }
 
     [Token(Token = "0x170006A0")]
@@ -69,7 +79,12 @@ public class GrayscaleFeature : IGrayscale, IFeature
         [Token(Token = "0x60010BA")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060010BA token=0x60010BA RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x060010BA nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.ActiveSettings__BackingField;
+        }
         [Token(Token = "0x60010BB")]
         [Address(RVA = "0x7D5EE0", Offset = "0x7D48E0", VA = "0x1807D5EE0")]
         [CompilerGenerated]

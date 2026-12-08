@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -100,7 +100,12 @@ public sealed class Impostors : IImpostors, IRenderStackObjectHost<Impostor>, IR
         [Token(Token = "0x6000CE0")]
         [Address(RVA = "0x722830", Offset = "0x721230", VA = "0x180722830")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000CE0 token=0x6000CE0 RVA=0x722830"); }
+        get
+        {
+            // Reimplemented token=0x06000CE0 nativeRVA=0x722830.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Profile__BackingField;
+        }
     }
 
     [Token(Token = "0x17000571")]
@@ -117,11 +122,21 @@ public sealed class Impostors : IImpostors, IRenderStackObjectHost<Impostor>, IR
         [Token(Token = "0x6000CE2")]
         [Address(RVA = "0xFCDD40", Offset = "0xFCC740", VA = "0x180FCDD40", Slot = "21")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000CE2 token=0x6000CE2 RVA=0xFCDD40"); }
+        get
+        {
+            // Reimplemented token=0x06000CE2 nativeRVA=0xFCDD40.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Version__BackingField;
+        }
         [Token(Token = "0x6000CE3")]
         [Address(RVA = "0xFCDD50", Offset = "0xFCC750", VA = "0x180FCDD50")]
         [CompilerGenerated]
-        private set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000CE3 token=0x6000CE3 RVA=0xFCDD50"); }
+        private set
+        {
+            // Reimplemented token=0x06000CE3 nativeRVA=0xFCDD50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.Version__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000573")]
@@ -130,11 +145,21 @@ public sealed class Impostors : IImpostors, IRenderStackObjectHost<Impostor>, IR
         [Token(Token = "0x6000CE4")]
         [Address(RVA = "0x1271520", Offset = "0x126FF20", VA = "0x181271520", Slot = "6")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000CE4 token=0x6000CE4 RVA=0x1271520"); }
+        get
+        {
+            // Reimplemented token=0x06000CE4 nativeRVA=0x1271520.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.IsEnabled__BackingField;
+        }
         [Token(Token = "0x6000CE5")]
         [Address(RVA = "0x1271530", Offset = "0x126FF30", VA = "0x181271530", Slot = "7")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000CE5 token=0x6000CE5 RVA=0x1271530"); }
+        set
+        {
+            // Reimplemented token=0x06000CE5 nativeRVA=0x1271530.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.IsEnabled__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000574")]
@@ -159,7 +184,12 @@ public sealed class Impostors : IImpostors, IRenderStackObjectHost<Impostor>, IR
         [Token(Token = "0x6000CE8")]
         [Address(RVA = "0x722900", Offset = "0x721300", VA = "0x180722900")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000CE8 token=0x6000CE8 RVA=0x722900"); }
+        get
+        {
+            // Reimplemented token=0x06000CE8 nativeRVA=0x722900.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Material__BackingField;
+        }
     }
 
     [Token(Token = "0x17000577")]
@@ -168,7 +198,12 @@ public sealed class Impostors : IImpostors, IRenderStackObjectHost<Impostor>, IR
         [Token(Token = "0x6000CE9")]
         [Address(RVA = "0x702D60", Offset = "0x701760", VA = "0x180702D60")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000CE9 token=0x6000CE9 RVA=0x702D60"); }
+        get
+        {
+            // Reimplemented token=0x06000CE9 nativeRVA=0x702D60.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Mesh__BackingField;
+        }
     }
 
     [Token(Token = "0x17000578")]

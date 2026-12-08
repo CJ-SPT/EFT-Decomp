@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -68,7 +68,12 @@ public class FastBlurProfile : ImageEffectProfile<FastBlur>
     {
         [Token(Token = "0x60003BB")]
         [Address(RVA = "0x8BCB50", Offset = "0x8BB550", VA = "0x1808BCB50")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003BB token=0x60003BB RVA=0x8BCB50"); }
+        get
+        {
+            // Reimplemented token=0x060003BB nativeRVA=0x8BCB50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._value;
+        }
     }
 
     [Token(Token = "0x17000199")]
@@ -76,7 +81,12 @@ public class FastBlurProfile : ImageEffectProfile<FastBlur>
     {
         [Token(Token = "0x60003BC")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003BC token=0x60003BC RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x060003BC nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._material;
+        }
     }
 
     [Token(Token = "0x1700019A")]
@@ -84,7 +94,12 @@ public class FastBlurProfile : ImageEffectProfile<FastBlur>
     {
         [Token(Token = "0x60003BD")]
         [Address(RVA = "0x871A70", Offset = "0x870470", VA = "0x180871A70")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003BD token=0x60003BD RVA=0x871A70"); }
+        get
+        {
+            // Reimplemented token=0x060003BD nativeRVA=0x871A70.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._upsampleTexDimension;
+        }
     }
 
     [Token(Token = "0x1700019B")]
@@ -92,7 +107,12 @@ public class FastBlurProfile : ImageEffectProfile<FastBlur>
     {
         [Token(Token = "0x60003BE")]
         [Address(RVA = "0x871A80", Offset = "0x870480", VA = "0x180871A80")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003BE token=0x60003BE RVA=0x871A80"); }
+        get
+        {
+            // Reimplemented token=0x060003BE nativeRVA=0x871A80.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._downsampleTexDimension;
+        }
     }
 
     [Token(Token = "0x1700019C")]
@@ -100,7 +120,12 @@ public class FastBlurProfile : ImageEffectProfile<FastBlur>
     {
         [Token(Token = "0x60003BF")]
         [Address(RVA = "0x759E00", Offset = "0x758800", VA = "0x180759E00")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003BF token=0x60003BF RVA=0x759E00"); }
+        get
+        {
+            // Reimplemented token=0x060003BF nativeRVA=0x759E00.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._blurCount;
+        }
     }
 
     [Token(Token = "0x1700019D")]
@@ -108,7 +133,12 @@ public class FastBlurProfile : ImageEffectProfile<FastBlur>
     {
         [Token(Token = "0x60003C0")]
         [Address(RVA = "0xE16DA0", Offset = "0xE157A0", VA = "0x180E16DA0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003C0 token=0x60003C0 RVA=0xE16DA0"); }
+        get
+        {
+            // Reimplemented token=0x060003C0 nativeRVA=0xE16DA0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._hitTime;
+        }
     }
 
     [Token(Token = "0x1700019E")]
@@ -116,7 +146,12 @@ public class FastBlurProfile : ImageEffectProfile<FastBlur>
     {
         [Token(Token = "0x60003C1")]
         [Address(RVA = "0x718780", Offset = "0x717180", VA = "0x180718780")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003C1 token=0x60003C1 RVA=0x718780"); }
+        get
+        {
+            // Reimplemented token=0x060003C1 nativeRVA=0x718780.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._hitCurve;
+        }
     }
 
     [Token(Token = "0x1700019F")]
@@ -124,7 +159,12 @@ public class FastBlurProfile : ImageEffectProfile<FastBlur>
     {
         [Token(Token = "0x60003C2")]
         [Address(RVA = "0x8613C0", Offset = "0x85FDC0", VA = "0x1808613C0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003C2 token=0x60003C2 RVA=0x8613C0"); }
+        get
+        {
+            // Reimplemented token=0x060003C2 nativeRVA=0x8613C0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._deathTime;
+        }
     }
 
     [Token(Token = "0x170001A0")]
@@ -132,7 +172,12 @@ public class FastBlurProfile : ImageEffectProfile<FastBlur>
     {
         [Token(Token = "0x60003C3")]
         [Address(RVA = "0x722750", Offset = "0x721150", VA = "0x180722750")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003C3 token=0x60003C3 RVA=0x722750"); }
+        get
+        {
+            // Reimplemented token=0x060003C3 nativeRVA=0x722750.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._deathCurve;
+        }
     }
 
     [Token(Token = "0x60003C4")]

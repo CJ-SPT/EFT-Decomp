@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -89,7 +89,12 @@ public sealed class DistantShadows : IDistantShadows, IFeature
         [Token(Token = "0x600120C")]
         [Address(RVA = "0x7227C0", Offset = "0x7211C0", VA = "0x1807227C0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600120C token=0x600120C RVA=0x7227C0"); }
+        get
+        {
+            // Reimplemented token=0x0600120C nativeRVA=0x7227C0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Profile__BackingField;
+        }
     }
 
     [Token(Token = "0x17000715")]
@@ -98,11 +103,21 @@ public sealed class DistantShadows : IDistantShadows, IFeature
         [Token(Token = "0x600120D")]
         [Address(RVA = "0x714AA0", Offset = "0x7134A0", VA = "0x180714AA0", Slot = "4")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600120D token=0x600120D RVA=0x714AA0"); }
+        get
+        {
+            // Reimplemented token=0x0600120D nativeRVA=0x714AA0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.IsEnabled__BackingField;
+        }
         [Token(Token = "0x600120E")]
         [Address(RVA = "0x10C6AA0", Offset = "0x10C54A0", VA = "0x1810C6AA0", Slot = "5")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600120E token=0x600120E RVA=0x10C6AA0"); }
+        set
+        {
+            // Reimplemented token=0x0600120E nativeRVA=0x10C6AA0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.IsEnabled__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000716")]
@@ -119,11 +134,21 @@ public sealed class DistantShadows : IDistantShadows, IFeature
         [Token(Token = "0x6001210")]
         [Address(RVA = "0x1FED7B0", Offset = "0x1FEC1B0", VA = "0x181FED7B0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001210 token=0x6001210 RVA=0x1FED7B0"); }
+        get
+        {
+            // Reimplemented token=0x06001210 nativeRVA=0x1FED7B0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.IsActive__BackingField;
+        }
         [Token(Token = "0x6001211")]
         [Address(RVA = "0x44D2210", Offset = "0x44D0C10", VA = "0x1844D2210")]
         [CompilerGenerated]
-        private set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001211 token=0x6001211 RVA=0x44D2210"); }
+        private set
+        {
+            // Reimplemented token=0x06001211 nativeRVA=0x44D2210.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.IsActive__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000718")]

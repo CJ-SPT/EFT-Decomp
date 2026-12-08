@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -88,11 +88,21 @@ public class HitImpact : IImageEffect
         [Token(Token = "0x60002F5")]
         [Address(RVA = "0x751BB0", Offset = "0x7505B0", VA = "0x180751BB0", Slot = "4")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002F5 token=0x60002F5 RVA=0x751BB0"); }
+        get
+        {
+            // Reimplemented token=0x060002F5 nativeRVA=0x751BB0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.IsEnabled__BackingField;
+        }
         [Token(Token = "0x60002F6")]
         [Address(RVA = "0x751BC0", Offset = "0x7505C0", VA = "0x180751BC0", Slot = "5")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002F6 token=0x60002F6 RVA=0x751BC0"); }
+        set
+        {
+            // Reimplemented token=0x060002F6 nativeRVA=0x751BC0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.IsEnabled__BackingField = value;
+        }
     }
 
     [Token(Token = "0x1700013E")]
@@ -100,7 +110,12 @@ public class HitImpact : IImageEffect
     {
         [Token(Token = "0x60002F7")]
         [Address(RVA = "0x7397A0", Offset = "0x7381A0", VA = "0x1807397A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002F7 token=0x60002F7 RVA=0x7397A0"); }
+        get
+        {
+            // Reimplemented token=0x060002F7 nativeRVA=0x7397A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._profile;
+        }
     }
 
     [Token(Token = "0x60002F8")]

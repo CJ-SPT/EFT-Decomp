@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -48,7 +48,12 @@ public class ChromaticAberrationMain : IImageEffect
     {
         [Token(Token = "0x600051E")]
         [Address(RVA = "0x747140", Offset = "0x745B40", VA = "0x180747140")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600051E token=0x600051E RVA=0x747140"); }
+        get
+        {
+            // Reimplemented token=0x0600051E nativeRVA=0x747140.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._value;
+        }
     }
 
     [Token(Token = "0x17000237")]
@@ -68,11 +73,21 @@ public class ChromaticAberrationMain : IImageEffect
         [Token(Token = "0x6000521")]
         [Address(RVA = "0x8093C0", Offset = "0x807DC0", VA = "0x1808093C0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000521 token=0x6000521 RVA=0x8093C0"); }
+        get
+        {
+            // Reimplemented token=0x06000521 nativeRVA=0x8093C0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Aniso__BackingField;
+        }
         [Token(Token = "0x6000522")]
         [Address(RVA = "0x8093D0", Offset = "0x807DD0", VA = "0x1808093D0")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000522 token=0x6000522 RVA=0x8093D0"); }
+        set
+        {
+            // Reimplemented token=0x06000522 nativeRVA=0x8093D0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.Aniso__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000239")]
@@ -113,7 +128,12 @@ public class ChromaticAberrationMain : IImageEffect
     {
         [Token(Token = "0x6000529")]
         [Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000529 token=0x6000529 RVA=0x765DD0"); }
+        get
+        {
+            // Reimplemented token=0x06000529 nativeRVA=0x765DD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._material;
+        }
     }
 
     [Token(Token = "0x600052A")]

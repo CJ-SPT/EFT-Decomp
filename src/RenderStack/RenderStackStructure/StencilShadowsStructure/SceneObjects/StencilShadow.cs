@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -53,7 +53,12 @@ public class StencilShadow : RenderStackObject<StencilShadow, IStencilShadows>
         [Token(Token = "0x600090B")]
         [Address(RVA = "0x7397A0", Offset = "0x7381A0", VA = "0x1807397A0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600090B token=0x600090B RVA=0x7397A0"); }
+        get
+        {
+            // Reimplemented token=0x0600090B nativeRVA=0x7397A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Renderer__BackingField;
+        }
         [Token(Token = "0x600090C")]
         [Address(RVA = "0x7397B0", Offset = "0x7381B0", VA = "0x1807397B0")]
         [CompilerGenerated]
@@ -78,7 +83,12 @@ public class StencilShadow : RenderStackObject<StencilShadow, IStencilShadows>
     {
         [Token(Token = "0x600090F")]
         [Address(RVA = "0x8093C0", Offset = "0x807DC0", VA = "0x1808093C0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600090F token=0x600090F RVA=0x8093C0"); }
+        get
+        {
+            // Reimplemented token=0x0600090F nativeRVA=0x8093C0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._drawPriority;
+        }
     }
 
     [Token(Token = "0x6000910")]

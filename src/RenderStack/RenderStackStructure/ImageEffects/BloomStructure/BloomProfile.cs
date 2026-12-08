@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -70,7 +70,12 @@ public class BloomProfile : ImageEffectProfile<Bloom>
     {
         [Token(Token = "0x6000547")]
         [Address(RVA = "0x75EB90", Offset = "0x75D590", VA = "0x18075EB90")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000547 token=0x6000547 RVA=0x75EB90"); }
+        get
+        {
+            // Reimplemented token=0x06000547 nativeRVA=0x75EB90.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._screenBlendMode;
+        }
     }
 
     [Token(Token = "0x17000249")]
@@ -78,7 +83,12 @@ public class BloomProfile : ImageEffectProfile<Bloom>
     {
         [Token(Token = "0x6000548")]
         [Address(RVA = "0x871A50", Offset = "0x870450", VA = "0x180871A50")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000548 token=0x6000548 RVA=0x871A50"); }
+        get
+        {
+            // Reimplemented token=0x06000548 nativeRVA=0x871A50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._hdr;
+        }
     }
 
     [Token(Token = "0x1700024A")]
@@ -86,7 +96,12 @@ public class BloomProfile : ImageEffectProfile<Bloom>
     {
         [Token(Token = "0x6000549")]
         [Address(RVA = "0x8AF510", Offset = "0x8ADF10", VA = "0x1808AF510")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000549 token=0x6000549 RVA=0x8AF510"); }
+        get
+        {
+            // Reimplemented token=0x06000549 nativeRVA=0x8AF510.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._sepBlurSpread;
+        }
     }
 
     [Token(Token = "0x1700024B")]
@@ -94,7 +109,12 @@ public class BloomProfile : ImageEffectProfile<Bloom>
     {
         [Token(Token = "0x600054A")]
         [Address(RVA = "0xCE5970", Offset = "0xCE4370", VA = "0x180CE5970")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600054A token=0x600054A RVA=0xCE5970"); }
+        get
+        {
+            // Reimplemented token=0x0600054A nativeRVA=0xCE5970.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._useSrcAlphaAsMask;
+        }
     }
 
     [Token(Token = "0x1700024C")]
@@ -102,7 +122,12 @@ public class BloomProfile : ImageEffectProfile<Bloom>
     {
         [Token(Token = "0x600054B")]
         [Address(RVA = "0x715F00", Offset = "0x714900", VA = "0x180715F00")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600054B token=0x600054B RVA=0x715F00"); }
+        get
+        {
+            // Reimplemented token=0x0600054B nativeRVA=0x715F00.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._bloomIntensity;
+        }
     }
 
     [Token(Token = "0x1700024D")]
@@ -110,7 +135,12 @@ public class BloomProfile : ImageEffectProfile<Bloom>
     {
         [Token(Token = "0x600054C")]
         [Address(RVA = "0x715F20", Offset = "0x714920", VA = "0x180715F20")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600054C token=0x600054C RVA=0x715F20"); }
+        get
+        {
+            // Reimplemented token=0x0600054C nativeRVA=0x715F20.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._bloomThreshold;
+        }
     }
 
     [Token(Token = "0x1700024E")]
@@ -118,7 +148,12 @@ public class BloomProfile : ImageEffectProfile<Bloom>
     {
         [Token(Token = "0x600054D")]
         [Address(RVA = "0x759E00", Offset = "0x758800", VA = "0x180759E00")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600054D token=0x600054D RVA=0x759E00"); }
+        get
+        {
+            // Reimplemented token=0x0600054D nativeRVA=0x759E00.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._bloomBlurIterations;
+        }
     }
 
     [Token(Token = "0x1700024F")]
@@ -126,7 +161,12 @@ public class BloomProfile : ImageEffectProfile<Bloom>
     {
         [Token(Token = "0x600054E")]
         [Address(RVA = "0x718780", Offset = "0x717180", VA = "0x180718780")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600054E token=0x600054E RVA=0x718780"); }
+        get
+        {
+            // Reimplemented token=0x0600054E nativeRVA=0x718780.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._separableBlurShader;
+        }
     }
 
     [Token(Token = "0x17000250")]
@@ -134,7 +174,12 @@ public class BloomProfile : ImageEffectProfile<Bloom>
     {
         [Token(Token = "0x600054F")]
         [Address(RVA = "0x7226E0", Offset = "0x7210E0", VA = "0x1807226E0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600054F token=0x600054F RVA=0x7226E0"); }
+        get
+        {
+            // Reimplemented token=0x0600054F nativeRVA=0x7226E0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._screenBlendShader;
+        }
     }
 
     [Token(Token = "0x17000251")]
@@ -142,7 +187,12 @@ public class BloomProfile : ImageEffectProfile<Bloom>
     {
         [Token(Token = "0x6000550")]
         [Address(RVA = "0x722750", Offset = "0x721150", VA = "0x180722750")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000550 token=0x6000550 RVA=0x722750"); }
+        get
+        {
+            // Reimplemented token=0x06000550 nativeRVA=0x722750.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._brightPassFilterShader;
+        }
     }
 
     [Token(Token = "0x6000551")]

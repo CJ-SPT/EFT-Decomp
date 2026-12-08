@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -52,7 +52,12 @@ public class Clouds : IClouds, IFeature
     {
         [Token(Token = "0x600164B")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600164B token=0x600164B RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x0600164B nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._resources;
+        }
     }
 
     [Token(Token = "0x17000837")]
@@ -61,7 +66,12 @@ public class Clouds : IClouds, IFeature
         [Token(Token = "0x600164C")]
         [Address(RVA = "0x7397A0", Offset = "0x7381A0", VA = "0x1807397A0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600164C token=0x600164C RVA=0x7397A0"); }
+        get
+        {
+            // Reimplemented token=0x0600164C nativeRVA=0x7397A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Profile__BackingField;
+        }
     }
 
     [Token(Token = "0x17000838")]
@@ -69,7 +79,12 @@ public class Clouds : IClouds, IFeature
     {
         [Token(Token = "0x600164D")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10", Slot = "4")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600164D token=0x600164D RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x0600164D nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._cloudLayerSettings;
+        }
     }
 
     [Token(Token = "0x600164E")]

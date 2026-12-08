@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// Reviewed RenderStack volume-parameter behavior reconstructed from matching native artifacts.
+// See evidence/renderstack-volumes-recovery.json for provenance and verification limits.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -28,11 +28,21 @@ public abstract class VolumeParameter
             [Token(Token = "0x6000FF3")]
             [Address(RVA = "0x805030", Offset = "0x803A30", VA = "0x180805030")]
             [CompilerGenerated]
-            get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FF3 token=0x6000FF3 RVA=0x805030"); }
+            get
+            {
+                // Reimplemented token=0x06000FF3; native variants in evidence/renderstack-volumes-native.json.
+                // Evidence: evidence/renderstack-volumes-recovery.json.
+                return Active__BackingField;
+            }
             [Token(Token = "0x6000FF4")]
             [Address(RVA = "0x805040", Offset = "0x803A40", VA = "0x180805040")]
             [CompilerGenerated]
-            private set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FF4 token=0x6000FF4 RVA=0x805040"); }
+            private set
+            {
+                // Reimplemented token=0x06000FF4; native variants in evidence/renderstack-volumes-native.json.
+                // Evidence: evidence/renderstack-volumes-recovery.json.
+                Active__BackingField = value;
+            }
         }
 
         [Token(Token = "0x17000675")]
@@ -40,21 +50,38 @@ public abstract class VolumeParameter
         {
             [Token(Token = "0x6000FF5")]
             [Address(RVA = "0x6C37D0", Offset = "0x6C21D0", VA = "0x1806C37D0", Slot = "4")]
-            get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FF5 token=0x6000FF5 RVA=0x6C37D0"); }
+            get
+            {
+                // Reimplemented token=0x06000FF5; native variants in evidence/renderstack-volumes-native.json.
+                // Evidence: evidence/renderstack-volumes-recovery.json.
+                return 1f;
+            }
         }
 
         [Token(Token = "0x6000FF6")]
         [Address(RVA = "0xF0B7E0", Offset = "0xF0A1E0", VA = "0x180F0B7E0", Slot = "5")]
         public virtual void Reset()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FF6 token=0x6000FF6 RVA=0xF0B7E0");
+            // Reimplemented token=0x06000FF6; native variants in evidence/renderstack-volumes-native.json.
+            // Evidence: evidence/renderstack-volumes-recovery.json.
+            Active = false;
         }
 
         [Token(Token = "0x6000FF7")]
         [Address(RVA = "0x4B4E3A0", Offset = "0x4B4CDA0", VA = "0x184B4E3A0")]
         internal void Blend(VolumeParameter parameter, float opacity, bool add)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FF7 token=0x6000FF7 RVA=0x4B4E3A0");
+            // Reimplemented token=0x06000FF7; native variants in evidence/renderstack-volumes-native.json.
+            // Evidence: evidence/renderstack-volumes-recovery.json.
+            if (Active || opacity > 0f)
+            {
+                Active = true;
+            }
+            else
+            {
+                Active = false;
+            }
+            Accumulate(parameter, opacity, add);
         }
 
         [Token(Token = "0x6000FF8")]
@@ -64,7 +91,8 @@ public abstract class VolumeParameter
         [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
         protected State()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FF9 token=0x6000FF9 RVA=0x6C2000");
+            // Reimplemented token=0x06000FF9; native variants in evidence/renderstack-volumes-native.json.
+            // Evidence: evidence/renderstack-volumes-recovery.json.
         }
     }
 
@@ -90,10 +118,20 @@ public abstract class VolumeParameter
     {
         [Token(Token = "0x6000FE7")]
         [Address(RVA = "0x805030", Offset = "0x803A30", VA = "0x180805030")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FE7 token=0x6000FE7 RVA=0x805030"); }
+        get
+        {
+            // Reimplemented token=0x06000FE7; native variants in evidence/renderstack-volumes-native.json.
+            // Evidence: evidence/renderstack-volumes-recovery.json.
+            return _override;
+        }
         [Token(Token = "0x6000FE8")]
         [Address(RVA = "0x805040", Offset = "0x803A40", VA = "0x180805040")]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FE8 token=0x6000FE8 RVA=0x805040"); }
+        set
+        {
+            // Reimplemented token=0x06000FE8; native variants in evidence/renderstack-volumes-native.json.
+            // Evidence: evidence/renderstack-volumes-recovery.json.
+            _override = value;
+        }
     }
 
     [Token(Token = "0x17000671")]
@@ -101,10 +139,24 @@ public abstract class VolumeParameter
     {
         [Token(Token = "0x6000FE9")]
         [Address(RVA = "0xDBB600", Offset = "0xDBA000", VA = "0x180DBB600")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FE9 token=0x6000FE9 RVA=0xDBB600"); }
+        get
+        {
+            // Reimplemented token=0x06000FE9; native variants in evidence/renderstack-volumes-native.json.
+            // Evidence: evidence/renderstack-volumes-recovery.json.
+            return _operation;
+        }
         [Token(Token = "0x6000FEA")]
         [Address(RVA = "0x4B4E210", Offset = "0x4B4CC10", VA = "0x184B4E210")]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FEA token=0x6000FEA RVA=0x4B4E210"); }
+        set
+        {
+            // Reimplemented token=0x06000FEA; native variants in evidence/renderstack-volumes-native.json.
+            // Evidence: evidence/renderstack-volumes-recovery.json.
+            if (value == RenderStackVolumeOperation.Add && IsChoice)
+            {
+                throw new ArgumentException("[rs] Choice parameters support only Set", nameof(value));
+            }
+            _operation = value;
+        }
     }
 
     [Token(Token = "0x17000672")]
@@ -112,7 +164,12 @@ public abstract class VolumeParameter
     {
         [Token(Token = "0x6000FEB")]
         [Address(RVA = "0x6C3680", Offset = "0x6C2080", VA = "0x1806C3680", Slot = "4")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FEB token=0x6000FEB RVA=0x6C3680"); }
+        get
+        {
+            // Reimplemented token=0x06000FEB; native variants in evidence/renderstack-volumes-native.json.
+            // Evidence: evidence/renderstack-volumes-recovery.json.
+            return false;
+        }
     }
 
     [Token(Token = "0x17000673")]
@@ -121,18 +178,31 @@ public abstract class VolumeParameter
         [Token(Token = "0x6000FEC")]
         [Address(RVA = "0x871A20", Offset = "0x870420", VA = "0x180871A20")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FEC token=0x6000FEC RVA=0x871A20"); }
+        get
+        {
+            // Reimplemented token=0x06000FEC; native variants in evidence/renderstack-volumes-native.json.
+            // Evidence: evidence/renderstack-volumes-recovery.json.
+            return Index__BackingField;
+        }
         [Token(Token = "0x6000FED")]
         [Address(RVA = "0x871A30", Offset = "0x870430", VA = "0x180871A30")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FED token=0x6000FED RVA=0x871A30"); }
+        set
+        {
+            // Reimplemented token=0x06000FED; native variants in evidence/renderstack-volumes-native.json.
+            // Evidence: evidence/renderstack-volumes-recovery.json.
+            Index__BackingField = value;
+        }
     }
 
     [Token(Token = "0x6000FEE")]
     [Address(RVA = "0x4562970", Offset = "0x4561370", VA = "0x184562970")]
     protected VolumeParameter(bool @override, RenderStackVolumeOperation operation)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FEE token=0x6000FEE RVA=0x4562970");
+        // Reimplemented token=0x06000FEE; native variants in evidence/renderstack-volumes-native.json.
+        // Evidence: evidence/renderstack-volumes-recovery.json.
+        _override = @override;
+        _operation = operation;
     }
 
     [Token(Token = "0x6000FEF")]
@@ -142,7 +212,32 @@ public abstract class VolumeParameter
     [Address(RVA = "0x4B4E2B0", Offset = "0x4B4CCB0", VA = "0x184B4E2B0")]
     internal bool Lerp(VolumeParameter start, VolumeParameter end, float t)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FF0 token=0x6000FF0 RVA=0x4B4E2B0");
+        // Reimplemented token=0x06000FF0; native variants in evidence/renderstack-volumes-native.json.
+        // Evidence: evidence/renderstack-volumes-recovery.json.
+        bool previousOverride = _override;
+        RenderStackVolumeOperation previousOperation = _operation;
+        VolumeParameter selected = t < 0.5f ? start : end;
+        if (selected != null && selected._override)
+        {
+            _override = true;
+        }
+        else
+        {
+            _override = false;
+        }
+        if (_override)
+        {
+            _operation = selected._operation;
+            if (Overrides(start, _operation) && Overrides(end, _operation))
+            {
+                LerpInternal(start, end, t);
+            }
+            else
+            {
+                LerpInternal(selected, selected, 0f);
+            }
+        }
+        return _override != previousOverride || _operation != previousOperation;
     }
 
     [Token(Token = "0x6000FF1")]
@@ -152,7 +247,9 @@ public abstract class VolumeParameter
     [Address(RVA = "0x4B4E380", Offset = "0x4B4CD80", VA = "0x184B4E380")]
     private static bool Overrides(VolumeParameter parameter, RenderStackVolumeOperation operation)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FF2 token=0x6000FF2 RVA=0x4B4E380");
+        // Reimplemented token=0x06000FF2; native variants in evidence/renderstack-volumes-native.json.
+        // Evidence: evidence/renderstack-volumes-recovery.json.
+        return parameter != null && parameter._override && parameter._operation == operation;
     }
 }
 
@@ -169,7 +266,8 @@ public abstract class VolumeParameter<T> : VolumeParameter
         [Token(Token = "0x6000FFF")]
         protected State()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FFF token=0x6000FFF RVA=unavailable");
+            // Reimplemented token=0x06000FFF; native variants in evidence/renderstack-volumes-native.json.
+            // Evidence: evidence/renderstack-volumes-recovery.json.
         }
     }
 
@@ -182,20 +280,35 @@ public abstract class VolumeParameter<T> : VolumeParameter
     public T Value
     {
         [Token(Token = "0x6000FFA")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FFA token=0x6000FFA RVA=unavailable"); }
+        get
+        {
+            // Reimplemented token=0x06000FFA; native variants in evidence/renderstack-volumes-native.json.
+            // Evidence: evidence/renderstack-volumes-recovery.json.
+            return _value;
+        }
         [Token(Token = "0x6000FFB")]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FFB token=0x6000FFB RVA=unavailable"); }
+        set
+        {
+            // Reimplemented token=0x06000FFB; native variants in evidence/renderstack-volumes-native.json.
+            // Evidence: evidence/renderstack-volumes-recovery.json.
+            _value = value;
+        }
     }
 
     [Token(Token = "0x6000FFC")]
     protected VolumeParameter(T value, bool @override, RenderStackVolumeOperation operation)
+        : base(@override, operation)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FFC token=0x6000FFC RVA=unavailable");
+        // Reimplemented token=0x06000FFC; native variants in evidence/renderstack-volumes-native.json.
+        // Evidence: evidence/renderstack-volumes-recovery.json.
+        _value = value;
     }
 
     [Token(Token = "0x6000FFD")]
     internal T Resolve(VolumePropertyState state, T baseline)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FFD token=0x6000FFD RVA=unavailable");
+        // Reimplemented token=0x06000FFD; native variants in evidence/renderstack-volumes-native.json.
+        // Evidence: evidence/renderstack-volumes-recovery.json.
+        return ((State)state[this]).Resolve(baseline);
     }
 }

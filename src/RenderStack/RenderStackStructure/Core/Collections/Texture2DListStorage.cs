@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -85,11 +85,21 @@ internal sealed class Texture2DListStorage : IDisposable
         [Token(Token = "0x6001ADD")]
         [Address(RVA = "0x927290", Offset = "0x925C90", VA = "0x180927290")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001ADD token=0x6001ADD RVA=0x927290"); }
+        get
+        {
+            // Reimplemented token=0x06001ADD nativeRVA=0x927290.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Version__BackingField;
+        }
         [Token(Token = "0x6001ADE")]
         [Address(RVA = "0xBBFAF0", Offset = "0xBBE4F0", VA = "0x180BBFAF0")]
         [CompilerGenerated]
-        private set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001ADE token=0x6001ADE RVA=0xBBFAF0"); }
+        private set
+        {
+            // Reimplemented token=0x06001ADE nativeRVA=0xBBFAF0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.Version__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000976")]
@@ -113,7 +123,12 @@ internal sealed class Texture2DListStorage : IDisposable
     {
         [Token(Token = "0x6001AE1")]
         [Address(RVA = "0x722830", Offset = "0x721230", VA = "0x180722830")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001AE1 token=0x6001AE1 RVA=0x722830"); }
+        get
+        {
+            // Reimplemented token=0x06001AE1 nativeRVA=0x722830.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._bindings;
+        }
     }
 
     [Token(Token = "0x6001AE2")]

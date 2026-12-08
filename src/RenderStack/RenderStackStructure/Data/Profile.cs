@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -71,7 +71,12 @@ public class Profile : ScriptableObject
     {
         [Token(Token = "0x6001874")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001874 token=0x6001874 RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x06001874 nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._upscaler;
+        }
     }
 
     [Token(Token = "0x1700090B")]
@@ -79,7 +84,12 @@ public class Profile : ScriptableObject
     {
         [Token(Token = "0x6001875")]
         [Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001875 token=0x6001875 RVA=0x765DD0"); }
+        get
+        {
+            // Reimplemented token=0x06001875 nativeRVA=0x765DD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._antialiasing;
+        }
     }
 
     [Token(Token = "0x1700090C")]
@@ -87,7 +97,12 @@ public class Profile : ScriptableObject
     {
         [Token(Token = "0x6001876")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001876 token=0x6001876 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x06001876 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._orderProfile;
+        }
     }
 
     [Token(Token = "0x1700090D")]
@@ -103,7 +118,12 @@ public class Profile : ScriptableObject
     {
         [Token(Token = "0x6001878")]
         [Address(RVA = "0x718780", Offset = "0x717180", VA = "0x180718780")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001878 token=0x6001878 RVA=0x718780"); }
+        get
+        {
+            // Reimplemented token=0x06001878 nativeRVA=0x718780.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._imageEffectsPoint;
+        }
     }
 
     [Token(Token = "0x1700090F")]

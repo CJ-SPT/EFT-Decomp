@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// Recovered from the matching RenderStack metadata and native instructions.
+// Evidence: evidence/renderstack-utils-native.json and evidence/renderstack-utils-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -33,13 +33,20 @@ internal readonly struct GpuCopyRange
     [Address(RVA = "0x9093A0", Offset = "0x907DA0", VA = "0x1809093A0")]
     public GpuCopyRange(int sourceStart, int destinationStart, int count, int groupStart)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600128A token=0x600128A RVA=0x9093A0");
+        // Reimplemented token=0x600128A nativeRVA=0x9093A0.
+        // Evidence: evidence/renderstack-utils-native.json.
+        SourceStart = unchecked((uint)sourceStart);
+        DestinationStart = unchecked((uint)destinationStart);
+        Count = unchecked((uint)count);
+        GroupStart = unchecked((uint)groupStart);
     }
 
     [Token(Token = "0x600128B")]
     [Address(RVA = "0x4B76510", Offset = "0x4B74F10", VA = "0x184B76510")]
     public static int GroupCount(int count)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600128B token=0x600128B RVA=0x4B76510");
+        // Reimplemented token=0x600128B nativeRVA=0x4B76510.
+        // Evidence: evidence/renderstack-utils-native.json.
+        return unchecked(count + ItemsPerGroup - 1) / ItemsPerGroup;
     }
 }

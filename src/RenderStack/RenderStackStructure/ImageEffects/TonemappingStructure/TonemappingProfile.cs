@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -44,7 +44,12 @@ public class TonemappingProfile : ImageEffectProfile<Tonemapping>
     {
         [Token(Token = "0x6000195")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000195 token=0x6000195 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x06000195 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shader;
+        }
     }
 
     [Token(Token = "0x1700009F")]
@@ -52,7 +57,12 @@ public class TonemappingProfile : ImageEffectProfile<Tonemapping>
     {
         [Token(Token = "0x6000196")]
         [Address(RVA = "0x7C63F0", Offset = "0x7C4DF0", VA = "0x1807C63F0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000196 token=0x6000196 RVA=0x7C63F0"); }
+        get
+        {
+            // Reimplemented token=0x06000196 nativeRVA=0x7C63F0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._tonemapType;
+        }
     }
 
     [Token(Token = "0x170000A0")]

@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -34,7 +34,12 @@ public class PrecipitationOcclusionProfile : FeatureProfile<PrecipitationOcclusi
     {
         [Token(Token = "0x6000AA3")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000AA3 token=0x6000AA3 RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x06000AA3 nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shader;
+        }
     }
 
     [Token(Token = "0x17000460")]
@@ -42,7 +47,12 @@ public class PrecipitationOcclusionProfile : FeatureProfile<PrecipitationOcclusi
     {
         [Token(Token = "0x6000AA4")]
         [Address(RVA = "0x75EB90", Offset = "0x75D590", VA = "0x18075EB90")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000AA4 token=0x6000AA4 RVA=0x75EB90"); }
+        get
+        {
+            // Reimplemented token=0x06000AA4 nativeRVA=0x75EB90.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._dimension;
+        }
     }
 
     [Token(Token = "0x17000461")]
@@ -50,7 +60,12 @@ public class PrecipitationOcclusionProfile : FeatureProfile<PrecipitationOcclusi
     {
         [Token(Token = "0x6000AA5")]
         [Address(RVA = "0x8E9200", Offset = "0x8E7C00", VA = "0x1808E9200")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000AA5 token=0x6000AA5 RVA=0x8E9200"); }
+        get
+        {
+            // Reimplemented token=0x06000AA5 nativeRVA=0x8E9200.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._yBias;
+        }
     }
 
     [Token(Token = "0x6000AA6")]

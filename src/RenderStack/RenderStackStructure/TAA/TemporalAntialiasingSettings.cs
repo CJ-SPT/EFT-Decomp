@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -65,7 +65,12 @@ public class TemporalAntialiasingSettings : AntialiasingSettings
     {
         [Token(Token = "0x6001837")]
         [Address(RVA = "0x7D5CA0", Offset = "0x7D46A0", VA = "0x1807D5CA0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001837 token=0x6001837 RVA=0x7D5CA0"); }
+        get
+        {
+            // Reimplemented token=0x06001837 nativeRVA=0x7D5CA0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._jitterSpread;
+        }
     }
 
     [Token(Token = "0x170008EC")]
@@ -73,7 +78,12 @@ public class TemporalAntialiasingSettings : AntialiasingSettings
     {
         [Token(Token = "0x6001838")]
         [Address(RVA = "0x8CD1E0", Offset = "0x8CBBE0", VA = "0x1808CD1E0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001838 token=0x6001838 RVA=0x8CD1E0"); }
+        get
+        {
+            // Reimplemented token=0x06001838 nativeRVA=0x8CD1E0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._sharpness;
+        }
     }
 
     [Token(Token = "0x170008ED")]
@@ -81,7 +91,12 @@ public class TemporalAntialiasingSettings : AntialiasingSettings
     {
         [Token(Token = "0x6001839")]
         [Address(RVA = "0x8BCB50", Offset = "0x8BB550", VA = "0x1808BCB50")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001839 token=0x6001839 RVA=0x8BCB50"); }
+        get
+        {
+            // Reimplemented token=0x06001839 nativeRVA=0x8BCB50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._stationaryBlending;
+        }
     }
 
     [Token(Token = "0x170008EE")]
@@ -89,7 +104,12 @@ public class TemporalAntialiasingSettings : AntialiasingSettings
     {
         [Token(Token = "0x600183A")]
         [Address(RVA = "0x8E9200", Offset = "0x8E7C00", VA = "0x1808E9200")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600183A token=0x600183A RVA=0x8E9200"); }
+        get
+        {
+            // Reimplemented token=0x0600183A nativeRVA=0x8E9200.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._motionBlending;
+        }
     }
 
     [Token(Token = "0x170008EF")]
@@ -97,7 +117,12 @@ public class TemporalAntialiasingSettings : AntialiasingSettings
     {
         [Token(Token = "0x600183B")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600183B token=0x600183B RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x0600183B nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shader;
+        }
     }
 
     [Token(Token = "0x170008F0")]
@@ -105,7 +130,12 @@ public class TemporalAntialiasingSettings : AntialiasingSettings
     {
         [Token(Token = "0x600183C")]
         [Address(RVA = "0x7397A0", Offset = "0x7381A0", VA = "0x1807397A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600183C token=0x600183C RVA=0x7397A0"); }
+        get
+        {
+            // Reimplemented token=0x0600183C nativeRVA=0x7397A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._injectionPoint;
+        }
     }
 
     [Token(Token = "0x170008F1")]
@@ -113,7 +143,12 @@ public class TemporalAntialiasingSettings : AntialiasingSettings
     {
         [Token(Token = "0x600183D")]
         [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600183D token=0x600183D RVA=0x72C150"); }
+        get
+        {
+            // Reimplemented token=0x0600183D nativeRVA=0x72C150.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._copyShader;
+        }
     }
 
     [Token(Token = "0x600183E")]

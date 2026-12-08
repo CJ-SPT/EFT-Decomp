@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -44,7 +44,12 @@ public class WiggleProfile : ImageEffectProfile<Wiggle>
     {
         [Token(Token = "0x60000AA")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000AA token=0x60000AA RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x060000AA nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shader;
+        }
     }
 
     [Token(Token = "0x1700003A")]
@@ -52,7 +57,12 @@ public class WiggleProfile : ImageEffectProfile<Wiggle>
     {
         [Token(Token = "0x60000AB")]
         [Address(RVA = "0x8AF510", Offset = "0x8ADF10", VA = "0x1808AF510")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000AB token=0x60000AB RVA=0x8AF510"); }
+        get
+        {
+            // Reimplemented token=0x060000AB nativeRVA=0x8AF510.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._speed;
+        }
     }
 
     [Token(Token = "0x1700003B")]
@@ -60,7 +70,12 @@ public class WiggleProfile : ImageEffectProfile<Wiggle>
     {
         [Token(Token = "0x60000AC")]
         [Address(RVA = "0xCE5970", Offset = "0xCE4370", VA = "0x180CE5970")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000AC token=0x60000AC RVA=0xCE5970"); }
+        get
+        {
+            // Reimplemented token=0x060000AC nativeRVA=0xCE5970.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._scale;
+        }
     }
 
     [Token(Token = "0x1700003C")]
@@ -68,7 +83,12 @@ public class WiggleProfile : ImageEffectProfile<Wiggle>
     {
         [Token(Token = "0x60000AD")]
         [Address(RVA = "0x715F00", Offset = "0x714900", VA = "0x180715F00")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000AD token=0x60000AD RVA=0x715F00"); }
+        get
+        {
+            // Reimplemented token=0x060000AD nativeRVA=0x715F00.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._str;
+        }
     }
 
     [Token(Token = "0x1700003D")]
@@ -76,7 +96,12 @@ public class WiggleProfile : ImageEffectProfile<Wiggle>
     {
         [Token(Token = "0x60000AE")]
         [Address(RVA = "0xBD7B00", Offset = "0xBD6500", VA = "0x180BD7B00")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000AE token=0x60000AE RVA=0xBD7B00"); }
+        get
+        {
+            // Reimplemented token=0x060000AE nativeRVA=0xBD7B00.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._autoTimer;
+        }
     }
 
     [Token(Token = "0x60000AF")]

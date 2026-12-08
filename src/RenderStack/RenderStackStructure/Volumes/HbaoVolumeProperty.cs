@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -49,7 +49,12 @@ public sealed class HbaoVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000DDD")]
         [Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000DDD token=0x6000DDD RVA=0x765DD0"); }
+        get
+        {
+            // Reimplemented token=0x06000DDD nativeRVA=0x765DD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._enabled;
+        }
     }
 
     [Token(Token = "0x170005C5")]
@@ -57,7 +62,12 @@ public sealed class HbaoVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000DDE")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000DDE token=0x6000DDE RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x06000DDE nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._intensity;
+        }
     }
 
     [Token(Token = "0x170005C6")]
@@ -65,7 +75,12 @@ public sealed class HbaoVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000DDF")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000DDF token=0x6000DDF RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x06000DDF nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._radius;
+        }
     }
 
     [Token(Token = "0x170005C7")]
@@ -73,7 +88,12 @@ public sealed class HbaoVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000DE0")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000DE0 token=0x6000DE0 RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x06000DE0 nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._maxDistance;
+        }
     }
 
     [Token(Token = "0x170005C8")]
@@ -81,7 +101,12 @@ public sealed class HbaoVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000DE1")]
         [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000DE1 token=0x6000DE1 RVA=0x72C150"); }
+        get
+        {
+            // Reimplemented token=0x06000DE1 nativeRVA=0x72C150.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._distanceFalloff;
+        }
     }
 
     [Token(Token = "0x6000DE2")]

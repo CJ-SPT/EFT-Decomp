@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -70,7 +70,12 @@ public class GlobalFogProfile : FeatureProfile<GlobalFog>
     {
         [Token(Token = "0x60010ED")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060010ED token=0x60010ED RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x060010ED nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shader;
+        }
     }
 
     [Token(Token = "0x170006B1")]
@@ -78,7 +83,12 @@ public class GlobalFogProfile : FeatureProfile<GlobalFog>
     {
         [Token(Token = "0x60010EE")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060010EE token=0x60010EE RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x060010EE nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._injectionPoint;
+        }
     }
 
     [Token(Token = "0x170006B2")]
@@ -86,7 +96,12 @@ public class GlobalFogProfile : FeatureProfile<GlobalFog>
     {
         [Token(Token = "0x60010EF")]
         [Address(RVA = "0x70EAC0", Offset = "0x70D4C0", VA = "0x18070EAC0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060010EF token=0x60010EF RVA=0x70EAC0"); }
+        get
+        {
+            // Reimplemented token=0x060010EF nativeRVA=0x70EAC0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._isEnabled;
+        }
     }
 
     [Token(Token = "0x170006B3")]
@@ -94,7 +109,12 @@ public class GlobalFogProfile : FeatureProfile<GlobalFog>
     {
         [Token(Token = "0x60010F0")]
         [Address(RVA = "0xC814D0", Offset = "0xC7FED0", VA = "0x180C814D0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060010F0 token=0x60010F0 RVA=0xC814D0"); }
+        get
+        {
+            // Reimplemented token=0x060010F0 nativeRVA=0xC814D0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._distanceFog;
+        }
     }
 
     [Token(Token = "0x170006B4")]
@@ -102,7 +122,12 @@ public class GlobalFogProfile : FeatureProfile<GlobalFog>
     {
         [Token(Token = "0x60010F1")]
         [Address(RVA = "0xD5CA20", Offset = "0xD5B420", VA = "0x180D5CA20")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060010F1 token=0x60010F1 RVA=0xD5CA20"); }
+        get
+        {
+            // Reimplemented token=0x060010F1 nativeRVA=0xD5CA20.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._useRadialDistance;
+        }
     }
 
     [Token(Token = "0x170006B5")]
@@ -110,7 +135,12 @@ public class GlobalFogProfile : FeatureProfile<GlobalFog>
     {
         [Token(Token = "0x60010F2")]
         [Address(RVA = "0x4B5E300", Offset = "0x4B5CD00", VA = "0x184B5E300")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060010F2 token=0x60010F2 RVA=0x4B5E300"); }
+        get
+        {
+            // Reimplemented token=0x060010F2 nativeRVA=0x4B5E300.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._heightFog;
+        }
     }
 
     [Token(Token = "0x170006B6")]
@@ -118,7 +148,12 @@ public class GlobalFogProfile : FeatureProfile<GlobalFog>
     {
         [Token(Token = "0x60010F3")]
         [Address(RVA = "0xCE5970", Offset = "0xCE4370", VA = "0x180CE5970")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060010F3 token=0x60010F3 RVA=0xCE5970"); }
+        get
+        {
+            // Reimplemented token=0x060010F3 nativeRVA=0xCE5970.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._height;
+        }
     }
 
     [Token(Token = "0x170006B7")]
@@ -126,7 +161,12 @@ public class GlobalFogProfile : FeatureProfile<GlobalFog>
     {
         [Token(Token = "0x60010F4")]
         [Address(RVA = "0x715F00", Offset = "0x714900", VA = "0x180715F00")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060010F4 token=0x60010F4 RVA=0x715F00"); }
+        get
+        {
+            // Reimplemented token=0x060010F4 nativeRVA=0x715F00.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._heightDensity;
+        }
     }
 
     [Token(Token = "0x170006B8")]
@@ -134,7 +174,12 @@ public class GlobalFogProfile : FeatureProfile<GlobalFog>
     {
         [Token(Token = "0x60010F5")]
         [Address(RVA = "0x715F20", Offset = "0x714920", VA = "0x180715F20")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060010F5 token=0x60010F5 RVA=0x715F20"); }
+        get
+        {
+            // Reimplemented token=0x060010F5 nativeRVA=0x715F20.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._startDistance;
+        }
     }
 
     [Token(Token = "0x60010F6")]

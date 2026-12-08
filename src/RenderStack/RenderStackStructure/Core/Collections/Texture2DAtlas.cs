@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -139,7 +139,12 @@ internal sealed class Texture2DAtlas : IDisposable
     {
         [Token(Token = "0x6001AA6")]
         [Address(RVA = "0x722750", Offset = "0x721150", VA = "0x180722750")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001AA6 token=0x6001AA6 RVA=0x722750"); }
+        get
+        {
+            // Reimplemented token=0x06001AA6 nativeRVA=0x722750.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._array;
+        }
     }
 
     [Token(Token = "0x1700096D")]
@@ -148,11 +153,21 @@ internal sealed class Texture2DAtlas : IDisposable
         [Token(Token = "0x6001AA7")]
         [Address(RVA = "0xFCDD40", Offset = "0xFCC740", VA = "0x180FCDD40")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001AA7 token=0x6001AA7 RVA=0xFCDD40"); }
+        get
+        {
+            // Reimplemented token=0x06001AA7 nativeRVA=0xFCDD40.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.MinMipLimit__BackingField;
+        }
         [Token(Token = "0x6001AA8")]
         [Address(RVA = "0xFCDD50", Offset = "0xFCC750", VA = "0x180FCDD50")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001AA8 token=0x6001AA8 RVA=0xFCDD50"); }
+        set
+        {
+            // Reimplemented token=0x06001AA8 nativeRVA=0xFCDD50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.MinMipLimit__BackingField = value;
+        }
     }
 
     [Token(Token = "0x6001AA9")]

@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "assembly": "RenderStack",
+  "status": "managed-verified",
+  "validationStatus": "passed",
+  "scope": "Eleven original RenderStack utility method bodies and the complete logical declarations of three selected types.",
+  "binary": {
+    "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+    "bytes": 129803232,
+    "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+  },
+  "metadata": {
+    "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+    "bytes": 26858220,
+    "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+  },
+  "nativeEvidence": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-utils-native.json",
+    "bytes": 153077,
+    "sha256": "a3ef5dfa5c1f9c30a562930efe41f45d22dd56294e001be2afa10edf402ac861"
+  },
+  "proofTool": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_utils_recovery.py",
+    "bytes": 10316,
+    "sha256": "fede14f58e3d1b7625b7b0c117afeea606d0ad7c59a088b0727c9a83617a2e26"
+  },
+  "methods": [
+    {
+      "originalToken": "0x0600125D",
+      "dummyToken": "0x0600125D",
+      "methodIndex": 122526,
+      "typeDefinitionIndex": 19709,
+      "declaringType": "RenderStackStructure.Utils.GpuCopyRangeBuilder",
+      "sourceFile": "RenderStackStructure/Utils/GpuCopyRangeBuilder.cs",
+      "method": "get_Ranges",
+      "signature": "[Address(RVA = \"0x747140\", Offset = \"0x745B40\", VA = \"0x180747140\")]\n        get",
+      "nativeRva": "0x747140",
+      "nativeBodies": [
+        {
+          "va": "0x180747140",
+          "rva": "0x747140",
+          "fileOffset": 7625536,
+          "endExclusive": "0x180747145",
+          "sha256": "01b97d2da374096b4359dfb781da44ea9eb61ba0541de9f2d557cfad9adef8d3"
+        }
+      ],
+      "body": "return _ranges;",
+      "sourceBodyTokensSha256": "cdde41dc85ceede4cbb2f401728504495b4712c6b8dc744d696eab6875847730",
+      "status": "managed-verified",
+      "behavior": "Return the existing ranges array without copying."
+    },
+    {
+      "originalToken": "0x0600125E",
+      "dummyToken": "0x0600125E",
+      "methodIndex": 122527,
+      "typeDefinitionIndex": 19709,
+      "declaringType": "RenderStackStructure.Utils.GpuCopyRangeBuilder",
+      "sourceFile": "RenderStackStructure/Utils/GpuCopyRangeBuilder.cs",
+      "method": "get_RangeCount",
+      "signature": "[Address(RVA = \"0x78F5F0\", Offset = \"0x78DFF0\", VA = \"0x18078F5F0\")]\n        get",
+      "nativeRva": "0x78F5F0",
+      "nativeBodies": [
+        {
+          "va": "0x18078F5F0",
+          "rva": "0x78F5F0",
+          "fileOffset": 7921648,
+          "endExclusive": "0x18078F5F4",
+          "sha256": "38058506e8e859d5be73a33baa621352c08ea01f2224ee170173253757193941"
+        }
+      ],
+      "body": "return _rangeCount;",
+      "sourceBodyTokensSha256": "cc519ee4ffbce0be102df5a29e2fbdbcaf05a098827309456a44e534bd780264",
+      "status": "managed-verified",
+      "behavior": "Read the number of flushed ranges."
+    },
+    {
+      "originalToken": "0x0600125F",
+      "dummyToken": "0x0600125F",
+      "methodIndex": 122528,
+      "typeDefinitionIndex": 19709,
+      "declaringType": "RenderStackStructure.Utils.GpuCopyRangeBuilder",
+      "sourceFile": "RenderStackStructure/Utils/GpuCopyRangeBuilder.cs",
+      "method": "get_GroupCount",
+      "signature": "[Address(RVA = \"0x7DDD20\", Offset = \"0x7DC720\", VA = \"0x1807DDD20\")]\n        get",
+      "nativeRva": "0x7DDD20",
+      "nativeBodies": [
+        {
+          "va": "0x1807DDD20",
+          "rva": "0x7DDD20",
+          "fileOffset": 8242976,
+          "endExclusive": "0x1807DDD24",
+          "sha256": "0b78473b3a56c63ff2a64431fb600078066cbe407d3dee7ea8fd7575bd7f82d5"
+        }
+      ],
+      "body": "return _groupCount;",
+      "sourceBodyTokensSha256": "547061403db9e5a15c847ff867a31c290c33d394aa2abed81b6f11b32f092beb",
+      "status": "managed-verified",
+      "behavior": "Read the accumulated dispatch group count."
+    },
+    {
+      "originalToken": "0x06001260",
+      "dummyToken": "0x06001260",
+      "methodIndex": 122529,
+      "typeDefinitionIndex": 19709,
+      "declaringType": "RenderStackStructure.Utils.GpuCopyRangeBuilder",
+      "sourceFile": "RenderStackStructure/Utils/GpuCopyRangeBuilder.cs",
+      "method": "Begin",
+      "signature": "[Address(RVA = \"0x4B73AB0\", Offset = \"0x4B724B0\", VA = \"0x184B73AB0\")]\n    public void Begin(int capacityHint)",
+      "nativeRva": "0x4B73AB0",
+      "nativeBodies": [
+        {
+          "va": "0x184B73AB0",
+          "rva": "0x4B73AB0",
+          "fileOffset": 79111344,
+          "endExclusive": "0x184B73AC1",
+          "sha256": "98c388a29810639bbed05e62497e0626ae57ff765bfed72d149fffdca334d793"
+        }
+      ],
+      "body": "_rangeCount = 0;\n_groupCount = 0;\n_runCount = 0;\nEnsureCapacity(capacityHint);",
+      "sourceBodyTokensSha256": "fdeae922a1aa700d5f6e2ca7485416fd817fd9a8dfaecafb0ab76154f8824c43",
+      "status": "managed-verified",
+      "behavior": "Reset flushed range/group counters and pending run count before ensuring the hinted array capacity; retain old slots and run starts."
+    },
+    {
+      "originalToken": "0x06001261",
+      "dummyToken": "0x06001261",
+      "methodIndex": 122530,
+      "typeDefinitionIndex": 19709,
+      "declaringType": "RenderStackStructure.Utils.GpuCopyRangeBuilder",
+      "sourceFile": "RenderStackStructure/Utils/GpuCopyRangeBuilder.cs",
+      "method": "AddRun",
+      "signature": "[Address(RVA = \"0x4B73AD0\", Offset = \"0x4B724D0\", VA = \"0x184B73AD0\")]\n    public void AddRun(int sourceStart, int destinationStart, int count)",
+      "nativeRva": "0x4B73AD0",
+      "nativeBodies": [
+        {
+          "va": "0x184B73AD0",
+          "rva": "0x4B73AD0",
+          "fileOffset": 79111376,
+          "endExclusive": "0x184B73B43",
+          "sha256": "d6a7f92aad0505163bf19ff092e5ab0e386d53dded3213f162b233345c8b7586"
+        }
+      ],
+      "body": "if (count <= 0)\n{\n    return;\n}\n\nif (_runCount > 0)\n{\n    if (unchecked(_runSourceStart + _runCount) != sourceStart || unchecked(_runDestinationStart + _runCount) != destinationStart)\n    {\n        Flush();\n        _runSourceStart = sourceStart;\n        _runDestinationStart = destinationStart;\n    }\n    _runCount = unchecked(_runCount + count);\n}\nelse\n{\n    _runSourceStart = sourceStart;\n    _runDestinationStart = destinationStart;\n    _runCount = count;\n}",
+      "sourceBodyTokensSha256": "083c3ecec612281fa5278a8a5ff4d59b7f0e375d9be6b7fac12af4c2dc04f6e0",
+      "status": "managed-verified",
+      "behavior": "Ignore nonpositive counts. Merge an existing positive run only when both source and destination are adjacent under int32 wrapping; otherwise flush first. Pending count addition wraps."
+    },
+    {
+      "originalToken": "0x06001262",
+      "dummyToken": "0x06001262",
+      "methodIndex": 122531,
+      "typeDefinitionIndex": 19709,
+      "declaringType": "RenderStackStructure.Utils.GpuCopyRangeBuilder",
+      "sourceFile": "RenderStackStructure/Utils/GpuCopyRangeBuilder.cs",
+      "method": "Flush",
+      "signature": "[Address(RVA = \"0x4B73B50\", Offset = \"0x4B72550\", VA = \"0x184B73B50\")]\n    public void Flush()",
+      "nativeRva": "0x4B73B50",
+      "nativeBodies": [
+        {
+          "va": "0x184B73B50",
+          "rva": "0x4B73B50",
+          "fileOffset": 79111504,
+          "endExclusive": "0x184B73B5F",
+          "sha256": "041c21aac6c79e3b6d3e9247eb1241fb477cca1a51b667a84de25ac904a500b9"
+        },
+        {
+          "va": "0x184B73BD6",
+          "rva": "0x4B73BD6",
+          "fileOffset": 79111638,
+          "endExclusive": "0x184B73BDC",
+          "sha256": "fcfdad643d7e1b61fdb6fc8c430aa608a3ce6cbf1fb149f881eca24dbf4a30cc"
+        },
+        {
+          "va": "0x184B73B5F",
+          "rva": "0x4B73B5F",
+          "fileOffset": 79111519,
+          "endExclusive": "0x184B73BD6",
+          "sha256": "d216a37798d6c9a77deca64a474e588634d14f5adf911761e4f5623e687502b5"
+        },
+        {
+          "va": "0x184B73BDC",
+          "rva": "0x4B73BDC",
+          "fileOffset": 79111644,
+          "endExclusive": "0x184B73BE8",
+          "sha256": "b99b272c13c40768dd6ebfc5e88b1bbeb7507b789b94bf93ea014e9dc83b3202"
+        }
+      ],
+      "body": "if (_runCount <= 0)\n{\n    return;\n}\n\nint groups = GpuCopyRange.GroupCount(_runCount);\nEnsureCapacity(unchecked(_rangeCount + 1));\n_ranges[_rangeCount++] = new GpuCopyRange(_runSourceStart, _runDestinationStart, _runCount, _groupCount);\n_groupCount = unchecked(_groupCount + groups);\n_runCount = 0;",
+      "sourceBodyTokensSha256": "e1edbd4b2e5e219f5b4cd4934057407d4fd386f24f7f61c640f1397c2588bffc",
+      "status": "managed-verified",
+      "behavior": "Ignore nonpositive pending runs. Compute signed rounded group count, ensure space, postincrement range count and write the range using the previous group start, then add groups and reset pending count."
+    },
+    {
+      "originalToken": "0x06001263",
+      "dummyToken": "0x06001263",
+      "methodIndex": 122532,
+      "typeDefinitionIndex": 19709,
+      "declaringType": "RenderStackStructure.Utils.GpuCopyRangeBuilder",
+      "sourceFile": "RenderStackStructure/Utils/GpuCopyRangeBuilder.cs",
+      "method": "EnsureCapacity",
+      "signature": "[Address(RVA = \"0x4B73BF0\", Offset = \"0x4B725F0\", VA = \"0x184B73BF0\")]\n    private void EnsureCapacity(int required)",
+      "nativeRva": "0x4B73BF0",
+      "nativeBodies": [
+        {
+          "va": "0x184B73BF0",
+          "rva": "0x4B73BF0",
+          "fileOffset": 79111664,
+          "endExclusive": "0x184B73C47",
+          "sha256": "abfb29679ac36fe6d4d94597dc970c34fd81b59388debcd685912a97ee96265d"
+        },
+        {
+          "va": "0x184B73D63",
+          "rva": "0x4B73D63",
+          "fileOffset": 79112035,
+          "endExclusive": "0x184B73D69",
+          "sha256": "bab4d91c24dad7522ff41124d3601367a9523518cd27f65459e51156aebdc40b"
+        },
+        {
+          "va": "0x184B73CFF",
+          "rva": "0x4B73CFF",
+          "fileOffset": 79111935,
+          "endExclusive": "0x184B73D0A",
+          "sha256": "904d39d900c713c6cca9e4ad1e9564bc3b63c15144d921194182b4dbdb5ab3a1"
+        },
+        {
+          "va": "0x184B73C47",
+          "rva": "0x4B73C47",
+          "fileOffset": 79111751,
+          "endExclusive": "0x184B73CFF",
+          "sha256": "e7723311d8e678588cf256ae27e72de18fb05d69b0ad3a8f2986ce9b9073234c"
+        },
+        {
+          "va": "0x184B73D69",
+          "rva": "0x4B73D69",
+          "fileOffset": 79112041,
+          "endExclusive": "0x184B73DB8",
+          "sha256": "c047e76a4c5a4959bfff8e55d1368654c6483c2864f21b0671d302fb53fd3713"
+        },
+        {
+          "va": "0x184B73D0A",
+          "rva": "0x4B73D0A",
+          "fileOffset": 79111946,
+          "endExclusive": "0x184B73D63",
+          "sha256": "3fdc7bab22319a8ad770fe0b77018ff9086e81af851c8f138829c8329176e455"
+        }
+      ],
+      "body": "if (_ranges.Length >= required)\n{\n    return;\n}\n\nint capacity = Math.Max(16, _ranges.Length);\nwhile (capacity < required)\n{\n    capacity = unchecked(capacity + capacity / 2);\n}\nArray.Resize(ref _ranges, capacity);",
+      "sourceBodyTokensSha256": "3d7c98ce04518f93e7dbce8f34b17256872353aafeeb0301ad507a25f5dc8a53",
+      "status": "managed-verified",
+      "behavior": "Read the current nonnull array length. If insufficient, choose at least sixteen and repeatedly grow by half with signed truncation and int32 wrapping; Array.Resize retains existing slots."
+    },
+    {
+      "originalToken": "0x06001264",
+      "dummyToken": "0x06001264",
+      "methodIndex": 122533,
+      "typeDefinitionIndex": 19709,
+      "declaringType": "RenderStackStructure.Utils.GpuCopyRangeBuilder",
+      "sourceFile": "RenderStackStructure/Utils/GpuCopyRangeBuilder.cs",
+      "method": ".ctor",
+      "signature": "[Address(RVA = \"0x4B73DC0\", Offset = \"0x4B727C0\", VA = \"0x184B73DC0\")]\n    public GpuCopyRangeBuilder()",
+      "nativeRva": "0x4B73DC0",
+      "nativeBodies": [
+        {
+          "va": "0x184B73DC0",
+          "rva": "0x4B73DC0",
+          "fileOffset": 79112128,
+          "endExclusive": "0x184B73E7D",
+          "sha256": "f047cbaa5a2cde9be7f6bfd4dce73c9522c9331e7b9c492ecaf0c62fea7bb9e2"
+        }
+      ],
+      "body": "_ranges = Array.Empty<GpuCopyRange>();",
+      "sourceBodyTokensSha256": "78af2f5bfca9a89fac8af6560570dfaf065e8988d036d10c0a26dab8cf8b47d0",
+      "status": "managed-verified",
+      "behavior": "Initialize the backing array with Array.Empty<GpuCopyRange>; all int fields retain zero initialization."
+    },
+    {
+      "originalToken": "0x0600128A",
+      "dummyToken": "0x0600128A",
+      "methodIndex": 122571,
+      "typeDefinitionIndex": 19718,
+      "declaringType": "RenderStackStructure.Utils.GpuCopyRange",
+      "sourceFile": "RenderStackStructure/Utils/GpuCopyRange.cs",
+      "method": ".ctor",
+      "signature": "[Address(RVA = \"0x9093A0\", Offset = \"0x907DA0\", VA = \"0x1809093A0\")]\n    public GpuCopyRange(int sourceStart, int destinationStart, int count, int groupStart)",
+      "nativeRva": "0x9093A0",
+      "nativeBodies": [
+        {
+          "va": "0x1809093A0",
+          "rva": "0x9093A0",
+          "fileOffset": 9469344,
+          "endExclusive": "0x1809093B2",
+          "sha256": "8eb08688033cc35069eb260ce715324abcc7f6b3da2f78479ca40892b15066ea"
+        }
+      ],
+      "body": "SourceStart = unchecked((uint)sourceStart);\nDestinationStart = unchecked((uint)destinationStart);\nCount = unchecked((uint)count);\nGroupStart = unchecked((uint)groupStart);",
+      "sourceBodyTokensSha256": "ee2ceb8548209daf343da922b5f1ef51f13ea5aa1af4c3b395834099c1321aa8",
+      "status": "managed-verified",
+      "behavior": "Store all four signed arguments as their unchecked uint32 bit patterns."
+    },
+    {
+      "originalToken": "0x0600128B",
+      "dummyToken": "0x0600128B",
+      "methodIndex": 122572,
+      "typeDefinitionIndex": 19718,
+      "declaringType": "RenderStackStructure.Utils.GpuCopyRange",
+      "sourceFile": "RenderStackStructure/Utils/GpuCopyRange.cs",
+      "method": "GroupCount",
+      "signature": "[Address(RVA = \"0x4B76510\", Offset = \"0x4B74F10\", VA = \"0x184B76510\")]\n    public static int GroupCount(int count)",
+      "nativeRva": "0x4B76510",
+      "nativeBodies": [
+        {
+          "va": "0x184B76510",
+          "rva": "0x4B76510",
+          "fileOffset": 79122192,
+          "endExclusive": "0x184B7651D",
+          "sha256": "458486ea6097798fbf08f350b0a854d0eed610539be9508a189bdd361124afcc"
+        }
+      ],
+      "body": "return unchecked(count + ItemsPerGroup - 1) / ItemsPerGroup;",
+      "sourceBodyTokensSha256": "5d002d21ae7dad53bf49462be3e3c18df48f82aefdc5404f773bd5d092afbb81",
+      "status": "managed-verified",
+      "behavior": "Return signed truncating division of unchecked(count + 63) by 64; overflow and negative inputs are preserved."
+    },
+    {
+      "originalToken": "0x0600128C",
+      "dummyToken": "0x0600128C",
+      "methodIndex": 122573,
+      "typeDefinitionIndex": 19719,
+      "declaringType": "RenderStackStructure.Utils.HaltonSeq",
+      "sourceFile": "RenderStackStructure/Utils/HaltonSeq.cs",
+      "method": "Get",
+      "signature": "[Address(RVA = \"0x4B76520\", Offset = \"0x4B74F20\", VA = \"0x184B76520\")]\n    public static float Get(int index, int radix)",
+      "nativeRva": "0x4B76520",
+      "nativeBodies": [
+        {
+          "va": "0x184B76520",
+          "rva": "0x4B76520",
+          "fileOffset": 79122208,
+          "endExclusive": "0x184B76573",
+          "sha256": "6b6f6820a5e1e68cc3250988ce2e61f2995a0f6251ac8351d56537eecfaf9c2b"
+        }
+      ],
+      "body": "float fraction = 1f / radix;\nfloat result = 0f;\nwhile (index > 0)\n{\n    int remainder = index % radix;\n    index /= radix;\n    float contribution = remainder * fraction;\n    fraction /= radix;\n    result += contribution;\n}\nreturn result;",
+      "sourceBodyTokensSha256": "f3bf7d39ab5d322cbccfb8c6b8f0f9b231eeeb2f1f699bf2a449cabc7aec2cb4",
+      "status": "managed-verified",
+      "behavior": "Compute a single-precision radical-inverse sample by signed division/remainder. Return positive zero for nonpositive indices. Positive index with radix zero reaches integer division; radix one does not terminate."
+    }
+  ],
+  "sourceFiles": [
+    {
+      "file": "RenderStackStructure/Utils/GpuCopyRange.cs",
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Utils\\GpuCopyRange.cs",
+      "bytes": 1789,
+      "sha256": "e502ab22057fb701811104b0b44d5ea2cb3b2a5f3306aa176a508b0d05b4d7fd"
+    },
+    {
+      "file": "RenderStackStructure/Utils/GpuCopyRangeBuilder.cs",
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Utils\\GpuCopyRangeBuilder.cs",
+      "bytes": 5035,
+      "sha256": "e504fbdb14ff65af7fed53dbaf18085f09d7ce536d1cd611a213a95dcc59b6ae"
+    },
+    {
+      "file": "RenderStackStructure/Utils/HaltonSeq.cs",
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Utils\\HaltonSeq.cs",
+      "bytes": 1012,
+      "sha256": "e43cff58699e7b4f707d4f0ec0f6997a89cdf336ccdf2116ce5954455904c1bd"
+    }
+  ],
+  "reviewedTypes": [
+    {
+      "declaringType": "RenderStackStructure.Utils.GpuCopyRangeBuilder",
+      "typeDefinitionIndex": 19709,
+      "originalTypeToken": "0x020002B5",
+      "fieldCount": 6,
+      "methodCount": 8,
+      "sourceFile": "RenderStackStructure/Utils/GpuCopyRangeBuilder.cs",
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.Utils.GpuCopyRange",
+      "typeDefinitionIndex": 19718,
+      "originalTypeToken": "0x020002BE",
+      "fieldCount": 5,
+      "methodCount": 2,
+      "sourceFile": "RenderStackStructure/Utils/GpuCopyRange.cs",
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.Utils.HaltonSeq",
+      "typeDefinitionIndex": 19719,
+      "originalTypeToken": "0x020002BF",
+      "fieldCount": 0,
+      "methodCount": 1,
+      "sourceFile": "RenderStackStructure/Utils/HaltonSeq.cs",
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    }
+  ],
+  "counts": {
+    "types": 3,
+    "fields": 11,
+    "methods": 11,
+    "unknownBodiesInSelectedTypes": 0
+  },
+  "managedVerification": {
+    "project": "tools/verify-renderstack-utils/VerifyRenderStackUtils.csproj",
+    "sourceFiles": [
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-utils\\VerifyRenderStackUtils.csproj",
+        "bytes": 1314,
+        "sha256": "502710e06293f78a8ccf4c2830d36b5575a9c41289a67ea9c6ca19599c4c8d8f"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-utils\\Program.cs",
+        "bytes": 9732,
+        "sha256": "e7654cc26510bc355824656fbfdb24c61bf4fa7d0662a671da653f9d623f541d"
+      }
+    ],
+    "runs": [
+      {
+        "configuration": "Release",
+        "checks": 2442,
+        "status": "passed",
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-utils\\final\\Release-verification.log",
+          "bytes": 42,
+          "sha256": "9d6c67535764a34c8ff0a7f45846ed01d4d97fdeb7079bd027753e63baafa6ac"
+        }
+      },
+      {
+        "configuration": "Debug",
+        "checks": 2442,
+        "status": "passed",
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-utils\\final\\Debug-verification.log",
+          "bytes": 42,
+          "sha256": "9d6c67535764a34c8ff0a7f45846ed01d4d97fdeb7079bd027753e63baafa6ac"
+        }
+      }
+    ],
+    "dependencyFixtures": "No engine fixtures. Actual recovered source links against the existing provenance-checked annotation reference."
+  },
+  "contractComparison": {
+    "status": "passed",
+    "types": 3,
+    "methods": 11,
+    "fields": 11,
+    "fieldOffsetsAndDefaultsChecked": 11,
+    "retainedContracts": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-utils\\final\\selected-contracts.json",
+      "bytes": 39157,
+      "sha256": "13ada549f7f7f3017465779a6aa0be9bcd75c4427945b289c95e55ec171f6db7"
+    },
+    "readerTemplate": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
+      "bytes": 3111,
+      "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad"
+    },
+    "derivedReader": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-utils\\final\\read-selected-contracts.ps1",
+      "bytes": 3279,
+      "sha256": "64ef73085f81e515a65bded656c6a2f8b4f2bb0e1b1677b0fd7eb2e2e1f40631"
+    }
+  },
+  "limitations": [
+    "Original client/native code was read as bytes and was never loaded or executed.",
+    "Focused managed checks execute the actual three recovered source files; the full RenderStack assembly is not compiled.",
+    "Native allocation exhaustion, capacity growth after int32 overflow and the nonterminating radix-one Halton case are retained but not executed.",
+    "Annotation metadata associates original tokens; physical tokens in the isolated verifier are assigned by its compiler."
+  ]
+}

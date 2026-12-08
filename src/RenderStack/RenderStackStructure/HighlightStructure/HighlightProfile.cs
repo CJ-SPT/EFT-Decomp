@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -46,7 +46,12 @@ public class HighlightProfile : FeatureProfile<Highlight>
     {
         [Token(Token = "0x6000D56")]
         [Address(RVA = "0x6C3750", Offset = "0x6C2150", VA = "0x1806C3750")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000D56 token=0x6000D56 RVA=0x6C3750"); }
+        get
+        {
+            // Reimplemented token=0x06000D56 nativeRVA=0x6C3750.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._overlay;
+        }
     }
 
     [Token(Token = "0x1700059C")]
@@ -54,7 +59,12 @@ public class HighlightProfile : FeatureProfile<Highlight>
     {
         [Token(Token = "0x6000D57")]
         [Address(RVA = "0xCE5970", Offset = "0xCE4370", VA = "0x180CE5970")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000D57 token=0x6000D57 RVA=0xCE5970"); }
+        get
+        {
+            // Reimplemented token=0x06000D57 nativeRVA=0xCE5970.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._lineWidth;
+        }
     }
 
     [Token(Token = "0x1700059D")]
@@ -70,7 +80,12 @@ public class HighlightProfile : FeatureProfile<Highlight>
     {
         [Token(Token = "0x6000D59")]
         [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000D59 token=0x6000D59 RVA=0x72C150"); }
+        get
+        {
+            // Reimplemented token=0x06000D59 nativeRVA=0x72C150.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shader;
+        }
     }
 
     [Token(Token = "0x1700059F")]
@@ -78,7 +93,12 @@ public class HighlightProfile : FeatureProfile<Highlight>
     {
         [Token(Token = "0x6000D5A")]
         [Address(RVA = "0x7397A0", Offset = "0x7381A0", VA = "0x1807397A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000D5A token=0x6000D5A RVA=0x7397A0"); }
+        get
+        {
+            // Reimplemented token=0x06000D5A nativeRVA=0x7397A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._injectionPoint;
+        }
     }
 
     [Token(Token = "0x6000D5B")]

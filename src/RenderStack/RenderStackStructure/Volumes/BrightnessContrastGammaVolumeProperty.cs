@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -79,7 +79,12 @@ public sealed class BrightnessContrastGammaVolumeProperty : RenderStackVolumePro
     {
         [Token(Token = "0x6000E1B")]
         [Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E1B token=0x6000E1B RVA=0x765DD0"); }
+        get
+        {
+            // Reimplemented token=0x06000E1B nativeRVA=0x765DD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._enabled;
+        }
     }
 
     [Token(Token = "0x170005E7")]
@@ -87,7 +92,12 @@ public sealed class BrightnessContrastGammaVolumeProperty : RenderStackVolumePro
     {
         [Token(Token = "0x6000E1C")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E1C token=0x6000E1C RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x06000E1C nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._brightness;
+        }
     }
 
     [Token(Token = "0x170005E8")]
@@ -95,7 +105,12 @@ public sealed class BrightnessContrastGammaVolumeProperty : RenderStackVolumePro
     {
         [Token(Token = "0x6000E1D")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E1D token=0x6000E1D RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x06000E1D nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._contrast;
+        }
     }
 
     [Token(Token = "0x170005E9")]
@@ -103,7 +118,12 @@ public sealed class BrightnessContrastGammaVolumeProperty : RenderStackVolumePro
     {
         [Token(Token = "0x6000E1E")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E1E token=0x6000E1E RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x06000E1E nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._gamma;
+        }
     }
 
     [Token(Token = "0x6000E1F")]

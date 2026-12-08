@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -46,11 +46,21 @@ public class DynamicValues
         [Token(Token = "0x6001106")]
         [Address(RVA = "0x8BBC40", Offset = "0x8BA640", VA = "0x1808BBC40")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001106 token=0x6001106 RVA=0x8BBC40"); }
+        get
+        {
+            // Reimplemented token=0x06001106 nativeRVA=0x8BBC40.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.IsNvEnabled__BackingField;
+        }
         [Token(Token = "0x6001107")]
         [Address(RVA = "0x9624D0", Offset = "0x960ED0", VA = "0x1809624D0")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001107 token=0x6001107 RVA=0x9624D0"); }
+        set
+        {
+            // Reimplemented token=0x06001107 nativeRVA=0x9624D0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.IsNvEnabled__BackingField = value;
+        }
     }
 
     [Token(Token = "0x6001108")]

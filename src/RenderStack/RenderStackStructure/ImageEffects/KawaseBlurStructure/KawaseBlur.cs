@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -57,11 +57,21 @@ public class KawaseBlur : IImageEffect
         [Token(Token = "0x60002B4")]
         [Address(RVA = "0x90B210", Offset = "0x909C10", VA = "0x18090B210", Slot = "4")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002B4 token=0x60002B4 RVA=0x90B210"); }
+        get
+        {
+            // Reimplemented token=0x060002B4 nativeRVA=0x90B210.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.IsEnabled__BackingField;
+        }
         [Token(Token = "0x60002B5")]
         [Address(RVA = "0x90B200", Offset = "0x909C00", VA = "0x18090B200", Slot = "5")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002B5 token=0x60002B5 RVA=0x90B200"); }
+        set
+        {
+            // Reimplemented token=0x060002B5 nativeRVA=0x90B200.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.IsEnabled__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000123")]
@@ -69,7 +79,12 @@ public class KawaseBlur : IImageEffect
     {
         [Token(Token = "0x60002B6")]
         [Address(RVA = "0x8B9A90", Offset = "0x8B8490", VA = "0x1808B9A90")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002B6 token=0x60002B6 RVA=0x8B9A90"); }
+        get
+        {
+            // Reimplemented token=0x060002B6 nativeRVA=0x8B9A90.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._intensity;
+        }
         [Token(Token = "0x60002B7")]
         [Address(RVA = "0x4A17A90", Offset = "0x4A16490", VA = "0x184A17A90")]
         set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002B7 token=0x60002B7 RVA=0x4A17A90"); }
@@ -80,7 +95,12 @@ public class KawaseBlur : IImageEffect
     {
         [Token(Token = "0x60002B8")]
         [Address(RVA = "0x8ADD10", Offset = "0x8AC710", VA = "0x1808ADD10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002B8 token=0x60002B8 RVA=0x8ADD10"); }
+        get
+        {
+            // Reimplemented token=0x060002B8 nativeRVA=0x8ADD10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._radius;
+        }
         [Token(Token = "0x60002B9")]
         [Address(RVA = "0x4A17AB0", Offset = "0x4A164B0", VA = "0x184A17AB0")]
         set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002B9 token=0x60002B9 RVA=0x4A17AB0"); }
@@ -91,7 +111,12 @@ public class KawaseBlur : IImageEffect
     {
         [Token(Token = "0x60002BA")]
         [Address(RVA = "0x8093C0", Offset = "0x807DC0", VA = "0x1808093C0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002BA token=0x60002BA RVA=0x8093C0"); }
+        get
+        {
+            // Reimplemented token=0x060002BA nativeRVA=0x8093C0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._iterations;
+        }
         [Token(Token = "0x60002BB")]
         [Address(RVA = "0x4A17AD0", Offset = "0x4A164D0", VA = "0x184A17AD0")]
         set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002BB token=0x60002BB RVA=0x4A17AD0"); }
@@ -102,7 +127,12 @@ public class KawaseBlur : IImageEffect
     {
         [Token(Token = "0x60002BC")]
         [Address(RVA = "0x70EAE0", Offset = "0x70D4E0", VA = "0x18070EAE0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002BC token=0x60002BC RVA=0x70EAE0"); }
+        get
+        {
+            // Reimplemented token=0x060002BC nativeRVA=0x70EAE0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._downsample;
+        }
         [Token(Token = "0x60002BD")]
         [Address(RVA = "0x4A17AF0", Offset = "0x4A164F0", VA = "0x184A17AF0")]
         set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002BD token=0x60002BD RVA=0x4A17AF0"); }

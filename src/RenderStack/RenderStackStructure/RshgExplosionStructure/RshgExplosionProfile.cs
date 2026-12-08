@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -54,7 +54,12 @@ public class RshgExplosionProfile : FeatureProfile<RshgExplosion>
     {
         [Token(Token = "0x6000A35")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000A35 token=0x6000A35 RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x06000A35 nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._material;
+        }
     }
 
     [Token(Token = "0x1700043A")]
@@ -62,7 +67,12 @@ public class RshgExplosionProfile : FeatureProfile<RshgExplosion>
     {
         [Token(Token = "0x6000A36")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000A36 token=0x6000A36 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x06000A36 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._injectionPoint;
+        }
     }
 
     [Token(Token = "0x1700043B")]
@@ -70,7 +80,12 @@ public class RshgExplosionProfile : FeatureProfile<RshgExplosion>
     {
         [Token(Token = "0x6000A37")]
         [Address(RVA = "0x7C63F0", Offset = "0x7C4DF0", VA = "0x1807C63F0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000A37 token=0x6000A37 RVA=0x7C63F0"); }
+        get
+        {
+            // Reimplemented token=0x06000A37 nativeRVA=0x7C63F0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._maxParticleCount;
+        }
     }
 
     [Token(Token = "0x1700043C")]
@@ -78,7 +93,12 @@ public class RshgExplosionProfile : FeatureProfile<RshgExplosion>
     {
         [Token(Token = "0x6000A38")]
         [Address(RVA = "0xCE5970", Offset = "0xCE4370", VA = "0x180CE5970")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000A38 token=0x6000A38 RVA=0xCE5970"); }
+        get
+        {
+            // Reimplemented token=0x06000A38 nativeRVA=0xCE5970.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._bloomDuration;
+        }
     }
 
     [Token(Token = "0x1700043D")]
@@ -86,7 +106,12 @@ public class RshgExplosionProfile : FeatureProfile<RshgExplosion>
     {
         [Token(Token = "0x6000A39")]
         [Address(RVA = "0x715F00", Offset = "0x714900", VA = "0x180715F00")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000A39 token=0x6000A39 RVA=0x715F00"); }
+        get
+        {
+            // Reimplemented token=0x06000A39 nativeRVA=0x715F00.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._edgeLifeTime;
+        }
     }
 
     [Token(Token = "0x1700043E")]
@@ -94,7 +119,12 @@ public class RshgExplosionProfile : FeatureProfile<RshgExplosion>
     {
         [Token(Token = "0x6000A3A")]
         [Address(RVA = "0x715F20", Offset = "0x714920", VA = "0x180715F20")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000A3A token=0x6000A3A RVA=0x715F20"); }
+        get
+        {
+            // Reimplemented token=0x06000A3A nativeRVA=0x715F20.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._innerParticleSizeMultiplier;
+        }
     }
 
     [Token(Token = "0x1700043F")]
@@ -102,7 +132,12 @@ public class RshgExplosionProfile : FeatureProfile<RshgExplosion>
     {
         [Token(Token = "0x6000A3B")]
         [Address(RVA = "0x715F40", Offset = "0x714940", VA = "0x180715F40")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000A3B token=0x6000A3B RVA=0x715F40"); }
+        get
+        {
+            // Reimplemented token=0x06000A3B nativeRVA=0x715F40.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._innerParticleCount;
+        }
     }
 
     [Token(Token = "0x6000A3C")]

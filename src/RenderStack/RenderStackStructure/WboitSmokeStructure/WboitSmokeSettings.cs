@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -234,7 +234,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x600068C")]
         [Address(RVA = "0x73EC80", Offset = "0x73D680", VA = "0x18073EC80")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600068C token=0x600068C RVA=0x73EC80"); }
+        get
+        {
+            // Reimplemented token=0x0600068C nativeRVA=0x73EC80.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._capacity;
+        }
     }
 
     [Token(Token = "0x170002C4")]
@@ -242,7 +247,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x600068D")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600068D token=0x600068D RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x0600068D nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._particleMaterial;
+        }
     }
 
     [Token(Token = "0x170002C5")]
@@ -250,7 +260,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x600068E")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600068E token=0x600068E RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x0600068E nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._compositeMaterial;
+        }
     }
 
     [Token(Token = "0x170002C6")]
@@ -258,7 +273,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x600068F")]
         [Address(RVA = "0x7397A0", Offset = "0x7381A0", VA = "0x1807397A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600068F token=0x600068F RVA=0x7397A0"); }
+        get
+        {
+            // Reimplemented token=0x0600068F nativeRVA=0x7397A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._lodLevels;
+        }
     }
 
     [Token(Token = "0x170002C7")]
@@ -266,7 +286,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x6000690")]
         [Address(RVA = "0xBE6A50", Offset = "0xBE5450", VA = "0x180BE6A50")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000690 token=0x6000690 RVA=0xBE6A50"); }
+        get
+        {
+            // Reimplemented token=0x06000690 nativeRVA=0xBE6A50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._renderScale;
+        }
     }
 
     [Token(Token = "0x170002C8")]
@@ -274,7 +299,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x6000691")]
         [Address(RVA = "0xBE6A60", Offset = "0xBE5460", VA = "0x180BE6A60")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000691 token=0x6000691 RVA=0xBE6A60"); }
+        get
+        {
+            // Reimplemented token=0x06000691 nativeRVA=0xBE6A60.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._useGraphicsSettingsScale;
+        }
     }
 
     [Token(Token = "0x170002C9")]
@@ -282,7 +312,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x6000692")]
         [Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000692 token=0x6000692 RVA=0x765DD0"); }
+        get
+        {
+            // Reimplemented token=0x06000692 nativeRVA=0x765DD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._cullingShader;
+        }
     }
 
     [Token(Token = "0x170002CA")]
@@ -290,7 +325,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x6000693")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000693 token=0x6000693 RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x06000693 nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._depthMinMaxShader;
+        }
     }
 
     [Token(Token = "0x170002CB")]
@@ -298,7 +338,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x6000694")]
         [Address(RVA = "0x14A1320", Offset = "0x149FD20", VA = "0x1814A1320")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000694 token=0x6000694 RVA=0x14A1320"); }
+        get
+        {
+            // Reimplemented token=0x06000694 nativeRVA=0x14A1320.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._rotationSpeedMin;
+        }
     }
 
     [Token(Token = "0x170002CC")]
@@ -306,7 +351,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x6000695")]
         [Address(RVA = "0x8813E0", Offset = "0x87FDE0", VA = "0x1808813E0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000695 token=0x6000695 RVA=0x8813E0"); }
+        get
+        {
+            // Reimplemented token=0x06000695 nativeRVA=0x8813E0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._rotationSpeedMax;
+        }
     }
 
     [Token(Token = "0x170002CD")]
@@ -314,7 +364,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x6000696")]
         [Address(RVA = "0x7298B0", Offset = "0x7282B0", VA = "0x1807298B0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000696 token=0x6000696 RVA=0x7298B0"); }
+        get
+        {
+            // Reimplemented token=0x06000696 nativeRVA=0x7298B0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._motionMode;
+        }
     }
 
     [Token(Token = "0x170002CE")]
@@ -322,7 +377,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x6000697")]
         [Address(RVA = "0x87D260", Offset = "0x87BC60", VA = "0x18087D260")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000697 token=0x6000697 RVA=0x87D260"); }
+        get
+        {
+            // Reimplemented token=0x06000697 nativeRVA=0x87D260.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._sizePulseOffset;
+        }
     }
 
     [Token(Token = "0x170002CF")]
@@ -330,7 +390,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x6000698")]
         [Address(RVA = "0x72C2D0", Offset = "0x72ACD0", VA = "0x18072C2D0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000698 token=0x6000698 RVA=0x72C2D0"); }
+        get
+        {
+            // Reimplemented token=0x06000698 nativeRVA=0x72C2D0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._sizePulseFrequency;
+        }
     }
 
     [Token(Token = "0x170002D0")]
@@ -370,7 +435,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x600069D")]
         [Address(RVA = "0x71BCE0", Offset = "0x71A6E0", VA = "0x18071BCE0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600069D token=0x600069D RVA=0x71BCE0"); }
+        get
+        {
+            // Reimplemented token=0x0600069D nativeRVA=0x71BCE0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._smokeAbsorptionScale;
+        }
     }
 
     [Token(Token = "0x170002D5")]
@@ -378,7 +448,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x600069E")]
         [Address(RVA = "0x71BCF0", Offset = "0x71A6F0", VA = "0x18071BCF0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600069E token=0x600069E RVA=0x71BCF0"); }
+        get
+        {
+            // Reimplemented token=0x0600069E nativeRVA=0x71BCF0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._smokeAbsorptionStrength;
+        }
     }
 
     [Token(Token = "0x170002D6")]
@@ -386,7 +461,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x600069F")]
         [Address(RVA = "0xBE6AB0", Offset = "0xBE54B0", VA = "0x180BE6AB0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600069F token=0x600069F RVA=0xBE6AB0"); }
+        get
+        {
+            // Reimplemented token=0x0600069F nativeRVA=0xBE6AB0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._smokeAlphaClip;
+        }
     }
 
     [Token(Token = "0x170002D7")]
@@ -394,7 +474,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x60006A0")]
         [Address(RVA = "0xBE6AC0", Offset = "0xBE54C0", VA = "0x180BE6AC0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060006A0 token=0x60006A0 RVA=0xBE6AC0"); }
+        get
+        {
+            // Reimplemented token=0x060006A0 nativeRVA=0xBE6AC0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._smokeDepthRejectBias;
+        }
     }
 
     [Token(Token = "0x170002D8")]
@@ -402,7 +487,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x60006A1")]
         [Address(RVA = "0xA6F990", Offset = "0xA6E390", VA = "0x180A6F990")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060006A1 token=0x60006A1 RVA=0xA6F990"); }
+        get
+        {
+            // Reimplemented token=0x060006A1 nativeRVA=0xA6F990.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._nearDepthFadeMin;
+        }
     }
 
     [Token(Token = "0x170002D9")]
@@ -410,7 +500,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x60006A2")]
         [Address(RVA = "0xBE6AD0", Offset = "0xBE54D0", VA = "0x180BE6AD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060006A2 token=0x60006A2 RVA=0xBE6AD0"); }
+        get
+        {
+            // Reimplemented token=0x060006A2 nativeRVA=0xBE6AD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._nearDepthFadeMax;
+        }
     }
 
     [Token(Token = "0x170002DA")]
@@ -418,7 +513,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x60006A3")]
         [Address(RVA = "0xBE6AE0", Offset = "0xBE54E0", VA = "0x180BE6AE0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060006A3 token=0x60006A3 RVA=0xBE6AE0"); }
+        get
+        {
+            // Reimplemented token=0x060006A3 nativeRVA=0xBE6AE0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._nearDepthFadeIntensity;
+        }
     }
 
     [Token(Token = "0x170002DB")]
@@ -426,7 +526,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x60006A4")]
         [Address(RVA = "0xBE6AF0", Offset = "0xBE54F0", VA = "0x180BE6AF0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060006A4 token=0x60006A4 RVA=0xBE6AF0"); }
+        get
+        {
+            // Reimplemented token=0x060006A4 nativeRVA=0xBE6AF0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._foregroundDepthBias;
+        }
     }
 
     [Token(Token = "0x170002DC")]
@@ -434,7 +539,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x60006A5")]
         [Address(RVA = "0xBE6B00", Offset = "0xBE5500", VA = "0x180BE6B00")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060006A5 token=0x60006A5 RVA=0xBE6B00"); }
+        get
+        {
+            // Reimplemented token=0x060006A5 nativeRVA=0xBE6B00.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._foregroundDepthFade;
+        }
     }
 
     [Token(Token = "0x170002DD")]
@@ -442,7 +552,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x60006A6")]
         [Address(RVA = "0x8612B0", Offset = "0x85FCB0", VA = "0x1808612B0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060006A6 token=0x60006A6 RVA=0x8612B0"); }
+        get
+        {
+            // Reimplemented token=0x060006A6 nativeRVA=0x8612B0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._foregroundOcclusionStrength;
+        }
     }
 
     [Token(Token = "0x170002DE")]
@@ -450,7 +565,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x60006A7")]
         [Address(RVA = "0x8094C0", Offset = "0x807EC0", VA = "0x1808094C0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060006A7 token=0x60006A7 RVA=0x8094C0"); }
+        get
+        {
+            // Reimplemented token=0x060006A7 nativeRVA=0x8094C0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._depthMinMaxThreshold;
+        }
     }
 
     [Token(Token = "0x170002DF")]
@@ -458,7 +578,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x60006A8")]
         [Address(RVA = "0xBE6B10", Offset = "0xBE5510", VA = "0x180BE6B10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060006A8 token=0x60006A8 RVA=0xBE6B10"); }
+        get
+        {
+            // Reimplemented token=0x060006A8 nativeRVA=0xBE6B10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._depthEdgeStart;
+        }
     }
 
     [Token(Token = "0x170002E0")]
@@ -466,7 +591,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x60006A9")]
         [Address(RVA = "0x87D750", Offset = "0x87C150", VA = "0x18087D750")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060006A9 token=0x60006A9 RVA=0x87D750"); }
+        get
+        {
+            // Reimplemented token=0x060006A9 nativeRVA=0x87D750.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._depthEdgeEnd;
+        }
     }
 
     [Token(Token = "0x170002E1")]
@@ -474,7 +604,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x60006AA")]
         [Address(RVA = "0x884CB0", Offset = "0x8836B0", VA = "0x180884CB0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060006AA token=0x60006AA RVA=0x884CB0"); }
+        get
+        {
+            // Reimplemented token=0x060006AA nativeRVA=0x884CB0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._depthContourBias;
+        }
     }
 
     [Token(Token = "0x170002E2")]
@@ -482,7 +617,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x60006AB")]
         [Address(RVA = "0x927B30", Offset = "0x926530", VA = "0x180927B30")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060006AB token=0x60006AB RVA=0x927B30"); }
+        get
+        {
+            // Reimplemented token=0x060006AB nativeRVA=0x927B30.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._cullingSpeed;
+        }
     }
 
     [Token(Token = "0x170002E3")]
@@ -490,7 +630,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x60006AC")]
         [Address(RVA = "0x927B40", Offset = "0x926540", VA = "0x180927B40")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060006AC token=0x60006AC RVA=0x927B40"); }
+        get
+        {
+            // Reimplemented token=0x060006AC nativeRVA=0x927B40.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._volumeDepthCullRatio;
+        }
     }
 
     [Token(Token = "0x170002E4")]
@@ -498,7 +643,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x60006AD")]
         [Address(RVA = "0xBE6B20", Offset = "0xBE5520", VA = "0x180BE6B20")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060006AD token=0x60006AD RVA=0xBE6B20"); }
+        get
+        {
+            // Reimplemented token=0x060006AD nativeRVA=0xBE6B20.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._volumeDepthCullOffset;
+        }
     }
 
     [Token(Token = "0x170002E5")]
@@ -506,7 +656,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x60006AE")]
         [Address(RVA = "0xBE6AA0", Offset = "0xBE54A0", VA = "0x180BE6AA0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060006AE token=0x60006AE RVA=0xBE6AA0"); }
+        get
+        {
+            // Reimplemented token=0x060006AE nativeRVA=0xBE6AA0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._occlusionBias;
+        }
     }
 
     [Token(Token = "0x170002E6")]
@@ -514,7 +669,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x60006AF")]
         [Address(RVA = "0x78D420", Offset = "0x78BE20", VA = "0x18078D420")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060006AF token=0x60006AF RVA=0x78D420"); }
+        get
+        {
+            // Reimplemented token=0x060006AF nativeRVA=0x78D420.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._occlusionMaxFactor;
+        }
     }
 
     [Token(Token = "0x170002E7")]
@@ -522,7 +682,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x60006B0")]
         [Address(RVA = "0x715F00", Offset = "0x714900", VA = "0x180715F00")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060006B0 token=0x60006B0 RVA=0x715F00"); }
+        get
+        {
+            // Reimplemented token=0x060006B0 nativeRVA=0x715F00.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._particleSize;
+        }
     }
 
     [Token(Token = "0x170002E8")]
@@ -530,7 +695,12 @@ public class WboitSmokeSettings : ScriptableObject
     {
         [Token(Token = "0x60006B1")]
         [Address(RVA = "0x715F20", Offset = "0x714920", VA = "0x180715F20")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060006B1 token=0x60006B1 RVA=0x715F20"); }
+        get
+        {
+            // Reimplemented token=0x060006B1 nativeRVA=0x715F20.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._fadeoutDuration;
+        }
     }
 
     [Token(Token = "0x60006B2")]

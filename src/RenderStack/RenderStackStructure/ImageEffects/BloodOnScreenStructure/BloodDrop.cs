@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -43,11 +43,21 @@ public class BloodDrop
         [Token(Token = "0x6000555")]
         [Address(RVA = "0x871A50", Offset = "0x870450", VA = "0x180871A50")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000555 token=0x6000555 RVA=0x871A50"); }
+        get
+        {
+            // Reimplemented token=0x06000555 nativeRVA=0x871A50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.DropNumber__BackingField;
+        }
         [Token(Token = "0x6000556")]
         [Address(RVA = "0x871A60", Offset = "0x870460", VA = "0x180871A60")]
         [CompilerGenerated]
-        private set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000556 token=0x6000556 RVA=0x871A60"); }
+        private set
+        {
+            // Reimplemented token=0x06000556 nativeRVA=0x871A60.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.DropNumber__BackingField = value;
+        }
     }
 
     [Token(Token = "0x6000557")]

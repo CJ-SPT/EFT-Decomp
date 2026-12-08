@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -34,7 +34,12 @@ public abstract class DetailBakeData : ScriptableObject, ISerializationCallbackR
     {
         [Token(Token = "0x60012AF")]
         [Address(RVA = "0x78F5F0", Offset = "0x78DFF0", VA = "0x18078F5F0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060012AF token=0x60012AF RVA=0x78F5F0"); }
+        get
+        {
+            // Reimplemented token=0x060012AF nativeRVA=0x78F5F0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._prototypeCount;
+        }
     }
 
     [Token(Token = "0x17000746")]
@@ -58,7 +63,12 @@ public abstract class DetailBakeData : ScriptableObject, ISerializationCallbackR
     {
         [Token(Token = "0x60012B2")]
         [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060012B2 token=0x60012B2 RVA=0x72C150"); }
+        get
+        {
+            // Reimplemented token=0x060012B2 nativeRVA=0x72C150.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._bytes;
+        }
     }
 
     [Token(Token = "0x17000749")]
@@ -66,7 +76,12 @@ public abstract class DetailBakeData : ScriptableObject, ISerializationCallbackR
     {
         [Token(Token = "0x60012B3")]
         [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060012B3 token=0x60012B3 RVA=0x72C150"); }
+        get
+        {
+            // Reimplemented token=0x060012B3 nativeRVA=0x72C150.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._bytes;
+        }
     }
 
     [Token(Token = "0x60012B4")]

@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// Reviewed RenderStack volume-parameter behavior reconstructed from matching native artifacts.
+// See evidence/renderstack-volumes-recovery.json for provenance and verification limits.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -26,13 +26,19 @@ internal readonly struct VolumePropertyMask
     [Address(RVA = "0x149F2A0", Offset = "0x149DCA0", VA = "0x18149F2A0")]
     public VolumePropertyMask(uint @override, uint add, uint discrete = 0u)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001000 token=0x6001000 RVA=0x149F2A0");
+        // Reimplemented token=0x06001000; native variants in evidence/renderstack-volumes-native.json.
+        // Evidence: evidence/renderstack-volumes-recovery.json.
+        Override = @override;
+        Add = add;
+        Discrete = discrete;
     }
 
     [Token(Token = "0x6001001")]
     [Address(RVA = "0x4B4E3E0", Offset = "0x4B4CDE0", VA = "0x184B4E3E0")]
     public static VolumePropertyMask operator |(VolumePropertyMask left, VolumePropertyMask right)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001001 token=0x6001001 RVA=0x4B4E3E0");
+        // Reimplemented token=0x06001001; native variants in evidence/renderstack-volumes-native.json.
+        // Evidence: evidence/renderstack-volumes-recovery.json.
+        return new VolumePropertyMask(left.Override | right.Override, left.Add | right.Add, left.Discrete | right.Discrete);
     }
 }

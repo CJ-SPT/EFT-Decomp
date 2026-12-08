@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -261,7 +261,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x600057E")]
         [Address(RVA = "0x8BCB50", Offset = "0x8BB550", VA = "0x1808BCB50")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600057E token=0x600057E RVA=0x8BCB50"); }
+        get
+        {
+            // Reimplemented token=0x0600057E nativeRVA=0x8BCB50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._bloodColorValue;
+        }
     }
 
     [Token(Token = "0x17000256")]
@@ -269,7 +274,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x600057F")]
         [Address(RVA = "0x8E9200", Offset = "0x8E7C00", VA = "0x1808E9200")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600057F token=0x600057F RVA=0x8E9200"); }
+        get
+        {
+            // Reimplemented token=0x0600057F nativeRVA=0x8E9200.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._refraction;
+        }
     }
 
     [Token(Token = "0x17000257")]
@@ -277,7 +287,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x6000580")]
         [Address(RVA = "0x7C63F0", Offset = "0x7C4DF0", VA = "0x1807C63F0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000580 token=0x6000580 RVA=0x7C63F0"); }
+        get
+        {
+            // Reimplemented token=0x06000580 nativeRVA=0x7C63F0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._downsamplingCount;
+        }
     }
 
     [Token(Token = "0x17000258")]
@@ -285,7 +300,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x6000581")]
         [Address(RVA = "0xCE5970", Offset = "0xCE4370", VA = "0x180CE5970")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000581 token=0x6000581 RVA=0xCE5970"); }
+        get
+        {
+            // Reimplemented token=0x06000581 nativeRVA=0xCE5970.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._maxBloodTime;
+        }
     }
 
     [Token(Token = "0x17000259")]
@@ -293,7 +313,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x6000582")]
         [Address(RVA = "0x871A70", Offset = "0x870470", VA = "0x180871A70")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000582 token=0x6000582 RVA=0x871A70"); }
+        get
+        {
+            // Reimplemented token=0x06000582 nativeRVA=0x871A70.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._initialBloodDrops;
+        }
     }
 
     [Token(Token = "0x1700025A")]
@@ -309,7 +334,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x6000584")]
         [Address(RVA = "0x7226E0", Offset = "0x7210E0", VA = "0x1807226E0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000584 token=0x6000584 RVA=0x7226E0"); }
+        get
+        {
+            // Reimplemented token=0x06000584 nativeRVA=0x7226E0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._blurShader;
+        }
     }
 
     [Token(Token = "0x1700025C")]
@@ -317,7 +347,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x6000585")]
         [Address(RVA = "0x722750", Offset = "0x721150", VA = "0x180722750")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000585 token=0x6000585 RVA=0x722750"); }
+        get
+        {
+            // Reimplemented token=0x06000585 nativeRVA=0x722750.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._vignetteShader;
+        }
     }
 
     [Token(Token = "0x1700025D")]
@@ -325,7 +360,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x6000586")]
         [Address(RVA = "0x7227C0", Offset = "0x7211C0", VA = "0x1807227C0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000586 token=0x6000586 RVA=0x7227C0"); }
+        get
+        {
+            // Reimplemented token=0x06000586 nativeRVA=0x7227C0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._bloodShader;
+        }
     }
 
     [Token(Token = "0x1700025E")]
@@ -333,7 +373,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x6000587")]
         [Address(RVA = "0x722830", Offset = "0x721230", VA = "0x180722830")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000587 token=0x6000587 RVA=0x722830"); }
+        get
+        {
+            // Reimplemented token=0x06000587 nativeRVA=0x722830.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._blitMaterial;
+        }
     }
 
     [Token(Token = "0x1700025F")]
@@ -341,7 +386,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x6000588")]
         [Address(RVA = "0x6F3AD0", Offset = "0x6F24D0", VA = "0x1806F3AD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000588 token=0x6000588 RVA=0x6F3AD0"); }
+        get
+        {
+            // Reimplemented token=0x06000588 nativeRVA=0x6F3AD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._fadeoutMat;
+        }
     }
 
     [Token(Token = "0x17000260")]
@@ -349,7 +399,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x6000589")]
         [Address(RVA = "0x722900", Offset = "0x721300", VA = "0x180722900")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000589 token=0x6000589 RVA=0x722900"); }
+        get
+        {
+            // Reimplemented token=0x06000589 nativeRVA=0x722900.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._bloodDropMaterial;
+        }
     }
 
     [Token(Token = "0x17000261")]
@@ -357,7 +412,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x600058A")]
         [Address(RVA = "0xBAC3F0", Offset = "0xBAADF0", VA = "0x180BAC3F0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600058A token=0x600058A RVA=0xBAC3F0"); }
+        get
+        {
+            // Reimplemented token=0x0600058A nativeRVA=0xBAC3F0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._renderTextureDimension;
+        }
     }
 
     [Token(Token = "0x17000262")]
@@ -437,7 +497,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x6000594")]
         [Address(RVA = "0xFCDAD0", Offset = "0xFCC4D0", VA = "0x180FCDAD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000594 token=0x6000594 RVA=0xFCDAD0"); }
+        get
+        {
+            // Reimplemented token=0x06000594 nativeRVA=0xFCDAD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._offGlassScaleMultiplier;
+        }
     }
 
     [Token(Token = "0x1700026C")]
@@ -445,7 +510,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x6000595")]
         [Address(RVA = "0x1526BE0", Offset = "0x15255E0", VA = "0x181526BE0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000595 token=0x6000595 RVA=0x1526BE0"); }
+        get
+        {
+            // Reimplemented token=0x06000595 nativeRVA=0x1526BE0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._offGlassLifetimeMultiplier;
+        }
     }
 
     [Token(Token = "0x1700026D")]
@@ -453,7 +523,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x6000596")]
         [Address(RVA = "0x729A50", Offset = "0x728450", VA = "0x180729A50")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000596 token=0x6000596 RVA=0x729A50"); }
+        get
+        {
+            // Reimplemented token=0x06000596 nativeRVA=0x729A50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._mode;
+        }
     }
 
     [Token(Token = "0x1700026E")]
@@ -461,7 +536,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x6000597")]
         [Address(RVA = "0x12BED50", Offset = "0x12BD750", VA = "0x1812BED50")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000597 token=0x6000597 RVA=0x12BED50"); }
+        get
+        {
+            // Reimplemented token=0x06000597 nativeRVA=0x12BED50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._inputMinL;
+        }
     }
 
     [Token(Token = "0x1700026F")]
@@ -469,7 +549,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x6000598")]
         [Address(RVA = "0x1A9A4F0", Offset = "0x1A98EF0", VA = "0x181A9A4F0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000598 token=0x6000598 RVA=0x1A9A4F0"); }
+        get
+        {
+            // Reimplemented token=0x06000598 nativeRVA=0x1A9A4F0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._inputMaxL;
+        }
     }
 
     [Token(Token = "0x17000270")]
@@ -477,7 +562,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x6000599")]
         [Address(RVA = "0xFCDAE0", Offset = "0xFCC4E0", VA = "0x180FCDAE0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000599 token=0x6000599 RVA=0xFCDAE0"); }
+        get
+        {
+            // Reimplemented token=0x06000599 nativeRVA=0xFCDAE0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._inputGammaL;
+        }
     }
 
     [Token(Token = "0x17000271")]
@@ -485,7 +575,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x600059A")]
         [Address(RVA = "0xFCDAF0", Offset = "0xFCC4F0", VA = "0x180FCDAF0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600059A token=0x600059A RVA=0xFCDAF0"); }
+        get
+        {
+            // Reimplemented token=0x0600059A nativeRVA=0xFCDAF0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._inputMinR;
+        }
     }
 
     [Token(Token = "0x17000272")]
@@ -493,7 +588,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x600059B")]
         [Address(RVA = "0xFCDB40", Offset = "0xFCC540", VA = "0x180FCDB40")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600059B token=0x600059B RVA=0xFCDB40"); }
+        get
+        {
+            // Reimplemented token=0x0600059B nativeRVA=0xFCDB40.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._inputMaxR;
+        }
     }
 
     [Token(Token = "0x17000273")]
@@ -501,7 +601,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x600059C")]
         [Address(RVA = "0x861620", Offset = "0x860020", VA = "0x180861620")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600059C token=0x600059C RVA=0x861620"); }
+        get
+        {
+            // Reimplemented token=0x0600059C nativeRVA=0x861620.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._inputGammaR;
+        }
     }
 
     [Token(Token = "0x17000274")]
@@ -509,7 +614,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x600059D")]
         [Address(RVA = "0xFCDB50", Offset = "0xFCC550", VA = "0x180FCDB50")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600059D token=0x600059D RVA=0xFCDB50"); }
+        get
+        {
+            // Reimplemented token=0x0600059D nativeRVA=0xFCDB50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._inputMinG;
+        }
     }
 
     [Token(Token = "0x17000275")]
@@ -517,7 +627,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x600059E")]
         [Address(RVA = "0x1D42270", Offset = "0x1D40C70", VA = "0x181D42270")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600059E token=0x600059E RVA=0x1D42270"); }
+        get
+        {
+            // Reimplemented token=0x0600059E nativeRVA=0x1D42270.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._inputMaxG;
+        }
     }
 
     [Token(Token = "0x17000276")]
@@ -525,7 +640,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x600059F")]
         [Address(RVA = "0xE20260", Offset = "0xE1EC60", VA = "0x180E20260")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600059F token=0x600059F RVA=0xE20260"); }
+        get
+        {
+            // Reimplemented token=0x0600059F nativeRVA=0xE20260.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._inputGammaG;
+        }
     }
 
     [Token(Token = "0x17000277")]
@@ -533,7 +653,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x60005A0")]
         [Address(RVA = "0x776870", Offset = "0x775270", VA = "0x180776870")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060005A0 token=0x60005A0 RVA=0x776870"); }
+        get
+        {
+            // Reimplemented token=0x060005A0 nativeRVA=0x776870.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._inputMinB;
+        }
     }
 
     [Token(Token = "0x17000278")]
@@ -541,7 +666,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x60005A1")]
         [Address(RVA = "0xBE6B40", Offset = "0xBE5540", VA = "0x180BE6B40")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060005A1 token=0x60005A1 RVA=0xBE6B40"); }
+        get
+        {
+            // Reimplemented token=0x060005A1 nativeRVA=0xBE6B40.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._inputMaxB;
+        }
     }
 
     [Token(Token = "0x17000279")]
@@ -549,7 +679,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x60005A2")]
         [Address(RVA = "0x702D80", Offset = "0x701780", VA = "0x180702D80")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060005A2 token=0x60005A2 RVA=0x702D80"); }
+        get
+        {
+            // Reimplemented token=0x060005A2 nativeRVA=0x702D80.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._inputGammaB;
+        }
     }
 
     [Token(Token = "0x1700027A")]
@@ -557,7 +692,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x60005A3")]
         [Address(RVA = "0x702D90", Offset = "0x701790", VA = "0x180702D90")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060005A3 token=0x60005A3 RVA=0x702D90"); }
+        get
+        {
+            // Reimplemented token=0x060005A3 nativeRVA=0x702D90.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._outputMinL;
+        }
     }
 
     [Token(Token = "0x1700027B")]
@@ -565,7 +705,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x60005A4")]
         [Address(RVA = "0x13AA180", Offset = "0x13A8B80", VA = "0x1813AA180")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060005A4 token=0x60005A4 RVA=0x13AA180"); }
+        get
+        {
+            // Reimplemented token=0x060005A4 nativeRVA=0x13AA180.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._outputMaxL;
+        }
     }
 
     [Token(Token = "0x1700027C")]
@@ -573,7 +718,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x60005A5")]
         [Address(RVA = "0x16FEA40", Offset = "0x16FD440", VA = "0x1816FEA40")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060005A5 token=0x60005A5 RVA=0x16FEA40"); }
+        get
+        {
+            // Reimplemented token=0x060005A5 nativeRVA=0x16FEA40.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._outputMinR;
+        }
     }
 
     [Token(Token = "0x1700027D")]
@@ -581,7 +731,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x60005A6")]
         [Address(RVA = "0x1E33A90", Offset = "0x1E32490", VA = "0x181E33A90")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060005A6 token=0x60005A6 RVA=0x1E33A90"); }
+        get
+        {
+            // Reimplemented token=0x060005A6 nativeRVA=0x1E33A90.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._outputMaxR;
+        }
     }
 
     [Token(Token = "0x1700027E")]
@@ -589,7 +744,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x60005A7")]
         [Address(RVA = "0x17873A0", Offset = "0x1785DA0", VA = "0x1817873A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060005A7 token=0x60005A7 RVA=0x17873A0"); }
+        get
+        {
+            // Reimplemented token=0x060005A7 nativeRVA=0x17873A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._outputMinG;
+        }
     }
 
     [Token(Token = "0x1700027F")]
@@ -597,7 +757,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x60005A8")]
         [Address(RVA = "0x4AAE310", Offset = "0x4AACD10", VA = "0x184AAE310")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060005A8 token=0x60005A8 RVA=0x4AAE310"); }
+        get
+        {
+            // Reimplemented token=0x060005A8 nativeRVA=0x4AAE310.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._outputMaxG;
+        }
     }
 
     [Token(Token = "0x17000280")]
@@ -605,7 +770,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x60005A9")]
         [Address(RVA = "0x1B88790", Offset = "0x1B87190", VA = "0x181B88790")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060005A9 token=0x60005A9 RVA=0x1B88790"); }
+        get
+        {
+            // Reimplemented token=0x060005A9 nativeRVA=0x1B88790.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._outputMinB;
+        }
     }
 
     [Token(Token = "0x17000281")]
@@ -613,7 +783,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x60005AA")]
         [Address(RVA = "0x1EB0930", Offset = "0x1EAF330", VA = "0x181EB0930")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060005AA token=0x60005AA RVA=0x1EB0930"); }
+        get
+        {
+            // Reimplemented token=0x060005AA nativeRVA=0x1EB0930.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._outputMaxB;
+        }
     }
 
     [Token(Token = "0x17000282")]
@@ -629,7 +804,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x60005AC")]
         [Address(RVA = "0x140A750", Offset = "0x1409150", VA = "0x18140A750")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060005AC token=0x60005AC RVA=0x140A750"); }
+        get
+        {
+            // Reimplemented token=0x060005AC nativeRVA=0x140A750.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._sharpness;
+        }
     }
 
     [Token(Token = "0x17000284")]
@@ -637,7 +817,12 @@ public class BloodOnScreenProfile : ImageEffectProfile<BloodOnScreen>
     {
         [Token(Token = "0x60005AD")]
         [Address(RVA = "0x4AAE340", Offset = "0x4AACD40", VA = "0x184AAE340")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060005AD token=0x60005AD RVA=0x4AAE340"); }
+        get
+        {
+            // Reimplemented token=0x060005AD nativeRVA=0x4AAE340.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._darkness;
+        }
     }
 
     [Token(Token = "0x60005AE")]

@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -60,7 +60,12 @@ public class BrightnessContrastGammaProfile : ImageEffectProfile<BrightnessContr
     {
         [Token(Token = "0x6000030")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000030 token=0x6000030 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x06000030 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shader;
+        }
     }
 
     [Token(Token = "0x17000012")]
@@ -68,7 +73,12 @@ public class BrightnessContrastGammaProfile : ImageEffectProfile<BrightnessContr
     {
         [Token(Token = "0x6000031")]
         [Address(RVA = "0x8AF510", Offset = "0x8ADF10", VA = "0x1808AF510")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000031 token=0x6000031 RVA=0x8AF510"); }
+        get
+        {
+            // Reimplemented token=0x06000031 nativeRVA=0x8AF510.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._brightness;
+        }
     }
 
     [Token(Token = "0x17000013")]
@@ -76,7 +86,12 @@ public class BrightnessContrastGammaProfile : ImageEffectProfile<BrightnessContr
     {
         [Token(Token = "0x6000032")]
         [Address(RVA = "0xCE5970", Offset = "0xCE4370", VA = "0x180CE5970")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000032 token=0x6000032 RVA=0xCE5970"); }
+        get
+        {
+            // Reimplemented token=0x06000032 nativeRVA=0xCE5970.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._contrast;
+        }
     }
 
     [Token(Token = "0x17000014")]
@@ -84,7 +99,12 @@ public class BrightnessContrastGammaProfile : ImageEffectProfile<BrightnessContr
     {
         [Token(Token = "0x6000033")]
         [Address(RVA = "0x715F00", Offset = "0x714900", VA = "0x180715F00")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000033 token=0x6000033 RVA=0x715F00"); }
+        get
+        {
+            // Reimplemented token=0x06000033 nativeRVA=0x715F00.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._redCoeff;
+        }
     }
 
     [Token(Token = "0x17000015")]
@@ -92,7 +112,12 @@ public class BrightnessContrastGammaProfile : ImageEffectProfile<BrightnessContr
     {
         [Token(Token = "0x6000034")]
         [Address(RVA = "0x715F20", Offset = "0x714920", VA = "0x180715F20")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000034 token=0x6000034 RVA=0x715F20"); }
+        get
+        {
+            // Reimplemented token=0x06000034 nativeRVA=0x715F20.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._greenCoeff;
+        }
     }
 
     [Token(Token = "0x17000016")]
@@ -100,7 +125,12 @@ public class BrightnessContrastGammaProfile : ImageEffectProfile<BrightnessContr
     {
         [Token(Token = "0x6000035")]
         [Address(RVA = "0x715F40", Offset = "0x714940", VA = "0x180715F40")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000035 token=0x6000035 RVA=0x715F40"); }
+        get
+        {
+            // Reimplemented token=0x06000035 nativeRVA=0x715F40.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._blueCoeff;
+        }
     }
 
     [Token(Token = "0x17000017")]
@@ -108,7 +138,12 @@ public class BrightnessContrastGammaProfile : ImageEffectProfile<BrightnessContr
     {
         [Token(Token = "0x6000036")]
         [Address(RVA = "0xE16DA0", Offset = "0xE157A0", VA = "0x180E16DA0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000036 token=0x6000036 RVA=0xE16DA0"); }
+        get
+        {
+            // Reimplemented token=0x06000036 nativeRVA=0xE16DA0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._gamma;
+        }
     }
 
     [Token(Token = "0x6000037")]

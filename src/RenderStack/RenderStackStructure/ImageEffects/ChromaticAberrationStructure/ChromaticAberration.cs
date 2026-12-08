@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -48,7 +48,12 @@ public class ChromaticAberration : IImageEffect
     {
         [Token(Token = "0x6000513")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000513 token=0x6000513 RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x06000513 nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._value;
+        }
     }
 
     [Token(Token = "0x17000233")]
@@ -68,11 +73,21 @@ public class ChromaticAberration : IImageEffect
         [Token(Token = "0x6000516")]
         [Address(RVA = "0x75EB90", Offset = "0x75D590", VA = "0x18075EB90")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000516 token=0x6000516 RVA=0x75EB90"); }
+        get
+        {
+            // Reimplemented token=0x06000516 nativeRVA=0x75EB90.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Aniso__BackingField;
+        }
         [Token(Token = "0x6000517")]
         [Address(RVA = "0x75EBA0", Offset = "0x75D5A0", VA = "0x18075EBA0")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000517 token=0x6000517 RVA=0x75EBA0"); }
+        set
+        {
+            // Reimplemented token=0x06000517 nativeRVA=0x75EBA0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.Aniso__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000235")]

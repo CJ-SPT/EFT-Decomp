@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -143,7 +143,12 @@ public sealed class DetailsProfile : FeatureProfile<Details>
     {
         [Token(Token = "0x600144A")]
         [Address(RVA = "0x7229D0", Offset = "0x7213D0", VA = "0x1807229D0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600144A token=0x600144A RVA=0x7229D0"); }
+        get
+        {
+            // Reimplemented token=0x0600144A nativeRVA=0x7229D0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._resources;
+        }
     }
 
     [Token(Token = "0x170007B4")]
@@ -151,7 +156,12 @@ public sealed class DetailsProfile : FeatureProfile<Details>
     {
         [Token(Token = "0x600144B")]
         [Address(RVA = "0x7397A0", Offset = "0x7381A0", VA = "0x1807397A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600144B token=0x600144B RVA=0x7397A0"); }
+        get
+        {
+            // Reimplemented token=0x0600144B nativeRVA=0x7397A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._wind;
+        }
     }
 
     [Token(Token = "0x170007B5")]
@@ -191,7 +201,12 @@ public sealed class DetailsProfile : FeatureProfile<Details>
     {
         [Token(Token = "0x6001450")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001450 token=0x6001450 RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x06001450 nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._drawPoint;
+        }
     }
 
     [Token(Token = "0x170007BA")]
@@ -199,7 +214,12 @@ public sealed class DetailsProfile : FeatureProfile<Details>
     {
         [Token(Token = "0x6001451")]
         [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001451 token=0x6001451 RVA=0x72C150"); }
+        get
+        {
+            // Reimplemented token=0x06001451 nativeRVA=0x72C150.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._motionPoint;
+        }
     }
 
     [Token(Token = "0x170007BB")]
@@ -207,7 +227,12 @@ public sealed class DetailsProfile : FeatureProfile<Details>
     {
         [Token(Token = "0x6001452")]
         [Address(RVA = "0x6C3750", Offset = "0x6C2150", VA = "0x1806C3750")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001452 token=0x6001452 RVA=0x6C3750"); }
+        get
+        {
+            // Reimplemented token=0x06001452 nativeRVA=0x6C3750.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._castShadows;
+        }
     }
 
     [Token(Token = "0x170007BC")]
@@ -215,7 +240,12 @@ public sealed class DetailsProfile : FeatureProfile<Details>
     {
         [Token(Token = "0x6001453")]
         [Address(RVA = "0x8CD1E0", Offset = "0x8CBBE0", VA = "0x1808CD1E0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001453 token=0x6001453 RVA=0x8CD1E0"); }
+        get
+        {
+            // Reimplemented token=0x06001453 nativeRVA=0x8CD1E0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shadowDistance;
+        }
     }
 
     [Token(Token = "0x170007BD")]
@@ -231,7 +261,12 @@ public sealed class DetailsProfile : FeatureProfile<Details>
     {
         [Token(Token = "0x6001455")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001455 token=0x6001455 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x06001455 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shadowCameraType;
+        }
     }
 
     [Token(Token = "0x170007BF")]
@@ -239,7 +274,12 @@ public sealed class DetailsProfile : FeatureProfile<Details>
     {
         [Token(Token = "0x6001456")]
         [Address(RVA = "0x718780", Offset = "0x717180", VA = "0x180718780")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001456 token=0x6001456 RVA=0x718780"); }
+        get
+        {
+            // Reimplemented token=0x06001456 nativeRVA=0x718780.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._streamingCameraType;
+        }
     }
 
     [Token(Token = "0x170007C0")]
@@ -271,7 +311,12 @@ public sealed class DetailsProfile : FeatureProfile<Details>
     {
         [Token(Token = "0x600145A")]
         [Address(RVA = "0x1271520", Offset = "0x126FF20", VA = "0x181271520")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600145A token=0x600145A RVA=0x1271520"); }
+        get
+        {
+            // Reimplemented token=0x0600145A nativeRVA=0x1271520.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._streaming;
+        }
     }
 
     [Token(Token = "0x170007C4")]
@@ -287,7 +332,12 @@ public sealed class DetailsProfile : FeatureProfile<Details>
     {
         [Token(Token = "0x600145C")]
         [Address(RVA = "0xBE6AF0", Offset = "0xBE54F0", VA = "0x180BE6AF0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600145C token=0x600145C RVA=0xBE6AF0"); }
+        get
+        {
+            // Reimplemented token=0x0600145C nativeRVA=0xBE6AF0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._unloadRadiusMultiplier;
+        }
     }
 
     [Token(Token = "0x170007C6")]
@@ -295,7 +345,12 @@ public sealed class DetailsProfile : FeatureProfile<Details>
     {
         [Token(Token = "0x600145D")]
         [Address(RVA = "0xBAC3F0", Offset = "0xBAADF0", VA = "0x180BAC3F0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600145D token=0x600145D RVA=0xBAC3F0"); }
+        get
+        {
+            // Reimplemented token=0x0600145D nativeRVA=0xBAC3F0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._uploadLimit;
+        }
     }
 
     [Token(Token = "0x170007C7")]
@@ -303,7 +358,12 @@ public sealed class DetailsProfile : FeatureProfile<Details>
     {
         [Token(Token = "0x600145E")]
         [Address(RVA = "0xE486A0", Offset = "0xE470A0", VA = "0x180E486A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600145E token=0x600145E RVA=0xE486A0"); }
+        get
+        {
+            // Reimplemented token=0x0600145E nativeRVA=0xE486A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._compactionDoubleBuffer;
+        }
     }
 
     [Token(Token = "0x170007C8")]
@@ -311,7 +371,12 @@ public sealed class DetailsProfile : FeatureProfile<Details>
     {
         [Token(Token = "0x600145F")]
         [Address(RVA = "0xBE6AC0", Offset = "0xBE54C0", VA = "0x180BE6AC0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600145F token=0x600145F RVA=0xBE6AC0"); }
+        get
+        {
+            // Reimplemented token=0x0600145F nativeRVA=0xBE6AC0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._occlusionBias;
+        }
     }
 
     [Token(Token = "0x170007C9")]
@@ -319,7 +384,12 @@ public sealed class DetailsProfile : FeatureProfile<Details>
     {
         [Token(Token = "0x6001460")]
         [Address(RVA = "0xA6F990", Offset = "0xA6E390", VA = "0x180A6F990")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001460 token=0x6001460 RVA=0xA6F990"); }
+        get
+        {
+            // Reimplemented token=0x06001460 nativeRVA=0xA6F990.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._trampleRadius;
+        }
     }
 
     [Token(Token = "0x170007CA")]

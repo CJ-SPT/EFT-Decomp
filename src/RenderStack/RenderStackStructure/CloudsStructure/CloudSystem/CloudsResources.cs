@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -68,11 +68,21 @@ internal sealed class CloudsResources : IDisposable
             [Token(Token = "0x60016C6")]
             [Address(RVA = "0x8093C0", Offset = "0x807DC0", VA = "0x1808093C0")]
             [CompilerGenerated]
-            get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060016C6 token=0x60016C6 RVA=0x8093C0"); }
+            get
+            {
+                // Reimplemented token=0x060016C6 nativeRVA=0x8093C0.
+                // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+                return this.CloudTextureWidth__BackingField;
+            }
             [Token(Token = "0x60016C7")]
             [Address(RVA = "0x8093D0", Offset = "0x807DD0", VA = "0x1808093D0")]
             [CompilerGenerated]
-            private set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060016C7 token=0x60016C7 RVA=0x8093D0"); }
+            private set
+            {
+                // Reimplemented token=0x060016C7 nativeRVA=0x8093D0.
+                // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+                this.CloudTextureWidth__BackingField = value;
+            }
         }
 
         [Token(Token = "0x1700086C")]
@@ -81,11 +91,21 @@ internal sealed class CloudsResources : IDisposable
             [Token(Token = "0x60016C8")]
             [Address(RVA = "0x70EAE0", Offset = "0x70D4E0", VA = "0x18070EAE0")]
             [CompilerGenerated]
-            get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060016C8 token=0x60016C8 RVA=0x70EAE0"); }
+            get
+            {
+                // Reimplemented token=0x060016C8 nativeRVA=0x70EAE0.
+                // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+                return this.CloudTextureHeight__BackingField;
+            }
             [Token(Token = "0x60016C9")]
             [Address(RVA = "0x871A40", Offset = "0x870440", VA = "0x180871A40")]
             [CompilerGenerated]
-            private set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060016C9 token=0x60016C9 RVA=0x871A40"); }
+            private set
+            {
+                // Reimplemented token=0x060016C9 nativeRVA=0x871A40.
+                // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+                this.CloudTextureHeight__BackingField = value;
+            }
         }
 
         [Token(Token = "0x1700086D")]
@@ -94,11 +114,21 @@ internal sealed class CloudsResources : IDisposable
             [Token(Token = "0x60016CA")]
             [Address(RVA = "0x75EB90", Offset = "0x75D590", VA = "0x18075EB90")]
             [CompilerGenerated]
-            get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060016CA token=0x60016CA RVA=0x75EB90"); }
+            get
+            {
+                // Reimplemented token=0x060016CA nativeRVA=0x75EB90.
+                // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+                return this.CloudShadowsResolution__BackingField;
+            }
             [Token(Token = "0x60016CB")]
             [Address(RVA = "0x75EBA0", Offset = "0x75D5A0", VA = "0x18075EBA0")]
             [CompilerGenerated]
-            private set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060016CB token=0x60016CB RVA=0x75EBA0"); }
+            private set
+            {
+                // Reimplemented token=0x060016CB nativeRVA=0x75EBA0.
+                // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+                this.CloudShadowsResolution__BackingField = value;
+            }
         }
 
         [Token(Token = "0x1700086E")]
@@ -107,7 +137,12 @@ internal sealed class CloudsResources : IDisposable
             [Token(Token = "0x60016CC")]
             [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
             [CompilerGenerated]
-            get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060016CC token=0x60016CC RVA=0x78C440"); }
+            get
+            {
+                // Reimplemented token=0x060016CC nativeRVA=0x78C440.
+                // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+                return this.CloudTexture__BackingField;
+            }
             [Token(Token = "0x60016CD")]
             [Address(RVA = "0x7D5EE0", Offset = "0x7D48E0", VA = "0x1807D5EE0")]
             [CompilerGenerated]
@@ -120,7 +155,12 @@ internal sealed class CloudsResources : IDisposable
             [Token(Token = "0x60016CE")]
             [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
             [CompilerGenerated]
-            get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060016CE token=0x60016CE RVA=0x72C150"); }
+            get
+            {
+                // Reimplemented token=0x060016CE nativeRVA=0x72C150.
+                // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+                return this.CloudShadows__BackingField;
+            }
             [Token(Token = "0x60016CF")]
             [Address(RVA = "0x72C160", Offset = "0x72AB60", VA = "0x18072C160")]
             [CompilerGenerated]
@@ -270,7 +310,12 @@ internal sealed class CloudsResources : IDisposable
     {
         [Token(Token = "0x6001698")]
         [Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001698 token=0x6001698 RVA=0x765DD0"); }
+        get
+        {
+            // Reimplemented token=0x06001698 nativeRVA=0x765DD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._ambientBuffer;
+        }
     }
 
     [Token(Token = "0x17000848")]
@@ -278,7 +323,12 @@ internal sealed class CloudsResources : IDisposable
     {
         [Token(Token = "0x6001699")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001699 token=0x6001699 RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x06001699 nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._settings;
+        }
     }
 
     [Token(Token = "0x17000849")]
@@ -286,7 +336,12 @@ internal sealed class CloudsResources : IDisposable
     {
         [Token(Token = "0x600169A")]
         [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600169A token=0x600169A RVA=0x72C150"); }
+        get
+        {
+            // Reimplemented token=0x0600169A nativeRVA=0x72C150.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._sun;
+        }
     }
 
     [Token(Token = "0x1700084A")]
@@ -294,7 +349,12 @@ internal sealed class CloudsResources : IDisposable
     {
         [Token(Token = "0x600169B")]
         [Address(RVA = "0x756830", Offset = "0x755230", VA = "0x180756830")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600169B token=0x600169B RVA=0x756830"); }
+        get
+        {
+            // Reimplemented token=0x0600169B nativeRVA=0x756830.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._hasSun;
+        }
     }
 
     [Token(Token = "0x1700084B")]
@@ -302,7 +362,12 @@ internal sealed class CloudsResources : IDisposable
     {
         [Token(Token = "0x600169C")]
         [Address(RVA = "0x8AB140", Offset = "0x8A9B40", VA = "0x1808AB140")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600169C token=0x600169C RVA=0x8AB140"); }
+        get
+        {
+            // Reimplemented token=0x0600169C nativeRVA=0x8AB140.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._canContribute;
+        }
     }
 
     [Token(Token = "0x1700084C")]
@@ -310,7 +375,12 @@ internal sealed class CloudsResources : IDisposable
     {
         [Token(Token = "0x600169D")]
         [Address(RVA = "0xCCD1F0", Offset = "0xCCBBF0", VA = "0x180CCD1F0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600169D token=0x600169D RVA=0xCCD1F0"); }
+        get
+        {
+            // Reimplemented token=0x0600169D nativeRVA=0xCCD1F0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._scrollFactor;
+        }
     }
 
     [Token(Token = "0x1700084D")]
@@ -318,7 +388,12 @@ internal sealed class CloudsResources : IDisposable
     {
         [Token(Token = "0x600169E")]
         [Address(RVA = "0x7226E0", Offset = "0x7210E0", VA = "0x1807226E0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600169E token=0x600169E RVA=0x7226E0"); }
+        get
+        {
+            // Reimplemented token=0x0600169E nativeRVA=0x7226E0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._cloudMap;
+        }
     }
 
     [Token(Token = "0x1700084E")]
@@ -422,7 +497,12 @@ internal sealed class CloudsResources : IDisposable
     {
         [Token(Token = "0x60016AB")]
         [Address(RVA = "0x729C30", Offset = "0x728630", VA = "0x180729C30")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060016AB token=0x60016AB RVA=0x729C30"); }
+        get
+        {
+            // Reimplemented token=0x060016AB nativeRVA=0x729C30.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._resourceHash;
+        }
     }
 
     [Token(Token = "0x1700085B")]
@@ -430,7 +510,12 @@ internal sealed class CloudsResources : IDisposable
     {
         [Token(Token = "0x60016AC")]
         [Address(RVA = "0x729C50", Offset = "0x728650", VA = "0x180729C50")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060016AC token=0x60016AC RVA=0x729C50"); }
+        get
+        {
+            // Reimplemented token=0x060016AC nativeRVA=0x729C50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._textureHash;
+        }
     }
 
     [Token(Token = "0x1700085C")]
@@ -438,7 +523,12 @@ internal sealed class CloudsResources : IDisposable
     {
         [Token(Token = "0x60016AD")]
         [Address(RVA = "0x729C70", Offset = "0x728670", VA = "0x180729C70")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060016AD token=0x60016AD RVA=0x729C70"); }
+        get
+        {
+            // Reimplemented token=0x060016AD nativeRVA=0x729C70.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shadowHash;
+        }
     }
 
     [Token(Token = "0x1700085D")]
@@ -446,7 +536,12 @@ internal sealed class CloudsResources : IDisposable
     {
         [Token(Token = "0x60016AE")]
         [Address(RVA = "0x729C90", Offset = "0x728690", VA = "0x180729C90")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060016AE token=0x60016AE RVA=0x729C90"); }
+        get
+        {
+            // Reimplemented token=0x060016AE nativeRVA=0x729C90.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._materialHash;
+        }
     }
 
     [Token(Token = "0x1700085E")]
@@ -454,7 +549,12 @@ internal sealed class CloudsResources : IDisposable
     {
         [Token(Token = "0x60016AF")]
         [Address(RVA = "0x729CB0", Offset = "0x7286B0", VA = "0x180729CB0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060016AF token=0x60016AF RVA=0x729CB0"); }
+        get
+        {
+            // Reimplemented token=0x060016AF nativeRVA=0x729CB0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._flowHash;
+        }
     }
 
     [Token(Token = "0x1700085F")]
@@ -462,7 +562,12 @@ internal sealed class CloudsResources : IDisposable
     {
         [Token(Token = "0x60016B0")]
         [Address(RVA = "0x729CD0", Offset = "0x7286D0", VA = "0x180729CD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060016B0 token=0x60016B0 RVA=0x729CD0"); }
+        get
+        {
+            // Reimplemented token=0x060016B0 nativeRVA=0x729CD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._cameraCommandHash;
+        }
     }
 
     [Token(Token = "0x17000860")]
@@ -534,7 +639,12 @@ internal sealed class CloudsResources : IDisposable
     {
         [Token(Token = "0x60016B9")]
         [Address(RVA = "0x747140", Offset = "0x745B40", VA = "0x180747140")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060016B9 token=0x60016B9 RVA=0x747140"); }
+        get
+        {
+            // Reimplemented token=0x060016B9 nativeRVA=0x747140.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._cloudLayerMaterial;
+        }
     }
 
     [Token(Token = "0x17000869")]

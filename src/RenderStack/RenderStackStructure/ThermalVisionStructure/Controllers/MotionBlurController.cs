@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -40,11 +40,21 @@ public class MotionBlurController
         [Token(Token = "0x60008C1")]
         [Address(RVA = "0x6C3750", Offset = "0x6C2150", VA = "0x1806C3750")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060008C1 token=0x60008C1 RVA=0x6C3750"); }
+        get
+        {
+            // Reimplemented token=0x060008C1 nativeRVA=0x6C3750.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.IsNeedClear__BackingField;
+        }
         [Token(Token = "0x60008C2")]
         [Address(RVA = "0x6C3760", Offset = "0x6C2160", VA = "0x1806C3760")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060008C2 token=0x60008C2 RVA=0x6C3760"); }
+        set
+        {
+            // Reimplemented token=0x060008C2 nativeRVA=0x6C3760.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.IsNeedClear__BackingField = value;
+        }
     }
 
     [Token(Token = "0x60008C3")]

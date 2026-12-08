@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -109,11 +109,21 @@ public class NightVision : IImageEffect
         [Token(Token = "0x600028A")]
         [Address(RVA = "0x8AB140", Offset = "0x8A9B40", VA = "0x1808AB140")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600028A token=0x600028A RVA=0x8AB140"); }
+        get
+        {
+            // Reimplemented token=0x0600028A nativeRVA=0x8AB140.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.UseNoise__BackingField;
+        }
         [Token(Token = "0x600028B")]
         [Address(RVA = "0x8AB150", Offset = "0x8A9B50", VA = "0x1808AB150")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600028B token=0x600028B RVA=0x8AB150"); }
+        set
+        {
+            // Reimplemented token=0x0600028B nativeRVA=0x8AB150.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.UseNoise__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000117")]
@@ -122,11 +132,21 @@ public class NightVision : IImageEffect
         [Token(Token = "0x600028C")]
         [Address(RVA = "0xE16DA0", Offset = "0xE157A0", VA = "0x180E16DA0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600028C token=0x600028C RVA=0xE16DA0"); }
+        get
+        {
+            // Reimplemented token=0x0600028C nativeRVA=0xE16DA0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.NoiseScale__BackingField;
+        }
         [Token(Token = "0x600028D")]
         [Address(RVA = "0xE16DB0", Offset = "0xE157B0", VA = "0x180E16DB0")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600028D token=0x600028D RVA=0xE16DB0"); }
+        set
+        {
+            // Reimplemented token=0x0600028D nativeRVA=0xE16DB0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.NoiseScale__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000118")]
@@ -135,11 +155,21 @@ public class NightVision : IImageEffect
         [Token(Token = "0x600028E")]
         [Address(RVA = "0xCCD1F0", Offset = "0xCCBBF0", VA = "0x180CCD1F0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600028E token=0x600028E RVA=0xCCD1F0"); }
+        get
+        {
+            // Reimplemented token=0x0600028E nativeRVA=0xCCD1F0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Intensity__BackingField;
+        }
         [Token(Token = "0x600028F")]
         [Address(RVA = "0xE16DC0", Offset = "0xE157C0", VA = "0x180E16DC0")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600028F token=0x600028F RVA=0xE16DC0"); }
+        set
+        {
+            // Reimplemented token=0x0600028F nativeRVA=0xE16DC0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.Intensity__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000119")]
@@ -148,11 +178,21 @@ public class NightVision : IImageEffect
         [Token(Token = "0x6000290")]
         [Address(RVA = "0xE486D0", Offset = "0xE470D0", VA = "0x180E486D0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000290 token=0x6000290 RVA=0xE486D0"); }
+        get
+        {
+            // Reimplemented token=0x06000290 nativeRVA=0xE486D0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.NoiseIntensity__BackingField;
+        }
         [Token(Token = "0x6000291")]
         [Address(RVA = "0xE486E0", Offset = "0xE470E0", VA = "0x180E486E0")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000291 token=0x6000291 RVA=0xE486E0"); }
+        set
+        {
+            // Reimplemented token=0x06000291 nativeRVA=0xE486E0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.NoiseIntensity__BackingField = value;
+        }
     }
 
     [Token(Token = "0x1700011A")]
@@ -173,7 +213,12 @@ public class NightVision : IImageEffect
     {
         [Token(Token = "0x6000294")]
         [Address(RVA = "0x756830", Offset = "0x755230", VA = "0x180756830", Slot = "4")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000294 token=0x6000294 RVA=0x756830"); }
+        get
+        {
+            // Reimplemented token=0x06000294 nativeRVA=0x756830.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._isEnabled;
+        }
         [Token(Token = "0x6000295")]
         [Address(RVA = "0x4A15750", Offset = "0x4A14150", VA = "0x184A15750", Slot = "5")]
         set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000295 token=0x6000295 RVA=0x4A15750"); }

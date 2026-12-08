@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -70,7 +70,12 @@ public class RenderStackVolume : MonoBehaviour
     {
         [Token(Token = "0x6000F1F")]
         [Address(RVA = "0x6C3680", Offset = "0x6C2080", VA = "0x1806C3680", Slot = "4")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000F1F token=0x6000F1F RVA=0x6C3680"); }
+        get
+        {
+            // Reimplemented token=0x06000F1F nativeRVA=0x6C3680.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return false;
+        }
     }
 
     [Token(Token = "0x1700064E")]
@@ -86,7 +91,12 @@ public class RenderStackVolume : MonoBehaviour
     {
         [Token(Token = "0x6000F21")]
         [Address(RVA = "0x75EB90", Offset = "0x75D590", VA = "0x18075EB90")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000F21 token=0x6000F21 RVA=0x75EB90"); }
+        get
+        {
+            // Reimplemented token=0x06000F21 nativeRVA=0x75EB90.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._priority;
+        }
         [Token(Token = "0x6000F22")]
         [Address(RVA = "0x4B44990", Offset = "0x4B43390", VA = "0x184B44990")]
         set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000F22 token=0x6000F22 RVA=0x4B44990"); }
@@ -105,7 +115,12 @@ public class RenderStackVolume : MonoBehaviour
     {
         [Token(Token = "0x6000F24")]
         [Address(RVA = "0x746A10", Offset = "0x745410", VA = "0x180746A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000F24 token=0x6000F24 RVA=0x746A10"); }
+        get
+        {
+            // Reimplemented token=0x06000F24 nativeRVA=0x746A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return true;
+        }
     }
 
     [Token(Token = "0x14000012")]

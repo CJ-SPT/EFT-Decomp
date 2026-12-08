@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -35,7 +35,12 @@ public class DoubleVisionProfile : ImageEffectProfile<DoubleVision>
     {
         [Token(Token = "0x6000404")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000404 token=0x6000404 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x06000404 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shader;
+        }
     }
 
     [Token(Token = "0x170001BC")]
@@ -51,7 +56,12 @@ public class DoubleVisionProfile : ImageEffectProfile<DoubleVision>
     {
         [Token(Token = "0x6000406")]
         [Address(RVA = "0x715F00", Offset = "0x714900", VA = "0x180715F00")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000406 token=0x6000406 RVA=0x715F00"); }
+        get
+        {
+            // Reimplemented token=0x06000406 nativeRVA=0x715F00.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._amount;
+        }
     }
 
     [Token(Token = "0x6000407")]

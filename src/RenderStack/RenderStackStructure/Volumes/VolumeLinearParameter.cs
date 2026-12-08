@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// Reviewed RenderStack volume-parameter behavior reconstructed from matching native artifacts.
+// See evidence/renderstack-volumes-recovery.json for provenance and verification limits.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -31,50 +31,84 @@ public abstract class VolumeLinearParameter<T> : VolumeParameter<T>
         public override float Scale
         {
             [Token(Token = "0x6000FE2")]
-            get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FE2 token=0x6000FE2 RVA=unavailable"); }
+            get
+            {
+                // Reimplemented token=0x06000FE2; native variants in evidence/renderstack-volumes-native.json.
+                // Evidence: evidence/renderstack-volumes-recovery.json.
+                return _scale;
+            }
         }
 
         [Token(Token = "0x6000FE3")]
         public LinearState(VolumeLinearParameter<T> parameter)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FE3 token=0x6000FE3 RVA=unavailable");
+            // Reimplemented token=0x06000FE3; native variants in evidence/renderstack-volumes-native.json.
+            // Evidence: evidence/renderstack-volumes-recovery.json.
+            _scale = 1f;
+            _parameter = parameter;
         }
 
         [Token(Token = "0x6000FE4")]
         public override void Reset()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FE4 token=0x6000FE4 RVA=unavailable");
+            // Reimplemented token=0x06000FE4; native variants in evidence/renderstack-volumes-native.json.
+            // Evidence: evidence/renderstack-volumes-recovery.json.
+            base.Reset();
+            _scale = 1f;
+            _offset = default;
         }
 
         [Token(Token = "0x6000FE5")]
         protected override void Accumulate(VolumeParameter parameter, float opacity, bool add)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FE5 token=0x6000FE5 RVA=unavailable");
+            // Reimplemented token=0x06000FE5; native variants in evidence/renderstack-volumes-native.json.
+            // Evidence: evidence/renderstack-volumes-recovery.json.
+            Vector4 value = _parameter.Pack(((VolumeParameter<T>)parameter).Value);
+            if (add)
+            {
+                _offset = value * opacity + _offset;
+            }
+            else
+            {
+                float remaining = 1f - opacity;
+                _scale = remaining * _scale;
+                _offset = value * opacity + _offset * remaining;
+            }
         }
 
         [Token(Token = "0x6000FE6")]
         public override T Resolve(T baseline)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FE6 token=0x6000FE6 RVA=unavailable");
+            // Reimplemented token=0x06000FE6; native variants in evidence/renderstack-volumes-native.json.
+            // Evidence: evidence/renderstack-volumes-recovery.json.
+            return _parameter.Unpack(_parameter.Pack(baseline) * _scale + _offset);
         }
     }
 
     [Token(Token = "0x6000FDD")]
     protected VolumeLinearParameter(T value, bool @override, RenderStackVolumeOperation operation)
+        : base(value, @override, operation)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FDD token=0x6000FDD RVA=unavailable");
+        // Reimplemented token=0x06000FDD; native variants in evidence/renderstack-volumes-native.json.
+        // Evidence: evidence/renderstack-volumes-recovery.json.
     }
 
     [Token(Token = "0x6000FDE")]
     internal sealed override VolumeParameter.State CreateState()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FDE token=0x6000FDE RVA=unavailable");
+        // Reimplemented token=0x06000FDE; native variants in evidence/renderstack-volumes-native.json.
+        // Evidence: evidence/renderstack-volumes-recovery.json.
+        return new LinearState(this);
     }
 
     [Token(Token = "0x6000FDF")]
     internal sealed override void LerpInternal(VolumeParameter start, VolumeParameter end, float t)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000FDF token=0x6000FDF RVA=unavailable");
+        // Reimplemented token=0x06000FDF; native variants in evidence/renderstack-volumes-native.json.
+        // Evidence: evidence/renderstack-volumes-recovery.json.
+        Vector4 from = Pack(((VolumeParameter<T>)start).Value);
+        Vector4 to = Pack(((VolumeParameter<T>)end).Value);
+        Value = Unpack(Vector4.LerpUnclamped(from, to, t));
     }
 
     [Token(Token = "0x6000FE0")]

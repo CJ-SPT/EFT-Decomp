@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -41,7 +41,12 @@ public class ColorCorrectionLutProfile : ImageEffectProfile<ColorCorrectionLut>
     {
         [Token(Token = "0x600000D")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600000D token=0x600000D RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x0600000D nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shader;
+        }
     }
 
     [Token(Token = "0x17000004")]
@@ -49,7 +54,12 @@ public class ColorCorrectionLutProfile : ImageEffectProfile<ColorCorrectionLut>
     {
         [Token(Token = "0x600000E")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600000E token=0x600000E RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x0600000E nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._twoDLookupTex;
+        }
     }
 
     [Token(Token = "0x17000005")]
@@ -57,7 +67,12 @@ public class ColorCorrectionLutProfile : ImageEffectProfile<ColorCorrectionLut>
     {
         [Token(Token = "0x600000F")]
         [Address(RVA = "0x715F00", Offset = "0x714900", VA = "0x180715F00")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600000F token=0x600000F RVA=0x715F00"); }
+        get
+        {
+            // Reimplemented token=0x0600000F nativeRVA=0x715F00.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._lutLerpAmount;
+        }
     }
 
     [Token(Token = "0x17000006")]
@@ -65,7 +80,12 @@ public class ColorCorrectionLutProfile : ImageEffectProfile<ColorCorrectionLut>
     {
         [Token(Token = "0x6000010")]
         [Address(RVA = "0x715F20", Offset = "0x714920", VA = "0x180715F20")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000010 token=0x6000010 RVA=0x715F20"); }
+        get
+        {
+            // Reimplemented token=0x06000010 nativeRVA=0x715F20.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._gammaCorrection;
+        }
     }
 
     [Token(Token = "0x6000011")]

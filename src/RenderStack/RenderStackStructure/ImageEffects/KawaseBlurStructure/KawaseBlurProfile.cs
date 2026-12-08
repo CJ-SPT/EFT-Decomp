@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -48,7 +48,12 @@ public class KawaseBlurProfile : ImageEffectProfile<KawaseBlur>
     {
         [Token(Token = "0x60002C3")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002C3 token=0x60002C3 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x060002C3 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shader;
+        }
     }
 
     [Token(Token = "0x17000128")]
@@ -56,7 +61,12 @@ public class KawaseBlurProfile : ImageEffectProfile<KawaseBlur>
     {
         [Token(Token = "0x60002C4")]
         [Address(RVA = "0x8AF510", Offset = "0x8ADF10", VA = "0x1808AF510")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002C4 token=0x60002C4 RVA=0x8AF510"); }
+        get
+        {
+            // Reimplemented token=0x060002C4 nativeRVA=0x8AF510.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._intensity;
+        }
     }
 
     [Token(Token = "0x17000129")]
@@ -64,7 +74,12 @@ public class KawaseBlurProfile : ImageEffectProfile<KawaseBlur>
     {
         [Token(Token = "0x60002C5")]
         [Address(RVA = "0xCE5970", Offset = "0xCE4370", VA = "0x180CE5970")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002C5 token=0x60002C5 RVA=0xCE5970"); }
+        get
+        {
+            // Reimplemented token=0x060002C5 nativeRVA=0xCE5970.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._radius;
+        }
     }
 
     [Token(Token = "0x1700012A")]
@@ -72,7 +87,12 @@ public class KawaseBlurProfile : ImageEffectProfile<KawaseBlur>
     {
         [Token(Token = "0x60002C6")]
         [Address(RVA = "0x871A70", Offset = "0x870470", VA = "0x180871A70")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002C6 token=0x60002C6 RVA=0x871A70"); }
+        get
+        {
+            // Reimplemented token=0x060002C6 nativeRVA=0x871A70.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._iterations;
+        }
     }
 
     [Token(Token = "0x1700012B")]
@@ -80,7 +100,12 @@ public class KawaseBlurProfile : ImageEffectProfile<KawaseBlur>
     {
         [Token(Token = "0x60002C7")]
         [Address(RVA = "0x871A80", Offset = "0x870480", VA = "0x180871A80")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002C7 token=0x60002C7 RVA=0x871A80"); }
+        get
+        {
+            // Reimplemented token=0x060002C7 nativeRVA=0x871A80.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._downsample;
+        }
     }
 
     [Token(Token = "0x60002C8")]

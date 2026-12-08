@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -131,7 +131,12 @@ public class Fsr3Settings : UpscalerSettings
     {
         [Token(Token = "0x60017B5")]
         [Address(RVA = "0x8BCB50", Offset = "0x8BB550", VA = "0x1808BCB50")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060017B5 token=0x60017B5 RVA=0x8BCB50"); }
+        get
+        {
+            // Reimplemented token=0x060017B5 nativeRVA=0x8BCB50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._jitterSpread;
+        }
     }
 
     [Token(Token = "0x170008B9")]
@@ -139,14 +144,21 @@ public class Fsr3Settings : UpscalerSettings
     {
         [Token(Token = "0x60017B6")]
         [Address(RVA = "0x8E9200", Offset = "0x8E7C00", VA = "0x1808E9200")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060017B6 token=0x60017B6 RVA=0x8E9200"); }
+        get
+        {
+            // Reimplemented token=0x060017B6 nativeRVA=0x8E9200.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._scaleFactor;
+        }
     }
 
     [Token(Token = "0x60017B7")]
     [Address(RVA = "0x746A10", Offset = "0x745410", VA = "0x180746A10", Slot = "4")]
     public override bool IsSupported()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060017B7 token=0x60017B7 RVA=0x746A10");
+        // Reimplemented token=0x060017B7 nativeRVA=0x746A10.
+        // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+        return true;
     }
 
     [Token(Token = "0x60017B8")]

@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -56,7 +56,12 @@ public sealed class WboitSmokeVolume : IDisposable
         [Token(Token = "0x60006B3")]
         [Address(RVA = "0xC6E450", Offset = "0xC6CE50", VA = "0x180C6E450")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060006B3 token=0x60006B3 RVA=0xC6E450"); }
+        get
+        {
+            // Reimplemented token=0x060006B3 nativeRVA=0xC6E450.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Id__BackingField;
+        }
     }
 
     [Token(Token = "0x170002EA")]
@@ -64,7 +69,12 @@ public sealed class WboitSmokeVolume : IDisposable
     {
         [Token(Token = "0x60006B4")]
         [Address(RVA = "0x747140", Offset = "0x745B40", VA = "0x180747140")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060006B4 token=0x60006B4 RVA=0x747140"); }
+        get
+        {
+            // Reimplemented token=0x060006B4 nativeRVA=0x747140.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._particles;
+        }
     }
 
     [Token(Token = "0x170002EB")]
@@ -80,7 +90,12 @@ public sealed class WboitSmokeVolume : IDisposable
     {
         [Token(Token = "0x60006B6")]
         [Address(RVA = "0x871A80", Offset = "0x870480", VA = "0x180871A80")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060006B6 token=0x60006B6 RVA=0x871A80"); }
+        get
+        {
+            // Reimplemented token=0x060006B6 nativeRVA=0x871A80.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._dataVersion;
+        }
     }
 
     [Token(Token = "0x170002ED")]
@@ -88,7 +103,12 @@ public sealed class WboitSmokeVolume : IDisposable
     {
         [Token(Token = "0x60006B7")]
         [Address(RVA = "0x759E00", Offset = "0x758800", VA = "0x180759E00")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060006B7 token=0x60006B7 RVA=0x759E00"); }
+        get
+        {
+            // Reimplemented token=0x060006B7 nativeRVA=0x759E00.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._dirtyStartIndex;
+        }
     }
 
     [Token(Token = "0x170002EE")]
@@ -96,7 +116,12 @@ public sealed class WboitSmokeVolume : IDisposable
     {
         [Token(Token = "0x60006B8")]
         [Address(RVA = "0x954BF0", Offset = "0x9535F0", VA = "0x180954BF0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060006B8 token=0x60006B8 RVA=0x954BF0"); }
+        get
+        {
+            // Reimplemented token=0x060006B8 nativeRVA=0x954BF0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._dirtyCount;
+        }
     }
 
     [Token(Token = "0x170002EF")]
@@ -112,7 +137,12 @@ public sealed class WboitSmokeVolume : IDisposable
     {
         [Token(Token = "0x60006BA")]
         [Address(RVA = "0x73CB70", Offset = "0x73B570", VA = "0x18073CB70")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060006BA token=0x60006BA RVA=0x73CB70"); }
+        get
+        {
+            // Reimplemented token=0x060006BA nativeRVA=0x73CB70.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._hasLocalBounds;
+        }
     }
 
     [Token(Token = "0x60006BB")]

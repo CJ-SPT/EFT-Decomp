@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -35,7 +35,12 @@ public class VintageProfile : ImageEffectProfile<Vintage>
     {
         [Token(Token = "0x60000ED")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000ED token=0x60000ED RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x060000ED nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shader;
+        }
     }
 
     [Token(Token = "0x17000060")]
@@ -43,7 +48,12 @@ public class VintageProfile : ImageEffectProfile<Vintage>
     {
         [Token(Token = "0x60000EE")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000EE token=0x60000EE RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x060000EE nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._lookupTexture;
+        }
     }
 
     [Token(Token = "0x17000061")]
@@ -51,7 +61,12 @@ public class VintageProfile : ImageEffectProfile<Vintage>
     {
         [Token(Token = "0x60000EF")]
         [Address(RVA = "0x715F00", Offset = "0x714900", VA = "0x180715F00")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000EF token=0x60000EF RVA=0x715F00"); }
+        get
+        {
+            // Reimplemented token=0x060000EF nativeRVA=0x715F00.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._amount;
+        }
     }
 
     [Token(Token = "0x60000F0")]

@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -44,7 +44,12 @@ public class ScopeOverlayProfile : FeatureProfile<ScopeOverlay>
     {
         [Token(Token = "0x60009D6")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060009D6 token=0x60009D6 RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x060009D6 nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._beforeGBufferInjectionPoint;
+        }
     }
 
     [Token(Token = "0x17000419")]
@@ -52,7 +57,12 @@ public class ScopeOverlayProfile : FeatureProfile<ScopeOverlay>
     {
         [Token(Token = "0x60009D7")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060009D7 token=0x60009D7 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x060009D7 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._lensInjectionPoint;
+        }
     }
 
     [Token(Token = "0x1700041A")]
@@ -60,7 +70,12 @@ public class ScopeOverlayProfile : FeatureProfile<ScopeOverlay>
     {
         [Token(Token = "0x60009D8")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060009D8 token=0x60009D8 RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x060009D8 nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._scopeMaskShader;
+        }
     }
 
     [Token(Token = "0x1700041B")]
@@ -68,7 +83,12 @@ public class ScopeOverlayProfile : FeatureProfile<ScopeOverlay>
     {
         [Token(Token = "0x60009D9")]
         [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060009D9 token=0x60009D9 RVA=0x72C150"); }
+        get
+        {
+            // Reimplemented token=0x060009D9 nativeRVA=0x72C150.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._collimatorShader;
+        }
     }
 
     [Token(Token = "0x1700041C")]
@@ -76,7 +96,12 @@ public class ScopeOverlayProfile : FeatureProfile<ScopeOverlay>
     {
         [Token(Token = "0x60009DA")]
         [Address(RVA = "0x7397A0", Offset = "0x7381A0", VA = "0x1807397A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060009DA token=0x60009DA RVA=0x7397A0"); }
+        get
+        {
+            // Reimplemented token=0x060009DA nativeRVA=0x7397A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._lensShader;
+        }
     }
 
     [Token(Token = "0x60009DB")]

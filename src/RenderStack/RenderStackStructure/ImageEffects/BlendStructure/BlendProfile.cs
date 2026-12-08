@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -40,7 +40,12 @@ public class BlendProfile : ImageEffectProfile<Blend>
     {
         [Token(Token = "0x60005BE")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060005BE token=0x60005BE RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x060005BE nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shader;
+        }
     }
 
     [Token(Token = "0x17000288")]
@@ -48,7 +53,12 @@ public class BlendProfile : ImageEffectProfile<Blend>
     {
         [Token(Token = "0x60005BF")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060005BF token=0x60005BF RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x060005BF nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._texture;
+        }
     }
 
     [Token(Token = "0x17000289")]
@@ -56,7 +66,12 @@ public class BlendProfile : ImageEffectProfile<Blend>
     {
         [Token(Token = "0x60005C0")]
         [Address(RVA = "0x715F00", Offset = "0x714900", VA = "0x180715F00")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060005C0 token=0x60005C0 RVA=0x715F00"); }
+        get
+        {
+            // Reimplemented token=0x060005C0 nativeRVA=0x715F00.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._amount;
+        }
     }
 
     [Token(Token = "0x1700028A")]
@@ -64,7 +79,12 @@ public class BlendProfile : ImageEffectProfile<Blend>
     {
         [Token(Token = "0x60005C1")]
         [Address(RVA = "0x871A80", Offset = "0x870480", VA = "0x180871A80")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060005C1 token=0x60005C1 RVA=0x871A80"); }
+        get
+        {
+            // Reimplemented token=0x060005C1 nativeRVA=0x871A80.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._mode;
+        }
     }
 
     [Token(Token = "0x60005C2")]

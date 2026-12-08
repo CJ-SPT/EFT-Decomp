@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -79,7 +79,12 @@ public class FsrCommon2Settings : ScriptableObject
     {
         [Token(Token = "0x60017E9")]
         [Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060017E9 token=0x60017E9 RVA=0x765DD0"); }
+        get
+        {
+            // Reimplemented token=0x060017E9 nativeRVA=0x765DD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._injectionPoint;
+        }
     }
 
     [Token(Token = "0x170008D1")]
@@ -87,7 +92,12 @@ public class FsrCommon2Settings : ScriptableObject
     {
         [Token(Token = "0x60017EA")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060017EA token=0x60017EA RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x060017EA nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._beforeAlphaInjectionPoint;
+        }
     }
 
     [Token(Token = "0x170008D2")]
@@ -95,7 +105,12 @@ public class FsrCommon2Settings : ScriptableObject
     {
         [Token(Token = "0x60017EB")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060017EB token=0x60017EB RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x060017EB nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._afterAlphaInjectionPoint;
+        }
     }
 
     [Token(Token = "0x170008D3")]
@@ -103,7 +118,12 @@ public class FsrCommon2Settings : ScriptableObject
     {
         [Token(Token = "0x60017EC")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060017EC token=0x60017EC RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x060017EC nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._autogenReactiveShader;
+        }
     }
 
     [Token(Token = "0x170008D4")]
@@ -111,7 +131,12 @@ public class FsrCommon2Settings : ScriptableObject
     {
         [Token(Token = "0x60017ED")]
         [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060017ED token=0x60017ED RVA=0x72C150"); }
+        get
+        {
+            // Reimplemented token=0x060017ED nativeRVA=0x72C150.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._tcrAutogenShader;
+        }
     }
 
     [Token(Token = "0x170008D5")]
@@ -119,7 +144,12 @@ public class FsrCommon2Settings : ScriptableObject
     {
         [Token(Token = "0x60017EE")]
         [Address(RVA = "0x7397A0", Offset = "0x7381A0", VA = "0x1807397A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060017EE token=0x60017EE RVA=0x7397A0"); }
+        get
+        {
+            // Reimplemented token=0x060017EE nativeRVA=0x7397A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._computeLuminancePyramidShader;
+        }
     }
 
     [Token(Token = "0x170008D6")]
@@ -127,7 +157,12 @@ public class FsrCommon2Settings : ScriptableObject
     {
         [Token(Token = "0x60017EF")]
         [Address(RVA = "0x718780", Offset = "0x717180", VA = "0x180718780")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060017EF token=0x60017EF RVA=0x718780"); }
+        get
+        {
+            // Reimplemented token=0x060017EF nativeRVA=0x718780.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._reconstructPreviousDepthShader;
+        }
     }
 
     [Token(Token = "0x170008D7")]
@@ -135,7 +170,12 @@ public class FsrCommon2Settings : ScriptableObject
     {
         [Token(Token = "0x60017F0")]
         [Address(RVA = "0x7226E0", Offset = "0x7210E0", VA = "0x1807226E0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060017F0 token=0x60017F0 RVA=0x7226E0"); }
+        get
+        {
+            // Reimplemented token=0x060017F0 nativeRVA=0x7226E0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._depthClipShader;
+        }
     }
 
     [Token(Token = "0x170008D8")]
@@ -143,7 +183,12 @@ public class FsrCommon2Settings : ScriptableObject
     {
         [Token(Token = "0x60017F1")]
         [Address(RVA = "0x722750", Offset = "0x721150", VA = "0x180722750")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060017F1 token=0x60017F1 RVA=0x722750"); }
+        get
+        {
+            // Reimplemented token=0x060017F1 nativeRVA=0x722750.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._lockShader;
+        }
     }
 
     [Token(Token = "0x170008D9")]
@@ -151,7 +196,12 @@ public class FsrCommon2Settings : ScriptableObject
     {
         [Token(Token = "0x60017F2")]
         [Address(RVA = "0x7227C0", Offset = "0x7211C0", VA = "0x1807227C0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060017F2 token=0x60017F2 RVA=0x7227C0"); }
+        get
+        {
+            // Reimplemented token=0x060017F2 nativeRVA=0x7227C0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._accumulateShader;
+        }
     }
 
     [Token(Token = "0x170008DA")]
@@ -159,7 +209,12 @@ public class FsrCommon2Settings : ScriptableObject
     {
         [Token(Token = "0x60017F3")]
         [Address(RVA = "0x722830", Offset = "0x721230", VA = "0x180722830")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060017F3 token=0x60017F3 RVA=0x722830"); }
+        get
+        {
+            // Reimplemented token=0x060017F3 nativeRVA=0x722830.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._rcaS2Shader;
+        }
     }
 
     [Token(Token = "0x170008DB")]
@@ -167,7 +222,12 @@ public class FsrCommon2Settings : ScriptableObject
     {
         [Token(Token = "0x60017F4")]
         [Address(RVA = "0x6F3AD0", Offset = "0x6F24D0", VA = "0x1806F3AD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060017F4 token=0x60017F4 RVA=0x6F3AD0"); }
+        get
+        {
+            // Reimplemented token=0x060017F4 nativeRVA=0x6F3AD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._copyDlssResources;
+        }
     }
 
     [Token(Token = "0x60017F5")]

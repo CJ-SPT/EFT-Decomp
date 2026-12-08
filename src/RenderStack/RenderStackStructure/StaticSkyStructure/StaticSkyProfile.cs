@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -110,7 +110,12 @@ public class StaticSkyProfile : FeatureProfile<StaticSky>
     {
         [Token(Token = "0x600094D")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600094D token=0x600094D RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x0600094D nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._injectionPoint;
+        }
     }
 
     [Token(Token = "0x170003DD")]
@@ -126,7 +131,12 @@ public class StaticSkyProfile : FeatureProfile<StaticSky>
     {
         [Token(Token = "0x600094F")]
         [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600094F token=0x600094F RVA=0x72C150"); }
+        get
+        {
+            // Reimplemented token=0x0600094F nativeRVA=0x72C150.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._bounceHarmonicIntensity;
+        }
     }
 
     [Token(Token = "0x170003DF")]
@@ -134,7 +144,12 @@ public class StaticSkyProfile : FeatureProfile<StaticSky>
     {
         [Token(Token = "0x6000950")]
         [Address(RVA = "0x7397A0", Offset = "0x7381A0", VA = "0x1807397A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000950 token=0x6000950 RVA=0x7397A0"); }
+        get
+        {
+            // Reimplemented token=0x06000950 nativeRVA=0x7397A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._ambientBrightness;
+        }
     }
 
     [Token(Token = "0x170003E0")]
@@ -142,7 +157,12 @@ public class StaticSkyProfile : FeatureProfile<StaticSky>
     {
         [Token(Token = "0x6000951")]
         [Address(RVA = "0x718780", Offset = "0x717180", VA = "0x180718780")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000951 token=0x6000951 RVA=0x718780"); }
+        get
+        {
+            // Reimplemented token=0x06000951 nativeRVA=0x718780.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._ambientSaturation;
+        }
     }
 
     [Token(Token = "0x170003E1")]
@@ -150,7 +170,12 @@ public class StaticSkyProfile : FeatureProfile<StaticSky>
     {
         [Token(Token = "0x6000952")]
         [Address(RVA = "0x7226E0", Offset = "0x7210E0", VA = "0x1807226E0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000952 token=0x6000952 RVA=0x7226E0"); }
+        get
+        {
+            // Reimplemented token=0x06000952 nativeRVA=0x7226E0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._ambientContrast;
+        }
     }
 
     [Token(Token = "0x170003E2")]
@@ -166,7 +191,12 @@ public class StaticSkyProfile : FeatureProfile<StaticSky>
     {
         [Token(Token = "0x6000954")]
         [Address(RVA = "0x722830", Offset = "0x721230", VA = "0x180722830")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000954 token=0x6000954 RVA=0x722830"); }
+        get
+        {
+            // Reimplemented token=0x06000954 nativeRVA=0x722830.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._lightColorGradient;
+        }
     }
 
     [Token(Token = "0x170003E4")]
@@ -174,7 +204,12 @@ public class StaticSkyProfile : FeatureProfile<StaticSky>
     {
         [Token(Token = "0x6000955")]
         [Address(RVA = "0x6F3AD0", Offset = "0x6F24D0", VA = "0x1806F3AD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000955 token=0x6000955 RVA=0x6F3AD0"); }
+        get
+        {
+            // Reimplemented token=0x06000955 nativeRVA=0x6F3AD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._addTopAmbient;
+        }
     }
 
     [Token(Token = "0x170003E5")]
@@ -182,7 +217,12 @@ public class StaticSkyProfile : FeatureProfile<StaticSky>
     {
         [Token(Token = "0x6000956")]
         [Address(RVA = "0x722900", Offset = "0x721300", VA = "0x180722900")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000956 token=0x6000956 RVA=0x722900"); }
+        get
+        {
+            // Reimplemented token=0x06000956 nativeRVA=0x722900.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._addAmbient;
+        }
     }
 
     [Token(Token = "0x170003E6")]
@@ -190,7 +230,12 @@ public class StaticSkyProfile : FeatureProfile<StaticSky>
     {
         [Token(Token = "0x6000957")]
         [Address(RVA = "0xBE6B00", Offset = "0xBE5500", VA = "0x180BE6B00")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000957 token=0x6000957 RVA=0xBE6B00"); }
+        get
+        {
+            // Reimplemented token=0x06000957 nativeRVA=0xBE6B00.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._harmonicsDaylight;
+        }
     }
 
     [Token(Token = "0x170003E7")]
@@ -198,7 +243,12 @@ public class StaticSkyProfile : FeatureProfile<StaticSky>
     {
         [Token(Token = "0x6000958")]
         [Address(RVA = "0x7229D0", Offset = "0x7213D0", VA = "0x1807229D0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000958 token=0x6000958 RVA=0x7229D0"); }
+        get
+        {
+            // Reimplemented token=0x06000958 nativeRVA=0x7229D0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._skyDomeMesh;
+        }
     }
 
     [Token(Token = "0x170003E8")]
@@ -206,7 +256,12 @@ public class StaticSkyProfile : FeatureProfile<StaticSky>
     {
         [Token(Token = "0x6000959")]
         [Address(RVA = "0x702D30", Offset = "0x701730", VA = "0x180702D30")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000959 token=0x6000959 RVA=0x702D30"); }
+        get
+        {
+            // Reimplemented token=0x06000959 nativeRVA=0x702D30.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._skyDomeMaterial;
+        }
     }
 
     [Token(Token = "0x170003E9")]
@@ -214,7 +269,12 @@ public class StaticSkyProfile : FeatureProfile<StaticSky>
     {
         [Token(Token = "0x600095A")]
         [Address(RVA = "0x14A1320", Offset = "0x149FD20", VA = "0x1814A1320")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600095A token=0x600095A RVA=0x14A1320"); }
+        get
+        {
+            // Reimplemented token=0x0600095A nativeRVA=0x14A1320.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._skyDomeSize;
+        }
     }
 
     [Token(Token = "0x170003EA")]
@@ -222,7 +282,12 @@ public class StaticSkyProfile : FeatureProfile<StaticSky>
     {
         [Token(Token = "0x600095B")]
         [Address(RVA = "0x8813E0", Offset = "0x87FDE0", VA = "0x1808813E0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600095B token=0x600095B RVA=0x8813E0"); }
+        get
+        {
+            // Reimplemented token=0x0600095B nativeRVA=0x8813E0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._latitude;
+        }
     }
 
     [Token(Token = "0x170003EB")]
@@ -230,7 +295,12 @@ public class StaticSkyProfile : FeatureProfile<StaticSky>
     {
         [Token(Token = "0x600095C")]
         [Address(RVA = "0x87D2B0", Offset = "0x87BCB0", VA = "0x18087D2B0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600095C token=0x600095C RVA=0x87D2B0"); }
+        get
+        {
+            // Reimplemented token=0x0600095C nativeRVA=0x87D2B0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._longitude;
+        }
     }
 
     [Token(Token = "0x170003EC")]
@@ -238,7 +308,12 @@ public class StaticSkyProfile : FeatureProfile<StaticSky>
     {
         [Token(Token = "0x600095D")]
         [Address(RVA = "0x87D260", Offset = "0x87BC60", VA = "0x18087D260")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600095D token=0x600095D RVA=0x87D260"); }
+        get
+        {
+            // Reimplemented token=0x0600095D nativeRVA=0x87D260.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._utc;
+        }
     }
 
     [Token(Token = "0x600095E")]

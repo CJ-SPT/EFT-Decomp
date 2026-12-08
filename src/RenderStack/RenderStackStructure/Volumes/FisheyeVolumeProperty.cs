@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -79,7 +79,12 @@ public sealed class FisheyeVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000E94")]
         [Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E94 token=0x6000E94 RVA=0x765DD0"); }
+        get
+        {
+            // Reimplemented token=0x06000E94 nativeRVA=0x765DD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._enabled;
+        }
     }
 
     [Token(Token = "0x1700061A")]
@@ -87,7 +92,12 @@ public sealed class FisheyeVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000E95")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E95 token=0x6000E95 RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x06000E95 nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._intensity;
+        }
     }
 
     [Token(Token = "0x1700061B")]
@@ -95,7 +105,12 @@ public sealed class FisheyeVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000E96")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E96 token=0x6000E96 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x06000E96 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._strengthX;
+        }
     }
 
     [Token(Token = "0x1700061C")]
@@ -103,7 +118,12 @@ public sealed class FisheyeVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000E97")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E97 token=0x6000E97 RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x06000E97 nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._strengthY;
+        }
     }
 
     [Token(Token = "0x6000E98")]

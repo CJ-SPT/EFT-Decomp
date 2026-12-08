@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -70,7 +70,12 @@ public class EyeBurnProfile : ImageEffectProfile<EyeBurn>
     {
         [Token(Token = "0x60003F0")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003F0 token=0x60003F0 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x060003F0 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._eyeBurnScreenEffect;
+        }
     }
 
     [Token(Token = "0x170001B0")]
@@ -102,7 +107,12 @@ public class EyeBurnProfile : ImageEffectProfile<EyeBurn>
     {
         [Token(Token = "0x60003F4")]
         [Address(RVA = "0xE486D0", Offset = "0xE470D0", VA = "0x180E486D0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003F4 token=0x60003F4 RVA=0xE486D0"); }
+        get
+        {
+            // Reimplemented token=0x060003F4 nativeRVA=0xE486D0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._trailSpotEvery;
+        }
     }
 
     [Token(Token = "0x170001B4")]
@@ -110,7 +120,12 @@ public class EyeBurnProfile : ImageEffectProfile<EyeBurn>
     {
         [Token(Token = "0x60003F5")]
         [Address(RVA = "0xCCD1F0", Offset = "0xCCBBF0", VA = "0x180CCD1F0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003F5 token=0x60003F5 RVA=0xCCD1F0"); }
+        get
+        {
+            // Reimplemented token=0x060003F5 nativeRVA=0xCCD1F0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._eyeBurnMaxTime;
+        }
     }
 
     [Token(Token = "0x170001B5")]
@@ -118,7 +133,12 @@ public class EyeBurnProfile : ImageEffectProfile<EyeBurn>
     {
         [Token(Token = "0x60003F6")]
         [Address(RVA = "0x8613C0", Offset = "0x85FDC0", VA = "0x1808613C0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003F6 token=0x60003F6 RVA=0x8613C0"); }
+        get
+        {
+            // Reimplemented token=0x060003F6 nativeRVA=0x8613C0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._trailSpotShift;
+        }
     }
 
     [Token(Token = "0x170001B6")]
@@ -126,7 +146,12 @@ public class EyeBurnProfile : ImageEffectProfile<EyeBurn>
     {
         [Token(Token = "0x60003F7")]
         [Address(RVA = "0x722830", Offset = "0x721230", VA = "0x180722830")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003F7 token=0x60003F7 RVA=0x722830"); }
+        get
+        {
+            // Reimplemented token=0x060003F7 nativeRVA=0x722830.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._scaleCoefCurve;
+        }
     }
 
     [Token(Token = "0x170001B7")]
@@ -134,7 +159,12 @@ public class EyeBurnProfile : ImageEffectProfile<EyeBurn>
     {
         [Token(Token = "0x60003F8")]
         [Address(RVA = "0x73A000", Offset = "0x738A00", VA = "0x18073A000")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003F8 token=0x60003F8 RVA=0x73A000"); }
+        get
+        {
+            // Reimplemented token=0x060003F8 nativeRVA=0x73A000.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._maxTrailLength;
+        }
     }
 
     [Token(Token = "0x170001B8")]
@@ -142,7 +172,12 @@ public class EyeBurnProfile : ImageEffectProfile<EyeBurn>
     {
         [Token(Token = "0x60003F9")]
         [Address(RVA = "0x722750", Offset = "0x721150", VA = "0x180722750")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003F9 token=0x60003F9 RVA=0x722750"); }
+        get
+        {
+            // Reimplemented token=0x060003F9 nativeRVA=0x722750.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._trailDecreaseCurve;
+        }
     }
 
     [Token(Token = "0x60003FA")]

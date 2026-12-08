@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -94,7 +94,12 @@ public sealed class DesaturateVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000E7D")]
         [Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E7D token=0x6000E7D RVA=0x765DD0"); }
+        get
+        {
+            // Reimplemented token=0x06000E7D nativeRVA=0x765DD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._amount;
+        }
     }
 
     [Token(Token = "0x17000611")]
@@ -102,7 +107,12 @@ public sealed class DesaturateVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000E7E")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E7E token=0x6000E7E RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x06000E7E nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._enabled;
+        }
     }
 
     [Token(Token = "0x17000612")]
@@ -110,7 +120,12 @@ public sealed class DesaturateVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000E7F")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E7F token=0x6000E7F RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x06000E7F nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._rampOffsetR;
+        }
     }
 
     [Token(Token = "0x17000613")]
@@ -118,7 +133,12 @@ public sealed class DesaturateVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000E80")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E80 token=0x6000E80 RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x06000E80 nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._rampOffsetG;
+        }
     }
 
     [Token(Token = "0x17000614")]
@@ -126,7 +146,12 @@ public sealed class DesaturateVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000E81")]
         [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E81 token=0x6000E81 RVA=0x72C150"); }
+        get
+        {
+            // Reimplemented token=0x06000E81 nativeRVA=0x72C150.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._rampOffsetB;
+        }
     }
 
     [Token(Token = "0x17000615")]
@@ -134,7 +159,12 @@ public sealed class DesaturateVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000E82")]
         [Address(RVA = "0x7397A0", Offset = "0x7381A0", VA = "0x1807397A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E82 token=0x6000E82 RVA=0x7397A0"); }
+        get
+        {
+            // Reimplemented token=0x06000E82 nativeRVA=0x7397A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._radius;
+        }
     }
 
     [Token(Token = "0x17000616")]
@@ -142,7 +172,12 @@ public sealed class DesaturateVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000E83")]
         [Address(RVA = "0x718780", Offset = "0x717180", VA = "0x180718780")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E83 token=0x6000E83 RVA=0x718780"); }
+        get
+        {
+            // Reimplemented token=0x06000E83 nativeRVA=0x718780.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._radiusFalloff;
+        }
     }
 
     [Token(Token = "0x6000E84")]

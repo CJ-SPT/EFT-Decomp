@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -44,7 +44,12 @@ public sealed class AreaLightProfile : FeatureProfile<AreaLightFeature>
     {
         [Token(Token = "0x6001573")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001573 token=0x6001573 RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x06001573 nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._injectionPoint;
+        }
     }
 
     [Token(Token = "0x17000806")]
@@ -52,7 +57,12 @@ public sealed class AreaLightProfile : FeatureProfile<AreaLightFeature>
     {
         [Token(Token = "0x6001574")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001574 token=0x6001574 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x06001574 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shader;
+        }
     }
 
     [Token(Token = "0x17000807")]
@@ -60,7 +70,12 @@ public sealed class AreaLightProfile : FeatureProfile<AreaLightFeature>
     {
         [Token(Token = "0x6001575")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001575 token=0x6001575 RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x06001575 nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._mesh;
+        }
     }
 
     [Token(Token = "0x17000808")]
@@ -68,7 +83,12 @@ public sealed class AreaLightProfile : FeatureProfile<AreaLightFeature>
     {
         [Token(Token = "0x6001576")]
         [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001576 token=0x6001576 RVA=0x72C150"); }
+        get
+        {
+            // Reimplemented token=0x06001576 nativeRVA=0x72C150.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._opticCameraType;
+        }
     }
 
     [Token(Token = "0x17000809")]
@@ -76,7 +96,12 @@ public sealed class AreaLightProfile : FeatureProfile<AreaLightFeature>
     {
         [Token(Token = "0x6001577")]
         [Address(RVA = "0x756830", Offset = "0x755230", VA = "0x180756830")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001577 token=0x6001577 RVA=0x756830"); }
+        get
+        {
+            // Reimplemented token=0x06001577 nativeRVA=0x756830.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._enabledInstancing;
+        }
     }
 
     [Token(Token = "0x6001578")]

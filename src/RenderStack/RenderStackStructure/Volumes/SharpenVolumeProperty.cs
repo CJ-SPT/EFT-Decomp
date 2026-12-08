@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -74,7 +74,12 @@ public sealed class SharpenVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000EBE")]
         [Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000EBE token=0x6000EBE RVA=0x765DD0"); }
+        get
+        {
+            // Reimplemented token=0x06000EBE nativeRVA=0x765DD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._enabled;
+        }
     }
 
     [Token(Token = "0x17000628")]
@@ -82,7 +87,12 @@ public sealed class SharpenVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000EBF")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000EBF token=0x6000EBF RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x06000EBF nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._strength;
+        }
     }
 
     [Token(Token = "0x17000629")]
@@ -90,7 +100,12 @@ public sealed class SharpenVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000EC0")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000EC0 token=0x6000EC0 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x06000EC0 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._clamp;
+        }
     }
 
     [Token(Token = "0x6000EC1")]

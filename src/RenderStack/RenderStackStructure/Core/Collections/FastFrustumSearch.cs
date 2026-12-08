@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -381,7 +381,12 @@ public sealed class FastFrustumSearch : IDisposable
     {
         [Token(Token = "0x6001A34")]
         [Address(RVA = "0x78F5F0", Offset = "0x78DFF0", VA = "0x18078F5F0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001A34 token=0x6001A34 RVA=0x78F5F0"); }
+        get
+        {
+            // Reimplemented token=0x06001A34 nativeRVA=0x78F5F0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._count;
+        }
     }
 
     [Token(Token = "0x1700095B")]
@@ -389,7 +394,12 @@ public sealed class FastFrustumSearch : IDisposable
     {
         [Token(Token = "0x6001A35")]
         [Address(RVA = "0x871A20", Offset = "0x870420", VA = "0x180871A20")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001A35 token=0x6001A35 RVA=0x871A20"); }
+        get
+        {
+            // Reimplemented token=0x06001A35 nativeRVA=0x871A20.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._capacity;
+        }
     }
 
     [Token(Token = "0x1700095C")]

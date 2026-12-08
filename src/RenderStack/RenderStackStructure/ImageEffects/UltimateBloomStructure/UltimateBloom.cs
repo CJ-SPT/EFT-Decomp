@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -314,7 +314,12 @@ public class UltimateBloom : IImageEffect
     {
         [Token(Token = "0x600010F")]
         [Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600010F token=0x600010F RVA=0x765DD0"); }
+        get
+        {
+            // Reimplemented token=0x0600010F nativeRVA=0x765DD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._value;
+        }
     }
 
     [Token(Token = "0x1700006A")]
@@ -334,11 +339,21 @@ public class UltimateBloom : IImageEffect
         [Token(Token = "0x6000116")]
         [Address(RVA = "0x8094C0", Offset = "0x807EC0", VA = "0x1808094C0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000116 token=0x6000116 RVA=0x8094C0"); }
+        get
+        {
+            // Reimplemented token=0x06000116 nativeRVA=0x8094C0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.m_SamplingMinHeight__BackingField;
+        }
         [Token(Token = "0x6000117")]
         [Address(RVA = "0x8094D0", Offset = "0x807ED0", VA = "0x1808094D0")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000117 token=0x6000117 RVA=0x8094D0"); }
+        set
+        {
+            // Reimplemented token=0x06000117 nativeRVA=0x8094D0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.m_SamplingMinHeight__BackingField = value;
+        }
     }
 
     [Token(Token = "0x1700006C")]
@@ -347,7 +362,12 @@ public class UltimateBloom : IImageEffect
         [Token(Token = "0x6000118")]
         [Address(RVA = "0x702D30", Offset = "0x701730", VA = "0x180702D30")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000118 token=0x6000118 RVA=0x702D30"); }
+        get
+        {
+            // Reimplemented token=0x06000118 nativeRVA=0x702D30.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.m_ResSamplingPixelCount__BackingField;
+        }
         [Token(Token = "0x6000119")]
         [Address(RVA = "0x722A40", Offset = "0x721440", VA = "0x180722A40")]
         [CompilerGenerated]
@@ -360,11 +380,21 @@ public class UltimateBloom : IImageEffect
         [Token(Token = "0x600011A")]
         [Address(RVA = "0xA3E400", Offset = "0xA3CE00", VA = "0x180A3E400")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600011A token=0x600011A RVA=0xA3E400"); }
+        get
+        {
+            // Reimplemented token=0x0600011A nativeRVA=0xA3E400.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.m_SamplingMode__BackingField;
+        }
         [Token(Token = "0x600011B")]
         [Address(RVA = "0xA3E410", Offset = "0xA3CE10", VA = "0x180A3E410")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600011B token=0x600011B RVA=0xA3E410"); }
+        set
+        {
+            // Reimplemented token=0x0600011B nativeRVA=0xA3E410.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.m_SamplingMode__BackingField = value;
+        }
     }
 
     [Token(Token = "0x1700006E")]
@@ -373,11 +403,21 @@ public class UltimateBloom : IImageEffect
         [Token(Token = "0x600011C")]
         [Address(RVA = "0x906230", Offset = "0x904C30", VA = "0x180906230")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600011C token=0x600011C RVA=0x906230"); }
+        get
+        {
+            // Reimplemented token=0x0600011C nativeRVA=0x906230.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.m_BlendMode__BackingField;
+        }
         [Token(Token = "0x600011D")]
         [Address(RVA = "0x2086140", Offset = "0x2084B40", VA = "0x182086140")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600011D token=0x600011D RVA=0x2086140"); }
+        set
+        {
+            // Reimplemented token=0x0600011D nativeRVA=0x2086140.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.m_BlendMode__BackingField = value;
+        }
     }
 
     [Token(Token = "0x1700006F")]
@@ -386,11 +426,21 @@ public class UltimateBloom : IImageEffect
         [Token(Token = "0x600011E")]
         [Address(RVA = "0x87D2B0", Offset = "0x87BCB0", VA = "0x18087D2B0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600011E token=0x600011E RVA=0x87D2B0"); }
+        get
+        {
+            // Reimplemented token=0x0600011E nativeRVA=0x87D2B0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.m_ScreenMaxIntensity__BackingField;
+        }
         [Token(Token = "0x600011F")]
         [Address(RVA = "0xA8CCE0", Offset = "0xA8B6E0", VA = "0x180A8CCE0")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600011F token=0x600011F RVA=0xA8CCE0"); }
+        set
+        {
+            // Reimplemented token=0x0600011F nativeRVA=0xA8CCE0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.m_ScreenMaxIntensity__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000070")]
@@ -399,11 +449,21 @@ public class UltimateBloom : IImageEffect
         [Token(Token = "0x6000120")]
         [Address(RVA = "0x7298D0", Offset = "0x7282D0", VA = "0x1807298D0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000120 token=0x6000120 RVA=0x7298D0"); }
+        get
+        {
+            // Reimplemented token=0x06000120 nativeRVA=0x7298D0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.m_DownscaleCount__BackingField;
+        }
         [Token(Token = "0x6000121")]
         [Address(RVA = "0x7298E0", Offset = "0x7282E0", VA = "0x1807298E0")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000121 token=0x6000121 RVA=0x7298E0"); }
+        set
+        {
+            // Reimplemented token=0x06000121 nativeRVA=0x7298E0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.m_DownscaleCount__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000071")]
@@ -412,11 +472,21 @@ public class UltimateBloom : IImageEffect
         [Token(Token = "0x6000122")]
         [Address(RVA = "0x7298F0", Offset = "0x7282F0", VA = "0x1807298F0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000122 token=0x6000122 RVA=0x7298F0"); }
+        get
+        {
+            // Reimplemented token=0x06000122 nativeRVA=0x7298F0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.m_IntensityManagement__BackingField;
+        }
         [Token(Token = "0x6000123")]
         [Address(RVA = "0x729900", Offset = "0x728300", VA = "0x180729900")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000123 token=0x6000123 RVA=0x729900"); }
+        set
+        {
+            // Reimplemented token=0x06000123 nativeRVA=0x729900.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.m_IntensityManagement__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000072")]
@@ -425,7 +495,12 @@ public class UltimateBloom : IImageEffect
         [Token(Token = "0x6000124")]
         [Address(RVA = "0x722BC0", Offset = "0x7215C0", VA = "0x180722BC0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000124 token=0x6000124 RVA=0x722BC0"); }
+        get
+        {
+            // Reimplemented token=0x06000124 nativeRVA=0x722BC0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.m_BloomIntensities__BackingField;
+        }
         [Token(Token = "0x6000125")]
         [Address(RVA = "0x722BD0", Offset = "0x7215D0", VA = "0x180722BD0")]
         [CompilerGenerated]
@@ -438,7 +513,12 @@ public class UltimateBloom : IImageEffect
         [Token(Token = "0x6000126")]
         [Address(RVA = "0x722C30", Offset = "0x721630", VA = "0x180722C30")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000126 token=0x6000126 RVA=0x722C30"); }
+        get
+        {
+            // Reimplemented token=0x06000126 nativeRVA=0x722C30.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.m_BloomColors__BackingField;
+        }
         [Token(Token = "0x6000127")]
         [Address(RVA = "0x722C40", Offset = "0x721640", VA = "0x180722C40")]
         [CompilerGenerated]
@@ -451,7 +531,12 @@ public class UltimateBloom : IImageEffect
         [Token(Token = "0x6000128")]
         [Address(RVA = "0x722CA0", Offset = "0x7216A0", VA = "0x180722CA0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000128 token=0x6000128 RVA=0x722CA0"); }
+        get
+        {
+            // Reimplemented token=0x06000128 nativeRVA=0x722CA0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.m_BloomUsages__BackingField;
+        }
         [Token(Token = "0x6000129")]
         [Address(RVA = "0x722CB0", Offset = "0x7216B0", VA = "0x180722CB0")]
         [CompilerGenerated]
@@ -464,7 +549,12 @@ public class UltimateBloom : IImageEffect
         [Token(Token = "0x600012A")]
         [Address(RVA = "0x722D10", Offset = "0x721710", VA = "0x180722D10")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600012A token=0x600012A RVA=0x722D10"); }
+        get
+        {
+            // Reimplemented token=0x0600012A nativeRVA=0x722D10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.m_BloomCurve__BackingField;
+        }
         [Token(Token = "0x600012B")]
         [Address(RVA = "0x722D20", Offset = "0x721720", VA = "0x180722D20")]
         [CompilerGenerated]
@@ -477,11 +567,21 @@ public class UltimateBloom : IImageEffect
         [Token(Token = "0x600012C")]
         [Address(RVA = "0x729A30", Offset = "0x728430", VA = "0x180729A30")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600012C token=0x600012C RVA=0x729A30"); }
+        get
+        {
+            // Reimplemented token=0x0600012C nativeRVA=0x729A30.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.m_AnamorphicDownscaleCount__BackingField;
+        }
         [Token(Token = "0x600012D")]
         [Address(RVA = "0x729A40", Offset = "0x728440", VA = "0x180729A40")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600012D token=0x600012D RVA=0x729A40"); }
+        set
+        {
+            // Reimplemented token=0x0600012D nativeRVA=0x729A40.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.m_AnamorphicDownscaleCount__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000077")]
@@ -490,11 +590,21 @@ public class UltimateBloom : IImageEffect
         [Token(Token = "0x600012E")]
         [Address(RVA = "0x729A50", Offset = "0x728450", VA = "0x180729A50")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600012E token=0x600012E RVA=0x729A50"); }
+        get
+        {
+            // Reimplemented token=0x0600012E nativeRVA=0x729A50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.m_AnamorphicBlurPass__BackingField;
+        }
         [Token(Token = "0x600012F")]
         [Address(RVA = "0x729A60", Offset = "0x728460", VA = "0x180729A60")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600012F token=0x600012F RVA=0x729A60"); }
+        set
+        {
+            // Reimplemented token=0x0600012F nativeRVA=0x729A60.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.m_AnamorphicBlurPass__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000078")]
@@ -503,7 +613,12 @@ public class UltimateBloom : IImageEffect
         [Token(Token = "0x6000130")]
         [Address(RVA = "0x722DE0", Offset = "0x7217E0", VA = "0x180722DE0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000130 token=0x6000130 RVA=0x722DE0"); }
+        get
+        {
+            // Reimplemented token=0x06000130 nativeRVA=0x722DE0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.m_AnamorphicBloomIntensities__BackingField;
+        }
         [Token(Token = "0x6000131")]
         [Address(RVA = "0x722DF0", Offset = "0x7217F0", VA = "0x180722DF0")]
         [CompilerGenerated]
@@ -516,7 +631,12 @@ public class UltimateBloom : IImageEffect
         [Token(Token = "0x6000132")]
         [Address(RVA = "0x722E50", Offset = "0x721850", VA = "0x180722E50")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000132 token=0x6000132 RVA=0x722E50"); }
+        get
+        {
+            // Reimplemented token=0x06000132 nativeRVA=0x722E50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.m_AnamorphicBloomColors__BackingField;
+        }
         [Token(Token = "0x6000133")]
         [Address(RVA = "0x722E60", Offset = "0x721860", VA = "0x180722E60")]
         [CompilerGenerated]
@@ -529,7 +649,12 @@ public class UltimateBloom : IImageEffect
         [Token(Token = "0x6000134")]
         [Address(RVA = "0x722EC0", Offset = "0x7218C0", VA = "0x180722EC0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000134 token=0x6000134 RVA=0x722EC0"); }
+        get
+        {
+            // Reimplemented token=0x06000134 nativeRVA=0x722EC0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.m_AnamorphicBloomUsages__BackingField;
+        }
         [Token(Token = "0x6000135")]
         [Address(RVA = "0x722ED0", Offset = "0x7218D0", VA = "0x180722ED0")]
         [CompilerGenerated]
@@ -542,11 +667,21 @@ public class UltimateBloom : IImageEffect
         [Token(Token = "0x6000136")]
         [Address(RVA = "0xCAB080", Offset = "0xCA9A80", VA = "0x180CAB080")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000136 token=0x6000136 RVA=0xCAB080"); }
+        get
+        {
+            // Reimplemented token=0x06000136 nativeRVA=0xCAB080.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.m_AnamorphicSmallVerticalBlur__BackingField;
+        }
         [Token(Token = "0x6000137")]
         [Address(RVA = "0xFAF380", Offset = "0xFADD80", VA = "0x180FAF380")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000137 token=0x6000137 RVA=0xFAF380"); }
+        set
+        {
+            // Reimplemented token=0x06000137 nativeRVA=0xFAF380.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.m_AnamorphicSmallVerticalBlur__BackingField = value;
+        }
     }
 
     [Token(Token = "0x1700007C")]
@@ -555,11 +690,21 @@ public class UltimateBloom : IImageEffect
         [Token(Token = "0x6000138")]
         [Address(RVA = "0x729B50", Offset = "0x728550", VA = "0x180729B50")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000138 token=0x6000138 RVA=0x729B50"); }
+        get
+        {
+            // Reimplemented token=0x06000138 nativeRVA=0x729B50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.m_UpsamplingQuality__BackingField;
+        }
         [Token(Token = "0x6000139")]
         [Address(RVA = "0x729B60", Offset = "0x728560", VA = "0x180729B60")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000139 token=0x6000139 RVA=0x729B60"); }
+        set
+        {
+            // Reimplemented token=0x06000139 nativeRVA=0x729B60.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.m_UpsamplingQuality__BackingField = value;
+        }
     }
 
     [Token(Token = "0x1700007D")]
@@ -568,11 +713,21 @@ public class UltimateBloom : IImageEffect
         [Token(Token = "0x600013A")]
         [Address(RVA = "0x777450", Offset = "0x775E50", VA = "0x180777450")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600013A token=0x600013A RVA=0x777450"); }
+        get
+        {
+            // Reimplemented token=0x0600013A nativeRVA=0x777450.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.m_TemporalStableDownsampling__BackingField;
+        }
         [Token(Token = "0x600013B")]
         [Address(RVA = "0x7C3D10", Offset = "0x7C2710", VA = "0x1807C3D10")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600013B token=0x600013B RVA=0x7C3D10"); }
+        set
+        {
+            // Reimplemented token=0x0600013B nativeRVA=0x7C3D10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.m_TemporalStableDownsampling__BackingField = value;
+        }
     }
 
     [Token(Token = "0x1700007E")]
@@ -581,11 +736,21 @@ public class UltimateBloom : IImageEffect
         [Token(Token = "0x600013C")]
         [Address(RVA = "0x777510", Offset = "0x775F10", VA = "0x180777510")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600013C token=0x600013C RVA=0x777510"); }
+        get
+        {
+            // Reimplemented token=0x0600013C nativeRVA=0x777510.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.m_DirectDownSample__BackingField;
+        }
         [Token(Token = "0x600013D")]
         [Address(RVA = "0x1401590", Offset = "0x13FFF90", VA = "0x181401590")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600013D token=0x600013D RVA=0x1401590"); }
+        set
+        {
+            // Reimplemented token=0x0600013D nativeRVA=0x1401590.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.m_DirectDownSample__BackingField = value;
+        }
     }
 
     [Token(Token = "0x1700007F")]
@@ -594,11 +759,21 @@ public class UltimateBloom : IImageEffect
         [Token(Token = "0x600013E")]
         [Address(RVA = "0x2835FA0", Offset = "0x28349A0", VA = "0x182835FA0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600013E token=0x600013E RVA=0x2835FA0"); }
+        get
+        {
+            // Reimplemented token=0x0600013E nativeRVA=0x2835FA0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.m_DirectUpsample__BackingField;
+        }
         [Token(Token = "0x600013F")]
         [Address(RVA = "0x2835FB0", Offset = "0x28349B0", VA = "0x182835FB0")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600013F token=0x600013F RVA=0x2835FB0"); }
+        set
+        {
+            // Reimplemented token=0x0600013F nativeRVA=0x2835FB0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.m_DirectUpsample__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000080")]
@@ -607,11 +782,21 @@ public class UltimateBloom : IImageEffect
         [Token(Token = "0x6000140")]
         [Address(RVA = "0x49FFB20", Offset = "0x49FE520", VA = "0x1849FFB20")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000140 token=0x6000140 RVA=0x49FFB20"); }
+        get
+        {
+            // Reimplemented token=0x06000140 nativeRVA=0x49FFB20.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.m_InvertImage__BackingField;
+        }
         [Token(Token = "0x6000141")]
         [Address(RVA = "0x49FFB30", Offset = "0x49FE530", VA = "0x1849FFB30")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000141 token=0x6000141 RVA=0x49FFB30"); }
+        set
+        {
+            // Reimplemented token=0x06000141 nativeRVA=0x49FFB30.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.m_InvertImage__BackingField = value;
+        }
     }
 
     [Token(Token = "0x6000110")]

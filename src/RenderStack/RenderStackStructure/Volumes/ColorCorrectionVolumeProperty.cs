@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -160,7 +160,12 @@ public sealed class ColorCorrectionVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000E59")]
         [Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E59 token=0x6000E59 RVA=0x765DD0"); }
+        get
+        {
+            // Reimplemented token=0x06000E59 nativeRVA=0x765DD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._enabled;
+        }
     }
 
     [Token(Token = "0x170005FB")]
@@ -168,7 +173,12 @@ public sealed class ColorCorrectionVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000E5A")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E5A token=0x6000E5A RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x06000E5A nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._mode;
+        }
     }
 
     [Token(Token = "0x170005FC")]
@@ -176,7 +186,12 @@ public sealed class ColorCorrectionVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000E5B")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E5B token=0x6000E5B RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x06000E5B nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._lut;
+        }
     }
 
     [Token(Token = "0x170005FD")]
@@ -184,7 +199,12 @@ public sealed class ColorCorrectionVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000E5C")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E5C token=0x6000E5C RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x06000E5C nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._curves;
+        }
     }
 
     [Token(Token = "0x170005FE")]
@@ -192,7 +212,12 @@ public sealed class ColorCorrectionVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000E5D")]
         [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E5D token=0x6000E5D RVA=0x72C150"); }
+        get
+        {
+            // Reimplemented token=0x06000E5D nativeRVA=0x72C150.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._brightness;
+        }
     }
 
     [Token(Token = "0x170005FF")]
@@ -200,7 +225,12 @@ public sealed class ColorCorrectionVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000E5E")]
         [Address(RVA = "0x7397A0", Offset = "0x7381A0", VA = "0x1807397A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E5E token=0x6000E5E RVA=0x7397A0"); }
+        get
+        {
+            // Reimplemented token=0x06000E5E nativeRVA=0x7397A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._contrast;
+        }
     }
 
     [Token(Token = "0x17000600")]
@@ -208,7 +238,12 @@ public sealed class ColorCorrectionVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000E5F")]
         [Address(RVA = "0x718780", Offset = "0x717180", VA = "0x180718780")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E5F token=0x6000E5F RVA=0x718780"); }
+        get
+        {
+            // Reimplemented token=0x06000E5F nativeRVA=0x718780.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._gamma;
+        }
     }
 
     [Token(Token = "0x17000601")]
@@ -216,7 +251,12 @@ public sealed class ColorCorrectionVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000E60")]
         [Address(RVA = "0x7226E0", Offset = "0x7210E0", VA = "0x1807226E0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E60 token=0x6000E60 RVA=0x7226E0"); }
+        get
+        {
+            // Reimplemented token=0x06000E60 nativeRVA=0x7226E0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._saturation;
+        }
     }
 
     [Token(Token = "0x17000602")]
@@ -224,7 +264,12 @@ public sealed class ColorCorrectionVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000E61")]
         [Address(RVA = "0x722750", Offset = "0x721150", VA = "0x180722750")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E61 token=0x6000E61 RVA=0x722750"); }
+        get
+        {
+            // Reimplemented token=0x06000E61 nativeRVA=0x722750.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._temperature;
+        }
     }
 
     [Token(Token = "0x17000603")]
@@ -232,7 +277,12 @@ public sealed class ColorCorrectionVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000E62")]
         [Address(RVA = "0x7227C0", Offset = "0x7211C0", VA = "0x1807227C0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E62 token=0x6000E62 RVA=0x7227C0"); }
+        get
+        {
+            // Reimplemented token=0x06000E62 nativeRVA=0x7227C0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._tint;
+        }
     }
 
     [Token(Token = "0x17000604")]
@@ -240,7 +290,12 @@ public sealed class ColorCorrectionVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000E63")]
         [Address(RVA = "0x722830", Offset = "0x721230", VA = "0x180722830")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E63 token=0x6000E63 RVA=0x722830"); }
+        get
+        {
+            // Reimplemented token=0x06000E63 nativeRVA=0x722830.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._hueShift;
+        }
     }
 
     [Token(Token = "0x17000605")]
@@ -248,7 +303,12 @@ public sealed class ColorCorrectionVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000E64")]
         [Address(RVA = "0x6F3AD0", Offset = "0x6F24D0", VA = "0x1806F3AD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E64 token=0x6000E64 RVA=0x6F3AD0"); }
+        get
+        {
+            // Reimplemented token=0x06000E64 nativeRVA=0x6F3AD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._colorFilter;
+        }
     }
 
     [Token(Token = "0x17000606")]
@@ -256,7 +316,12 @@ public sealed class ColorCorrectionVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000E65")]
         [Address(RVA = "0x722900", Offset = "0x721300", VA = "0x180722900")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E65 token=0x6000E65 RVA=0x722900"); }
+        get
+        {
+            // Reimplemented token=0x06000E65 nativeRVA=0x722900.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._lift;
+        }
     }
 
     [Token(Token = "0x17000607")]
@@ -264,7 +329,12 @@ public sealed class ColorCorrectionVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000E66")]
         [Address(RVA = "0x702D60", Offset = "0x701760", VA = "0x180702D60")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E66 token=0x6000E66 RVA=0x702D60"); }
+        get
+        {
+            // Reimplemented token=0x06000E66 nativeRVA=0x702D60.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._gammaWheel;
+        }
     }
 
     [Token(Token = "0x17000608")]
@@ -272,7 +342,12 @@ public sealed class ColorCorrectionVolumeProperty : RenderStackVolumeProperty
     {
         [Token(Token = "0x6000E67")]
         [Address(RVA = "0x7229D0", Offset = "0x7213D0", VA = "0x1807229D0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000E67 token=0x6000E67 RVA=0x7229D0"); }
+        get
+        {
+            // Reimplemented token=0x06000E67 nativeRVA=0x7229D0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._gain;
+        }
     }
 
     [Token(Token = "0x6000E68")]

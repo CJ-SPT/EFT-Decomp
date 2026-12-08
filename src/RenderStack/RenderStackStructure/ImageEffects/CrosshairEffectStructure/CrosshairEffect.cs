@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -41,11 +41,21 @@ public class CrosshairEffect : ICrosshairEffect, IImageEffect
         [Token(Token = "0x60004BD")]
         [Address(RVA = "0x70EAC0", Offset = "0x70D4C0", VA = "0x18070EAC0", Slot = "5")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060004BD token=0x60004BD RVA=0x70EAC0"); }
+        get
+        {
+            // Reimplemented token=0x060004BD nativeRVA=0x70EAC0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.IsEnabled__BackingField;
+        }
         [Token(Token = "0x60004BE")]
         [Address(RVA = "0x75CC60", Offset = "0x75B660", VA = "0x18075CC60", Slot = "6")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060004BE token=0x60004BE RVA=0x75CC60"); }
+        set
+        {
+            // Reimplemented token=0x060004BE nativeRVA=0x75CC60.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.IsEnabled__BackingField = value;
+        }
     }
 
     [Token(Token = "0x60004BF")]

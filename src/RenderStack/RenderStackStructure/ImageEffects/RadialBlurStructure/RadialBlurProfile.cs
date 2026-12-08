@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -52,7 +52,12 @@ public class RadialBlurProfile : ImageEffectProfile<RadialBlur>
     {
         [Token(Token = "0x6000245")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000245 token=0x6000245 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x06000245 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shader;
+        }
     }
 
     [Token(Token = "0x170000FB")]
@@ -60,7 +65,12 @@ public class RadialBlurProfile : ImageEffectProfile<RadialBlur>
     {
         [Token(Token = "0x6000246")]
         [Address(RVA = "0x8AF510", Offset = "0x8ADF10", VA = "0x1808AF510")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000246 token=0x6000246 RVA=0x8AF510"); }
+        get
+        {
+            // Reimplemented token=0x06000246 nativeRVA=0x8AF510.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._amount;
+        }
     }
 
     [Token(Token = "0x170000FC")]
@@ -68,7 +78,12 @@ public class RadialBlurProfile : ImageEffectProfile<RadialBlur>
     {
         [Token(Token = "0x6000247")]
         [Address(RVA = "0xCE5970", Offset = "0xCE4370", VA = "0x180CE5970")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000247 token=0x6000247 RVA=0xCE5970"); }
+        get
+        {
+            // Reimplemented token=0x06000247 nativeRVA=0xCE5970.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._maxAmount;
+        }
     }
 
     [Token(Token = "0x170000FD")]
@@ -76,7 +91,12 @@ public class RadialBlurProfile : ImageEffectProfile<RadialBlur>
     {
         [Token(Token = "0x6000248")]
         [Address(RVA = "0x871A70", Offset = "0x870470", VA = "0x180871A70")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000248 token=0x6000248 RVA=0x871A70"); }
+        get
+        {
+            // Reimplemented token=0x06000248 nativeRVA=0x871A70.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._samples;
+        }
     }
 
     [Token(Token = "0x170000FE")]
@@ -92,7 +112,12 @@ public class RadialBlurProfile : ImageEffectProfile<RadialBlur>
     {
         [Token(Token = "0x600024A")]
         [Address(RVA = "0x954BF0", Offset = "0x9535F0", VA = "0x180954BF0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600024A token=0x600024A RVA=0x954BF0"); }
+        get
+        {
+            // Reimplemented token=0x0600024A nativeRVA=0x954BF0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._quality;
+        }
     }
 
     [Token(Token = "0x600024B")]

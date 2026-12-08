@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -88,11 +88,21 @@ public class TearsEffect : IImageEffect
         [Token(Token = "0x60001B0")]
         [Address(RVA = "0x6C3560", Offset = "0x6C1F60", VA = "0x1806C3560", Slot = "4")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001B0 token=0x60001B0 RVA=0x6C3560"); }
+        get
+        {
+            // Reimplemented token=0x060001B0 nativeRVA=0x6C3560.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.IsEnabled__BackingField;
+        }
         [Token(Token = "0x60001B1")]
         [Address(RVA = "0x6C3570", Offset = "0x6C1F70", VA = "0x1806C3570", Slot = "5")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001B1 token=0x60001B1 RVA=0x6C3570"); }
+        set
+        {
+            // Reimplemented token=0x060001B1 nativeRVA=0x6C3570.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.IsEnabled__BackingField = value;
+        }
     }
 
     [Token(Token = "0x170000AA")]
@@ -100,7 +110,12 @@ public class TearsEffect : IImageEffect
     {
         [Token(Token = "0x60001B2")]
         [Address(RVA = "0x7D5CA0", Offset = "0x7D46A0", VA = "0x1807D5CA0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001B2 token=0x60001B2 RVA=0x7D5CA0"); }
+        get
+        {
+            // Reimplemented token=0x060001B2 nativeRVA=0x7D5CA0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._strength;
+        }
         [Token(Token = "0x60001B3")]
         [Address(RVA = "0x205BE50", Offset = "0x205A850", VA = "0x18205BE50")]
         set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001B3 token=0x60001B3 RVA=0x205BE50"); }

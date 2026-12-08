@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -54,7 +54,12 @@ public class CrosshairFeature : ICrosshairFeature, IFeature
         [Token(Token = "0x6001625")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001625 token=0x6001625 RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x06001625 nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Profile__BackingField;
+        }
     }
 
     [Token(Token = "0x1700082B")]
@@ -63,11 +68,21 @@ public class CrosshairFeature : ICrosshairFeature, IFeature
         [Token(Token = "0x6001626")]
         [Address(RVA = "0x90B210", Offset = "0x909C10", VA = "0x18090B210", Slot = "4")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001626 token=0x6001626 RVA=0x90B210"); }
+        get
+        {
+            // Reimplemented token=0x06001626 nativeRVA=0x90B210.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.IsEnabled__BackingField;
+        }
         [Token(Token = "0x6001627")]
         [Address(RVA = "0x90B200", Offset = "0x909C00", VA = "0x18090B200", Slot = "5")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001627 token=0x6001627 RVA=0x90B200"); }
+        set
+        {
+            // Reimplemented token=0x06001627 nativeRVA=0x90B200.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.IsEnabled__BackingField = value;
+        }
     }
 
     [Token(Token = "0x1700082C")]
@@ -76,7 +91,12 @@ public class CrosshairFeature : ICrosshairFeature, IFeature
         [Token(Token = "0x6001628")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001628 token=0x6001628 RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x06001628 nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Renderer__BackingField;
+        }
         [Token(Token = "0x6001629")]
         [Address(RVA = "0x7D5EE0", Offset = "0x7D48E0", VA = "0x1807D5EE0")]
         [CompilerGenerated]
@@ -88,7 +108,12 @@ public class CrosshairFeature : ICrosshairFeature, IFeature
     {
         [Token(Token = "0x600162A")]
         [Address(RVA = "0x7262B0", Offset = "0x724CB0", VA = "0x1807262B0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600162A token=0x600162A RVA=0x7262B0"); }
+        get
+        {
+            // Reimplemented token=0x0600162A nativeRVA=0x7262B0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._scale;
+        }
     }
 
     [Token(Token = "0x1700082E")]
@@ -96,7 +121,12 @@ public class CrosshairFeature : ICrosshairFeature, IFeature
     {
         [Token(Token = "0x600162B")]
         [Address(RVA = "0xA52A40", Offset = "0xA51440", VA = "0x180A52A40")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600162B token=0x600162B RVA=0xA52A40"); }
+        get
+        {
+            // Reimplemented token=0x0600162B nativeRVA=0xA52A40.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shrinkSize;
+        }
     }
 
     [Token(Token = "0x1700082F")]
@@ -104,7 +134,12 @@ public class CrosshairFeature : ICrosshairFeature, IFeature
     {
         [Token(Token = "0x600162C")]
         [Address(RVA = "0x8B9A90", Offset = "0x8B8490", VA = "0x1808B9A90")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600162C token=0x600162C RVA=0x8B9A90"); }
+        get
+        {
+            // Reimplemented token=0x0600162C nativeRVA=0x8B9A90.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._minPixelCullSize;
+        }
     }
 
     [Token(Token = "0x17000830")]
@@ -113,11 +148,21 @@ public class CrosshairFeature : ICrosshairFeature, IFeature
         [Token(Token = "0x600162D")]
         [Address(RVA = "0x73CB70", Offset = "0x73B570", VA = "0x18073CB70", Slot = "6")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600162D token=0x600162D RVA=0x73CB70"); }
+        get
+        {
+            // Reimplemented token=0x0600162D nativeRVA=0x73CB70.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.UseGeometryShrinking__BackingField;
+        }
         [Token(Token = "0x600162E")]
         [Address(RVA = "0x73CB80", Offset = "0x73B580", VA = "0x18073CB80", Slot = "7")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600162E token=0x600162E RVA=0x73CB80"); }
+        set
+        {
+            // Reimplemented token=0x0600162E nativeRVA=0x73CB80.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.UseGeometryShrinking__BackingField = value;
+        }
     }
 
     [Token(Token = "0x600162F")]

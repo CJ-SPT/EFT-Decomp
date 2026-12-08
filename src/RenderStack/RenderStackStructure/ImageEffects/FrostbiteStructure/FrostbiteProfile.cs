@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -79,7 +79,12 @@ public class FrostbiteProfile : ImageEffectProfile<FrostbiteEffect>
     {
         [Token(Token = "0x6000368")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000368 token=0x6000368 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x06000368 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shader;
+        }
     }
 
     [Token(Token = "0x17000173")]
@@ -95,7 +100,12 @@ public class FrostbiteProfile : ImageEffectProfile<FrostbiteEffect>
     {
         [Token(Token = "0x600036A")]
         [Address(RVA = "0x7397A0", Offset = "0x7381A0", VA = "0x1807397A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600036A token=0x600036A RVA=0x7397A0"); }
+        get
+        {
+            // Reimplemented token=0x0600036A nativeRVA=0x7397A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._baseColorMap;
+        }
     }
 
     [Token(Token = "0x17000175")]
@@ -103,7 +113,12 @@ public class FrostbiteProfile : ImageEffectProfile<FrostbiteEffect>
     {
         [Token(Token = "0x600036B")]
         [Address(RVA = "0x718780", Offset = "0x717180", VA = "0x180718780")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600036B token=0x600036B RVA=0x718780"); }
+        get
+        {
+            // Reimplemented token=0x0600036B nativeRVA=0x718780.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._normalMap;
+        }
     }
 
     [Token(Token = "0x17000176")]
@@ -119,7 +134,12 @@ public class FrostbiteProfile : ImageEffectProfile<FrostbiteEffect>
     {
         [Token(Token = "0x600036D")]
         [Address(RVA = "0x927B40", Offset = "0x926540", VA = "0x180927B40")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600036D token=0x600036D RVA=0x927B40"); }
+        get
+        {
+            // Reimplemented token=0x0600036D nativeRVA=0x927B40.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._speed;
+        }
     }
 
     [Token(Token = "0x17000178")]
@@ -127,7 +147,12 @@ public class FrostbiteProfile : ImageEffectProfile<FrostbiteEffect>
     {
         [Token(Token = "0x600036E")]
         [Address(RVA = "0xBE6B20", Offset = "0xBE5520", VA = "0x180BE6B20")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600036E token=0x600036E RVA=0xBE6B20"); }
+        get
+        {
+            // Reimplemented token=0x0600036E nativeRVA=0xBE6B20.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._opacity;
+        }
     }
 
     [Token(Token = "0x17000179")]
@@ -135,7 +160,12 @@ public class FrostbiteProfile : ImageEffectProfile<FrostbiteEffect>
     {
         [Token(Token = "0x600036F")]
         [Address(RVA = "0xBE6AA0", Offset = "0xBE54A0", VA = "0x180BE6AA0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600036F token=0x600036F RVA=0xBE6AA0"); }
+        get
+        {
+            // Reimplemented token=0x0600036F nativeRVA=0xBE6AA0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._distortion;
+        }
     }
 
     [Token(Token = "0x1700017A")]
@@ -143,7 +173,12 @@ public class FrostbiteProfile : ImageEffectProfile<FrostbiteEffect>
     {
         [Token(Token = "0x6000370")]
         [Address(RVA = "0x78D420", Offset = "0x78BE20", VA = "0x18078D420")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000370 token=0x6000370 RVA=0x78D420"); }
+        get
+        {
+            // Reimplemented token=0x06000370 nativeRVA=0x78D420.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._radius;
+        }
     }
 
     [Token(Token = "0x1700017B")]
@@ -159,7 +194,12 @@ public class FrostbiteProfile : ImageEffectProfile<FrostbiteEffect>
     {
         [Token(Token = "0x6000372")]
         [Address(RVA = "0xA6F990", Offset = "0xA6E390", VA = "0x180A6F990")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000372 token=0x6000372 RVA=0xA6F990"); }
+        get
+        {
+            // Reimplemented token=0x06000372 nativeRVA=0xA6F990.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._falloff;
+        }
     }
 
     [Token(Token = "0x6000373")]

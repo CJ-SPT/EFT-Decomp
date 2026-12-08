@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -48,7 +48,12 @@ public class HueFocusProfile : ImageEffectProfile<HueFocus>
     {
         [Token(Token = "0x60002EE")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002EE token=0x60002EE RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x060002EE nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shader;
+        }
     }
 
     [Token(Token = "0x17000139")]
@@ -56,7 +61,12 @@ public class HueFocusProfile : ImageEffectProfile<HueFocus>
     {
         [Token(Token = "0x60002EF")]
         [Address(RVA = "0x8AF510", Offset = "0x8ADF10", VA = "0x1808AF510")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002EF token=0x60002EF RVA=0x8AF510"); }
+        get
+        {
+            // Reimplemented token=0x060002EF nativeRVA=0x8AF510.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._hue;
+        }
     }
 
     [Token(Token = "0x1700013A")]
@@ -64,7 +74,12 @@ public class HueFocusProfile : ImageEffectProfile<HueFocus>
     {
         [Token(Token = "0x60002F0")]
         [Address(RVA = "0xCE5970", Offset = "0xCE4370", VA = "0x180CE5970")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002F0 token=0x60002F0 RVA=0xCE5970"); }
+        get
+        {
+            // Reimplemented token=0x060002F0 nativeRVA=0xCE5970.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._range;
+        }
     }
 
     [Token(Token = "0x1700013B")]
@@ -72,7 +87,12 @@ public class HueFocusProfile : ImageEffectProfile<HueFocus>
     {
         [Token(Token = "0x60002F1")]
         [Address(RVA = "0x715F00", Offset = "0x714900", VA = "0x180715F00")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002F1 token=0x60002F1 RVA=0x715F00"); }
+        get
+        {
+            // Reimplemented token=0x060002F1 nativeRVA=0x715F00.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._boost;
+        }
     }
 
     [Token(Token = "0x1700013C")]
@@ -80,7 +100,12 @@ public class HueFocusProfile : ImageEffectProfile<HueFocus>
     {
         [Token(Token = "0x60002F2")]
         [Address(RVA = "0x715F20", Offset = "0x714920", VA = "0x180715F20")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002F2 token=0x60002F2 RVA=0x715F20"); }
+        get
+        {
+            // Reimplemented token=0x060002F2 nativeRVA=0x715F20.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._amount;
+        }
     }
 
     [Token(Token = "0x60002F3")]

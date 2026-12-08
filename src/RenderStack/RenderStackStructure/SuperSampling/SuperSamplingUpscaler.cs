@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -70,7 +70,12 @@ public class SuperSamplingUpscaler : IUpscaler
         [Token(Token = "0x6001780")]
         [Address(RVA = "0x722750", Offset = "0x721150", VA = "0x180722750", Slot = "4")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001780 token=0x6001780 RVA=0x722750"); }
+        get
+        {
+            // Reimplemented token=0x06001780 nativeRVA=0x722750.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.HighResTarget__BackingField;
+        }
     }
 
     [Token(Token = "0x1700089D")]
@@ -79,7 +84,12 @@ public class SuperSamplingUpscaler : IUpscaler
         [Token(Token = "0x6001781")]
         [Address(RVA = "0x7227C0", Offset = "0x7211C0", VA = "0x1807227C0", Slot = "5")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001781 token=0x6001781 RVA=0x7227C0"); }
+        get
+        {
+            // Reimplemented token=0x06001781 nativeRVA=0x7227C0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.LowResTarget__BackingField;
+        }
     }
 
     [Token(Token = "0x1700089E")]

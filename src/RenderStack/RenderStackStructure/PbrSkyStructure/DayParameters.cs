@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -61,7 +61,12 @@ public class DayParameters
     {
         [Token(Token = "0x6000B1A")]
         [Address(RVA = "0x747140", Offset = "0x745B40", VA = "0x180747140")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000B1A token=0x6000B1A RVA=0x747140"); }
+        get
+        {
+            // Reimplemented token=0x06000B1A nativeRVA=0x747140.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._skyColor;
+        }
     }
 
     [Token(Token = "0x170004A6")]
@@ -69,7 +74,12 @@ public class DayParameters
     {
         [Token(Token = "0x6000B1B")]
         [Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000B1B token=0x6000B1B RVA=0x765DD0"); }
+        get
+        {
+            // Reimplemented token=0x06000B1B nativeRVA=0x765DD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._lightColor;
+        }
     }
 
     [Token(Token = "0x170004A7")]
@@ -77,7 +87,12 @@ public class DayParameters
     {
         [Token(Token = "0x6000B1C")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000B1C token=0x6000B1C RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x06000B1C nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._ambientColor;
+        }
     }
 
     [Token(Token = "0x170004A8")]
@@ -85,7 +100,12 @@ public class DayParameters
     {
         [Token(Token = "0x6000B1D")]
         [Address(RVA = "0x8BCB50", Offset = "0x8BB550", VA = "0x1808BCB50")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000B1D token=0x6000B1D RVA=0x8BCB50"); }
+        get
+        {
+            // Reimplemented token=0x06000B1D nativeRVA=0x8BCB50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._lightIntensity;
+        }
     }
 
     [Token(Token = "0x170004A9")]
@@ -93,7 +113,12 @@ public class DayParameters
     {
         [Token(Token = "0x6000B1E")]
         [Address(RVA = "0x8E9200", Offset = "0x8E7C00", VA = "0x1808E9200")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000B1E token=0x6000B1E RVA=0x8E9200"); }
+        get
+        {
+            // Reimplemented token=0x06000B1E nativeRVA=0x8E9200.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shadowStrength;
+        }
     }
 
     [Token(Token = "0x170004AA")]
@@ -101,7 +126,12 @@ public class DayParameters
     {
         [Token(Token = "0x6000B1F")]
         [Address(RVA = "0x8AF510", Offset = "0x8ADF10", VA = "0x1808AF510")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000B1F token=0x6000B1F RVA=0x8AF510"); }
+        get
+        {
+            // Reimplemented token=0x06000B1F nativeRVA=0x8AF510.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._colorMultiplier;
+        }
     }
 
     [Token(Token = "0x170004AB")]
@@ -109,7 +139,12 @@ public class DayParameters
     {
         [Token(Token = "0x6000B20")]
         [Address(RVA = "0xCE5970", Offset = "0xCE4370", VA = "0x180CE5970")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000B20 token=0x6000B20 RVA=0xCE5970"); }
+        get
+        {
+            // Reimplemented token=0x06000B20 nativeRVA=0xCE5970.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._minimumSunHeight;
+        }
     }
 
     [Token(Token = "0x6000B21")]

@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "assembly": "RenderStack",
+  "status": "passed",
+  "validatedOn": "2026-12-08",
+  "recoveredConcreteBodies": 1753,
+  "remainingUnknownBodies": 4843,
+  "preservedDeclarations": 303,
+  "slices": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-leaf-accessors-recovery.json",
+      "bytes": 2341706,
+      "sha256": "576aa3eaaf6e4a0091a6d488a5a59f9b7743c58d64eec1008976fe92794ac492"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-utils-recovery.json",
+      "bytes": 21867,
+      "sha256": "d6aff847a684c35bb5c60470ecff49424cf54deff33df7bd528ccabdbeebb3f3"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-volumes-recovery.json",
+      "bytes": 68606,
+      "sha256": "36eb576068bac78d824f78f8cd65493b7e9522760e9c1d344196fe4aff35f057"
+    }
+  ],
+  "workspaceAudit": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\source-workspace.json",
+    "bytes": 966828,
+    "sha256": "890334c18202ad0ee45a0fa0e1c49963b629c7cdcdc771aac0fd3ec57ddca8cb"
+  },
+  "managedSuites": [
+    {
+      "configuration": "Release",
+      "status": "passed",
+      "managedVerifierProjects": 16,
+      "buildWarnings": 0,
+      "buildErrors": 0,
+      "renderStackBehavioralChecks": 45227,
+      "log": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-final-validation\\Release.log",
+        "bytes": 925,
+        "sha256": "063c87705a7bc8180b03c22c6441042c064452316684f0d4571b0bbc93952c2e"
+      }
+    },
+    {
+      "configuration": "Debug",
+      "status": "passed",
+      "managedVerifierProjects": 16,
+      "buildWarnings": 0,
+      "buildErrors": 0,
+      "renderStackBehavioralChecks": 45227,
+      "log": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-final-validation\\Debug.log",
+        "bytes": 925,
+        "sha256": "e817c393baeaf1aedb6081b46cb9ae86cb84c0c5168f727d1b2fc855772a7146"
+      }
+    }
+  ],
+  "pythonGuards": {
+    "status": "passed",
+    "runner": "unittest.defaultTestLoader.discover('tools', pattern='test_*.py')",
+    "testsRun": 136,
+    "skipped": 2,
+    "metadata107Fixture": "out/probe/20261208-003042-5dbcba40/player/PipelineProbe_Data/il2cpp_data/Metadata/global-metadata.dat"
+  },
+  "formatCheck": {
+    "command": "dotnet csharpier check . --include-generated",
+    "status": "passed",
+    "files": 11411
+  },
+  "sourceNativeRebind": {
+    "command": "python tools/inspect_renderstack_leaf_accessors.py --verify evidence/renderstack-leaf-accessors-recovery.json",
+    "status": "passed",
+    "methods": 1699
+  },
+  "coveragePublication": {
+    "status": "passed",
+    "byteForByteIdempotent": true
+  },
+  "limitations": [
+    "Original game/Unity runtime not executed. Selected actual managed source uses the explicit verifier dependency fixtures.",
+    "RenderStack remains a mixed project outside the default solution build; selected recovery verifiers are included.",
+    "Validation of reviewed slices does not establish complete renderer behavior or exact managed/native floating-point NaN payload equivalence."
+  ]
+}

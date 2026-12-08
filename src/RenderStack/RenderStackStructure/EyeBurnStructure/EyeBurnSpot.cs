@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -66,7 +66,12 @@ public class EyeBurnSpot
         [Token(Token = "0x6000099")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000099 token=0x6000099 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x06000099 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Material__BackingField;
+        }
     }
 
     [Token(Token = "0x17000032")]
@@ -75,7 +80,12 @@ public class EyeBurnSpot
         [Token(Token = "0x600009A")]
         [Address(RVA = "0x8AF510", Offset = "0x8ADF10", VA = "0x1808AF510")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600009A token=0x600009A RVA=0x8AF510"); }
+        get
+        {
+            // Reimplemented token=0x0600009A nativeRVA=0x8AF510.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Rotation__BackingField;
+        }
     }
 
     [Token(Token = "0x17000033")]
@@ -84,7 +94,12 @@ public class EyeBurnSpot
         [Token(Token = "0x600009B")]
         [Address(RVA = "0xCE5970", Offset = "0xCE4370", VA = "0x180CE5970")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600009B token=0x600009B RVA=0xCE5970"); }
+        get
+        {
+            // Reimplemented token=0x0600009B nativeRVA=0xCE5970.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.StartTime__BackingField;
+        }
     }
 
     [Token(Token = "0x17000034")]
@@ -93,7 +108,12 @@ public class EyeBurnSpot
         [Token(Token = "0x600009C")]
         [Address(RVA = "0x715F00", Offset = "0x714900", VA = "0x180715F00")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600009C token=0x600009C RVA=0x715F00"); }
+        get
+        {
+            // Reimplemented token=0x0600009C nativeRVA=0x715F00.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.MaxTime__BackingField;
+        }
     }
 
     [Token(Token = "0x600009D")]

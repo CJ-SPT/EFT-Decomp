@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -29,7 +29,12 @@ public sealed class WeaponDecalsProfile : FeatureProfile<WeaponDecals>
     {
         [Token(Token = "0x600061F")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600061F token=0x600061F RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x0600061F nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._injectionPoint;
+        }
     }
 
     [Token(Token = "0x170002A7")]
@@ -37,7 +42,12 @@ public sealed class WeaponDecalsProfile : FeatureProfile<WeaponDecals>
     {
         [Token(Token = "0x6000620")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000620 token=0x6000620 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x06000620 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._material;
+        }
     }
 
     [Token(Token = "0x6000621")]

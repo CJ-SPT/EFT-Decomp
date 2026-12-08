@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -39,7 +39,12 @@ public class GrayscaleProfile : FeatureProfile<GrayscaleFeature>
     {
         [Token(Token = "0x60010C5")]
         [Address(RVA = "0x7D5CA0", Offset = "0x7D46A0", VA = "0x1807D5CA0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060010C5 token=0x60010C5 RVA=0x7D5CA0"); }
+        get
+        {
+            // Reimplemented token=0x060010C5 nativeRVA=0x7D5CA0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._changeSpeed;
+        }
     }
 
     [Token(Token = "0x170006A3")]
@@ -47,7 +52,12 @@ public class GrayscaleProfile : FeatureProfile<GrayscaleFeature>
     {
         [Token(Token = "0x60010C6")]
         [Address(RVA = "0x70EAE0", Offset = "0x70D4E0", VA = "0x18070EAE0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060010C6 token=0x60010C6 RVA=0x70EAE0"); }
+        get
+        {
+            // Reimplemented token=0x060010C6 nativeRVA=0x70EAE0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._defaultQuality;
+        }
     }
 
     [Token(Token = "0x170006A4")]
@@ -55,7 +65,12 @@ public class GrayscaleProfile : FeatureProfile<GrayscaleFeature>
     {
         [Token(Token = "0x60010C7")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060010C7 token=0x60010C7 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x060010C7 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._injectionPoint;
+        }
     }
 
     [Token(Token = "0x170006A5")]
@@ -63,7 +78,12 @@ public class GrayscaleProfile : FeatureProfile<GrayscaleFeature>
     {
         [Token(Token = "0x60010C8")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060010C8 token=0x60010C8 RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x060010C8 nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._qualitySettings;
+        }
     }
 
     [Token(Token = "0x60010C9")]

@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -81,7 +81,12 @@ internal sealed class TubeLightInstancingDrawer : IBaseLightDrawer<TubeLight>, I
     {
         [Token(Token = "0x60015CC")]
         [Address(RVA = "0x120DAE0", Offset = "0x120C4E0", VA = "0x18120DAE0", Slot = "5")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060015CC token=0x60015CC RVA=0x120DAE0"); }
+        get
+        {
+            // Reimplemented token=0x060015CC nativeRVA=0x120DAE0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._commandVersion;
+        }
     }
 
     [Token(Token = "0x60015CD")]

@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -154,7 +154,12 @@ public class VisorEffectProfile : ImageEffectProfile<VisorEffect>
     {
         [Token(Token = "0x60000C9")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000C9 token=0x60000C9 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x060000C9 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._edgeFadeCurve;
+        }
     }
 
     [Token(Token = "0x17000044")]
@@ -162,7 +167,12 @@ public class VisorEffectProfile : ImageEffectProfile<VisorEffect>
     {
         [Token(Token = "0x60000CA")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000CA token=0x60000CA RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x060000CA nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._blurShader;
+        }
     }
 
     [Token(Token = "0x17000045")]
@@ -170,7 +180,12 @@ public class VisorEffectProfile : ImageEffectProfile<VisorEffect>
     {
         [Token(Token = "0x60000CB")]
         [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000CB token=0x60000CB RVA=0x72C150"); }
+        get
+        {
+            // Reimplemented token=0x060000CB nativeRVA=0x72C150.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._visorShader;
+        }
     }
 
     [Token(Token = "0x17000046")]
@@ -186,7 +201,12 @@ public class VisorEffectProfile : ImageEffectProfile<VisorEffect>
     {
         [Token(Token = "0x60000CD")]
         [Address(RVA = "0x718780", Offset = "0x717180", VA = "0x180718780")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000CD token=0x60000CD RVA=0x718780"); }
+        get
+        {
+            // Reimplemented token=0x060000CD nativeRVA=0x718780.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._mask;
+        }
     }
 
     [Token(Token = "0x17000048")]
@@ -194,7 +214,12 @@ public class VisorEffectProfile : ImageEffectProfile<VisorEffect>
     {
         [Token(Token = "0x60000CE")]
         [Address(RVA = "0x7226E0", Offset = "0x7210E0", VA = "0x1807226E0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000CE token=0x60000CE RVA=0x7226E0"); }
+        get
+        {
+            // Reimplemented token=0x060000CE nativeRVA=0x7226E0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._scratches;
+        }
     }
 
     [Token(Token = "0x17000049")]
@@ -202,7 +227,12 @@ public class VisorEffectProfile : ImageEffectProfile<VisorEffect>
     {
         [Token(Token = "0x60000CF")]
         [Address(RVA = "0x927B40", Offset = "0x926540", VA = "0x180927B40")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000CF token=0x60000CF RVA=0x927B40"); }
+        get
+        {
+            // Reimplemented token=0x060000CF nativeRVA=0x927B40.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._scratchesIntensity;
+        }
     }
 
     [Token(Token = "0x1700004A")]
@@ -210,7 +240,12 @@ public class VisorEffectProfile : ImageEffectProfile<VisorEffect>
     {
         [Token(Token = "0x60000D0")]
         [Address(RVA = "0x7227C0", Offset = "0x7211C0", VA = "0x1807227C0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000D0 token=0x60000D0 RVA=0x7227C0"); }
+        get
+        {
+            // Reimplemented token=0x060000D0 nativeRVA=0x7227C0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._glassDamageMaterial;
+        }
     }
 
     [Token(Token = "0x1700004B")]
@@ -218,7 +253,12 @@ public class VisorEffectProfile : ImageEffectProfile<VisorEffect>
     {
         [Token(Token = "0x60000D1")]
         [Address(RVA = "0xBE6AB0", Offset = "0xBE54B0", VA = "0x180BE6AB0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000D1 token=0x60000D1 RVA=0xBE6AB0"); }
+        get
+        {
+            // Reimplemented token=0x060000D1 nativeRVA=0xBE6AB0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._minLightValue;
+        }
     }
 
     [Token(Token = "0x1700004C")]
@@ -226,7 +266,12 @@ public class VisorEffectProfile : ImageEffectProfile<VisorEffect>
     {
         [Token(Token = "0x60000D2")]
         [Address(RVA = "0x8F0E80", Offset = "0x8EF880", VA = "0x1808F0E80")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000D2 token=0x60000D2 RVA=0x8F0E80"); }
+        get
+        {
+            // Reimplemented token=0x060000D2 nativeRVA=0x8F0E80.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._isAffectedByLight;
+        }
     }
 
     [Token(Token = "0x1700004D")]
@@ -234,7 +279,12 @@ public class VisorEffectProfile : ImageEffectProfile<VisorEffect>
     {
         [Token(Token = "0x60000D3")]
         [Address(RVA = "0x6F3AD0", Offset = "0x6F24D0", VA = "0x1806F3AD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000D3 token=0x60000D3 RVA=0x6F3AD0"); }
+        get
+        {
+            // Reimplemented token=0x060000D3 nativeRVA=0x6F3AD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._visorEffectPrefab;
+        }
     }
 
     [Token(Token = "0x1700004E")]
@@ -242,7 +292,12 @@ public class VisorEffectProfile : ImageEffectProfile<VisorEffect>
     {
         [Token(Token = "0x60000D4")]
         [Address(RVA = "0x722900", Offset = "0x721300", VA = "0x180722900")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000D4 token=0x60000D4 RVA=0x722900"); }
+        get
+        {
+            // Reimplemented token=0x060000D4 nativeRVA=0x722900.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._blurMask;
+        }
     }
 
     [Token(Token = "0x1700004F")]
@@ -250,7 +305,12 @@ public class VisorEffectProfile : ImageEffectProfile<VisorEffect>
     {
         [Token(Token = "0x60000D5")]
         [Address(RVA = "0xBAC3F0", Offset = "0xBAADF0", VA = "0x180BAC3F0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000D5 token=0x60000D5 RVA=0xBAC3F0"); }
+        get
+        {
+            // Reimplemented token=0x060000D5 nativeRVA=0xBAC3F0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._downsample;
+        }
     }
 
     [Token(Token = "0x17000050")]
@@ -258,7 +318,12 @@ public class VisorEffectProfile : ImageEffectProfile<VisorEffect>
     {
         [Token(Token = "0x60000D6")]
         [Address(RVA = "0x8612B0", Offset = "0x85FCB0", VA = "0x1808612B0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000D6 token=0x60000D6 RVA=0x8612B0"); }
+        get
+        {
+            // Reimplemented token=0x060000D6 nativeRVA=0x8612B0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._blurSize;
+        }
     }
 
     [Token(Token = "0x17000051")]
@@ -266,7 +331,12 @@ public class VisorEffectProfile : ImageEffectProfile<VisorEffect>
     {
         [Token(Token = "0x60000D7")]
         [Address(RVA = "0xD02510", Offset = "0xD00F10", VA = "0x180D02510")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000D7 token=0x60000D7 RVA=0xD02510"); }
+        get
+        {
+            // Reimplemented token=0x060000D7 nativeRVA=0xD02510.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._blurIterations;
+        }
     }
 
     [Token(Token = "0x17000052")]
@@ -274,7 +344,12 @@ public class VisorEffectProfile : ImageEffectProfile<VisorEffect>
     {
         [Token(Token = "0x60000D8")]
         [Address(RVA = "0x702D30", Offset = "0x701730", VA = "0x180702D30")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000D8 token=0x60000D8 RVA=0x702D30"); }
+        get
+        {
+            // Reimplemented token=0x060000D8 nativeRVA=0x702D30.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._distortMask;
+        }
     }
 
     [Token(Token = "0x17000053")]
@@ -282,7 +357,12 @@ public class VisorEffectProfile : ImageEffectProfile<VisorEffect>
     {
         [Token(Token = "0x60000D9")]
         [Address(RVA = "0x14A1320", Offset = "0x149FD20", VA = "0x1814A1320")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000D9 token=0x60000D9 RVA=0x14A1320"); }
+        get
+        {
+            // Reimplemented token=0x060000D9 nativeRVA=0x14A1320.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._distortIntensity;
+        }
     }
 
     [Token(Token = "0x17000054")]
@@ -290,7 +370,12 @@ public class VisorEffectProfile : ImageEffectProfile<VisorEffect>
     {
         [Token(Token = "0x60000DA")]
         [Address(RVA = "0x8813E0", Offset = "0x87FDE0", VA = "0x1808813E0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000DA token=0x60000DA RVA=0x8813E0"); }
+        get
+        {
+            // Reimplemented token=0x060000DA nativeRVA=0x8813E0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._swingValue;
+        }
     }
 
     [Token(Token = "0x17000055")]
@@ -298,7 +383,12 @@ public class VisorEffectProfile : ImageEffectProfile<VisorEffect>
     {
         [Token(Token = "0x60000DB")]
         [Address(RVA = "0x702D50", Offset = "0x701750", VA = "0x180702D50")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000DB token=0x60000DB RVA=0x702D50"); }
+        get
+        {
+            // Reimplemented token=0x060000DB nativeRVA=0x702D50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._dx;
+        }
     }
 
     [Token(Token = "0x17000056")]
@@ -306,7 +396,12 @@ public class VisorEffectProfile : ImageEffectProfile<VisorEffect>
     {
         [Token(Token = "0x60000DC")]
         [Address(RVA = "0x702D20", Offset = "0x701720", VA = "0x180702D20")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000DC token=0x60000DC RVA=0x702D20"); }
+        get
+        {
+            // Reimplemented token=0x060000DC nativeRVA=0x702D20.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._dy;
+        }
     }
 
     [Token(Token = "0x17000057")]
@@ -314,7 +409,12 @@ public class VisorEffectProfile : ImageEffectProfile<VisorEffect>
     {
         [Token(Token = "0x60000DD")]
         [Address(RVA = "0x722BC0", Offset = "0x7215C0", VA = "0x180722BC0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000DD token=0x60000DD RVA=0x722BC0"); }
+        get
+        {
+            // Reimplemented token=0x060000DD nativeRVA=0x722BC0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._hitSwingCurve;
+        }
     }
 
     [Token(Token = "0x17000058")]
@@ -322,7 +422,12 @@ public class VisorEffectProfile : ImageEffectProfile<VisorEffect>
     {
         [Token(Token = "0x60000DE")]
         [Address(RVA = "0x722C30", Offset = "0x721630", VA = "0x180722C30")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000DE token=0x60000DE RVA=0x722C30"); }
+        get
+        {
+            // Reimplemented token=0x060000DE nativeRVA=0x722C30.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._walkRotation;
+        }
     }
 
     [Token(Token = "0x17000059")]
@@ -330,7 +435,12 @@ public class VisorEffectProfile : ImageEffectProfile<VisorEffect>
     {
         [Token(Token = "0x60000DF")]
         [Address(RVA = "0x72C4F0", Offset = "0x72AEF0", VA = "0x18072C4F0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000DF token=0x60000DF RVA=0x72C4F0"); }
+        get
+        {
+            // Reimplemented token=0x060000DF nativeRVA=0x72C4F0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._hitZoomMultiply;
+        }
     }
 
     [Token(Token = "0x1700005A")]
@@ -338,7 +448,12 @@ public class VisorEffectProfile : ImageEffectProfile<VisorEffect>
     {
         [Token(Token = "0x60000E0")]
         [Address(RVA = "0x72C510", Offset = "0x72AF10", VA = "0x18072C510")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000E0 token=0x60000E0 RVA=0x72C510"); }
+        get
+        {
+            // Reimplemented token=0x060000E0 nativeRVA=0x72C510.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._stepFrequency;
+        }
     }
 
     [Token(Token = "0x1700005B")]
@@ -346,7 +461,12 @@ public class VisorEffectProfile : ImageEffectProfile<VisorEffect>
     {
         [Token(Token = "0x60000E1")]
         [Address(RVA = "0x12DDB50", Offset = "0x12DC550", VA = "0x1812DDB50")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000E1 token=0x60000E1 RVA=0x12DDB50"); }
+        get
+        {
+            // Reimplemented token=0x060000E1 nativeRVA=0x12DDB50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._velocity;
+        }
     }
 
     [Token(Token = "0x60000E2")]

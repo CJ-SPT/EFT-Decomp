@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -41,7 +41,12 @@ public class FisheyeProfile : ImageEffectProfile<Fisheye>
     {
         [Token(Token = "0x6000382")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000382 token=0x6000382 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x06000382 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shader;
+        }
     }
 
     [Token(Token = "0x17000183")]
@@ -49,7 +54,12 @@ public class FisheyeProfile : ImageEffectProfile<Fisheye>
     {
         [Token(Token = "0x6000383")]
         [Address(RVA = "0x8AF510", Offset = "0x8ADF10", VA = "0x1808AF510")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000383 token=0x6000383 RVA=0x8AF510"); }
+        get
+        {
+            // Reimplemented token=0x06000383 nativeRVA=0x8AF510.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._intensity;
+        }
     }
 
     [Token(Token = "0x17000184")]
@@ -57,7 +67,12 @@ public class FisheyeProfile : ImageEffectProfile<Fisheye>
     {
         [Token(Token = "0x6000384")]
         [Address(RVA = "0xCE5970", Offset = "0xCE4370", VA = "0x180CE5970")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000384 token=0x6000384 RVA=0xCE5970"); }
+        get
+        {
+            // Reimplemented token=0x06000384 nativeRVA=0xCE5970.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._strengthX;
+        }
     }
 
     [Token(Token = "0x17000185")]
@@ -65,7 +80,12 @@ public class FisheyeProfile : ImageEffectProfile<Fisheye>
     {
         [Token(Token = "0x6000385")]
         [Address(RVA = "0x715F00", Offset = "0x714900", VA = "0x180715F00")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000385 token=0x6000385 RVA=0x715F00"); }
+        get
+        {
+            // Reimplemented token=0x06000385 nativeRVA=0x715F00.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._strengthY;
+        }
     }
 
     [Token(Token = "0x6000386")]

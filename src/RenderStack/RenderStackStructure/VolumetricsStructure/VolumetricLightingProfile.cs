@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -64,7 +64,12 @@ public class VolumetricLightingProfile : FeatureProfile<VolumetricLighting>
     {
         [Token(Token = "0x6000805")]
         [Address(RVA = "0x6C3750", Offset = "0x6C2150", VA = "0x1806C3750")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000805 token=0x6000805 RVA=0x6C3750"); }
+        get
+        {
+            // Reimplemented token=0x06000805 nativeRVA=0x6C3750.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._isOn;
+        }
     }
 
     [Token(Token = "0x17000363")]
@@ -72,7 +77,12 @@ public class VolumetricLightingProfile : FeatureProfile<VolumetricLighting>
     {
         [Token(Token = "0x6000806")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000806 token=0x6000806 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x06000806 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._preLightPoint;
+        }
     }
 
     [Token(Token = "0x17000364")]
@@ -80,7 +90,12 @@ public class VolumetricLightingProfile : FeatureProfile<VolumetricLighting>
     {
         [Token(Token = "0x6000807")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000807 token=0x6000807 RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x06000807 nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._postRenderPoint;
+        }
     }
 
     [Token(Token = "0x17000365")]
@@ -88,7 +103,12 @@ public class VolumetricLightingProfile : FeatureProfile<VolumetricLighting>
     {
         [Token(Token = "0x6000808")]
         [Address(RVA = "0xCB3470", Offset = "0xCB1E70", VA = "0x180CB3470")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000808 token=0x6000808 RVA=0xCB3470"); }
+        get
+        {
+            // Reimplemented token=0x06000808 nativeRVA=0xCB3470.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._resolution;
+        }
     }
 
     [Token(Token = "0x17000366")]
@@ -96,7 +116,12 @@ public class VolumetricLightingProfile : FeatureProfile<VolumetricLighting>
     {
         [Token(Token = "0x6000809")]
         [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000809 token=0x6000809 RVA=0x72C150"); }
+        get
+        {
+            // Reimplemented token=0x06000809 nativeRVA=0x72C150.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._noiseVolumeAsset;
+        }
     }
 
     [Token(Token = "0x17000367")]
@@ -104,7 +129,12 @@ public class VolumetricLightingProfile : FeatureProfile<VolumetricLighting>
     {
         [Token(Token = "0x600080A")]
         [Address(RVA = "0x7397A0", Offset = "0x7381A0", VA = "0x1807397A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600080A token=0x600080A RVA=0x7397A0"); }
+        get
+        {
+            // Reimplemented token=0x0600080A nativeRVA=0x7397A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._blitAddShader;
+        }
     }
 
     [Token(Token = "0x17000368")]
@@ -112,7 +142,12 @@ public class VolumetricLightingProfile : FeatureProfile<VolumetricLighting>
     {
         [Token(Token = "0x600080B")]
         [Address(RVA = "0x718780", Offset = "0x717180", VA = "0x180718780")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600080B token=0x600080B RVA=0x718780"); }
+        get
+        {
+            // Reimplemented token=0x0600080B nativeRVA=0x718780.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._bilateralBlur;
+        }
     }
 
     [Token(Token = "0x17000369")]
@@ -120,7 +155,12 @@ public class VolumetricLightingProfile : FeatureProfile<VolumetricLighting>
     {
         [Token(Token = "0x600080C")]
         [Address(RVA = "0x7226E0", Offset = "0x7210E0", VA = "0x1807226E0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600080C token=0x600080C RVA=0x7226E0"); }
+        get
+        {
+            // Reimplemented token=0x0600080C nativeRVA=0x7226E0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._volumetricLightShader;
+        }
     }
 
     [Token(Token = "0x1700036A")]
@@ -128,7 +168,12 @@ public class VolumetricLightingProfile : FeatureProfile<VolumetricLighting>
     {
         [Token(Token = "0x600080D")]
         [Address(RVA = "0x7227C0", Offset = "0x7211C0", VA = "0x1807227C0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600080D token=0x600080D RVA=0x7227C0"); }
+        get
+        {
+            // Reimplemented token=0x0600080D nativeRVA=0x7227C0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._defaultSpotCookie;
+        }
     }
 
     [Token(Token = "0x600080E")]

@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -231,7 +231,12 @@ public class RshgExplosion : IRshgExplosion, IFeature
         [Token(Token = "0x6000A17")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000A17 token=0x6000A17 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x06000A17 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Profile__BackingField;
+        }
     }
 
     [Token(Token = "0x17000431")]
@@ -240,7 +245,12 @@ public class RshgExplosion : IRshgExplosion, IFeature
         [Token(Token = "0x6000A18")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000A18 token=0x6000A18 RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x06000A18 nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Material__BackingField;
+        }
     }
 
     [Token(Token = "0x17000432")]
@@ -249,7 +259,12 @@ public class RshgExplosion : IRshgExplosion, IFeature
         [Token(Token = "0x6000A19")]
         [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000A19 token=0x6000A19 RVA=0x72C150"); }
+        get
+        {
+            // Reimplemented token=0x06000A19 nativeRVA=0x72C150.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.ParticleBuffer__BackingField;
+        }
     }
 
     [Token(Token = "0x17000433")]
@@ -258,7 +273,12 @@ public class RshgExplosion : IRshgExplosion, IFeature
         [Token(Token = "0x6000A1A")]
         [Address(RVA = "0x7397A0", Offset = "0x7381A0", VA = "0x1807397A0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000A1A token=0x6000A1A RVA=0x7397A0"); }
+        get
+        {
+            // Reimplemented token=0x06000A1A nativeRVA=0x7397A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Particles__BackingField;
+        }
     }
 
     [Token(Token = "0x17000434")]
@@ -267,11 +287,21 @@ public class RshgExplosion : IRshgExplosion, IFeature
         [Token(Token = "0x6000A1B")]
         [Address(RVA = "0x751BB0", Offset = "0x7505B0", VA = "0x180751BB0", Slot = "4")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000A1B token=0x6000A1B RVA=0x751BB0"); }
+        get
+        {
+            // Reimplemented token=0x06000A1B nativeRVA=0x751BB0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.IsIndoor__BackingField;
+        }
         [Token(Token = "0x6000A1C")]
         [Address(RVA = "0x751BC0", Offset = "0x7505C0", VA = "0x180751BC0", Slot = "5")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000A1C token=0x6000A1C RVA=0x751BC0"); }
+        set
+        {
+            // Reimplemented token=0x06000A1C nativeRVA=0x751BC0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.IsIndoor__BackingField = value;
+        }
     }
 
     [Token(Token = "0x6000A1D")]

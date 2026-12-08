@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -141,7 +141,12 @@ public sealed class DistantShadowsProfile : FeatureProfile<DistantShadows>
     {
         [Token(Token = "0x600122A")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600122A token=0x600122A RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x0600122A nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._setup;
+        }
     }
 
     [Token(Token = "0x1700071A")]
@@ -149,7 +154,12 @@ public sealed class DistantShadowsProfile : FeatureProfile<DistantShadows>
     {
         [Token(Token = "0x600122B")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600122B token=0x600122B RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x0600122B nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._cleanup;
+        }
     }
 
     [Token(Token = "0x1700071B")]
@@ -157,7 +167,12 @@ public sealed class DistantShadowsProfile : FeatureProfile<DistantShadows>
     {
         [Token(Token = "0x600122C")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600122C token=0x600122C RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x0600122C nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._sourceCameraType;
+        }
     }
 
     [Token(Token = "0x1700071C")]
@@ -165,7 +180,12 @@ public sealed class DistantShadowsProfile : FeatureProfile<DistantShadows>
     {
         [Token(Token = "0x600122D")]
         [Address(RVA = "0x715F00", Offset = "0x714900", VA = "0x180715F00")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600122D token=0x600122D RVA=0x715F00"); }
+        get
+        {
+            // Reimplemented token=0x0600122D nativeRVA=0x715F00.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._minimumCasterSize;
+        }
     }
 
     [Token(Token = "0x1700071D")]
@@ -173,7 +193,12 @@ public sealed class DistantShadowsProfile : FeatureProfile<DistantShadows>
     {
         [Token(Token = "0x600122E")]
         [Address(RVA = "0xBD7B00", Offset = "0xBD6500", VA = "0x180BD7B00")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600122E token=0x600122E RVA=0xBD7B00"); }
+        get
+        {
+            // Reimplemented token=0x0600122E nativeRVA=0xBD7B00.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._disableWind;
+        }
     }
 
     [Token(Token = "0x1700071E")]
@@ -181,7 +206,12 @@ public sealed class DistantShadowsProfile : FeatureProfile<DistantShadows>
     {
         [Token(Token = "0x600122F")]
         [Address(RVA = "0x759E00", Offset = "0x758800", VA = "0x180759E00")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600122F token=0x600122F RVA=0x759E00"); }
+        get
+        {
+            // Reimplemented token=0x0600122F nativeRVA=0x759E00.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._resolution;
+        }
     }
 
     [Token(Token = "0x1700071F")]
@@ -189,7 +219,12 @@ public sealed class DistantShadowsProfile : FeatureProfile<DistantShadows>
     {
         [Token(Token = "0x6001230")]
         [Address(RVA = "0xE16DA0", Offset = "0xE157A0", VA = "0x180E16DA0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001230 token=0x6001230 RVA=0xE16DA0"); }
+        get
+        {
+            // Reimplemented token=0x06001230 nativeRVA=0xE16DA0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._halfExtent;
+        }
     }
 
     [Token(Token = "0x17000720")]
@@ -197,7 +232,12 @@ public sealed class DistantShadowsProfile : FeatureProfile<DistantShadows>
     {
         [Token(Token = "0x6001231")]
         [Address(RVA = "0xCCD1F0", Offset = "0xCCBBF0", VA = "0x180CCD1F0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001231 token=0x6001231 RVA=0xCCD1F0"); }
+        get
+        {
+            // Reimplemented token=0x06001231 nativeRVA=0xCCD1F0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._lightOffset;
+        }
     }
 
     [Token(Token = "0x17000721")]
@@ -205,7 +245,12 @@ public sealed class DistantShadowsProfile : FeatureProfile<DistantShadows>
     {
         [Token(Token = "0x6001232")]
         [Address(RVA = "0xE486D0", Offset = "0xE470D0", VA = "0x180E486D0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001232 token=0x6001232 RVA=0xE486D0"); }
+        get
+        {
+            // Reimplemented token=0x06001232 nativeRVA=0xE486D0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._depth;
+        }
     }
 
     [Token(Token = "0x17000722")]
@@ -213,7 +258,12 @@ public sealed class DistantShadowsProfile : FeatureProfile<DistantShadows>
     {
         [Token(Token = "0x6001233")]
         [Address(RVA = "0x73EC80", Offset = "0x73D680", VA = "0x18073EC80")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001233 token=0x6001233 RVA=0x73EC80"); }
+        get
+        {
+            // Reimplemented token=0x06001233 nativeRVA=0x73EC80.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._drawsPerFrame;
+        }
     }
 
     [Token(Token = "0x17000723")]
@@ -221,7 +271,12 @@ public sealed class DistantShadowsProfile : FeatureProfile<DistantShadows>
     {
         [Token(Token = "0x6001234")]
         [Address(RVA = "0xDBE320", Offset = "0xDBCD20", VA = "0x180DBE320")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001234 token=0x6001234 RVA=0xDBE320"); }
+        get
+        {
+            // Reimplemented token=0x06001234 nativeRVA=0xDBE320.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._instancesPerFrame;
+        }
     }
 
     [Token(Token = "0x17000724")]
@@ -229,7 +284,12 @@ public sealed class DistantShadowsProfile : FeatureProfile<DistantShadows>
     {
         [Token(Token = "0x6001235")]
         [Address(RVA = "0x927B40", Offset = "0x926540", VA = "0x180927B40")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001235 token=0x6001235 RVA=0x927B40"); }
+        get
+        {
+            // Reimplemented token=0x06001235 nativeRVA=0x927B40.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._rebuildAngle;
+        }
     }
 
     [Token(Token = "0x17000725")]
@@ -237,7 +297,12 @@ public sealed class DistantShadowsProfile : FeatureProfile<DistantShadows>
     {
         [Token(Token = "0x6001236")]
         [Address(RVA = "0xBE6B20", Offset = "0xBE5520", VA = "0x180BE6B20")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001236 token=0x6001236 RVA=0xBE6B20"); }
+        get
+        {
+            // Reimplemented token=0x06001236 nativeRVA=0xBE6B20.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._rebuildDistance;
+        }
     }
 
     [Token(Token = "0x17000726")]
@@ -245,7 +310,12 @@ public sealed class DistantShadowsProfile : FeatureProfile<DistantShadows>
     {
         [Token(Token = "0x6001237")]
         [Address(RVA = "0xBE6AA0", Offset = "0xBE54A0", VA = "0x180BE6AA0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001237 token=0x6001237 RVA=0xBE6AA0"); }
+        get
+        {
+            // Reimplemented token=0x06001237 nativeRVA=0xBE6AA0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._instantRebuildAngle;
+        }
     }
 
     [Token(Token = "0x17000727")]
@@ -253,7 +323,12 @@ public sealed class DistantShadowsProfile : FeatureProfile<DistantShadows>
     {
         [Token(Token = "0x6001238")]
         [Address(RVA = "0x78D420", Offset = "0x78BE20", VA = "0x18078D420")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001238 token=0x6001238 RVA=0x78D420"); }
+        get
+        {
+            // Reimplemented token=0x06001238 nativeRVA=0x78D420.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._maximumBlendTime;
+        }
     }
 
     [Token(Token = "0x17000728")]
@@ -261,7 +336,12 @@ public sealed class DistantShadowsProfile : FeatureProfile<DistantShadows>
     {
         [Token(Token = "0x6001239")]
         [Address(RVA = "0xBE6AB0", Offset = "0xBE54B0", VA = "0x180BE6AB0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001239 token=0x6001239 RVA=0xBE6AB0"); }
+        get
+        {
+            // Reimplemented token=0x06001239 nativeRVA=0xBE6AB0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._depthBias;
+        }
     }
 
     [Token(Token = "0x17000729")]
@@ -269,7 +349,12 @@ public sealed class DistantShadowsProfile : FeatureProfile<DistantShadows>
     {
         [Token(Token = "0x600123A")]
         [Address(RVA = "0xBE6AC0", Offset = "0xBE54C0", VA = "0x180BE6AC0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600123A token=0x600123A RVA=0xBE6AC0"); }
+        get
+        {
+            // Reimplemented token=0x0600123A nativeRVA=0xBE6AC0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._normalBias;
+        }
     }
 
     [Token(Token = "0x1700072A")]
@@ -277,7 +362,12 @@ public sealed class DistantShadowsProfile : FeatureProfile<DistantShadows>
     {
         [Token(Token = "0x600123B")]
         [Address(RVA = "0xA6F990", Offset = "0xA6E390", VA = "0x180A6F990")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600123B token=0x600123B RVA=0xA6F990"); }
+        get
+        {
+            // Reimplemented token=0x0600123B nativeRVA=0xA6F990.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._filterRadius;
+        }
     }
 
     [Token(Token = "0x1700072B")]
@@ -285,7 +375,12 @@ public sealed class DistantShadowsProfile : FeatureProfile<DistantShadows>
     {
         [Token(Token = "0x600123C")]
         [Address(RVA = "0xBE6AD0", Offset = "0xBE54D0", VA = "0x180BE6AD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600123C token=0x600123C RVA=0xBE6AD0"); }
+        get
+        {
+            // Reimplemented token=0x0600123C nativeRVA=0xBE6AD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._cascadeBlend;
+        }
     }
 
     [Token(Token = "0x1700072C")]
@@ -293,7 +388,12 @@ public sealed class DistantShadowsProfile : FeatureProfile<DistantShadows>
     {
         [Token(Token = "0x600123D")]
         [Address(RVA = "0xBE6AE0", Offset = "0xBE54E0", VA = "0x180BE6AE0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600123D token=0x600123D RVA=0xBE6AE0"); }
+        get
+        {
+            // Reimplemented token=0x0600123D nativeRVA=0xBE6AE0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._edgeFade;
+        }
     }
 
     [Token(Token = "0x1700072D")]
@@ -301,7 +401,12 @@ public sealed class DistantShadowsProfile : FeatureProfile<DistantShadows>
     {
         [Token(Token = "0x600123E")]
         [Address(RVA = "0xBE6AF0", Offset = "0xBE54F0", VA = "0x180BE6AF0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600123E token=0x600123E RVA=0xBE6AF0"); }
+        get
+        {
+            // Reimplemented token=0x0600123E nativeRVA=0xBE6AF0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._farVegetationLight;
+        }
     }
 
     [Token(Token = "0x600123F")]

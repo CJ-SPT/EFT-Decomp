@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -44,7 +44,12 @@ public class ColorCorrectionCurvesProfile : ImageEffectProfile<ColorCorrectionCu
     {
         [Token(Token = "0x6000020")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000020 token=0x6000020 RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x06000020 nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._redChannel;
+        }
     }
 
     [Token(Token = "0x1700000B")]
@@ -52,7 +57,12 @@ public class ColorCorrectionCurvesProfile : ImageEffectProfile<ColorCorrectionCu
     {
         [Token(Token = "0x6000021")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000021 token=0x6000021 RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x06000021 nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._greenChannel;
+        }
     }
 
     [Token(Token = "0x1700000C")]
@@ -60,7 +70,12 @@ public class ColorCorrectionCurvesProfile : ImageEffectProfile<ColorCorrectionCu
     {
         [Token(Token = "0x6000022")]
         [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000022 token=0x6000022 RVA=0x72C150"); }
+        get
+        {
+            // Reimplemented token=0x06000022 nativeRVA=0x72C150.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._blueChannel;
+        }
     }
 
     [Token(Token = "0x1700000D")]
@@ -68,7 +83,12 @@ public class ColorCorrectionCurvesProfile : ImageEffectProfile<ColorCorrectionCu
     {
         [Token(Token = "0x6000023")]
         [Address(RVA = "0x715F40", Offset = "0x714940", VA = "0x180715F40")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000023 token=0x6000023 RVA=0x715F40"); }
+        get
+        {
+            // Reimplemented token=0x06000023 nativeRVA=0x715F40.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._saturation;
+        }
     }
 
     [Token(Token = "0x1700000E")]
@@ -76,7 +96,12 @@ public class ColorCorrectionCurvesProfile : ImageEffectProfile<ColorCorrectionCu
     {
         [Token(Token = "0x6000024")]
         [Address(RVA = "0x718780", Offset = "0x717180", VA = "0x180718780")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000024 token=0x6000024 RVA=0x718780"); }
+        get
+        {
+            // Reimplemented token=0x06000024 nativeRVA=0x718780.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._simpleColorCorrectionCurvesShader;
+        }
     }
 
     [Token(Token = "0x6000025")]

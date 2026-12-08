@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -105,7 +105,12 @@ public class Water : IWater, IRenderStackObjectHost<WaterObject>, IRenderStackOb
     {
         [Token(Token = "0x600070F")]
         [Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600070F token=0x600070F RVA=0x765DD0"); }
+        get
+        {
+            // Reimplemented token=0x0600070F nativeRVA=0x765DD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._objects;
+        }
     }
 
     [Token(Token = "0x17000307")]
@@ -114,7 +119,12 @@ public class Water : IWater, IRenderStackObjectHost<WaterObject>, IRenderStackOb
         [Token(Token = "0x6000710")]
         [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000710 token=0x6000710 RVA=0x72C150"); }
+        get
+        {
+            // Reimplemented token=0x06000710 nativeRVA=0x72C150.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.WaterEffectsSettings__BackingField;
+        }
         [Token(Token = "0x6000711")]
         [Address(RVA = "0x72C160", Offset = "0x72AB60", VA = "0x18072C160")]
         [CompilerGenerated]
@@ -127,7 +137,12 @@ public class Water : IWater, IRenderStackObjectHost<WaterObject>, IRenderStackOb
         [Token(Token = "0x6000712")]
         [Address(RVA = "0x7397A0", Offset = "0x7381A0", VA = "0x1807397A0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000712 token=0x6000712 RVA=0x7397A0"); }
+        get
+        {
+            // Reimplemented token=0x06000712 nativeRVA=0x7397A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.WaterSettings__BackingField;
+        }
         [Token(Token = "0x6000713")]
         [Address(RVA = "0x7397B0", Offset = "0x7381B0", VA = "0x1807397B0")]
         [CompilerGenerated]
@@ -140,7 +155,12 @@ public class Water : IWater, IRenderStackObjectHost<WaterObject>, IRenderStackOb
         [Token(Token = "0x6000714")]
         [Address(RVA = "0x718780", Offset = "0x717180", VA = "0x180718780")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000714 token=0x6000714 RVA=0x718780"); }
+        get
+        {
+            // Reimplemented token=0x06000714 nativeRVA=0x718780.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.UnderwaterSettings__BackingField;
+        }
         [Token(Token = "0x6000715")]
         [Address(RVA = "0x718790", Offset = "0x717190", VA = "0x180718790")]
         [CompilerGenerated]

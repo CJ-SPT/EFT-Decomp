@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -81,7 +81,12 @@ public class VolumetricLighting : IVolumetricLight, IRenderStackObjectHost<Volum
         [Token(Token = "0x60007E7")]
         [Address(RVA = "0x722750", Offset = "0x721150", VA = "0x180722750")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060007E7 token=0x60007E7 RVA=0x722750"); }
+        get
+        {
+            // Reimplemented token=0x060007E7 nativeRVA=0x722750.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.DitheringTexture__BackingField;
+        }
     }
 
     [Token(Token = "0x1700035B")]
@@ -90,7 +95,12 @@ public class VolumetricLighting : IVolumetricLight, IRenderStackObjectHost<Volum
         [Token(Token = "0x60007E8")]
         [Address(RVA = "0x7227C0", Offset = "0x7211C0", VA = "0x1807227C0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060007E8 token=0x60007E8 RVA=0x7227C0"); }
+        get
+        {
+            // Reimplemented token=0x060007E8 nativeRVA=0x7227C0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.NoiseTexture__BackingField;
+        }
     }
 
     [Token(Token = "0x1700035C")]
@@ -115,7 +125,12 @@ public class VolumetricLighting : IVolumetricLight, IRenderStackObjectHost<Volum
     {
         [Token(Token = "0x60007EB")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060007EB token=0x60007EB RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x060007EB nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._storage;
+        }
     }
 
     [Token(Token = "0x1700035F")]
@@ -123,7 +138,12 @@ public class VolumetricLighting : IVolumetricLight, IRenderStackObjectHost<Volum
     {
         [Token(Token = "0x60007EC")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060007EC token=0x60007EC RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x060007EC nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._batches;
+        }
     }
 
     [Token(Token = "0x17000360")]
@@ -131,7 +151,12 @@ public class VolumetricLighting : IVolumetricLight, IRenderStackObjectHost<Volum
     {
         [Token(Token = "0x60007ED")]
         [Address(RVA = "0x73CB70", Offset = "0x73B570", VA = "0x18073CB70", Slot = "4")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060007ED token=0x60007ED RVA=0x73CB70"); }
+        get
+        {
+            // Reimplemented token=0x060007ED nativeRVA=0x73CB70.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._enabled;
+        }
         [Token(Token = "0x60007EE")]
         [Address(RVA = "0x4AD8930", Offset = "0x4AD7330", VA = "0x184AD8930", Slot = "5")]
         set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060007EE token=0x60007EE RVA=0x4AD8930"); }
@@ -142,7 +167,12 @@ public class VolumetricLighting : IVolumetricLight, IRenderStackObjectHost<Volum
     {
         [Token(Token = "0x60007EF")]
         [Address(RVA = "0x871A80", Offset = "0x870480", VA = "0x180871A80", Slot = "6")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060007EF token=0x60007EF RVA=0x871A80"); }
+        get
+        {
+            // Reimplemented token=0x060007EF nativeRVA=0x871A80.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._resolution;
+        }
         [Token(Token = "0x60007F0")]
         [Address(RVA = "0x4AD8960", Offset = "0x4AD7360", VA = "0x184AD8960", Slot = "7")]
         set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060007F0 token=0x60007F0 RVA=0x4AD8960"); }

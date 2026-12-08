@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -109,7 +109,12 @@ public class DepthOfField : IImageEffect
     {
         [Token(Token = "0x6000468")]
         [Address(RVA = "0x722830", Offset = "0x721230", VA = "0x180722830")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000468 token=0x6000468 RVA=0x722830"); }
+        get
+        {
+            // Reimplemented token=0x06000468 nativeRVA=0x722830.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._value;
+        }
     }
 
     [Token(Token = "0x170001EF")]
@@ -129,7 +134,12 @@ public class DepthOfField : IImageEffect
         [Token(Token = "0x600046B")]
         [Address(RVA = "0x7229D0", Offset = "0x7213D0", VA = "0x1807229D0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600046B token=0x600046B RVA=0x7229D0"); }
+        get
+        {
+            // Reimplemented token=0x0600046B nativeRVA=0x7229D0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.FocalTransform__BackingField;
+        }
         [Token(Token = "0x600046C")]
         [Address(RVA = "0x7229E0", Offset = "0x7213E0", VA = "0x1807229E0")]
         [CompilerGenerated]
@@ -142,11 +152,21 @@ public class DepthOfField : IImageEffect
         [Token(Token = "0x600046D")]
         [Address(RVA = "0xD53260", Offset = "0xD51C60", VA = "0x180D53260")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600046D token=0x600046D RVA=0xD53260"); }
+        get
+        {
+            // Reimplemented token=0x0600046D nativeRVA=0xD53260.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.HighResolution__BackingField;
+        }
         [Token(Token = "0x600046E")]
         [Address(RVA = "0xDC1FC0", Offset = "0xDC09C0", VA = "0x180DC1FC0")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600046E token=0x600046E RVA=0xDC1FC0"); }
+        set
+        {
+            // Reimplemented token=0x0600046E nativeRVA=0xDC1FC0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.HighResolution__BackingField = value;
+        }
     }
 
     [Token(Token = "0x170001F2")]
@@ -155,11 +175,21 @@ public class DepthOfField : IImageEffect
         [Token(Token = "0x600046F")]
         [Address(RVA = "0x13E9B80", Offset = "0x13E8580", VA = "0x1813E9B80")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600046F token=0x600046F RVA=0x13E9B80"); }
+        get
+        {
+            // Reimplemented token=0x0600046F nativeRVA=0x13E9B80.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.BlurType__BackingField;
+        }
         [Token(Token = "0x6000470")]
         [Address(RVA = "0x13EA870", Offset = "0x13E9270", VA = "0x1813EA870")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000470 token=0x6000470 RVA=0x13EA870"); }
+        set
+        {
+            // Reimplemented token=0x06000470 nativeRVA=0x13EA870.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.BlurType__BackingField = value;
+        }
     }
 
     [Token(Token = "0x170001F3")]
@@ -168,11 +198,21 @@ public class DepthOfField : IImageEffect
         [Token(Token = "0x6000471")]
         [Address(RVA = "0xA3E400", Offset = "0xA3CE00", VA = "0x180A3E400")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000471 token=0x6000471 RVA=0xA3E400"); }
+        get
+        {
+            // Reimplemented token=0x06000471 nativeRVA=0xA3E400.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.BlurSampleCount__BackingField;
+        }
         [Token(Token = "0x6000472")]
         [Address(RVA = "0xA3E410", Offset = "0xA3CE10", VA = "0x180A3E410")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000472 token=0x6000472 RVA=0xA3E410"); }
+        set
+        {
+            // Reimplemented token=0x06000472 nativeRVA=0xA3E410.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.BlurSampleCount__BackingField = value;
+        }
     }
 
     [Token(Token = "0x170001F4")]
@@ -181,11 +221,21 @@ public class DepthOfField : IImageEffect
         [Token(Token = "0x6000473")]
         [Address(RVA = "0x8813E0", Offset = "0x87FDE0", VA = "0x1808813E0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000473 token=0x6000473 RVA=0x8813E0"); }
+        get
+        {
+            // Reimplemented token=0x06000473 nativeRVA=0x8813E0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Dx11BokehThreshold__BackingField;
+        }
         [Token(Token = "0x6000474")]
         [Address(RVA = "0x1B8D020", Offset = "0x1B8BA20", VA = "0x181B8D020")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000474 token=0x6000474 RVA=0x1B8D020"); }
+        set
+        {
+            // Reimplemented token=0x06000474 nativeRVA=0x1B8D020.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.Dx11BokehThreshold__BackingField = value;
+        }
     }
 
     [Token(Token = "0x170001F5")]
@@ -194,11 +244,21 @@ public class DepthOfField : IImageEffect
         [Token(Token = "0x6000475")]
         [Address(RVA = "0x87D2B0", Offset = "0x87BCB0", VA = "0x18087D2B0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000475 token=0x6000475 RVA=0x87D2B0"); }
+        get
+        {
+            // Reimplemented token=0x06000475 nativeRVA=0x87D2B0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Dx11SpawnHeuristic__BackingField;
+        }
         [Token(Token = "0x6000476")]
         [Address(RVA = "0xA8CCE0", Offset = "0xA8B6E0", VA = "0x180A8CCE0")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000476 token=0x6000476 RVA=0xA8CCE0"); }
+        set
+        {
+            // Reimplemented token=0x06000476 nativeRVA=0xA8CCE0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.Dx11SpawnHeuristic__BackingField = value;
+        }
     }
 
     [Token(Token = "0x170001F6")]
@@ -207,7 +267,12 @@ public class DepthOfField : IImageEffect
         [Token(Token = "0x6000477")]
         [Address(RVA = "0x702D20", Offset = "0x701720", VA = "0x180702D20")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000477 token=0x6000477 RVA=0x702D20"); }
+        get
+        {
+            // Reimplemented token=0x06000477 nativeRVA=0x702D20.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Dx11BokehTexture__BackingField;
+        }
         [Token(Token = "0x6000478")]
         [Address(RVA = "0x722B60", Offset = "0x721560", VA = "0x180722B60")]
         [CompilerGenerated]
@@ -220,11 +285,21 @@ public class DepthOfField : IImageEffect
         [Token(Token = "0x6000479")]
         [Address(RVA = "0x71BCF0", Offset = "0x71A6F0", VA = "0x18071BCF0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000479 token=0x6000479 RVA=0x71BCF0"); }
+        get
+        {
+            // Reimplemented token=0x06000479 nativeRVA=0x71BCF0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Dx11BokehScale__BackingField;
+        }
         [Token(Token = "0x600047A")]
         [Address(RVA = "0x194A660", Offset = "0x1949060", VA = "0x18194A660")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600047A token=0x600047A RVA=0x194A660"); }
+        set
+        {
+            // Reimplemented token=0x0600047A nativeRVA=0x194A660.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.Dx11BokehScale__BackingField = value;
+        }
     }
 
     [Token(Token = "0x170001F8")]
@@ -233,11 +308,21 @@ public class DepthOfField : IImageEffect
         [Token(Token = "0x600047B")]
         [Address(RVA = "0x8B3470", Offset = "0x8B1E70", VA = "0x1808B3470")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600047B token=0x600047B RVA=0x8B3470"); }
+        get
+        {
+            // Reimplemented token=0x0600047B nativeRVA=0x8B3470.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Dx11BokehIntensity__BackingField;
+        }
         [Token(Token = "0x600047C")]
         [Address(RVA = "0x8B3480", Offset = "0x8B1E80", VA = "0x1808B3480")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600047C token=0x600047C RVA=0x8B3480"); }
+        set
+        {
+            // Reimplemented token=0x0600047C nativeRVA=0x8B3480.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.Dx11BokehIntensity__BackingField = value;
+        }
     }
 
     [Token(Token = "0x600047D")]

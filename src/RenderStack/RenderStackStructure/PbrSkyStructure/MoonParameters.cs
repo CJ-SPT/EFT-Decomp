@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -57,7 +57,12 @@ public class MoonParameters
     {
         [Token(Token = "0x6000B23")]
         [Address(RVA = "0x747140", Offset = "0x745B40", VA = "0x180747140")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000B23 token=0x6000B23 RVA=0x747140"); }
+        get
+        {
+            // Reimplemented token=0x06000B23 nativeRVA=0x747140.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._meshColor;
+        }
     }
 
     [Token(Token = "0x170004AD")]
@@ -65,7 +70,12 @@ public class MoonParameters
     {
         [Token(Token = "0x6000B24")]
         [Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000B24 token=0x6000B24 RVA=0x765DD0"); }
+        get
+        {
+            // Reimplemented token=0x06000B24 nativeRVA=0x765DD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._haloColor;
+        }
     }
 
     [Token(Token = "0x170004AE")]
@@ -73,7 +83,12 @@ public class MoonParameters
     {
         [Token(Token = "0x6000B25")]
         [Address(RVA = "0x7D5CA0", Offset = "0x7D46A0", VA = "0x1807D5CA0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000B25 token=0x6000B25 RVA=0x7D5CA0"); }
+        get
+        {
+            // Reimplemented token=0x06000B25 nativeRVA=0x7D5CA0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._meshSize;
+        }
     }
 
     [Token(Token = "0x170004AF")]
@@ -81,7 +96,12 @@ public class MoonParameters
     {
         [Token(Token = "0x6000B26")]
         [Address(RVA = "0x8CD1E0", Offset = "0x8CBBE0", VA = "0x1808CD1E0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000B26 token=0x6000B26 RVA=0x8CD1E0"); }
+        get
+        {
+            // Reimplemented token=0x06000B26 nativeRVA=0x8CD1E0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._meshBrightness;
+        }
     }
 
     [Token(Token = "0x170004B0")]
@@ -89,7 +109,12 @@ public class MoonParameters
     {
         [Token(Token = "0x6000B27")]
         [Address(RVA = "0x8BCB50", Offset = "0x8BB550", VA = "0x1808BCB50")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000B27 token=0x6000B27 RVA=0x8BCB50"); }
+        get
+        {
+            // Reimplemented token=0x06000B27 nativeRVA=0x8BCB50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._meshContrast;
+        }
     }
 
     [Token(Token = "0x170004B1")]
@@ -97,7 +122,12 @@ public class MoonParameters
     {
         [Token(Token = "0x6000B28")]
         [Address(RVA = "0x8E9200", Offset = "0x8E7C00", VA = "0x1808E9200")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000B28 token=0x6000B28 RVA=0x8E9200"); }
+        get
+        {
+            // Reimplemented token=0x06000B28 nativeRVA=0x8E9200.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._haloSize;
+        }
     }
 
     [Token(Token = "0x6000B29")]

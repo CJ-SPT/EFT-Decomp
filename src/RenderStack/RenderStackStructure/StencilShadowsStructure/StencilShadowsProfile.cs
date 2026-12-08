@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -44,7 +44,12 @@ public class StencilShadowsProfile : FeatureProfile<StencilShadows>
     {
         [Token(Token = "0x60008EE")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060008EE token=0x60008EE RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x060008EE nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._depthWriteShader;
+        }
     }
 
     [Token(Token = "0x170003C0")]
@@ -52,7 +57,12 @@ public class StencilShadowsProfile : FeatureProfile<StencilShadows>
     {
         [Token(Token = "0x60008EF")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060008EF token=0x60008EF RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x060008EF nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._clearStencilShader;
+        }
     }
 
     [Token(Token = "0x170003C1")]
@@ -60,7 +70,12 @@ public class StencilShadowsProfile : FeatureProfile<StencilShadows>
     {
         [Token(Token = "0x60008F0")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060008F0 token=0x60008F0 RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x060008F0 nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._writeStencilShader;
+        }
     }
 
     [Token(Token = "0x170003C2")]
@@ -68,7 +83,12 @@ public class StencilShadowsProfile : FeatureProfile<StencilShadows>
     {
         [Token(Token = "0x60008F1")]
         [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060008F1 token=0x60008F1 RVA=0x72C150"); }
+        get
+        {
+            // Reimplemented token=0x060008F1 nativeRVA=0x72C150.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._analyticSourceShader;
+        }
     }
 
     [Token(Token = "0x170003C3")]
@@ -76,7 +96,12 @@ public class StencilShadowsProfile : FeatureProfile<StencilShadows>
     {
         [Token(Token = "0x60008F2")]
         [Address(RVA = "0x7397A0", Offset = "0x7381A0", VA = "0x1807397A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060008F2 token=0x60008F2 RVA=0x7397A0"); }
+        get
+        {
+            // Reimplemented token=0x060008F2 nativeRVA=0x7397A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._injectionPoint;
+        }
     }
 
     [Token(Token = "0x60008F3")]

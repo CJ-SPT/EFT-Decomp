@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -196,7 +196,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x600020B")]
         [Address(RVA = "0xBE6AD0", Offset = "0xBE54D0", VA = "0x180BE6AD0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600020B token=0x600020B RVA=0xBE6AD0"); }
+        get
+        {
+            // Reimplemented token=0x0600020B nativeRVA=0xBE6AD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._inputMinL;
+        }
     }
 
     [Token(Token = "0x170000D2")]
@@ -204,7 +209,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x600020C")]
         [Address(RVA = "0xBE6AE0", Offset = "0xBE54E0", VA = "0x180BE6AE0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600020C token=0x600020C RVA=0xBE6AE0"); }
+        get
+        {
+            // Reimplemented token=0x0600020C nativeRVA=0xBE6AE0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._inputMaxL;
+        }
     }
 
     [Token(Token = "0x170000D3")]
@@ -212,7 +222,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x600020D")]
         [Address(RVA = "0xBE6AF0", Offset = "0xBE54F0", VA = "0x180BE6AF0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600020D token=0x600020D RVA=0xBE6AF0"); }
+        get
+        {
+            // Reimplemented token=0x0600020D nativeRVA=0xBE6AF0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._inputGammaL;
+        }
     }
 
     [Token(Token = "0x170000D4")]
@@ -220,7 +235,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x600020E")]
         [Address(RVA = "0xBE6B00", Offset = "0xBE5500", VA = "0x180BE6B00")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600020E token=0x600020E RVA=0xBE6B00"); }
+        get
+        {
+            // Reimplemented token=0x0600020E nativeRVA=0xBE6B00.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._inputMinR;
+        }
     }
 
     [Token(Token = "0x170000D5")]
@@ -228,7 +248,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x600020F")]
         [Address(RVA = "0x8612B0", Offset = "0x85FCB0", VA = "0x1808612B0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600020F token=0x600020F RVA=0x8612B0"); }
+        get
+        {
+            // Reimplemented token=0x0600020F nativeRVA=0x8612B0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._inputMaxR;
+        }
     }
 
     [Token(Token = "0x170000D6")]
@@ -236,7 +261,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x6000210")]
         [Address(RVA = "0x8094C0", Offset = "0x807EC0", VA = "0x1808094C0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000210 token=0x6000210 RVA=0x8094C0"); }
+        get
+        {
+            // Reimplemented token=0x06000210 nativeRVA=0x8094C0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._inputGammaR;
+        }
     }
 
     [Token(Token = "0x170000D7")]
@@ -244,7 +274,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x6000211")]
         [Address(RVA = "0xBE6B10", Offset = "0xBE5510", VA = "0x180BE6B10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000211 token=0x6000211 RVA=0xBE6B10"); }
+        get
+        {
+            // Reimplemented token=0x06000211 nativeRVA=0xBE6B10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._inputMinG;
+        }
     }
 
     [Token(Token = "0x170000D8")]
@@ -252,7 +287,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x6000212")]
         [Address(RVA = "0x87D750", Offset = "0x87C150", VA = "0x18087D750")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000212 token=0x6000212 RVA=0x87D750"); }
+        get
+        {
+            // Reimplemented token=0x06000212 nativeRVA=0x87D750.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._inputMaxG;
+        }
     }
 
     [Token(Token = "0x170000D9")]
@@ -260,7 +300,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x6000213")]
         [Address(RVA = "0x884CB0", Offset = "0x8836B0", VA = "0x180884CB0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000213 token=0x6000213 RVA=0x884CB0"); }
+        get
+        {
+            // Reimplemented token=0x06000213 nativeRVA=0x884CB0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._inputGammaG;
+        }
     }
 
     [Token(Token = "0x170000DA")]
@@ -268,7 +313,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x6000214")]
         [Address(RVA = "0x14A1320", Offset = "0x149FD20", VA = "0x1814A1320")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000214 token=0x6000214 RVA=0x14A1320"); }
+        get
+        {
+            // Reimplemented token=0x06000214 nativeRVA=0x14A1320.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._inputMinB;
+        }
     }
 
     [Token(Token = "0x170000DB")]
@@ -276,7 +326,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x6000215")]
         [Address(RVA = "0x8813E0", Offset = "0x87FDE0", VA = "0x1808813E0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000215 token=0x6000215 RVA=0x8813E0"); }
+        get
+        {
+            // Reimplemented token=0x06000215 nativeRVA=0x8813E0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._inputMaxB;
+        }
     }
 
     [Token(Token = "0x170000DC")]
@@ -284,7 +339,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x6000216")]
         [Address(RVA = "0x87D2B0", Offset = "0x87BCB0", VA = "0x18087D2B0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000216 token=0x6000216 RVA=0x87D2B0"); }
+        get
+        {
+            // Reimplemented token=0x06000216 nativeRVA=0x87D2B0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._inputGammaB;
+        }
     }
 
     [Token(Token = "0x170000DD")]
@@ -292,7 +352,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x6000217")]
         [Address(RVA = "0x87D260", Offset = "0x87BC60", VA = "0x18087D260")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000217 token=0x6000217 RVA=0x87D260"); }
+        get
+        {
+            // Reimplemented token=0x06000217 nativeRVA=0x87D260.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._outputMinL;
+        }
     }
 
     [Token(Token = "0x170000DE")]
@@ -300,7 +365,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x6000218")]
         [Address(RVA = "0x72C2D0", Offset = "0x72ACD0", VA = "0x18072C2D0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000218 token=0x6000218 RVA=0x72C2D0"); }
+        get
+        {
+            // Reimplemented token=0x06000218 nativeRVA=0x72C2D0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._outputMaxL;
+        }
     }
 
     [Token(Token = "0x170000DF")]
@@ -308,7 +378,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x6000219")]
         [Address(RVA = "0x71BCE0", Offset = "0x71A6E0", VA = "0x18071BCE0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000219 token=0x6000219 RVA=0x71BCE0"); }
+        get
+        {
+            // Reimplemented token=0x06000219 nativeRVA=0x71BCE0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._outputMinR;
+        }
     }
 
     [Token(Token = "0x170000E0")]
@@ -316,7 +391,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x600021A")]
         [Address(RVA = "0x71BCF0", Offset = "0x71A6F0", VA = "0x18071BCF0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600021A token=0x600021A RVA=0x71BCF0"); }
+        get
+        {
+            // Reimplemented token=0x0600021A nativeRVA=0x71BCF0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._outputMaxR;
+        }
     }
 
     [Token(Token = "0x170000E1")]
@@ -324,7 +404,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x600021B")]
         [Address(RVA = "0x8B3470", Offset = "0x8B1E70", VA = "0x1808B3470")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600021B token=0x600021B RVA=0x8B3470"); }
+        get
+        {
+            // Reimplemented token=0x0600021B nativeRVA=0x8B3470.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._outputMinG;
+        }
     }
 
     [Token(Token = "0x170000E2")]
@@ -332,7 +417,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x600021C")]
         [Address(RVA = "0x8614F0", Offset = "0x85FEF0", VA = "0x1808614F0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600021C token=0x600021C RVA=0x8614F0"); }
+        get
+        {
+            // Reimplemented token=0x0600021C nativeRVA=0x8614F0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._outputMaxG;
+        }
     }
 
     [Token(Token = "0x170000E3")]
@@ -340,7 +430,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x600021D")]
         [Address(RVA = "0x72C4D0", Offset = "0x72AED0", VA = "0x18072C4D0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600021D token=0x600021D RVA=0x72C4D0"); }
+        get
+        {
+            // Reimplemented token=0x0600021D nativeRVA=0x72C4D0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._outputMinB;
+        }
     }
 
     [Token(Token = "0x170000E4")]
@@ -348,7 +443,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x600021E")]
         [Address(RVA = "0x72C4F0", Offset = "0x72AEF0", VA = "0x18072C4F0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600021E token=0x600021E RVA=0x72C4F0"); }
+        get
+        {
+            // Reimplemented token=0x0600021E nativeRVA=0x72C4F0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._outputMaxB;
+        }
     }
 
     [Token(Token = "0x170000E5")]
@@ -356,7 +456,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x600021F")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600021F token=0x600021F RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x0600021F nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._blitShader;
+        }
     }
 
     [Token(Token = "0x170000E6")]
@@ -364,7 +469,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x6000220")]
         [Address(RVA = "0x8AF510", Offset = "0x8ADF10", VA = "0x1808AF510")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000220 token=0x6000220 RVA=0x8AF510"); }
+        get
+        {
+            // Reimplemented token=0x06000220 nativeRVA=0x8AF510.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._refraction;
+        }
     }
 
     [Token(Token = "0x170000E7")]
@@ -372,7 +482,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x6000221")]
         [Address(RVA = "0xCE5970", Offset = "0xCE4370", VA = "0x180CE5970")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000221 token=0x6000221 RVA=0xCE5970"); }
+        get
+        {
+            // Reimplemented token=0x06000221 nativeRVA=0xCE5970.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._refractionWithoutGlass;
+        }
     }
 
     [Token(Token = "0x170000E8")]
@@ -380,7 +495,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x6000222")]
         [Address(RVA = "0x871A70", Offset = "0x870470", VA = "0x180871A70")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000222 token=0x6000222 RVA=0x871A70"); }
+        get
+        {
+            // Reimplemented token=0x06000222 nativeRVA=0x871A70.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._downsamplingCount;
+        }
     }
 
     [Token(Token = "0x170000E9")]
@@ -388,7 +508,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x6000223")]
         [Address(RVA = "0x7397A0", Offset = "0x7381A0", VA = "0x1807397A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000223 token=0x6000223 RVA=0x7397A0"); }
+        get
+        {
+            // Reimplemented token=0x06000223 nativeRVA=0x7397A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._dropScaleCurve;
+        }
     }
 
     [Token(Token = "0x170000EA")]
@@ -396,7 +521,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x6000224")]
         [Address(RVA = "0xBE6A50", Offset = "0xBE5450", VA = "0x180BE6A50")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000224 token=0x6000224 RVA=0xBE6A50"); }
+        get
+        {
+            // Reimplemented token=0x06000224 nativeRVA=0xBE6A50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._dropsAmount;
+        }
     }
 
     [Token(Token = "0x170000EB")]
@@ -412,7 +542,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x6000226")]
         [Address(RVA = "0x927B40", Offset = "0x926540", VA = "0x180927B40")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000226 token=0x6000226 RVA=0x927B40"); }
+        get
+        {
+            // Reimplemented token=0x06000226 nativeRVA=0x927B40.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._dropLifetime;
+        }
     }
 
     [Token(Token = "0x170000ED")]
@@ -420,7 +555,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x6000227")]
         [Address(RVA = "0xE486D0", Offset = "0xE470D0", VA = "0x180E486D0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000227 token=0x6000227 RVA=0xE486D0"); }
+        get
+        {
+            // Reimplemented token=0x06000227 nativeRVA=0xE486D0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._rainDropsDelay;
+        }
     }
 
     [Token(Token = "0x170000EE")]
@@ -428,7 +568,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x6000228")]
         [Address(RVA = "0xBE6B20", Offset = "0xBE5520", VA = "0x180BE6B20")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000228 token=0x6000228 RVA=0xBE6B20"); }
+        get
+        {
+            // Reimplemented token=0x06000228 nativeRVA=0xBE6B20.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._dropLifetimeWithoutGlass;
+        }
     }
 
     [Token(Token = "0x170000EF")]
@@ -436,7 +581,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x6000229")]
         [Address(RVA = "0x8C8230", Offset = "0x8C6C30", VA = "0x1808C8230")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000229 token=0x6000229 RVA=0x8C8230"); }
+        get
+        {
+            // Reimplemented token=0x06000229 nativeRVA=0x8C8230.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._isDropsShouldMove;
+        }
     }
 
     [Token(Token = "0x170000F0")]
@@ -444,7 +594,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x600022A")]
         [Address(RVA = "0x120DAE0", Offset = "0x120C4E0", VA = "0x18120DAE0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600022A token=0x600022A RVA=0x120DAE0"); }
+        get
+        {
+            // Reimplemented token=0x0600022A nativeRVA=0x120DAE0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._maxDropsAtOnce;
+        }
     }
 
     [Token(Token = "0x170000F1")]
@@ -452,7 +607,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x600022B")]
         [Address(RVA = "0x722830", Offset = "0x721230", VA = "0x180722830")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600022B token=0x600022B RVA=0x722830"); }
+        get
+        {
+            // Reimplemented token=0x0600022B nativeRVA=0x722830.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._dropMaterial;
+        }
     }
 
     [Token(Token = "0x170000F2")]
@@ -460,7 +620,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x600022C")]
         [Address(RVA = "0xA6F990", Offset = "0xA6E390", VA = "0x180A6F990")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600022C token=0x600022C RVA=0xA6F990"); }
+        get
+        {
+            // Reimplemented token=0x0600022C nativeRVA=0xA6F990.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._scaleMultiplierWithoutGlass;
+        }
     }
 
     [Token(Token = "0x170000F3")]
@@ -468,7 +633,12 @@ public class RainScreenDropsProfile : ImageEffectProfile<RainScreenDrops>
     {
         [Token(Token = "0x600022D")]
         [Address(RVA = "0x871A80", Offset = "0x870480", VA = "0x180871A80")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600022D token=0x600022D RVA=0x871A80"); }
+        get
+        {
+            // Reimplemented token=0x0600022D nativeRVA=0x871A80.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._mode;
+        }
     }
 
     [Token(Token = "0x600022E")]

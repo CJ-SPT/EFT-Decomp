@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -182,7 +182,12 @@ public class StaticSky : IStaticSky, ISky, IFeature, ISunLight
         [Token(Token = "0x6000919")]
         [Address(RVA = "0x6F3AD0", Offset = "0x6F24D0", VA = "0x1806F3AD0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000919 token=0x6000919 RVA=0x6F3AD0"); }
+        get
+        {
+            // Reimplemented token=0x06000919 nativeRVA=0x6F3AD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Profile__BackingField;
+        }
     }
 
     [Token(Token = "0x170003CB")]
@@ -191,7 +196,12 @@ public class StaticSky : IStaticSky, ISky, IFeature, ISunLight
         [Token(Token = "0x600091A")]
         [Address(RVA = "0x722900", Offset = "0x721300", VA = "0x180722900", Slot = "9")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600091A token=0x600091A RVA=0x722900"); }
+        get
+        {
+            // Reimplemented token=0x0600091A nativeRVA=0x722900.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Sun__BackingField;
+        }
         [Token(Token = "0x600091B")]
         [Address(RVA = "0x722910", Offset = "0x721310", VA = "0x180722910")]
         [CompilerGenerated]
@@ -212,7 +222,12 @@ public class StaticSky : IStaticSky, ISky, IFeature, ISunLight
         [Token(Token = "0x600091D")]
         [Address(RVA = "0x702D60", Offset = "0x701760", VA = "0x180702D60")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600091D token=0x600091D RVA=0x702D60"); }
+        get
+        {
+            // Reimplemented token=0x0600091D nativeRVA=0x702D60.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.SkyDomeMaterial__BackingField;
+        }
         [Token(Token = "0x600091E")]
         [Address(RVA = "0x722970", Offset = "0x721370", VA = "0x180722970")]
         [CompilerGenerated]
@@ -225,11 +240,21 @@ public class StaticSky : IStaticSky, ISky, IFeature, ISunLight
         [Token(Token = "0x600091F")]
         [Address(RVA = "0x8094C0", Offset = "0x807EC0", VA = "0x1808094C0", Slot = "11")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600091F token=0x600091F RVA=0x8094C0"); }
+        get
+        {
+            // Reimplemented token=0x0600091F nativeRVA=0x8094C0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.SunVisibility__BackingField;
+        }
         [Token(Token = "0x6000920")]
         [Address(RVA = "0x8094D0", Offset = "0x807ED0", VA = "0x1808094D0")]
         [CompilerGenerated]
-        private set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000920 token=0x6000920 RVA=0x8094D0"); }
+        private set
+        {
+            // Reimplemented token=0x06000920 nativeRVA=0x8094D0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.SunVisibility__BackingField = value;
+        }
     }
 
     [Token(Token = "0x170003CF")]
@@ -246,11 +271,21 @@ public class StaticSky : IStaticSky, ISky, IFeature, ISunLight
         [Token(Token = "0x6000922")]
         [Address(RVA = "0xBE6B10", Offset = "0xBE5510", VA = "0x180BE6B10", Slot = "13")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000922 token=0x6000922 RVA=0xBE6B10"); }
+        get
+        {
+            // Reimplemented token=0x06000922 nativeRVA=0xBE6B10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.Fogginess__BackingField;
+        }
         [Token(Token = "0x6000923")]
         [Address(RVA = "0x21D92F0", Offset = "0x21D7CF0", VA = "0x1821D92F0", Slot = "14")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000923 token=0x6000923 RVA=0x21D92F0"); }
+        set
+        {
+            // Reimplemented token=0x06000923 nativeRVA=0x21D92F0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.Fogginess__BackingField = value;
+        }
     }
 
     [Token(Token = "0x170003D1")]
@@ -267,11 +302,21 @@ public class StaticSky : IStaticSky, ISky, IFeature, ISunLight
         [Token(Token = "0x6000925")]
         [Address(RVA = "0xD53260", Offset = "0xD51C60", VA = "0x180D53260", Slot = "16")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000925 token=0x6000925 RVA=0xD53260"); }
+        get
+        {
+            // Reimplemented token=0x06000925 nativeRVA=0xD53260.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.IsDay__BackingField;
+        }
         [Token(Token = "0x6000926")]
         [Address(RVA = "0xDC1FC0", Offset = "0xDC09C0", VA = "0x180DC1FC0")]
         [CompilerGenerated]
-        private set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000926 token=0x6000926 RVA=0xDC1FC0"); }
+        private set
+        {
+            // Reimplemented token=0x06000926 nativeRVA=0xDC1FC0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.IsDay__BackingField = value;
+        }
     }
 
     [Token(Token = "0x170003D3")]
@@ -280,11 +325,21 @@ public class StaticSky : IStaticSky, ISky, IFeature, ISunLight
         [Token(Token = "0x6000927")]
         [Address(RVA = "0x884CB0", Offset = "0x8836B0", VA = "0x180884CB0", Slot = "17")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000927 token=0x6000927 RVA=0x884CB0"); }
+        get
+        {
+            // Reimplemented token=0x06000927 nativeRVA=0x884CB0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.LevelRotation__BackingField;
+        }
         [Token(Token = "0x6000928")]
         [Address(RVA = "0x1571390", Offset = "0x156FD90", VA = "0x181571390", Slot = "18")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000928 token=0x6000928 RVA=0x1571390"); }
+        set
+        {
+            // Reimplemented token=0x06000928 nativeRVA=0x1571390.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.LevelRotation__BackingField = value;
+        }
     }
 
     [Token(Token = "0x170003D4")]
@@ -313,7 +368,12 @@ public class StaticSky : IStaticSky, ISky, IFeature, ISunLight
     {
         [Token(Token = "0x600092C")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0", Slot = "4")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600092C token=0x600092C RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x0600092C nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._lighting;
+        }
     }
 
     [Token(Token = "0x170003D7")]

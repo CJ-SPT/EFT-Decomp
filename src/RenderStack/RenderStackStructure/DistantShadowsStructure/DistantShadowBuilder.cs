@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -59,7 +59,12 @@ internal sealed class DistantShadowBuilder
     {
         [Token(Token = "0x60011C6")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060011C6 token=0x60011C6 RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x060011C6 nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._target;
+        }
     }
 
     [Token(Token = "0x17000706")]
@@ -84,11 +89,21 @@ internal sealed class DistantShadowBuilder
         [Token(Token = "0x60011C9")]
         [Address(RVA = "0xCE5AC0", Offset = "0xCE44C0", VA = "0x180CE5AC0")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060011C9 token=0x60011C9 RVA=0xCE5AC0"); }
+        get
+        {
+            // Reimplemented token=0x060011C9 nativeRVA=0xCE5AC0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this.StartTime__BackingField;
+        }
         [Token(Token = "0x60011CA")]
         [Address(RVA = "0xCE5AD0", Offset = "0xCE44D0", VA = "0x180CE5AD0")]
         [CompilerGenerated]
-        private set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060011CA token=0x60011CA RVA=0xCE5AD0"); }
+        private set
+        {
+            // Reimplemented token=0x060011CA nativeRVA=0xCE5AD0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            this.StartTime__BackingField = value;
+        }
     }
 
     [Token(Token = "0x60011CB")]

@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -46,7 +46,12 @@ public class ChromaticAberrationMainProfile : ImageEffectProfile<ChromaticAberra
     {
         [Token(Token = "0x600052E")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600052E token=0x600052E RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x0600052E nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shader;
+        }
     }
 
     [Token(Token = "0x1700023E")]
@@ -54,7 +59,12 @@ public class ChromaticAberrationMainProfile : ImageEffectProfile<ChromaticAberra
     {
         [Token(Token = "0x600052F")]
         [Address(RVA = "0x871A70", Offset = "0x870470", VA = "0x180871A70")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600052F token=0x600052F RVA=0x871A70"); }
+        get
+        {
+            // Reimplemented token=0x0600052F nativeRVA=0x871A70.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._aniso;
+        }
     }
 
     [Token(Token = "0x1700023F")]
@@ -62,7 +72,12 @@ public class ChromaticAberrationMainProfile : ImageEffectProfile<ChromaticAberra
     {
         [Token(Token = "0x6000530")]
         [Address(RVA = "0xBD7B00", Offset = "0xBD6500", VA = "0x180BD7B00")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000530 token=0x6000530 RVA=0xBD7B00"); }
+        get
+        {
+            // Reimplemented token=0x06000530 nativeRVA=0xBD7B00.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._simple;
+        }
     }
 
     [Token(Token = "0x17000240")]
@@ -70,7 +85,12 @@ public class ChromaticAberrationMainProfile : ImageEffectProfile<ChromaticAberra
     {
         [Token(Token = "0x6000531")]
         [Address(RVA = "0x8AF510", Offset = "0x8ADF10", VA = "0x1808AF510")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000531 token=0x6000531 RVA=0x8AF510"); }
+        get
+        {
+            // Reimplemented token=0x06000531 nativeRVA=0x8AF510.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shift;
+        }
     }
 
     [Token(Token = "0x17000241")]
@@ -78,7 +98,12 @@ public class ChromaticAberrationMainProfile : ImageEffectProfile<ChromaticAberra
     {
         [Token(Token = "0x6000532")]
         [Address(RVA = "0xCE5970", Offset = "0xCE4370", VA = "0x180CE5970")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000532 token=0x6000532 RVA=0xCE5970"); }
+        get
+        {
+            // Reimplemented token=0x06000532 nativeRVA=0xCE5970.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._width;
+        }
     }
 
     [Token(Token = "0x6000533")]

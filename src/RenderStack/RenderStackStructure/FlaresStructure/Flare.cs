@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -197,7 +197,12 @@ public class Flare
     {
         [Token(Token = "0x6001116")]
         [Address(RVA = "0x8B9A90", Offset = "0x8B8490", VA = "0x1808B9A90")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001116 token=0x6001116 RVA=0x8B9A90"); }
+        get
+        {
+            // Reimplemented token=0x06001116 nativeRVA=0x8B9A90.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._alpha;
+        }
     }
 
     [Token(Token = "0x170006CC")]
@@ -205,7 +210,12 @@ public class Flare
     {
         [Token(Token = "0x6001117")]
         [Address(RVA = "0x8AF510", Offset = "0x8ADF10", VA = "0x1808AF510")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001117 token=0x6001117 RVA=0x8AF510"); }
+        get
+        {
+            // Reimplemented token=0x06001117 nativeRVA=0x8AF510.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._minDist;
+        }
     }
 
     [Token(Token = "0x170006CD")]
@@ -213,7 +223,12 @@ public class Flare
     {
         [Token(Token = "0x6001118")]
         [Address(RVA = "0xCE5970", Offset = "0xCE4370", VA = "0x180CE5970")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001118 token=0x6001118 RVA=0xCE5970"); }
+        get
+        {
+            // Reimplemented token=0x06001118 nativeRVA=0xCE5970.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._maxDist;
+        }
     }
 
     [Token(Token = "0x170006CE")]
@@ -221,7 +236,12 @@ public class Flare
     {
         [Token(Token = "0x6001119")]
         [Address(RVA = "0x715F00", Offset = "0x714900", VA = "0x180715F00")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001119 token=0x6001119 RVA=0x715F00"); }
+        get
+        {
+            // Reimplemented token=0x06001119 nativeRVA=0x715F00.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._minScale;
+        }
     }
 
     [Token(Token = "0x170006CF")]
@@ -229,7 +249,12 @@ public class Flare
     {
         [Token(Token = "0x600111A")]
         [Address(RVA = "0x715F20", Offset = "0x714920", VA = "0x180715F20")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600111A token=0x600111A RVA=0x715F20"); }
+        get
+        {
+            // Reimplemented token=0x0600111A nativeRVA=0x715F20.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._maxScale;
+        }
     }
 
     [Token(Token = "0x170006D0")]
@@ -237,7 +262,12 @@ public class Flare
     {
         [Token(Token = "0x600111B")]
         [Address(RVA = "0x715F40", Offset = "0x714940", VA = "0x180715F40")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600111B token=0x600111B RVA=0x715F40"); }
+        get
+        {
+            // Reimplemented token=0x0600111B nativeRVA=0x715F40.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._minAlpha;
+        }
     }
 
     [Token(Token = "0x170006D1")]
@@ -245,7 +275,12 @@ public class Flare
     {
         [Token(Token = "0x600111C")]
         [Address(RVA = "0xE16DA0", Offset = "0xE157A0", VA = "0x180E16DA0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600111C token=0x600111C RVA=0xE16DA0"); }
+        get
+        {
+            // Reimplemented token=0x0600111C nativeRVA=0xE16DA0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._maxAlpha;
+        }
     }
 
     [Token(Token = "0x170006D2")]
@@ -261,7 +296,12 @@ public class Flare
     {
         [Token(Token = "0x600111E")]
         [Address(RVA = "0x871A50", Offset = "0x870450", VA = "0x180871A50")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600111E token=0x600111E RVA=0x871A50"); }
+        get
+        {
+            // Reimplemented token=0x0600111E nativeRVA=0x871A50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._flareType;
+        }
     }
 
     [Token(Token = "0x170006D4")]
@@ -269,7 +309,12 @@ public class Flare
     {
         [Token(Token = "0x600111F")]
         [Address(RVA = "0xBE6A50", Offset = "0xBE5450", VA = "0x180BE6A50")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600111F token=0x600111F RVA=0xBE6A50"); }
+        get
+        {
+            // Reimplemented token=0x0600111F nativeRVA=0xBE6A50.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._texId;
+        }
     }
 
     [Token(Token = "0x6001120")]

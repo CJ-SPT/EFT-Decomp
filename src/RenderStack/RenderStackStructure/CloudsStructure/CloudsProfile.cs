@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
+// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -51,7 +51,12 @@ public class CloudsProfile : FeatureProfile<Clouds>
     {
         [Token(Token = "0x600165B")]
         [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600165B token=0x600165B RVA=0x710A10"); }
+        get
+        {
+            // Reimplemented token=0x0600165B nativeRVA=0x710A10.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._ambientColor;
+        }
     }
 
     [Token(Token = "0x1700083A")]
@@ -59,7 +64,12 @@ public class CloudsProfile : FeatureProfile<Clouds>
     {
         [Token(Token = "0x600165C")]
         [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600165C token=0x600165C RVA=0x7246A0"); }
+        get
+        {
+            // Reimplemented token=0x0600165C nativeRVA=0x7246A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._settings;
+        }
     }
 
     [Token(Token = "0x1700083B")]
@@ -67,7 +77,12 @@ public class CloudsProfile : FeatureProfile<Clouds>
     {
         [Token(Token = "0x600165D")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600165D token=0x600165D RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x0600165D nativeRVA=0x78C440.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._cloudRemapData;
+        }
     }
 
     [Token(Token = "0x1700083C")]
@@ -75,7 +90,12 @@ public class CloudsProfile : FeatureProfile<Clouds>
     {
         [Token(Token = "0x600165E")]
         [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600165E token=0x600165E RVA=0x72C150"); }
+        get
+        {
+            // Reimplemented token=0x0600165E nativeRVA=0x72C150.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._drawCloudsPoint;
+        }
     }
 
     [Token(Token = "0x1700083D")]
@@ -83,7 +103,12 @@ public class CloudsProfile : FeatureProfile<Clouds>
     {
         [Token(Token = "0x600165F")]
         [Address(RVA = "0x7397A0", Offset = "0x7381A0", VA = "0x1807397A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600165F token=0x600165F RVA=0x7397A0"); }
+        get
+        {
+            // Reimplemented token=0x0600165F nativeRVA=0x7397A0.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._drawCloudShadowsPoint;
+        }
     }
 
     [Token(Token = "0x1700083E")]
@@ -91,7 +116,12 @@ public class CloudsProfile : FeatureProfile<Clouds>
     {
         [Token(Token = "0x6001660")]
         [Address(RVA = "0x718780", Offset = "0x717180", VA = "0x180718780")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001660 token=0x6001660 RVA=0x718780"); }
+        get
+        {
+            // Reimplemented token=0x06001660 nativeRVA=0x718780.
+            // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+            return this._shadowsCameraPurpose;
+        }
     }
 
     [Token(Token = "0x6001661")]
