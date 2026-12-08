@@ -1,6 +1,6 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
-// Original Token/Address/FieldOffset attributes are retained for navigation.
+// NATIVE-BACKED GAME SOURCE. Rendering profile data and list mutation; original reviewed leaves retained.
+// Evidence: evidence/renderstack-rendering-profile-recovery.json.
+// Original Token/Address/FieldOffset attributes remain navigation identities.
 
 using System;
 using Il2CppDummyDll;
@@ -20,7 +20,7 @@ public abstract class ImageEffectProfileBase : ScriptableObject
     [Token(Token = "0x4001878")]
     [FieldOffset(Offset = "0x20")]
     [SerializeField]
-    private bool _isEnabled;
+    private bool _isEnabled = true;
 
     [Token(Token = "0x17000905")]
     public CameraPurpose CameraPurpose
@@ -62,6 +62,7 @@ public abstract class ImageEffectProfileBase : ScriptableObject
     [Address(RVA = "0x31FF6A0", Offset = "0x31FE0A0", VA = "0x1831FF6A0")]
     protected ImageEffectProfileBase()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001871 token=0x6001871 RVA=0x31FF6A0");
+        // Reimplemented token=0x06001871; original native variants in evidence/renderstack-rendering-profile-native.json.
+        // Evidence: evidence/renderstack-rendering-profile-recovery.json.
     }
 }

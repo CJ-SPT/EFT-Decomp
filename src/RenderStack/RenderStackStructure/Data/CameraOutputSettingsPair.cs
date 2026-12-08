@@ -1,6 +1,6 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
-// Original Token/Address/FieldOffset attributes are retained for navigation.
+// NATIVE-BACKED GAME SOURCE. Rendering profile data and list mutation; original reviewed leaves retained.
+// Evidence: evidence/renderstack-rendering-profile-recovery.json.
+// Original Token/Address/FieldOffset attributes remain navigation identities.
 
 using System;
 using Il2CppDummyDll;
@@ -52,6 +52,7 @@ public class CameraOutputSettingsPair
     [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
     public CameraOutputSettingsPair()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600185D token=0x600185D RVA=0x6C2000");
+        // Reimplemented token=0x0600185D; original native variants in evidence/renderstack-rendering-profile-native.json.
+        // Evidence: evidence/renderstack-rendering-profile-recovery.json.
     }
 }

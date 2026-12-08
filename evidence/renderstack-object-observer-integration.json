@@ -1,0 +1,881 @@
+{
+  "schemaVersion": 1,
+  "assembly": "RenderStack",
+  "status": "managed-verified",
+  "promotedMethods": 0,
+  "scope": "56 actual original game sources compile unchanged: objects/host/observer/resolution, Instance/Behavior/Setup, Root/Profile/FeatureSet and camera/render-order/image-effect/resource pipeline. Controlled external engine and volume-system lifecycle boundaries only. No native/client/Unity/GPU execution.",
+  "project": "tools\\verify-renderstack-object-observer-integration\\VerifyRenderStackObjectObserverIntegration.csproj",
+  "proofTool": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_object_observer_integration.py",
+    "bytes": 7819,
+    "sha256": "980be50891881a7bca1145b7f896bc6f1c7ec128855c26c3fc4e6cb4deda1a80"
+  },
+  "verificationInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_object_observer_integration.py",
+      "bytes": 7819,
+      "sha256": "980be50891881a7bca1145b7f896bc6f1c7ec128855c26c3fc4e6cb4deda1a80"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-object-observer-integration\\VerifyRenderStackObjectObserverIntegration.csproj",
+      "bytes": 9401,
+      "sha256": "c7b07d332ae38d31cea4ecd92cb6a16d047a05adbd0d1052767e37a301190587"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-object-observer-integration\\Prepare.py",
+      "bytes": 1431,
+      "sha256": "48931a31bcd54861793088e2ae0653d5775a107fd294a41f1f691847a48ce566"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+      "bytes": 543,
+      "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_buffers_recovery.py",
+      "bytes": 16306,
+      "sha256": "4a5718837982f0d682179c2302fb8893469b3656b24752b642e440992cc7ffb0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\Prepare-AnimationReferences.ps1",
+      "bytes": 5202,
+      "sha256": "be1a3f95d7cca47f821c9dca3e433b22bdca7cb02de914d44e63895fa944f242"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-coordination\\Prepare.py",
+      "bytes": 2508,
+      "sha256": "f84692832bde6d0ca781e6d9856b42eb62bededa4246d8bbd699c06ca293e055"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-coordination\\CoordinationFixtures.cs",
+      "bytes": 1827,
+      "sha256": "aa972186941b6251942aa858f898fbd743458c59671406f3d57b1fe6e9b5493d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\registration-feasibility.json",
+      "bytes": 63458,
+      "sha256": "57d34abe93209b6654abae2fbfd5c4804dadf968c9c3191e3953dd099ffd11cc"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\ConstantBuffer.cs",
+      "bytes": 10017,
+      "sha256": "74d006d35ea6049741a1eea9a8b7843c51ea0ee0489944bc2afffd5661165942"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\IBindGraphicsBuffer.cs",
+      "bytes": 1065,
+      "sha256": "9f416e12385471cf76a64c6232af697cac5a7c0230c1244af51caf06a37defb0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\IDataGraphicsBuffer.cs",
+      "bytes": 707,
+      "sha256": "b63dba60bdc8a31c73fdae3869525a4097166967faae56d36ef6d2e9ff247184"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\CameraTarget.cs",
+      "bytes": 2289,
+      "sha256": "e0881b1aab15bff66e43e055604b61ff02ca236b511e4cbc9f99a33fe1699698"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\DynamicRenderTarget.cs",
+      "bytes": 3973,
+      "sha256": "53cbf2e50e1b3d947e4cc02d9be42ee06de387feb06bba72793f546c0b0d9230"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\CameraConstant.cs",
+      "bytes": 5151,
+      "sha256": "6d6a3877c911d7c8f808e96156e20e5046640055b68575b03bc76afcf7280961"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\CameraConstantBuffer.cs",
+      "bytes": 4689,
+      "sha256": "36ad6d3fe667138a69fff49506107fd2c8dfbf53760656b35034db232c848c48"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Utils\\RenderStackUtils.cs",
+      "bytes": 9927,
+      "sha256": "7c64e2112446c8572c84a9df97253fdcb22f26ef37fccc1696e7d5d4158b7385"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\FeatureContext.cs",
+      "bytes": 13134,
+      "sha256": "fc5ef009280ed6aa6963803892efe0007d4dbe4af6839bf99e3b920104aa3d8e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\CameraScope.cs",
+      "bytes": 4343,
+      "sha256": "7d84efe2b4cbddabca53a235b65921fdbf6cd584390b8100114ca39c6f7ed14c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\RenderOrderManager.cs",
+      "bytes": 3124,
+      "sha256": "ec5ee89be9d18407b410cd089da5b10b839b3ab9de366c8126807aac84bd32db"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\OrderedBufferCollection.cs",
+      "bytes": 10182,
+      "sha256": "9e04f5e36adb2ec8a38149185abf636d61377e6324a4ef4a576edd98d047d33b"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\UnityCameraHandle.cs",
+      "bytes": 1764,
+      "sha256": "4b09b60ef00e283975da8ca6e3783ff4e0f7514792e7d1c77091d4661a690f4d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\ICameraHandle.cs",
+      "bytes": 626,
+      "sha256": "37b35a9d31197403510c945a0872f04e20debf1643e21059ba3ef234db67d6b3"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\InjectionPoint.cs",
+      "bytes": 741,
+      "sha256": "64bdaaa453286084538eb2c732334a46f4273b467fbbbd3ccfefa0620fed42d4"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\InjectionEventData.cs",
+      "bytes": 2295,
+      "sha256": "24d9fced141243a09c8f091ec32e0e532e8aad3f53ec411a422b63a48c062375"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\RenderOrderProfile.cs",
+      "bytes": 1764,
+      "sha256": "4cafe1aed32865882940cfb6aa15a6e9bcfac3c2c87edbe750e694113fea039e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\IPresenter.cs",
+      "bytes": 748,
+      "sha256": "92d255f2d051f7dc954b4199e0ac94af443d05221c196e1d25fd204c433089f8"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Utils\\TargetPool.cs",
+      "bytes": 2096,
+      "sha256": "3cf41ffe4f23283ce6e5ebaa9c26621734dc33fcbe0ca51514c44386d41614ab"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\EmptyUpscaler.cs",
+      "bytes": 4237,
+      "sha256": "2b0f2dc1e18ddace7f80f18777b90c923a1d9e07db136fe102f6c8fb88c6fa78"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\IUpscaler.cs",
+      "bytes": 1555,
+      "sha256": "e88db499da1eb247fc6dee9f47f45ecdfeda303bf80592a5469ad5be5e615477"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Data\\CameraInfo.cs",
+      "bytes": 2714,
+      "sha256": "cde1735019d6dff3306619062ec1fbf9173940ce77737889e87d390672eb98cb"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Data\\CameraOutputSettings.cs",
+      "bytes": 5336,
+      "sha256": "5aa7fe0a18a885ec7309def8f27d8578ed34d649cab326c3eac16c064763e4a4"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Data\\CameraType.cs",
+      "bytes": 761,
+      "sha256": "b4f3cb8c742d79e3fd8dab9130b1d0c680834554a5038ab6e3134a014dc1f95c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-object-observer-integration\\DerivedContextFixtures.cs",
+      "bytes": 6671,
+      "sha256": "1307a1a1e1b9e07c7e3878a3b419d5422c0474a52a84a93fa7a359f1c5a7279a"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-object-observer-integration\\DerivedFixtures.cs",
+      "bytes": 7240,
+      "sha256": "9bfc0c6b2a7e9f610f756da247e1148cf1d8af2301283054a975360ac3fbc0bc"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-object-observer-integration\\DerivedCameraFixtures.cs",
+      "bytes": 13735,
+      "sha256": "d34171b51e2c72b86104c68b0a39640c4871b8311ee15bcad1a6f3f3facacdb9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\ImageEffectContext.cs",
+      "bytes": 6234,
+      "sha256": "32c74875b1b889ab8a5fa33478a791bd441cbbfb1f6e829ae09fec802f64691c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\ImageEffects.cs",
+      "bytes": 8727,
+      "sha256": "5fb51ff202cc035f2a429d89789e9498ae15cc24a3e8c496da1bae61f2fd3d70"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\IImageEffect.cs",
+      "bytes": 1062,
+      "sha256": "90691a4f97a13c9970689d0662592f76a203503a7d13f4eb1f97238393f5fdf4"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\RenderResult.cs",
+      "bytes": 454,
+      "sha256": "b2f7f008518493edbf08a330810c2f0d9f919545d6d3fce6672d5c063ff904ca"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Utils\\ProfilerMarkers.cs",
+      "bytes": 1473,
+      "sha256": "614d7589a0eccaca247f94fc62fdb511c662f503c3468e04a4ec9e7344bb4dec"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\CameraRenderer.cs",
+      "bytes": 15715,
+      "sha256": "0b91e7cb6190ff076c54baa826aa6f793a1315e5128f2fb456aff6bd6bd29c51"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\IFeatureRenderer.cs",
+      "bytes": 1002,
+      "sha256": "3a2e92a0cf6d26a7a13cb9423c1723cbde72acdf4b054765889311364ac1249e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\VolumeValue.cs",
+      "bytes": 8138,
+      "sha256": "ecca669862aeb761062daf8eafb84ed23ac88ffbe4273a085da131f0afa7ccf6"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Data\\CameraPurpose.cs",
+      "bytes": 1624,
+      "sha256": "bd96eac6552a4d63a67fb5c7a2a5134199c11dd2fdd34ac1c419442da56ed4d0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\AntialiasingSettings.cs",
+      "bytes": 1440,
+      "sha256": "1900ca27d4b7eef90bfbc3bbb992e97174d54d62d6094c216564f11e0f374aa8"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\EmptyAntialiasing.cs",
+      "bytes": 2392,
+      "sha256": "4c69786e39ec0f65a64db2edea8f683dbfe6727315eb0c5088f16da8944a4d3e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\EmptyAntialiasingSettings.cs",
+      "bytes": 1198,
+      "sha256": "5ea6e93dc1a3f95f7843d143c3b9ed22b017a96745fabfa036c095b45bdcaffb"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\UpscalerSettings.cs",
+      "bytes": 1502,
+      "sha256": "ebf151a3e8882d829cc4db51f9f5d2fb808a8bd2cbcfc4706fc043be90287fd8"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\EmptyUpscalerSettings.cs",
+      "bytes": 1500,
+      "sha256": "2d77e2eb7be0421cc8b4e9f2489d25dbfb3d752c47b10e723bee6367e25242a0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\IAntialiasing.cs",
+      "bytes": 826,
+      "sha256": "3f8482a1276ad01316761035054c9c85a6326a490a1aa109ee548e974b24553e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\RenderStack.cs",
+      "bytes": 21167,
+      "sha256": "d751711c7498a92d9e4c694a38b50bf2828d6e6ec70b5d8abac2753e898dfc5c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\FeatureSet.cs",
+      "bytes": 13263,
+      "sha256": "d475a8e9d0ef71df25707938d7d35e88304bfcb8f493d83e319c0621aeb71dde"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\IFeature.cs",
+      "bytes": 1015,
+      "sha256": "96b4406fd6ac6906c573823ca1401f156624e27d0e54e897e93bfe2f700fca0e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\IFeatureSet.cs",
+      "bytes": 451,
+      "sha256": "b4aea1806717fd258f1cbaf397f0dca1ae6f0b33a6af03dc6fefb1dc905e6dea"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\ICameraRegistry.cs",
+      "bytes": 486,
+      "sha256": "7733c5173089d6ba36934f05710f9d3e9921daf435713989409f188cb70433ca"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Data\\Profile.cs",
+      "bytes": 9391,
+      "sha256": "30afc5e7a57345be1b7e39c7317f42f49f970b2b021fc213fbca43eca3e176c8"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Data\\CameraOutputSettingsPair.cs",
+      "bytes": 1864,
+      "sha256": "6e3ddf5c79ad683ff92ef928700a8849b0f73abd54b43d258510a3bdd851fe1b"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Data\\ImageEffectProfileBase.cs",
+      "bytes": 2140,
+      "sha256": "f927d9c2c82732b5bbcc7ee9913587c7976a754f7723405ba59af3ed9988b54d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Data\\FeatureProfileBase.cs",
+      "bytes": 1906,
+      "sha256": "5579c5f8d4ad4975396e93948dcb1b1be176450aa018414ebb90dd812bf79490"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-object-observer-integration\\DerivedCoordinationFixtures.cs",
+      "bytes": 1581,
+      "sha256": "285c1463bc75ade502b956fd7180034dcc95e6d5bcc6e03492de36584adf23b7"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-coordination\\Extras.cs",
+      "bytes": 2231,
+      "sha256": "081afc982b8a91c143c1def1d503f707d47eec27c61fbc955f97998e39b87c2c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-coordination\\RendererFixtures.cs",
+      "bytes": 965,
+      "sha256": "3d8353198a7284fa328112b26a261793087903f4ed1fec29454dfb3265d9d08c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\RenderStackObject.cs",
+      "bytes": 3492,
+      "sha256": "44137cad136b24a1aab291f3bfc2ac02a6a1e3e3fc6886ca11a692959aa6b4fe"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\IRenderStackObjectHost.cs",
+      "bytes": 1221,
+      "sha256": "f18b1d5f19290aa3902872a5d243b550fa6467b6991f58080838d57b9904e863"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\VolumeValueObserver.cs",
+      "bytes": 6859,
+      "sha256": "ff4fe5441946b82ee7e158ab5ee59dd475396fe19eb893099025038c9b5bf732"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\ResolutionSettings.cs",
+      "bytes": 3561,
+      "sha256": "be7237f6e986415b01e6dc4f18ea300a2eefa876475113242156346e0fa828e6"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\RenderStackInstance.cs",
+      "bytes": 12587,
+      "sha256": "91e221082ce99371d2625afe60c0963210a32d0de90dba72d72eac2c09b8b67b"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\RenderStackBehavior.cs",
+      "bytes": 4458,
+      "sha256": "66bd28d340316768e982baaf3a72653b0a7afe4c2398dbf41eb85a1a384064ec"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\RenderStackSetup.cs",
+      "bytes": 1483,
+      "sha256": "c02488a9c3662aa4dab3f18858c224d11865537b9b83d354b4e877ee6ada7b52"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\EmptyPresenter.cs",
+      "bytes": 2692,
+      "sha256": "390059b32a3c6b6c1dd817c4144669be5b7d62ddfaf7276d4a1ef4ddd86326f2"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-object-observer-integration\\IntegrationFixtures.cs",
+      "bytes": 2435,
+      "sha256": "1d33f0c8474e4691fbe80edba0fc021c63488673f5c2214bd365c954427d4f56"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-object-observer-integration\\Program.cs",
+      "bytes": 23922,
+      "sha256": "4affb5af12c875e0aa453b131d6e709b3dfd03f29ffd0bc284f1818793cd895a"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-feature-context\\Fixtures.cs",
+      "bytes": 7224,
+      "sha256": "2682a17918c1e9c8b418ecc1a1021a687038b61729d049d67215bd28e8447967"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-feature-context\\CameraFixtures.cs",
+      "bytes": 13574,
+      "sha256": "801bf2aff81fc13990f720f572ee6869fbc40c8ffdb489e15cb065568d8e10ec"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-feature-context\\ContextFixtures.cs",
+      "bytes": 6607,
+      "sha256": "9a10937f1838c6a2cc04c2cddb20fb1f3d0d6ca03d13f35b0c991ddd23e7a151"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-object-observer-recovery.json",
+      "bytes": 74434,
+      "sha256": "c2eb2963849f914897aaa66e73f7daba35202a1cbeade2f9c00798100299cb2e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-lifecycle-recovery.json",
+      "bytes": 65826,
+      "sha256": "5ce4a0ccf5d33ee0eb2a2022b645e3719a5647cd2db627382d1230eab346545e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-coordination-recovery.json",
+      "bytes": 100037,
+      "sha256": "667d97812312225a169b977d373380abe4e19657e46562af16328e1b02df8239"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-rendering-profile-recovery.json",
+      "bytes": 42803,
+      "sha256": "e52f384fe69258c8224e647a0fc081b71f2dee66d00d80c3117c73884b3213d7"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-feature-set-recovery.json",
+      "bytes": 63555,
+      "sha256": "2e8241e03b5e0ed0fef5906bcfb4e9a8eb044fe8115d7482fb2798d88e9a12c8"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-camera-renderer-recovery.json",
+      "bytes": 120415,
+      "sha256": "ee8d59fe578b71395a4315372429925b68c76d12ab9c176cea6bf9cc66503ea3"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-feature-context-recovery.json",
+      "bytes": 79254,
+      "sha256": "35bcaf3bdf5fc334893c355773eee7c3319804f21b5cd29b18c927ffd28f3bb1"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-image-effects-recovery.json",
+      "bytes": 43344,
+      "sha256": "8c74cc05784fbbfc7c7aac166358c11b0dd9dc6281096a601096b492603495af"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-render-order-recovery.json",
+      "bytes": 56658,
+      "sha256": "e342b8b0a19ed38bf308d356dc38dd20b468f339ea68b0d33d2dc2dbd2339b98"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-camera-resources-recovery.json",
+      "bytes": 76554,
+      "sha256": "b55caccf858d653ad6727799bf4e974553ac7c6f056e434468cde8d612cd8108"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-constant-buffer-recovery.json",
+      "bytes": 74549,
+      "sha256": "b61364f74489f8eea36143b87e7e35c8d1240cd124181e95d64d4182c5a405a6"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Il2CppDummyDll.dll",
+      "bytes": 4096,
+      "sha256": "fffc96de4efbb3194876808d582ed4aa286826e3bf06392ab41375343930d390"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\Il2CppDummyDll.dll",
+      "bytes": 4096,
+      "sha256": "91961d0d474d649d1ef8c7a58591f31213e3652322f1f468f17e57f8c26509e9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.CoreModule.dll",
+      "bytes": 1260544,
+      "sha256": "a122f983d2e52a2a9c2ed2c30aabdf307680974a3fc27cc5b615165fa1bcf9b9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\UnityEngine.CoreModule.dll",
+      "bytes": 1260544,
+      "sha256": "df73cc3973fdd37924aa3032fbe23ad8d69b7e902e53b55ca47d0c74e279e1c7"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.AnimationModule.dll",
+      "bytes": 84480,
+      "sha256": "69e7c291641a0c24223b31d9d99bf0572ea7c5202a1c8330ea6738ad3ab7cf54"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\UnityEngine.AnimationModule.dll",
+      "bytes": 84480,
+      "sha256": "53555dcc879276ab1754e89dd5ac78af1cca040b9b8aea2fee61c98763788fa9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\reference-provenance.json",
+      "bytes": 3132,
+      "sha256": "dc16cc60c6d5259d50be1052ae6dcd8be6c14e7efd3e56f542395cf154ecf0eb"
+    }
+  ],
+  "actualSources": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\ConstantBuffer.cs",
+      "bytes": 10017,
+      "sha256": "74d006d35ea6049741a1eea9a8b7843c51ea0ee0489944bc2afffd5661165942"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\IBindGraphicsBuffer.cs",
+      "bytes": 1065,
+      "sha256": "9f416e12385471cf76a64c6232af697cac5a7c0230c1244af51caf06a37defb0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\IDataGraphicsBuffer.cs",
+      "bytes": 707,
+      "sha256": "b63dba60bdc8a31c73fdae3869525a4097166967faae56d36ef6d2e9ff247184"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\CameraTarget.cs",
+      "bytes": 2289,
+      "sha256": "e0881b1aab15bff66e43e055604b61ff02ca236b511e4cbc9f99a33fe1699698"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\DynamicRenderTarget.cs",
+      "bytes": 3973,
+      "sha256": "53cbf2e50e1b3d947e4cc02d9be42ee06de387feb06bba72793f546c0b0d9230"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\CameraConstant.cs",
+      "bytes": 5151,
+      "sha256": "6d6a3877c911d7c8f808e96156e20e5046640055b68575b03bc76afcf7280961"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\CameraConstantBuffer.cs",
+      "bytes": 4689,
+      "sha256": "36ad6d3fe667138a69fff49506107fd2c8dfbf53760656b35034db232c848c48"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Utils\\RenderStackUtils.cs",
+      "bytes": 9927,
+      "sha256": "7c64e2112446c8572c84a9df97253fdcb22f26ef37fccc1696e7d5d4158b7385"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\FeatureContext.cs",
+      "bytes": 13134,
+      "sha256": "fc5ef009280ed6aa6963803892efe0007d4dbe4af6839bf99e3b920104aa3d8e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\CameraScope.cs",
+      "bytes": 4343,
+      "sha256": "7d84efe2b4cbddabca53a235b65921fdbf6cd584390b8100114ca39c6f7ed14c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\RenderOrderManager.cs",
+      "bytes": 3124,
+      "sha256": "ec5ee89be9d18407b410cd089da5b10b839b3ab9de366c8126807aac84bd32db"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\OrderedBufferCollection.cs",
+      "bytes": 10182,
+      "sha256": "9e04f5e36adb2ec8a38149185abf636d61377e6324a4ef4a576edd98d047d33b"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\UnityCameraHandle.cs",
+      "bytes": 1764,
+      "sha256": "4b09b60ef00e283975da8ca6e3783ff4e0f7514792e7d1c77091d4661a690f4d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\ICameraHandle.cs",
+      "bytes": 626,
+      "sha256": "37b35a9d31197403510c945a0872f04e20debf1643e21059ba3ef234db67d6b3"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\InjectionPoint.cs",
+      "bytes": 741,
+      "sha256": "64bdaaa453286084538eb2c732334a46f4273b467fbbbd3ccfefa0620fed42d4"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\InjectionEventData.cs",
+      "bytes": 2295,
+      "sha256": "24d9fced141243a09c8f091ec32e0e532e8aad3f53ec411a422b63a48c062375"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\RenderOrderProfile.cs",
+      "bytes": 1764,
+      "sha256": "4cafe1aed32865882940cfb6aa15a6e9bcfac3c2c87edbe750e694113fea039e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\IPresenter.cs",
+      "bytes": 748,
+      "sha256": "92d255f2d051f7dc954b4199e0ac94af443d05221c196e1d25fd204c433089f8"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Utils\\TargetPool.cs",
+      "bytes": 2096,
+      "sha256": "3cf41ffe4f23283ce6e5ebaa9c26621734dc33fcbe0ca51514c44386d41614ab"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\EmptyUpscaler.cs",
+      "bytes": 4237,
+      "sha256": "2b0f2dc1e18ddace7f80f18777b90c923a1d9e07db136fe102f6c8fb88c6fa78"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\IUpscaler.cs",
+      "bytes": 1555,
+      "sha256": "e88db499da1eb247fc6dee9f47f45ecdfeda303bf80592a5469ad5be5e615477"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Data\\CameraInfo.cs",
+      "bytes": 2714,
+      "sha256": "cde1735019d6dff3306619062ec1fbf9173940ce77737889e87d390672eb98cb"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Data\\CameraOutputSettings.cs",
+      "bytes": 5336,
+      "sha256": "5aa7fe0a18a885ec7309def8f27d8578ed34d649cab326c3eac16c064763e4a4"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Data\\CameraType.cs",
+      "bytes": 761,
+      "sha256": "b4f3cb8c742d79e3fd8dab9130b1d0c680834554a5038ab6e3134a014dc1f95c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\ImageEffectContext.cs",
+      "bytes": 6234,
+      "sha256": "32c74875b1b889ab8a5fa33478a791bd441cbbfb1f6e829ae09fec802f64691c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\ImageEffects.cs",
+      "bytes": 8727,
+      "sha256": "5fb51ff202cc035f2a429d89789e9498ae15cc24a3e8c496da1bae61f2fd3d70"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\IImageEffect.cs",
+      "bytes": 1062,
+      "sha256": "90691a4f97a13c9970689d0662592f76a203503a7d13f4eb1f97238393f5fdf4"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\RenderResult.cs",
+      "bytes": 454,
+      "sha256": "b2f7f008518493edbf08a330810c2f0d9f919545d6d3fce6672d5c063ff904ca"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Utils\\ProfilerMarkers.cs",
+      "bytes": 1473,
+      "sha256": "614d7589a0eccaca247f94fc62fdb511c662f503c3468e04a4ec9e7344bb4dec"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\CameraRenderer.cs",
+      "bytes": 15715,
+      "sha256": "0b91e7cb6190ff076c54baa826aa6f793a1315e5128f2fb456aff6bd6bd29c51"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\IFeatureRenderer.cs",
+      "bytes": 1002,
+      "sha256": "3a2e92a0cf6d26a7a13cb9423c1723cbde72acdf4b054765889311364ac1249e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\VolumeValue.cs",
+      "bytes": 8138,
+      "sha256": "ecca669862aeb761062daf8eafb84ed23ac88ffbe4273a085da131f0afa7ccf6"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Data\\CameraPurpose.cs",
+      "bytes": 1624,
+      "sha256": "bd96eac6552a4d63a67fb5c7a2a5134199c11dd2fdd34ac1c419442da56ed4d0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\AntialiasingSettings.cs",
+      "bytes": 1440,
+      "sha256": "1900ca27d4b7eef90bfbc3bbb992e97174d54d62d6094c216564f11e0f374aa8"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\EmptyAntialiasing.cs",
+      "bytes": 2392,
+      "sha256": "4c69786e39ec0f65a64db2edea8f683dbfe6727315eb0c5088f16da8944a4d3e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\EmptyAntialiasingSettings.cs",
+      "bytes": 1198,
+      "sha256": "5ea6e93dc1a3f95f7843d143c3b9ed22b017a96745fabfa036c095b45bdcaffb"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\UpscalerSettings.cs",
+      "bytes": 1502,
+      "sha256": "ebf151a3e8882d829cc4db51f9f5d2fb808a8bd2cbcfc4706fc043be90287fd8"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\EmptyUpscalerSettings.cs",
+      "bytes": 1500,
+      "sha256": "2d77e2eb7be0421cc8b4e9f2489d25dbfb3d752c47b10e723bee6367e25242a0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\IAntialiasing.cs",
+      "bytes": 826,
+      "sha256": "3f8482a1276ad01316761035054c9c85a6326a490a1aa109ee548e974b24553e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\RenderStack.cs",
+      "bytes": 21167,
+      "sha256": "d751711c7498a92d9e4c694a38b50bf2828d6e6ec70b5d8abac2753e898dfc5c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\FeatureSet.cs",
+      "bytes": 13263,
+      "sha256": "d475a8e9d0ef71df25707938d7d35e88304bfcb8f493d83e319c0621aeb71dde"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\IFeature.cs",
+      "bytes": 1015,
+      "sha256": "96b4406fd6ac6906c573823ca1401f156624e27d0e54e897e93bfe2f700fca0e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\IFeatureSet.cs",
+      "bytes": 451,
+      "sha256": "b4aea1806717fd258f1cbaf397f0dca1ae6f0b33a6af03dc6fefb1dc905e6dea"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\ICameraRegistry.cs",
+      "bytes": 486,
+      "sha256": "7733c5173089d6ba36934f05710f9d3e9921daf435713989409f188cb70433ca"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Data\\Profile.cs",
+      "bytes": 9391,
+      "sha256": "30afc5e7a57345be1b7e39c7317f42f49f970b2b021fc213fbca43eca3e176c8"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Data\\CameraOutputSettingsPair.cs",
+      "bytes": 1864,
+      "sha256": "6e3ddf5c79ad683ff92ef928700a8849b0f73abd54b43d258510a3bdd851fe1b"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Data\\ImageEffectProfileBase.cs",
+      "bytes": 2140,
+      "sha256": "f927d9c2c82732b5bbcc7ee9913587c7976a754f7723405ba59af3ed9988b54d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Data\\FeatureProfileBase.cs",
+      "bytes": 1906,
+      "sha256": "5579c5f8d4ad4975396e93948dcb1b1be176450aa018414ebb90dd812bf79490"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\RenderStackObject.cs",
+      "bytes": 3492,
+      "sha256": "44137cad136b24a1aab291f3bfc2ac02a6a1e3e3fc6886ca11a692959aa6b4fe"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\IRenderStackObjectHost.cs",
+      "bytes": 1221,
+      "sha256": "f18b1d5f19290aa3902872a5d243b550fa6467b6991f58080838d57b9904e863"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\VolumeValueObserver.cs",
+      "bytes": 6859,
+      "sha256": "ff4fe5441946b82ee7e158ab5ee59dd475396fe19eb893099025038c9b5bf732"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\ResolutionSettings.cs",
+      "bytes": 3561,
+      "sha256": "be7237f6e986415b01e6dc4f18ea300a2eefa876475113242156346e0fa828e6"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\RenderStackInstance.cs",
+      "bytes": 12587,
+      "sha256": "91e221082ce99371d2625afe60c0963210a32d0de90dba72d72eac2c09b8b67b"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\RenderStackBehavior.cs",
+      "bytes": 4458,
+      "sha256": "66bd28d340316768e982baaf3a72653b0a7afe4c2398dbf41eb85a1a384064ec"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\RenderStackSetup.cs",
+      "bytes": 1483,
+      "sha256": "c02488a9c3662aa4dab3f18858c224d11865537b9b83d354b4e877ee6ada7b52"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\EmptyPresenter.cs",
+      "bytes": 2692,
+      "sha256": "390059b32a3c6b6c1dd817c4144669be5b7d62ddfaf7276d4a1ef4ddd86326f2"
+    }
+  ],
+  "managedVerification": [
+    {
+      "configuration": "Release",
+      "checks": 78,
+      "status": "passed",
+      "log": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-object-observer\\integration\\Release.log",
+        "bytes": 53,
+        "sha256": "c4d85bf267514dec79145df0f1f5d8487c839212cfa8361beab17ba41ef97732"
+      }
+    },
+    {
+      "configuration": "Debug",
+      "checks": 78,
+      "status": "passed",
+      "log": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-object-observer\\integration\\Debug.log",
+        "bytes": 53,
+        "sha256": "c4d85bf267514dec79145df0f1f5d8487c839212cfa8361beab17ba41ef97732"
+      }
+    }
+  ],
+  "focusedNativeProofs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-object-observer-recovery.json",
+      "bytes": 74434,
+      "sha256": "c2eb2963849f914897aaa66e73f7daba35202a1cbeade2f9c00798100299cb2e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-lifecycle-recovery.json",
+      "bytes": 65826,
+      "sha256": "5ce4a0ccf5d33ee0eb2a2022b645e3719a5647cd2db627382d1230eab346545e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-coordination-recovery.json",
+      "bytes": 100037,
+      "sha256": "667d97812312225a169b977d373380abe4e19657e46562af16328e1b02df8239"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-rendering-profile-recovery.json",
+      "bytes": 42803,
+      "sha256": "e52f384fe69258c8224e647a0fc081b71f2dee66d00d80c3117c73884b3213d7"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-feature-set-recovery.json",
+      "bytes": 63555,
+      "sha256": "2e8241e03b5e0ed0fef5906bcfb4e9a8eb044fe8115d7482fb2798d88e9a12c8"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-camera-renderer-recovery.json",
+      "bytes": 120415,
+      "sha256": "ee8d59fe578b71395a4315372429925b68c76d12ab9c176cea6bf9cc66503ea3"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-feature-context-recovery.json",
+      "bytes": 79254,
+      "sha256": "35bcaf3bdf5fc334893c355773eee7c3319804f21b5cd29b18c927ffd28f3bb1"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-image-effects-recovery.json",
+      "bytes": 43344,
+      "sha256": "8c74cc05784fbbfc7c7aac166358c11b0dd9dc6281096a601096b492603495af"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-render-order-recovery.json",
+      "bytes": 56658,
+      "sha256": "e342b8b0a19ed38bf308d356dc38dd20b468f339ea68b0d33d2dc2dbd2339b98"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-camera-resources-recovery.json",
+      "bytes": 76554,
+      "sha256": "b55caccf858d653ad6727799bf4e974553ac7c6f056e434468cde8d612cd8108"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-constant-buffer-recovery.json",
+      "bytes": 74549,
+      "sha256": "b61364f74489f8eea36143b87e7e35c8d1240cd124181e95d64d4182c5a405a6"
+    }
+  ],
+  "verifierAssemblies": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackObjectObserverIntegration\\Release\\net9.0\\GameAssembly.RenderStackObjectObserverIntegration.Verification.dll",
+      "bytes": 134144,
+      "sha256": "f8005edc67d95d6cfbd07140539705b34b1e0dbb01bf8cc8bc1cfd06fe4c908b"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackObjectObserverIntegration\\Debug\\net9.0\\GameAssembly.RenderStackObjectObserverIntegration.Verification.dll",
+      "bytes": 140800,
+      "sha256": "18638ea4d3d772378fd701d28274221a36006982733c3b06838cc290fec4b98a"
+    }
+  ],
+  "fixtureDerivation": {
+    "tool": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-object-observer-integration\\Prepare.py",
+      "bytes": 1431,
+      "sha256": "48931a31bcd54861793088e2ae0653d5775a107fd294a41f1f691847a48ce566"
+    },
+    "scope": "Sibling coordination Prepare derives engine-only fixtures in this project by redirected output directory. Object and Component receive exact partial extensions; the duplicate nongeneric host fixture is removed and actual original host interfaces are linked. Original game source text is never copied, injected or rewritten. Additional external scene/lifecycle APIs record only boundary calls."
+  },
+  "checkedBehavior": [
+    "Actual Instance.Initialize constructs actual Root/Profile/FeatureSet, default host dispatch enumerates the scene object array including null, then scene volumes register/update before static publication and observer Changed selection.",
+    "Actual object Host resolves through Instance, Root and FeatureSet; lifecycle and Refresh reach controlled host callbacks, and actual root FlushObjects dispatches the original host interface.",
+    "Actual camera registration publishes CameraRenderer and Fov, CamerasChanged and static Changed bind the observer once. Actual camera callbacks execute renderer/context/order/image-effects/camera constants through recorded engine/GPU boundaries.",
+    "RecordState clears static instance and unsubscribes camera events without Changed; an old current-value event detects frame mismatch and detaches. RestoreState resubscribes without Changed; later registration rebinds.",
+    "Failed scene registration never publishes and actual catch disposes the actual root. Observer failure during Instance Changed is caught/logged and skips later multicast listeners; an actual CamerasChanged observer failure escapes after renderer publication and before static NotifyChanged.",
+    "Actual Dispose clears the instance before observer notification; a reentrant replacement initialization stays published while the captured old root is disposed. Observer and object Host follow the replacement; old value and camera subscriptions remain detached.",
+    "Actual Behavior/Setup initializes its private stack, registers an EmptyPresenter camera, forwards frames, then clears/disposes independently of the global instance. Resolution raw values compile and survive unchanged."
+  ],
+  "limitations": [
+    "The volume system lifecycle and scene-volume Register calls are controlled recording fixtures; spatial selection, blending and actual engine scene enumeration are not executed.",
+    "Unity object/camera/texture/command-buffer/descriptor/math/profiler/native-array/allocator APIs and GPU effects remain explicit boundaries. Retained native evidence and focused proofs establish selected game contracts; this integration adds no external implementation or bit-exact arithmetic equivalence claim.",
+    "Host and feature callbacks are controlled test implementations of original interfaces. Host BCL/runtime exception/delegate/collection behavior inherits the focused proofs and their concurrency limits.",
+    "This maintained integration promotes zero methods and no types; coverage belongs only to the independent native-backed focused proofs."
+  ]
+}

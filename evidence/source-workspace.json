@@ -5,18 +5,18 @@
   "inputs": [
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\GameAssembly.sln",
-      "sha256": "820f3660a0ff39047f0956a328e17bcc7c8eca4ffe0b0731c8812935f24632a6",
-      "bytes": 106051
+      "sha256": "61ab07330fd6cf20a1e630a97b624f406d396f3729a41571771d77be3b53fdf7",
+      "bytes": 112423
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\manifest.json",
-      "sha256": "3ab3cbafeaaf0f7e7edec8bd844e5eba2b289223549ec864ba34c577fb9d7a9e",
-      "bytes": 3191869
+      "sha256": "4d0c47f311700222593db613c1fda46705fb4e0f01bcd2c420c73fbe03a9cd74",
+      "bytes": 3223963
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\.generation-ledger.json",
-      "sha256": "db6a9621c31b9a2ba4506d66e493d13a43fe4a044292b511d036278afad33ea9",
-      "bytes": 1171342
+      "sha256": "8ce1f1bc094dbcc8db397eae0b5c2b4ec356e0993b4f00eb2217483e861420c2",
+      "bytes": 1170520
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\config\\source-scope.json",
@@ -30,8 +30,8 @@
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\member-ledger.json",
-      "sha256": "36427451603973f49630fd4eeaccd8ecd49ac3800c8b9bddb6eac1d0822ec021",
-      "bytes": 17699732
+      "sha256": "93e8928f5ba27db86a09f4689c3cd69addcc55a8a12b56800c3ce994668d69fa",
+      "bytes": 17881857
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\check_source_workspace.py",
@@ -47,20 +47,20 @@
     "mixedProjects": 2,
     "declarationProjects": 28,
     "unrecoveredProjects": 30,
-    "verifierProjects": 46,
-    "trackedGeneratedFiles": 9146,
-    "trackedGeneratedBytes": 84533120,
-    "protectedMixedFiles": 2329,
+    "verifierProjects": 51,
+    "trackedGeneratedFiles": 9140,
+    "trackedGeneratedBytes": 84552782,
+    "protectedMixedFiles": 2335,
     "duplicateOldSourceFiles": 0,
     "sourceTypes": 19306,
     "sourceMethods": 115600,
     "sourceFields": 99086,
-    "explicitUnrecoveredMethods": 99210,
+    "explicitUnrecoveredMethods": 99101,
     "preservedDeclarationMethods": 5892,
-    "reviewedMixedMethods": 10288,
-    "primaryMarkerOccurrences": 99147,
+    "reviewedMixedMethods": 10397,
+    "primaryMarkerOccurrences": 99038,
     "auxiliaryMarkerOccurrences": 63,
-    "methodsWithPrimaryMarkerView": 99147,
+    "methodsWithPrimaryMarkerView": 99038,
     "methodsWithAuxiliaryMarkerView": 63,
     "auxiliaryOnlyMethodViews": 63,
     "duplicatePrimaryMarkerViews": 0,
@@ -673,12 +673,12 @@
     {
       "assembly": "RenderStack",
       "role": "mixed",
-      "explicitUnrecoveredMethods": 4178,
+      "explicitUnrecoveredMethods": 4069,
       "preservedDeclarationMethods": 303,
-      "reviewedMixedMethods": 2418,
-      "primaryMarkerOccurrences": 4175,
+      "reviewedMixedMethods": 2527,
+      "primaryMarkerOccurrences": 4066,
       "auxiliaryMarkerOccurrences": 3,
-      "methodsWithPrimaryMarkerView": 4175,
+      "methodsWithPrimaryMarkerView": 4066,
       "methodsWithAuxiliaryMarkerView": 3,
       "auxiliaryOnlyMethodViews": 3,
       "duplicatePrimaryMarkerViews": 0,
@@ -2055,7 +2055,7 @@
     {
       "provenance": {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-math-reference-contracts.json",
-        "sha256": "dc942ad3e843259a5207fe40d0af84c0399712d39ac9cd7e9020a52b74f17575",
+        "sha256": "c5e665b35506bc1d62099c217ad69888511b12eea051eb0beab1375e32d5bbd4",
         "bytes": 59092
       },
       "verifier": {
@@ -21538,6 +21538,15 @@
     },
     {
       "assembly": "RenderStack",
+      "relativePath": "RenderStackStructure/Core/IRenderStackObjectHost.cs",
+      "currentSource": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\IRenderStackObjectHost.cs",
+        "sha256": "f18b1d5f19290aa3902872a5d243b550fa6467b6991f58080838d57b9904e863",
+        "bytes": 1221
+      }
+    },
+    {
+      "assembly": "RenderStack",
       "relativePath": "RenderStackStructure/Core/ImageEffectContext.cs",
       "currentSource": {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\ImageEffectContext.cs",
@@ -21604,8 +21613,35 @@
       "relativePath": "RenderStackStructure/Core/RenderStack.cs",
       "currentSource": {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\RenderStack.cs",
-        "sha256": "95be46a3f4388b363e64e32ad95c8b8a0493e1a93ef53c9ea8eb5b76ca0ba243",
-        "bytes": 14077
+        "sha256": "d751711c7498a92d9e4c694a38b50bf2828d6e6ec70b5d8abac2753e898dfc5c",
+        "bytes": 21167
+      }
+    },
+    {
+      "assembly": "RenderStack",
+      "relativePath": "RenderStackStructure/Core/RenderStackBehavior.cs",
+      "currentSource": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\RenderStackBehavior.cs",
+        "sha256": "66bd28d340316768e982baaf3a72653b0a7afe4c2398dbf41eb85a1a384064ec",
+        "bytes": 4458
+      }
+    },
+    {
+      "assembly": "RenderStack",
+      "relativePath": "RenderStackStructure/Core/RenderStackInstance.cs",
+      "currentSource": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\RenderStackInstance.cs",
+        "sha256": "91e221082ce99371d2625afe60c0963210a32d0de90dba72d72eac2c09b8b67b",
+        "bytes": 12587
+      }
+    },
+    {
+      "assembly": "RenderStack",
+      "relativePath": "RenderStackStructure/Core/RenderStackObject.cs",
+      "currentSource": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\RenderStackObject.cs",
+        "sha256": "44137cad136b24a1aab291f3bfc2ac02a6a1e3e3fc6886ca11a692959aa6b4fe",
+        "bytes": 3492
       }
     },
     {
@@ -21613,8 +21649,8 @@
       "relativePath": "RenderStackStructure/Core/RenderStackSetup.cs",
       "currentSource": {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\RenderStackSetup.cs",
-        "sha256": "14f70ed59020b7a73ea177f19e94f599da3534dbc015e4acbd125b7abd7c285c",
-        "bytes": 1377
+        "sha256": "c02488a9c3662aa4dab3f18858c224d11865537b9b83d354b4e877ee6ada7b52",
+        "bytes": 1483
       }
     },
     {
@@ -21624,6 +21660,15 @@
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\RenderToTexturePresenter.cs",
         "sha256": "8890a1e7a985db604975525b8a7ae2687906b7a46f6ede3e32899952e0af0407",
         "bytes": 4964
+      }
+    },
+    {
+      "assembly": "RenderStack",
+      "relativePath": "RenderStackStructure/Core/ResolutionSettings.cs",
+      "currentSource": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\ResolutionSettings.cs",
+        "sha256": "be7237f6e986415b01e6dc4f18ea300a2eefa876475113242156346e0fa828e6",
+        "bytes": 3561
       }
     },
     {
@@ -21660,6 +21705,15 @@
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\VolumeValue.cs",
         "sha256": "ecca669862aeb761062daf8eafb84ed23ac88ffbe4273a085da131f0afa7ccf6",
         "bytes": 8138
+      }
+    },
+    {
+      "assembly": "RenderStack",
+      "relativePath": "RenderStackStructure/Core/VolumeValueObserver.cs",
+      "currentSource": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\VolumeValueObserver.cs",
+        "sha256": "ff4fe5441946b82ee7e158ab5ee59dd475396fe19eb893099025038c9b5bf732",
+        "bytes": 6859
       }
     },
     {
@@ -21721,8 +21775,8 @@
       "relativePath": "RenderStackStructure/Data/CameraOutputSettingsPair.cs",
       "currentSource": {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Data\\CameraOutputSettingsPair.cs",
-        "sha256": "5c7ee52797e8a582abdebe4702f2eca2eaa7e3e80cc7287aef4c22dde2c807b8",
-        "bytes": 1759
+        "sha256": "6e3ddf5c79ad683ff92ef928700a8849b0f73abd54b43d258510a3bdd851fe1b",
+        "bytes": 1864
       }
     },
     {
@@ -21757,8 +21811,8 @@
       "relativePath": "RenderStackStructure/Data/ImageEffectProfileBase.cs",
       "currentSource": {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Data\\ImageEffectProfileBase.cs",
-        "sha256": "0c3dec9c05273496fe6694420b1e2eb49bbfc3903fb264e50c2354acbf55b557",
-        "bytes": 2029
+        "sha256": "f927d9c2c82732b5bbcc7ee9913587c7976a754f7723405ba59af3ed9988b54d",
+        "bytes": 2140
       }
     },
     {
@@ -21766,8 +21820,8 @@
       "relativePath": "RenderStackStructure/Data/Profile.cs",
       "currentSource": {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Data\\Profile.cs",
-        "sha256": "de1b199feae44e6828723a2210fdcdbb88407e0eb018ca2d8efac4f0424adf51",
-        "bytes": 7604
+        "sha256": "30afc5e7a57345be1b7e39c7317f42f49f970b2b021fc213fbca43eca3e176c8",
+        "bytes": 9391
       }
     },
     {
@@ -24654,23 +24708,23 @@
   "reviewedSourceCoverage": {
     "originalMetadataImages": 157,
     "reviewedReimplementedAssemblies": 9,
-    "coveredOriginalTypeDefinitions": 155,
-    "authoredSourceTypeDefinitions": 126,
+    "coveredOriginalTypeDefinitions": 165,
+    "authoredSourceTypeDefinitions": 136,
     "compilerGeneratedNamedTypeDefinitions": 20,
     "compilerModuleDefinitions": 9,
-    "coveredOriginalMethodDefinitions": 10498,
+    "coveredOriginalMethodDefinitions": 10607,
     "compilerGeneratedConstructorDefinitions": 20,
-    "coveredOriginalFields": 766,
+    "coveredOriginalFields": 799,
     "frameworkDependenciesReimplemented": false,
     "wholeGameImplementationComplete": false,
-    "coveredConcreteMethodDefinitions": 10410,
+    "coveredConcreteMethodDefinitions": 10519,
     "coveredAbstractMethodDefinitions": 88,
     "authoredAbstractInterfaceMethodDefinitions": 88,
     "fullyReviewedAssemblyMethodDefinitions": 210,
     "fullyReviewedAssemblyConcreteMethodDefinitions": 122,
     "partiallyReviewedAssemblies": 2,
-    "partialTypeDefinitionsWithReviewedMethods": 2434,
-    "partialReviewedConcreteMethodDefinitions": 10288,
+    "partialTypeDefinitionsWithReviewedMethods": 2433,
+    "partialReviewedConcreteMethodDefinitions": 10397,
     "externalDllDependencies": 118,
     "externalDllImplementationsReconstructed": 0,
     "selectedGameSourceAssemblies": 39,
@@ -24680,14 +24734,14 @@
     "allMetadataImagesWithoutReviewedSourceMembers": 146,
     "sourceMetadataMethodDefinitions": 115600,
     "externalDllMetadataMethodDefinitions": 98384,
-    "reviewedConcreteMethodsInMixedAssemblies": 10288,
+    "reviewedConcreteMethodsInMixedAssemblies": 10397,
     "partialMainMethodDefinitions": 7870,
-    "fullyReviewedMixedTypeDefinitions": 83,
-    "fullyReviewedMixedTypeFields": 430,
-    "allFullyReviewedOriginalTypeDefinitions": 155,
+    "fullyReviewedMixedTypeDefinitions": 93,
+    "fullyReviewedMixedTypeFields": 463,
+    "allFullyReviewedOriginalTypeDefinitions": 165,
     "compilerGeneratedClosureMethodDefinitions": 3,
     "authoredConcreteMethodsInFullyReviewedAssemblies": 99,
-    "remainingExplicitUnrecoveredSourceMethods": 99210,
+    "remainingExplicitUnrecoveredSourceMethods": 99101,
     "preservedUnreviewedSourceDeclarations": 5892
   },
   "defaultBuildIncludesUnrecoveredOrMixedProjects": false,
@@ -24719,15 +24773,20 @@
     "tools/verify-renderstack-camera-resources/VerifyRenderStackCameraResources.csproj",
     "tools/verify-renderstack-choice-time/VerifyRenderStackChoiceTime.csproj",
     "tools/verify-renderstack-constant-buffer/VerifyRenderStackConstantBuffer.csproj",
+    "tools/verify-renderstack-coordination/VerifyRenderStackCoordination.csproj",
     "tools/verify-renderstack-feature-context/VerifyRenderStackFeatureContext.csproj",
     "tools/verify-renderstack-feature-set/VerifyRenderStackFeatureSet.csproj",
     "tools/verify-renderstack-graphics-list/VerifyRenderStackGraphicsList.csproj",
     "tools/verify-renderstack-image-effects-integration/VerifyRenderStackImageEffectsIntegration.csproj",
     "tools/verify-renderstack-image-effects/VerifyRenderStackImageEffects.csproj",
     "tools/verify-renderstack-leaf-accessors/VerifyRenderStackLeaves.csproj",
+    "tools/verify-renderstack-lifecycle/VerifyRenderStackLifecycle.csproj",
+    "tools/verify-renderstack-object-observer-integration/VerifyRenderStackObjectObserverIntegration.csproj",
+    "tools/verify-renderstack-object-observer/VerifyRenderStackObjectObserver.csproj",
     "tools/verify-renderstack-presenters/VerifyRenderStackPresenters.csproj",
     "tools/verify-renderstack-property-set/VerifyRenderStackPropertySet.csproj",
     "tools/verify-renderstack-render-order/VerifyRenderStackRenderOrder.csproj",
+    "tools/verify-renderstack-rendering-profile/VerifyRenderStackRenderingProfile.csproj",
     "tools/verify-renderstack-search-storage/VerifyRenderStackSearchStorage.csproj",
     "tools/verify-renderstack-spatial-data-integration/VerifyRenderStackSpatialDataIntegration.csproj",
     "tools/verify-renderstack-spatial-data/VerifyRenderStackSpatialData.csproj",
@@ -24776,15 +24835,20 @@
     "tools/verify-renderstack-camera-resources/VerifyRenderStackCameraResources.csproj",
     "tools/verify-renderstack-choice-time/VerifyRenderStackChoiceTime.csproj",
     "tools/verify-renderstack-constant-buffer/VerifyRenderStackConstantBuffer.csproj",
+    "tools/verify-renderstack-coordination/VerifyRenderStackCoordination.csproj",
     "tools/verify-renderstack-feature-context/VerifyRenderStackFeatureContext.csproj",
     "tools/verify-renderstack-feature-set/VerifyRenderStackFeatureSet.csproj",
     "tools/verify-renderstack-graphics-list/VerifyRenderStackGraphicsList.csproj",
     "tools/verify-renderstack-image-effects-integration/VerifyRenderStackImageEffectsIntegration.csproj",
     "tools/verify-renderstack-image-effects/VerifyRenderStackImageEffects.csproj",
     "tools/verify-renderstack-leaf-accessors/VerifyRenderStackLeaves.csproj",
+    "tools/verify-renderstack-lifecycle/VerifyRenderStackLifecycle.csproj",
+    "tools/verify-renderstack-object-observer-integration/VerifyRenderStackObjectObserverIntegration.csproj",
+    "tools/verify-renderstack-object-observer/VerifyRenderStackObjectObserver.csproj",
     "tools/verify-renderstack-presenters/VerifyRenderStackPresenters.csproj",
     "tools/verify-renderstack-property-set/VerifyRenderStackPropertySet.csproj",
     "tools/verify-renderstack-render-order/VerifyRenderStackRenderOrder.csproj",
+    "tools/verify-renderstack-rendering-profile/VerifyRenderStackRenderingProfile.csproj",
     "tools/verify-renderstack-search-storage/VerifyRenderStackSearchStorage.csproj",
     "tools/verify-renderstack-spatial-data-integration/VerifyRenderStackSpatialDataIntegration.csproj",
     "tools/verify-renderstack-spatial-data/VerifyRenderStackSpatialData.csproj",

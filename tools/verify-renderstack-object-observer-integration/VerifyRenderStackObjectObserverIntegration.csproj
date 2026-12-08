@@ -1,0 +1,112 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <AssemblyName>GameAssembly.RenderStackObjectObserverIntegration.Verification</AssemblyName>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <!-- The original s_FullscreenTriangle field remains unused while its separate utility getter is unrecovered. -->
+    <!-- Original private CameraPurpose fields are populated by Unity serialization, not managed constructors. -->
+    <NoWarn>$(NoWarn);CS0169;CS0649</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/Collections/ConstantBuffer.cs" Link="Recovered/ConstantBuffer.cs" />
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/Core/Collections/IBindGraphicsBuffer.cs"
+      Link="Recovered/IBindGraphicsBuffer.cs"
+    />
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/Core/Collections/IDataGraphicsBuffer.cs"
+      Link="Recovered/IDataGraphicsBuffer.cs"
+    />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/CameraTarget.cs" Link="Recovered/CameraTarget.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/DynamicRenderTarget.cs" Link="Recovered/DynamicRenderTarget.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/CameraConstant.cs" Link="Recovered/CameraConstant.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/CameraConstantBuffer.cs" Link="Recovered/CameraConstantBuffer.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Utils/RenderStackUtils.cs" Link="Recovered/RenderStackUtils.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/FeatureContext.cs" Link="Recovered/Core_FeatureContext.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/CameraScope.cs" Link="Recovered/Core_CameraScope.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/RenderOrderManager.cs" Link="Recovered/Core_RenderOrderManager.cs" />
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/Core/OrderedBufferCollection.cs"
+      Link="Recovered/Core_OrderedBufferCollection.cs"
+    />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/UnityCameraHandle.cs" Link="Recovered/Core_UnityCameraHandle.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/ICameraHandle.cs" Link="Recovered/Core_ICameraHandle.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/InjectionPoint.cs" Link="Recovered/Core_InjectionPoint.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/InjectionEventData.cs" Link="Recovered/Core_InjectionEventData.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/RenderOrderProfile.cs" Link="Recovered/Core_RenderOrderProfile.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/IPresenter.cs" Link="Recovered/Core_IPresenter.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Utils/TargetPool.cs" Link="Recovered/Utils_TargetPool.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/EmptyUpscaler.cs" Link="Recovered/EmptyUpscaler.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/IUpscaler.cs" Link="Recovered/IUpscaler.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Data/CameraInfo.cs" Link="Recovered/Data_CameraInfo.cs" />
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/Data/CameraOutputSettings.cs"
+      Link="Recovered/Data_CameraOutputSettings.cs"
+    />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Data/CameraType.cs" Link="Recovered/Data_CameraType.cs" />
+    <Compile Include="DerivedContextFixtures.cs" />
+    <Compile Include="DerivedFixtures.cs" />
+    <Compile Include="DerivedCameraFixtures.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/ImageEffectContext.cs" Link="Recovered/ImageEffectContext.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/ImageEffects.cs" Link="Recovered/ImageEffects.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/IImageEffect.cs" Link="Recovered/IImageEffect.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/RenderResult.cs" Link="Recovered/RenderResult.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Utils/ProfilerMarkers.cs" Link="Recovered/ProfilerMarkers.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/CameraRenderer.cs" Link="Recovered/Core_CameraRenderer.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/IFeatureRenderer.cs" Link="Recovered/Core_IFeatureRenderer.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/VolumeValue.cs" Link="Recovered/Core_VolumeValue.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Data/CameraPurpose.cs" Link="Recovered/Data_CameraPurpose.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/AntialiasingSettings.cs" Link="Recovered/AntialiasingSettings.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/EmptyAntialiasing.cs" Link="Recovered/EmptyAntialiasing.cs" />
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/EmptyAntialiasingSettings.cs"
+      Link="Recovered/EmptyAntialiasingSettings.cs"
+    />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/UpscalerSettings.cs" Link="Recovered/UpscalerSettings.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/EmptyUpscalerSettings.cs" Link="Recovered/EmptyUpscalerSettings.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/IAntialiasing.cs" Link="Recovered/IAntialiasing.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/RenderStack.cs" Link="Recovered/Core_RenderStack.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/FeatureSet.cs" Link="Recovered/Core_FeatureSet.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/IFeature.cs" Link="Recovered/Core_IFeature.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/IFeatureSet.cs" Link="Recovered/Core_IFeatureSet.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/ICameraRegistry.cs" Link="Recovered/Core_ICameraRegistry.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Data/Profile.cs" Link="Recovered/Data_Profile.cs" />
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/Data/CameraOutputSettingsPair.cs"
+      Link="Recovered/Data_CameraOutputSettingsPair.cs"
+    />
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/Data/ImageEffectProfileBase.cs"
+      Link="Recovered/Data_ImageEffectProfileBase.cs"
+    />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Data/FeatureProfileBase.cs" Link="Recovered/Data_FeatureProfileBase.cs" />
+    <Compile Include="DerivedCoordinationFixtures.cs" />
+    <Compile Include="../verify-renderstack-coordination/Extras.cs" Link="External/Extras.cs" />
+    <Compile Include="../verify-renderstack-coordination/RendererFixtures.cs" Link="External/RendererFixtures.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/RenderStackObject.cs" Link="Recovered/RenderStackObject.cs" />
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/Core/IRenderStackObjectHost.cs"
+      Link="Recovered/IRenderStackObjectHost.cs"
+    />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/VolumeValueObserver.cs" Link="Recovered/VolumeValueObserver.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/ResolutionSettings.cs" Link="Recovered/ResolutionSettings.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/RenderStackInstance.cs" Link="Recovered/RenderStackInstance.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/RenderStackBehavior.cs" Link="Recovered/RenderStackBehavior.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/RenderStackSetup.cs" Link="Recovered/RenderStackSetup.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/EmptyPresenter.cs" Link="Recovered/EmptyPresenter.cs" />
+    <Compile Include="IntegrationFixtures.cs" />
+    <Compile Include="Program.cs" />
+    <Reference Include="Il2CppDummyDll">
+      <HintPath>../../out/animation-reference-inputs/Il2CppDummyDll.dll</HintPath>
+      <OriginalHintPath>../../../../IL2CPP Dump/DummyDll/Il2CppDummyDll.dll</OriginalHintPath>
+      <ReferenceProvenance>../../out/animation-reference-inputs/reference-provenance.json</ReferenceProvenance>
+    </Reference>
+  </ItemGroup>
+  <Target Name="PrepareExternalFixtures" BeforeTargets="BeforeBuild">
+    <Exec Command="python &quot;$(MSBuildProjectDirectory)/Prepare.py&quot;" />
+  </Target>
+  <Target Name="PrepareAnnotationReference" BeforeTargets="ResolveAssemblyReferences">
+    <Exec Command="pwsh -NoProfile -File &quot;$(MSBuildProjectDirectory)/../Prepare-AnimationReferences.ps1&quot;" />
+  </Target>
+</Project>

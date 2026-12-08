@@ -1,9 +1,10 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// REIMPLEMENTED GAME SOURCE. Original object/observer declarations and native-backed managed bodies.
+// Evidence: evidence/renderstack-object-observer-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
 using System.Runtime.CompilerServices;
+using System.Threading;
 using Il2CppDummyDll;
 
 namespace RenderStackStructure.Core;
@@ -27,13 +28,16 @@ public sealed class VolumeValueObserver<T> : IDisposable
         [Token(Token = "0x60019E0")]
         public _003C_003Ec__DisplayClass11_0()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019E0 token=0x60019E0 RVA=unavailable");
+            // Reimplemented token=0x060019E0; native variants in evidence/renderstack-object-observer-native.json.
+            // Evidence: evidence/renderstack-object-observer-recovery.json.
         }
 
         [Token(Token = "0x60019E1")]
         internal void _003CRefresh_003Eb__0()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019E1 token=0x60019E1 RVA=unavailable");
+            // Reimplemented token=0x060019E1; native variants in evidence/renderstack-object-observer-native.json.
+            // Evidence: evidence/renderstack-object-observer-recovery.json.
+            _003C_003E4__this.OnCurrentChanged(value);
         }
     }
 
@@ -62,7 +66,12 @@ public sealed class VolumeValueObserver<T> : IDisposable
     public VolumeValue<T> Value
     {
         [Token(Token = "0x60019D9")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019D9 token=0x60019D9 RVA=unavailable"); }
+        get
+        {
+            // Reimplemented token=0x060019D9; native variants in evidence/renderstack-object-observer-native.json.
+            // Evidence: evidence/renderstack-object-observer-recovery.json.
+            return _value;
+        }
     }
 
     [Token(Token = "0x14000022")]
@@ -70,33 +79,122 @@ public sealed class VolumeValueObserver<T> : IDisposable
     {
         [Token(Token = "0x60019DA")]
         [CompilerGenerated]
-        add { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019DA token=0x60019DA RVA=unavailable"); }
+        add
+        {
+            // Reimplemented token=0x060019DA; native variants in evidence/renderstack-object-observer-native.json.
+            // Evidence: evidence/renderstack-object-observer-recovery.json.
+            Action<T> current = m_CurrentChanged;
+            Action<T> snapshot;
+            do
+            {
+                snapshot = current;
+                Action<T> updated = (Action<T>)Delegate.Combine(snapshot, value);
+                current = Interlocked.CompareExchange(ref m_CurrentChanged, updated, snapshot);
+            } while (!ReferenceEquals(current, snapshot));
+        }
         [Token(Token = "0x60019DB")]
         [CompilerGenerated]
-        remove { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019DB token=0x60019DB RVA=unavailable"); }
+        remove
+        {
+            // Reimplemented token=0x060019DB; native variants in evidence/renderstack-object-observer-native.json.
+            // Evidence: evidence/renderstack-object-observer-recovery.json.
+            Action<T> current = m_CurrentChanged;
+            Action<T> snapshot;
+            do
+            {
+                snapshot = current;
+                Action<T> updated = (Action<T>)Delegate.Remove(snapshot, value);
+                current = Interlocked.CompareExchange(ref m_CurrentChanged, updated, snapshot);
+            } while (!ReferenceEquals(current, snapshot));
+        }
     }
 
     [Token(Token = "0x60019DC")]
     public VolumeValueObserver(Func<RenderStack, VolumeValue<T>> getValue)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019DC token=0x60019DC RVA=unavailable");
+        // Reimplemented token=0x060019DC; native variants in evidence/renderstack-object-observer-native.json.
+        // Evidence: evidence/renderstack-object-observer-recovery.json.
+        if (getValue == null)
+        {
+            throw new ArgumentNullException("getValue");
+        }
+        _getValue = getValue;
+        Refresh();
+        RenderStackInstance.Changed += Refresh;
     }
 
     [Token(Token = "0x60019DD")]
     public void Dispose()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019DD token=0x60019DD RVA=unavailable");
+        // Reimplemented token=0x060019DD; native variants in evidence/renderstack-object-observer-native.json.
+        // Evidence: evidence/renderstack-object-observer-recovery.json.
+        RenderStackInstance.Changed -= Refresh;
+        if (_stack != null)
+        {
+            _stack.CamerasChanged -= Refresh;
+        }
+        _stack = null;
+        if (_value != null)
+        {
+            _value.CurrentChanged -= _valueChanged;
+        }
+        _value = null;
+        _valueChanged = null;
+        m_CurrentChanged = null;
     }
 
     [Token(Token = "0x60019DE")]
     private void Refresh()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019DE token=0x60019DE RVA=unavailable");
+        // Reimplemented token=0x060019DE; native variants in evidence/renderstack-object-observer-native.json.
+        // Evidence: evidence/renderstack-object-observer-recovery.json.
+        var state = new _003C_003Ec__DisplayClass11_0 { _003C_003E4__this = this };
+        RenderStack stack = RenderStackInstance.Instance;
+        state.value = stack == null ? null : _getValue(stack);
+        if (!ReferenceEquals(_stack, stack))
+        {
+            if (_stack != null)
+            {
+                _stack.CamerasChanged -= Refresh;
+            }
+            _stack = stack;
+            if (_stack != null)
+            {
+                _stack.CamerasChanged += Refresh;
+            }
+        }
+        if (!ReferenceEquals(_value, state.value))
+        {
+            if (_value != null)
+            {
+                _value.CurrentChanged -= _valueChanged;
+            }
+            _value = state.value;
+            _valueChanged = null;
+            if (_value != null)
+            {
+                _valueChanged = state._003CRefresh_003Eb__0;
+                _value.CurrentChanged += _valueChanged;
+                OnCurrentChanged(state.value);
+            }
+        }
     }
 
     [Token(Token = "0x60019DF")]
     private void OnCurrentChanged(VolumeValue<T> value)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060019DF token=0x60019DF RVA=unavailable");
+        // Reimplemented token=0x060019DF; native variants in evidence/renderstack-object-observer-native.json.
+        // Evidence: evidence/renderstack-object-observer-recovery.json.
+        if (ReferenceEquals(_value, value))
+        {
+            if (ReferenceEquals(_stack, RenderStackInstance.Instance))
+            {
+                m_CurrentChanged?.Invoke(value.Current);
+            }
+            else
+            {
+                Refresh();
+            }
+        }
     }
 }

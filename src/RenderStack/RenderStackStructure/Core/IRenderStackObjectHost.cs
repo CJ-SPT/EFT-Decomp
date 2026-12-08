@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// REVIEWED HOST INTERFACES. Original abstract contracts and native-backed default collection.
+// Evidence: evidence/renderstack-object-observer-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -31,8 +31,13 @@ public interface IRenderStackObjectHost<T> : IRenderStackObjectHost, IFeature
     void Changed(T item);
 
     [Token(Token = "0x60018B5")]
-    private virtual void RenderStackStructure_002ECore_002EIRenderStackObjectHost_002ECollect()
+    void IRenderStackObjectHost.Collect()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060018B5 token=0x60018B5 RVA=unavailable");
+        // Reimplemented token=0x060018B5; native variants in evidence/renderstack-object-observer-native.json.
+        // Evidence: evidence/renderstack-object-observer-recovery.json.
+        foreach (T item in UnityEngine.Object.FindObjectsByType<T>())
+        {
+            Register(item);
+        }
     }
 }

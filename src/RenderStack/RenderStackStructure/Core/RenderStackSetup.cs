@@ -1,5 +1,5 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+// REIMPLEMENTED GAME SOURCE. Native-backed setup constructor with retained reviewed leaf.
+// Evidence: evidence/renderstack-lifecycle-recovery.json; evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -40,6 +40,7 @@ public abstract class RenderStackSetup : MonoBehaviour
     [Address(RVA = "0x6C3700", Offset = "0x6C2100", VA = "0x1806C3700")]
     protected RenderStackSetup()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001974 token=0x6001974 RVA=0x6C3700");
+        // Reimplemented token=0x06001974; native variants in evidence/renderstack-lifecycle-native.json.
+        // Evidence: evidence/renderstack-lifecycle-recovery.json.
     }
 }

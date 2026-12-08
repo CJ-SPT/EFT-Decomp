@@ -1,6 +1,6 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
-// Original Token/Address/FieldOffset attributes are retained for navigation.
+// NATIVE-BACKED GAME SOURCE. Rendering profile data and list mutation; original reviewed leaves retained.
+// Evidence: evidence/renderstack-rendering-profile-recovery.json.
+// Original Token/Address/FieldOffset attributes remain navigation identities.
 
 using System;
 using System.Collections;
@@ -55,7 +55,12 @@ public class Profile : ScriptableObject
     {
         [Token(Token = "0x6001872")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001872 token=0x6001872 RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x06001872; original native variants in evidence/renderstack-rendering-profile-native.json.
+            // Evidence: evidence/renderstack-rendering-profile-recovery.json.
+            return _features;
+        }
     }
 
     [Token(Token = "0x17000909")]
@@ -63,7 +68,12 @@ public class Profile : ScriptableObject
     {
         [Token(Token = "0x6001873")]
         [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001873 token=0x6001873 RVA=0x72C150"); }
+        get
+        {
+            // Reimplemented token=0x06001873; original native variants in evidence/renderstack-rendering-profile-native.json.
+            // Evidence: evidence/renderstack-rendering-profile-recovery.json.
+            return _imageEffects;
+        }
     }
 
     [Token(Token = "0x1700090A")]
@@ -110,7 +120,12 @@ public class Profile : ScriptableObject
     {
         [Token(Token = "0x6001877")]
         [Address(RVA = "0x7397A0", Offset = "0x7381A0", VA = "0x1807397A0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001877 token=0x6001877 RVA=0x7397A0"); }
+        get
+        {
+            // Reimplemented token=0x06001877; original native variants in evidence/renderstack-rendering-profile-native.json.
+            // Evidence: evidence/renderstack-rendering-profile-recovery.json.
+            return _outputSettings;
+        }
     }
 
     [Token(Token = "0x1700090E")]
@@ -131,7 +146,12 @@ public class Profile : ScriptableObject
     {
         [Token(Token = "0x6001879")]
         [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001879 token=0x6001879 RVA=0x78C440"); }
+        get
+        {
+            // Reimplemented token=0x06001879; original native variants in evidence/renderstack-rendering-profile-native.json.
+            // Evidence: evidence/renderstack-rendering-profile-recovery.json.
+            return _features;
+        }
     }
 
     [Token(Token = "0x17000910")]
@@ -139,69 +159,91 @@ public class Profile : ScriptableObject
     {
         [Token(Token = "0x600187A")]
         [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600187A token=0x600187A RVA=0x72C150"); }
+        get
+        {
+            // Reimplemented token=0x0600187A; original native variants in evidence/renderstack-rendering-profile-native.json.
+            // Evidence: evidence/renderstack-rendering-profile-recovery.json.
+            return _imageEffects;
+        }
     }
 
     [Token(Token = "0x600187B")]
     [Address(RVA = "0x759C30", Offset = "0x758630", VA = "0x180759C30")]
     internal void SetAntialiasing(AntialiasingSettings antialiasing)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600187B token=0x600187B RVA=0x759C30");
+        // Reimplemented token=0x0600187B; original native variants in evidence/renderstack-rendering-profile-native.json.
+        // Evidence: evidence/renderstack-rendering-profile-recovery.json.
+        _antialiasing = antialiasing;
     }
 
     [Token(Token = "0x600187C")]
     [Address(RVA = "0x710A20", Offset = "0x70F420", VA = "0x180710A20")]
     internal void SetUpscaler(UpscalerSettings upscaler)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600187C token=0x600187C RVA=0x710A20");
+        // Reimplemented token=0x0600187C; original native variants in evidence/renderstack-rendering-profile-native.json.
+        // Evidence: evidence/renderstack-rendering-profile-recovery.json.
+        _upscaler = upscaler;
     }
 
     [Token(Token = "0x600187D")]
     [Address(RVA = "0x4A76160", Offset = "0x4A74B60", VA = "0x184A76160")]
     internal void AddFeature(FeatureProfileBase featureProfile)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600187D token=0x600187D RVA=0x4A76160");
+        // Reimplemented token=0x0600187D; original native variants in evidence/renderstack-rendering-profile-native.json.
+        // Evidence: evidence/renderstack-rendering-profile-recovery.json.
+        _features.Add(featureProfile);
     }
 
     [Token(Token = "0x600187E")]
     [Address(RVA = "0x4A76200", Offset = "0x4A74C00", VA = "0x184A76200")]
     internal void RemoveFeature(FeatureProfileBase featureProfile)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600187E token=0x600187E RVA=0x4A76200");
+        // Reimplemented token=0x0600187E; original native variants in evidence/renderstack-rendering-profile-native.json.
+        // Evidence: evidence/renderstack-rendering-profile-recovery.json.
+        _features.Remove(featureProfile);
     }
 
     [Token(Token = "0x600187F")]
     [Address(RVA = "0x4A76260", Offset = "0x4A74C60", VA = "0x184A76260")]
     internal void SetFeatures(IList<FeatureProfileBase> features)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600187F token=0x600187F RVA=0x4A76260");
+        // Reimplemented token=0x0600187F; original native variants in evidence/renderstack-rendering-profile-native.json.
+        // Evidence: evidence/renderstack-rendering-profile-recovery.json.
+        _features = new List<FeatureProfileBase>(features);
     }
 
     [Token(Token = "0x6001880")]
     [Address(RVA = "0x4A76330", Offset = "0x4A74D30", VA = "0x184A76330")]
     internal void AddEffect(ImageEffectProfileBase effectProfile)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001880 token=0x6001880 RVA=0x4A76330");
+        // Reimplemented token=0x06001880; original native variants in evidence/renderstack-rendering-profile-native.json.
+        // Evidence: evidence/renderstack-rendering-profile-recovery.json.
+        _imageEffects.Add(effectProfile);
     }
 
     [Token(Token = "0x6001881")]
     [Address(RVA = "0x4A763D0", Offset = "0x4A74DD0", VA = "0x184A763D0")]
     internal void RemoveEffect(ImageEffectProfileBase effectProfile)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001881 token=0x6001881 RVA=0x4A763D0");
+        // Reimplemented token=0x06001881; original native variants in evidence/renderstack-rendering-profile-native.json.
+        // Evidence: evidence/renderstack-rendering-profile-recovery.json.
+        _imageEffects.Remove(effectProfile);
     }
 
     [Token(Token = "0x6001882")]
     [Address(RVA = "0x4A76430", Offset = "0x4A74E30", VA = "0x184A76430")]
     internal void SetEffects(IList<ImageEffectProfileBase> effects)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001882 token=0x6001882 RVA=0x4A76430");
+        // Reimplemented token=0x06001882; original native variants in evidence/renderstack-rendering-profile-native.json.
+        // Evidence: evidence/renderstack-rendering-profile-recovery.json.
+        _imageEffects = new List<ImageEffectProfileBase>(effects);
     }
 
     [Token(Token = "0x6001883")]
     [Address(RVA = "0x9624C0", Offset = "0x960EC0", VA = "0x1809624C0")]
     public Profile()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001883 token=0x6001883 RVA=0x9624C0");
+        // Reimplemented token=0x06001883; original native variants in evidence/renderstack-rendering-profile-native.json.
+        // Evidence: evidence/renderstack-rendering-profile-recovery.json.
     }
 }
