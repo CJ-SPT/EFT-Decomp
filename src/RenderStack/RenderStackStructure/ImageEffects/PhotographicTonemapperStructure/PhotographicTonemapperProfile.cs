@@ -1,6 +1,6 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
-// Original Token/Address/FieldOffset attributes are retained for navigation.
+// NATIVE-BACKED GAME SOURCE. Tone-mapping and curve behavior; original reviewed leaves retained.
+// Evidence: evidence/renderstack-tone-mapping-recovery.json; evidence/renderstack-tone-mapping-native.json.
+// Original Token/Address/FieldOffset attributes remain navigation identities.
 
 using System;
 using Il2CppDummyDll;
@@ -162,13 +162,16 @@ public class PhotographicTonemapperProfile : ImageEffectProfile<PhotographicTone
     [Address(RVA = "0x4A145D0", Offset = "0x4A12FD0", VA = "0x184A145D0", Slot = "6")]
     protected override PhotographicTonemapper CreateInternal(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000272 token=0x6000272 RVA=0x4A145D0");
+        // Reimplemented token=0x06000272; native variants in evidence/renderstack-tone-mapping-native.json.
+        // Evidence: evidence/renderstack-tone-mapping-recovery.json.
+        return new PhotographicTonemapper(this);
     }
 
     [Token(Token = "0x6000273")]
     [Address(RVA = "0x4A14630", Offset = "0x4A13030", VA = "0x184A14630")]
     public PhotographicTonemapperProfile()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000273 token=0x6000273 RVA=0x4A14630");
+        // Reimplemented token=0x06000273; native variants in evidence/renderstack-tone-mapping-native.json.
+        // Evidence: evidence/renderstack-tone-mapping-recovery.json.
     }
 }

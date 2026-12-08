@@ -1,0 +1,4356 @@
+{
+  "schemaVersion": 1,
+  "assembly": "RenderStack",
+  "status": "managed-verified",
+  "scope": "42 new color-correction/LUT/curves/BCG/RgbCurves bodies in ten actual source files, including three implicit Shader initializers. Nineteen prior leaf bodies/annotations remain unchanged and independently rebound; no duplicate promotion.",
+  "binary": {
+    "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+    "bytes": 129803232,
+    "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+  },
+  "metadata": {
+    "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+    "bytes": 26858220,
+    "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+  },
+  "nativeEvidence": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-color-correction-native.json",
+    "bytes": 4335506,
+    "sha256": "50ac73806f8a319317fc0db7cc4b0c37679b3a17e382be672ae50edad6c54f64"
+  },
+  "proofTool": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_color_correction_recovery.py",
+    "bytes": 64344,
+    "sha256": "c69bec8b9d0bbefc9e431bc136096b31ba59c211ba4e59ca0be9a1ed5bc8b09f"
+  },
+  "methods": [
+    {
+      "originalToken": "0x06000005",
+      "dummyToken": "0x06000005",
+      "methodIndex": 117830,
+      "typeDefinitionIndex": 19022,
+      "declaringType": "ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut",
+      "method": "get_IsEnabled",
+      "sourceFile": "ImageEffects/ColorCorrectionLutStructure/ColorCorrectionLut.cs",
+      "nativeRvas": [
+        "0x49ED3E0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849ED3E0",
+          "rva": "0x49ED3E0",
+          "fileOffset": 77512160,
+          "endExclusive": "0x1849ED423",
+          "sha256": "e16fa5ecab3bea4c4b43c0b02c7b702ee2342926b09265d129a940ef85c9f691",
+          "ownerEntryVA": "0x1849ED3E0"
+        }
+      ],
+      "body": "return _value.Current.Enabled;",
+      "sourceBodyNormalizedSha256": "b51f9f627403b0fb95a6274898d63aebda2100be0f3257fdccf50aea16773e1c",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000006",
+      "dummyToken": "0x06000006",
+      "methodIndex": 117831,
+      "typeDefinitionIndex": 19022,
+      "declaringType": "ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut",
+      "method": "set_IsEnabled",
+      "sourceFile": "ImageEffects/ColorCorrectionLutStructure/ColorCorrectionLut.cs",
+      "nativeRvas": [
+        "0x49ED430"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849ED430",
+          "rva": "0x49ED430",
+          "fileOffset": 77512240,
+          "endExclusive": "0x1849ED57E",
+          "sha256": "071e301688630f5b44ee5869f67f00a0706d89a1f957f53edfa1c8eb52d0e8aa",
+          "ownerEntryVA": "0x1849ED430"
+        }
+      ],
+      "body": "ColorCorrectionLutSettings baseline = _value.Baseline;\nbaseline.Enabled = value;\n_value.Baseline = baseline;",
+      "sourceBodyNormalizedSha256": "7112cd85158a8e6af43e71930d68c0626cb279e8c310d069810afbf6cddc4a98",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000007",
+      "dummyToken": "0x06000007",
+      "methodIndex": 117832,
+      "typeDefinitionIndex": 19022,
+      "declaringType": "ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut",
+      "method": ".ctor",
+      "sourceFile": "ImageEffects/ColorCorrectionLutStructure/ColorCorrectionLut.cs",
+      "nativeRvas": [
+        "0x49ED580",
+        "0x49EDAF9"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849ED580",
+          "rva": "0x49ED580",
+          "fileOffset": 77512576,
+          "endExclusive": "0x1849EDAF8",
+          "sha256": "bed476f577de113e8aff67bbeed7024b5a07758f9e8f56fff291f8352942ed92",
+          "ownerEntryVA": "0x1849ED580"
+        },
+        {
+          "va": "0x1849EDAF9",
+          "rva": "0x49EDAF9",
+          "fileOffset": 77513977,
+          "endExclusive": "0x1849EDB11",
+          "sha256": "239ec5f3b81933b68e6673b505409177b2cb206978fde35140bee4ae9ac67613",
+          "ownerEntryVA": "0x1849ED580"
+        }
+      ],
+      "body": "ColorCorrectionLutSettings initial = new ColorCorrectionLutSettings\n{\n    Enabled = profile.IsEnabled,\n    GammaExponent = profile.GammaCorrection,\n    LutAmount = profile.LutLerpAmount,\n};\n_value = new VolumeValue<ColorCorrectionLutSettings>(initial,\n    _003C_003EO._003C0_003E__Normalize ??=\n        new VolumeValue<ColorCorrectionLutSettings>.Normalizer(ColorCorrectionLutSettings.Normalize));\n_material = new Material(profile.Shader);\n_lookupTexture3D = Convert(profile.TwoDLookupTex);\n_material.EnableKeyword(\"PRISM_LINEAR_LOOKUP\");\n_material.DisableKeyword(\"PRISM_GAMMA_LOOKUP\");",
+      "sourceBodyNormalizedSha256": "d3eb5818eaeb1518d216d2eff1bd54376d7bb5493013e138c1f8086195d5fbdf",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000008",
+      "dummyToken": "0x06000008",
+      "methodIndex": 117833,
+      "typeDefinitionIndex": 19022,
+      "declaringType": "ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut",
+      "method": "Dispose",
+      "sourceFile": "ImageEffects/ColorCorrectionLutStructure/ColorCorrectionLut.cs",
+      "nativeRvas": [
+        "0x49EDB20"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849EDB20",
+          "rva": "0x49EDB20",
+          "fileOffset": 77514016,
+          "endExclusive": "0x1849EDC57",
+          "sha256": "9593b794b14cd43c970b2dcfc87bb34b6ee099cd099b54cc6fe236eb26262d02",
+          "ownerEntryVA": "0x1849EDB20"
+        }
+      ],
+      "body": "_value.Dispose();\nRenderStackUtils.SafeDestroy(_material);\nRenderStackUtils.SafeDestroy(_lookupTexture3D);",
+      "sourceBodyNormalizedSha256": "c4c942d30f08b0251ad7625fd338f6a772d210937f589729e8b38c3ce54cf90d",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000009",
+      "dummyToken": "0x06000009",
+      "methodIndex": 117834,
+      "typeDefinitionIndex": 19022,
+      "declaringType": "ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut",
+      "method": "Render",
+      "sourceFile": "ImageEffects/ColorCorrectionLutStructure/ColorCorrectionLut.cs",
+      "nativeRvas": [
+        "0x49EDC60"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849EDC60",
+          "rva": "0x49EDC60",
+          "fileOffset": 77514336,
+          "endExclusive": "0x1849EDEC3",
+          "sha256": "199392949304046f9106d96726e7434c903728fa6f9cc4027ad10b6cd268ca69",
+          "ownerEntryVA": "0x1849EDC60"
+        }
+      ],
+      "body": "ColorCorrectionLutSettings current = _value.Current;\nint dimension = _lookupTexture3D.width;\n_material.SetFloat(LutScaleId, (float)unchecked(dimension - 1) / dimension);\nfloat size = dimension;\n_material.SetFloat(LutOffsetId, 1f / (size + size));\n_material.SetTexture(LutTexId, _lookupTexture3D);\n_material.SetFloat(LutAmountId, current.LutAmount);\n_material.SetFloat(GammaId, current.GammaExponent);\ncontext.CommandBuffer.Blit(context.Source, new RenderTargetIdentifier(context.Destination), _material);\nreturn RenderResult.Execute;",
+      "sourceBodyNormalizedSha256": "7d731bd4167b0d2d3e178187e346ab652767fd9d85e6ecd07e0f5509bacca54f",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600000A",
+      "dummyToken": "0x0600000A",
+      "methodIndex": 117835,
+      "typeDefinitionIndex": 19022,
+      "declaringType": "ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut",
+      "method": "Convert",
+      "sourceFile": "ImageEffects/ColorCorrectionLutStructure/ColorCorrectionLut.cs",
+      "nativeRvas": [
+        "0x49EDED0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849EDED0",
+          "rva": "0x49EDED0",
+          "fileOffset": 77514960,
+          "endExclusive": "0x1849EE29A",
+          "sha256": "9eac1ba59b7200f3cc172da2fcf68ab5b53086d8861ecdee5bf0bde54bf1a19d",
+          "ownerEntryVA": "0x1849EDED0"
+        }
+      ],
+      "body": "int dimension = temp2DTex.height;\nif (!ValidDimensions(temp2DTex))\n{\n    Debug.LogWarning(\"The given 2D texture \" + temp2DTex.name + \" cannot be used as a 3D LUT.\");\n    return null;\n}\nColor[] pixels = temp2DTex.GetPixels();\nColor[] converted = new Color[pixels.Length];\nfor (int i = 0; i < dimension; i++)\n{\n    for (int j = 0; j < dimension; j++)\n    {\n        for (int k = 0; k < dimension; k++)\n        {\n            converted[unchecked(i + j * dimension + k * dimension * dimension)] =\n                pixels[unchecked(k * dimension + i + (dimension - j - 1) * dimension * dimension)];\n        }\n    }\n}\nTexture3D texture = new Texture3D(dimension, dimension, dimension, TextureFormat.ARGB32, false);\ntexture.wrapMode = TextureWrapMode.Clamp;\ntexture.SetPixels(converted);\ntexture.Apply(true, false);\nreturn texture;",
+      "sourceBodyNormalizedSha256": "b83e2ab1325f74371667cd31853e95a06be45e965819501d5059ec5d2b04c3f0",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600000B",
+      "dummyToken": "0x0600000B",
+      "methodIndex": 117836,
+      "typeDefinitionIndex": 19022,
+      "declaringType": "ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut",
+      "method": "ValidDimensions",
+      "sourceFile": "ImageEffects/ColorCorrectionLutStructure/ColorCorrectionLut.cs",
+      "nativeRvas": [
+        "0x49EE2A0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849EE2A0",
+          "rva": "0x49EE2A0",
+          "fileOffset": 77515936,
+          "endExclusive": "0x1849EE3DF",
+          "sha256": "bfb216f20bd8d513f69ad964697b0a30dbef791d8f17fcb127107733a6092904",
+          "ownerEntryVA": "0x1849EE2A0"
+        }
+      ],
+      "body": "return tex && tex.height == Mathf.FloorToInt(Mathf.Sqrt(tex.width));",
+      "sourceBodyNormalizedSha256": "7e94a8b28dec402033d1a3a45b17b36bbdd2cb1e47c2e73cf9ab0cfd9e06a40e",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000011",
+      "dummyToken": "0x06000011",
+      "methodIndex": 117842,
+      "typeDefinitionIndex": 19023,
+      "declaringType": "ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLutProfile",
+      "method": "CreateInternal",
+      "sourceFile": "ImageEffects/ColorCorrectionLutStructure/ColorCorrectionLutProfile.cs",
+      "nativeRvas": [
+        "0x49EE500"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849EE500",
+          "rva": "0x49EE500",
+          "fileOffset": 77516544,
+          "endExclusive": "0x1849EE559",
+          "sha256": "8512ae59402f47b3353b192e993ada641403f5f7ad10677006e5380ec05a1014",
+          "ownerEntryVA": "0x1849EE500"
+        }
+      ],
+      "body": "return new ColorCorrectionLut(this);",
+      "sourceBodyNormalizedSha256": "46f54fb4eeeb0368d1d2fd13d764fa2103cf8923be301c38114684ddf88ead29",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000012",
+      "dummyToken": "0x06000012",
+      "methodIndex": 117843,
+      "typeDefinitionIndex": 19023,
+      "declaringType": "ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLutProfile",
+      "method": ".ctor",
+      "sourceFile": "ImageEffects/ColorCorrectionLutStructure/ColorCorrectionLutProfile.cs",
+      "nativeRvas": [
+        "0x49EE560"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849EE560",
+          "rva": "0x49EE560",
+          "fileOffset": 77516640,
+          "endExclusive": "0x1849EE5AB",
+          "sha256": "cd5d640423d15617c1aeb11c19243559ab9a87d53151662b39236cf990fa6102",
+          "ownerEntryVA": "0x1849EE560"
+        }
+      ],
+      "body": "",
+      "sourceBodyNormalizedSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000013",
+      "dummyToken": "0x06000013",
+      "methodIndex": 117844,
+      "typeDefinitionIndex": 19024,
+      "declaringType": "ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLutSettings",
+      "method": "Equals",
+      "sourceFile": "ImageEffects/ColorCorrectionLutStructure/ColorCorrectionLutSettings.cs",
+      "nativeRvas": [
+        "0x49EE5B0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849EE5B0",
+          "rva": "0x49EE5B0",
+          "fileOffset": 77516720,
+          "endExclusive": "0x1849EE613",
+          "sha256": "90f971c62812d4a53d99248eb1d36c5c5cfb3834b51c35f9da14b4e2b288142f",
+          "ownerEntryVA": "0x1849EE5B0"
+        }
+      ],
+      "body": "return Enabled == other.Enabled && GammaExponent.Equals(other.GammaExponent) && LutAmount.Equals(other.LutAmount);",
+      "sourceBodyNormalizedSha256": "05ffbc3447457c068fd47d3161d0a4a1c02173bf74892c1062b8c71b6740b999",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000014",
+      "dummyToken": "0x06000014",
+      "methodIndex": 117845,
+      "typeDefinitionIndex": 19024,
+      "declaringType": "ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLutSettings",
+      "method": "Normalize",
+      "sourceFile": "ImageEffects/ColorCorrectionLutStructure/ColorCorrectionLutSettings.cs",
+      "nativeRvas": [
+        "0x49EE620"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849EE620",
+          "rva": "0x49EE620",
+          "fileOffset": 77516832,
+          "endExclusive": "0x1849EE653",
+          "sha256": "478388e16eadef2af6360019f5244ecf5ec0113e22f1f9132c87dc2238350bdf",
+          "ownerEntryVA": "0x1849EE620"
+        }
+      ],
+      "body": "value.GammaExponent = Mathf.Max(value.GammaExponent, GammaExponentMin);\nvalue.LutAmount = Mathf.Clamp01(value.LutAmount);",
+      "sourceBodyNormalizedSha256": "28e0ec6d2f22ace55638e4c5f0d4e1fca6869e1ea01395628eeb1cb8237215ea",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000016",
+      "dummyToken": "0x06000016",
+      "methodIndex": 117847,
+      "typeDefinitionIndex": 19026,
+      "declaringType": "ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves",
+      "method": "get_IsEnabled",
+      "sourceFile": "ImageEffects/ColorCorrectionCurvesStructure/ColorCorrectionCurves.cs",
+      "nativeRvas": [
+        "0x49EE660"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849EE660",
+          "rva": "0x49EE660",
+          "fileOffset": 77516896,
+          "endExclusive": "0x1849EE6A3",
+          "sha256": "8a273b22fae3d541ea97c607b0d303ea242f6c2c42253db696b02ea57e7f6ab5",
+          "ownerEntryVA": "0x1849EE660"
+        }
+      ],
+      "body": "return _value.Current.Enabled;",
+      "sourceBodyNormalizedSha256": "b51f9f627403b0fb95a6274898d63aebda2100be0f3257fdccf50aea16773e1c",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000017",
+      "dummyToken": "0x06000017",
+      "methodIndex": 117848,
+      "typeDefinitionIndex": 19026,
+      "declaringType": "ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves",
+      "method": "set_IsEnabled",
+      "sourceFile": "ImageEffects/ColorCorrectionCurvesStructure/ColorCorrectionCurves.cs",
+      "nativeRvas": [
+        "0x49EE6B0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849EE6B0",
+          "rva": "0x49EE6B0",
+          "fileOffset": 77516976,
+          "endExclusive": "0x1849EE863",
+          "sha256": "d0a7186ca0e12f0ab681a674685e8a628669fa2f88badf87217ff94eda62131f",
+          "ownerEntryVA": "0x1849EE6B0"
+        }
+      ],
+      "body": "ColorCorrectionCurvesSettings baseline = _value.Baseline;\nbaseline.Enabled = value;\n_value.Baseline = baseline;",
+      "sourceBodyNormalizedSha256": "559e515e13c56ac58da7f16ba0d127d40ee19842ca8c2ee3f03064bc63bb461a",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000018",
+      "dummyToken": "0x06000018",
+      "methodIndex": 117849,
+      "typeDefinitionIndex": 19026,
+      "declaringType": "ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves",
+      "method": "get_Curves",
+      "sourceFile": "ImageEffects/ColorCorrectionCurvesStructure/ColorCorrectionCurves.cs",
+      "nativeRvas": [
+        "0x49EE870"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849EE870",
+          "rva": "0x49EE870",
+          "fileOffset": 77517424,
+          "endExclusive": "0x1849EE8CF",
+          "sha256": "82cdef2f30a9b618f0fc2348268be377d796961d9cfb14104c25fc22ae4c557f",
+          "ownerEntryVA": "0x1849EE870"
+        }
+      ],
+      "body": "return _value.Current.Curves;",
+      "sourceBodyNormalizedSha256": "7687d27c060a064b3248c5d85feb8d188727f92f2d9e289b32e33f0119914fc2",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000019",
+      "dummyToken": "0x06000019",
+      "methodIndex": 117850,
+      "typeDefinitionIndex": 19026,
+      "declaringType": "ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves",
+      "method": ".ctor",
+      "sourceFile": "ImageEffects/ColorCorrectionCurvesStructure/ColorCorrectionCurves.cs",
+      "nativeRvas": [
+        "0x49EE8D0",
+        "0x49EF1B4"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849EE8D0",
+          "rva": "0x49EE8D0",
+          "fileOffset": 77517520,
+          "endExclusive": "0x1849EF1B3",
+          "sha256": "4f6929912dcdf53f871a07432df123230cd3ecedb7b6523b035a1a0e39bd89d7",
+          "ownerEntryVA": "0x1849EE8D0"
+        },
+        {
+          "va": "0x1849EF1B4",
+          "rva": "0x49EF1B4",
+          "fileOffset": 77519796,
+          "endExclusive": "0x1849EF1CC",
+          "sha256": "04744e1cadc3a3900bf1567fed58448b523e5025d7cbd2f148d67b5b41820cc8",
+          "ownerEntryVA": "0x1849EE8D0"
+        }
+      ],
+      "body": "ColorCorrectionCurvesSettings initial = new ColorCorrectionCurvesSettings\n{\n    Enabled = profile.IsEnabled,\n    Curves = new RgbCurves(profile.RedChannel, profile.GreenChannel, profile.BlueChannel),\n    Saturation = profile.Saturation,\n};\n_value = new VolumeValue<ColorCorrectionCurvesSettings>(initial,\n    _003C_003EO._003C0_003E__Normalize ??=\n        new VolumeValue<ColorCorrectionCurvesSettings>.Normalizer(ColorCorrectionCurvesSettings.Normalize));\n_curves = _value.Current.Curves;\n_value.CurrentChanged += OnCurrentChanged;\n_material = new Material(profile.SimpleColorCorrectionCurvesShader);\nTexture2D texture = new Texture2D(256, 4, TextureFormat.ARGB32, false, true);\ntexture.name = \"Color Correction Curves RGB\";\ntexture.wrapMode = TextureWrapMode.Clamp;\n_rgbChannelTex = texture;",
+      "sourceBodyNormalizedSha256": "58dc4a2c8d9e99bb23f695dfefa9224e5e1b7886add5706c69e5ff87f5a0cfc7",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600001A",
+      "dummyToken": "0x0600001A",
+      "methodIndex": 117851,
+      "typeDefinitionIndex": 19026,
+      "declaringType": "ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves",
+      "method": "Dispose",
+      "sourceFile": "ImageEffects/ColorCorrectionCurvesStructure/ColorCorrectionCurves.cs",
+      "nativeRvas": [
+        "0x49EF1D0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849EF1D0",
+          "rva": "0x49EF1D0",
+          "fileOffset": 77519824,
+          "endExclusive": "0x1849EF309",
+          "sha256": "d9581a3315b06654f1ec7422a8c00b833d5774b1f79630ece3172209b98a0d2d",
+          "ownerEntryVA": "0x1849EF1D0"
+        }
+      ],
+      "body": "_value.Dispose();\nRenderStackUtils.SafeDestroy(_material);\nRenderStackUtils.SafeDestroy(_rgbChannelTex);",
+      "sourceBodyNormalizedSha256": "0fc5751d1974476455fc4f7c9485b75686f2f87fe54e871c1103289fec40fc6f",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600001B",
+      "dummyToken": "0x0600001B",
+      "methodIndex": 117852,
+      "typeDefinitionIndex": 19026,
+      "declaringType": "ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves",
+      "method": "Render",
+      "sourceFile": "ImageEffects/ColorCorrectionCurvesStructure/ColorCorrectionCurves.cs",
+      "nativeRvas": [
+        "0x49EF310"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849EF310",
+          "rva": "0x49EF310",
+          "fileOffset": 77520144,
+          "endExclusive": "0x1849EF57A",
+          "sha256": "711739707d3bb911511f828b9df8c603b04c4ab7cbad537dca9fbbb99cbc93fd",
+          "ownerEntryVA": "0x1849EF310"
+        }
+      ],
+      "body": "ApplyCurrent();\nif (_curvesDirty)\n{\n    UpdateParameters();\n    _curvesDirty = false;\n}\n_material.SetTexture(RgbTexId, _rgbChannelTex);\n_material.SetFloat(SaturationId, _value.Current.Saturation);\ncontext.CommandBuffer.Blit(context.Source, new RenderTargetIdentifier(context.Destination), _material);\nreturn RenderResult.Execute;",
+      "sourceBodyNormalizedSha256": "4a432dc001f79ba524f01e1dfb36afe0ba44a2bc68a293a0a992320fb1353b39",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600001C",
+      "dummyToken": "0x0600001C",
+      "methodIndex": 117853,
+      "typeDefinitionIndex": 19026,
+      "declaringType": "ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves",
+      "method": "ApplyCurrent",
+      "sourceFile": "ImageEffects/ColorCorrectionCurvesStructure/ColorCorrectionCurves.cs",
+      "nativeRvas": [
+        "0x49EF580"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849EF580",
+          "rva": "0x49EF580",
+          "fileOffset": 77520768,
+          "endExclusive": "0x1849EF662",
+          "sha256": "bf60186df6769e4965731785061f0a45dc039b8356f5b2524b28b42f088af599",
+          "ownerEntryVA": "0x1849EF580"
+        }
+      ],
+      "body": "if (!_currentDirty)\n{\n    return;\n}\n_currentDirty = false;\nif (!_curves.Equals(_value.Current.Curves))\n{\n    _curves = _value.Current.Curves;\n    _curvesDirty = true;\n}",
+      "sourceBodyNormalizedSha256": "71029cff4b1f3f1ac0bbf2a3d5a34792597a923c18e35b463dc48ce9c91b210f",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600001D",
+      "dummyToken": "0x0600001D",
+      "methodIndex": 117854,
+      "typeDefinitionIndex": 19026,
+      "declaringType": "ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves",
+      "method": "OnCurrentChanged",
+      "sourceFile": "ImageEffects/ColorCorrectionCurvesStructure/ColorCorrectionCurves.cs",
+      "nativeRvas": [
+        "0x49EF670"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849EF670",
+          "rva": "0x49EF670",
+          "fileOffset": 77521008,
+          "endExclusive": "0x1849EF675",
+          "sha256": "552d19c627349d126ed749413628ee552ceb95d098b957798ec2b5569f260308",
+          "ownerEntryVA": "0x1849EF670"
+        }
+      ],
+      "body": "_currentDirty = true;",
+      "sourceBodyNormalizedSha256": "cd1571e432c8bfb3cf0e76685a6a38e7a351bcf5024b56793ebd6803cb28e1c2",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600001E",
+      "dummyToken": "0x0600001E",
+      "methodIndex": 117855,
+      "typeDefinitionIndex": 19026,
+      "declaringType": "ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves",
+      "method": "UpdateParameters",
+      "sourceFile": "ImageEffects/ColorCorrectionCurvesStructure/ColorCorrectionCurves.cs",
+      "nativeRvas": [
+        "0x49EF680"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849EF680",
+          "rva": "0x49EF680",
+          "fileOffset": 77521024,
+          "endExclusive": "0x1849EFA17",
+          "sha256": "5ba39d54e8db7af75d6b9c460ba6cab6dcfbe5513d6859dc4cd5a24ddaffc1f2",
+          "ownerEntryVA": "0x1849EF680"
+        }
+      ],
+      "body": "for (int i = 0; i < 256; i++)\n{\n    float time = i / 255f;\n    float red = Mathf.Clamp01(_curves.Red.Evaluate(time));\n    float green = Mathf.Clamp01(_curves.Green.Evaluate(time));\n    float blue = Mathf.Clamp01(_curves.Blue.Evaluate(time));\n    _curvePixels[i] = new Color(red, red, red, 1f);\n    _curvePixels[i + 256] = new Color(green, green, green, 1f);\n    _curvePixels[i + 512] = new Color(blue, blue, blue, 1f);\n}\nTexture2D texture = _rgbChannelTex;\nColor[] pixels = _curvePixels;\nint width = texture.width;\nint height = texture.height;\ntexture.SetPixels(0, 0, width, height, pixels, 0);\n_rgbChannelTex.Apply(true, false);",
+      "sourceBodyNormalizedSha256": "f9553ecf70661f5837724cfb24a581651563041a0cade73eb6b5d4def1279369",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000025",
+      "dummyToken": "0x06000025",
+      "methodIndex": 117862,
+      "typeDefinitionIndex": 19027,
+      "declaringType": "ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesProfile",
+      "method": "CreateInternal",
+      "sourceFile": "ImageEffects/ColorCorrectionCurvesStructure/ColorCorrectionCurvesProfile.cs",
+      "nativeRvas": [
+        "0x49EFAB0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849EFAB0",
+          "rva": "0x49EFAB0",
+          "fileOffset": 77522096,
+          "endExclusive": "0x1849EFB19",
+          "sha256": "28ad3007441e708536005819902bf7db5d0734417412dfe924053c38c79a6bf2",
+          "ownerEntryVA": "0x1849EFAB0"
+        }
+      ],
+      "body": "return new ColorCorrectionCurves(context, this);",
+      "sourceBodyNormalizedSha256": "90169a871aac59d92f84039c6b3233e27bab4a685351fee4af9d72f9adeade3b",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000026",
+      "dummyToken": "0x06000026",
+      "methodIndex": 117863,
+      "typeDefinitionIndex": 19027,
+      "declaringType": "ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesProfile",
+      "method": ".ctor",
+      "sourceFile": "ImageEffects/ColorCorrectionCurvesStructure/ColorCorrectionCurvesProfile.cs",
+      "nativeRvas": [
+        "0x49EFB20"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849EFB20",
+          "rva": "0x49EFB20",
+          "fileOffset": 77522208,
+          "endExclusive": "0x1849EFB64",
+          "sha256": "233b24bce66d338e0aa35d3990ddde98e24757b1890dd5efe0b4c85a9dea96bf",
+          "ownerEntryVA": "0x1849EFB20"
+        }
+      ],
+      "body": "",
+      "sourceBodyNormalizedSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000027",
+      "dummyToken": "0x06000027",
+      "methodIndex": 117864,
+      "typeDefinitionIndex": 19028,
+      "declaringType": "ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesSettings",
+      "method": "Equals",
+      "sourceFile": "ImageEffects/ColorCorrectionCurvesStructure/ColorCorrectionCurvesSettings.cs",
+      "nativeRvas": [
+        "0x49EFB70"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849EFB70",
+          "rva": "0x49EFB70",
+          "fileOffset": 77522288,
+          "endExclusive": "0x1849EFBE2",
+          "sha256": "4a225913583b35f66bfbbc7f07e8393998dbb63ef4367c2e79ff54715a9d47e1",
+          "ownerEntryVA": "0x1849EFB70"
+        }
+      ],
+      "body": "return Enabled == other.Enabled && Curves.Equals(other.Curves) && Saturation.Equals(other.Saturation);",
+      "sourceBodyNormalizedSha256": "a9d46ccd9f1ad540c8dd7f52b9e70d3c999de46fb85806c761a5b6f0304874d8",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000028",
+      "dummyToken": "0x06000028",
+      "methodIndex": 117865,
+      "typeDefinitionIndex": 19028,
+      "declaringType": "ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesSettings",
+      "method": "Normalize",
+      "sourceFile": "ImageEffects/ColorCorrectionCurvesStructure/ColorCorrectionCurvesSettings.cs",
+      "nativeRvas": [
+        "0x49EFBF0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849EFBF0",
+          "rva": "0x49EFBF0",
+          "fileOffset": 77522416,
+          "endExclusive": "0x1849EFC0F",
+          "sha256": "66f5cec771e7585fa7d306c7a6a32c98e0646cc018d2fbfa35a8171a5014ab7c",
+          "ownerEntryVA": "0x1849EFBF0"
+        }
+      ],
+      "body": "value.Saturation = Mathf.Clamp(value.Saturation, 0f, MaxSaturation);",
+      "sourceBodyNormalizedSha256": "a45ca4a8ac154514cb9422eb474ef30755db6ff5fe83e1d1708d2bec3e19ac2e",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600002A",
+      "dummyToken": "0x0600002A",
+      "methodIndex": 117867,
+      "typeDefinitionIndex": 19030,
+      "declaringType": "ImageEffects.BcgStructure.BrightnessContrastGamma",
+      "method": "get_IsEnabled",
+      "sourceFile": "ImageEffects/BcgStructure/BrightnessContrastGamma.cs",
+      "nativeRvas": [
+        "0x49EFC10"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849EFC10",
+          "rva": "0x49EFC10",
+          "fileOffset": 77522448,
+          "endExclusive": "0x1849EFC53",
+          "sha256": "2f07592b94143be3fd36b159ba4bd350a7de5c0dbd2581d60c63e9f88cd4ec7c",
+          "ownerEntryVA": "0x1849EFC10"
+        }
+      ],
+      "body": "return _value.Current.Enabled;",
+      "sourceBodyNormalizedSha256": "b51f9f627403b0fb95a6274898d63aebda2100be0f3257fdccf50aea16773e1c",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600002B",
+      "dummyToken": "0x0600002B",
+      "methodIndex": 117868,
+      "typeDefinitionIndex": 19030,
+      "declaringType": "ImageEffects.BcgStructure.BrightnessContrastGamma",
+      "method": "set_IsEnabled",
+      "sourceFile": "ImageEffects/BcgStructure/BrightnessContrastGamma.cs",
+      "nativeRvas": [
+        "0x49EFC60"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849EFC60",
+          "rva": "0x49EFC60",
+          "fileOffset": 77522528,
+          "endExclusive": "0x1849EFDCA",
+          "sha256": "a656ce5b4584e95c6803122124d2d79140baf9deae92c9aee43a567af6cd208d",
+          "ownerEntryVA": "0x1849EFC60"
+        }
+      ],
+      "body": "BrightnessContrastGammaSettings baseline = _value.Baseline;\nbaseline.Enabled = value;\n_value.Baseline = baseline;",
+      "sourceBodyNormalizedSha256": "724922defe57f45f6bae2332e0845b1d3275f7ab16b9dc819e965bbb12d16981",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600002C",
+      "dummyToken": "0x0600002C",
+      "methodIndex": 117869,
+      "typeDefinitionIndex": 19030,
+      "declaringType": "ImageEffects.BcgStructure.BrightnessContrastGamma",
+      "method": ".ctor",
+      "sourceFile": "ImageEffects/BcgStructure/BrightnessContrastGamma.cs",
+      "nativeRvas": [
+        "0x49EFDD0",
+        "0x49F028E"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849EFDD0",
+          "rva": "0x49EFDD0",
+          "fileOffset": 77522896,
+          "endExclusive": "0x1849F028D",
+          "sha256": "e0eb546a3662f48af65b5301f3ceb98645f215f8f41f721a7be82680c1fdad60",
+          "ownerEntryVA": "0x1849EFDD0"
+        },
+        {
+          "va": "0x1849F028E",
+          "rva": "0x49F028E",
+          "fileOffset": 77524110,
+          "endExclusive": "0x1849F02A6",
+          "sha256": "30fded8d742792fa646e2c15ebc3a57f3fe38fa84d41aa59935d40c8ce23571c",
+          "ownerEntryVA": "0x1849EFDD0"
+        }
+      ],
+      "body": "BrightnessContrastGammaSettings initial = new BrightnessContrastGammaSettings\n{\n    Enabled = profile.IsEnabled,\n    Brightness = profile.Brightness,\n    Contrast = profile.Contrast,\n    Gamma = profile.Gamma,\n};\n_value = new VolumeValue<BrightnessContrastGammaSettings>(initial,\n    _003C_003EO._003C0_003E__Normalize ??=\n        new VolumeValue<BrightnessContrastGammaSettings>.Normalizer(BrightnessContrastGammaSettings.Normalize));\n_material = new Material(profile.Shader);\n_profile = profile;",
+      "sourceBodyNormalizedSha256": "2c40015b8e81d8194fd24aa66d62b6aa57b8159a3fd1c8149626322b1525c29e",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600002D",
+      "dummyToken": "0x0600002D",
+      "methodIndex": 117870,
+      "typeDefinitionIndex": 19030,
+      "declaringType": "ImageEffects.BcgStructure.BrightnessContrastGamma",
+      "method": "Dispose",
+      "sourceFile": "ImageEffects/BcgStructure/BrightnessContrastGamma.cs",
+      "nativeRvas": [
+        "0x49F02B0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849F02B0",
+          "rva": "0x49F02B0",
+          "fileOffset": 77524144,
+          "endExclusive": "0x1849F03D7",
+          "sha256": "2f128d391bc260f72ae43f9424ba1bb6ca3362f5752b441fe4c2dc0adf1eff7e",
+          "ownerEntryVA": "0x1849F02B0"
+        }
+      ],
+      "body": "_value.Dispose();\nRenderStackUtils.SafeDestroy(_material);",
+      "sourceBodyNormalizedSha256": "b3958017a8b8f681e58f98bbf27b5a3cfacc9010061a56869c1266e7e1b07626",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600002E",
+      "dummyToken": "0x0600002E",
+      "methodIndex": 117871,
+      "typeDefinitionIndex": 19030,
+      "declaringType": "ImageEffects.BcgStructure.BrightnessContrastGamma",
+      "method": "Render",
+      "sourceFile": "ImageEffects/BcgStructure/BrightnessContrastGamma.cs",
+      "nativeRvas": [
+        "0x49F03E0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849F03E0",
+          "rva": "0x49F03E0",
+          "fileOffset": 77524448,
+          "endExclusive": "0x1849F05DF",
+          "sha256": "c881501ffe3538a9f717eb17bb0e39dc019f49a0ffc90b61e8b8d413dde96946",
+          "ownerEntryVA": "0x1849F03E0"
+        }
+      ],
+      "body": "ref readonly BrightnessContrastGammaSettings current = ref _value.Current;\n_material.SetVector(BcgId, new Vector4((current.Brightness + 100f) * 0.01f, (current.Contrast + 100f) * 0.01f, 1f / current.Gamma, 0f));\n_material.SetVector(CoeffsId, new Vector4(_profile.RedCoeff, _profile.GreenCoeff, _profile.BlueCoeff, 1f));\ncontext.CommandBuffer.Blit(context.Source, new RenderTargetIdentifier(context.Destination), _material);\nreturn RenderResult.Execute;",
+      "sourceBodyNormalizedSha256": "77e44c2d89ddab73245e8c9db336dbb970e7fd8a2440dd01e040bd5869092b2f",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000037",
+      "dummyToken": "0x06000037",
+      "methodIndex": 117880,
+      "typeDefinitionIndex": 19031,
+      "declaringType": "ImageEffects.BcgStructure.BrightnessContrastGammaProfile",
+      "method": "CreateInternal",
+      "sourceFile": "ImageEffects/BcgStructure/BrightnessContrastGammaProfile.cs",
+      "nativeRvas": [
+        "0x49F0670"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849F0670",
+          "rva": "0x49F0670",
+          "fileOffset": 77525104,
+          "endExclusive": "0x1849F06D9",
+          "sha256": "9c9665ae558745054932c4d0840f0bf868d626d4ad46add602e5a167a7f29a86",
+          "ownerEntryVA": "0x1849F0670"
+        }
+      ],
+      "body": "return new BrightnessContrastGamma(context, this);",
+      "sourceBodyNormalizedSha256": "5f519c7a8d618e68435da17565e6d7b78b04e9a0584755ab7386d2f9ce63a38c",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000038",
+      "dummyToken": "0x06000038",
+      "methodIndex": 117881,
+      "typeDefinitionIndex": 19031,
+      "declaringType": "ImageEffects.BcgStructure.BrightnessContrastGammaProfile",
+      "method": ".ctor",
+      "sourceFile": "ImageEffects/BcgStructure/BrightnessContrastGammaProfile.cs",
+      "nativeRvas": [
+        "0x49F06E0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849F06E0",
+          "rva": "0x49F06E0",
+          "fileOffset": 77525216,
+          "endExclusive": "0x1849F0739",
+          "sha256": "ba005fb9f1d61e14661e40f591358090afe6d75aaca5eb16a09d96a485dce4e8",
+          "ownerEntryVA": "0x1849F06E0"
+        }
+      ],
+      "body": "",
+      "sourceBodyNormalizedSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000039",
+      "dummyToken": "0x06000039",
+      "methodIndex": 117882,
+      "typeDefinitionIndex": 19032,
+      "declaringType": "ImageEffects.BcgStructure.BrightnessContrastGammaSettings",
+      "method": "Equals",
+      "sourceFile": "ImageEffects/BcgStructure/BrightnessContrastGammaSettings.cs",
+      "nativeRvas": [
+        "0x49F0740"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849F0740",
+          "rva": "0x49F0740",
+          "fileOffset": 77525312,
+          "endExclusive": "0x1849F07D1",
+          "sha256": "fe2fb7fffde08217776df627c711213aa6c5e0faee3eb5a8aecac26b05cd39c7",
+          "ownerEntryVA": "0x1849F0740"
+        }
+      ],
+      "body": "return Enabled == other.Enabled && Brightness.Equals(other.Brightness) && Contrast.Equals(other.Contrast) && Gamma.Equals(other.Gamma);",
+      "sourceBodyNormalizedSha256": "2d9c65e1334198da69f1acdee72964621cbaada6075dafdf486ffe3846bcdfbb",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600003A",
+      "dummyToken": "0x0600003A",
+      "methodIndex": 117883,
+      "typeDefinitionIndex": 19032,
+      "declaringType": "ImageEffects.BcgStructure.BrightnessContrastGammaSettings",
+      "method": "Normalize",
+      "sourceFile": "ImageEffects/BcgStructure/BrightnessContrastGammaSettings.cs",
+      "nativeRvas": [
+        "0x49F07E0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849F07E0",
+          "rva": "0x49F07E0",
+          "fileOffset": 77525472,
+          "endExclusive": "0x1849F0845",
+          "sha256": "72a1ee9a5741ef619d9e9b588cd2822913885ec6cdc3dc1f89b51a9e4fb6fedd",
+          "ownerEntryVA": "0x1849F07E0"
+        }
+      ],
+      "body": "value.Brightness = Mathf.Clamp(value.Brightness, MinBrightness, MaxBrightness);\nvalue.Contrast = Mathf.Clamp(value.Contrast, MinContrast, MaxContrast);\nvalue.Gamma = Mathf.Clamp(value.Gamma, MinGamma, MaxGamma);",
+      "sourceBodyNormalizedSha256": "ae248a1821c707641fc7d370437aa4b55a69f5cde7cd32f4092e7003a75ab4e7",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600050D",
+      "dummyToken": "0x0600050D",
+      "methodIndex": 119118,
+      "typeDefinitionIndex": 19201,
+      "declaringType": "RenderStackStructure.ImageEffects.ColorCorrectionStructure.RgbCurves",
+      "method": "get_Red",
+      "sourceFile": "RenderStackStructure/ImageEffects/ColorCorrectionStructure/RgbCurves.cs",
+      "nativeRvas": [
+        "0x9B4CF0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1809B4CF0",
+          "rva": "0x9B4CF0",
+          "fileOffset": 10172144,
+          "endExclusive": "0x1809B4CF4",
+          "sha256": "92ca7142687bd5513bea360e328ca1c00c3c3a9b71ffdda7bfc2407de7693978",
+          "ownerEntryVA": "0x1809B4CF0"
+        }
+      ],
+      "body": "return _red;",
+      "sourceBodyNormalizedSha256": "80967c1bb76954c4b9040f05a02a69ad73cd7f651ef201abe38a5ce188adbda2",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600050E",
+      "dummyToken": "0x0600050E",
+      "methodIndex": 119119,
+      "typeDefinitionIndex": 19201,
+      "declaringType": "RenderStackStructure.ImageEffects.ColorCorrectionStructure.RgbCurves",
+      "method": "get_Green",
+      "sourceFile": "RenderStackStructure/ImageEffects/ColorCorrectionStructure/RgbCurves.cs",
+      "nativeRvas": [
+        "0x911A20"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x180911A20",
+          "rva": "0x911A20",
+          "fileOffset": 9503776,
+          "endExclusive": "0x180911A25",
+          "sha256": "fc46ea8acdf166d47f2230b3d3975fbd0a4a0f5c898b7c2b2ec854359cb94b85",
+          "ownerEntryVA": "0x180911A20"
+        }
+      ],
+      "body": "return _green;",
+      "sourceBodyNormalizedSha256": "e2416e59169e092a572b9805e9040ba1e79768c5707a080caac03fb037454478",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600050F",
+      "dummyToken": "0x0600050F",
+      "methodIndex": 119120,
+      "typeDefinitionIndex": 19201,
+      "declaringType": "RenderStackStructure.ImageEffects.ColorCorrectionStructure.RgbCurves",
+      "method": "get_Blue",
+      "sourceFile": "RenderStackStructure/ImageEffects/ColorCorrectionStructure/RgbCurves.cs",
+      "nativeRvas": [
+        "0x747140"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x180747140",
+          "rva": "0x747140",
+          "fileOffset": 7625536,
+          "endExclusive": "0x180747145",
+          "sha256": "01b97d2da374096b4359dfb781da44ea9eb61ba0541de9f2d557cfad9adef8d3",
+          "ownerEntryVA": "0x180747140"
+        }
+      ],
+      "body": "return _blue;",
+      "sourceBodyNormalizedSha256": "b4d36eff84a65be38bd005da8e45194fe32dd5a96608ed0b45d698cab7dc40a3",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000510",
+      "dummyToken": "0x06000510",
+      "methodIndex": 119121,
+      "typeDefinitionIndex": 19201,
+      "declaringType": "RenderStackStructure.ImageEffects.ColorCorrectionStructure.RgbCurves",
+      "method": ".ctor",
+      "sourceFile": "RenderStackStructure/ImageEffects/ColorCorrectionStructure/RgbCurves.cs",
+      "nativeRvas": [
+        "0x9B4D00"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1809B4D00",
+          "rva": "0x9B4D00",
+          "fileOffset": 10172160,
+          "endExclusive": "0x1809B4DFF",
+          "sha256": "5a1482aad6bf0c8649c6c4d1d8a6aa887dfd9a6497f6481692ebad174f7336e0",
+          "ownerEntryVA": "0x1809B4D00"
+        }
+      ],
+      "body": "_red = red;\n_green = green;\n_blue = blue;",
+      "sourceBodyNormalizedSha256": "d4d29e19b64a0e86d3f6e1a8bb0a51bd8c95a550292ff5dee7f440f0c8ad4daf",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000511",
+      "dummyToken": "0x06000511",
+      "methodIndex": 119122,
+      "typeDefinitionIndex": 19201,
+      "declaringType": "RenderStackStructure.ImageEffects.ColorCorrectionStructure.RgbCurves",
+      "method": "Equals",
+      "sourceFile": "RenderStackStructure/ImageEffects/ColorCorrectionStructure/RgbCurves.cs",
+      "nativeRvas": [
+        "0x232BBC0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x18232BBC0",
+          "rva": "0x232BBC0",
+          "fileOffset": 36873664,
+          "endExclusive": "0x18232BBFF",
+          "sha256": "4f463897341319985b9a7c6b88cca69d711491e059f34721c13f5878dfa57100",
+          "ownerEntryVA": "0x18232BBC0"
+        }
+      ],
+      "body": "return ReferenceEquals(_red, other._red) && ReferenceEquals(_green, other._green) && ReferenceEquals(_blue, other._blue);",
+      "sourceBodyNormalizedSha256": "563104a8d0c752a43fbc7c62bb7e9c0ed39ff010591345239a11464e7d285656",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000512",
+      "dummyToken": "0x06000512",
+      "methodIndex": 119123,
+      "typeDefinitionIndex": 19201,
+      "declaringType": "RenderStackStructure.ImageEffects.ColorCorrectionStructure.RgbCurves",
+      "method": "get_Linear",
+      "sourceFile": "RenderStackStructure/ImageEffects/ColorCorrectionStructure/RgbCurves.cs",
+      "nativeRvas": [
+        "0x4AA6B70"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184AA6B70",
+          "rva": "0x4AA6B70",
+          "fileOffset": 78271856,
+          "endExclusive": "0x184AA6C1D",
+          "sha256": "6e299a615b925069e502fde5581ff338b587ac52f7f56efb293a35c5fd12ae77",
+          "ownerEntryVA": "0x184AA6B70"
+        }
+      ],
+      "body": "return new RgbCurves(AnimationCurve.Linear(0f, 0f, 1f, 1f), AnimationCurve.Linear(0f, 0f, 1f, 1f), AnimationCurve.Linear(0f, 0f, 1f, 1f));",
+      "sourceBodyNormalizedSha256": "f9b7aaffb2d2b89118695abc63ba516ed7587c2cd9867df18bd883c91eed2e24",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600000C",
+      "dummyToken": "0x0600000C",
+      "methodIndex": 117837,
+      "typeDefinitionIndex": 19022,
+      "declaringType": "ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut",
+      "method": ".cctor",
+      "sourceFile": "ImageEffects/ColorCorrectionLutStructure/ColorCorrectionLut.cs",
+      "nativeRvas": [
+        "0x49EE3E0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849EE3E0",
+          "rva": "0x49EE3E0",
+          "fileOffset": 77516256,
+          "endExclusive": "0x1849EE4F9",
+          "sha256": "f1b6b405afb06a3f7259ef31e80634ed9b0b1163b13eef8c060adbc6253907b0",
+          "ownerEntryVA": "0x1849EE3E0"
+        }
+      ],
+      "body": "Shader.PropertyToID(\"_LutScale\") -> LutScaleId;\nShader.PropertyToID(\"_LutOffset\") -> LutOffsetId;\nShader.PropertyToID(\"_LutTex\") -> LutTexId;\nShader.PropertyToID(\"_LutAmount\") -> LutAmountId;\nShader.PropertyToID(\"_Gamma\") -> GammaId",
+      "sourceBodyNormalizedSha256": "0efd55bf24b659553bc11b50d4f19a478e0b9faceb42198db20fe3f4e1ccf3a9",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600001F",
+      "dummyToken": "0x0600001F",
+      "methodIndex": 117856,
+      "typeDefinitionIndex": 19026,
+      "declaringType": "ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves",
+      "method": ".cctor",
+      "sourceFile": "ImageEffects/ColorCorrectionCurvesStructure/ColorCorrectionCurves.cs",
+      "nativeRvas": [
+        "0x49EFA20"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849EFA20",
+          "rva": "0x49EFA20",
+          "fileOffset": 77521952,
+          "endExclusive": "0x1849EFAA9",
+          "sha256": "efc69ea7aeb79a90ff08f91df8040539fd6829bb0506316125fc588f792ac34b",
+          "ownerEntryVA": "0x1849EFA20"
+        }
+      ],
+      "body": "Shader.PropertyToID(\"_RgbTex\") -> RgbTexId;\nShader.PropertyToID(\"_Saturation\") -> SaturationId",
+      "sourceBodyNormalizedSha256": "b75aaf6b5001dc186f85c4189f91ab210b446b3529287c34d24281b873fa89af",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600002F",
+      "dummyToken": "0x0600002F",
+      "methodIndex": 117872,
+      "typeDefinitionIndex": 19030,
+      "declaringType": "ImageEffects.BcgStructure.BrightnessContrastGamma",
+      "method": ".cctor",
+      "sourceFile": "ImageEffects/BcgStructure/BrightnessContrastGamma.cs",
+      "nativeRvas": [
+        "0x49F05E0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1849F05E0",
+          "rva": "0x49F05E0",
+          "fileOffset": 77524960,
+          "endExclusive": "0x1849F0669",
+          "sha256": "b3128d87c2a4f1bb9ccd69ac8278c79d8bc9c990749514c51411b1e671291be1",
+          "ownerEntryVA": "0x1849F05E0"
+        }
+      ],
+      "body": "Shader.PropertyToID(\"_BCG\") -> BcgId;\nShader.PropertyToID(\"_Coeffs\") -> CoeffsId",
+      "sourceBodyNormalizedSha256": "74159e4998fa4f29e7ffdacbf1771d04b0f2676d098b501fb4bf02fbd244a85c",
+      "status": "managed-verified"
+    }
+  ],
+  "reviewedTypes": [
+    {
+      "declaringType": "ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut/<>O",
+      "typeDefinitionIndex": 19021,
+      "originalTypeToken": "0x02000006",
+      "sourceFile": "ImageEffects/ColorCorrectionLutStructure/ColorCorrectionLut.cs",
+      "fieldCount": 1,
+      "methodCount": 0,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut",
+      "typeDefinitionIndex": 19022,
+      "originalTypeToken": "0x02000005",
+      "sourceFile": "ImageEffects/ColorCorrectionLutStructure/ColorCorrectionLut.cs",
+      "fieldCount": 8,
+      "methodCount": 9,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLutProfile",
+      "typeDefinitionIndex": 19023,
+      "originalTypeToken": "0x02000007",
+      "sourceFile": "ImageEffects/ColorCorrectionLutStructure/ColorCorrectionLutProfile.cs",
+      "fieldCount": 4,
+      "methodCount": 6,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLutSettings",
+      "typeDefinitionIndex": 19024,
+      "originalTypeToken": "0x02000008",
+      "sourceFile": "ImageEffects/ColorCorrectionLutStructure/ColorCorrectionLutSettings.cs",
+      "fieldCount": 4,
+      "methodCount": 2,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves/<>O",
+      "typeDefinitionIndex": 19025,
+      "originalTypeToken": "0x0200000A",
+      "sourceFile": "ImageEffects/ColorCorrectionCurvesStructure/ColorCorrectionCurves.cs",
+      "fieldCount": 1,
+      "methodCount": 0,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves",
+      "typeDefinitionIndex": 19026,
+      "originalTypeToken": "0x02000009",
+      "sourceFile": "ImageEffects/ColorCorrectionCurvesStructure/ColorCorrectionCurves.cs",
+      "fieldCount": 9,
+      "methodCount": 11,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesProfile",
+      "typeDefinitionIndex": 19027,
+      "originalTypeToken": "0x0200000B",
+      "sourceFile": "ImageEffects/ColorCorrectionCurvesStructure/ColorCorrectionCurvesProfile.cs",
+      "fieldCount": 5,
+      "methodCount": 7,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesSettings",
+      "typeDefinitionIndex": 19028,
+      "originalTypeToken": "0x0200000C",
+      "sourceFile": "ImageEffects/ColorCorrectionCurvesStructure/ColorCorrectionCurvesSettings.cs",
+      "fieldCount": 4,
+      "methodCount": 2,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "ImageEffects.BcgStructure.BrightnessContrastGamma/<>O",
+      "typeDefinitionIndex": 19029,
+      "originalTypeToken": "0x0200000E",
+      "sourceFile": "ImageEffects/BcgStructure/BrightnessContrastGamma.cs",
+      "fieldCount": 1,
+      "methodCount": 0,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "ImageEffects.BcgStructure.BrightnessContrastGamma",
+      "typeDefinitionIndex": 19030,
+      "originalTypeToken": "0x0200000D",
+      "sourceFile": "ImageEffects/BcgStructure/BrightnessContrastGamma.cs",
+      "fieldCount": 5,
+      "methodCount": 7,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "ImageEffects.BcgStructure.BrightnessContrastGammaProfile",
+      "typeDefinitionIndex": 19031,
+      "originalTypeToken": "0x0200000F",
+      "sourceFile": "ImageEffects/BcgStructure/BrightnessContrastGammaProfile.cs",
+      "fieldCount": 7,
+      "methodCount": 9,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "ImageEffects.BcgStructure.BrightnessContrastGammaSettings",
+      "typeDefinitionIndex": 19032,
+      "originalTypeToken": "0x02000010",
+      "sourceFile": "ImageEffects/BcgStructure/BrightnessContrastGammaSettings.cs",
+      "fieldCount": 10,
+      "methodCount": 2,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.ImageEffects.ColorCorrectionStructure.RgbCurves",
+      "typeDefinitionIndex": 19201,
+      "originalTypeToken": "0x020000B9",
+      "sourceFile": "RenderStackStructure/ImageEffects/ColorCorrectionStructure/RgbCurves.cs",
+      "fieldCount": 3,
+      "methodCount": 6,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    }
+  ],
+  "sourceFiles": [
+    {
+      "sourceFile": "ImageEffects/ColorCorrectionLutStructure/ColorCorrectionLut.cs",
+      "sha256": "5514fdb3a075b113785e15b0f12aae85f7933067e3a4b58648fceb555a59c46c"
+    },
+    {
+      "sourceFile": "ImageEffects/ColorCorrectionLutStructure/ColorCorrectionLutProfile.cs",
+      "sha256": "d0ddcb23cc027b5f9c2f0af94ac5b0834af4c04e064f999e4beb914cb735965c"
+    },
+    {
+      "sourceFile": "ImageEffects/ColorCorrectionLutStructure/ColorCorrectionLutSettings.cs",
+      "sha256": "eda46579b931f6068c1fb701c4e32eda5dcd369a005364df1df30d9a41bbb976"
+    },
+    {
+      "sourceFile": "ImageEffects/ColorCorrectionCurvesStructure/ColorCorrectionCurves.cs",
+      "sha256": "7eda5b92c4f018a6d7db7f05812a197902b8a33335af61fd3fe1b90fb1defd94"
+    },
+    {
+      "sourceFile": "ImageEffects/ColorCorrectionCurvesStructure/ColorCorrectionCurvesProfile.cs",
+      "sha256": "c1f5868b8f67d7515ebb906f536a73ab008d9fd3d693647b90e245d1d0765172"
+    },
+    {
+      "sourceFile": "ImageEffects/ColorCorrectionCurvesStructure/ColorCorrectionCurvesSettings.cs",
+      "sha256": "f85651ee5050a21db325579e5d45257e41d1107f75fb4a3aa68d2c18b00a24da"
+    },
+    {
+      "sourceFile": "ImageEffects/BcgStructure/BrightnessContrastGamma.cs",
+      "sha256": "fb7d089f71f41dba13db9b976a74fa2c05cc294ac3f2010401c25dc83170abaf"
+    },
+    {
+      "sourceFile": "ImageEffects/BcgStructure/BrightnessContrastGammaProfile.cs",
+      "sha256": "25d6eeae3e150878a18463c409c605b53a75ac626b6bb01dbe85d4425215bc5a"
+    },
+    {
+      "sourceFile": "ImageEffects/BcgStructure/BrightnessContrastGammaSettings.cs",
+      "sha256": "b1db3403fed65b3042645661e0650d3a3c480e92b62ff812ee453a7e5ae28518"
+    },
+    {
+      "sourceFile": "RenderStackStructure/ImageEffects/ColorCorrectionStructure/RgbCurves.cs",
+      "sha256": "7b2f8ca686895495faeabd00696401bc9cd2c0031c38c15b75501978e60f4cff"
+    }
+  ],
+  "counts": {
+    "newMethods": 42,
+    "completeTypes": 13,
+    "completeClasses": 9,
+    "completeStructs": 4,
+    "declarationTypes": 13,
+    "declarationMethods": 61,
+    "fields": 62,
+    "retainedPriorLeaves": 19,
+    "properties": 27,
+    "nativeEntries": 53,
+    "nativeFragments": 56,
+    "canonicalIcallKeys": 1,
+    "languageHandlerEhContexts": 0,
+    "unknownSelectedBodies": 0,
+    "actualSourceFiles": 16
+  },
+  "contractComparison": {
+    "status": "passed",
+    "types": 13,
+    "methods": 61,
+    "fields": 62,
+    "properties": 27,
+    "events": 0,
+    "retainedContracts": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-color-correction\\final\\contracts.json",
+      "bytes": 242515,
+      "sha256": "006d960a19fee3ce7fcd79756dfe5b56eacfe87d7ff5961fc9c1a5d6909a27b2"
+    },
+    "derivedReader": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-color-correction\\final\\read-contracts.ps1",
+      "bytes": 4196,
+      "sha256": "7320bf819ce73c2380d7cf2e87e8f4fc9a7d28e782bebacc99a493b84f2e5ad6"
+    },
+    "readerTemplate": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
+      "bytes": 3111,
+      "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad"
+    },
+    "originalAssembly": {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\RenderStack.dll",
+      "bytes": 1561600,
+      "sha256": "fea0d755453c440ec23db5a812fc2c98a39b5ebb2c04ffbf00547992ad81b071"
+    },
+    "verifierAssembly": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackColorCorrection\\Release\\net9.0\\GameAssembly.RenderStackColorCorrection.Verification.dll",
+      "bytes": 80384,
+      "sha256": "47f1ae8cb98bd815a79592f7c405010203ba48f8b9abd47a148241d26fea9d99"
+    },
+    "cecil": {
+      "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Mono.Cecil.dll",
+      "bytes": 361472,
+      "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf"
+    },
+    "exactFieldIdentifierAliases": {
+      "0x0400000A": [
+        "<0>__Normalize",
+        "_003C0_003E__Normalize"
+      ],
+      "0x0400001C": [
+        "<0>__Normalize",
+        "_003C0_003E__Normalize"
+      ],
+      "0x0400002B": [
+        "<0>__Normalize",
+        "_003C0_003E__Normalize"
+      ]
+    },
+    "exactTypeIdentifierAliases": {
+      "0x02000006": [
+        "<>O",
+        "_003C_003EO"
+      ],
+      "0x0200000A": [
+        "<>O",
+        "_003C_003EO"
+      ],
+      "0x0200000E": [
+        "<>O",
+        "_003C_003EO"
+      ]
+    },
+    "scope": "Complete original native/Cecil/source logical identities, names/signatures, type/member/parameter/return flags, attributes/defaults, properties/interfaces and field layouts. Only three exact compiler method-group cache holder and field names use legal aliases; three implicit Shader ID cctor tokens are restored after exact IL and BeforeFieldInit guards. No flags are masked."
+  },
+  "nativeContracts": {
+    "status": "passed",
+    "canonicalIcallKeys": 1,
+    "inlinedCurveEvaluateSites": 3,
+    "nativeInitializers": [
+      {
+        "originalToken": "0x0600000C",
+        "fields": [
+          [
+            "_LutScale",
+            0
+          ],
+          [
+            "_LutOffset",
+            4
+          ],
+          [
+            "_LutTex",
+            8
+          ],
+          [
+            "_LutAmount",
+            12
+          ],
+          [
+            "_Gamma",
+            16
+          ]
+        ]
+      },
+      {
+        "originalToken": "0x0600001F",
+        "fields": [
+          [
+            "_RgbTex",
+            0
+          ],
+          [
+            "_Saturation",
+            4
+          ]
+        ]
+      },
+      {
+        "originalToken": "0x0600002F",
+        "fields": [
+          [
+            "_BCG",
+            0
+          ],
+          [
+            "_Coeffs",
+            4
+          ]
+        ]
+      }
+    ],
+    "numericBoundary": "Original float32 width sqrt then float64 floor/CVTTSD2SI invalid-result contract; host fixture is explicitly bounded, no CRT/FPU/NaN payload equivalence.",
+    "textureConstructorBridgeMethods": [
+      151288,
+      151290,
+      151375,
+      151376
+    ],
+    "profileInitializers": [
+      {
+        "originalToken": "0x06000012",
+        "fields": [
+          [
+            56,
+            1058642330
+          ],
+          [
+            60,
+            1058642330
+          ]
+        ],
+        "baseEnabledBeforeScriptableObject": true
+      },
+      {
+        "originalToken": "0x06000026",
+        "fields": [
+          [
+            64,
+            1065353216
+          ]
+        ],
+        "baseEnabledBeforeScriptableObject": true
+      },
+      {
+        "originalToken": "0x06000038",
+        "fields": [
+          [
+            56,
+            1056964608
+          ],
+          [
+            60,
+            1056964608
+          ],
+          [
+            64,
+            1056964608
+          ],
+          [
+            68,
+            1065353216
+          ]
+        ],
+        "baseEnabledBeforeScriptableObject": true
+      }
+    ]
+  },
+  "nativeRawContracts": {
+    "status": "passed",
+    "originalVirtualInterfaceRows": [
+      {
+        "metadataFileOffset": 18123528,
+        "bytesHex": "874f03608d4f03608f4f0360954f0360",
+        "sha256": "2ed56f36668eab35ab0a7ddd0c5e50c48f8b8f22c6ad3f9e6c08b56fcf0031d8",
+        "section": "vtableMethods",
+        "ownerToken": "0x02000006"
+      },
+      {
+        "metadataFileOffset": 18123492,
+        "bytesHex": "874f03608d4f03608f4f0360954f03608d9803608f9803609598036093980360f7c90360",
+        "sha256": "d5d50dd4c779921f8aadabb20d6f64ad4dabe97f01de87ce2ba1719136ff5007",
+        "section": "vtableMethods",
+        "ownerToken": "0x02000005"
+      },
+      {
+        "metadataFileOffset": 5892060,
+        "bytesHex": "f4d3000004000000",
+        "sha256": "d2e9ceab6bc3eb7eca3266d936e626eb40dbd3b404ec66c508d197c16d6d58fc",
+        "section": "interfaceOffsets",
+        "ownerToken": "0x02000005"
+      },
+      {
+        "metadataFileOffset": 18123544,
+        "bytesHex": "69a904608d4f036067a90460b9a904608d0e03c08b0e03c0a5980360",
+        "sha256": "445a44a4c937468b1baeabf80983be0d07de8f606828b9398999eea92a1e892e",
+        "section": "vtableMethods",
+        "ownerToken": "0x02000007"
+      },
+      {
+        "metadataFileOffset": 18123572,
+        "bytesHex": "155103608d4f0360195103601b510360a9980360",
+        "sha256": "4b4f47a1a50489c4b38bc43e6223c12bf5a65c7da01e6556728148d49f4e0e11",
+        "section": "vtableMethods",
+        "ownerToken": "0x02000008"
+      },
+      {
+        "metadataFileOffset": 5892068,
+        "bytesHex": "3552000004000000",
+        "sha256": "cfffb2ac4360721a4277074cddad2191189b2915982cca6eb8a2bd38d49be3b7",
+        "section": "interfaceOffsets",
+        "ownerToken": "0x02000008"
+      },
+      {
+        "metadataFileOffset": 18123628,
+        "bytesHex": "874f03608d4f03608f4f0360954f0360",
+        "sha256": "2ed56f36668eab35ab0a7ddd0c5e50c48f8b8f22c6ad3f9e6c08b56fcf0031d8",
+        "section": "vtableMethods",
+        "ownerToken": "0x0200000A"
+      },
+      {
+        "metadataFileOffset": 18123592,
+        "bytesHex": "874f03608d4f03608f4f0360954f0360af980360b1980360b9980360b7980360f7c90360",
+        "sha256": "1ccc8d7071553fedcfffc4f5a7eec14a6da824e6d0e38aba6f190a18ab3f033e",
+        "section": "vtableMethods",
+        "ownerToken": "0x02000009"
+      },
+      {
+        "metadataFileOffset": 5892076,
+        "bytesHex": "f4d3000004000000",
+        "sha256": "d2e9ceab6bc3eb7eca3266d936e626eb40dbd3b404ec66c508d197c16d6d58fc",
+        "section": "interfaceOffsets",
+        "ownerToken": "0x02000009"
+      },
+      {
+        "metadataFileOffset": 18123644,
+        "bytesHex": "69a904608d4f036067a90460b9a90460890e03c0870e03c0cd980360",
+        "sha256": "636074475ae1fec1a2eb4c60351d9cf892020ee21b781013d074ef26d4534480",
+        "section": "vtableMethods",
+        "ownerToken": "0x0200000B"
+      },
+      {
+        "metadataFileOffset": 18123672,
+        "bytesHex": "155103608d4f0360195103601b510360d1980360",
+        "sha256": "ee24db240d0381f8738c5ab786c90e731336b029a81d90cebaa5cb3582a76a1e",
+        "section": "vtableMethods",
+        "ownerToken": "0x0200000C"
+      },
+      {
+        "metadataFileOffset": 5892084,
+        "bytesHex": "3452000004000000",
+        "sha256": "c0bdf1dfe71acbf157a989644fe3e7b379137bac1b363cadc9dad7d2bba690e1",
+        "section": "interfaceOffsets",
+        "ownerToken": "0x0200000C"
+      },
+      {
+        "metadataFileOffset": 18123728,
+        "bytesHex": "874f03608d4f03608f4f0360954f0360",
+        "sha256": "2ed56f36668eab35ab0a7ddd0c5e50c48f8b8f22c6ad3f9e6c08b56fcf0031d8",
+        "section": "vtableMethods",
+        "ownerToken": "0x0200000E"
+      },
+      {
+        "metadataFileOffset": 18123692,
+        "bytesHex": "874f03608d4f03608f4f0360954f0360d7980360d9980360df980360dd980360f7c90360",
+        "sha256": "22323a979ecd239052cf3b91a9386b94fb911882e6badd09b24c069d4f78b559",
+        "section": "vtableMethods",
+        "ownerToken": "0x0200000D"
+      },
+      {
+        "metadataFileOffset": 5892092,
+        "bytesHex": "f4d3000004000000",
+        "sha256": "d2e9ceab6bc3eb7eca3266d936e626eb40dbd3b404ec66c508d197c16d6d58fc",
+        "section": "interfaceOffsets",
+        "ownerToken": "0x0200000D"
+      },
+      {
+        "metadataFileOffset": 18123744,
+        "bytesHex": "69a904608d4f036067a90460b9a90460790e03c0770e03c0f1980360",
+        "sha256": "f068d8d3f2f5218606181e54d9ebb6c4a786ac3f9f5b3ac174e7b47da7325d66",
+        "section": "vtableMethods",
+        "ownerToken": "0x0200000F"
+      },
+      {
+        "metadataFileOffset": 18123772,
+        "bytesHex": "155103608d4f0360195103601b510360f5980360",
+        "sha256": "a6b7f264a50da87c5dc9f960b346cc70f3756eb990395e63924cbe85391788f0",
+        "section": "vtableMethods",
+        "ownerToken": "0x02000010"
+      },
+      {
+        "metadataFileOffset": 5892100,
+        "bytesHex": "2652000004000000",
+        "sha256": "d756641656fb859a23126cb5cb6366f36bf61fd9e99081364ad37ad8d995ed21",
+        "section": "interfaceOffsets",
+        "ownerToken": "0x02000010"
+      },
+      {
+        "metadataFileOffset": 18129840,
+        "bytesHex": "155103608d4f0360195103601b510360a5a20360",
+        "sha256": "e87722026cb38072959c1e99def4fc3d9e87ce8f8fd231a038ef99646e817c98",
+        "section": "vtableMethods",
+        "ownerToken": "0x020000B9"
+      },
+      {
+        "metadataFileOffset": 5893204,
+        "bytesHex": "d352000004000000",
+        "sha256": "58603f343dda6d4334f9954d3dc3671713aba1c66506f7c9b23536ff51a3713e",
+        "section": "interfaceOffsets",
+        "ownerToken": "0x020000B9"
+      }
+    ],
+    "canonicalIcalls": 1,
+    "scope": "Current raw module/generic registrations, metadata identities/defaults/slots, complete caller/support/wrapper/texture constructor/numeric data and cache closures; inherited BCL slots and external engine/BCL implementations are not new game-body claims."
+  },
+  "sourceContracts": {
+    "status": "passed",
+    "sourceMethodAddresses": [
+      {
+        "originalToken": "0x06000005",
+        "sourceRva": "0x49ED3E0"
+      },
+      {
+        "originalToken": "0x06000006",
+        "sourceRva": "0x49ED430"
+      },
+      {
+        "originalToken": "0x06000007",
+        "sourceRva": "0x49ED580"
+      },
+      {
+        "originalToken": "0x06000008",
+        "sourceRva": "0x49EDB20"
+      },
+      {
+        "originalToken": "0x06000009",
+        "sourceRva": "0x49EDC60"
+      },
+      {
+        "originalToken": "0x0600000A",
+        "sourceRva": "0x49EDED0"
+      },
+      {
+        "originalToken": "0x0600000B",
+        "sourceRva": "0x49EE2A0"
+      },
+      {
+        "originalToken": "0x06000011",
+        "sourceRva": "0x49EE500"
+      },
+      {
+        "originalToken": "0x06000012",
+        "sourceRva": "0x49EE560"
+      },
+      {
+        "originalToken": "0x06000013",
+        "sourceRva": "0x49EE5B0"
+      },
+      {
+        "originalToken": "0x06000014",
+        "sourceRva": "0x49EE620"
+      },
+      {
+        "originalToken": "0x06000016",
+        "sourceRva": "0x49EE660"
+      },
+      {
+        "originalToken": "0x06000017",
+        "sourceRva": "0x49EE6B0"
+      },
+      {
+        "originalToken": "0x06000018",
+        "sourceRva": "0x49EE870"
+      },
+      {
+        "originalToken": "0x06000019",
+        "sourceRva": "0x49EE8D0"
+      },
+      {
+        "originalToken": "0x0600001A",
+        "sourceRva": "0x49EF1D0"
+      },
+      {
+        "originalToken": "0x0600001B",
+        "sourceRva": "0x49EF310"
+      },
+      {
+        "originalToken": "0x0600001C",
+        "sourceRva": "0x49EF580"
+      },
+      {
+        "originalToken": "0x0600001D",
+        "sourceRva": "0x49EF670"
+      },
+      {
+        "originalToken": "0x0600001E",
+        "sourceRva": "0x49EF680"
+      },
+      {
+        "originalToken": "0x06000025",
+        "sourceRva": "0x49EFAB0"
+      },
+      {
+        "originalToken": "0x06000026",
+        "sourceRva": "0x49EFB20"
+      },
+      {
+        "originalToken": "0x06000027",
+        "sourceRva": "0x49EFB70"
+      },
+      {
+        "originalToken": "0x06000028",
+        "sourceRva": "0x49EFBF0"
+      },
+      {
+        "originalToken": "0x0600002A",
+        "sourceRva": "0x49EFC10"
+      },
+      {
+        "originalToken": "0x0600002B",
+        "sourceRva": "0x49EFC60"
+      },
+      {
+        "originalToken": "0x0600002C",
+        "sourceRva": "0x49EFDD0"
+      },
+      {
+        "originalToken": "0x0600002D",
+        "sourceRva": "0x49F02B0"
+      },
+      {
+        "originalToken": "0x0600002E",
+        "sourceRva": "0x49F03E0"
+      },
+      {
+        "originalToken": "0x06000037",
+        "sourceRva": "0x49F0670"
+      },
+      {
+        "originalToken": "0x06000038",
+        "sourceRva": "0x49F06E0"
+      },
+      {
+        "originalToken": "0x06000039",
+        "sourceRva": "0x49F0740"
+      },
+      {
+        "originalToken": "0x0600003A",
+        "sourceRva": "0x49F07E0"
+      },
+      {
+        "originalToken": "0x0600050D",
+        "sourceRva": "0x9B4CF0"
+      },
+      {
+        "originalToken": "0x0600050E",
+        "sourceRva": "0x911A20"
+      },
+      {
+        "originalToken": "0x0600050F",
+        "sourceRva": "0x747140"
+      },
+      {
+        "originalToken": "0x06000510",
+        "sourceRva": "0x9B4D00"
+      },
+      {
+        "originalToken": "0x06000511",
+        "sourceRva": "0x232BBC0"
+      },
+      {
+        "originalToken": "0x06000512",
+        "sourceRva": "0x4AA6B70"
+      },
+      {
+        "originalToken": "0x06000004",
+        "sourceRva": "0x710A10",
+        "priorLeaf": true
+      },
+      {
+        "originalToken": "0x0600000D",
+        "sourceRva": "0x7246A0",
+        "priorLeaf": true
+      },
+      {
+        "originalToken": "0x0600000E",
+        "sourceRva": "0x78C440",
+        "priorLeaf": true
+      },
+      {
+        "originalToken": "0x0600000F",
+        "sourceRva": "0x715F00",
+        "priorLeaf": true
+      },
+      {
+        "originalToken": "0x06000010",
+        "sourceRva": "0x715F20",
+        "priorLeaf": true
+      },
+      {
+        "originalToken": "0x06000015",
+        "sourceRva": "0x7246A0",
+        "priorLeaf": true
+      },
+      {
+        "originalToken": "0x06000020",
+        "sourceRva": "0x7246A0",
+        "priorLeaf": true
+      },
+      {
+        "originalToken": "0x06000021",
+        "sourceRva": "0x78C440",
+        "priorLeaf": true
+      },
+      {
+        "originalToken": "0x06000022",
+        "sourceRva": "0x72C150",
+        "priorLeaf": true
+      },
+      {
+        "originalToken": "0x06000023",
+        "sourceRva": "0x715F40",
+        "priorLeaf": true
+      },
+      {
+        "originalToken": "0x06000024",
+        "sourceRva": "0x718780",
+        "priorLeaf": true
+      },
+      {
+        "originalToken": "0x06000029",
+        "sourceRva": "0x710A10",
+        "priorLeaf": true
+      },
+      {
+        "originalToken": "0x06000030",
+        "sourceRva": "0x7246A0",
+        "priorLeaf": true
+      },
+      {
+        "originalToken": "0x06000031",
+        "sourceRva": "0x8AF510",
+        "priorLeaf": true
+      },
+      {
+        "originalToken": "0x06000032",
+        "sourceRva": "0xCE5970",
+        "priorLeaf": true
+      },
+      {
+        "originalToken": "0x06000033",
+        "sourceRva": "0x715F00",
+        "priorLeaf": true
+      },
+      {
+        "originalToken": "0x06000034",
+        "sourceRva": "0x715F20",
+        "priorLeaf": true
+      },
+      {
+        "originalToken": "0x06000035",
+        "sourceRva": "0x715F40",
+        "priorLeaf": true
+      },
+      {
+        "originalToken": "0x06000036",
+        "sourceRva": "0xE16DA0",
+        "priorLeaf": true
+      },
+      {
+        "originalToken": "0x0600000C",
+        "sourceRva": "0x49EE3E0",
+        "implicitInitializer": true
+      },
+      {
+        "originalToken": "0x0600001F",
+        "sourceRva": "0x49EFA20",
+        "implicitInitializer": true
+      },
+      {
+        "originalToken": "0x0600002F",
+        "sourceRva": "0x49F05E0",
+        "implicitInitializer": true
+      }
+    ],
+    "sourceFields": [
+      {
+        "originalToken": "0x0400000A",
+        "name": "_003C0_003E__Normalize",
+        "nativeOffset": 0,
+        "sourceOffset": 0
+      },
+      {
+        "originalToken": "0x04000002",
+        "name": "LutScaleId",
+        "nativeOffset": 0,
+        "sourceOffset": 0
+      },
+      {
+        "originalToken": "0x04000003",
+        "name": "LutOffsetId",
+        "nativeOffset": 4,
+        "sourceOffset": 4
+      },
+      {
+        "originalToken": "0x04000004",
+        "name": "LutTexId",
+        "nativeOffset": 8,
+        "sourceOffset": 8
+      },
+      {
+        "originalToken": "0x04000005",
+        "name": "LutAmountId",
+        "nativeOffset": 12,
+        "sourceOffset": 12
+      },
+      {
+        "originalToken": "0x04000006",
+        "name": "GammaId",
+        "nativeOffset": 16,
+        "sourceOffset": 16
+      },
+      {
+        "originalToken": "0x04000007",
+        "name": "_material",
+        "nativeOffset": 16,
+        "sourceOffset": 16
+      },
+      {
+        "originalToken": "0x04000008",
+        "name": "_lookupTexture3D",
+        "nativeOffset": 24,
+        "sourceOffset": 24
+      },
+      {
+        "originalToken": "0x04000009",
+        "name": "_value",
+        "nativeOffset": 32,
+        "sourceOffset": 32
+      },
+      {
+        "originalToken": "0x0400000B",
+        "name": "_shader",
+        "nativeOffset": 40,
+        "sourceOffset": 40
+      },
+      {
+        "originalToken": "0x0400000C",
+        "name": "_twoDLookupTex",
+        "nativeOffset": 48,
+        "sourceOffset": 48
+      },
+      {
+        "originalToken": "0x0400000D",
+        "name": "_lutLerpAmount",
+        "nativeOffset": 56,
+        "sourceOffset": 56
+      },
+      {
+        "originalToken": "0x0400000E",
+        "name": "_gammaCorrection",
+        "nativeOffset": 60,
+        "sourceOffset": 60
+      },
+      {
+        "originalToken": "0x0400000F",
+        "name": "GammaExponentMin",
+        "nativeOffset": 0,
+        "sourceOffset": null
+      },
+      {
+        "originalToken": "0x04000010",
+        "name": "Enabled",
+        "nativeOffset": 16,
+        "sourceOffset": 0
+      },
+      {
+        "originalToken": "0x04000011",
+        "name": "GammaExponent",
+        "nativeOffset": 20,
+        "sourceOffset": 4
+      },
+      {
+        "originalToken": "0x04000012",
+        "name": "LutAmount",
+        "nativeOffset": 24,
+        "sourceOffset": 8
+      },
+      {
+        "originalToken": "0x0400001C",
+        "name": "_003C0_003E__Normalize",
+        "nativeOffset": 0,
+        "sourceOffset": 0
+      },
+      {
+        "originalToken": "0x04000013",
+        "name": "RgbTexId",
+        "nativeOffset": 0,
+        "sourceOffset": 0
+      },
+      {
+        "originalToken": "0x04000014",
+        "name": "SaturationId",
+        "nativeOffset": 4,
+        "sourceOffset": 4
+      },
+      {
+        "originalToken": "0x04000015",
+        "name": "_material",
+        "nativeOffset": 16,
+        "sourceOffset": 16
+      },
+      {
+        "originalToken": "0x04000016",
+        "name": "_rgbChannelTex",
+        "nativeOffset": 24,
+        "sourceOffset": 24
+      },
+      {
+        "originalToken": "0x04000017",
+        "name": "_curvePixels",
+        "nativeOffset": 32,
+        "sourceOffset": 32
+      },
+      {
+        "originalToken": "0x04000018",
+        "name": "_value",
+        "nativeOffset": 40,
+        "sourceOffset": 40
+      },
+      {
+        "originalToken": "0x04000019",
+        "name": "_curves",
+        "nativeOffset": 48,
+        "sourceOffset": 48
+      },
+      {
+        "originalToken": "0x0400001A",
+        "name": "_curvesDirty",
+        "nativeOffset": 72,
+        "sourceOffset": 72
+      },
+      {
+        "originalToken": "0x0400001B",
+        "name": "_currentDirty",
+        "nativeOffset": 73,
+        "sourceOffset": 73
+      },
+      {
+        "originalToken": "0x0400001D",
+        "name": "_redChannel",
+        "nativeOffset": 40,
+        "sourceOffset": 40
+      },
+      {
+        "originalToken": "0x0400001E",
+        "name": "_greenChannel",
+        "nativeOffset": 48,
+        "sourceOffset": 48
+      },
+      {
+        "originalToken": "0x0400001F",
+        "name": "_blueChannel",
+        "nativeOffset": 56,
+        "sourceOffset": 56
+      },
+      {
+        "originalToken": "0x04000020",
+        "name": "_saturation",
+        "nativeOffset": 64,
+        "sourceOffset": 64
+      },
+      {
+        "originalToken": "0x04000021",
+        "name": "_simpleColorCorrectionCurvesShader",
+        "nativeOffset": 72,
+        "sourceOffset": 72
+      },
+      {
+        "originalToken": "0x04000022",
+        "name": "MaxSaturation",
+        "nativeOffset": 0,
+        "sourceOffset": null
+      },
+      {
+        "originalToken": "0x04000023",
+        "name": "Enabled",
+        "nativeOffset": 16,
+        "sourceOffset": 0
+      },
+      {
+        "originalToken": "0x04000024",
+        "name": "Curves",
+        "nativeOffset": 24,
+        "sourceOffset": 8
+      },
+      {
+        "originalToken": "0x04000025",
+        "name": "Saturation",
+        "nativeOffset": 48,
+        "sourceOffset": 32
+      },
+      {
+        "originalToken": "0x0400002B",
+        "name": "_003C0_003E__Normalize",
+        "nativeOffset": 0,
+        "sourceOffset": 0
+      },
+      {
+        "originalToken": "0x04000026",
+        "name": "BcgId",
+        "nativeOffset": 0,
+        "sourceOffset": 0
+      },
+      {
+        "originalToken": "0x04000027",
+        "name": "CoeffsId",
+        "nativeOffset": 4,
+        "sourceOffset": 4
+      },
+      {
+        "originalToken": "0x04000028",
+        "name": "_profile",
+        "nativeOffset": 16,
+        "sourceOffset": 16
+      },
+      {
+        "originalToken": "0x04000029",
+        "name": "_material",
+        "nativeOffset": 24,
+        "sourceOffset": 24
+      },
+      {
+        "originalToken": "0x0400002A",
+        "name": "_value",
+        "nativeOffset": 32,
+        "sourceOffset": 32
+      },
+      {
+        "originalToken": "0x0400002C",
+        "name": "_shader",
+        "nativeOffset": 40,
+        "sourceOffset": 40
+      },
+      {
+        "originalToken": "0x0400002D",
+        "name": "_brightness",
+        "nativeOffset": 48,
+        "sourceOffset": 48
+      },
+      {
+        "originalToken": "0x0400002E",
+        "name": "_contrast",
+        "nativeOffset": 52,
+        "sourceOffset": 52
+      },
+      {
+        "originalToken": "0x0400002F",
+        "name": "_redCoeff",
+        "nativeOffset": 56,
+        "sourceOffset": 56
+      },
+      {
+        "originalToken": "0x04000030",
+        "name": "_greenCoeff",
+        "nativeOffset": 60,
+        "sourceOffset": 60
+      },
+      {
+        "originalToken": "0x04000031",
+        "name": "_blueCoeff",
+        "nativeOffset": 64,
+        "sourceOffset": 64
+      },
+      {
+        "originalToken": "0x04000032",
+        "name": "_gamma",
+        "nativeOffset": 68,
+        "sourceOffset": 68
+      },
+      {
+        "originalToken": "0x04000033",
+        "name": "MinBrightness",
+        "nativeOffset": 0,
+        "sourceOffset": null
+      },
+      {
+        "originalToken": "0x04000034",
+        "name": "MaxBrightness",
+        "nativeOffset": 0,
+        "sourceOffset": null
+      },
+      {
+        "originalToken": "0x04000035",
+        "name": "MinContrast",
+        "nativeOffset": 0,
+        "sourceOffset": null
+      },
+      {
+        "originalToken": "0x04000036",
+        "name": "MaxContrast",
+        "nativeOffset": 0,
+        "sourceOffset": null
+      },
+      {
+        "originalToken": "0x04000037",
+        "name": "MinGamma",
+        "nativeOffset": 0,
+        "sourceOffset": null
+      },
+      {
+        "originalToken": "0x04000038",
+        "name": "MaxGamma",
+        "nativeOffset": 0,
+        "sourceOffset": null
+      },
+      {
+        "originalToken": "0x04000039",
+        "name": "Enabled",
+        "nativeOffset": 16,
+        "sourceOffset": 0
+      },
+      {
+        "originalToken": "0x0400003A",
+        "name": "Brightness",
+        "nativeOffset": 20,
+        "sourceOffset": 4
+      },
+      {
+        "originalToken": "0x0400003B",
+        "name": "Contrast",
+        "nativeOffset": 24,
+        "sourceOffset": 8
+      },
+      {
+        "originalToken": "0x0400003C",
+        "name": "Gamma",
+        "nativeOffset": 28,
+        "sourceOffset": 12
+      },
+      {
+        "originalToken": "0x040005D1",
+        "name": "_red",
+        "nativeOffset": 16,
+        "sourceOffset": 0
+      },
+      {
+        "originalToken": "0x040005D2",
+        "name": "_green",
+        "nativeOffset": 24,
+        "sourceOffset": 8
+      },
+      {
+        "originalToken": "0x040005D3",
+        "name": "_blue",
+        "nativeOffset": 32,
+        "sourceOffset": 16
+      }
+    ],
+    "retainedPriorLeaves": 19,
+    "implicitInitializers": 3
+  },
+  "requiredApiContracts": {
+    "status": "passed",
+    "requiredApiCount": 49,
+    "requiredApiEvidence": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-color-correction\\final\\required-apis.json",
+      "bytes": 89497,
+      "sha256": "87dc3a327197d08be6001ef6883435b8fd1150ece46ce14fd2aae034bfd8d5da"
+    },
+    "bindings": [
+      {
+        "image": "RenderStack.dll",
+        "originalToken": "0x060018BB",
+        "methodIndex": 124156,
+        "signature": "UnityEngine.Rendering.CommandBuffer RenderStackStructure.Core.ImageEffectContext::get_CommandBuffer()",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600002E",
+            "callerSignature": "RenderStackStructure.Core.RenderResult ImageEffects.BcgStructure.BrightnessContrastGamma::Render(RenderStackStructure.Core.ImageEffectContext)",
+            "ilOffset": 146,
+            "callSignature": "UnityEngine.Rendering.CommandBuffer RenderStackStructure.Core.ImageEffectContext::get_CommandBuffer()"
+          },
+          {
+            "callerOriginalToken": "0x0600001B",
+            "callerSignature": "RenderStackStructure.Core.RenderResult ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::Render(RenderStackStructure.Core.ImageEffectContext)",
+            "ilOffset": 82,
+            "callSignature": "UnityEngine.Rendering.CommandBuffer RenderStackStructure.Core.ImageEffectContext::get_CommandBuffer()"
+          },
+          {
+            "callerOriginalToken": "0x06000009",
+            "callerSignature": "RenderStackStructure.Core.RenderResult ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::Render(RenderStackStructure.Core.ImageEffectContext)",
+            "ilOffset": 147,
+            "callSignature": "UnityEngine.Rendering.CommandBuffer RenderStackStructure.Core.ImageEffectContext::get_CommandBuffer()"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x180710A10",
+          "pointerFileOffset": 122937264,
+          "pointerBytesHex": "100a718001000000"
+        }
+      },
+      {
+        "image": "RenderStack.dll",
+        "originalToken": "0x060018C0",
+        "methodIndex": 124161,
+        "signature": "UnityEngine.RenderTexture RenderStackStructure.Core.ImageEffectContext::get_Destination()",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600002E",
+            "callerSignature": "RenderStackStructure.Core.RenderResult ImageEffects.BcgStructure.BrightnessContrastGamma::Render(RenderStackStructure.Core.ImageEffectContext)",
+            "ilOffset": 158,
+            "callSignature": "UnityEngine.RenderTexture RenderStackStructure.Core.ImageEffectContext::get_Destination()"
+          },
+          {
+            "callerOriginalToken": "0x0600001B",
+            "callerSignature": "RenderStackStructure.Core.RenderResult ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::Render(RenderStackStructure.Core.ImageEffectContext)",
+            "ilOffset": 94,
+            "callSignature": "UnityEngine.RenderTexture RenderStackStructure.Core.ImageEffectContext::get_Destination()"
+          },
+          {
+            "callerOriginalToken": "0x06000009",
+            "callerSignature": "RenderStackStructure.Core.RenderResult ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::Render(RenderStackStructure.Core.ImageEffectContext)",
+            "ilOffset": 159,
+            "callSignature": "UnityEngine.RenderTexture RenderStackStructure.Core.ImageEffectContext::get_Destination()"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x18078C440",
+          "pointerFileOffset": 122937304,
+          "pointerBytesHex": "40c4788001000000"
+        }
+      },
+      {
+        "image": "RenderStack.dll",
+        "originalToken": "0x060018BE",
+        "methodIndex": 124159,
+        "signature": "UnityEngine.RenderTexture RenderStackStructure.Core.ImageEffectContext::get_Source()",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600002E",
+            "callerSignature": "RenderStackStructure.Core.RenderResult ImageEffects.BcgStructure.BrightnessContrastGamma::Render(RenderStackStructure.Core.ImageEffectContext)",
+            "ilOffset": 152,
+            "callSignature": "UnityEngine.RenderTexture RenderStackStructure.Core.ImageEffectContext::get_Source()"
+          },
+          {
+            "callerOriginalToken": "0x0600001B",
+            "callerSignature": "RenderStackStructure.Core.RenderResult ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::Render(RenderStackStructure.Core.ImageEffectContext)",
+            "ilOffset": 88,
+            "callSignature": "UnityEngine.RenderTexture RenderStackStructure.Core.ImageEffectContext::get_Source()"
+          },
+          {
+            "callerOriginalToken": "0x06000009",
+            "callerSignature": "RenderStackStructure.Core.RenderResult ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::Render(RenderStackStructure.Core.ImageEffectContext)",
+            "ilOffset": 153,
+            "callSignature": "UnityEngine.RenderTexture RenderStackStructure.Core.ImageEffectContext::get_Source()"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x1807246A0",
+          "pointerFileOffset": 122937288,
+          "pointerBytesHex": "a046728001000000"
+        }
+      },
+      {
+        "image": "RenderStack.dll",
+        "originalToken": "0x060019CE",
+        "methodIndex": 124431,
+        "signature": "System.Void RenderStackStructure.Core.VolumeValue`1::.ctor(T,RenderStackStructure.Core.VolumeValue`1/Normalizer<T>)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600002C",
+            "callerSignature": "System.Void ImageEffects.BcgStructure.BrightnessContrastGamma::.ctor(RenderStackStructure.Core.ImageEffectContext,ImageEffects.BcgStructure.BrightnessContrastGammaProfile)",
+            "ilOffset": 97,
+            "callSignature": "System.Void RenderStackStructure.Core.VolumeValue`1<ImageEffects.BcgStructure.BrightnessContrastGammaSettings>::.ctor(T,RenderStackStructure.Core.VolumeValue`1/Normalizer<T>)"
+          },
+          {
+            "callerOriginalToken": "0x06000019",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::.ctor(RenderStackStructure.Core.ImageEffectContext,ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesProfile)",
+            "ilOffset": 124,
+            "callSignature": "System.Void RenderStackStructure.Core.VolumeValue`1<ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesSettings>::.ctor(T,RenderStackStructure.Core.VolumeValue`1/Normalizer<T>)"
+          },
+          {
+            "callerOriginalToken": "0x06000007",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::.ctor(ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLutProfile)",
+            "ilOffset": 84,
+            "callSignature": "System.Void RenderStackStructure.Core.VolumeValue`1<ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLutSettings>::.ctor(T,RenderStackStructure.Core.VolumeValue`1/Normalizer<T>)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x0",
+          "pointerFileOffset": 122939464,
+          "pointerBytesHex": "0000000000000000"
+        }
+      },
+      {
+        "image": "RenderStack.dll",
+        "originalToken": "0x060019CC",
+        "methodIndex": 124429,
+        "signature": "System.Void RenderStackStructure.Core.VolumeValue`1::add_CurrentChanged(System.Action)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x06000019",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::.ctor(RenderStackStructure.Core.ImageEffectContext,ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesProfile)",
+            "ilOffset": 174,
+            "callSignature": "System.Void RenderStackStructure.Core.VolumeValue`1<ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesSettings>::add_CurrentChanged(System.Action)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x0",
+          "pointerFileOffset": 122939448,
+          "pointerBytesHex": "0000000000000000"
+        }
+      },
+      {
+        "image": "RenderStack.dll",
+        "originalToken": "0x060019D3",
+        "methodIndex": 124436,
+        "signature": "System.Void RenderStackStructure.Core.VolumeValue`1::Dispose()",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600002D",
+            "callerSignature": "System.Void ImageEffects.BcgStructure.BrightnessContrastGamma::Dispose()",
+            "ilOffset": 6,
+            "callSignature": "System.Void RenderStackStructure.Core.VolumeValue`1<ImageEffects.BcgStructure.BrightnessContrastGammaSettings>::Dispose()"
+          },
+          {
+            "callerOriginalToken": "0x0600001A",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::Dispose()",
+            "ilOffset": 6,
+            "callSignature": "System.Void RenderStackStructure.Core.VolumeValue`1<ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesSettings>::Dispose()"
+          },
+          {
+            "callerOriginalToken": "0x06000008",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::Dispose()",
+            "ilOffset": 6,
+            "callSignature": "System.Void RenderStackStructure.Core.VolumeValue`1<ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLutSettings>::Dispose()"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x0",
+          "pointerFileOffset": 122939504,
+          "pointerBytesHex": "0000000000000000"
+        }
+      },
+      {
+        "image": "RenderStack.dll",
+        "originalToken": "0x060019C7",
+        "methodIndex": 124424,
+        "signature": "T RenderStackStructure.Core.VolumeValue`1::get_Baseline()",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600002B",
+            "callerSignature": "System.Void ImageEffects.BcgStructure.BrightnessContrastGamma::set_IsEnabled(System.Boolean)",
+            "ilOffset": 6,
+            "callSignature": "T RenderStackStructure.Core.VolumeValue`1<ImageEffects.BcgStructure.BrightnessContrastGammaSettings>::get_Baseline()"
+          },
+          {
+            "callerOriginalToken": "0x06000017",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::set_IsEnabled(System.Boolean)",
+            "ilOffset": 6,
+            "callSignature": "T RenderStackStructure.Core.VolumeValue`1<ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesSettings>::get_Baseline()"
+          },
+          {
+            "callerOriginalToken": "0x06000006",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::set_IsEnabled(System.Boolean)",
+            "ilOffset": 6,
+            "callSignature": "T RenderStackStructure.Core.VolumeValue`1<ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLutSettings>::get_Baseline()"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x0",
+          "pointerFileOffset": 122939408,
+          "pointerBytesHex": "0000000000000000"
+        }
+      },
+      {
+        "image": "RenderStack.dll",
+        "originalToken": "0x060019C9",
+        "methodIndex": 124426,
+        "signature": "T& RenderStackStructure.Core.VolumeValue`1::get_Current()",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600002A",
+            "callerSignature": "System.Boolean ImageEffects.BcgStructure.BrightnessContrastGamma::get_IsEnabled()",
+            "ilOffset": 6,
+            "callSignature": "T& modreq(System.Runtime.InteropServices.InAttribute) RenderStackStructure.Core.VolumeValue`1<ImageEffects.BcgStructure.BrightnessContrastGammaSettings>::get_Current()"
+          },
+          {
+            "callerOriginalToken": "0x0600002E",
+            "callerSignature": "RenderStackStructure.Core.RenderResult ImageEffects.BcgStructure.BrightnessContrastGamma::Render(RenderStackStructure.Core.ImageEffectContext)",
+            "ilOffset": 6,
+            "callSignature": "T& modreq(System.Runtime.InteropServices.InAttribute) RenderStackStructure.Core.VolumeValue`1<ImageEffects.BcgStructure.BrightnessContrastGammaSettings>::get_Current()"
+          },
+          {
+            "callerOriginalToken": "0x06000016",
+            "callerSignature": "System.Boolean ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::get_IsEnabled()",
+            "ilOffset": 6,
+            "callSignature": "T& modreq(System.Runtime.InteropServices.InAttribute) RenderStackStructure.Core.VolumeValue`1<ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesSettings>::get_Current()"
+          },
+          {
+            "callerOriginalToken": "0x06000018",
+            "callerSignature": "RenderStackStructure.ImageEffects.ColorCorrectionStructure.RgbCurves ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::get_Curves()",
+            "ilOffset": 6,
+            "callSignature": "T& modreq(System.Runtime.InteropServices.InAttribute) RenderStackStructure.Core.VolumeValue`1<ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesSettings>::get_Current()"
+          },
+          {
+            "callerOriginalToken": "0x06000019",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::.ctor(RenderStackStructure.Core.ImageEffectContext,ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesProfile)",
+            "ilOffset": 141,
+            "callSignature": "T& modreq(System.Runtime.InteropServices.InAttribute) RenderStackStructure.Core.VolumeValue`1<ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesSettings>::get_Current()"
+          },
+          {
+            "callerOriginalToken": "0x0600001B",
+            "callerSignature": "RenderStackStructure.Core.RenderResult ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::Render(RenderStackStructure.Core.ImageEffectContext)",
+            "ilOffset": 66,
+            "callSignature": "T& modreq(System.Runtime.InteropServices.InAttribute) RenderStackStructure.Core.VolumeValue`1<ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesSettings>::get_Current()"
+          },
+          {
+            "callerOriginalToken": "0x0600001C",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::ApplyCurrent()",
+            "ilOffset": 28,
+            "callSignature": "T& modreq(System.Runtime.InteropServices.InAttribute) RenderStackStructure.Core.VolumeValue`1<ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesSettings>::get_Current()"
+          },
+          {
+            "callerOriginalToken": "0x0600001C",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::ApplyCurrent()",
+            "ilOffset": 52,
+            "callSignature": "T& modreq(System.Runtime.InteropServices.InAttribute) RenderStackStructure.Core.VolumeValue`1<ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesSettings>::get_Current()"
+          },
+          {
+            "callerOriginalToken": "0x06000005",
+            "callerSignature": "System.Boolean ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::get_IsEnabled()",
+            "ilOffset": 6,
+            "callSignature": "T& modreq(System.Runtime.InteropServices.InAttribute) RenderStackStructure.Core.VolumeValue`1<ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLutSettings>::get_Current()"
+          },
+          {
+            "callerOriginalToken": "0x06000009",
+            "callerSignature": "RenderStackStructure.Core.RenderResult ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::Render(RenderStackStructure.Core.ImageEffectContext)",
+            "ilOffset": 6,
+            "callSignature": "T& modreq(System.Runtime.InteropServices.InAttribute) RenderStackStructure.Core.VolumeValue`1<ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLutSettings>::get_Current()"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x0",
+          "pointerFileOffset": 122939424,
+          "pointerBytesHex": "0000000000000000"
+        }
+      },
+      {
+        "image": "RenderStack.dll",
+        "originalToken": "0x060019C8",
+        "methodIndex": 124425,
+        "signature": "System.Void RenderStackStructure.Core.VolumeValue`1::set_Baseline(T)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600002B",
+            "callerSignature": "System.Void ImageEffects.BcgStructure.BrightnessContrastGamma::set_IsEnabled(System.Boolean)",
+            "ilOffset": 27,
+            "callSignature": "System.Void RenderStackStructure.Core.VolumeValue`1<ImageEffects.BcgStructure.BrightnessContrastGammaSettings>::set_Baseline(T)"
+          },
+          {
+            "callerOriginalToken": "0x06000017",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::set_IsEnabled(System.Boolean)",
+            "ilOffset": 27,
+            "callSignature": "System.Void RenderStackStructure.Core.VolumeValue`1<ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesSettings>::set_Baseline(T)"
+          },
+          {
+            "callerOriginalToken": "0x06000006",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::set_IsEnabled(System.Boolean)",
+            "ilOffset": 27,
+            "callSignature": "System.Void RenderStackStructure.Core.VolumeValue`1<ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLutSettings>::set_Baseline(T)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x0",
+          "pointerFileOffset": 122939416,
+          "pointerBytesHex": "0000000000000000"
+        }
+      },
+      {
+        "image": "RenderStack.dll",
+        "originalToken": "0x060019D5",
+        "methodIndex": 124438,
+        "signature": "System.Void RenderStackStructure.Core.VolumeValue`1/Normalizer::.ctor(System.Object,System.IntPtr)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600002C",
+            "callerSignature": "System.Void ImageEffects.BcgStructure.BrightnessContrastGamma::.ctor(RenderStackStructure.Core.ImageEffectContext,ImageEffects.BcgStructure.BrightnessContrastGammaProfile)",
+            "ilOffset": 86,
+            "callSignature": "System.Void RenderStackStructure.Core.VolumeValue`1/Normalizer<ImageEffects.BcgStructure.BrightnessContrastGammaSettings>::.ctor(System.Object,System.IntPtr)"
+          },
+          {
+            "callerOriginalToken": "0x06000019",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::.ctor(RenderStackStructure.Core.ImageEffectContext,ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesProfile)",
+            "ilOffset": 113,
+            "callSignature": "System.Void RenderStackStructure.Core.VolumeValue`1/Normalizer<ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesSettings>::.ctor(System.Object,System.IntPtr)"
+          },
+          {
+            "callerOriginalToken": "0x06000007",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::.ctor(ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLutProfile)",
+            "ilOffset": 73,
+            "callSignature": "System.Void RenderStackStructure.Core.VolumeValue`1/Normalizer<ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLutSettings>::.ctor(System.Object,System.IntPtr)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x0",
+          "pointerFileOffset": 122939520,
+          "pointerBytesHex": "0000000000000000"
+        }
+      },
+      {
+        "image": "RenderStack.dll",
+        "originalToken": "0x0600186C",
+        "methodIndex": 124077,
+        "signature": "System.Void RenderStackStructure.Data.ImageEffectProfile`1::.ctor()",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x06000038",
+            "callerSignature": "System.Void ImageEffects.BcgStructure.BrightnessContrastGammaProfile::.ctor()",
+            "ilOffset": 45,
+            "callSignature": "System.Void RenderStackStructure.Data.ImageEffectProfile`1<ImageEffects.BcgStructure.BrightnessContrastGamma>::.ctor()"
+          },
+          {
+            "callerOriginalToken": "0x06000026",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesProfile::.ctor()",
+            "ilOffset": 12,
+            "callSignature": "System.Void RenderStackStructure.Data.ImageEffectProfile`1<ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves>::.ctor()"
+          },
+          {
+            "callerOriginalToken": "0x06000012",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLutProfile::.ctor()",
+            "ilOffset": 23,
+            "callSignature": "System.Void RenderStackStructure.Data.ImageEffectProfile`1<ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut>::.ctor()"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x0",
+          "pointerFileOffset": 122936632,
+          "pointerBytesHex": "0000000000000000"
+        }
+      },
+      {
+        "image": "RenderStack.dll",
+        "originalToken": "0x0600186E",
+        "methodIndex": 124079,
+        "signature": "System.Boolean RenderStackStructure.Data.ImageEffectProfileBase::get_IsEnabled()",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600002C",
+            "callerSignature": "System.Void ImageEffects.BcgStructure.BrightnessContrastGamma::.ctor(RenderStackStructure.Core.ImageEffectContext,ImageEffects.BcgStructure.BrightnessContrastGammaProfile)",
+            "ilOffset": 17,
+            "callSignature": "System.Boolean RenderStackStructure.Data.ImageEffectProfileBase::get_IsEnabled()"
+          },
+          {
+            "callerOriginalToken": "0x06000019",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::.ctor(RenderStackStructure.Core.ImageEffectContext,ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesProfile)",
+            "ilOffset": 40,
+            "callSignature": "System.Boolean RenderStackStructure.Data.ImageEffectProfileBase::get_IsEnabled()"
+          },
+          {
+            "callerOriginalToken": "0x06000007",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::.ctor(ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLutProfile)",
+            "ilOffset": 17,
+            "callSignature": "System.Boolean RenderStackStructure.Data.ImageEffectProfileBase::get_IsEnabled()"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x1806C3750",
+          "pointerFileOffset": 122936648,
+          "pointerBytesHex": "50376c8001000000"
+        }
+      },
+      {
+        "image": "RenderStack.dll",
+        "originalToken": "0x060012A5",
+        "methodIndex": 122598,
+        "signature": "System.Void RenderStackStructure.Utils.RenderStackUtils::SafeDestroy(UnityEngine.Object)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600002D",
+            "callerSignature": "System.Void ImageEffects.BcgStructure.BrightnessContrastGamma::Dispose()",
+            "ilOffset": 17,
+            "callSignature": "System.Void RenderStackStructure.Utils.RenderStackUtils::SafeDestroy(UnityEngine.Object)"
+          },
+          {
+            "callerOriginalToken": "0x0600001A",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::Dispose()",
+            "ilOffset": 17,
+            "callSignature": "System.Void RenderStackStructure.Utils.RenderStackUtils::SafeDestroy(UnityEngine.Object)"
+          },
+          {
+            "callerOriginalToken": "0x0600001A",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::Dispose()",
+            "ilOffset": 28,
+            "callSignature": "System.Void RenderStackStructure.Utils.RenderStackUtils::SafeDestroy(UnityEngine.Object)"
+          },
+          {
+            "callerOriginalToken": "0x06000008",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::Dispose()",
+            "ilOffset": 17,
+            "callSignature": "System.Void RenderStackStructure.Utils.RenderStackUtils::SafeDestroy(UnityEngine.Object)"
+          },
+          {
+            "callerOriginalToken": "0x06000008",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::Dispose()",
+            "ilOffset": 28,
+            "callSignature": "System.Void RenderStackStructure.Utils.RenderStackUtils::SafeDestroy(UnityEngine.Object)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x184B798E0",
+          "pointerFileOffset": 122924800,
+          "pointerBytesHex": "e098b78401000000"
+        }
+      },
+      {
+        "image": "mscorlib.dll",
+        "originalToken": "0x060003F4",
+        "methodIndex": 105017,
+        "signature": "System.Void System.Action::.ctor(System.Object,System.IntPtr)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x06000019",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::.ctor(RenderStackStructure.Core.ImageEffectContext,ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesProfile)",
+            "ilOffset": 169,
+            "callSignature": "System.Void System.Action::.ctor(System.Object,System.IntPtr)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x1806FF400",
+          "pointerFileOffset": 122737336,
+          "pointerBytesHex": "00f46f8001000000"
+        }
+      },
+      {
+        "image": "mscorlib.dll",
+        "originalToken": "0x06001180",
+        "methodIndex": 108485,
+        "signature": "System.Void System.Object::.ctor()",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600002C",
+            "callerSignature": "System.Void ImageEffects.BcgStructure.BrightnessContrastGamma::.ctor(RenderStackStructure.Core.ImageEffectContext,ImageEffects.BcgStructure.BrightnessContrastGammaProfile)",
+            "ilOffset": 1,
+            "callSignature": "System.Void System.Object::.ctor()"
+          },
+          {
+            "callerOriginalToken": "0x06000019",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::.ctor(RenderStackStructure.Core.ImageEffectContext,ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesProfile)",
+            "ilOffset": 24,
+            "callSignature": "System.Void System.Object::.ctor()"
+          },
+          {
+            "callerOriginalToken": "0x06000007",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::.ctor(ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLutProfile)",
+            "ilOffset": 1,
+            "callSignature": "System.Void System.Object::.ctor()"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x1806C2000",
+          "pointerFileOffset": 122765080,
+          "pointerBytesHex": "00206c8001000000"
+        }
+      },
+      {
+        "image": "mscorlib.dll",
+        "originalToken": "0x06000A57",
+        "methodIndex": 106652,
+        "signature": "System.Boolean System.Single::Equals(System.Single)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x06000039",
+            "callerSignature": "System.Boolean ImageEffects.BcgStructure.BrightnessContrastGammaSettings::Equals(ImageEffects.BcgStructure.BrightnessContrastGammaSettings)",
+            "ilOffset": 26,
+            "callSignature": "System.Boolean System.Single::Equals(System.Single)"
+          },
+          {
+            "callerOriginalToken": "0x06000039",
+            "callerSignature": "System.Boolean ImageEffects.BcgStructure.BrightnessContrastGammaSettings::Equals(ImageEffects.BcgStructure.BrightnessContrastGammaSettings)",
+            "ilOffset": 45,
+            "callSignature": "System.Boolean System.Single::Equals(System.Single)"
+          },
+          {
+            "callerOriginalToken": "0x06000039",
+            "callerSignature": "System.Boolean ImageEffects.BcgStructure.BrightnessContrastGammaSettings::Equals(ImageEffects.BcgStructure.BrightnessContrastGammaSettings)",
+            "ilOffset": 64,
+            "callSignature": "System.Boolean System.Single::Equals(System.Single)"
+          },
+          {
+            "callerOriginalToken": "0x06000027",
+            "callerSignature": "System.Boolean ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesSettings::Equals(ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesSettings)",
+            "ilOffset": 45,
+            "callSignature": "System.Boolean System.Single::Equals(System.Single)"
+          },
+          {
+            "callerOriginalToken": "0x06000013",
+            "callerSignature": "System.Boolean ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLutSettings::Equals(ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLutSettings)",
+            "ilOffset": 26,
+            "callSignature": "System.Boolean System.Single::Equals(System.Single)"
+          },
+          {
+            "callerOriginalToken": "0x06000013",
+            "callerSignature": "System.Boolean ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLutSettings::Equals(ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLutSettings)",
+            "ilOffset": 45,
+            "callSignature": "System.Boolean System.Single::Equals(System.Single)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x1847CC540",
+          "pointerFileOffset": 122750416,
+          "pointerBytesHex": "40c57c8401000000"
+        }
+      },
+      {
+        "image": "mscorlib.dll",
+        "originalToken": "0x060002DF",
+        "methodIndex": 104740,
+        "signature": "System.String System.String::Concat(System.String,System.String,System.String)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600000A",
+            "callerSignature": "UnityEngine.Texture3D ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::Convert(UnityEngine.Texture2D)",
+            "ilOffset": 31,
+            "callSignature": "System.String System.String::Concat(System.String,System.String,System.String)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x184592280",
+          "pointerFileOffset": 122735120,
+          "pointerBytesHex": "8022598401000000"
+        }
+      },
+      {
+        "image": "UnityEngine.CoreModule.dll",
+        "originalToken": "0x060001E3",
+        "methodIndex": 149420,
+        "signature": "System.Single UnityEngine.AnimationCurve::Evaluate(System.Single)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600001E",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::UpdateParameters()",
+            "ilOffset": 30,
+            "callSignature": "System.Single UnityEngine.AnimationCurve::Evaluate(System.Single)"
+          },
+          {
+            "callerOriginalToken": "0x0600001E",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::UpdateParameters()",
+            "ilOffset": 55,
+            "callSignature": "System.Single UnityEngine.AnimationCurve::Evaluate(System.Single)"
+          },
+          {
+            "callerOriginalToken": "0x0600001E",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::UpdateParameters()",
+            "ilOffset": 80,
+            "callSignature": "System.Single UnityEngine.AnimationCurve::Evaluate(System.Single)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x1854934D0",
+          "pointerFileOffset": 123315376,
+          "pointerBytesHex": "d034498501000000"
+        }
+      },
+      {
+        "image": "UnityEngine.CoreModule.dll",
+        "originalToken": "0x060001F0",
+        "methodIndex": 149433,
+        "signature": "UnityEngine.AnimationCurve UnityEngine.AnimationCurve::Linear(System.Single,System.Single,System.Single,System.Single)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x06000512",
+            "callerSignature": "RenderStackStructure.ImageEffects.ColorCorrectionStructure.RgbCurves RenderStackStructure.ImageEffects.ColorCorrectionStructure.RgbCurves::get_Linear()",
+            "ilOffset": 20,
+            "callSignature": "UnityEngine.AnimationCurve UnityEngine.AnimationCurve::Linear(System.Single,System.Single,System.Single,System.Single)"
+          },
+          {
+            "callerOriginalToken": "0x06000512",
+            "callerSignature": "RenderStackStructure.ImageEffects.ColorCorrectionStructure.RgbCurves RenderStackStructure.ImageEffects.ColorCorrectionStructure.RgbCurves::get_Linear()",
+            "ilOffset": 45,
+            "callSignature": "UnityEngine.AnimationCurve UnityEngine.AnimationCurve::Linear(System.Single,System.Single,System.Single,System.Single)"
+          },
+          {
+            "callerOriginalToken": "0x06000512",
+            "callerSignature": "RenderStackStructure.ImageEffects.ColorCorrectionStructure.RgbCurves RenderStackStructure.ImageEffects.ColorCorrectionStructure.RgbCurves::get_Linear()",
+            "ilOffset": 70,
+            "callSignature": "UnityEngine.AnimationCurve UnityEngine.AnimationCurve::Linear(System.Single,System.Single,System.Single,System.Single)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x185493E20",
+          "pointerFileOffset": 123315480,
+          "pointerBytesHex": "203e498501000000"
+        }
+      },
+      {
+        "image": "UnityEngine.CoreModule.dll",
+        "originalToken": "0x06000AC4",
+        "methodIndex": 151693,
+        "signature": "System.Void UnityEngine.Color::.ctor(System.Single,System.Single,System.Single,System.Single)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600001E",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::UpdateParameters()",
+            "ilOffset": 110,
+            "callSignature": "System.Void UnityEngine.Color::.ctor(System.Single,System.Single,System.Single,System.Single)"
+          },
+          {
+            "callerOriginalToken": "0x0600001E",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::UpdateParameters()",
+            "ilOffset": 144,
+            "callSignature": "System.Void UnityEngine.Color::.ctor(System.Single,System.Single,System.Single,System.Single)"
+          },
+          {
+            "callerOriginalToken": "0x0600001E",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::UpdateParameters()",
+            "ilOffset": 178,
+            "callSignature": "System.Void UnityEngine.Color::.ctor(System.Single,System.Single,System.Single,System.Single)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x1806E3210",
+          "pointerFileOffset": 123333560,
+          "pointerBytesHex": "10326e8001000000"
+        }
+      },
+      {
+        "image": "UnityEngine.CoreModule.dll",
+        "originalToken": "0x06000387",
+        "methodIndex": 149840,
+        "signature": "System.Void UnityEngine.Debug::LogWarning(System.Object)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600000A",
+            "callerSignature": "UnityEngine.Texture3D ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::Convert(UnityEngine.Texture2D)",
+            "ilOffset": 36,
+            "callSignature": "System.Void UnityEngine.Debug::LogWarning(System.Object)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x1854A2EA0",
+          "pointerFileOffset": 123318736,
+          "pointerBytesHex": "a02e4a8501000000"
+        }
+      },
+      {
+        "image": "UnityEngine.CoreModule.dll",
+        "originalToken": "0x060006C8",
+        "methodIndex": 150673,
+        "signature": "System.Void UnityEngine.Material::.ctor(UnityEngine.Shader)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600002C",
+            "callerSignature": "System.Void ImageEffects.BcgStructure.BrightnessContrastGamma::.ctor(RenderStackStructure.Core.ImageEffectContext,ImageEffects.BcgStructure.BrightnessContrastGammaProfile)",
+            "ilOffset": 114,
+            "callSignature": "System.Void UnityEngine.Material::.ctor(UnityEngine.Shader)"
+          },
+          {
+            "callerOriginalToken": "0x06000019",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::.ctor(RenderStackStructure.Core.ImageEffectContext,ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesProfile)",
+            "ilOffset": 186,
+            "callSignature": "System.Void UnityEngine.Material::.ctor(UnityEngine.Shader)"
+          },
+          {
+            "callerOriginalToken": "0x06000007",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::.ctor(ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLutProfile)",
+            "ilOffset": 101,
+            "callSignature": "System.Void UnityEngine.Material::.ctor(UnityEngine.Shader)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x1854C1170",
+          "pointerFileOffset": 123325400,
+          "pointerBytesHex": "70114c8501000000"
+        }
+      },
+      {
+        "image": "UnityEngine.CoreModule.dll",
+        "originalToken": "0x060006DF",
+        "methodIndex": 150696,
+        "signature": "System.Void UnityEngine.Material::DisableKeyword(System.String)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x06000007",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::.ctor(ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLutProfile)",
+            "ilOffset": 155,
+            "callSignature": "System.Void UnityEngine.Material::DisableKeyword(System.String)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x1854C2300",
+          "pointerFileOffset": 123325584,
+          "pointerBytesHex": "00234c8501000000"
+        }
+      },
+      {
+        "image": "UnityEngine.CoreModule.dll",
+        "originalToken": "0x060006DE",
+        "methodIndex": 150695,
+        "signature": "System.Void UnityEngine.Material::EnableKeyword(System.String)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x06000007",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::.ctor(ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLutProfile)",
+            "ilOffset": 139,
+            "callSignature": "System.Void UnityEngine.Material::EnableKeyword(System.String)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x1854C2150",
+          "pointerFileOffset": 123325576,
+          "pointerBytesHex": "50214c8501000000"
+        }
+      },
+      {
+        "image": "UnityEngine.CoreModule.dll",
+        "originalToken": "0x06000704",
+        "methodIndex": 150733,
+        "signature": "System.Void UnityEngine.Material::SetFloat(System.Int32,System.Single)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600001B",
+            "callerSignature": "RenderStackStructure.Core.RenderResult ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::Render(RenderStackStructure.Core.ImageEffectContext)",
+            "ilOffset": 76,
+            "callSignature": "System.Void UnityEngine.Material::SetFloat(System.Int32,System.Single)"
+          },
+          {
+            "callerOriginalToken": "0x06000009",
+            "callerSignature": "RenderStackStructure.Core.RenderResult ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::Render(RenderStackStructure.Core.ImageEffectContext)",
+            "ilOffset": 47,
+            "callSignature": "System.Void UnityEngine.Material::SetFloat(System.Int32,System.Single)"
+          },
+          {
+            "callerOriginalToken": "0x06000009",
+            "callerSignature": "RenderStackStructure.Core.RenderResult ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::Render(RenderStackStructure.Core.ImageEffectContext)",
+            "ilOffset": 75,
+            "callSignature": "System.Void UnityEngine.Material::SetFloat(System.Int32,System.Single)"
+          },
+          {
+            "callerOriginalToken": "0x06000009",
+            "callerSignature": "RenderStackStructure.Core.RenderResult ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::Render(RenderStackStructure.Core.ImageEffectContext)",
+            "ilOffset": 119,
+            "callSignature": "System.Void UnityEngine.Material::SetFloat(System.Int32,System.Single)"
+          },
+          {
+            "callerOriginalToken": "0x06000009",
+            "callerSignature": "RenderStackStructure.Core.RenderResult ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::Render(RenderStackStructure.Core.ImageEffectContext)",
+            "ilOffset": 141,
+            "callSignature": "System.Void UnityEngine.Material::SetFloat(System.Int32,System.Single)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x1854C48E0",
+          "pointerFileOffset": 123325880,
+          "pointerBytesHex": "e0484c8501000000"
+        }
+      },
+      {
+        "image": "UnityEngine.CoreModule.dll",
+        "originalToken": "0x0600070C",
+        "methodIndex": 150741,
+        "signature": "System.Void UnityEngine.Material::SetTexture(System.Int32,UnityEngine.Texture)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600001B",
+            "callerSignature": "RenderStackStructure.Core.RenderResult ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::Render(RenderStackStructure.Core.ImageEffectContext)",
+            "ilOffset": 44,
+            "callSignature": "System.Void UnityEngine.Material::SetTexture(System.Int32,UnityEngine.Texture)"
+          },
+          {
+            "callerOriginalToken": "0x06000009",
+            "callerSignature": "RenderStackStructure.Core.RenderResult ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::Render(RenderStackStructure.Core.ImageEffectContext)",
+            "ilOffset": 97,
+            "callSignature": "System.Void UnityEngine.Material::SetTexture(System.Int32,UnityEngine.Texture)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x1854C4F20",
+          "pointerFileOffset": 123325944,
+          "pointerBytesHex": "204f4c8501000000"
+        }
+      },
+      {
+        "image": "UnityEngine.CoreModule.dll",
+        "originalToken": "0x06000708",
+        "methodIndex": 150737,
+        "signature": "System.Void UnityEngine.Material::SetVector(System.Int32,UnityEngine.Vector4)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600002E",
+            "callerSignature": "RenderStackStructure.Core.RenderResult ImageEffects.BcgStructure.BrightnessContrastGamma::Render(RenderStackStructure.Core.ImageEffectContext)",
+            "ilOffset": 81,
+            "callSignature": "System.Void UnityEngine.Material::SetVector(System.Int32,UnityEngine.Vector4)"
+          },
+          {
+            "callerOriginalToken": "0x0600002E",
+            "callerSignature": "RenderStackStructure.Core.RenderResult ImageEffects.BcgStructure.BrightnessContrastGamma::Render(RenderStackStructure.Core.ImageEffectContext)",
+            "ilOffset": 140,
+            "callSignature": "System.Void UnityEngine.Material::SetVector(System.Int32,UnityEngine.Vector4)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x1854C4BD0",
+          "pointerFileOffset": 123325912,
+          "pointerBytesHex": "d04b4c8501000000"
+        }
+      },
+      {
+        "image": "UnityEngine.CoreModule.dll",
+        "originalToken": "0x06000C0B",
+        "methodIndex": 152020,
+        "signature": "System.Single UnityEngine.Mathf::Clamp(System.Single,System.Single,System.Single)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600003A",
+            "callerSignature": "System.Void ImageEffects.BcgStructure.BrightnessContrastGammaSettings::Normalize(ImageEffects.BcgStructure.BrightnessContrastGammaSettings&)",
+            "ilOffset": 17,
+            "callSignature": "System.Single UnityEngine.Mathf::Clamp(System.Single,System.Single,System.Single)"
+          },
+          {
+            "callerOriginalToken": "0x0600003A",
+            "callerSignature": "System.Void ImageEffects.BcgStructure.BrightnessContrastGammaSettings::Normalize(ImageEffects.BcgStructure.BrightnessContrastGammaSettings&)",
+            "ilOffset": 44,
+            "callSignature": "System.Single UnityEngine.Mathf::Clamp(System.Single,System.Single,System.Single)"
+          },
+          {
+            "callerOriginalToken": "0x0600003A",
+            "callerSignature": "System.Void ImageEffects.BcgStructure.BrightnessContrastGammaSettings::Normalize(ImageEffects.BcgStructure.BrightnessContrastGammaSettings&)",
+            "ilOffset": 71,
+            "callSignature": "System.Single UnityEngine.Mathf::Clamp(System.Single,System.Single,System.Single)"
+          },
+          {
+            "callerOriginalToken": "0x06000028",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesSettings::Normalize(ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesSettings&)",
+            "ilOffset": 17,
+            "callSignature": "System.Single UnityEngine.Mathf::Clamp(System.Single,System.Single,System.Single)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x1854F3550",
+          "pointerFileOffset": 123336176,
+          "pointerBytesHex": "50354f8501000000"
+        }
+      },
+      {
+        "image": "UnityEngine.CoreModule.dll",
+        "originalToken": "0x06000C0D",
+        "methodIndex": 152022,
+        "signature": "System.Single UnityEngine.Mathf::Clamp01(System.Single)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600001E",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::UpdateParameters()",
+            "ilOffset": 35,
+            "callSignature": "System.Single UnityEngine.Mathf::Clamp01(System.Single)"
+          },
+          {
+            "callerOriginalToken": "0x0600001E",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::UpdateParameters()",
+            "ilOffset": 60,
+            "callSignature": "System.Single UnityEngine.Mathf::Clamp01(System.Single)"
+          },
+          {
+            "callerOriginalToken": "0x0600001E",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::UpdateParameters()",
+            "ilOffset": 85,
+            "callSignature": "System.Single UnityEngine.Mathf::Clamp01(System.Single)"
+          },
+          {
+            "callerOriginalToken": "0x06000014",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLutSettings::Normalize(ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLutSettings&)",
+            "ilOffset": 29,
+            "callSignature": "System.Single UnityEngine.Mathf::Clamp01(System.Single)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x1854F3570",
+          "pointerFileOffset": 123336192,
+          "pointerBytesHex": "70354f8501000000"
+        }
+      },
+      {
+        "image": "UnityEngine.CoreModule.dll",
+        "originalToken": "0x06000C08",
+        "methodIndex": 152017,
+        "signature": "System.Int32 UnityEngine.Mathf::FloorToInt(System.Single)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600000B",
+            "callerSignature": "System.Boolean ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::ValidDimensions(UnityEngine.Texture2D)",
+            "ilOffset": 26,
+            "callSignature": "System.Int32 UnityEngine.Mathf::FloorToInt(System.Single)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x1854F3470",
+          "pointerFileOffset": 123336152,
+          "pointerBytesHex": "70344f8501000000"
+        }
+      },
+      {
+        "image": "UnityEngine.CoreModule.dll",
+        "originalToken": "0x06000BFB",
+        "methodIndex": 152004,
+        "signature": "System.Single UnityEngine.Mathf::Max(System.Single,System.Single)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x06000014",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLutSettings::Normalize(ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLutSettings&)",
+            "ilOffset": 12,
+            "callSignature": "System.Single UnityEngine.Mathf::Max(System.Single,System.Single)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x1806E3250",
+          "pointerFileOffset": 123336048,
+          "pointerBytesHex": "50326e8001000000"
+        }
+      },
+      {
+        "image": "UnityEngine.CoreModule.dll",
+        "originalToken": "0x06000BF4",
+        "methodIndex": 151997,
+        "signature": "System.Single UnityEngine.Mathf::Sqrt(System.Single)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600000B",
+            "callerSignature": "System.Boolean ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::ValidDimensions(UnityEngine.Texture2D)",
+            "ilOffset": 21,
+            "callSignature": "System.Single UnityEngine.Mathf::Sqrt(System.Single)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x1854F2F20",
+          "pointerFileOffset": 123335992,
+          "pointerBytesHex": "202f4f8501000000"
+        }
+      },
+      {
+        "image": "UnityEngine.CoreModule.dll",
+        "originalToken": "0x06000EF1",
+        "methodIndex": 152762,
+        "signature": "System.String UnityEngine.Object::get_name()",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600000A",
+            "callerSignature": "UnityEngine.Texture3D ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::Convert(UnityEngine.Texture2D)",
+            "ilOffset": 21,
+            "callSignature": "System.String UnityEngine.Object::get_name()"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x180819760",
+          "pointerFileOffset": 123342112,
+          "pointerBytesHex": "6097818001000000"
+        }
+      },
+      {
+        "image": "UnityEngine.CoreModule.dll",
+        "originalToken": "0x06000EEC",
+        "methodIndex": 152757,
+        "signature": "System.Boolean UnityEngine.Object::op_Implicit(UnityEngine.Object)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600000B",
+            "callerSignature": "System.Boolean ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::ValidDimensions(UnityEngine.Texture2D)",
+            "ilOffset": 1,
+            "callSignature": "System.Boolean UnityEngine.Object::op_Implicit(UnityEngine.Object)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x18550A370",
+          "pointerFileOffset": 123342072,
+          "pointerBytesHex": "70a3508501000000"
+        }
+      },
+      {
+        "image": "UnityEngine.CoreModule.dll",
+        "originalToken": "0x06000EF2",
+        "methodIndex": 152763,
+        "signature": "System.Void UnityEngine.Object::set_name(System.String)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x06000019",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::.ctor(RenderStackStructure.Core.ImageEffectContext,ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesProfile)",
+            "ilOffset": 217,
+            "callSignature": "System.Void UnityEngine.Object::set_name(System.String)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x18550A500",
+          "pointerFileOffset": 123342120,
+          "pointerBytesHex": "00a5508501000000"
+        }
+      },
+      {
+        "image": "UnityEngine.CoreModule.dll",
+        "originalToken": "0x0600153B",
+        "methodIndex": 154372,
+        "signature": "System.Void UnityEngine.Rendering.CommandBuffer::Blit(UnityEngine.Texture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600002E",
+            "callerSignature": "RenderStackStructure.Core.RenderResult ImageEffects.BcgStructure.BrightnessContrastGamma::Render(RenderStackStructure.Core.ImageEffectContext)",
+            "ilOffset": 174,
+            "callSignature": "System.Void UnityEngine.Rendering.CommandBuffer::Blit(UnityEngine.Texture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material)"
+          },
+          {
+            "callerOriginalToken": "0x0600001B",
+            "callerSignature": "RenderStackStructure.Core.RenderResult ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::Render(RenderStackStructure.Core.ImageEffectContext)",
+            "ilOffset": 110,
+            "callSignature": "System.Void UnityEngine.Rendering.CommandBuffer::Blit(UnityEngine.Texture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material)"
+          },
+          {
+            "callerOriginalToken": "0x06000009",
+            "callerSignature": "RenderStackStructure.Core.RenderResult ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::Render(RenderStackStructure.Core.ImageEffectContext)",
+            "ilOffset": 175,
+            "callSignature": "System.Void UnityEngine.Rendering.CommandBuffer::Blit(UnityEngine.Texture,UnityEngine.Rendering.RenderTargetIdentifier,UnityEngine.Material)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x185546580",
+          "pointerFileOffset": 123354992,
+          "pointerBytesHex": "8065548501000000"
+        }
+      },
+      {
+        "image": "UnityEngine.CoreModule.dll",
+        "originalToken": "0x06001471",
+        "methodIndex": 154170,
+        "signature": "System.Void UnityEngine.Rendering.RenderTargetIdentifier::.ctor(UnityEngine.Texture)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600002E",
+            "callerSignature": "RenderStackStructure.Core.RenderResult ImageEffects.BcgStructure.BrightnessContrastGamma::Render(RenderStackStructure.Core.ImageEffectContext)",
+            "ilOffset": 163,
+            "callSignature": "System.Void UnityEngine.Rendering.RenderTargetIdentifier::.ctor(UnityEngine.Texture)"
+          },
+          {
+            "callerOriginalToken": "0x0600001B",
+            "callerSignature": "RenderStackStructure.Core.RenderResult ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::Render(RenderStackStructure.Core.ImageEffectContext)",
+            "ilOffset": 99,
+            "callSignature": "System.Void UnityEngine.Rendering.RenderTargetIdentifier::.ctor(UnityEngine.Texture)"
+          },
+          {
+            "callerOriginalToken": "0x06000009",
+            "callerSignature": "RenderStackStructure.Core.RenderResult ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::Render(RenderStackStructure.Core.ImageEffectContext)",
+            "ilOffset": 164,
+            "callSignature": "System.Void UnityEngine.Rendering.RenderTargetIdentifier::.ctor(UnityEngine.Texture)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x185539700",
+          "pointerFileOffset": 123353376,
+          "pointerBytesHex": "0097538501000000"
+        }
+      },
+      {
+        "image": "UnityEngine.CoreModule.dll",
+        "originalToken": "0x06000693",
+        "methodIndex": 150620,
+        "signature": "System.Int32 UnityEngine.Shader::PropertyToID(System.String)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600002F",
+            "callerSignature": "System.Void ImageEffects.BcgStructure.BrightnessContrastGamma::.cctor()",
+            "ilOffset": 5,
+            "callSignature": "System.Int32 UnityEngine.Shader::PropertyToID(System.String)"
+          },
+          {
+            "callerOriginalToken": "0x0600002F",
+            "callerSignature": "System.Void ImageEffects.BcgStructure.BrightnessContrastGamma::.cctor()",
+            "ilOffset": 20,
+            "callSignature": "System.Int32 UnityEngine.Shader::PropertyToID(System.String)"
+          },
+          {
+            "callerOriginalToken": "0x0600001F",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::.cctor()",
+            "ilOffset": 5,
+            "callSignature": "System.Int32 UnityEngine.Shader::PropertyToID(System.String)"
+          },
+          {
+            "callerOriginalToken": "0x0600001F",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::.cctor()",
+            "ilOffset": 20,
+            "callSignature": "System.Int32 UnityEngine.Shader::PropertyToID(System.String)"
+          },
+          {
+            "callerOriginalToken": "0x0600000C",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::.cctor()",
+            "ilOffset": 5,
+            "callSignature": "System.Int32 UnityEngine.Shader::PropertyToID(System.String)"
+          },
+          {
+            "callerOriginalToken": "0x0600000C",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::.cctor()",
+            "ilOffset": 20,
+            "callSignature": "System.Int32 UnityEngine.Shader::PropertyToID(System.String)"
+          },
+          {
+            "callerOriginalToken": "0x0600000C",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::.cctor()",
+            "ilOffset": 35,
+            "callSignature": "System.Int32 UnityEngine.Shader::PropertyToID(System.String)"
+          },
+          {
+            "callerOriginalToken": "0x0600000C",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::.cctor()",
+            "ilOffset": 50,
+            "callSignature": "System.Int32 UnityEngine.Shader::PropertyToID(System.String)"
+          },
+          {
+            "callerOriginalToken": "0x0600000C",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::.cctor()",
+            "ilOffset": 65,
+            "callSignature": "System.Int32 UnityEngine.Shader::PropertyToID(System.String)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x1854BF930",
+          "pointerFileOffset": 123324976,
+          "pointerBytesHex": "30f94b8501000000"
+        }
+      },
+      {
+        "image": "UnityEngine.CoreModule.dll",
+        "originalToken": "0x060008CE",
+        "methodIndex": 151191,
+        "signature": "System.Int32 UnityEngine.Texture::get_height()",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600001E",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::UpdateParameters()",
+            "ilOffset": 224,
+            "callSignature": "System.Int32 UnityEngine.Texture::get_height()"
+          },
+          {
+            "callerOriginalToken": "0x0600000A",
+            "callerSignature": "UnityEngine.Texture3D ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::Convert(UnityEngine.Texture2D)",
+            "ilOffset": 1,
+            "callSignature": "System.Int32 UnityEngine.Texture::get_height()"
+          },
+          {
+            "callerOriginalToken": "0x0600000B",
+            "callerSignature": "System.Boolean ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::ValidDimensions(UnityEngine.Texture2D)",
+            "ilOffset": 9,
+            "callSignature": "System.Int32 UnityEngine.Texture::get_height()"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x1854D6050",
+          "pointerFileOffset": 123329544,
+          "pointerBytesHex": "50604d8501000000"
+        }
+      },
+      {
+        "image": "UnityEngine.CoreModule.dll",
+        "originalToken": "0x060008CC",
+        "methodIndex": 151189,
+        "signature": "System.Int32 UnityEngine.Texture::get_width()",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600001E",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::UpdateParameters()",
+            "ilOffset": 217,
+            "callSignature": "System.Int32 UnityEngine.Texture::get_width()"
+          },
+          {
+            "callerOriginalToken": "0x06000009",
+            "callerSignature": "RenderStackStructure.Core.RenderResult ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::Render(RenderStackStructure.Core.ImageEffectContext)",
+            "ilOffset": 23,
+            "callSignature": "System.Int32 UnityEngine.Texture::get_width()"
+          },
+          {
+            "callerOriginalToken": "0x0600000B",
+            "callerSignature": "System.Boolean ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::ValidDimensions(UnityEngine.Texture2D)",
+            "ilOffset": 15,
+            "callSignature": "System.Int32 UnityEngine.Texture::get_width()"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x1854D5F90",
+          "pointerFileOffset": 123329528,
+          "pointerBytesHex": "905f4d8501000000"
+        }
+      },
+      {
+        "image": "UnityEngine.CoreModule.dll",
+        "originalToken": "0x060008D4",
+        "methodIndex": 151197,
+        "signature": "System.Void UnityEngine.Texture::set_wrapMode(UnityEngine.TextureWrapMode)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x06000019",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::.ctor(RenderStackStructure.Core.ImageEffectContext,ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesProfile)",
+            "ilOffset": 224,
+            "callSignature": "System.Void UnityEngine.Texture::set_wrapMode(UnityEngine.TextureWrapMode)"
+          },
+          {
+            "callerOriginalToken": "0x0600000A",
+            "callerSignature": "UnityEngine.Texture3D ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::Convert(UnityEngine.Texture2D)",
+            "ilOffset": 157,
+            "callSignature": "System.Void UnityEngine.Texture::set_wrapMode(UnityEngine.TextureWrapMode)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x1854D6410",
+          "pointerFileOffset": 123329592,
+          "pointerBytesHex": "10644d8501000000"
+        }
+      },
+      {
+        "image": "UnityEngine.CoreModule.dll",
+        "originalToken": "0x06000931",
+        "methodIndex": 151290,
+        "signature": "System.Void UnityEngine.Texture2D::.ctor(System.Int32,System.Int32,UnityEngine.TextureFormat,System.Boolean,System.Boolean)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x06000019",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::.ctor(RenderStackStructure.Core.ImageEffectContext,ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurvesProfile)",
+            "ilOffset": 205,
+            "callSignature": "System.Void UnityEngine.Texture2D::.ctor(System.Int32,System.Int32,UnityEngine.TextureFormat,System.Boolean,System.Boolean)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x1854DA210",
+          "pointerFileOffset": 123330336,
+          "pointerBytesHex": "10a24d8501000000"
+        }
+      },
+      {
+        "image": "UnityEngine.CoreModule.dll",
+        "originalToken": "0x0600093C",
+        "methodIndex": 151301,
+        "signature": "System.Void UnityEngine.Texture2D::Apply(System.Boolean,System.Boolean)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600001E",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::UpdateParameters()",
+            "ilOffset": 249,
+            "callSignature": "System.Void UnityEngine.Texture2D::Apply(System.Boolean,System.Boolean)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x1854DAB50",
+          "pointerFileOffset": 123330424,
+          "pointerBytesHex": "50ab4d8501000000"
+        }
+      },
+      {
+        "image": "UnityEngine.CoreModule.dll",
+        "originalToken": "0x06000946",
+        "methodIndex": 151311,
+        "signature": "UnityEngine.Color[] UnityEngine.Texture2D::GetPixels()",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600000A",
+            "callerSignature": "UnityEngine.Texture3D ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::Convert(UnityEngine.Texture2D)",
+            "ilOffset": 44,
+            "callSignature": "UnityEngine.Color[] UnityEngine.Texture2D::GetPixels()"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x1854DAFD0",
+          "pointerFileOffset": 123330504,
+          "pointerBytesHex": "d0af4d8501000000"
+        }
+      },
+      {
+        "image": "UnityEngine.CoreModule.dll",
+        "originalToken": "0x06000936",
+        "methodIndex": 151295,
+        "signature": "System.Void UnityEngine.Texture2D::SetPixels(System.Int32,System.Int32,System.Int32,System.Int32,UnityEngine.Color[],System.Int32)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600001E",
+            "callerSignature": "System.Void ImageEffects.ColorCorrectionCurvesStructure.ColorCorrectionCurves::UpdateParameters()",
+            "ilOffset": 236,
+            "callSignature": "System.Void UnityEngine.Texture2D::SetPixels(System.Int32,System.Int32,System.Int32,System.Int32,UnityEngine.Color[],System.Int32)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x1854DA7C0",
+          "pointerFileOffset": 123330376,
+          "pointerBytesHex": "c0a74d8501000000"
+        }
+      },
+      {
+        "image": "UnityEngine.CoreModule.dll",
+        "originalToken": "0x06000987",
+        "methodIndex": 151376,
+        "signature": "System.Void UnityEngine.Texture3D::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.TextureFormat,System.Boolean)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600000A",
+            "callerSignature": "UnityEngine.Texture3D ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::Convert(UnityEngine.Texture2D)",
+            "ilOffset": 150,
+            "callSignature": "System.Void UnityEngine.Texture3D::.ctor(System.Int32,System.Int32,System.Int32,UnityEngine.TextureFormat,System.Boolean)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x1854DDA20",
+          "pointerFileOffset": 123331024,
+          "pointerBytesHex": "20da4d8501000000"
+        }
+      },
+      {
+        "image": "UnityEngine.CoreModule.dll",
+        "originalToken": "0x0600098A",
+        "methodIndex": 151379,
+        "signature": "System.Void UnityEngine.Texture3D::Apply(System.Boolean,System.Boolean)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600000A",
+            "callerSignature": "UnityEngine.Texture3D ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::Convert(UnityEngine.Texture2D)",
+            "ilOffset": 172,
+            "callSignature": "System.Void UnityEngine.Texture3D::Apply(System.Boolean,System.Boolean)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x1854DDC80",
+          "pointerFileOffset": 123331048,
+          "pointerBytesHex": "80dc4d8501000000"
+        }
+      },
+      {
+        "image": "UnityEngine.CoreModule.dll",
+        "originalToken": "0x0600097D",
+        "methodIndex": 151366,
+        "signature": "System.Void UnityEngine.Texture3D::SetPixels(UnityEngine.Color[])",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600000A",
+            "callerSignature": "UnityEngine.Texture3D ImageEffects.ColorCorrectionLutStructure.ColorCorrectionLut::Convert(UnityEngine.Texture2D)",
+            "ilOffset": 164,
+            "callSignature": "System.Void UnityEngine.Texture3D::SetPixels(UnityEngine.Color[])"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x1854DD0A0",
+          "pointerFileOffset": 123330944,
+          "pointerBytesHex": "a0d04d8501000000"
+        }
+      },
+      {
+        "image": "UnityEngine.CoreModule.dll",
+        "originalToken": "0x06000C84",
+        "methodIndex": 152141,
+        "signature": "System.Void UnityEngine.Vector4::.ctor(System.Single,System.Single,System.Single,System.Single)",
+        "sourceCalls": [
+          {
+            "callerOriginalToken": "0x0600002E",
+            "callerSignature": "RenderStackStructure.Core.RenderResult ImageEffects.BcgStructure.BrightnessContrastGamma::Render(RenderStackStructure.Core.ImageEffectContext)",
+            "ilOffset": 76,
+            "callSignature": "System.Void UnityEngine.Vector4::.ctor(System.Single,System.Single,System.Single,System.Single)"
+          },
+          {
+            "callerOriginalToken": "0x0600002E",
+            "callerSignature": "RenderStackStructure.Core.RenderResult ImageEffects.BcgStructure.BrightnessContrastGamma::Render(RenderStackStructure.Core.ImageEffectContext)",
+            "ilOffset": 135,
+            "callSignature": "System.Void UnityEngine.Vector4::.ctor(System.Single,System.Single,System.Single,System.Single)"
+          }
+        ],
+        "nativeEntry": {
+          "va": "0x1806E3210",
+          "pointerFileOffset": 123337144,
+          "pointerBytesHex": "10326e8001000000"
+        }
+      }
+    ],
+    "scope": "Every method reference in actual color-correction IL resolves to an independently inspected original SDK/game API with exact token/image/owner/signature/instance shape/type and method generic constraints. Engine/BCL/native implementations and fixture ABI/behavior equivalence are not claimed.",
+    "nativeEvidence": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-color-correction-native.json",
+      "bytes": 4335506,
+      "sha256": "50ac73806f8a319317fc0db7cc4b0c37679b3a17e382be672ae50edad6c54f64"
+    },
+    "reader": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-color-correction\\final\\read-required-apis.ps1",
+      "bytes": 9556,
+      "sha256": "2f585dc99bee84900d392d29158480aebe84caa52fef97b0135a5aaa9a406270"
+    },
+    "inputs": [
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_color_correction_dependencies.py",
+        "bytes": 20626,
+        "sha256": "30c7d1df1b102c5ac7a487d1a370b6c64f95fb5ed03cd0b212d47885a39a26d5"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Mono.Cecil.dll",
+        "bytes": 361472,
+        "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackColorCorrection\\Release\\net9.0\\GameAssembly.RenderStackColorCorrection.Verification.dll",
+        "bytes": 80384,
+        "sha256": "47f1ae8cb98bd815a79592f7c405010203ba48f8b9abd47a148241d26fea9d99"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-color-correction-native.json",
+        "bytes": 4335506,
+        "sha256": "50ac73806f8a319317fc0db7cc4b0c37679b3a17e382be672ae50edad6c54f64"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\RenderStack.dll",
+        "bytes": 1561600,
+        "sha256": "fea0d755453c440ec23db5a812fc2c98a39b5ebb2c04ffbf00547992ad81b071"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.CoreModule.dll",
+        "bytes": 1260544,
+        "sha256": "a122f983d2e52a2a9c2ed2c30aabdf307680974a3fc27cc5b615165fa1bcf9b9"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\mscorlib.dll",
+        "bytes": 2716160,
+        "sha256": "34ee0ae93fc7796ea8e0f5f585561d2e03d67c1e098914bc3dddb11b47c052c2"
+      }
+    ]
+  },
+  "mutationGuards": {
+    "status": "passed",
+    "guards": [
+      "BeforeFieldInit",
+      "type logical token",
+      "method token association",
+      "method flags",
+      "field token association",
+      "exact compiler type alias",
+      "exact compiler field alias",
+      "profile generic parent",
+      "interface owner",
+      "ref parameter flags",
+      "constant exact bits",
+      "implicit cctor extra operation",
+      "implicit cctor fake Token",
+      "profile default/base order",
+      "curve allocation/dirty order",
+      "property token association",
+      "return flags",
+      "source original RVA",
+      "source field offset",
+      "LUT flatten orientation",
+      "curve dirty clear ordering",
+      "BCG current receiver",
+      "static property literal",
+      "profile default",
+      "prior leaf provenance",
+      "canonical ICALL API identity",
+      "ICALL shared lazy cache",
+      "native CFG entry ownership",
+      "raw native constant range",
+      "original field registration layout",
+      "original scalar default value",
+      "public/internal texture bridge",
+      "invented SDK API",
+      "SDK method flags",
+      "missing actual SDK call owner",
+      "consumed artifact identity"
+    ],
+    "scope": "Every negative uses an independent fresh in-memory copy or separate temporary API JSON. Original module/source/contracts/current evidence are never mutated."
+  },
+  "currentRawRangesChecked": 5826,
+  "generatedInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_color_correction.py",
+      "bytes": 45765,
+      "sha256": "544fb9068d445ee9206562ea06b7d6c7d2a3ff485352a10cc162417f11d99991"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
+      "bytes": 2359,
+      "sha256": "173bbdfa15b389ef4ac6375a476c68115abd338a390ca2b357982f01234a638d"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm\\GlobalMetadata.cpp",
+      "bytes": 85355,
+      "sha256": "903b8b4c24cf3499b32b082e6a1ae6369e40e6afc33861d0669f0f3711fc7df8"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-class-internals.h",
+      "bytes": 23078,
+      "sha256": "199634e996c4a65856b8bd232f0c5209f05c51be83274b5d511ccc3fe5231fef"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-metadata.h",
+      "bytes": 4213,
+      "sha256": "490425d72fb6ee00078a7c1b9ca75b60104144066e8618eb7083d7917324866e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-color-correction\\native\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-color-correction\\native\\no-return-helper\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-color-correction\\native\\numeric-boundary\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\BepInEx\\core\\Iced.dll",
+      "bytes": 1896448,
+      "sha256": "f058c01321b4cdfc9b9151879e88e59571c8d0ba176fbcf95bc936a8f3d073ed"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-color-correction\\native\\support\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-color-correction\\native\\engine-wrappers\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm-utils\\BlobReader.cpp",
+      "bytes": 7319,
+      "sha256": "a0b64251e2ff1136f3fadc3cb2819858f4d6eccc5edf132ac92115bf4b3d0033"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\utils\\MemoryRead.cpp",
+      "bytes": 1766,
+      "sha256": "a5aa927b0583f3851875cc569ce80f6cd8a6cd58293f1833c4ac8c3817a75706"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_buffers_recovery.py",
+      "bytes": 16306,
+      "sha256": "4a5718837982f0d682179c2302fb8893469b3656b24752b642e440992cc7ffb0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_pool_tools_behavior.py",
+      "bytes": 16926,
+      "sha256": "58ecc063ba8f206bd326da380c2cbfe3b00037fab67738aa17bfd139d3e0e23d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_runtime_startup.py",
+      "bytes": 22186,
+      "sha256": "b43b645c2ff40f529ff0d3248c02236fa17fc43d31aff6a694b714fc305f1e93"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_type_contracts.py",
+      "bytes": 37495,
+      "sha256": "e86caec0a280c492feab04ecee6153c995bc03673e0d7118d7f79d13c6eb7235"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_metadata107.py",
+      "bytes": 23121,
+      "sha256": "e78f11bfc91f0953bf21d9eef02ee29e75f1415884fee910b35a2dbcc964249d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_registration.py",
+      "bytes": 18592,
+      "sha256": "51764729135a1c3a272e3adbee81d0c9243bee5fc9015e0d1a9da842e0b6fd6c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_constant_buffer_dependencies.py",
+      "bytes": 7178,
+      "sha256": "176a99277e6b22da56b757e64ab2ff81aa214a6b4aed8dbd1d38bcecbdfe3b7d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-color-correction\\native\\bodies.json",
+      "bytes": 962641,
+      "sha256": "28bc9daea4c85132488284b9637c4a83f04ad6195577e6858b3aa61854157f80"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-color-correction\\native\\support-bodies.json",
+      "bytes": 48770,
+      "sha256": "7cad5b742403e749975b1172d11e346798683aaa07e12d83c91bfbc6b1f8b9fe"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-color-correction\\native\\call-bindings.json",
+      "bytes": 145245,
+      "sha256": "3469bf9b11d43c6c7f8660a2538fc43d40b07905e063e16512cdb32c95e0c890"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-color-correction\\native\\exception-bodies.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-color-correction\\native\\closed-engine-wrappers\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-color-correction\\native\\texture-constructors\\1854D9FB0\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-color-correction\\native\\texture-constructors\\closed-1854D9FB0\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-color-correction\\native\\texture-constructors\\1854DA210\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-color-correction\\native\\texture-constructors\\closed-1854DA210\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-color-correction\\native\\texture-constructors\\1854DD830\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-color-correction\\native\\texture-constructors\\closed-1854DD830\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-color-correction\\native\\texture-constructors\\1854DDA20\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-color-correction\\native\\texture-constructors\\closed-1854DDA20\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-color-correction\\native\\numeric-boundary\\negative-sqrt\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-color-correction\\fixtures\\DerivedCameraFixtures.cs",
+      "bytes": 13630,
+      "sha256": "dc6807ed19de57156375f38e8a66c082e17c3701687ae2781cf9ba000a932f50"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-color-correction\\fixtures\\DerivedFixtures.cs",
+      "bytes": 7144,
+      "sha256": "4a0217ec5a2c8067e69802dbfdcb32d3475d0d3ed2725e5dd82b613d5aabf421"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-color-correction\\fixtures\\DerivedRenderUtilsFixtures.cs",
+      "bytes": 8875,
+      "sha256": "e05876094b59cd7c7a9aa1c4c4a6005f340009c63577692e893439e23b34698f"
+    }
+  ],
+  "managedVerification": {
+    "project": "tools/verify-renderstack-color-correction/VerifyRenderStackColorCorrection.csproj",
+    "runs": [
+      {
+        "configuration": "Release",
+        "status": "passed",
+        "checks": 2675,
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-color-correction\\final\\Release.log",
+          "bytes": 44,
+          "sha256": "df95703426086c4ba1a038a6d6ff0d24f3161461756b57aa70e377ddc74fbc58"
+        }
+      },
+      {
+        "configuration": "Debug",
+        "status": "passed",
+        "checks": 2675,
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-color-correction\\final\\Debug.log",
+          "bytes": 44,
+          "sha256": "df95703426086c4ba1a038a6d6ff0d24f3161461756b57aa70e377ddc74fbc58"
+        }
+      }
+    ],
+    "sourceInputs": [
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_buffers_recovery.py",
+        "bytes": 16306,
+        "sha256": "4a5718837982f0d682179c2302fb8893469b3656b24752b642e440992cc7ffb0"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_metadata107.py",
+        "bytes": 23121,
+        "sha256": "e78f11bfc91f0953bf21d9eef02ee29e75f1415884fee910b35a2dbcc964249d"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_pool_tools_behavior.py",
+        "bytes": 16926,
+        "sha256": "58ecc063ba8f206bd326da380c2cbfe3b00037fab67738aa17bfd139d3e0e23d"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_registration.py",
+        "bytes": 18592,
+        "sha256": "51764729135a1c3a272e3adbee81d0c9243bee5fc9015e0d1a9da842e0b6fd6c"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_camera_resources_dependencies.py",
+        "bytes": 17665,
+        "sha256": "0c7afb533dc2d3db7bc9f1d499a1179192f66f8a0f9f12e405431f72c51fed37"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_color_correction.py",
+        "bytes": 45765,
+        "sha256": "544fb9068d445ee9206562ea06b7d6c7d2a3ff485352a10cc162417f11d99991"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_color_correction_dependencies.py",
+        "bytes": 20626,
+        "sha256": "30c7d1df1b102c5ac7a487d1a370b6c64f95fb5ed03cd0b212d47885a39a26d5"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_color_correction_recovery.py",
+        "bytes": 64344,
+        "sha256": "c69bec8b9d0bbefc9e431bc136096b31ba59c211ba4e59ca0be9a1ed5bc8b09f"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_constant_buffer_dependencies.py",
+        "bytes": 7178,
+        "sha256": "176a99277e6b22da56b757e64ab2ff81aa214a6b4aed8dbd1d38bcecbdfe3b7d"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_coordination_eh.py",
+        "bytes": 7817,
+        "sha256": "429ba46b43bd1f2709ee93ec21ccb636c7aaf3d11bb7318649099902febe174a"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_leaf_accessors.py",
+        "bytes": 17622,
+        "sha256": "0aacfeca7d6ebd8496a9574cbbdd803136ce620331756b5922b67f985a8dbb93"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_resampling_dependencies.py",
+        "bytes": 3529,
+        "sha256": "e0daf9aa689b53281d4be280e8798d35754099fcb022ed6f126005a682a79a2e"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_runtime_startup.py",
+        "bytes": 22186,
+        "sha256": "b43b645c2ff40f529ff0d3248c02236fa17fc43d31aff6a694b714fc305f1e93"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_simple_methods.py",
+        "bytes": 13702,
+        "sha256": "94cea62a777a1d7e989dd10ea154b532d1cf4d6ee9d1b377df201b2fa51c9a67"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_type_contracts.py",
+        "bytes": 37495,
+        "sha256": "e86caec0a280c492feab04ecee6153c995bc03673e0d7118d7f79d13c6eb7235"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\recover_renderstack_color_correction.py",
+        "bytes": 13038,
+        "sha256": "d484209756c95683d868e08178da036ffc3a15121e2060d94b994cecc71e07c9"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\recover_renderstack_volumes.py",
+        "bytes": 11602,
+        "sha256": "bb35268a970447cac641ac7b0196ded11d76cfc4848ca6a7b22a607a3821d69d"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-color-correction\\VerifyRenderStackColorCorrection.csproj",
+        "bytes": 4216,
+        "sha256": "a1b9a7dcec219e42a00d13886c4093021a5f8a5c5e7e9154ec352e1244fc543e"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+        "bytes": 543,
+        "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
+        "bytes": 3111,
+        "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\Prepare-AnimationReferences.ps1",
+        "bytes": 5202,
+        "sha256": "be1a3f95d7cca47f821c9dca3e433b22bdca7cb02de914d44e63895fa944f242"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\registration-feasibility.json",
+        "bytes": 63458,
+        "sha256": "57d34abe93209b6654abae2fbfd5c4804dadf968c9c3191e3953dd099ffd11cc"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-leaf-accessors-recovery.json",
+        "bytes": 2515046,
+        "sha256": "89980b388e4e67878ab98f77a2dd32e2d816df30972d832c44c083625c93f5d4"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+        "bytes": 129803232,
+        "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+        "bytes": 26858220,
+        "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Mono.Cecil.dll",
+        "bytes": 361472,
+        "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\BepInEx\\core\\Iced.dll",
+        "bytes": 1896448,
+        "sha256": "f058c01321b4cdfc9b9151879e88e59571c8d0ba176fbcf95bc936a8f3d073ed"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-color-correction\\Fixtures.cs",
+        "bytes": 7620,
+        "sha256": "78d7445c12eb011471e0f924766de77f03348f32d3f1b22cb910e81d8817bcb9"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-color-correction\\Prepare.py",
+        "bytes": 1274,
+        "sha256": "ec9c00bfee2c247ecf7a67e0fdac7105266cddbe320f678a667c1f15d0766815"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-color-correction\\Program.cs",
+        "bytes": 29197,
+        "sha256": "490a540fe6b437cf3b94c21b17649999465df32ce9294b5dcae5af8547689397"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-camera-resources\\Fixtures.cs",
+        "bytes": 7122,
+        "sha256": "5dceda828b160e05ca141876e669bd4a931de78cd7afe84d1d5226ec52487df8"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-camera-resources\\CameraFixtures.cs",
+        "bytes": 13614,
+        "sha256": "8cb1db7d7578f45f3bc48ecd141e806fb88cf349afe7ec1d82009579164b319b"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-camera-resources\\RenderUtilsFixtures.cs",
+        "bytes": 8867,
+        "sha256": "2c2b545ffbc23d524818f80d775391b07eaf8e3902f99c1aeacb0342332f2a96"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\ImageEffects\\ColorCorrectionLutStructure\\ColorCorrectionLut.cs",
+        "bytes": 7911,
+        "sha256": "5514fdb3a075b113785e15b0f12aae85f7933067e3a4b58648fceb555a59c46c"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\ImageEffects\\ColorCorrectionLutStructure\\ColorCorrectionLutProfile.cs",
+        "bytes": 3614,
+        "sha256": "d0ddcb23cc027b5f9c2f0af94ac5b0834af4c04e064f999e4beb914cb735965c"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\ImageEffects\\ColorCorrectionLutStructure\\ColorCorrectionLutSettings.cs",
+        "bytes": 1897,
+        "sha256": "eda46579b931f6068c1fb701c4e32eda5dcd369a005364df1df30d9a41bbb976"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\ImageEffects\\ColorCorrectionCurvesStructure\\ColorCorrectionCurves.cs",
+        "bytes": 8737,
+        "sha256": "7eda5b92c4f018a6d7db7f05812a197902b8a33335af61fd3fe1b90fb1defd94"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\ImageEffects\\ColorCorrectionCurvesStructure\\ColorCorrectionCurvesProfile.cs",
+        "bytes": 4225,
+        "sha256": "c1f5868b8f67d7515ebb906f536a73ab008d9fd3d693647b90e245d1d0765172"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\ImageEffects\\ColorCorrectionCurvesStructure\\ColorCorrectionCurvesSettings.cs",
+        "bytes": 1901,
+        "sha256": "f85651ee5050a21db325579e5d45257e41d1107f75fb4a3aa68d2c18b00a24da"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\ImageEffects\\BcgStructure\\BrightnessContrastGamma.cs",
+        "bytes": 5440,
+        "sha256": "fb7d089f71f41dba13db9b976a74fa2c05cc294ac3f2010401c25dc83170abaf"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\ImageEffects\\BcgStructure\\BrightnessContrastGammaProfile.cs",
+        "bytes": 5242,
+        "sha256": "25d6eeae3e150878a18463c409c605b53a75ac626b6bb01dbe85d4425215bc5a"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\ImageEffects\\BcgStructure\\BrightnessContrastGammaSettings.cs",
+        "bytes": 2527,
+        "sha256": "b1db3403fed65b3042645661e0650d3a3c480e92b62ff812ee453a7e5ae28518"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\ImageEffects\\ColorCorrectionStructure\\RgbCurves.cs",
+        "bytes": 3799,
+        "sha256": "7b2f8ca686895495faeabd00696401bc9cd2c0031c38c15b75501978e60f4cff"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\VolumeValue.cs",
+        "bytes": 8138,
+        "sha256": "ecca669862aeb761062daf8eafb84ed23ac88ffbe4273a085da131f0afa7ccf6"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\IImageEffect.cs",
+        "bytes": 1062,
+        "sha256": "90691a4f97a13c9970689d0662592f76a203503a7d13f4eb1f97238393f5fdf4"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\RenderResult.cs",
+        "bytes": 454,
+        "sha256": "b2f7f008518493edbf08a330810c2f0d9f919545d6d3fce6672d5c063ff904ca"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Data\\ImageEffectProfile.cs",
+        "bytes": 1634,
+        "sha256": "971ff8df128a0c5fdea493b0056ba54d719a4d50875f6a6c70a7ade237e2f276"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Data\\ImageEffectProfileBase.cs",
+        "bytes": 2140,
+        "sha256": "f927d9c2c82732b5bbcc7ee9913587c7976a754f7723405ba59af3ed9988b54d"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Utils\\RenderStackUtils.cs",
+        "bytes": 18821,
+        "sha256": "674a666cbf4dd6f9852cb27ba13d88dda52eb60eb9d3a4f2e628328193523f89"
+      },
+      {
+        "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
+        "bytes": 2359,
+        "sha256": "173bbdfa15b389ef4ac6375a476c68115abd338a390ca2b357982f01234a638d"
+      },
+      {
+        "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm\\GlobalMetadata.cpp",
+        "bytes": 85355,
+        "sha256": "903b8b4c24cf3499b32b082e6a1ae6369e40e6afc33861d0669f0f3711fc7df8"
+      },
+      {
+        "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-class-internals.h",
+        "bytes": 23078,
+        "sha256": "199634e996c4a65856b8bd232f0c5209f05c51be83274b5d511ccc3fe5231fef"
+      },
+      {
+        "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-metadata.h",
+        "bytes": 4213,
+        "sha256": "490425d72fb6ee00078a7c1b9ca75b60104144066e8618eb7083d7917324866e"
+      },
+      {
+        "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm-utils\\BlobReader.cpp",
+        "bytes": 7319,
+        "sha256": "a0b64251e2ff1136f3fadc3cb2819858f4d6eccc5edf132ac92115bf4b3d0033"
+      },
+      {
+        "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\utils\\MemoryRead.cpp",
+        "bytes": 1766,
+        "sha256": "a5aa927b0583f3851875cc569ce80f6cd8a6cd58293f1833c4ac8c3817a75706"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Il2CppDummyDll.dll",
+        "bytes": 4096,
+        "sha256": "fffc96de4efbb3194876808d582ed4aa286826e3bf06392ab41375343930d390"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.CoreModule.dll",
+        "bytes": 1260544,
+        "sha256": "a122f983d2e52a2a9c2ed2c30aabdf307680974a3fc27cc5b615165fa1bcf9b9"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.AnimationModule.dll",
+        "bytes": 84480,
+        "sha256": "69e7c291641a0c24223b31d9d99bf0572ea7c5202a1c8330ea6738ad3ab7cf54"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\mscorlib.dll",
+        "bytes": 2716160,
+        "sha256": "34ee0ae93fc7796ea8e0f5f585561d2e03d67c1e098914bc3dddb11b47c052c2"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\RenderStack.dll",
+        "bytes": 1561600,
+        "sha256": "fea0d755453c440ec23db5a812fc2c98a39b5ebb2c04ffbf00547992ad81b071"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\Il2CppDummyDll.dll",
+        "bytes": 4096,
+        "sha256": "91961d0d474d649d1ef8c7a58591f31213e3652322f1f468f17e57f8c26509e9"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\UnityEngine.CoreModule.dll",
+        "bytes": 1260544,
+        "sha256": "df73cc3973fdd37924aa3032fbe23ad8d69b7e902e53b55ca47d0c74e279e1c7"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\UnityEngine.AnimationModule.dll",
+        "bytes": 84480,
+        "sha256": "53555dcc879276ab1754e89dd5ac78af1cca040b9b8aea2fee61c98763788fa9"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\reference-provenance.json",
+        "bytes": 3132,
+        "sha256": "dc16cc60c6d5259d50be1052ae6dcd8be6c14e7efd3e56f542395cf154ecf0eb"
+      }
+    ],
+    "fixtureBoundary": "Sixteen actual linked game sources execute together: all ten owned color/RgbCurves files, VolumeValue<T>, ImageEffectProfile<T>/base, IImageEffect, RenderResult and RenderStackUtils. Unity object liveness, textures/pixels/materials/curves/command buffers/Shader, CameraPurpose and ImageEffectContext are explicit recording/failure boundaries. Fixture derivation changes external fixtures only and never adapts game sources. No original native/client/engine/GPU execution."
+  },
+  "verificationInputConsistency": "All permanent transitive tools, writers, actual linked sources/project/tests/fixture templates/props, original PE/metadata/registration/SDK/game assemblies/Cecil/Iced/headers and annotation preparation inputs are captured before collection. Native/decoder/fixture/contract/API generated identities are checked before consumption and again after both managed runs, strict contracts and fresh-copy negatives; current raw ranges/CFG/source are rebound, then every identity is checked immediately before publication. Source/proof hashes use the captured immutable identities.",
+  "representations": {
+    "compilerCacheTypeAliases": {
+      "0x02000006": [
+        "<>O",
+        "_003C_003EO"
+      ],
+      "0x0200000A": [
+        "<>O",
+        "_003C_003EO"
+      ],
+      "0x0200000E": [
+        "<>O",
+        "_003C_003EO"
+      ]
+    },
+    "compilerCacheFieldAliases": {
+      "0x0400000A": [
+        "<0>__Normalize",
+        "_003C0_003E__Normalize"
+      ],
+      "0x0400001C": [
+        "<0>__Normalize",
+        "_003C0_003E__Normalize"
+      ],
+      "0x0400002B": [
+        "<0>__Normalize",
+        "_003C0_003E__Normalize"
+      ]
+    },
+    "implicitInitializers": [
+      "0x0600000C",
+      "0x0600001F",
+      "0x0600002F"
+    ],
+    "refReadonlyDependency": "Only original VolumeValue<T>.get_Current token0x060019C9 may use the compiler-required InAttribute modreq around its exact original T& return. Source raw signatures and exact original byref token remain recorded; no general modifier removal.",
+    "structSourceOffsets": "Serialized source offsets omit the sixteen-byte native boxed object header; original field registration offsets are independently compared."
+  },
+  "reviewDecisions": [
+    "LUT validation uses first-height capture followed by Unity liveness and a fresh height/width floor(sqrt(width)) comparison; loose non-square widths can pass. Conversion retains original checked-array failure order and inverted green-row indexing.",
+    "LUT Render copies the entire Current settings before texture-width/material calls. Curves snapshot RGB references only in ApplyCurrent, then reread each channel during callbacks and evaluate all three before any pixel writes. BCG retains the Current receiver but rereads profile coefficients after the first vector upload.",
+    "VolumeValue disposal precedes all destruction; materials/texture fields remain stored. Constructor and upload failures expose publication order without added rollback."
+  ],
+  "limitations": [
+    "No original native/Unity/GPU/client execution, shader output, full engine implementation, renderer completion or ABI compatibility claim.",
+    "Texture allocation, pixel upload, engine liveness and graphics calls are explicit recording fixtures. AnimationCurve.Evaluate/Linear fixture values are selected boundary results; original interpolation/tangents/wrap modes are not reimplemented or claimed equivalent.",
+    "Mathf clamp/max fixtures retain tested finite/NaN/signed-zero branch contracts; sqrt/floor fixtures retain selected width and CVTT invalid-result behavior. Original CRT/FPU mode, NaN payloads, overflow allocation and arbitrary native-memory behavior remain external.",
+    "Current selected native methods have no language-handler EH. Managed failure/reentry checks validate recovered partial effects; arbitrary concurrency and IL2CPP runtime exception machinery remain external.",
+    "The only declaration aliases are three exact original compiler cache holder/field names. Three cctors use ordered field initializers with exact emitted IL to preserve BeforeFieldInit; no original declaration flags are weakened."
+  ]
+}

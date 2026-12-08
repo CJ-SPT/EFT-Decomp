@@ -1,9 +1,10 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// REIMPLEMENTED GAME SOURCE. Native-backed color correction with retained reviewed leaves.
+// Evidence: evidence/renderstack-color-correction-recovery.json; evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
 using Il2CppDummyDll;
+using UnityEngine;
 
 namespace ImageEffects.BcgStructure;
 
@@ -48,13 +49,22 @@ public struct BrightnessContrastGammaSettings : IEquatable<BrightnessContrastGam
     [Address(RVA = "0x49F0740", Offset = "0x49EF140", VA = "0x1849F0740", Slot = "4")]
     public bool Equals(BrightnessContrastGammaSettings other)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000039 token=0x6000039 RVA=0x49F0740");
+        // Reimplemented token=0x06000039; native variants in evidence/renderstack-color-correction-native.json.
+        // Evidence: evidence/renderstack-color-correction-recovery.json.
+        return Enabled == other.Enabled
+            && Brightness.Equals(other.Brightness)
+            && Contrast.Equals(other.Contrast)
+            && Gamma.Equals(other.Gamma);
     }
 
     [Token(Token = "0x600003A")]
     [Address(RVA = "0x49F07E0", Offset = "0x49EF1E0", VA = "0x1849F07E0")]
     public static void Normalize(ref BrightnessContrastGammaSettings value)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600003A token=0x600003A RVA=0x49F07E0");
+        // Reimplemented token=0x0600003A; native variants in evidence/renderstack-color-correction-native.json.
+        // Evidence: evidence/renderstack-color-correction-recovery.json.
+        value.Brightness = Mathf.Clamp(value.Brightness, MinBrightness, MaxBrightness);
+        value.Contrast = Mathf.Clamp(value.Contrast, MinContrast, MaxContrast);
+        value.Gamma = Mathf.Clamp(value.Gamma, MinGamma, MaxGamma);
     }
 }

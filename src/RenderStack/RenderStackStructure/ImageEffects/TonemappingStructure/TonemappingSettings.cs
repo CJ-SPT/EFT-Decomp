@@ -1,9 +1,10 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
-// Original Token/Address/FieldOffset attributes are retained for navigation.
+// NATIVE-BACKED GAME SOURCE. Tone-mapping and curve behavior; original reviewed leaves retained.
+// Evidence: evidence/renderstack-tone-mapping-recovery.json; evidence/renderstack-tone-mapping-native.json.
+// Original Token/Address/FieldOffset attributes remain navigation identities.
 
 using System;
 using Il2CppDummyDll;
+using UnityEngine;
 
 namespace RenderStackStructure.ImageEffects.TonemappingStructure;
 
@@ -33,13 +34,22 @@ public struct TonemappingSettings : IEquatable<TonemappingSettings>
     [Address(RVA = "0x49F0740", Offset = "0x49EF140", VA = "0x1849F0740", Slot = "4")]
     public bool Equals(TonemappingSettings other)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600019C token=0x600019C RVA=0x49F0740");
+        // Reimplemented token=0x0600019C; native variants in evidence/renderstack-tone-mapping-native.json.
+        // Evidence: evidence/renderstack-tone-mapping-recovery.json.
+        return Enabled == other.Enabled
+            && ShadowPivot.Equals(other.ShadowPivot)
+            && ShadowContrast.Equals(other.ShadowContrast)
+            && ShadowBalance.Equals(other.ShadowBalance);
     }
 
     [Token(Token = "0x600019D")]
     [Address(RVA = "0x4A0B620", Offset = "0x4A0A020", VA = "0x184A0B620")]
     public static void Normalize(ref TonemappingSettings value)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600019D token=0x600019D RVA=0x4A0B620");
+        // Reimplemented token=0x0600019D; native variants in evidence/renderstack-tone-mapping-native.json.
+        // Evidence: evidence/renderstack-tone-mapping-recovery.json.
+        value.ShadowPivot = Mathf.Clamp(value.ShadowPivot, MinShadowPivot, 1f);
+        value.ShadowContrast = Mathf.Max(0f, value.ShadowContrast);
+        value.ShadowBalance = Mathf.Clamp01(value.ShadowBalance);
     }
 }

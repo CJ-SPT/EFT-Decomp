@@ -49,7 +49,17 @@ def main():
 namespace Unity.Burst
 {
     public sealed class BurstDiscardAttribute:System.Attribute { }
-    public static class BurstCompiler { public static bool IsEnabled { get;set; } }
+    public readonly struct FunctionPointer<T>
+    {
+        public System.IntPtr Value { get; }
+        public FunctionPointer(System.IntPtr value) { Value=value; }
+    }
+    public static class BurstCompiler
+    {
+        public static bool IsEnabled { get;set; }
+        public static FunctionPointer<T> CompileFunctionPointer<T>(T method) where T:class
+            =>new FunctionPointer<T>(System.IntPtr.Zero);
+    }
 }
 namespace Unity.Jobs
 {
@@ -67,7 +77,7 @@ namespace Unity.Jobs
     composed='// GENERATED INTEGRATION FIXTURES ONLY; see Prepare.py.\nusing System.Runtime.InteropServices;\n'+own+'\n'+'\n'.join(segments)+extras
     out=ROOT/'out/renderstack-spatial-data-integration';out.mkdir(exist_ok=True,parents=True)
     (out/'Fixtures.g.cs').write_text(composed,encoding='utf-8',newline='\n')
-    (out/'fixture-inputs.json').write_text(json.dumps([{'path':str(p),'sha256':hashlib.sha256(p.read_bytes()).hexdigest()}for p in [Path(__file__),SPATIAL,SEARCH]],indent=2)+'\n',encoding='utf-8')
+    (out/'fixture-inputs.json').write_text(json.dumps([{'path':str(p),'sha256':hashlib.sha256(p.read_bytes()).hexdigest()}for p in [Path(__file__),SPATIAL,SEARCH]],indent=2)+'\n',encoding='utf-8',newline='\n')
 
 
 if __name__=='__main__':main()

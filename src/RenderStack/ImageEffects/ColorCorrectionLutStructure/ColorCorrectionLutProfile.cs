@@ -1,5 +1,5 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+// REIMPLEMENTED GAME SOURCE. Native-backed color correction with retained reviewed leaves.
+// Evidence: evidence/renderstack-color-correction-recovery.json; evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -28,13 +28,13 @@ public class ColorCorrectionLutProfile : ImageEffectProfile<ColorCorrectionLut>
     [FieldOffset(Offset = "0x38")]
     [SerializeField]
     [Range(0f, 1f)]
-    private float _lutLerpAmount;
+    private float _lutLerpAmount = 0.6f;
 
     [Token(Token = "0x400000E")]
     [FieldOffset(Offset = "0x3C")]
     [SerializeField]
     [Min(0f)]
-    private float _gammaCorrection;
+    private float _gammaCorrection = 0.6f;
 
     [Token(Token = "0x17000003")]
     public Shader Shader
@@ -92,13 +92,16 @@ public class ColorCorrectionLutProfile : ImageEffectProfile<ColorCorrectionLut>
     [Address(RVA = "0x49EE500", Offset = "0x49ECF00", VA = "0x1849EE500", Slot = "6")]
     protected override ColorCorrectionLut CreateInternal(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000011 token=0x6000011 RVA=0x49EE500");
+        // Reimplemented token=0x06000011; native variants in evidence/renderstack-color-correction-native.json.
+        // Evidence: evidence/renderstack-color-correction-recovery.json.
+        return new ColorCorrectionLut(this);
     }
 
     [Token(Token = "0x6000012")]
     [Address(RVA = "0x49EE560", Offset = "0x49ECF60", VA = "0x1849EE560")]
     public ColorCorrectionLutProfile()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000012 token=0x6000012 RVA=0x49EE560");
+        // Reimplemented token=0x06000012; native variants in evidence/renderstack-color-correction-native.json.
+        // Evidence: evidence/renderstack-color-correction-recovery.json.
     }
 }

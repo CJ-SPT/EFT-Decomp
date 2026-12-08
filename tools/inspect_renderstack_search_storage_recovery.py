@@ -129,7 +129,7 @@ def main():
         raise ValueError('erased-intrinsic unresolved marker inventory differs')
     search_unknown = re.findall(r'UNRECOVERED IL2CPP BODY dummyToken=(0x[0-9A-Fa-f]+)',
         (ROOT/'src/RenderStack/RenderStackStructure/Core/Collections/FastBoundingSearch.cs').read_text())
-    if set(search_unknown)!={'0x06001A1E','0x06001A23','0x06001A2A','0x06001A2B','0x06001A31','0x06001A32'} or len(search_unknown)!=6:
+    if set(search_unknown)!={'0x06001A1E','0x06001A23'} or len(search_unknown)!=2:
         raise ValueError('actual search integration replaced an unresolved intrinsic/dispatch helper')
     unknown_native = [b for b in native['nativeBodies'] if '0x06001A88' in b['originalTokens']]
     if len(unknown_native)!=1 or [i['text'] for i in unknown_native[0]['instructions']]!=['mov eax,edx','ret']:
@@ -180,7 +180,7 @@ def main():
         'methods':methods,'sourceFiles':[{'sourceFile':name,'sha256':identity(ROOT/'src/RenderStack'/name)['sha256']}for name in SOURCES],
         'reviewedTypes':reviewed_types,'counts':{'newMethods':20,'typesWithReviewedBodies':3,'completeTypes':2,'allSelectedFields':26,'unknownSelectedBodies':1},
         'managedVerification':{'project':PROJECT,'runs':runs,'sourceInputs':before,
-            'fixtureBoundary':'Actual AabbStreams, SearchHits and FastBoundingSearch source execute together. NativeArray/slice/UnsafeUtility allocation and memory operations, numeric vectors, Burst state/declarations and deferred job scheduling are explicit managed fixtures. Native allocations are represented by aligned host buffers with recorded arguments and injectable failures. Store8 and all six original FastBoundingSearch intrinsic/Burst resolver markers remain unresolved; enabled Burst asserts the original resolver failure. Native code is not loaded or executed.'},
+            'fixtureBoundary':'Actual AabbStreams, SearchHits and FastBoundingSearch source execute together. NativeArray/slice/UnsafeUtility allocation and memory operations, numeric vectors, Burst state/declarations and deferred job scheduling are explicit managed fixtures. Native allocations are represented by aligned host buffers with recorded arguments and injectable failures. Store8 and the two erased FastBoundingSearch intrinsic markers remain unresolved; enabled Burst uses the separately recovered pointer cache with controlled zero compiler result and actual fallback. Native code is not loaded or executed.'},
         'contractComparison':contract, 'preservedSearchUnknownTokens':search_unknown,
         'nativeBindingDetails':{'contextualGenericCalls':native['contextualGenericCalls'],'memoryCacheBindings':native['memoryCacheBindings'],
             'note':'Fully shared NativeArray Dispose is identified by exact caller MethodInfo metadata-context loads; indirect Free/MemCpy callbacks are bound through the same caches in original metadata-bound engine wrappers. Opaque resolver names are not guessed.'},

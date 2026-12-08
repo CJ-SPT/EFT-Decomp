@@ -45,20 +45,20 @@
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\FastBoundingSearch.cs",
-      "bytes": 25800,
-      "sha256": "849a0d49efce4bc74e9b83c85cfe3b04855d298094abc73c4316b71fb4c9aeae"
+      "bytes": 27110,
+      "sha256": "76eb11fe228fc64d2eaf65b715118ea4c5f6e62ca4b88e8de455d28eb96766b5"
     }
   ],
   "fixtureInputs": {
     "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-spatial-data-integration\\fixture-inputs.json",
-    "bytes": 628,
-    "sha256": "a6afdb1de5d175514fdec14ddc54222ed9a295dcf19e4fd5f744b0f2152227bc"
+    "bytes": 614,
+    "sha256": "ec267d8355ade2e9b002a16275bd617d11de9b3ba7c408dfb45f990a36463ce9"
   },
   "verificationInputs": [
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_spatial_data_recovery.py",
-      "bytes": 27197,
-      "sha256": "afaddb0564db61c58a2cd08beca1cc447114dcc2e15a62cec917fdc8f31d3af4"
+      "bytes": 27344,
+      "sha256": "0ba14e1ebdb91c0c9910d1d91aa3a2bf3b69b42140eee1e768c14a38ba89b5d9"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_spatial_data.py",
@@ -117,23 +117,23 @@
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-spatial-data-integration\\Program.cs",
-      "bytes": 5742,
-      "sha256": "ce39bcdbe93dd3c8d0a619b39c82513565e7be418d862173a16303400d60ff58"
+      "bytes": 5610,
+      "sha256": "efc7809de0c344548178fb374cc79b4b63f9ece6aa9754e10a9c2614d4c1b41b"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-spatial-data-integration\\Prepare.py",
-      "bytes": 3620,
-      "sha256": "d147c585932c6d5c751df987956dd788ee40a0432b6a5e05f8eb7187e22746d9"
+      "bytes": 3968,
+      "sha256": "6f548d2cd5f8a61e792b07f2634658b7968adc0473558a8b644e5564d107aac0"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\FastBoundingSearch.cs",
-      "bytes": 25800,
-      "sha256": "849a0d49efce4bc74e9b83c85cfe3b04855d298094abc73c4316b71fb4c9aeae"
+      "bytes": 27110,
+      "sha256": "76eb11fe228fc64d2eaf65b715118ea4c5f6e62ca4b88e8de455d28eb96766b5"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-bounding-search\\Fixtures.cs",
-      "bytes": 11992,
-      "sha256": "d0af8b578f609e995c3cbf39363f48e97dc3d6b374d730c1de5ff68575561f03"
+      "bytes": 12552,
+      "sha256": "75f140c74a3bdad1bab5d1698bc614de5e7a8e541f8c7ef67f652e50f86b5eca"
     },
     {
       "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\RenderStack.dll",
@@ -148,13 +148,13 @@
   ],
   "proofTool": {
     "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_spatial_data_recovery.py",
-    "bytes": 27197,
-    "sha256": "afaddb0564db61c58a2cd08beca1cc447114dcc2e15a62cec917fdc8f31d3af4"
+    "bytes": 27344,
+    "sha256": "0ba14e1ebdb91c0c9910d1d91aa3a2bf3b69b42140eee1e768c14a38ba89b5d9"
   },
   "verifierAssembly": {
     "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackSpatialDataIntegration\\Release\\net9.0\\GameAssembly.RenderStackSpatialDataIntegration.Verification.dll",
     "bytes": 48640,
-    "sha256": "d41c66be4de31d1242bd3fa691039faa09b463fa819bc18b14230ca66c0c2fd4"
+    "sha256": "189a4695e4581479a578f480f4666c2642af871c54e16ab05502c802c78addb4"
   },
   "nativeEvidence": {
     "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-spatial-data-native.json",
@@ -163,16 +163,12 @@
   },
   "preservedSearchUnknownTokens": [
     "0x06001A23",
-    "0x06001A2A",
-    "0x06001A2B",
-    "0x06001A31",
-    "0x06001A32",
     "0x06001A1E"
   ],
   "limitations": [
     "Original native/client code was not loaded or executed.",
     "This report promotes no original method tokens. Primary SpatialData and bounding-search recovery proofs own member coverage.",
-    "Only the actual recovered managed search fallback is exercised. Burst resolver/intrinsic unknowns stay present, and the enabled-Burst unresolved path is asserted rather than replaced.",
+    "Only the actual recovered managed search fallback is exercised. Two erased bounding intrinsic unknowns stay present. The enabled-Burst path uses the recovered resolver with controlled zero compiler output and actual fallback; no compiled function pointer executes.",
     "Geometry, native storage, allocation and engine/job scheduling remain explicit fixtures; no complete Unity/runtime compatibility is claimed."
   ]
 }

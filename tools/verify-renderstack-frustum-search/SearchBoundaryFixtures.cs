@@ -64,7 +64,6 @@ namespace Unity.Burst
     public sealed class BurstDiscardAttribute : Attribute { }
 
     public readonly struct FunctionPointer<T>
-        where T : class
     {
         public IntPtr Value { get; }
 

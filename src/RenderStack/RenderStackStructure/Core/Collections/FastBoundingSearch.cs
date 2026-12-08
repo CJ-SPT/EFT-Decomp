@@ -1,4 +1,4 @@
-// MIXED GAME SOURCE. Reviewed native-backed bounding search and explicit unresolved intrinsic/Burst helpers.
+// MIXED GAME SOURCE. Reviewed native-backed bounding search and explicit unresolved intrinsic helpers.
 // Evidence: evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
@@ -143,6 +143,8 @@ public sealed class FastBoundingSearch : IDisposable
         }
     }
 
+    // Runtime declarations: C# readonly inputs gain modreqs and repeat in APM EndInvoke.
+    // Original/runtime signatures remain separately retained in evidence/renderstack-bounding-burst-recovery.json; no APM recovery claim.
     [Token(Token = "0x20003DE")]
     [UnmanagedFunctionPointer(CallingConvention.Cdecl)]
     internal unsafe delegate void WriteAll_00001A0C_0024PostfixBurstDelegate(in AabbStreams streams, Aabb* bounds, int count);
@@ -157,16 +159,26 @@ public sealed class FastBoundingSearch : IDisposable
         [Token(Token = "0x6001A2A")]
         [Address(RVA = "0x4A8B220", Offset = "0x4A89C20", VA = "0x184A8B220")]
         [BurstDiscard]
-        private static void GetFunctionPointerDiscard(ref IntPtr P_0)
+        private static unsafe void GetFunctionPointerDiscard(ref IntPtr P_0)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001A2A token=0x6001A2A RVA=0x4A8B220");
+            // Reimplemented token=0x06001A2A; native variants in evidence/renderstack-bounding-burst-native.json.
+            // Evidence: evidence/renderstack-bounding-burst-recovery.json.
+            if (Pointer == IntPtr.Zero)
+            {
+                Pointer = BurstCompiler.CompileFunctionPointer(new WriteAll_00001A0C_0024PostfixBurstDelegate(WriteAll)).Value;
+            }
+            P_0 = Pointer;
         }
 
         [Token(Token = "0x6001A2B")]
         [Address(RVA = "0x4A8B3F0", Offset = "0x4A89DF0", VA = "0x184A8B3F0")]
         private static IntPtr GetFunctionPointer()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001A2B token=0x6001A2B RVA=0x4A8B3F0");
+            // Reimplemented token=0x06001A2B; native variants in evidence/renderstack-bounding-burst-native.json.
+            // Evidence: evidence/renderstack-bounding-burst-recovery.json.
+            IntPtr pointer = IntPtr.Zero;
+            GetFunctionPointerDiscard(ref pointer);
+            return pointer;
         }
 
         [Token(Token = "0x6001A2C")]
@@ -188,6 +200,8 @@ public sealed class FastBoundingSearch : IDisposable
         }
     }
 
+    // Runtime declarations: C# readonly inputs gain modreqs and repeat in APM EndInvoke.
+    // Original/runtime signatures remain separately retained in evidence/renderstack-bounding-burst-recovery.json; no APM recovery claim.
     [Token(Token = "0x20003E0")]
     [UnmanagedFunctionPointer(CallingConvention.Cdecl)]
     internal unsafe delegate int Query_00001A0D_0024PostfixBurstDelegate(
@@ -210,16 +224,26 @@ public sealed class FastBoundingSearch : IDisposable
         [Token(Token = "0x6001A31")]
         [Address(RVA = "0x4A8B7D0", Offset = "0x4A8A1D0", VA = "0x184A8B7D0")]
         [BurstDiscard]
-        private static void GetFunctionPointerDiscard(ref IntPtr P_0)
+        private static unsafe void GetFunctionPointerDiscard(ref IntPtr P_0)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001A31 token=0x6001A31 RVA=0x4A8B7D0");
+            // Reimplemented token=0x06001A31; native variants in evidence/renderstack-bounding-burst-native.json.
+            // Evidence: evidence/renderstack-bounding-burst-recovery.json.
+            if (Pointer == IntPtr.Zero)
+            {
+                Pointer = BurstCompiler.CompileFunctionPointer(new Query_00001A0D_0024PostfixBurstDelegate(Query)).Value;
+            }
+            P_0 = Pointer;
         }
 
         [Token(Token = "0x6001A32")]
         [Address(RVA = "0x4A8B9A0", Offset = "0x4A8A3A0", VA = "0x184A8B9A0")]
         private static IntPtr GetFunctionPointer()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001A32 token=0x6001A32 RVA=0x4A8B9A0");
+            // Reimplemented token=0x06001A32; native variants in evidence/renderstack-bounding-burst-native.json.
+            // Evidence: evidence/renderstack-bounding-burst-recovery.json.
+            IntPtr pointer = IntPtr.Zero;
+            GetFunctionPointerDiscard(ref pointer);
+            return pointer;
         }
 
         [Token(Token = "0x6001A33")]
@@ -582,7 +606,7 @@ public sealed class FastBoundingSearch : IDisposable
     [Token(Token = "0x6001A1C")]
     [Address(RVA = "0x4A8A570", Offset = "0x4A88F70", VA = "0x184A8A570")]
     [BurstCompile]
-    [MonoPInvokeCallback(typeof(RenderStackStructure_002ECore_002ECollections_002EWriteAll_00001A0C_0024PostfixBurstDelegate))]
+    [MonoPInvokeCallback(typeof(WriteAll_00001A0C_0024PostfixBurstDelegate))]
     private static unsafe void WriteAll(in AabbStreams streams, Aabb* bounds, int count)
     {
         // Reimplemented token=0x06001A1C nativeRVA=0x4A8A570.
@@ -593,7 +617,7 @@ public sealed class FastBoundingSearch : IDisposable
     [Token(Token = "0x6001A1D")]
     [Address(RVA = "0x4A8A720", Offset = "0x4A89120", VA = "0x184A8A720")]
     [BurstCompile(FloatMode = FloatMode.Fast, FloatPrecision = FloatPrecision.Low, OptimizeFor = OptimizeFor.Performance)]
-    [MonoPInvokeCallback(typeof(RenderStackStructure_002ECore_002ECollections_002EQuery_00001A0D_0024PostfixBurstDelegate))]
+    [MonoPInvokeCallback(typeof(Query_00001A0D_0024PostfixBurstDelegate))]
     private static unsafe int Query(in AabbStreams bounds, in float3 point, int inverseMask, int start, int end, ulong* lanes, int* hits)
     {
         // Reimplemented token=0x06001A1D nativeRVA=0x4A8A720.

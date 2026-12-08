@@ -287,6 +287,7 @@ internal static unsafe class Program
             Updates();
             Scheduling();
             Kernel();
+            _checks += BurstResolverChecks.Run();
             Console.WriteLine("RENDERSTACK_BOUNDING_SEARCH_MANAGED_OK checks=" + _checks);
         }
         finally

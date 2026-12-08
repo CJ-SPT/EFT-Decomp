@@ -20,8 +20,8 @@
   },
   "proofTool": {
     "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_spatial_data_recovery.py",
-    "bytes": 27197,
-    "sha256": "afaddb0564db61c58a2cd08beca1cc447114dcc2e15a62cec917fdc8f31d3af4"
+    "bytes": 27344,
+    "sha256": "0ba14e1ebdb91c0c9910d1d91aa3a2bf3b69b42140eee1e768c14a38ba89b5d9"
   },
   "methods": [
     {
@@ -751,8 +751,8 @@
     "sourceInputs": [
       {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_spatial_data_recovery.py",
-        "bytes": 27197,
-        "sha256": "afaddb0564db61c58a2cd08beca1cc447114dcc2e15a62cec917fdc8f31d3af4"
+        "bytes": 27344,
+        "sha256": "0ba14e1ebdb91c0c9910d1d91aa3a2bf3b69b42140eee1e768c14a38ba89b5d9"
       },
       {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_spatial_data.py",
@@ -811,23 +811,23 @@
       },
       {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-spatial-data-integration\\Program.cs",
-        "bytes": 5742,
-        "sha256": "ce39bcdbe93dd3c8d0a619b39c82513565e7be418d862173a16303400d60ff58"
+        "bytes": 5610,
+        "sha256": "efc7809de0c344548178fb374cc79b4b63f9ece6aa9754e10a9c2614d4c1b41b"
       },
       {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-spatial-data-integration\\Prepare.py",
-        "bytes": 3620,
-        "sha256": "d147c585932c6d5c751df987956dd788ee40a0432b6a5e05f8eb7187e22746d9"
+        "bytes": 3968,
+        "sha256": "6f548d2cd5f8a61e792b07f2634658b7968adc0473558a8b644e5564d107aac0"
       },
       {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\FastBoundingSearch.cs",
-        "bytes": 25800,
-        "sha256": "849a0d49efce4bc74e9b83c85cfe3b04855d298094abc73c4316b71fb4c9aeae"
+        "bytes": 27110,
+        "sha256": "76eb11fe228fc64d2eaf65b715118ea4c5f6e62ca4b88e8de455d28eb96766b5"
       },
       {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-bounding-search\\Fixtures.cs",
-        "bytes": 11992,
-        "sha256": "d0af8b578f609e995c3cbf39363f48e97dc3d6b374d730c1de5ff68575561f03"
+        "bytes": 12552,
+        "sha256": "75f140c74a3bdad1bab5d1698bc614de5e7a8e541f8c7ef67f652e50f86b5eca"
       },
       {
         "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\RenderStack.dll",
@@ -845,8 +845,8 @@
   "managedIntegration": {
     "evidence": {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-spatial-data-integration.json",
-      "bytes": 8302,
-      "sha256": "b2f915a2f5b24e507ef9cc44ae08b808afb7252b4afcd3a2eedd1bbc057d53a7"
+      "bytes": 8307,
+      "sha256": "e910ddb8f3676b3dc58ca94e835549d320b535bc315175db50e7d0d2bbd4f9d7"
     },
     "project": "tools/verify-renderstack-spatial-data-integration/VerifyRenderStackSpatialDataIntegration.csproj",
     "checksPerConfiguration": 913,
@@ -866,7 +866,7 @@
     "retainedContracts": {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-spatial-data\\final\\selected-contracts.json",
       "bytes": 150702,
-      "sha256": "585072ae72148c37217c4b762e3067e9f509bbb402e21397d2372380d40561a9"
+      "sha256": "48cd27223b0e7f0f803f3dc6c81b7de6f9fe8f995569efd909a1006d12cd1b92"
     },
     "readerTemplate": {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
@@ -892,7 +892,7 @@
     "Geometry and search are explicit dependency boundaries; actual recovered geometry has an independent real-math verifier. Spatial tests assert exact geometry arguments, error propagation, field copies, publication order and callbacks.",
     "Whole native pdata containers retain cleanup/unreachable paths as static context; language handler data remains opaque. Foreach disposal follows retained IDisposable calls/cleanup blocks and standard managed semantics, with managed exception-path verification.",
     "Opaque engine resolver names are not guessed: original metadata-bound wrappers and spatial bodies are linked by the same retained function-pointer cache addresses.",
-    "An additional actual-source SpatialData/FastBoundingSearch integration passes913 checks per configuration; Burst dispatch/intrinsic unknowns stay explicit and the actual managed fallback is exercised.",
+    "An additional actual-source SpatialData/FastBoundingSearch integration passes913 checks per configuration; Two erased bounding intrinsics stay explicit; recovered pointer-cache helpers and actual managed fallback are exercised with a controlled zero compiler result.",
     "Job execution is synchronous in fixtures to expose state changes; native parallel scheduling and Unity destroyed-object identity/hash semantics are not verified."
   ]
 }

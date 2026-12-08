@@ -99,9 +99,27 @@ namespace Unity.Burst
 
     public sealed class BurstDiscardAttribute : Attribute { }
 
+    public readonly struct FunctionPointer<T>
+    {
+        public IntPtr Value { get; }
+
+        public FunctionPointer(IntPtr value)
+        {
+            Value = value;
+        }
+    }
+
     public static class BurstCompiler
     {
         public static bool IsEnabled { get; set; }
+        public static Func<Delegate, IntPtr> Compile;
+
+        public static FunctionPointer<T> CompileFunctionPointer<T>(T method)
+            where T : class
+        {
+            FixtureLog.Record("burst.compile:" + ((Delegate)(object)method).Method.Name);
+            return new FunctionPointer<T>(Compile?.Invoke((Delegate)(object)method) ?? IntPtr.Zero);
+        }
     }
 }
 

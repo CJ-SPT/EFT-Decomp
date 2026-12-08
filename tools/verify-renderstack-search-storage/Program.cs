@@ -549,7 +549,7 @@ internal static unsafe class Program
         FastBoundingSearch unresolved = new FastBoundingSearch(1, allocator: Allocator.Temp);
         unresolved.Add(new float3(-1, -1, -1), new float3(1, 1, 1));
         BurstCompiler.IsEnabled = true;
-        Throws<NotImplementedException>(() => unresolved.Find(new float3(0, 0, 0)), "enabled Burst resolver remains unresolved");
+        Check(unresolved.Find(new float3(0, 0, 0)).Length == 1, "enabled Burst zero pointer reaches actual recovered fallback");
         BurstCompiler.IsEnabled = false;
         unresolved.Dispose();
         FixtureLog.Release();

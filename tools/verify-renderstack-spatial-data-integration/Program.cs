@@ -112,20 +112,17 @@ internal static class Program
                     zones[0].RaiseBlend();
                     Search(value, boxes, new float3(100.5f), "blend does not move actual search bounds");
                     BurstCompiler.IsEnabled = true;
-                    bool unknown = false;
                     try
                     {
-                        value.Find(new float3(100));
-                    }
-                    catch (NotImplementedException e)
-                    {
-                        unknown = e.Message.Contains("UNRECOVERED IL2CPP BODY");
+                        Check(
+                            value.Find(new float3(100)) == boxes.Count(box => Inside(new float3(100), box)),
+                            "enabled Burst zero pointer reaches actual recovered fallback"
+                        );
                     }
                     finally
                     {
                         BurstCompiler.IsEnabled = false;
                     }
-                    Check(unknown, "unrecovered Burst resolver remains explicit and is not replaced by a fixture");
                 }
                 value.Dispose();
                 FixtureLog.Release();

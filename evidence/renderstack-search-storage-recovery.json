@@ -20,8 +20,8 @@
   },
   "proofTool": {
     "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_search_storage_recovery.py",
-    "bytes": 21235,
-    "sha256": "b1f0b840e524abf370c6ec16fa8d0a3eac0039a3d5a80e63758c6e12f5b7e91b"
+    "bytes": 21229,
+    "sha256": "e9d066f6a62df1b4497fb1db83ab4209958e309d12830ee80acac386834b139f"
   },
   "methods": [
     {
@@ -689,8 +689,8 @@
     "sourceInputs": [
       {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_search_storage_recovery.py",
-        "bytes": 21235,
-        "sha256": "b1f0b840e524abf370c6ec16fa8d0a3eac0039a3d5a80e63758c6e12f5b7e91b"
+        "bytes": 21229,
+        "sha256": "e9d066f6a62df1b4497fb1db83ab4209958e309d12830ee80acac386834b139f"
       },
       {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_search_storage.py",
@@ -734,8 +734,8 @@
       },
       {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\FastBoundingSearch.cs",
-        "bytes": 25800,
-        "sha256": "849a0d49efce4bc74e9b83c85cfe3b04855d298094abc73c4316b71fb4c9aeae"
+        "bytes": 27110,
+        "sha256": "76eb11fe228fc64d2eaf65b715118ea4c5f6e62ca4b88e8de455d28eb96766b5"
       },
       {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_buffers_recovery.py",
@@ -809,13 +809,13 @@
       },
       {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-search-storage\\Program.cs",
-        "bytes": 27056,
-        "sha256": "fa453faa2224695930fb9fa9cfad352e9be9cbdd4e0f06358efd4aa76d395f65"
+        "bytes": 27055,
+        "sha256": "f1303a2f48e87eb5b9e3c9f2210d68dc9d8d89661ab748dfa05dc54cabb3d0ac"
       },
       {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-search-storage\\SearchBoundaryFixtures.cs",
-        "bytes": 4223,
-        "sha256": "00925aebc5009c162dfaf27914d2b5ba6bc4155037cece4bc55f1aedf11bae0a"
+        "bytes": 4783,
+        "sha256": "c6cb687951058144439c8ccb438196788540330960a3f312e1e3db01f0d5493d"
       },
       {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-search-storage\\VerifyRenderStackSearchStorage.csproj",
@@ -823,7 +823,7 @@
         "sha256": "8f06d4412465b261c88bb4b733dc8f8db10dbfe8bac272549f6a1c0e658338dd"
       }
     ],
-    "fixtureBoundary": "Actual AabbStreams, SearchHits and FastBoundingSearch source execute together. NativeArray/slice/UnsafeUtility allocation and memory operations, numeric vectors, Burst state/declarations and deferred job scheduling are explicit managed fixtures. Native allocations are represented by aligned host buffers with recorded arguments and injectable failures. Store8 and all six original FastBoundingSearch intrinsic/Burst resolver markers remain unresolved; enabled Burst asserts the original resolver failure. Native code is not loaded or executed."
+    "fixtureBoundary": "Actual AabbStreams, SearchHits and FastBoundingSearch source execute together. NativeArray/slice/UnsafeUtility allocation and memory operations, numeric vectors, Burst state/declarations and deferred job scheduling are explicit managed fixtures. Native allocations are represented by aligned host buffers with recorded arguments and injectable failures. Store8 and the two erased FastBoundingSearch intrinsic markers remain unresolved; enabled Burst uses the separately recovered pointer cache with controlled zero compiler result and actual fallback. Native code is not loaded or executed."
   },
   "contractComparison": {
     "status": "passed",
@@ -833,7 +833,7 @@
     "retainedContracts": {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-search-storage\\final\\selected-contracts.json",
       "bytes": 91224,
-      "sha256": "e7c84698f4939c1624a2da0a320f054c8337652a09995ef4b5155a4e39c65655"
+      "sha256": "fed33691687f6ba3675ec233bf32119d5ad59704027cbf4f2c8a4245ac82e016"
     },
     "readerTemplate": {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
@@ -948,10 +948,6 @@
   },
   "preservedSearchUnknownTokens": [
     "0x06001A23",
-    "0x06001A2A",
-    "0x06001A2B",
-    "0x06001A31",
-    "0x06001A32",
     "0x06001A1E"
   ],
   "nativeBindingDetails": {

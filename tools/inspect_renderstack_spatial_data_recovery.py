@@ -157,7 +157,7 @@ def main():
             'Geometry and search are explicit dependency boundaries; actual recovered geometry has an independent real-math verifier. Spatial tests assert exact geometry arguments, error propagation, field copies, publication order and callbacks.',
             'Whole native pdata containers retain cleanup/unreachable paths as static context; language handler data remains opaque. Foreach disposal follows retained IDisposable calls/cleanup blocks and standard managed semantics, with managed exception-path verification.',
             'Opaque engine resolver names are not guessed: original metadata-bound wrappers and spatial bodies are linked by the same retained function-pointer cache addresses.',
-            'An additional actual-source SpatialData/FastBoundingSearch integration passes913 checks per configuration; Burst dispatch/intrinsic unknowns stay explicit and the actual managed fallback is exercised.',
+            'An additional actual-source SpatialData/FastBoundingSearch integration passes913 checks per configuration; Two erased bounding intrinsics stay explicit; recovered pointer-cache helpers and actual managed fallback are exercised with a controlled zero compiler result.',
             'Job execution is synchronous in fixtures to expose state changes; native parallel scheduling and Unity destroyed-object identity/hash semantics are not verified.']}
     integration=report['managedIntegration']
     integration_report={'schemaVersion':1,'assembly':'RenderStack','status':'passed','promotedOriginalMethods':0,
@@ -169,7 +169,7 @@ def main():
         'preservedSearchUnknownTokens':re.findall(r'UNRECOVERED IL2CPP BODY dummyToken=(0x[0-9A-Fa-f]+)',(ROOT/'src/RenderStack/RenderStackStructure/Core/Collections/FastBoundingSearch.cs').read_text()),
         'limitations':['Original native/client code was not loaded or executed.',
             'This report promotes no original method tokens. Primary SpatialData and bounding-search recovery proofs own member coverage.',
-            'Only the actual recovered managed search fallback is exercised. Burst resolver/intrinsic unknowns stay present, and the enabled-Burst unresolved path is asserted rather than replaced.',
+            'Only the actual recovered managed search fallback is exercised. Two erased bounding intrinsic unknowns stay present. The enabled-Burst path uses the recovered resolver with controlled zero compiler output and actual fallback; no compiled function pointer executes.',
             'Geometry, native storage, allocation and engine/job scheduling remain explicit fixtures; no complete Unity/runtime compatibility is claimed.']}
     integration_path=ROOT/'evidence/renderstack-spatial-data-integration.json'
     integration_path.write_text(json.dumps(integration_report,indent=2)+'\n',encoding='utf-8')

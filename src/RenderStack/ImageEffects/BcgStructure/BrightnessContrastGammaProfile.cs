@@ -1,5 +1,5 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+// REIMPLEMENTED GAME SOURCE. Native-backed color correction with retained reviewed leaves.
+// Evidence: evidence/renderstack-color-correction-recovery.json; evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -35,25 +35,25 @@ public class BrightnessContrastGammaProfile : ImageEffectProfile<BrightnessContr
     [FieldOffset(Offset = "0x38")]
     [SerializeField]
     [Range(0f, 1f)]
-    private float _redCoeff;
+    private float _redCoeff = 0.5f;
 
     [Token(Token = "0x4000030")]
     [FieldOffset(Offset = "0x3C")]
     [SerializeField]
     [Range(0f, 1f)]
-    private float _greenCoeff;
+    private float _greenCoeff = 0.5f;
 
     [Token(Token = "0x4000031")]
     [FieldOffset(Offset = "0x40")]
     [SerializeField]
     [Range(0f, 1f)]
-    private float _blueCoeff;
+    private float _blueCoeff = 0.5f;
 
     [Token(Token = "0x4000032")]
     [FieldOffset(Offset = "0x44")]
     [SerializeField]
     [Range(0.1f, 9.9f)]
-    private float _gamma;
+    private float _gamma = 1f;
 
     [Token(Token = "0x17000011")]
     public Shader Shader
@@ -150,13 +150,16 @@ public class BrightnessContrastGammaProfile : ImageEffectProfile<BrightnessContr
     [Address(RVA = "0x49F0670", Offset = "0x49EF070", VA = "0x1849F0670", Slot = "6")]
     protected override BrightnessContrastGamma CreateInternal(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000037 token=0x6000037 RVA=0x49F0670");
+        // Reimplemented token=0x06000037; native variants in evidence/renderstack-color-correction-native.json.
+        // Evidence: evidence/renderstack-color-correction-recovery.json.
+        return new BrightnessContrastGamma(context, this);
     }
 
     [Token(Token = "0x6000038")]
     [Address(RVA = "0x49F06E0", Offset = "0x49EF0E0", VA = "0x1849F06E0")]
     public BrightnessContrastGammaProfile()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000038 token=0x6000038 RVA=0x49F06E0");
+        // Reimplemented token=0x06000038; native variants in evidence/renderstack-color-correction-native.json.
+        // Evidence: evidence/renderstack-color-correction-recovery.json.
     }
 }

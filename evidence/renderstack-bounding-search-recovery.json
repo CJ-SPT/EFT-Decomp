@@ -3,7 +3,7 @@
   "assembly": "RenderStack",
   "status": "managed-verified",
   "validationStatus": "passed",
-  "scope": "Twenty-six selected FastBoundingSearch methods, including scalar/SSE managed fallback search, updates, jobs and lifecycle. Two earlier leaf methods retain their separate proof; six intrinsic/dispatch members remain unknown.",
+  "scope": "Twenty-six selected FastBoundingSearch methods, including scalar/SSE managed fallback search, updates, jobs and lifecycle. Two earlier leaf methods retain their separate proof; two erased intrinsic members remain unknown; four resolver helpers retain separate bounding-burst proof ownership.",
   "binary": {
     "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
     "bytes": 129803232,
@@ -21,8 +21,8 @@
   },
   "proofTool": {
     "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_bounding_search_recovery.py",
-    "bytes": 26826,
-    "sha256": "fd52e2f899c97447978ac211d161b7d07815f368fd7a112a45b54a25675ceef9"
+    "bytes": 27200,
+    "sha256": "c369ce11491f04d44ffbf6042e32ec1bea97226c33449b5085633b18cac6ac20"
   },
   "sourcePublisher": {
     "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\recover_renderstack_bounding_search.py",
@@ -149,7 +149,7 @@
       "body": "if (BurstCompiler.IsEnabled)\n            {\n                IntPtr pointer = GetFunctionPointer();\n                if (pointer != IntPtr.Zero)\n                {\n                    ((delegate* unmanaged[Cdecl]<in AabbStreams, Aabb*, int, void>)pointer)(in streams, bounds, count);\n                    return;\n                }\n            }\n            WriteAll_0024BurstManaged(in streams, bounds, count);",
       "sourceBodyNormalizedSha256": "259ff2bba44d7ce04e6c7b07d8f3cbf57f7a18436c0eb3798916eba8cb30a789",
       "status": "managed-verified",
-      "behavior": "When Burst is enabled, request a function pointer and invoke a nonzero Cdecl pointer; otherwise use the managed writer fallback. Pointer initialization remains explicitly unresolved."
+      "behavior": "When Burst is enabled, request a function pointer and invoke a nonzero Cdecl pointer; otherwise use the managed writer fallback. Pointer initialization has a separate bounding-burst proof."
     },
     {
       "originalToken": "0x06001A33",
@@ -174,7 +174,7 @@
       "body": "if (BurstCompiler.IsEnabled)\n            {\n                IntPtr pointer = GetFunctionPointer();\n                if (pointer != IntPtr.Zero)\n                {\n                    return ((delegate* unmanaged[Cdecl]<in AabbStreams, in float3, int, int, int, ulong*, int*, int>)pointer)(\n                        in bounds,\n                        in point,\n                        inverseMask,\n                        start,\n                        end,\n                        lanes,\n                        hits\n                    );\n                }\n            }\n            return Query_0024BurstManaged(in bounds, in point, inverseMask, start, end, lanes, hits);",
       "sourceBodyNormalizedSha256": "e83fad411d2ac17af9778070d644229b803a4c4f5cdd297a6dd0020d24656972",
       "status": "managed-verified",
-      "behavior": "When Burst is enabled, request a function pointer and invoke a nonzero Cdecl pointer; otherwise use the managed query fallback. Pointer initialization remains explicitly unresolved."
+      "behavior": "When Burst is enabled, request a function pointer and invoke a nonzero Cdecl pointer; otherwise use the managed query fallback. Pointer initialization has a separate bounding-burst proof."
     },
     {
       "originalToken": "0x06001A0C",
@@ -669,7 +669,7 @@
       "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
       "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
       "method": "WriteAll",
-      "signature": "[Address(RVA = \"0x4A8A570\", Offset = \"0x4A88F70\", VA = \"0x184A8A570\")]\n    [BurstCompile]\n    [MonoPInvokeCallback(typeof(RenderStackStructure_002ECore_002ECollections_002EWriteAll_00001A0C_0024PostfixBurstDelegate))]\n    private static unsafe void WriteAll(in AabbStreams streams, Aabb* bounds, int count)",
+      "signature": "[Address(RVA = \"0x4A8A570\", Offset = \"0x4A88F70\", VA = \"0x184A8A570\")]\n    [BurstCompile]\n    [MonoPInvokeCallback(typeof(WriteAll_00001A0C_0024PostfixBurstDelegate))]\n    private static unsafe void WriteAll(in AabbStreams streams, Aabb* bounds, int count)",
       "nativeRva": "0x4A8A570",
       "nativeBodies": [
         {
@@ -704,7 +704,7 @@
       "body": "WriteAll_00001A0C_0024BurstDirectCall.Invoke(in streams, bounds, count);",
       "sourceBodyNormalizedSha256": "e919218a764337d4872fbc97ca70b633e53eb3c7d76c58c9e0b01db00a9710d5",
       "status": "managed-verified",
-      "behavior": "Forward through the retained Burst direct-call dispatcher; its function-pointer initialization helpers remain unknown."
+      "behavior": "Forward through the retained Burst direct-call dispatcher; its pointer-cache helpers have a separate bounding-burst proof."
     },
     {
       "originalToken": "0x06001A1D",
@@ -715,7 +715,7 @@
       "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
       "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
       "method": "Query",
-      "signature": "[Address(RVA = \"0x4A8A720\", Offset = \"0x4A89120\", VA = \"0x184A8A720\")]\n    [BurstCompile(FloatMode = FloatMode.Fast, FloatPrecision = FloatPrecision.Low, OptimizeFor = OptimizeFor.Performance)]\n    [MonoPInvokeCallback(typeof(RenderStackStructure_002ECore_002ECollections_002EQuery_00001A0D_0024PostfixBurstDelegate))]\n    private static unsafe int Query(in AabbStreams bounds, in float3 point, int inverseMask, int start, int end, ulong* lanes, int* hits)",
+      "signature": "[Address(RVA = \"0x4A8A720\", Offset = \"0x4A89120\", VA = \"0x184A8A720\")]\n    [BurstCompile(FloatMode = FloatMode.Fast, FloatPrecision = FloatPrecision.Low, OptimizeFor = OptimizeFor.Performance)]\n    [MonoPInvokeCallback(typeof(Query_00001A0D_0024PostfixBurstDelegate))]\n    private static unsafe int Query(in AabbStreams bounds, in float3 point, int inverseMask, int start, int end, ulong* lanes, int* hits)",
       "nativeRva": "0x4A8A720",
       "nativeBodies": [
         {
@@ -846,33 +846,33 @@
     {
       "file": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\FastBoundingSearch.cs",
-      "bytes": 25800,
-      "sha256": "849a0d49efce4bc74e9b83c85cfe3b04855d298094abc73c4316b71fb4c9aeae"
+      "bytes": 27110,
+      "sha256": "76eb11fe228fc64d2eaf65b715118ea4c5f6e62ca4b88e8de455d28eb96766b5"
     }
   ],
   "reviewedTypes": [],
   "counts": {
     "methods": 26,
     "previouslyReviewedLeafMethods": 2,
-    "remainingUnknownBodiesInSourceFile": 6,
+    "remainingUnknownBodiesInSourceFile": 2,
     "nativeFragments": 57,
     "retainedDependencyFragments": 19
   },
   "verificationInputs": [
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_bounding_search_recovery.py",
-      "bytes": 26826,
-      "sha256": "fd52e2f899c97447978ac211d161b7d07815f368fd7a112a45b54a25675ceef9"
+      "bytes": 27200,
+      "sha256": "c369ce11491f04d44ffbf6042e32ec1bea97226c33449b5085633b18cac6ac20"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\FastBoundingSearch.cs",
-      "bytes": 25800,
-      "sha256": "849a0d49efce4bc74e9b83c85cfe3b04855d298094abc73c4316b71fb4c9aeae"
+      "bytes": 27110,
+      "sha256": "76eb11fe228fc64d2eaf65b715118ea4c5f6e62ca4b88e8de455d28eb96766b5"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-bounding-search\\VerifyRenderStackBoundingSearch.csproj",
-      "bytes": 1237,
-      "sha256": "a01c6c9b41ad58dc5219dc8481faf202a9e398ff75f15a638362ade65fd76114"
+      "bytes": 1286,
+      "sha256": "0095f3eab2f937dbb9e93e4f2ed9b78beaa6913d12dc4595a85f2704c2a397aa"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
@@ -881,13 +881,18 @@
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-bounding-search\\Program.cs",
-      "bytes": 16422,
-      "sha256": "88f0b37925fa390403eb3dd4f142a02ec873f0e02cbb34cd1f1eca37d7a23649"
+      "bytes": 16472,
+      "sha256": "1a2d9890a240f0e8288226b3756d71c6fd120d6d68b3b3d0603e293b5da05a75"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-bounding-search\\Fixtures.cs",
-      "bytes": 11992,
-      "sha256": "d0af8b578f609e995c3cbf39363f48e97dc3d6b374d730c1de5ff68575561f03"
+      "bytes": 12552,
+      "sha256": "75f140c74a3bdad1bab5d1698bc614de5e7a8e541f8c7ef67f652e50f86b5eca"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-bounding-search\\BurstResolverChecks.cs",
+      "bytes": 6654,
+      "sha256": "33ebab851e5779cd267716314d77bd5e671dd24c67408cdc39689207efd135e7"
     },
     {
       "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
@@ -1087,16 +1092,16 @@
     "runs": [
       {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-search\\final\\publisher-idempotence-0.log",
-        "bytes": 63,
-        "sha256": "f4bd1e30edb9a661122e22aff26ed29f08ea099b0cda31ccf52e9395f16368e5"
+        "bytes": 62,
+        "sha256": "803ea3433277bf7f8a8093ad34153c0731a69e94aa89e7a492400e046b5e71f2"
       },
       {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-search\\final\\publisher-idempotence-1.log",
-        "bytes": 63,
-        "sha256": "f4bd1e30edb9a661122e22aff26ed29f08ea099b0cda31ccf52e9395f16368e5"
+        "bytes": 62,
+        "sha256": "803ea3433277bf7f8a8093ad34153c0731a69e94aa89e7a492400e046b5e71f2"
       }
     ],
-    "sourceSha256": "849a0d49efce4bc74e9b83c85cfe3b04855d298094abc73c4316b71fb4c9aeae",
+    "sourceSha256": "76eb11fe228fc64d2eaf65b715118ea4c5f6e62ca4b88e8de455d28eb96766b5",
     "scope": "Two --apply passes preserve current source bytes including repaired public default signatures."
   },
   "managedVerification": {
@@ -1104,43 +1109,43 @@
     "runs": [
       {
         "configuration": "Release",
-        "checks": 6953,
+        "checks": 7013,
         "status": "passed",
         "log": {
           "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-search\\final\\Release-verification.log",
-          "bytes": 52,
-          "sha256": "37a2384570ed31228d06685adb9e90ef69c82d011b1fdd1441d7782a8a955da2"
+          "bytes": 51,
+          "sha256": "6a9ea347e9b0ba8d851f0a42f4651f4bf8915f77a744ad9b2af9b00a333cfa6c"
         }
       },
       {
         "configuration": "Debug",
-        "checks": 6953,
+        "checks": 7013,
         "status": "passed",
         "log": {
           "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-search\\final\\Debug-verification.log",
-          "bytes": 52,
-          "sha256": "37a2384570ed31228d06685adb9e90ef69c82d011b1fdd1441d7782a8a955da2"
+          "bytes": 51,
+          "sha256": "6a9ea347e9b0ba8d851f0a42f4651f4bf8915f77a744ad9b2af9b00a333cfa6c"
         }
       }
     ],
     "sourceFiles": [
       {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-bounding-search\\VerifyRenderStackBoundingSearch.csproj",
-        "bytes": 1237,
-        "sha256": "a01c6c9b41ad58dc5219dc8481faf202a9e398ff75f15a638362ade65fd76114"
+        "bytes": 1286,
+        "sha256": "0095f3eab2f937dbb9e93e4f2ed9b78beaa6913d12dc4595a85f2704c2a397aa"
       },
       {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-bounding-search\\Program.cs",
-        "bytes": 16422,
-        "sha256": "88f0b37925fa390403eb3dd4f142a02ec873f0e02cbb34cd1f1eca37d7a23649"
+        "bytes": 16472,
+        "sha256": "1a2d9890a240f0e8288226b3756d71c6fd120d6d68b3b3d0603e293b5da05a75"
       },
       {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-bounding-search\\Fixtures.cs",
-        "bytes": 11992,
-        "sha256": "d0af8b578f609e995c3cbf39363f48e97dc3d6b374d730c1de5ff68575561f03"
+        "bytes": 12552,
+        "sha256": "75f140c74a3bdad1bab5d1698bc614de5e7a8e541f8c7ef67f652e50f86b5eca"
       }
     ],
-    "dependencyFixtures": "Explicit unmanaged AabbStreams storage, pinned NativeArray/NativeSlice views, SearchHits storage/compaction, mathematics and deferred sequential job scheduler. BurstCompiler.IsEnabled is false for executable recovery checks; no compiled Burst or erased intrinsic behavior is substituted."
+    "dependencyFixtures": "Explicit unmanaged AabbStreams storage, pinned NativeArray/NativeSlice views, SearchHits storage/compaction, mathematics and deferred sequential job scheduler. Controlled compiler callbacks test recovered cache helpers, zero-pointer enabled fallback and failure/reentrant publication. No compiled Burst/native pointer is executed or erased intrinsic behavior substituted."
   },
   "contractComparison": {
     "status": "passed",
@@ -1260,8 +1265,8 @@
     ],
     "details": {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-search\\final\\selected-contracts.json",
-      "bytes": 186748,
-      "sha256": "c91fc0e5745a1d3b9edc44419682bd68f64cbc4c0fe0c64967764fc36d1f609e"
+      "bytes": 189679,
+      "sha256": "9efa1d5c18f2abadb9611fef2aa58e2739038f7fc085420779e0df0af356af6f"
     },
     "readerTemplate": {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
@@ -1270,8 +1275,8 @@
     },
     "derivedReader": {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-search\\final\\read-selected-contracts.ps1",
-      "bytes": 4170,
-      "sha256": "b20ac5912bb62d2a86fc4ba43cfdbd090dbcd472bb47b4f71f18f9e944bbe0ec"
+      "bytes": 4114,
+      "sha256": "5ccb87c591edaff51ad16f51cdf5dfa587c880fd3dd6f3ce1280da3f578df1c6"
     },
     "nameNormalization": "Generated C# _0024 name escaping is mapped to original dollar signs, and the dummy nested-name namespace prefix is normalized to the original metadata owner; compiler physical tokens and declaration order are excluded. Only the two listed missing DummyDll Constant rows are repaired from original metadata. All original parameter flags remain exact, including Optional|HasDefault0x1010; existing MetadataOffset annotations remain unchanged.",
     "nativeFieldOffsetsChecked": 26
@@ -1313,8 +1318,8 @@
   "limitations": [
     "Original client/native code was read as bytes and never loaded or executed.",
     "The actual source file is compiled with explicit storage and scheduler fixtures; no complete RenderStack or Unity runtime execution is claimed.",
-    "Four function-pointer initialization helpers, QueryAvx2 and WideAxis.Inside remain explicit unknowns. Zero native intrinsic fallbacks are not promoted into invented original expressions.",
-    "Dispatcher fallback paths execute with Burst disabled. Compiled Burst functions and their native-pointer initialization/execution paths are not verified.",
+    "QueryAvx2 and WideAxis.Inside remain explicit unknowns. The four pointer-cache helpers are separately owned by renderstack-bounding-burst-recovery.json. Zero native intrinsic fallbacks are not promoted into invented original expressions.",
+    "Dispatcher fallback paths execute with Burst disabled and controlled enabled compilation returning zero. Cached nonzero values are tested only through cache getters, never unmanaged invocation; external Burst compilation/native execution are not verified.",
     "External AabbStreams/SearchHits allocation and compaction remain dependency calls. Fixtures verify ordinary effects and caller ordering rather than recover their implementations.",
     "Unsafe invalid/dangling/aliasing pointers, concurrent source mutation, allocation exhaustion, huge overflowing capacities and actual native scheduler races are not executed.",
     "Padded lanes are intentionally preserved; inverse queries with NaN/extreme coordinates can return indices beyond logical Count within scanned groups.",

@@ -1,5 +1,5 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+// REIMPLEMENTED GAME SOURCE. Native-backed color correction with retained reviewed leaves.
+// Evidence: evidence/renderstack-color-correction-recovery.json; evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -32,7 +32,7 @@ public class ColorCorrectionCurvesProfile : ImageEffectProfile<ColorCorrectionCu
     [Token(Token = "0x4000020")]
     [FieldOffset(Offset = "0x40")]
     [SerializeField]
-    private float _saturation;
+    private float _saturation = 1f;
 
     [Token(Token = "0x4000021")]
     [FieldOffset(Offset = "0x48")]
@@ -108,13 +108,16 @@ public class ColorCorrectionCurvesProfile : ImageEffectProfile<ColorCorrectionCu
     [Address(RVA = "0x49EFAB0", Offset = "0x49EE4B0", VA = "0x1849EFAB0", Slot = "6")]
     protected override ColorCorrectionCurves CreateInternal(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000025 token=0x6000025 RVA=0x49EFAB0");
+        // Reimplemented token=0x06000025; native variants in evidence/renderstack-color-correction-native.json.
+        // Evidence: evidence/renderstack-color-correction-recovery.json.
+        return new ColorCorrectionCurves(context, this);
     }
 
     [Token(Token = "0x6000026")]
     [Address(RVA = "0x49EFB20", Offset = "0x49EE520", VA = "0x1849EFB20")]
     public ColorCorrectionCurvesProfile()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000026 token=0x6000026 RVA=0x49EFB20");
+        // Reimplemented token=0x06000026; native variants in evidence/renderstack-color-correction-native.json.
+        // Evidence: evidence/renderstack-color-correction-recovery.json.
     }
 }

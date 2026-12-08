@@ -31,7 +31,7 @@ BEHAVIOR = {
     0x1A19: 'Publish null output before capacity test. Grow to max(required, wrapped doubled capacity), publish new instance before copying, preserve allocator/inverse mode, copy old data and hits, then dispose the old instance.',
     0x1A1A: 'Return arithmetic right shift by three of wrapped count plus seven.',
     0x1A1B: 'Return 255 for any true inverse flag, otherwise zero.',
-    0x1A1C: 'Forward through the retained Burst direct-call dispatcher; its function-pointer initialization helpers remain unknown.',
+    0x1A1C: 'Forward through the retained Burst direct-call dispatcher; its pointer-cache helpers have a separate bounding-burst proof.',
     0x1A1D: 'Forward query arguments through the retained Burst direct-call dispatcher.',
     0x1A1F: 'Process twice the requested eight-record group range as four-record lanes. Form ordered inclusive masks; x-axis all-reject shortcut emits all four lanes for any nonzero inverse mask. Otherwise combine y/z masks, XOR inverse bits and preserve speculative Store4 writes and ascending selected indices.',
     0x1A20: 'Transpose caller-counted AABB records into six bound streams without changing count or padding.',
@@ -39,15 +39,15 @@ BEHAVIOR = {
     0x1A22: 'Store both stream pointers and broadcast the point into all eight float lanes using the original v256 constructor API.',
     0x1A24: 'Query the complete group range and publish count after query completion.',
     0x1A25: 'Query one 4096-group chunk into its 32768-index output partition, clamp last group to total groups and forward its count to the hit-writer completion callback.',
-    0x1A2C: 'When Burst is enabled, request a function pointer and invoke a nonzero Cdecl pointer; otherwise use the managed writer fallback. Pointer initialization remains explicitly unresolved.',
-    0x1A33: 'When Burst is enabled, request a function pointer and invoke a nonzero Cdecl pointer; otherwise use the managed query fallback. Pointer initialization remains explicitly unresolved.',
+    0x1A2C: 'When Burst is enabled, request a function pointer and invoke a nonzero Cdecl pointer; otherwise use the managed writer fallback. Pointer initialization has a separate bounding-burst proof.',
+    0x1A33: 'When Burst is enabled, request a function pointer and invoke a nonzero Cdecl pointer; otherwise use the managed query fallback. Pointer initialization has a separate bounding-burst proof.',
 }
 
 
 
 def run(command, log):
     result = subprocess.run(command, cwd=ROOT, capture_output=True, text=True, timeout=180)
-    log.write_text(result.stdout + result.stderr, encoding='utf-8')
+    log.write_text(result.stdout + result.stderr, encoding='utf-8',newline='\n')
     if result.returncode:
         raise ValueError(f'verification command failed: {log}')
     return result.stdout
@@ -80,7 +80,7 @@ def contracts(out,native):
     script = script.replace(raw_attribute, decoded_attribute)
     script = script.replace('$records=foreach($path', '$resolver=[Mono.Cecil.DefaultAssemblyResolver]::new()\n$resolver.AddSearchDirectory([IO.Path]::GetDirectoryName($OriginalPath))\n$resolver.AddSearchDirectory([IO.Path]::GetDirectoryName($RecoveredPath))\n$readerParameters=[Mono.Cecil.ReaderParameters]::new()\n$readerParameters.AssemblyResolver=$resolver\n$records=foreach($path')
     script = script.replace('[Mono.Cecil.AssemblyDefinition]::ReadAssembly($path)', '[Mono.Cecil.AssemblyDefinition]::ReadAssembly($path,$readerParameters)')
-    helper.write_text(script.replace(before, after), encoding='utf-8')
+    helper.write_text(script.replace(before, after), encoding='utf-8',newline='\n')
     target = out / 'selected-contracts.json'
     assembly = ROOT / 'out/managed/VerifyRenderStackBoundingSearch/Release/net9.0/GameAssembly.RenderStackBoundingSearch.Verification.dll'
     run(['pwsh', '-NoProfile', '-File', str(helper), '-CecilPath', str(GAME / 'SPT_Runtime/Mono.Cecil.dll'),
@@ -196,7 +196,7 @@ def compare_sse_clone(native):
 def permanent_inputs():
     header=Path(r'F:\Unity\Editor\6000.5.7f1\Editor\Data\il2cpp\libil2cpp\il2cpp-blob.h')
     paths=[Path(__file__),SOURCE,ROOT/PROJECT,ROOT/'Directory.Build.props',ROOT/'tools/verify-renderstack-bounding-search/Program.cs',
-        ROOT/'tools/verify-renderstack-bounding-search/Fixtures.cs',GAME/'GameAssembly.dll',
+        ROOT/'tools/verify-renderstack-bounding-search/Fixtures.cs',ROOT/'tools/verify-renderstack-bounding-search/BurstResolverChecks.cs',GAME/'GameAssembly.dll',
         GAME/'EscapeFromTarkov_Data/il2cpp_data/Metadata/global-metadata.dat',ROOT/'evidence/registration-feasibility.json',
         GAME/'IL2CPP Dump/DummyDll/RenderStack.dll',GAME/'SPT_Runtime/Mono.Cecil.dll',GAME/'BepInEx/core/Iced.dll',
         header,header.parent/'vm/GlobalMetadata.cpp',header.parent/'il2cpp-class-internals.h',header.parent/'il2cpp-metadata.h']
@@ -250,8 +250,8 @@ def main():
     contract = contracts(out,native)
     text = SOURCE.read_text()
     unknown = {int(value, 16) for value in re.findall(r'UNRECOVERED IL2CPP BODY dummyToken=(0x[0-9A-Fa-f]+)', text)}
-    if unknown != {0x06001A1E, 0x06001A23, 0x06001A2A, 0x06001A2B, 0x06001A31, 0x06001A32}:
-        raise ValueError('explicit unresolved intrinsic/dispatch surface differs')
+    if unknown != {0x06001A1E, 0x06001A23}:
+        raise ValueError('explicit unresolved intrinsic surface differs')
     methods = []
     for m in native['methods']:
         rid = m['token'] & 0xffffff
@@ -303,28 +303,28 @@ def main():
         if identity(Path(row['path']))['sha256']!=row['sha256']:raise ValueError('verification input changed during checks: '+row['path'])
     guard_ranges(native)
     report = {'schemaVersion': 1, 'assembly': 'RenderStack', 'status': 'managed-verified', 'validationStatus': 'passed',
-              'scope': 'Twenty-six selected FastBoundingSearch methods, including scalar/SSE managed fallback search, updates, jobs and lifecycle. Two earlier leaf methods retain their separate proof; six intrinsic/dispatch members remain unknown.',
+              'scope': 'Twenty-six selected FastBoundingSearch methods, including scalar/SSE managed fallback search, updates, jobs and lifecycle. Two earlier leaf methods retain their separate proof; two erased intrinsic members remain unknown; four resolver helpers retain separate bounding-burst proof ownership.',
               'binary': native['binary'], 'metadata': native['metadata'], 'nativeEvidence': identity(ROOT / NATIVE),
               'proofTool': identity(Path(__file__)), 'sourcePublisher': identity(ROOT / 'tools/recover_renderstack_bounding_search.py'),
               'methods': methods, 'sourceFiles': [{'file': FILENAME, **identity(SOURCE)}], 'reviewedTypes': [],
-              'counts': {'methods': 26, 'previouslyReviewedLeafMethods': 2, 'remainingUnknownBodiesInSourceFile': 6,
+              'counts': {'methods': 26, 'previouslyReviewedLeafMethods': 2, 'remainingUnknownBodiesInSourceFile': 2,
                          'nativeFragments': len(native['nativeBodies']), 'retainedDependencyFragments': len(native['dependencyBodies'])},
               'verificationInputs':snapshots,'generatedInputsRechecked':generated,
               'sourcePublisherIdempotency':{'status':'passed','runs':publisher_runs,'sourceSha256':publisher_source['sha256'],'scope':'Two --apply passes preserve current source bytes including repaired public default signatures.'},
               'managedVerification': {'project': PROJECT, 'runs': runs,
                   'sourceFiles': [identity(ROOT / PROJECT), identity(ROOT / 'tools/verify-renderstack-bounding-search/Program.cs'), identity(ROOT / 'tools/verify-renderstack-bounding-search/Fixtures.cs')],
-                  'dependencyFixtures': 'Explicit unmanaged AabbStreams storage, pinned NativeArray/NativeSlice views, SearchHits storage/compaction, mathematics and deferred sequential job scheduler. BurstCompiler.IsEnabled is false for executable recovery checks; no compiled Burst or erased intrinsic behavior is substituted.'},
+                  'dependencyFixtures': 'Explicit unmanaged AabbStreams storage, pinned NativeArray/NativeSlice views, SearchHits storage/compaction, mathematics and deferred sequential job scheduler. Controlled compiler callbacks test recovered cache helpers, zero-pointer enabled fallback and failure/reentrant publication. No compiled Burst/native pointer is executed or erased intrinsic behavior substituted.'},
               'contractComparison': {**contract, 'nativeFieldOffsetsChecked': field_offsets}, 'outlinedSseComparison': equivalence,
               'limitations': ['Original client/native code was read as bytes and never loaded or executed.',
                   'The actual source file is compiled with explicit storage and scheduler fixtures; no complete RenderStack or Unity runtime execution is claimed.',
-                  'Four function-pointer initialization helpers, QueryAvx2 and WideAxis.Inside remain explicit unknowns. Zero native intrinsic fallbacks are not promoted into invented original expressions.',
-                  'Dispatcher fallback paths execute with Burst disabled. Compiled Burst functions and their native-pointer initialization/execution paths are not verified.',
+                  'QueryAvx2 and WideAxis.Inside remain explicit unknowns. The four pointer-cache helpers are separately owned by renderstack-bounding-burst-recovery.json. Zero native intrinsic fallbacks are not promoted into invented original expressions.',
+                  'Dispatcher fallback paths execute with Burst disabled and controlled enabled compilation returning zero. Cached nonzero values are tested only through cache getters, never unmanaged invocation; external Burst compilation/native execution are not verified.',
                   'External AabbStreams/SearchHits allocation and compaction remain dependency calls. Fixtures verify ordinary effects and caller ordering rather than recover their implementations.',
                   'Unsafe invalid/dangling/aliasing pointers, concurrent source mutation, allocation exhaustion, huge overflowing capacities and actual native scheduler races are not executed.',
                   'Padded lanes are intentionally preserved; inverse queries with NaN/extreme coordinates can return indices beyond logical Count within scanned groups.',
                   'Physical verifier tokens are compiler-assigned, and escaped generated C# names are representation aliases. No whole-type completion claim is made.']}
     target = ROOT / 'evidence/renderstack-bounding-search-recovery.json'
-    target.write_text(json.dumps(report, indent=2) + '\n', encoding='utf-8')
+    target.write_text(json.dumps(report, indent=2) + '\n', encoding='utf-8',newline='\n')
     print(json.dumps({'output': str(target), 'status': 'passed', 'methods': 26, 'checksPerConfiguration': runs[0]['checks']}))
 
 

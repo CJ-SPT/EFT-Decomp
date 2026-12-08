@@ -1,12 +1,14 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+// REIMPLEMENTED GAME SOURCE. Native-backed color correction with retained reviewed leaves.
+// Evidence: evidence/renderstack-color-correction-recovery.json; evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
 using System.Runtime.CompilerServices;
 using Il2CppDummyDll;
 using RenderStackStructure.Core;
+using RenderStackStructure.Utils;
 using UnityEngine;
+using UnityEngine.Rendering;
 
 namespace ImageEffects.BcgStructure;
 
@@ -24,11 +26,11 @@ public class BrightnessContrastGamma : IImageEffect
 
     [Token(Token = "0x4000026")]
     [FieldOffset(Offset = "0x0")]
-    private static readonly int BcgId;
+    private static readonly int BcgId = Shader.PropertyToID("_BCG");
 
     [Token(Token = "0x4000027")]
     [FieldOffset(Offset = "0x4")]
-    private static readonly int CoeffsId;
+    private static readonly int CoeffsId = Shader.PropertyToID("_Coeffs");
 
     [Token(Token = "0x4000028")]
     [FieldOffset(Offset = "0x10")]
@@ -60,37 +62,72 @@ public class BrightnessContrastGamma : IImageEffect
     {
         [Token(Token = "0x600002A")]
         [Address(RVA = "0x49EFC10", Offset = "0x49EE610", VA = "0x1849EFC10", Slot = "4")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600002A token=0x600002A RVA=0x49EFC10"); }
+        get
+        {
+            // Reimplemented token=0x0600002A; native variants in evidence/renderstack-color-correction-native.json.
+            // Evidence: evidence/renderstack-color-correction-recovery.json.
+            return _value.Current.Enabled;
+        }
         [Token(Token = "0x600002B")]
         [Address(RVA = "0x49EFC60", Offset = "0x49EE660", VA = "0x1849EFC60", Slot = "5")]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600002B token=0x600002B RVA=0x49EFC60"); }
+        set
+        {
+            // Reimplemented token=0x0600002B; native variants in evidence/renderstack-color-correction-native.json.
+            // Evidence: evidence/renderstack-color-correction-recovery.json.
+            BrightnessContrastGammaSettings baseline = _value.Baseline;
+            baseline.Enabled = value;
+            _value.Baseline = baseline;
+        }
     }
 
     [Token(Token = "0x600002C")]
     [Address(RVA = "0x49EFDD0", Offset = "0x49EE7D0", VA = "0x1849EFDD0")]
     public BrightnessContrastGamma(ImageEffectContext context, BrightnessContrastGammaProfile profile)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600002C token=0x600002C RVA=0x49EFDD0");
+        // Reimplemented token=0x0600002C; native variants in evidence/renderstack-color-correction-native.json.
+        // Evidence: evidence/renderstack-color-correction-recovery.json.
+        BrightnessContrastGammaSettings initial = new BrightnessContrastGammaSettings
+        {
+            Enabled = profile.IsEnabled,
+            Brightness = profile.Brightness,
+            Contrast = profile.Contrast,
+            Gamma = profile.Gamma,
+        };
+        _value = new VolumeValue<BrightnessContrastGammaSettings>(
+            initial,
+            _003C_003EO._003C0_003E__Normalize ??= new VolumeValue<BrightnessContrastGammaSettings>.Normalizer(
+                BrightnessContrastGammaSettings.Normalize
+            )
+        );
+        _material = new Material(profile.Shader);
+        _profile = profile;
     }
 
     [Token(Token = "0x600002D")]
     [Address(RVA = "0x49F02B0", Offset = "0x49EECB0", VA = "0x1849F02B0", Slot = "7")]
     public void Dispose()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600002D token=0x600002D RVA=0x49F02B0");
+        // Reimplemented token=0x0600002D; native variants in evidence/renderstack-color-correction-native.json.
+        // Evidence: evidence/renderstack-color-correction-recovery.json.
+        _value.Dispose();
+        RenderStackUtils.SafeDestroy(_material);
     }
 
     [Token(Token = "0x600002E")]
     [Address(RVA = "0x49F03E0", Offset = "0x49EEDE0", VA = "0x1849F03E0", Slot = "6")]
     public RenderResult Render(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600002E token=0x600002E RVA=0x49F03E0");
+        // Reimplemented token=0x0600002E; native variants in evidence/renderstack-color-correction-native.json.
+        // Evidence: evidence/renderstack-color-correction-recovery.json.
+        ref readonly BrightnessContrastGammaSettings current = ref _value.Current;
+        _material.SetVector(
+            BcgId,
+            new Vector4((current.Brightness + 100f) * 0.01f, (current.Contrast + 100f) * 0.01f, 1f / current.Gamma, 0f)
+        );
+        _material.SetVector(CoeffsId, new Vector4(_profile.RedCoeff, _profile.GreenCoeff, _profile.BlueCoeff, 1f));
+        context.CommandBuffer.Blit(context.Source, new RenderTargetIdentifier(context.Destination), _material);
+        return RenderResult.Execute;
     }
 
-    [Token(Token = "0x600002F")]
-    [Address(RVA = "0x49F05E0", Offset = "0x49EEFE0", VA = "0x1849F05E0")]
-    static BrightnessContrastGamma()
-    {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600002F token=0x600002F RVA=0x49F05E0");
-    }
+    // Original initializer token=0x0600002F nativeRVA=0x49F05E0; field initializers preserve BeforeFieldInit.
 }

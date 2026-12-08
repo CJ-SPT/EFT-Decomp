@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// NATIVE-BACKED GAME SOURCE. Generic profile factories and quality serialization; abstract contracts retained.
+// Evidence: evidence/renderstack-profile-factories-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -16,13 +16,20 @@ public abstract class ImageEffectProfile<TEffect> : ImageEffectProfileBase
     public sealed override Type EffectType
     {
         [Token(Token = "0x6001869")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001869 token=0x6001869 RVA=unavailable"); }
+        get
+        {
+            // Reimplemented token=0x06001869; native variants in evidence/renderstack-profile-factories-native.json.
+            // Evidence: evidence/renderstack-profile-factories-recovery.json.
+            return typeof(TEffect);
+        }
     }
 
     [Token(Token = "0x600186A")]
     public sealed override IImageEffect Create(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600186A token=0x600186A RVA=unavailable");
+        // Reimplemented token=0x0600186A; native variants in evidence/renderstack-profile-factories-native.json.
+        // Evidence: evidence/renderstack-profile-factories-recovery.json.
+        return CreateInternal(context);
     }
 
     [Token(Token = "0x600186B")]
@@ -31,6 +38,7 @@ public abstract class ImageEffectProfile<TEffect> : ImageEffectProfileBase
     [Token(Token = "0x600186C")]
     protected ImageEffectProfile()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600186C token=0x600186C RVA=unavailable");
+        // Reimplemented token=0x0600186C; native variants in evidence/renderstack-profile-factories-native.json.
+        // Evidence: evidence/renderstack-profile-factories-recovery.json.
     }
 }

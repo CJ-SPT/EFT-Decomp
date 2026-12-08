@@ -1,0 +1,2444 @@
+{
+  "schemaVersion": 1,
+  "assembly": "RenderStack",
+  "status": "managed-verified",
+  "binary": {
+    "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+    "bytes": 129803232,
+    "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+  },
+  "metadata": {
+    "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+    "bytes": 26858220,
+    "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+  },
+  "nativeEvidence": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-bounding-burst-native.json",
+    "bytes": 962158,
+    "sha256": "fe6f720b2d18ef0c34d195b4c3338d27dc93261e80c40f6752120417174d79be"
+  },
+  "proofTool": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_bounding_burst_recovery.py",
+    "bytes": 42380,
+    "sha256": "129081bb5167fadd05fee772a323b2153129402b6bf5a3121aa9b6a8afc95295"
+  },
+  "scope": "Four new bounding-search Burst pointer-cache resolvers. All prior body ownership retained, two erased intrinsics and eight runtime delegate declarations unpromoted; no whole-type or whole-assembly completion claim.",
+  "methods": [
+    {
+      "originalToken": "0x06001A2A",
+      "dummyToken": "0x06001A2A",
+      "methodIndex": 124523,
+      "typeDefinitionIndex": 20006,
+      "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.WriteAll_00001A0C$BurstDirectCall",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/WriteAll_00001A0C$BurstDirectCall",
+      "signature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.WriteAll_00001A0C$BurstDirectCall::GetFunctionPointerDiscard(System.IntPtr&)",
+      "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch/WriteAll_00001A0C$BurstDirectCall::GetFunctionPointerDiscard(System.IntPtr&)",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
+      "method": "GetFunctionPointerDiscard",
+      "nativeRvas": [
+        "0x4A8B220"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8B220",
+          "ownerEntryVA": "0x184A8B220",
+          "rva": "0x4A8B220",
+          "fileOffset": 78158880,
+          "endExclusive": "0x184A8B3E5",
+          "sha256": "b25402d4dedb5fd073d38ab838b3f74a8ae0e54497569699ccaf4c1a672c591f"
+        }
+      ],
+      "body": "if (Pointer == IntPtr.Zero)\n{\n    Pointer = BurstCompiler.CompileFunctionPointer(new WriteAll_00001A0C_0024PostfixBurstDelegate(WriteAll)).Value;\n}\nP_0 = Pointer;",
+      "sourceBodyNormalizedSha256": "7e4052cdb50e3543067bb8b2b95ade3b27caf436c6e990e99c957f2390431307",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A2B",
+      "dummyToken": "0x06001A2B",
+      "methodIndex": 124524,
+      "typeDefinitionIndex": 20006,
+      "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.WriteAll_00001A0C$BurstDirectCall",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/WriteAll_00001A0C$BurstDirectCall",
+      "signature": "System.IntPtr RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.WriteAll_00001A0C$BurstDirectCall::GetFunctionPointer()",
+      "canonicalNativeSignature": "System.IntPtr RenderStackStructure.Core.Collections.FastBoundingSearch/WriteAll_00001A0C$BurstDirectCall::GetFunctionPointer()",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
+      "method": "GetFunctionPointer",
+      "nativeRvas": [
+        "0x4A8B3F0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8B3F0",
+          "ownerEntryVA": "0x184A8B3F0",
+          "rva": "0x4A8B3F0",
+          "fileOffset": 78159344,
+          "endExclusive": "0x184A8B413",
+          "sha256": "94f58cd579d66afb8458a4c086a73b07554f7cd4c61c33889e6cb44a45ae37ea"
+        }
+      ],
+      "body": "IntPtr pointer = IntPtr.Zero;\nGetFunctionPointerDiscard(ref pointer);\nreturn pointer;",
+      "sourceBodyNormalizedSha256": "27ee3a98d3ceffeff1a6ca3463a8b68da0113c9879e384c6d7053b710e6ee0bd",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A31",
+      "dummyToken": "0x06001A31",
+      "methodIndex": 124530,
+      "typeDefinitionIndex": 20008,
+      "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.Query_00001A0D$BurstDirectCall",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/Query_00001A0D$BurstDirectCall",
+      "signature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.Query_00001A0D$BurstDirectCall::GetFunctionPointerDiscard(System.IntPtr&)",
+      "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch/Query_00001A0D$BurstDirectCall::GetFunctionPointerDiscard(System.IntPtr&)",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
+      "method": "GetFunctionPointerDiscard",
+      "nativeRvas": [
+        "0x4A8B7D0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8B7D0",
+          "ownerEntryVA": "0x184A8B7D0",
+          "rva": "0x4A8B7D0",
+          "fileOffset": 78160336,
+          "endExclusive": "0x184A8B995",
+          "sha256": "e20a6d950c92fb018d7646ca4e1deb676cbe2438049a88cbd53c38eb3de2ff09"
+        }
+      ],
+      "body": "if (Pointer == IntPtr.Zero)\n{\n    Pointer = BurstCompiler.CompileFunctionPointer(new Query_00001A0D_0024PostfixBurstDelegate(Query)).Value;\n}\nP_0 = Pointer;",
+      "sourceBodyNormalizedSha256": "0f0f2dfbb6b70f358c619f81e908a2e68899e7f6e5a7baab7c45aab69399a50a",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001A32",
+      "dummyToken": "0x06001A32",
+      "methodIndex": 124531,
+      "typeDefinitionIndex": 20008,
+      "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.Query_00001A0D$BurstDirectCall",
+      "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/Query_00001A0D$BurstDirectCall",
+      "signature": "System.IntPtr RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.Query_00001A0D$BurstDirectCall::GetFunctionPointer()",
+      "canonicalNativeSignature": "System.IntPtr RenderStackStructure.Core.Collections.FastBoundingSearch/Query_00001A0D$BurstDirectCall::GetFunctionPointer()",
+      "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
+      "method": "GetFunctionPointer",
+      "nativeRvas": [
+        "0x4A8B9A0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184A8B9A0",
+          "ownerEntryVA": "0x184A8B9A0",
+          "rva": "0x4A8B9A0",
+          "fileOffset": 78160800,
+          "endExclusive": "0x184A8B9C3",
+          "sha256": "94f58cd579d66afb8458a4c086a73b07554f7cd4c61c33889e6cb44a45ae37ea"
+        }
+      ],
+      "body": "IntPtr pointer = IntPtr.Zero;\nGetFunctionPointerDiscard(ref pointer);\nreturn pointer;",
+      "sourceBodyNormalizedSha256": "27ee3a98d3ceffeff1a6ca3463a8b68da0113c9879e384c6d7053b710e6ee0bd",
+      "status": "managed-verified"
+    }
+  ],
+  "reviewedTypes": [],
+  "sourceFiles": [
+    {
+      "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
+      "sha256": "76eb11fe228fc64d2eaf65b715118ea4c5f6e62ca4b88e8de455d28eb96766b5"
+    }
+  ],
+  "counts": {
+    "newMethods": 4,
+    "originalDeclarationTypes": 9,
+    "originalDeclarationMethods": 42,
+    "originalFields": 29,
+    "remainingUnknownBodies": 2,
+    "runtimeDelegateDeclarationsUnpromoted": 8,
+    "completeTypes": 0
+  },
+  "contractComparison": {
+    "status": "passed",
+    "types": 9,
+    "methods": 42,
+    "fields": 29,
+    "runtimeDeclarationsUnpromoted": 8,
+    "compilerOwnedRuntimeRepresentations": [
+      {
+        "originalTypeToken": "0x020003DE",
+        "rawCompilerMethod": {
+          "signature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch/WriteAll_00001A0C$PostfixBurstDelegate::Invoke(RenderStackStructure.Core.Collections.AabbStreams& modreq(System.Runtime.InteropServices.InAttribute),RenderStackStructure.Core.Collections.FastBoundingSearch/Aabb*,System.Int32)",
+          "originalToken": null,
+          "token": "0x06000096",
+          "flags": 454,
+          "implementationFlags": 3,
+          "returnAttributes": [],
+          "returnFlags": 0,
+          "overrides": [],
+          "parameters": [
+            {
+              "name": "streams",
+              "type": "RenderStackStructure.Core.Collections.AabbStreams& modreq(System.Runtime.InteropServices.InAttribute)",
+              "flags": 1,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": [
+                "System.Void System.Runtime.CompilerServices.IsReadOnlyAttribute::.ctor():AQAAAA=="
+              ]
+            },
+            {
+              "name": "bounds",
+              "type": "RenderStackStructure.Core.Collections.FastBoundingSearch/Aabb*",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            },
+            {
+              "name": "count",
+              "type": "System.Int32",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            }
+          ],
+          "genericParameters": [],
+          "attributes": [],
+          "callSites": [],
+          "body": [
+            null
+          ]
+        },
+        "logicalSignature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch/WriteAll_00001A0C$PostfixBurstDelegate::Invoke(RenderStackStructure.Core.Collections.AabbStreams&,RenderStackStructure.Core.Collections.FastBoundingSearch/Aabb*,System.Int32)",
+        "scope": "Runtime declaration unpromoted; original readonly flags/attributes required. Compiler adds exactly listed input modreqs and repeats readonly inputs in APM EndInvoke; no APM API/behavior recovery claim."
+      },
+      {
+        "originalTypeToken": "0x020003DE",
+        "rawCompilerMethod": {
+          "signature": "System.IAsyncResult RenderStackStructure.Core.Collections.FastBoundingSearch/WriteAll_00001A0C$PostfixBurstDelegate::BeginInvoke(RenderStackStructure.Core.Collections.AabbStreams& modreq(System.Runtime.InteropServices.InAttribute),RenderStackStructure.Core.Collections.FastBoundingSearch/Aabb*,System.Int32,System.AsyncCallback,System.Object)",
+          "originalToken": null,
+          "token": "0x06000097",
+          "flags": 454,
+          "implementationFlags": 3,
+          "returnAttributes": [],
+          "returnFlags": 0,
+          "overrides": [],
+          "parameters": [
+            {
+              "name": "streams",
+              "type": "RenderStackStructure.Core.Collections.AabbStreams& modreq(System.Runtime.InteropServices.InAttribute)",
+              "flags": 1,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": [
+                "System.Void System.Runtime.CompilerServices.IsReadOnlyAttribute::.ctor():AQAAAA=="
+              ]
+            },
+            {
+              "name": "bounds",
+              "type": "RenderStackStructure.Core.Collections.FastBoundingSearch/Aabb*",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            },
+            {
+              "name": "count",
+              "type": "System.Int32",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            },
+            {
+              "name": "callback",
+              "type": "System.AsyncCallback",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            },
+            {
+              "name": "object",
+              "type": "System.Object",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            }
+          ],
+          "genericParameters": [],
+          "attributes": [],
+          "callSites": [],
+          "body": [
+            null
+          ]
+        },
+        "logicalSignature": "System.IAsyncResult RenderStackStructure.Core.Collections.FastBoundingSearch/WriteAll_00001A0C$PostfixBurstDelegate::BeginInvoke(RenderStackStructure.Core.Collections.AabbStreams&,RenderStackStructure.Core.Collections.FastBoundingSearch/Aabb*,System.Int32,System.AsyncCallback,System.Object)",
+        "scope": "Runtime declaration unpromoted; original readonly flags/attributes required. Compiler adds exactly listed input modreqs and repeats readonly inputs in APM EndInvoke; no APM API/behavior recovery claim."
+      },
+      {
+        "originalTypeToken": "0x020003DE",
+        "rawCompilerMethod": {
+          "signature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch/WriteAll_00001A0C$PostfixBurstDelegate::EndInvoke(RenderStackStructure.Core.Collections.AabbStreams& modreq(System.Runtime.InteropServices.InAttribute),System.IAsyncResult)",
+          "originalToken": null,
+          "token": "0x06000098",
+          "flags": 454,
+          "implementationFlags": 3,
+          "returnAttributes": [],
+          "returnFlags": 0,
+          "overrides": [],
+          "parameters": [
+            {
+              "name": "streams",
+              "type": "RenderStackStructure.Core.Collections.AabbStreams& modreq(System.Runtime.InteropServices.InAttribute)",
+              "flags": 1,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": [
+                "System.Void System.Runtime.CompilerServices.IsReadOnlyAttribute::.ctor():AQAAAA=="
+              ]
+            },
+            {
+              "name": "result",
+              "type": "System.IAsyncResult",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            }
+          ],
+          "genericParameters": [],
+          "attributes": [],
+          "callSites": [],
+          "body": [
+            null
+          ]
+        },
+        "logicalSignature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch/WriteAll_00001A0C$PostfixBurstDelegate::EndInvoke(System.IAsyncResult)",
+        "scope": "Runtime declaration unpromoted; original readonly flags/attributes required. Compiler adds exactly listed input modreqs and repeats readonly inputs in APM EndInvoke; no APM API/behavior recovery claim."
+      },
+      {
+        "originalTypeToken": "0x020003E0",
+        "rawCompilerMethod": {
+          "signature": "System.Int32 RenderStackStructure.Core.Collections.FastBoundingSearch/Query_00001A0D$PostfixBurstDelegate::Invoke(RenderStackStructure.Core.Collections.AabbStreams& modreq(System.Runtime.InteropServices.InAttribute),Unity.Mathematics.float3& modreq(System.Runtime.InteropServices.InAttribute),System.Int32,System.Int32,System.Int32,System.UInt64*,System.Int32*)",
+          "originalToken": null,
+          "token": "0x0600009D",
+          "flags": 454,
+          "implementationFlags": 3,
+          "returnAttributes": [],
+          "returnFlags": 0,
+          "overrides": [],
+          "parameters": [
+            {
+              "name": "bounds",
+              "type": "RenderStackStructure.Core.Collections.AabbStreams& modreq(System.Runtime.InteropServices.InAttribute)",
+              "flags": 1,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": [
+                "System.Void System.Runtime.CompilerServices.IsReadOnlyAttribute::.ctor():AQAAAA=="
+              ]
+            },
+            {
+              "name": "point",
+              "type": "Unity.Mathematics.float3& modreq(System.Runtime.InteropServices.InAttribute)",
+              "flags": 1,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": [
+                "System.Void System.Runtime.CompilerServices.IsReadOnlyAttribute::.ctor():AQAAAA=="
+              ]
+            },
+            {
+              "name": "inverseMask",
+              "type": "System.Int32",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            },
+            {
+              "name": "start",
+              "type": "System.Int32",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            },
+            {
+              "name": "end",
+              "type": "System.Int32",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            },
+            {
+              "name": "lanes",
+              "type": "System.UInt64*",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            },
+            {
+              "name": "hits",
+              "type": "System.Int32*",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            }
+          ],
+          "genericParameters": [],
+          "attributes": [],
+          "callSites": [],
+          "body": [
+            null
+          ]
+        },
+        "logicalSignature": "System.Int32 RenderStackStructure.Core.Collections.FastBoundingSearch/Query_00001A0D$PostfixBurstDelegate::Invoke(RenderStackStructure.Core.Collections.AabbStreams&,Unity.Mathematics.float3&,System.Int32,System.Int32,System.Int32,System.UInt64*,System.Int32*)",
+        "scope": "Runtime declaration unpromoted; original readonly flags/attributes required. Compiler adds exactly listed input modreqs and repeats readonly inputs in APM EndInvoke; no APM API/behavior recovery claim."
+      },
+      {
+        "originalTypeToken": "0x020003E0",
+        "rawCompilerMethod": {
+          "signature": "System.IAsyncResult RenderStackStructure.Core.Collections.FastBoundingSearch/Query_00001A0D$PostfixBurstDelegate::BeginInvoke(RenderStackStructure.Core.Collections.AabbStreams& modreq(System.Runtime.InteropServices.InAttribute),Unity.Mathematics.float3& modreq(System.Runtime.InteropServices.InAttribute),System.Int32,System.Int32,System.Int32,System.UInt64*,System.Int32*,System.AsyncCallback,System.Object)",
+          "originalToken": null,
+          "token": "0x0600009E",
+          "flags": 454,
+          "implementationFlags": 3,
+          "returnAttributes": [],
+          "returnFlags": 0,
+          "overrides": [],
+          "parameters": [
+            {
+              "name": "bounds",
+              "type": "RenderStackStructure.Core.Collections.AabbStreams& modreq(System.Runtime.InteropServices.InAttribute)",
+              "flags": 1,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": [
+                "System.Void System.Runtime.CompilerServices.IsReadOnlyAttribute::.ctor():AQAAAA=="
+              ]
+            },
+            {
+              "name": "point",
+              "type": "Unity.Mathematics.float3& modreq(System.Runtime.InteropServices.InAttribute)",
+              "flags": 1,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": [
+                "System.Void System.Runtime.CompilerServices.IsReadOnlyAttribute::.ctor():AQAAAA=="
+              ]
+            },
+            {
+              "name": "inverseMask",
+              "type": "System.Int32",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            },
+            {
+              "name": "start",
+              "type": "System.Int32",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            },
+            {
+              "name": "end",
+              "type": "System.Int32",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            },
+            {
+              "name": "lanes",
+              "type": "System.UInt64*",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            },
+            {
+              "name": "hits",
+              "type": "System.Int32*",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            },
+            {
+              "name": "callback",
+              "type": "System.AsyncCallback",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            },
+            {
+              "name": "object",
+              "type": "System.Object",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            }
+          ],
+          "genericParameters": [],
+          "attributes": [],
+          "callSites": [],
+          "body": [
+            null
+          ]
+        },
+        "logicalSignature": "System.IAsyncResult RenderStackStructure.Core.Collections.FastBoundingSearch/Query_00001A0D$PostfixBurstDelegate::BeginInvoke(RenderStackStructure.Core.Collections.AabbStreams&,Unity.Mathematics.float3&,System.Int32,System.Int32,System.Int32,System.UInt64*,System.Int32*,System.AsyncCallback,System.Object)",
+        "scope": "Runtime declaration unpromoted; original readonly flags/attributes required. Compiler adds exactly listed input modreqs and repeats readonly inputs in APM EndInvoke; no APM API/behavior recovery claim."
+      },
+      {
+        "originalTypeToken": "0x020003E0",
+        "rawCompilerMethod": {
+          "signature": "System.Int32 RenderStackStructure.Core.Collections.FastBoundingSearch/Query_00001A0D$PostfixBurstDelegate::EndInvoke(RenderStackStructure.Core.Collections.AabbStreams& modreq(System.Runtime.InteropServices.InAttribute),Unity.Mathematics.float3& modreq(System.Runtime.InteropServices.InAttribute),System.IAsyncResult)",
+          "originalToken": null,
+          "token": "0x0600009F",
+          "flags": 454,
+          "implementationFlags": 3,
+          "returnAttributes": [],
+          "returnFlags": 0,
+          "overrides": [],
+          "parameters": [
+            {
+              "name": "bounds",
+              "type": "RenderStackStructure.Core.Collections.AabbStreams& modreq(System.Runtime.InteropServices.InAttribute)",
+              "flags": 1,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": [
+                "System.Void System.Runtime.CompilerServices.IsReadOnlyAttribute::.ctor():AQAAAA=="
+              ]
+            },
+            {
+              "name": "point",
+              "type": "Unity.Mathematics.float3& modreq(System.Runtime.InteropServices.InAttribute)",
+              "flags": 1,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": [
+                "System.Void System.Runtime.CompilerServices.IsReadOnlyAttribute::.ctor():AQAAAA=="
+              ]
+            },
+            {
+              "name": "result",
+              "type": "System.IAsyncResult",
+              "flags": 0,
+              "hasConstant": false,
+              "constant": null,
+              "attributes": []
+            }
+          ],
+          "genericParameters": [],
+          "attributes": [],
+          "callSites": [],
+          "body": [
+            null
+          ]
+        },
+        "logicalSignature": "System.Int32 RenderStackStructure.Core.Collections.FastBoundingSearch/Query_00001A0D$PostfixBurstDelegate::EndInvoke(System.IAsyncResult)",
+        "scope": "Runtime declaration unpromoted; original readonly flags/attributes required. Compiler adds exactly listed input modreqs and repeats readonly inputs in APM EndInvoke; no APM API/behavior recovery claim."
+      }
+    ],
+    "exactUnnamedParameterAliases": [
+      {
+        "methodToken": "0x06001A2A",
+        "originalName": "",
+        "sourceName": "P_0"
+      },
+      {
+        "methodToken": "0x06001A26",
+        "parameterIndex": 0,
+        "originalName": "",
+        "sourceName": "object"
+      },
+      {
+        "methodToken": "0x06001A26",
+        "parameterIndex": 1,
+        "originalName": "",
+        "sourceName": "method"
+      },
+      {
+        "methodToken": "0x06001A28",
+        "parameterIndex": 3,
+        "originalName": "",
+        "sourceName": "callback"
+      },
+      {
+        "methodToken": "0x06001A28",
+        "parameterIndex": 4,
+        "originalName": "",
+        "sourceName": "object"
+      },
+      {
+        "methodToken": "0x06001A29",
+        "parameterIndex": 0,
+        "originalName": "",
+        "sourceName": "result"
+      },
+      {
+        "methodToken": "0x06001A31",
+        "originalName": "",
+        "sourceName": "P_0"
+      },
+      {
+        "methodToken": "0x06001A2D",
+        "parameterIndex": 0,
+        "originalName": "",
+        "sourceName": "object"
+      },
+      {
+        "methodToken": "0x06001A2D",
+        "parameterIndex": 1,
+        "originalName": "",
+        "sourceName": "method"
+      },
+      {
+        "methodToken": "0x06001A2F",
+        "parameterIndex": 7,
+        "originalName": "",
+        "sourceName": "callback"
+      },
+      {
+        "methodToken": "0x06001A2F",
+        "parameterIndex": 8,
+        "originalName": "",
+        "sourceName": "object"
+      },
+      {
+        "methodToken": "0x06001A30",
+        "parameterIndex": 0,
+        "originalName": "",
+        "sourceName": "result"
+      }
+    ],
+    "missingConstantRowsRepaired": [
+      {
+        "parameterIndex": 101264,
+        "typeIndex": 56092,
+        "dataIndex": 786224,
+        "originalMethodToken": "0x06001A0E",
+        "parameter": "allocator",
+        "originalParameterToken": "0x08001157",
+        "parameterType": {
+          "index": 39118,
+          "kind": "VALUETYPE",
+          "attrs": "0x1010",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 23318,
+          "name": "Allocator",
+          "namespace": "Unity.Collections",
+          "image": "UnityEngine.CoreModule.dll"
+        },
+        "constantType": {
+          "index": 56092,
+          "kind": "I4",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 17452,
+          "name": "Int32",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        },
+        "value": 4,
+        "metadataFileOffset": 1849192,
+        "rawBytes": "08"
+      },
+      {
+        "parameterIndex": 101275,
+        "typeIndex": 56781,
+        "dataIndex": -1,
+        "originalMethodToken": "0x06001A18",
+        "parameter": "dep",
+        "originalParameterToken": "0x08001162",
+        "parameterType": {
+          "index": 56785,
+          "kind": "VALUETYPE",
+          "attrs": "0x1010",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 23261,
+          "name": "JobHandle",
+          "namespace": "Unity.Jobs",
+          "image": "UnityEngine.CoreModule.dll"
+        },
+        "constantType": {
+          "index": 56781,
+          "kind": "VALUETYPE",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 23261,
+          "name": "JobHandle",
+          "namespace": "Unity.Jobs",
+          "image": "UnityEngine.CoreModule.dll"
+        },
+        "value": null,
+        "metadataFileOffset": null,
+        "rawBytes": ""
+      }
+    ],
+    "cdeclCallSites": [
+      {
+        "originalMethodToken": "0x06001A2C",
+        "convention": 1,
+        "hasThis": false,
+        "result": "System.Void",
+        "parameters": [
+          "RenderStackStructure.Core.Collections.AabbStreams& modreq(System.Runtime.InteropServices.InAttribute)",
+          "RenderStackStructure.Core.Collections.FastBoundingSearch/Aabb*",
+          "System.Int32"
+        ]
+      },
+      {
+        "originalMethodToken": "0x06001A33",
+        "convention": 1,
+        "hasThis": false,
+        "result": "System.Int32",
+        "parameters": [
+          "RenderStackStructure.Core.Collections.AabbStreams& modreq(System.Runtime.InteropServices.InAttribute)",
+          "Unity.Mathematics.float3& modreq(System.Runtime.InteropServices.InAttribute)",
+          "System.Int32",
+          "System.Int32",
+          "System.Int32",
+          "System.UInt64*",
+          "System.Int32*"
+        ]
+      }
+    ],
+    "bindings": [
+      {
+        "originalToken": "0x06001A22",
+        "dummyToken": "0x06001A22",
+        "methodIndex": 124515,
+        "typeDefinitionIndex": 20002,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/WideAxis",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/WideAxis",
+        "signature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch/WideAxis::.ctor(System.Single*,System.Single*,System.Single)",
+        "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch/WideAxis::.ctor(System.Single*,System.Single*,System.Single)"
+      },
+      {
+        "originalToken": "0x06001A23",
+        "dummyToken": "0x06001A23",
+        "methodIndex": 124516,
+        "typeDefinitionIndex": 20002,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/WideAxis",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/WideAxis",
+        "signature": "Unity.Burst.Intrinsics.v256 RenderStackStructure.Core.Collections.FastBoundingSearch/WideAxis::Inside(System.Int32)",
+        "canonicalNativeSignature": "Unity.Burst.Intrinsics.v256 RenderStackStructure.Core.Collections.FastBoundingSearch/WideAxis::Inside(System.Int32)"
+      },
+      {
+        "originalToken": "0x06001A24",
+        "dummyToken": "0x06001A24",
+        "methodIndex": 124517,
+        "typeDefinitionIndex": 20003,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/QueryJob",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/QueryJob",
+        "signature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch/QueryJob::Execute()",
+        "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch/QueryJob::Execute()"
+      },
+      {
+        "originalToken": "0x06001A25",
+        "dummyToken": "0x06001A25",
+        "methodIndex": 124518,
+        "typeDefinitionIndex": 20004,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/ChunkJob",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/ChunkJob",
+        "signature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch/ChunkJob::Execute(System.Int32)",
+        "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch/ChunkJob::Execute(System.Int32)"
+      },
+      {
+        "originalToken": "0x06001A26",
+        "dummyToken": "0x06001A26",
+        "methodIndex": 124519,
+        "typeDefinitionIndex": 20005,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.WriteAll_00001A0C$PostfixBurstDelegate",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/WriteAll_00001A0C$PostfixBurstDelegate",
+        "signature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.WriteAll_00001A0C$PostfixBurstDelegate::.ctor(System.Object,System.IntPtr)",
+        "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch/WriteAll_00001A0C$PostfixBurstDelegate::.ctor(System.Object,System.IntPtr)"
+      },
+      {
+        "originalToken": "0x06001A27",
+        "dummyToken": "0x06001A27",
+        "methodIndex": 124520,
+        "typeDefinitionIndex": 20005,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.WriteAll_00001A0C$PostfixBurstDelegate",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/WriteAll_00001A0C$PostfixBurstDelegate",
+        "signature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.WriteAll_00001A0C$PostfixBurstDelegate::Invoke(RenderStackStructure.Core.Collections.AabbStreams&,RenderStackStructure.Core.Collections.FastBoundingSearch/Aabb*,System.Int32)",
+        "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch/WriteAll_00001A0C$PostfixBurstDelegate::Invoke(RenderStackStructure.Core.Collections.AabbStreams&,RenderStackStructure.Core.Collections.FastBoundingSearch/Aabb*,System.Int32)"
+      },
+      {
+        "originalToken": "0x06001A28",
+        "dummyToken": "0x06001A28",
+        "methodIndex": 124521,
+        "typeDefinitionIndex": 20005,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.WriteAll_00001A0C$PostfixBurstDelegate",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/WriteAll_00001A0C$PostfixBurstDelegate",
+        "signature": "System.IAsyncResult RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.WriteAll_00001A0C$PostfixBurstDelegate::BeginInvoke(RenderStackStructure.Core.Collections.AabbStreams&,RenderStackStructure.Core.Collections.FastBoundingSearch/Aabb*,System.Int32,System.AsyncCallback,System.Object)",
+        "canonicalNativeSignature": "System.IAsyncResult RenderStackStructure.Core.Collections.FastBoundingSearch/WriteAll_00001A0C$PostfixBurstDelegate::BeginInvoke(RenderStackStructure.Core.Collections.AabbStreams&,RenderStackStructure.Core.Collections.FastBoundingSearch/Aabb*,System.Int32,System.AsyncCallback,System.Object)"
+      },
+      {
+        "originalToken": "0x06001A29",
+        "dummyToken": "0x06001A29",
+        "methodIndex": 124522,
+        "typeDefinitionIndex": 20005,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.WriteAll_00001A0C$PostfixBurstDelegate",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/WriteAll_00001A0C$PostfixBurstDelegate",
+        "signature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.WriteAll_00001A0C$PostfixBurstDelegate::EndInvoke(System.IAsyncResult)",
+        "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch/WriteAll_00001A0C$PostfixBurstDelegate::EndInvoke(System.IAsyncResult)"
+      },
+      {
+        "originalToken": "0x06001A2A",
+        "dummyToken": "0x06001A2A",
+        "methodIndex": 124523,
+        "typeDefinitionIndex": 20006,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.WriteAll_00001A0C$BurstDirectCall",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/WriteAll_00001A0C$BurstDirectCall",
+        "signature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.WriteAll_00001A0C$BurstDirectCall::GetFunctionPointerDiscard(System.IntPtr&)",
+        "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch/WriteAll_00001A0C$BurstDirectCall::GetFunctionPointerDiscard(System.IntPtr&)"
+      },
+      {
+        "originalToken": "0x06001A2B",
+        "dummyToken": "0x06001A2B",
+        "methodIndex": 124524,
+        "typeDefinitionIndex": 20006,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.WriteAll_00001A0C$BurstDirectCall",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/WriteAll_00001A0C$BurstDirectCall",
+        "signature": "System.IntPtr RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.WriteAll_00001A0C$BurstDirectCall::GetFunctionPointer()",
+        "canonicalNativeSignature": "System.IntPtr RenderStackStructure.Core.Collections.FastBoundingSearch/WriteAll_00001A0C$BurstDirectCall::GetFunctionPointer()"
+      },
+      {
+        "originalToken": "0x06001A2C",
+        "dummyToken": "0x06001A2C",
+        "methodIndex": 124525,
+        "typeDefinitionIndex": 20006,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.WriteAll_00001A0C$BurstDirectCall",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/WriteAll_00001A0C$BurstDirectCall",
+        "signature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.WriteAll_00001A0C$BurstDirectCall::Invoke(RenderStackStructure.Core.Collections.AabbStreams&,RenderStackStructure.Core.Collections.FastBoundingSearch/Aabb*,System.Int32)",
+        "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch/WriteAll_00001A0C$BurstDirectCall::Invoke(RenderStackStructure.Core.Collections.AabbStreams&,RenderStackStructure.Core.Collections.FastBoundingSearch/Aabb*,System.Int32)"
+      },
+      {
+        "originalToken": "0x06001A2D",
+        "dummyToken": "0x06001A2D",
+        "methodIndex": 124526,
+        "typeDefinitionIndex": 20007,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.Query_00001A0D$PostfixBurstDelegate",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/Query_00001A0D$PostfixBurstDelegate",
+        "signature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.Query_00001A0D$PostfixBurstDelegate::.ctor(System.Object,System.IntPtr)",
+        "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch/Query_00001A0D$PostfixBurstDelegate::.ctor(System.Object,System.IntPtr)"
+      },
+      {
+        "originalToken": "0x06001A2E",
+        "dummyToken": "0x06001A2E",
+        "methodIndex": 124527,
+        "typeDefinitionIndex": 20007,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.Query_00001A0D$PostfixBurstDelegate",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/Query_00001A0D$PostfixBurstDelegate",
+        "signature": "System.Int32 RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.Query_00001A0D$PostfixBurstDelegate::Invoke(RenderStackStructure.Core.Collections.AabbStreams&,Unity.Mathematics.float3&,System.Int32,System.Int32,System.Int32,System.UInt64*,System.Int32*)",
+        "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastBoundingSearch/Query_00001A0D$PostfixBurstDelegate::Invoke(RenderStackStructure.Core.Collections.AabbStreams&,Unity.Mathematics.float3&,System.Int32,System.Int32,System.Int32,System.UInt64*,System.Int32*)"
+      },
+      {
+        "originalToken": "0x06001A2F",
+        "dummyToken": "0x06001A2F",
+        "methodIndex": 124528,
+        "typeDefinitionIndex": 20007,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.Query_00001A0D$PostfixBurstDelegate",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/Query_00001A0D$PostfixBurstDelegate",
+        "signature": "System.IAsyncResult RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.Query_00001A0D$PostfixBurstDelegate::BeginInvoke(RenderStackStructure.Core.Collections.AabbStreams&,Unity.Mathematics.float3&,System.Int32,System.Int32,System.Int32,System.UInt64*,System.Int32*,System.AsyncCallback,System.Object)",
+        "canonicalNativeSignature": "System.IAsyncResult RenderStackStructure.Core.Collections.FastBoundingSearch/Query_00001A0D$PostfixBurstDelegate::BeginInvoke(RenderStackStructure.Core.Collections.AabbStreams&,Unity.Mathematics.float3&,System.Int32,System.Int32,System.Int32,System.UInt64*,System.Int32*,System.AsyncCallback,System.Object)"
+      },
+      {
+        "originalToken": "0x06001A30",
+        "dummyToken": "0x06001A30",
+        "methodIndex": 124529,
+        "typeDefinitionIndex": 20007,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.Query_00001A0D$PostfixBurstDelegate",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/Query_00001A0D$PostfixBurstDelegate",
+        "signature": "System.Int32 RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.Query_00001A0D$PostfixBurstDelegate::EndInvoke(System.IAsyncResult)",
+        "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastBoundingSearch/Query_00001A0D$PostfixBurstDelegate::EndInvoke(System.IAsyncResult)"
+      },
+      {
+        "originalToken": "0x06001A31",
+        "dummyToken": "0x06001A31",
+        "methodIndex": 124530,
+        "typeDefinitionIndex": 20008,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.Query_00001A0D$BurstDirectCall",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/Query_00001A0D$BurstDirectCall",
+        "signature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.Query_00001A0D$BurstDirectCall::GetFunctionPointerDiscard(System.IntPtr&)",
+        "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch/Query_00001A0D$BurstDirectCall::GetFunctionPointerDiscard(System.IntPtr&)"
+      },
+      {
+        "originalToken": "0x06001A32",
+        "dummyToken": "0x06001A32",
+        "methodIndex": 124531,
+        "typeDefinitionIndex": 20008,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.Query_00001A0D$BurstDirectCall",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/Query_00001A0D$BurstDirectCall",
+        "signature": "System.IntPtr RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.Query_00001A0D$BurstDirectCall::GetFunctionPointer()",
+        "canonicalNativeSignature": "System.IntPtr RenderStackStructure.Core.Collections.FastBoundingSearch/Query_00001A0D$BurstDirectCall::GetFunctionPointer()"
+      },
+      {
+        "originalToken": "0x06001A33",
+        "dummyToken": "0x06001A33",
+        "methodIndex": 124532,
+        "typeDefinitionIndex": 20008,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.Query_00001A0D$BurstDirectCall",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch/Query_00001A0D$BurstDirectCall",
+        "signature": "System.Int32 RenderStackStructure.Core.Collections.FastBoundingSearch/RenderStackStructure.Core.Collections.Query_00001A0D$BurstDirectCall::Invoke(RenderStackStructure.Core.Collections.AabbStreams&,Unity.Mathematics.float3&,System.Int32,System.Int32,System.Int32,System.UInt64*,System.Int32*)",
+        "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastBoundingSearch/Query_00001A0D$BurstDirectCall::Invoke(RenderStackStructure.Core.Collections.AabbStreams&,Unity.Mathematics.float3&,System.Int32,System.Int32,System.Int32,System.UInt64*,System.Int32*)"
+      },
+      {
+        "originalToken": "0x06001A0A",
+        "dummyToken": "0x06001A0A",
+        "methodIndex": 124491,
+        "typeDefinitionIndex": 20009,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "signature": "System.Int32 RenderStackStructure.Core.Collections.FastBoundingSearch::get_Count()",
+        "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastBoundingSearch::get_Count()"
+      },
+      {
+        "originalToken": "0x06001A0B",
+        "dummyToken": "0x06001A0B",
+        "methodIndex": 124492,
+        "typeDefinitionIndex": 20009,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "signature": "System.Int32 RenderStackStructure.Core.Collections.FastBoundingSearch::get_Capacity()",
+        "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastBoundingSearch::get_Capacity()"
+      },
+      {
+        "originalToken": "0x06001A0C",
+        "dummyToken": "0x06001A0C",
+        "methodIndex": 124493,
+        "typeDefinitionIndex": 20009,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "signature": "Unity.Collections.NativeArray`1<System.Int32> RenderStackStructure.Core.Collections.FastBoundingSearch::get_Hits()",
+        "canonicalNativeSignature": "Unity.Collections.NativeArray`1<System.Int32> RenderStackStructure.Core.Collections.FastBoundingSearch::get_Hits()"
+      },
+      {
+        "originalToken": "0x06001A0D",
+        "dummyToken": "0x06001A0D",
+        "methodIndex": 124494,
+        "typeDefinitionIndex": 20009,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "signature": "System.Int32 RenderStackStructure.Core.Collections.FastBoundingSearch::get_HitsCount()",
+        "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastBoundingSearch::get_HitsCount()"
+      },
+      {
+        "originalToken": "0x06001A0E",
+        "dummyToken": "0x06001A0E",
+        "methodIndex": 124495,
+        "typeDefinitionIndex": 20009,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "signature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch::.ctor(System.Int32,System.Boolean,Unity.Collections.Allocator)",
+        "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch::.ctor(System.Int32,System.Boolean,Unity.Collections.Allocator)"
+      },
+      {
+        "originalToken": "0x06001A0F",
+        "dummyToken": "0x06001A0F",
+        "methodIndex": 124496,
+        "typeDefinitionIndex": 20009,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "signature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch::Dispose()",
+        "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch::Dispose()"
+      },
+      {
+        "originalToken": "0x06001A10",
+        "dummyToken": "0x06001A10",
+        "methodIndex": 124497,
+        "typeDefinitionIndex": 20009,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "signature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch::CopyTo(RenderStackStructure.Core.Collections.FastBoundingSearch)",
+        "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch::CopyTo(RenderStackStructure.Core.Collections.FastBoundingSearch)"
+      },
+      {
+        "originalToken": "0x06001A11",
+        "dummyToken": "0x06001A11",
+        "methodIndex": 124498,
+        "typeDefinitionIndex": 20009,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "signature": "System.Int32 RenderStackStructure.Core.Collections.FastBoundingSearch::Add(Unity.Mathematics.float3&,Unity.Mathematics.float3&)",
+        "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastBoundingSearch::Add(Unity.Mathematics.float3&,Unity.Mathematics.float3&)"
+      },
+      {
+        "originalToken": "0x06001A12",
+        "dummyToken": "0x06001A12",
+        "methodIndex": 124499,
+        "typeDefinitionIndex": 20009,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "signature": "System.Boolean RenderStackStructure.Core.Collections.FastBoundingSearch::Set(System.Int32,Unity.Mathematics.float3&,Unity.Mathematics.float3&)",
+        "canonicalNativeSignature": "System.Boolean RenderStackStructure.Core.Collections.FastBoundingSearch::Set(System.Int32,Unity.Mathematics.float3&,Unity.Mathematics.float3&)"
+      },
+      {
+        "originalToken": "0x06001A13",
+        "dummyToken": "0x06001A13",
+        "methodIndex": 124500,
+        "typeDefinitionIndex": 20009,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "signature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch::SetAll(Unity.Collections.NativeArray`1<RenderStackStructure.Core.Collections.FastBoundingSearch/Aabb>)",
+        "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch::SetAll(Unity.Collections.NativeArray`1<RenderStackStructure.Core.Collections.FastBoundingSearch/Aabb>)"
+      },
+      {
+        "originalToken": "0x06001A14",
+        "dummyToken": "0x06001A14",
+        "methodIndex": 124501,
+        "typeDefinitionIndex": 20009,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "signature": "System.Boolean RenderStackStructure.Core.Collections.FastBoundingSearch::RemoveAt(System.Int32)",
+        "canonicalNativeSignature": "System.Boolean RenderStackStructure.Core.Collections.FastBoundingSearch::RemoveAt(System.Int32)"
+      },
+      {
+        "originalToken": "0x06001A15",
+        "dummyToken": "0x06001A15",
+        "methodIndex": 124502,
+        "typeDefinitionIndex": 20009,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "signature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch::Clear()",
+        "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch::Clear()"
+      },
+      {
+        "originalToken": "0x06001A16",
+        "dummyToken": "0x06001A16",
+        "methodIndex": 124503,
+        "typeDefinitionIndex": 20009,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "signature": "Unity.Collections.NativeSlice`1<System.Int32> RenderStackStructure.Core.Collections.FastBoundingSearch::GetResults()",
+        "canonicalNativeSignature": "Unity.Collections.NativeSlice`1<System.Int32> RenderStackStructure.Core.Collections.FastBoundingSearch::GetResults()"
+      },
+      {
+        "originalToken": "0x06001A17",
+        "dummyToken": "0x06001A17",
+        "methodIndex": 124504,
+        "typeDefinitionIndex": 20009,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "signature": "Unity.Collections.NativeSlice`1<System.Int32> RenderStackStructure.Core.Collections.FastBoundingSearch::Find(Unity.Mathematics.float3)",
+        "canonicalNativeSignature": "Unity.Collections.NativeSlice`1<System.Int32> RenderStackStructure.Core.Collections.FastBoundingSearch::Find(Unity.Mathematics.float3)"
+      },
+      {
+        "originalToken": "0x06001A18",
+        "dummyToken": "0x06001A18",
+        "methodIndex": 124505,
+        "typeDefinitionIndex": 20009,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "signature": "Unity.Jobs.JobHandle RenderStackStructure.Core.Collections.FastBoundingSearch::ScheduleFind(Unity.Mathematics.float3,Unity.Jobs.JobHandle)",
+        "canonicalNativeSignature": "Unity.Jobs.JobHandle RenderStackStructure.Core.Collections.FastBoundingSearch::ScheduleFind(Unity.Mathematics.float3,Unity.Jobs.JobHandle)"
+      },
+      {
+        "originalToken": "0x06001A19",
+        "dummyToken": "0x06001A19",
+        "methodIndex": 124506,
+        "typeDefinitionIndex": 20009,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "signature": "System.Boolean RenderStackStructure.Core.Collections.FastBoundingSearch::ResizeIfNeeded(RenderStackStructure.Core.Collections.FastBoundingSearch,System.Int32,RenderStackStructure.Core.Collections.FastBoundingSearch&)",
+        "canonicalNativeSignature": "System.Boolean RenderStackStructure.Core.Collections.FastBoundingSearch::ResizeIfNeeded(RenderStackStructure.Core.Collections.FastBoundingSearch,System.Int32,RenderStackStructure.Core.Collections.FastBoundingSearch&)"
+      },
+      {
+        "originalToken": "0x06001A1A",
+        "dummyToken": "0x06001A1A",
+        "methodIndex": 124507,
+        "typeDefinitionIndex": 20009,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "signature": "System.Int32 RenderStackStructure.Core.Collections.FastBoundingSearch::get_GroupCount()",
+        "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastBoundingSearch::get_GroupCount()"
+      },
+      {
+        "originalToken": "0x06001A1B",
+        "dummyToken": "0x06001A1B",
+        "methodIndex": 124508,
+        "typeDefinitionIndex": 20009,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "signature": "System.Int32 RenderStackStructure.Core.Collections.FastBoundingSearch::get_InverseMask()",
+        "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastBoundingSearch::get_InverseMask()"
+      },
+      {
+        "originalToken": "0x06001A1C",
+        "dummyToken": "0x06001A1C",
+        "methodIndex": 124509,
+        "typeDefinitionIndex": 20009,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "signature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch::WriteAll(RenderStackStructure.Core.Collections.AabbStreams&,RenderStackStructure.Core.Collections.FastBoundingSearch/Aabb*,System.Int32)",
+        "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch::WriteAll(RenderStackStructure.Core.Collections.AabbStreams&,RenderStackStructure.Core.Collections.FastBoundingSearch/Aabb*,System.Int32)"
+      },
+      {
+        "originalToken": "0x06001A1D",
+        "dummyToken": "0x06001A1D",
+        "methodIndex": 124510,
+        "typeDefinitionIndex": 20009,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "signature": "System.Int32 RenderStackStructure.Core.Collections.FastBoundingSearch::Query(RenderStackStructure.Core.Collections.AabbStreams&,Unity.Mathematics.float3&,System.Int32,System.Int32,System.Int32,System.UInt64*,System.Int32*)",
+        "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastBoundingSearch::Query(RenderStackStructure.Core.Collections.AabbStreams&,Unity.Mathematics.float3&,System.Int32,System.Int32,System.Int32,System.UInt64*,System.Int32*)"
+      },
+      {
+        "originalToken": "0x06001A1E",
+        "dummyToken": "0x06001A1E",
+        "methodIndex": 124511,
+        "typeDefinitionIndex": 20009,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "signature": "System.Int32 RenderStackStructure.Core.Collections.FastBoundingSearch::QueryAvx2(RenderStackStructure.Core.Collections.AabbStreams&,Unity.Mathematics.float3,System.Int32,System.Int32,System.Int32,System.UInt64*,System.Int32*)",
+        "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastBoundingSearch::QueryAvx2(RenderStackStructure.Core.Collections.AabbStreams&,Unity.Mathematics.float3,System.Int32,System.Int32,System.Int32,System.UInt64*,System.Int32*)"
+      },
+      {
+        "originalToken": "0x06001A1F",
+        "dummyToken": "0x06001A1F",
+        "methodIndex": 124512,
+        "typeDefinitionIndex": 20009,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "signature": "System.Int32 RenderStackStructure.Core.Collections.FastBoundingSearch::QuerySse2(RenderStackStructure.Core.Collections.AabbStreams&,Unity.Mathematics.float3,System.Int32,System.Int32,System.Int32,System.Int32*)",
+        "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastBoundingSearch::QuerySse2(RenderStackStructure.Core.Collections.AabbStreams&,Unity.Mathematics.float3,System.Int32,System.Int32,System.Int32,System.Int32*)"
+      },
+      {
+        "originalToken": "0x06001A20",
+        "dummyToken": "0x06001A20",
+        "methodIndex": 124513,
+        "typeDefinitionIndex": 20009,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "signature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch::WriteAll$BurstManaged(RenderStackStructure.Core.Collections.AabbStreams&,RenderStackStructure.Core.Collections.FastBoundingSearch/Aabb*,System.Int32)",
+        "canonicalNativeSignature": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch::WriteAll$BurstManaged(RenderStackStructure.Core.Collections.AabbStreams&,RenderStackStructure.Core.Collections.FastBoundingSearch/Aabb*,System.Int32)"
+      },
+      {
+        "originalToken": "0x06001A21",
+        "dummyToken": "0x06001A21",
+        "methodIndex": 124514,
+        "typeDefinitionIndex": 20009,
+        "declaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "nativeDeclaringType": "RenderStackStructure.Core.Collections.FastBoundingSearch",
+        "signature": "System.Int32 RenderStackStructure.Core.Collections.FastBoundingSearch::Query$BurstManaged(RenderStackStructure.Core.Collections.AabbStreams&,Unity.Mathematics.float3&,System.Int32,System.Int32,System.Int32,System.UInt64*,System.Int32*)",
+        "canonicalNativeSignature": "System.Int32 RenderStackStructure.Core.Collections.FastBoundingSearch::Query$BurstManaged(RenderStackStructure.Core.Collections.AabbStreams&,Unity.Mathematics.float3&,System.Int32,System.Int32,System.Int32,System.UInt64*,System.Int32*)"
+      }
+    ],
+    "sourceAddressBindings": [
+      {
+        "originalToken": "0x06001A2A",
+        "sourceAddressRva": "0x4A8B220",
+        "registeredEntryRvas": [
+          "0x4A8B220"
+        ]
+      },
+      {
+        "originalToken": "0x06001A2B",
+        "sourceAddressRva": "0x4A8B3F0",
+        "registeredEntryRvas": [
+          "0x4A8B3F0"
+        ]
+      },
+      {
+        "originalToken": "0x06001A31",
+        "sourceAddressRva": "0x4A8B7D0",
+        "registeredEntryRvas": [
+          "0x4A8B7D0"
+        ]
+      },
+      {
+        "originalToken": "0x06001A32",
+        "sourceAddressRva": "0x4A8B9A0",
+        "registeredEntryRvas": [
+          "0x4A8B9A0"
+        ]
+      }
+    ],
+    "sourceFieldOffsetBindings": {
+      "status": "passed",
+      "source": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\FastBoundingSearch.cs",
+        "sha256": "76eb11fe228fc64d2eaf65b715118ea4c5f6e62ca4b88e8de455d28eb96766b5"
+      },
+      "fields": 29,
+      "annotatedOffsets": 26,
+      "literalFieldsWithoutOffsets": [
+        "0x04001933",
+        "0x04001934",
+        "0x04001935"
+      ],
+      "bindings": [
+        {
+          "originalToken": "0x0400193E",
+          "field": "Min",
+          "nativeBoxedOffset": 16,
+          "sourceOffset": 0,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x0400193F",
+          "field": "Max",
+          "nativeBoxedOffset": 28,
+          "sourceOffset": 12,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001940",
+          "field": "_min",
+          "nativeBoxedOffset": 16,
+          "sourceOffset": 0,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001941",
+          "field": "_max",
+          "nativeBoxedOffset": 24,
+          "sourceOffset": 8,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001942",
+          "field": "_point",
+          "nativeBoxedOffset": 32,
+          "sourceOffset": 16,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001943",
+          "field": "Bounds",
+          "nativeBoxedOffset": 16,
+          "sourceOffset": 0,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001944",
+          "field": "Point",
+          "nativeBoxedOffset": 40,
+          "sourceOffset": 24,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001945",
+          "field": "InverseMask",
+          "nativeBoxedOffset": 52,
+          "sourceOffset": 36,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001946",
+          "field": "GroupCount",
+          "nativeBoxedOffset": 56,
+          "sourceOffset": 40,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001947",
+          "field": "Hits",
+          "nativeBoxedOffset": 64,
+          "sourceOffset": 48,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001948",
+          "field": "Bounds",
+          "nativeBoxedOffset": 16,
+          "sourceOffset": 0,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x04001949",
+          "field": "Point",
+          "nativeBoxedOffset": 40,
+          "sourceOffset": 24,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x0400194A",
+          "field": "InverseMask",
+          "nativeBoxedOffset": 52,
+          "sourceOffset": 36,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x0400194B",
+          "field": "GroupCount",
+          "nativeBoxedOffset": 56,
+          "sourceOffset": 40,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x0400194C",
+          "field": "ChunkCount",
+          "nativeBoxedOffset": 60,
+          "sourceOffset": 44,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x0400194D",
+          "field": "Hits",
+          "nativeBoxedOffset": 64,
+          "sourceOffset": 48,
+          "boxedHeaderAdjustment": 16
+        },
+        {
+          "originalToken": "0x0400194E",
+          "field": "Pointer",
+          "nativeBoxedOffset": 0,
+          "sourceOffset": 0,
+          "boxedHeaderAdjustment": 0
+        },
+        {
+          "originalToken": "0x0400194F",
+          "field": "Pointer",
+          "nativeBoxedOffset": 0,
+          "sourceOffset": 0,
+          "boxedHeaderAdjustment": 0
+        },
+        {
+          "originalToken": "0x04001936",
+          "field": "_allocator",
+          "nativeBoxedOffset": 16,
+          "sourceOffset": 16,
+          "boxedHeaderAdjustment": 0
+        },
+        {
+          "originalToken": "0x04001937",
+          "field": "_capacity",
+          "nativeBoxedOffset": 20,
+          "sourceOffset": 20,
+          "boxedHeaderAdjustment": 0
+        },
+        {
+          "originalToken": "0x04001938",
+          "field": "_inverseLogic",
+          "nativeBoxedOffset": 24,
+          "sourceOffset": 24,
+          "boxedHeaderAdjustment": 0
+        },
+        {
+          "originalToken": "0x04001939",
+          "field": "_padMin",
+          "nativeBoxedOffset": 28,
+          "sourceOffset": 28,
+          "boxedHeaderAdjustment": 0
+        },
+        {
+          "originalToken": "0x0400193A",
+          "field": "_padMax",
+          "nativeBoxedOffset": 32,
+          "sourceOffset": 32,
+          "boxedHeaderAdjustment": 0
+        },
+        {
+          "originalToken": "0x0400193B",
+          "field": "_count",
+          "nativeBoxedOffset": 36,
+          "sourceOffset": 36,
+          "boxedHeaderAdjustment": 0
+        },
+        {
+          "originalToken": "0x0400193C",
+          "field": "_bounds",
+          "nativeBoxedOffset": 40,
+          "sourceOffset": 40,
+          "boxedHeaderAdjustment": 0
+        },
+        {
+          "originalToken": "0x0400193D",
+          "field": "_hits",
+          "nativeBoxedOffset": 64,
+          "sourceOffset": 64,
+          "boxedHeaderAdjustment": 0
+        }
+      ],
+      "scope": "Original Token-to-field identity and exact native offset annotations. Four value-type owners use native boxed offsets minus the 16-byte object header; outer class and static offsets remain exact."
+    },
+    "requiredNewBurstApis": {
+      "status": "passed",
+      "requiredApis": 2,
+      "bindings": [
+        {
+          "originalToken": "0x06000024",
+          "image": "Unity.Burst.dll",
+          "methodIndex": 176296,
+          "signature": "Unity.Burst.FunctionPointer`1<T> Unity.Burst.BurstCompiler::CompileFunctionPointer(T)",
+          "sourceCalls": [
+            {
+              "originalSourceMethodToken": "0x06001A2A",
+              "sourceMethod": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch/WriteAll_00001A0C_0024BurstDirectCall::GetFunctionPointerDiscard(System.IntPtr&)",
+              "call": "Unity.Burst.FunctionPointer`1<T> Unity.Burst.BurstCompiler::CompileFunctionPointer<RenderStackStructure.Core.Collections.FastBoundingSearch/WriteAll_00001A0C_0024PostfixBurstDelegate>(T)"
+            },
+            {
+              "originalSourceMethodToken": "0x06001A31",
+              "sourceMethod": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch/Query_00001A0D_0024BurstDirectCall::GetFunctionPointerDiscard(System.IntPtr&)",
+              "call": "Unity.Burst.FunctionPointer`1<T> Unity.Burst.BurstCompiler::CompileFunctionPointer<RenderStackStructure.Core.Collections.FastBoundingSearch/Query_00001A0D_0024PostfixBurstDelegate>(T)"
+            }
+          ],
+          "genericParameters": [
+            {
+              "name": "T",
+              "flags": 4,
+              "constraints": []
+            }
+          ],
+          "declaringTypeGenericParameters": []
+        },
+        {
+          "originalToken": "0x060000DC",
+          "image": "Unity.Burst.dll",
+          "methodIndex": 176480,
+          "signature": "System.IntPtr Unity.Burst.FunctionPointer`1::get_Value()",
+          "sourceCalls": [
+            {
+              "originalSourceMethodToken": "0x06001A2A",
+              "sourceMethod": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch/WriteAll_00001A0C_0024BurstDirectCall::GetFunctionPointerDiscard(System.IntPtr&)",
+              "call": "System.IntPtr Unity.Burst.FunctionPointer`1<RenderStackStructure.Core.Collections.FastBoundingSearch/WriteAll_00001A0C_0024PostfixBurstDelegate>::get_Value()"
+            },
+            {
+              "originalSourceMethodToken": "0x06001A31",
+              "sourceMethod": "System.Void RenderStackStructure.Core.Collections.FastBoundingSearch/Query_00001A0D_0024BurstDirectCall::GetFunctionPointerDiscard(System.IntPtr&)",
+              "call": "System.IntPtr Unity.Burst.FunctionPointer`1<RenderStackStructure.Core.Collections.FastBoundingSearch/Query_00001A0D_0024PostfixBurstDelegate>::get_Value()"
+            }
+          ],
+          "genericParameters": [],
+          "declaringTypeGenericParameters": [
+            {
+              "name": "T",
+              "flags": 0,
+              "constraints": []
+            }
+          ]
+        }
+      ],
+      "requiredApiEvidence": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-burst\\final\\required-apis.json",
+        "bytes": 4212,
+        "sha256": "b5af24a6be4569da2c4b2ce81522f53828e8cc9408ef8ac4dd286c308e4593ed"
+      },
+      "scope": "Every newly required Burst compiler/value reference in the four actual resolver bodies binds original SDK and native signatures/flags/constraints; compiled boundary generic constraints are exact. External compiler execution/implementation equivalence unclaimed."
+    },
+    "negativeGuardChecks": [
+      {
+        "name": "source dispatcher BeforeFieldInit flag",
+        "status": "passed"
+      },
+      {
+        "name": "source field token association",
+        "status": "passed"
+      },
+      {
+        "name": "source method token association",
+        "status": "passed"
+      },
+      {
+        "name": "source property token association",
+        "status": "passed"
+      },
+      {
+        "name": "source method flags",
+        "status": "passed"
+      },
+      {
+        "name": "source method iflags",
+        "status": "passed"
+      },
+      {
+        "name": "source return attributes",
+        "status": "passed"
+      },
+      {
+        "name": "source BurstDiscard attribute",
+        "status": "passed"
+      },
+      {
+        "name": "source original callback target",
+        "status": "passed"
+      },
+      {
+        "name": "original readonly contract",
+        "status": "passed"
+      },
+      {
+        "name": "source readonly modreq",
+        "status": "passed"
+      },
+      {
+        "name": "original method annotation swap",
+        "status": "passed"
+      },
+      {
+        "name": "original source optional flags",
+        "status": "passed"
+      },
+      {
+        "name": "Cdecl argument type 0x06001A2C",
+        "status": "passed"
+      },
+      {
+        "name": "Cdecl argument arity 0x06001A2C",
+        "status": "passed"
+      },
+      {
+        "name": "Cdecl convention 0x06001A2C",
+        "status": "passed"
+      },
+      {
+        "name": "Cdecl argument type 0x06001A33",
+        "status": "passed"
+      },
+      {
+        "name": "Cdecl argument arity 0x06001A33",
+        "status": "passed"
+      },
+      {
+        "name": "Cdecl convention 0x06001A33",
+        "status": "passed"
+      },
+      {
+        "name": "fresh typed delegate",
+        "status": "passed"
+      },
+      {
+        "name": "local initial zero",
+        "status": "passed"
+      },
+      {
+        "name": "ref cache reread",
+        "status": "passed"
+      },
+      {
+        "name": "source native RVA",
+        "status": "passed"
+      },
+      {
+        "name": "erased marker",
+        "status": "passed"
+      },
+      {
+        "name": "typed original target changed",
+        "status": "passed"
+      },
+      {
+        "name": "typed compiler delegate changed",
+        "status": "passed"
+      },
+      {
+        "name": "raw original unwind changed",
+        "status": "passed"
+      },
+      {
+        "name": "native scheduling API identity changed",
+        "status": "passed"
+      },
+      {
+        "name": "API flags",
+        "status": "passed"
+      },
+      {
+        "name": "API fixture generic constraints",
+        "status": "passed"
+      },
+      {
+        "name": "API fixture type constraint",
+        "status": "passed"
+      },
+      {
+        "name": "API caller association",
+        "status": "passed"
+      }
+    ],
+    "retainedContracts": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-burst\\final\\selected-contracts.json",
+      "bytes": 209683,
+      "sha256": "a7b50e5d7fdccb8cfa8ac8c3da33691d5e784a6ce4a115e13cecd84b6131e53f"
+    },
+    "sharedFixtureConstraintRepairs": [
+      {
+        "source": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-bounding-search\\Fixtures.cs",
+          "bytes": 12552,
+          "sha256": "75f140c74a3bdad1bab5d1698bc614de5e7a8e541f8c7ef67f652e50f86b5eca"
+        },
+        "originalFunctionPointerTypeParameterFlags": 0,
+        "compiledCompilerMethodParameterFlags": 4,
+        "scope": "Fixture-only repair: remove extra type constraint, retain original compiler method class constraint. Original SDK/native/Cecil API gate independently establishes the distinction."
+      },
+      {
+        "source": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-search-storage\\SearchBoundaryFixtures.cs",
+          "bytes": 4783,
+          "sha256": "c6cb687951058144439c8ccb438196788540330960a3f312e1e3db01f0d5493d"
+        },
+        "originalFunctionPointerTypeParameterFlags": 0,
+        "compiledCompilerMethodParameterFlags": 4,
+        "scope": "Fixture-only repair: remove extra type constraint, retain original compiler method class constraint. Original SDK/native/Cecil API gate independently establishes the distinction."
+      },
+      {
+        "source": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-frustum-search\\SearchBoundaryFixtures.cs",
+          "bytes": 4331,
+          "sha256": "3217fad6ff4edd1a5ce5ca11c736f0d88752c047794980adde5e9a965ec383d0"
+        },
+        "originalFunctionPointerTypeParameterFlags": 0,
+        "compiledCompilerMethodParameterFlags": 4,
+        "scope": "Fixture-only repair: remove extra type constraint, retain original compiler method class constraint. Original SDK/native/Cecil API gate independently establishes the distinction."
+      },
+      {
+        "source": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-spatial-data-integration\\Prepare.py",
+          "bytes": 3968,
+          "sha256": "6f548d2cd5f8a61e792b07f2634658b7968adc0473558a8b644e5564d107aac0"
+        },
+        "originalFunctionPointerTypeParameterFlags": 0,
+        "compiledCompilerMethodParameterFlags": 4,
+        "scope": "Fixture-only repair: remove extra type constraint, retain original compiler method class constraint. Original SDK/native/Cecil API gate independently establishes the distinction."
+      }
+    ],
+    "exactSourceRepairs": [
+      "Two cache helper unsafe modifiers supply legal C# context for delegates with pointer arguments; CLI signatures/flags unchanged.",
+      "Two preexisting escaped external MonoPInvokeCallback typeof aliases are repaired to the independently original-bound actual nested delegates; all callback attribute semantics then compare exactly."
+    ]
+  },
+  "managedVerification": {
+    "project": "tools/verify-renderstack-bounding-search/VerifyRenderStackBoundingSearch.csproj",
+    "runs": [
+      {
+        "configuration": "Release",
+        "status": "passed",
+        "checks": 7013,
+        "newCacheAssertions": 60,
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-burst\\final\\Release.log",
+          "bytes": 51,
+          "sha256": "6a9ea347e9b0ba8d851f0a42f4651f4bf8915f77a744ad9b2af9b00a333cfa6c"
+        },
+        "verifierAssembly": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackBoundingSearch\\Release\\net9.0\\GameAssembly.RenderStackBoundingSearch.Verification.dll",
+          "bytes": 46592,
+          "sha256": "c6b5a884d03f9ddb99d975be2591cae4120fbc3006d2e7b81028e909a4a2fd97"
+        }
+      },
+      {
+        "configuration": "Debug",
+        "status": "passed",
+        "checks": 7013,
+        "newCacheAssertions": 60,
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-burst\\final\\Debug.log",
+          "bytes": 51,
+          "sha256": "6a9ea347e9b0ba8d851f0a42f4651f4bf8915f77a744ad9b2af9b00a333cfa6c"
+        },
+        "verifierAssembly": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackBoundingSearch\\Debug\\net9.0\\GameAssembly.RenderStackBoundingSearch.Verification.dll",
+          "bytes": 48128,
+          "sha256": "7ed59aaba8f53165e82e56ba9e40d3a94c685f1a996fb8c2715bfe0353746180"
+        }
+      }
+    ],
+    "scope": "Unchanged actual FastBoundingSearch source, maintained explicit storage/math/jobs/Burst compiler boundaries; sixty new cache/order/failure/reentrancy assertions within the existing verifier. Zero pointer invokes actual fallback; nonzero cache values tested only by getters, never executed."
+  },
+  "verificationInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_bounding_burst_recovery.py",
+      "bytes": 42380,
+      "sha256": "129081bb5167fadd05fee772a323b2153129402b6bf5a3121aa9b6a8afc95295"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-bounding-search\\VerifyRenderStackBoundingSearch.csproj",
+      "bytes": 1286,
+      "sha256": "0095f3eab2f937dbb9e93e4f2ed9b78beaa6913d12dc4595a85f2704c2a397aa"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+      "bytes": 543,
+      "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\.type-reference-map.json",
+      "bytes": 331719,
+      "sha256": "bd7ff6a4c3551bcfdb809dd562a0cca578c1b635b63d8f81b0ead4c398133a2c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\registration-feasibility.json",
+      "bytes": 63458,
+      "sha256": "57d34abe93209b6654abae2fbfd5c4804dadf968c9c3191e3953dd099ffd11cc"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
+      "bytes": 3111,
+      "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\Prepare-AnimationReferences.ps1",
+      "bytes": 5202,
+      "sha256": "be1a3f95d7cca47f821c9dca3e433b22bdca7cb02de914d44e63895fa944f242"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_bounding_burst.py",
+      "bytes": 57753,
+      "sha256": "ae77b148addec9633595d7a1669ab13dc9b825565fba238e4e9ea290c8681eba"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_bounding_burst_guards.py",
+      "bytes": 24226,
+      "sha256": "02b6904871e40f63fefaee2d679096029bd685dcc029fb11f964972607a1dbc8"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_bounding_burst_api.ps1",
+      "bytes": 5749,
+      "sha256": "a99c9d200c8e22855b2c23b60c1aaa16f5157d9ae2df88de0d6d8c0e1502bc44"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\recover_renderstack_bounding_burst.py",
+      "bytes": 2556,
+      "sha256": "1021b06ff64008e0d961c27605278a4484701044c8ef97f13583e3e507131b4f"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\FastBoundingSearch.cs",
+      "bytes": 27110,
+      "sha256": "76eb11fe228fc64d2eaf65b715118ea4c5f6e62ca4b88e8de455d28eb96766b5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-bounding-search\\Fixtures.cs",
+      "bytes": 12552,
+      "sha256": "75f140c74a3bdad1bab5d1698bc614de5e7a8e541f8c7ef67f652e50f86b5eca"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-bounding-search\\Program.cs",
+      "bytes": 16472,
+      "sha256": "1a2d9890a240f0e8288226b3756d71c6fd120d6d68b3b3d0603e293b5da05a75"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-bounding-search\\BurstResolverChecks.cs",
+      "bytes": 6654,
+      "sha256": "33ebab851e5779cd267716314d77bd5e671dd24c67408cdc39689207efd135e7"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_registration.py",
+      "bytes": 18592,
+      "sha256": "51764729135a1c3a272e3adbee81d0c9243bee5fc9015e0d1a9da842e0b6fd6c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_runtime_startup.py",
+      "bytes": 22186,
+      "sha256": "b43b645c2ff40f529ff0d3248c02236fa17fc43d31aff6a694b714fc305f1e93"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_metadata107.py",
+      "bytes": 23121,
+      "sha256": "e78f11bfc91f0953bf21d9eef02ee29e75f1415884fee910b35a2dbcc964249d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_type_contracts.py",
+      "bytes": 37495,
+      "sha256": "e86caec0a280c492feab04ecee6153c995bc03673e0d7118d7f79d13c6eb7235"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_buffers_recovery.py",
+      "bytes": 16306,
+      "sha256": "4a5718837982f0d682179c2302fb8893469b3656b24752b642e440992cc7ffb0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_pool_tools_behavior.py",
+      "bytes": 16926,
+      "sha256": "58ecc063ba8f206bd326da380c2cbfe3b00037fab67738aa17bfd139d3e0e23d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_constant_buffer_dependencies.py",
+      "bytes": 7178,
+      "sha256": "176a99277e6b22da56b757e64ab2ff81aa214a6b4aed8dbd1d38bcecbdfe3b7d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_camera_resources_dependencies.py",
+      "bytes": 17665,
+      "sha256": "0c7afb533dc2d3db7bc9f1d499a1179192f66f8a0f9f12e405431f72c51fed37"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_camera_renderer_eh.py",
+      "bytes": 7871,
+      "sha256": "ad2f04541253acde8e51143c56126e49a3e2558e9f9fce6853bdfa02a2fb6733"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\recover_renderstack_volumes.py",
+      "bytes": 11602,
+      "sha256": "bb35268a970447cac641ac7b0196ded11d76cfc4848ca6a7b22a607a3821d69d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_camera_resources.py",
+      "bytes": 26140,
+      "sha256": "993e3ad882803bd9b36e085c4fae359e080fc1716d5de122ab2eaff99ce0d45b"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_choice_time_recovery.py",
+      "bytes": 10977,
+      "sha256": "0d84a4f97c23bc03872c378d6203b6e251b11ca6581dec1792f42a6e4facdf20"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_camera_resources_recovery.py",
+      "bytes": 39436,
+      "sha256": "307912ac208bcfe06f967aeb2721393161ccdfad0970557c617f18dba50f7e70"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_camera_renderer.py",
+      "bytes": 39888,
+      "sha256": "eccdb02c4d3ec2972ceabc03a2b2b5527bf0e55950697f1246c30b081d0c9265"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_simple_methods.py",
+      "bytes": 13702,
+      "sha256": "94cea62a777a1d7e989dd10ea154b532d1cf4d6ee9d1b377df201b2fa51c9a67"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_leaf_accessors.py",
+      "bytes": 17622,
+      "sha256": "0aacfeca7d6ebd8496a9574cbbdd803136ce620331756b5922b67f985a8dbb93"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\recover_renderstack_camera_renderer.py",
+      "bytes": 11192,
+      "sha256": "e85ed3e55202359501d660e8eb84377420c2eed8eb3b132f2ac9a337d3c444eb"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_camera_renderer_recovery.py",
+      "bytes": 40362,
+      "sha256": "c31b1b38d7ea8b6519d51b45eed32873850331abf75b047c9e422962390e2841"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+      "bytes": 129803232,
+      "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+      "bytes": 26858220,
+      "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Mono.Cecil.dll",
+      "bytes": 361472,
+      "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\BepInEx\\core\\Iced.dll",
+      "bytes": 1896448,
+      "sha256": "f058c01321b4cdfc9b9151879e88e59571c8d0ba176fbcf95bc936a8f3d073ed"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\RenderStack.dll",
+      "bytes": 1561600,
+      "sha256": "fea0d755453c440ec23db5a812fc2c98a39b5ebb2c04ffbf00547992ad81b071"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Il2CppDummyDll.dll",
+      "bytes": 4096,
+      "sha256": "fffc96de4efbb3194876808d582ed4aa286826e3bf06392ab41375343930d390"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\Il2CppDummyDll.dll",
+      "bytes": 4096,
+      "sha256": "91961d0d474d649d1ef8c7a58591f31213e3652322f1f468f17e57f8c26509e9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.CoreModule.dll",
+      "bytes": 1260544,
+      "sha256": "a122f983d2e52a2a9c2ed2c30aabdf307680974a3fc27cc5b615165fa1bcf9b9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\UnityEngine.CoreModule.dll",
+      "bytes": 1260544,
+      "sha256": "df73cc3973fdd37924aa3032fbe23ad8d69b7e902e53b55ca47d0c74e279e1c7"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.AnimationModule.dll",
+      "bytes": 84480,
+      "sha256": "69e7c291641a0c24223b31d9d99bf0572ea7c5202a1c8330ea6738ad3ab7cf54"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\UnityEngine.AnimationModule.dll",
+      "bytes": 84480,
+      "sha256": "53555dcc879276ab1754e89dd5ac78af1cca040b9b8aea2fee61c98763788fa9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.MathematicsModule.dll",
+      "bytes": 55808,
+      "sha256": "a61be51340470865287e82aa1a9fa1ecfc38723cd78fb8f184bdb39e91c19e73"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Unity.Burst.dll",
+      "bytes": 677888,
+      "sha256": "62df69a64d4f1f82d1653311ba02d675cc8d122d33381b0bf4333087f48a4a60"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\reference-provenance.json",
+      "bytes": 3132,
+      "sha256": "dc16cc60c6d5259d50be1052ae6dcd8be6c14e7efd3e56f542395cf154ecf0eb"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-search-storage\\SearchBoundaryFixtures.cs",
+      "bytes": 4783,
+      "sha256": "c6cb687951058144439c8ccb438196788540330960a3f312e1e3db01f0d5493d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-frustum-search\\SearchBoundaryFixtures.cs",
+      "bytes": 4331,
+      "sha256": "3217fad6ff4edd1a5ce5ca11c736f0d88752c047794980adde5e9a965ec383d0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-spatial-data-integration\\Prepare.py",
+      "bytes": 3968,
+      "sha256": "6f548d2cd5f8a61e792b07f2634658b7968adc0473558a8b644e5564d107aac0"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
+      "bytes": 2359,
+      "sha256": "173bbdfa15b389ef4ac6375a476c68115abd338a390ca2b357982f01234a638d"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm\\GlobalMetadata.cpp",
+      "bytes": 85355,
+      "sha256": "903b8b4c24cf3499b32b082e6a1ae6369e40e6afc33861d0669f0f3711fc7df8"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-class-internals.h",
+      "bytes": 23078,
+      "sha256": "199634e996c4a65856b8bd232f0c5209f05c51be83274b5d511ccc3fe5231fef"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-metadata.h",
+      "bytes": 4213,
+      "sha256": "490425d72fb6ee00078a7c1b9ca75b60104144066e8618eb7083d7917324866e"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm-utils\\BlobReader.cpp",
+      "bytes": 7319,
+      "sha256": "a0b64251e2ff1136f3fadc3cb2819858f4d6eccc5edf132ac92115bf4b3d0033"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm-utils\\BlobReader.h",
+      "bytes": 979,
+      "sha256": "5d3833fa3ec36aef442e5fa779008d4079146a0e0c4b3c436151392c4fd8b510"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\utils\\MemoryRead.cpp",
+      "bytes": 1766,
+      "sha256": "a5aa927b0583f3851875cc569ce80f6cd8a6cd58293f1833c4ac8c3817a75706"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\utils\\MemoryRead.h",
+      "bytes": 2096,
+      "sha256": "e3ce4bdc587d13217ad0ccf89cdae28ce9418d222e12a9d417fb8c439192443f"
+    }
+  ],
+  "generatedInputsRechecked": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_bounding_burst.py",
+      "bytes": 57753,
+      "sha256": "ae77b148addec9633595d7a1669ab13dc9b825565fba238e4e9ea290c8681eba"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
+      "bytes": 2359,
+      "sha256": "173bbdfa15b389ef4ac6375a476c68115abd338a390ca2b357982f01234a638d"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm\\GlobalMetadata.cpp",
+      "bytes": 85355,
+      "sha256": "903b8b4c24cf3499b32b082e6a1ae6369e40e6afc33861d0669f0f3711fc7df8"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-class-internals.h",
+      "bytes": 23078,
+      "sha256": "199634e996c4a65856b8bd232f0c5209f05c51be83274b5d511ccc3fe5231fef"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-metadata.h",
+      "bytes": 4213,
+      "sha256": "490425d72fb6ee00078a7c1b9ca75b60104144066e8618eb7083d7917324866e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-burst\\native\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-burst\\native\\no-return-helper\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\BepInEx\\core\\Iced.dll",
+      "bytes": 1896448,
+      "sha256": "f058c01321b4cdfc9b9151879e88e59571c8d0ba176fbcf95bc936a8f3d073ed"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-burst\\native\\support\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-burst\\native\\engine-wrappers\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_buffers_recovery.py",
+      "bytes": 16306,
+      "sha256": "4a5718837982f0d682179c2302fb8893469b3656b24752b642e440992cc7ffb0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_pool_tools_behavior.py",
+      "bytes": 16926,
+      "sha256": "58ecc063ba8f206bd326da380c2cbfe3b00037fab67738aa17bfd139d3e0e23d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_runtime_startup.py",
+      "bytes": 22186,
+      "sha256": "b43b645c2ff40f529ff0d3248c02236fa17fc43d31aff6a694b714fc305f1e93"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_type_contracts.py",
+      "bytes": 37495,
+      "sha256": "e86caec0a280c492feab04ecee6153c995bc03673e0d7118d7f79d13c6eb7235"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_metadata107.py",
+      "bytes": 23121,
+      "sha256": "e78f11bfc91f0953bf21d9eef02ee29e75f1415884fee910b35a2dbcc964249d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_registration.py",
+      "bytes": 18592,
+      "sha256": "51764729135a1c3a272e3adbee81d0c9243bee5fc9015e0d1a9da842e0b6fd6c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_constant_buffer_dependencies.py",
+      "bytes": 7178,
+      "sha256": "176a99277e6b22da56b757e64ab2ff81aa214a6b4aed8dbd1d38bcecbdfe3b7d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-burst\\native\\bodies.json",
+      "bytes": 696497,
+      "sha256": "697ec9e3213b25bfb33342051ec0d52df9efaa039f5642912653f0c559476d4b"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-burst\\native\\support-bodies.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-burst\\native\\call-bindings.json",
+      "bytes": 47374,
+      "sha256": "be9645195c3a0fadb7ce5fbaf741da62ec15bd17d017f589a1335cec90912ce6"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-burst\\native\\exception-bodies.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-burst\\native\\dependency-184A91990\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-burst\\native\\closed-dependency-184A91990\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-burst\\native\\dependency-182A8D080\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-burst\\native\\closed-dependency-182A8D080\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-burst\\native\\dependency-1852A2840\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-burst\\native\\closed-dependency-1852A2840\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-burst\\native\\dependency-1806BBB50\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-burst\\native\\closed-engine-wrappers\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-burst\\native\\class-initialization-runtime-boundary\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackBoundingSearch\\Release\\net9.0\\GameAssembly.RenderStackBoundingSearch.Verification.dll",
+      "bytes": 46592,
+      "sha256": "c6b5a884d03f9ddb99d975be2591cae4120fbc3006d2e7b81028e909a4a2fd97"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackBoundingSearch\\Debug\\net9.0\\GameAssembly.RenderStackBoundingSearch.Verification.dll",
+      "bytes": 48128,
+      "sha256": "7ed59aaba8f53165e82e56ba9e40d3a94c685f1a996fb8c2715bfe0353746180"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-burst\\final\\read-selected-contracts.ps1",
+      "bytes": 5274,
+      "sha256": "0138797afa9dd2e921ae38bb041ff3baed474f0c7caa76b61acaa3d5cb465433"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackBoundingSearch\\Release\\net9.0\\GameAssembly.RenderStackBoundingSearch.Verification.dll",
+      "bytes": 46592,
+      "sha256": "c6b5a884d03f9ddb99d975be2591cae4120fbc3006d2e7b81028e909a4a2fd97"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-burst\\final\\selected-contracts.json",
+      "bytes": 209683,
+      "sha256": "a7b50e5d7fdccb8cfa8ac8c3da33691d5e784a6ce4a115e13cecd84b6131e53f"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_bounding_burst_api.ps1",
+      "bytes": 5749,
+      "sha256": "a99c9d200c8e22855b2c23b60c1aaa16f5157d9ae2df88de0d6d8c0e1502bc44"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackBoundingSearch\\Release\\net9.0\\GameAssembly.RenderStackBoundingSearch.Verification.dll",
+      "bytes": 46592,
+      "sha256": "c6b5a884d03f9ddb99d975be2591cae4120fbc3006d2e7b81028e909a4a2fd97"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-bounding-burst\\final\\required-apis.json",
+      "bytes": 4212,
+      "sha256": "b5af24a6be4569da2c4b2ce81522f53828e8cc9408ef8ac4dd286c308e4593ed"
+    }
+  ],
+  "currentRawRangesChecked": 476,
+  "rawRangeEvidence": {
+    "status": "passed",
+    "retainedFragments": 44,
+    "supportFragments": 0,
+    "dependencyClosedFragments": 5,
+    "layoutCount": 16,
+    "numericBoxedLayouts": {
+      "Unity.Mathematics.float3": {
+        "instanceSize": 28,
+        "fieldOffsets": {
+          "x": 16,
+          "y": 20,
+          "z": 24
+        }
+      },
+      "Unity.Mathematics.float4": {
+        "instanceSize": 32,
+        "fieldOffsets": {
+          "x": 16,
+          "y": 20,
+          "z": 24,
+          "w": 28
+        }
+      },
+      "Unity.Burst.Intrinsics.v256": {
+        "instanceSize": 48,
+        "fieldOffsets": {
+          "Float0": 16,
+          "Float1": 20,
+          "Float2": 24,
+          "Float3": 28,
+          "Float4": 32,
+          "Float5": 36,
+          "Float6": 40,
+          "Float7": 44
+        }
+      }
+    },
+    "canonicalSchedulingIcalls": 2,
+    "zeroFillJumpTables": 4,
+    "scope": "Original bytes, method/spec/mapping/type pointers, defaults, metadata usage slots, field/size tables, virtual/interface rows, closed dependencies and scheduling ICALL cache closure. External runtime/CRT/jobs/Burst implementations are retained boundaries, not executed or promoted."
+  },
+  "typedBurstBindings": {
+    "bindings": [
+      {
+        "role": "compiler",
+        "targetOriginalToken": "0x06001A1C",
+        "delegateOriginalTypeToken": "0x020003DE",
+        "dispatcherOriginalTypeToken": "0x020003DF",
+        "apiMethodIndex": 176296,
+        "typedMethodSpecIndex": 292861,
+        "registrations": []
+      },
+      {
+        "role": "value",
+        "targetOriginalToken": "0x06001A1C",
+        "delegateOriginalTypeToken": "0x020003DE",
+        "dispatcherOriginalTypeToken": "0x020003DF",
+        "apiMethodIndex": 176480,
+        "typedMethodSpecIndex": 279280,
+        "registrations": []
+      },
+      {
+        "role": "compiler",
+        "targetOriginalToken": "0x06001A1D",
+        "delegateOriginalTypeToken": "0x020003E0",
+        "dispatcherOriginalTypeToken": "0x020003E1",
+        "apiMethodIndex": 176296,
+        "typedMethodSpecIndex": 292860,
+        "registrations": []
+      },
+      {
+        "role": "value",
+        "targetOriginalToken": "0x06001A1D",
+        "delegateOriginalTypeToken": "0x020003E0",
+        "dispatcherOriginalTypeToken": "0x020003E1",
+        "apiMethodIndex": 176480,
+        "typedMethodSpecIndex": 279279,
+        "registrations": []
+      }
+    ],
+    "registeredSharedCompilerMappings": [
+      {
+        "va": "0x182A8D080",
+        "rva": "0x2A8D080",
+        "methodIndex": 176296,
+        "type": "BurstCompiler",
+        "namespace": "Unity.Burst",
+        "method": "CompileFunctionPointer",
+        "image": "Unity.Burst.dll",
+        "methodSpecIndex": 253121,
+        "classArguments": [],
+        "methodArguments": [
+          {
+            "index": 73313,
+            "kind": "CLASS",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": false,
+            "typeDefinitionIndex": 33107,
+            "name": "__Canon",
+            "namespace": "System",
+            "image": "__Generated"
+          }
+        ],
+        "genericMethodPointerIndex": 225277,
+        "pointerFileOffset": 104498296,
+        "methodSpecFileOffset": 102137612,
+        "methodSpecBytesHex": "a8b00200ffffffff06000000",
+        "genericMappingFileOffset": 108203184,
+        "genericMappingBytesHex": "c1dc0300fd6f0300d0730000ffffffff"
+      }
+    ],
+    "rawRanges": [
+      {
+        "fileOffset": 109284600,
+        "bytesHex": "c8ce368701000000",
+        "sha256": "a89dd748ec88e0a7dfb2f5fa9a54f8f68645ef457f431539de5218a4d19ef146",
+        "role": "Original registered Il2CppType pointer"
+      },
+      {
+        "fileOffset": 121020616,
+        "bytesHex": "264e0000000000000000120000000000",
+        "sha256": "cce4ced038a1c96f7c9f6f5bbb27e6e688f5486c7ffc1ead03a6e3dd7fb82c0d",
+        "role": "Original typed Il2CppType"
+      },
+      {
+        "fileOffset": 102614492,
+        "bytesHex": "a8b00200ffffffffe55e0000",
+        "sha256": "6abeb39c84d693047c1d1f570480970ba98145af9dfaba1988d75a04702ac5f1",
+        "role": "Typed compiler MethodSpec"
+      },
+      {
+        "fileOffset": 98935496,
+        "bytesHex": "00b4e68501000000",
+        "sha256": "1c1ca7fa57675bea83064a48ac8aa62f2123a6ac46f586528ab91efee9e12acc",
+        "role": "Typed instantiation registration"
+      },
+      {
+        "fileOffset": 98997248,
+        "bytesHex": "01000000000000006079228701000000",
+        "sha256": "660275acc6017796fb57be74c9a0008af4cc1d922c178e54004911e87de23107",
+        "role": "Typed Il2CppGenericInst"
+      },
+      {
+        "fileOffset": 119688032,
+        "bytesHex": "78c2338701000000",
+        "sha256": "25daf4e324031647eeebdf5a5c41ab8e421b900a6ef422e5e92575b393d9aac0",
+        "role": "Typed delegate type argument pointer"
+      },
+      {
+        "fileOffset": 109284608,
+        "bytesHex": "78c2338701000000",
+        "sha256": "25daf4e324031647eeebdf5a5c41ab8e421b900a6ef422e5e92575b393d9aac0",
+        "role": "Original registered Il2CppType pointer"
+      },
+      {
+        "fileOffset": 120820856,
+        "bytesHex": "254e0000000000000000120000000000",
+        "sha256": "6aea6b24a560d046a2aa8dff21fd96854eea5c9729f6d37b62500ccbf32be4d4",
+        "role": "Original typed Il2CppType"
+      },
+      {
+        "fileOffset": 102451520,
+        "bytesHex": "60b10200e55e0000ffffffff",
+        "sha256": "e7283e03cf628365ed93b8666a65b93b61d3fc2a258d40c9a16a557a37d79c6e",
+        "role": "Typed value MethodSpec"
+      },
+      {
+        "fileOffset": 98935496,
+        "bytesHex": "00b4e68501000000",
+        "sha256": "1c1ca7fa57675bea83064a48ac8aa62f2123a6ac46f586528ab91efee9e12acc",
+        "role": "Typed instantiation registration"
+      },
+      {
+        "fileOffset": 98997248,
+        "bytesHex": "01000000000000006079228701000000",
+        "sha256": "660275acc6017796fb57be74c9a0008af4cc1d922c178e54004911e87de23107",
+        "role": "Typed Il2CppGenericInst"
+      },
+      {
+        "fileOffset": 119688032,
+        "bytesHex": "78c2338701000000",
+        "sha256": "25daf4e324031647eeebdf5a5c41ab8e421b900a6ef422e5e92575b393d9aac0",
+        "role": "Typed delegate type argument pointer"
+      },
+      {
+        "fileOffset": 109284608,
+        "bytesHex": "78c2338701000000",
+        "sha256": "25daf4e324031647eeebdf5a5c41ab8e421b900a6ef422e5e92575b393d9aac0",
+        "role": "Original registered Il2CppType pointer"
+      },
+      {
+        "fileOffset": 120820856,
+        "bytesHex": "254e0000000000000000120000000000",
+        "sha256": "6aea6b24a560d046a2aa8dff21fd96854eea5c9729f6d37b62500ccbf32be4d4",
+        "role": "Original typed Il2CppType"
+      },
+      {
+        "fileOffset": 109284576,
+        "bytesHex": "e8ce368701000000",
+        "sha256": "b55e11a60e67dace10c74f03921249671f9a109d18d8f37ff7d541aa090e2d08",
+        "role": "Original registered Il2CppType pointer"
+      },
+      {
+        "fileOffset": 121020648,
+        "bytesHex": "284e0000000000000000120000000000",
+        "sha256": "e9b4b81627ac81a7b5ac4c14be67aedfae3a8168a827d6955830ac99cadb0ad2",
+        "role": "Original typed Il2CppType"
+      },
+      {
+        "fileOffset": 102614480,
+        "bytesHex": "a8b00200ffffffffe45e0000",
+        "sha256": "35325cd82451589bd06cce65300c06ef13796cea6dfadf029380aa5954c440ad",
+        "role": "Typed compiler MethodSpec"
+      },
+      {
+        "fileOffset": 98935488,
+        "bytesHex": "f0b3e68501000000",
+        "sha256": "49eb849390edc24be774ecad65ccc7b646cea1a2685b2f5802a8bbf0b5f548a7",
+        "role": "Typed instantiation registration"
+      },
+      {
+        "fileOffset": 98997232,
+        "bytesHex": "01000000000000005879228701000000",
+        "sha256": "52dcc0bdf11e3295e70fb8663c781a311c108cc2161e57d112e9273b54bf5293",
+        "role": "Typed Il2CppGenericInst"
+      },
+      {
+        "fileOffset": 119688024,
+        "bytesHex": "58c2338701000000",
+        "sha256": "26e2025c336fb64f7ab18149a9204f347dbd97017f6a03b0336054f658ad0876",
+        "role": "Typed delegate type argument pointer"
+      },
+      {
+        "fileOffset": 109284584,
+        "bytesHex": "58c2338701000000",
+        "sha256": "26e2025c336fb64f7ab18149a9204f347dbd97017f6a03b0336054f658ad0876",
+        "role": "Original registered Il2CppType pointer"
+      },
+      {
+        "fileOffset": 120820824,
+        "bytesHex": "274e0000000000000000120000000000",
+        "sha256": "3ec5d91dc0eb79b99ee58dfcccc24365b07c0d86926113188a3f885e97c93ee7",
+        "role": "Original typed Il2CppType"
+      },
+      {
+        "fileOffset": 102451508,
+        "bytesHex": "60b10200e45e0000ffffffff",
+        "sha256": "77494fd096464388914541539eedcfc811057ec8c5aca016a0eb3502c3815440",
+        "role": "Typed value MethodSpec"
+      },
+      {
+        "fileOffset": 98935488,
+        "bytesHex": "f0b3e68501000000",
+        "sha256": "49eb849390edc24be774ecad65ccc7b646cea1a2685b2f5802a8bbf0b5f548a7",
+        "role": "Typed instantiation registration"
+      },
+      {
+        "fileOffset": 98997232,
+        "bytesHex": "01000000000000005879228701000000",
+        "sha256": "52dcc0bdf11e3295e70fb8663c781a311c108cc2161e57d112e9273b54bf5293",
+        "role": "Typed Il2CppGenericInst"
+      },
+      {
+        "fileOffset": 119688024,
+        "bytesHex": "58c2338701000000",
+        "sha256": "26e2025c336fb64f7ab18149a9204f347dbd97017f6a03b0336054f658ad0876",
+        "role": "Typed delegate type argument pointer"
+      },
+      {
+        "fileOffset": 109284584,
+        "bytesHex": "58c2338701000000",
+        "sha256": "26e2025c336fb64f7ab18149a9204f347dbd97017f6a03b0336054f658ad0876",
+        "role": "Original registered Il2CppType pointer"
+      },
+      {
+        "fileOffset": 120820824,
+        "bytesHex": "274e0000000000000000120000000000",
+        "sha256": "3ec5d91dc0eb79b99ee58dfcccc24365b07c0d86926113188a3f885e97c93ee7",
+        "role": "Original typed Il2CppType"
+      }
+    ],
+    "rawRangesChecked": 28,
+    "valueGetterEntries": [],
+    "valueGetterRegions": [],
+    "readerInputs": [],
+    "scope": "Exact original target MethodInfo, typed compiler/value MethodSpecs, generic-instantiation pointers and registered code mappings. Compiler remains an external boundary; typed MethodInfo is passed to a separately registered shared compiler implementation. Exact typed specs may have no direct code mapping; get_Value is inlined by the observed caller, whose returned pointer word is stored directly. No nonexistent per-delegate implementation is invented."
+  },
+  "inputConsistency": "Permanent source/project/fixtures/new check file/writer/collector/import closure/SDK/PE/metadata/registration/original DLLs/Cecil/Iced/template/Prepare/raw and derived annotations captured before collection; generated readers/reports/DLL/contracts/API JSON captured at consumption. Rechecked after all final replay/import checks immediately before report construction.",
+  "reviewDecisions": [
+    "Zero cache creates a fresh typed static delegate targeting original WriteAll/Query entry, not the managed fallback. CompileFunctionPointer return overwrites cache after compiler callback, and cache is reread into ref result. A zero return retries next time; nonzero cache skips compilation.",
+    "Compiler exceptions occur before helper ref-result writes and cache assignment; reentrant compiler mutations already made remain visible. Outer successful publication replaces inner reentrant cache publication. No locking is invented.",
+    "GetFunctionPointer initializes an IntPtr local to zero, passes its address through the discard helper, then returns that local. Existing Invoke methods retain enabled-and-nonzero Cdecl dispatch gates and actual managed fallback.",
+    "Exactly typed MethodSpecs/MethodInfo and instantiation pointers are bound separately from the registered fully shared compiler implementation. No nonexistent per-delegate code registration is inferred.",
+    "Two delegate Invoke/BeginInvoke readonly modifiers and compiler EndInvoke readonly-input repetition are precise documented runtime-only representations; all original flags/readonly attributes remain required. No APM behavior is claimed."
+  ],
+  "limitations": [
+    "Original client/native/Unity/Burst/GPU code is never loaded or executed. Host callbacks model external compiler return/failure/reentrant side effects, not its implementation.",
+    "Nonzero pointers are never invoked; external compiler initialization/optimization, native AOT/Burst execution, invalid-pointer behavior and unsupported concurrent mutation remain unclaimed.",
+    "QueryAvx2 and WideAxis.Inside are erased/intrinsic stubs and remain explicitly unknown. Eight runtime delegate declarations are unpromoted; no complete enclosing type claim.",
+    "FunctionPointer<T> unbound generic definition has original size record zero; retained field/type bytes are not treated as a concrete boxed layout. Observed caller returns/publishes one pointer word; no fabricated runtime generic layout claim.",
+    "Strict selected declarations retain raw original/native/source signatures and exact aliases. Compiler runtime delegate APM representation is documented separately rather than normalized into a claimed equivalent API."
+  ]
+}

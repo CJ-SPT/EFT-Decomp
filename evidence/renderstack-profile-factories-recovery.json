@@ -1,0 +1,2609 @@
+{
+  "schemaVersion": 1,
+  "assembly": "RenderStack",
+  "status": "managed-verified",
+  "scope": "14 generic profile/quality bodies, two complete quality types; two abstract CreateInternal contracts retained unpromoted.",
+  "binary": {
+    "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+    "bytes": 129803232,
+    "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+  },
+  "metadata": {
+    "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+    "bytes": 26858220,
+    "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+  },
+  "nativeEvidence": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-profile-factories-native.json",
+    "bytes": 133296,
+    "sha256": "0827ec68a586678e79a21a183a449f0e5c6779f7e31b6c72edfc9e110fb0c32c"
+  },
+  "proofTool": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_profile_factories_recovery.py",
+    "bytes": 45826,
+    "sha256": "8b992d82b3804a24b260076ac67e95a03007233c4c4df4d1f4e2ae9f9c13e1e5"
+  },
+  "methods": [
+    {
+      "originalToken": "0x06001862",
+      "dummyToken": "0x06001862",
+      "declaringType": "RenderStackStructure.Data.FeatureProfile`1",
+      "originalSignature": "RenderStackStructure.Core.IFeature RenderStackStructure.Data.FeatureProfile`1::Create()",
+      "methodIndex": 124067,
+      "typeDefinitionIndex": 19942,
+      "sourceFile": "RenderStackStructure/Data/FeatureProfile.cs",
+      "method": "Create",
+      "nativeRvas": [
+        "0xD30740"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x180D30740",
+          "rva": "0xD30740",
+          "fileOffset": 13824320,
+          "endExclusive": "0x180D30754",
+          "sha256": "1807ff53afcc9d3e910b107f9037e28c289631a78fd5b762612293f09d928868",
+          "ownerEntryVA": "0x180D30740"
+        }
+      ],
+      "body": "return CreateInternal();",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001864",
+      "dummyToken": "0x06001864",
+      "declaringType": "RenderStackStructure.Data.FeatureProfile`1",
+      "originalSignature": "System.Void RenderStackStructure.Data.FeatureProfile`1::.ctor()",
+      "methodIndex": 124069,
+      "typeDefinitionIndex": 19942,
+      "sourceFile": "RenderStackStructure/Data/FeatureProfile.cs",
+      "method": ".ctor",
+      "nativeRvas": [
+        "0x9624C0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1809624C0",
+          "rva": "0x9624C0",
+          "fileOffset": 9834176,
+          "endExclusive": "0x1809624C7",
+          "sha256": "2badc9b71b8e761100c4c7d0284a09e9f68d24af28c91a4616c87ebb40eb264f",
+          "ownerEntryVA": "0x1809624C0"
+        }
+      ],
+      "body": "",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001869",
+      "dummyToken": "0x06001869",
+      "declaringType": "RenderStackStructure.Data.ImageEffectProfile`1",
+      "originalSignature": "System.Type RenderStackStructure.Data.ImageEffectProfile`1::get_EffectType()",
+      "methodIndex": 124074,
+      "typeDefinitionIndex": 19944,
+      "sourceFile": "RenderStackStructure/Data/ImageEffectProfile.cs",
+      "method": "get_EffectType",
+      "nativeRvas": [
+        "0x30ACA10"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1806497D0",
+          "rva": "0x6497D0",
+          "fileOffset": 6589392,
+          "endExclusive": "0x180649827",
+          "sha256": "e6b9d5eaadcde4ea05c3ce9763cf9a0fafdf85a345057d2a6232796db66b6d83",
+          "ownerEntryVA": "0x1830ACA10"
+        },
+        {
+          "va": "0x1830ACA10",
+          "rva": "0x30ACA10",
+          "fileOffset": 51033104,
+          "endExclusive": "0x1830ACA73",
+          "sha256": "db540ba59b7e9d47cdb6bf05d800d1185417d7ab081b67e5fc99fb3b1581df7d",
+          "ownerEntryVA": "0x1830ACA10"
+        }
+      ],
+      "body": "return typeof(TEffect);",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600186A",
+      "dummyToken": "0x0600186A",
+      "declaringType": "RenderStackStructure.Data.ImageEffectProfile`1",
+      "originalSignature": "RenderStackStructure.Core.IImageEffect RenderStackStructure.Data.ImageEffectProfile`1::Create(RenderStackStructure.Core.ImageEffectContext)",
+      "methodIndex": 124075,
+      "typeDefinitionIndex": 19944,
+      "sourceFile": "RenderStackStructure/Data/ImageEffectProfile.cs",
+      "method": "Create",
+      "nativeRvas": [
+        "0x21C7EC0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1821C7EC0",
+          "rva": "0x21C7EC0",
+          "fileOffset": 35416256,
+          "endExclusive": "0x1821C7ED4",
+          "sha256": "f13653c893708ae27205adec561aed2f913cd14cd2ce49ddb001584b2f98e7b8",
+          "ownerEntryVA": "0x1821C7EC0"
+        }
+      ],
+      "body": "return CreateInternal(context);",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600186C",
+      "dummyToken": "0x0600186C",
+      "declaringType": "RenderStackStructure.Data.ImageEffectProfile`1",
+      "originalSignature": "System.Void RenderStackStructure.Data.ImageEffectProfile`1::.ctor()",
+      "methodIndex": 124077,
+      "typeDefinitionIndex": 19944,
+      "sourceFile": "RenderStackStructure/Data/ImageEffectProfile.cs",
+      "method": ".ctor",
+      "nativeRvas": [
+        "0x31FF6A0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1831FF6A0",
+          "rva": "0x31FF6A0",
+          "fileOffset": 52420768,
+          "endExclusive": "0x1831FF6AB",
+          "sha256": "afc6cd256e132e0121605607bc2fa9a93e77f9331fb6fe44ce38979c740c1be2",
+          "ownerEntryVA": "0x1831FF6A0"
+        }
+      ],
+      "body": "",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600188A",
+      "dummyToken": "0x0600188A",
+      "declaringType": "RenderStackStructure.Data.QualitySettings`2/Container",
+      "originalSignature": "TData RenderStackStructure.Data.QualitySettings`2/Container::get_Data()",
+      "methodIndex": 124107,
+      "typeDefinitionIndex": 19947,
+      "sourceFile": "RenderStackStructure/Data/QualitySettings.cs",
+      "method": "get_Data",
+      "nativeRvas": [
+        "0x2DC1210",
+        "0x765DD0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x182DC1210",
+          "rva": "0x2DC1210",
+          "fileOffset": 47971344,
+          "endExclusive": "0x182DC1240",
+          "sha256": "4a36581f9738a09c53ad1d4886fdfdca08457bb57f21e76290a5b631ac8b737a",
+          "ownerEntryVA": "0x182DC1210"
+        },
+        {
+          "va": "0x180765DD0",
+          "rva": "0x765DD0",
+          "fileOffset": 7751632,
+          "endExclusive": "0x180765DD5",
+          "sha256": "0c6b8858e139e1a255688dfc8b1fca61c89ccea689e8da8bcd4276a9918f1dbe",
+          "ownerEntryVA": "0x180765DD0"
+        }
+      ],
+      "body": "return _data;",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600188B",
+      "dummyToken": "0x0600188B",
+      "declaringType": "RenderStackStructure.Data.QualitySettings`2/Container",
+      "originalSignature": "System.Void RenderStackStructure.Data.QualitySettings`2/Container::.ctor(TQuality)",
+      "methodIndex": 124108,
+      "typeDefinitionIndex": 19947,
+      "sourceFile": "RenderStackStructure/Data/QualitySettings.cs",
+      "method": ".ctor",
+      "nativeRvas": [
+        "0x40895A0",
+        "0x6C2010"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1840895A0",
+          "rva": "0x40895A0",
+          "fileOffset": 67665824,
+          "endExclusive": "0x18408963D",
+          "sha256": "80c5277fa29801fbefe32900e5fc4cd0d720c83d7285549c443048162d0390e8",
+          "ownerEntryVA": "0x1840895A0"
+        },
+        {
+          "va": "0x1806C2010",
+          "rva": "0x6C2010",
+          "fileOffset": 7080464,
+          "endExclusive": "0x1806C2014",
+          "sha256": "3118e42787a6f4545e3111ffd4f059154e0a2d5899f7b46c609eb89fb299f2b4",
+          "ownerEntryVA": "0x1806C2010"
+        }
+      ],
+      "body": "_quality = quality;",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x0600188C",
+      "dummyToken": "0x0600188C",
+      "declaringType": "RenderStackStructure.Data.QualitySettings`2/Container",
+      "originalSignature": "System.Boolean RenderStackStructure.Data.QualitySettings`2/Container::Matches(TQuality)",
+      "methodIndex": 124109,
+      "typeDefinitionIndex": 19947,
+      "sourceFile": "RenderStackStructure/Data/QualitySettings.cs",
+      "method": "Matches",
+      "nativeRvas": [
+        "0x4089640",
+        "0x4089780"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184089640",
+          "rva": "0x4089640",
+          "fileOffset": 67665984,
+          "endExclusive": "0x184089772",
+          "sha256": "fe688699f824bab9274621025b13b586ee568949a4ba37c65552d7a6c0e54321",
+          "ownerEntryVA": "0x184089640"
+        },
+        {
+          "va": "0x184089780",
+          "rva": "0x4089780",
+          "fileOffset": 67666304,
+          "endExclusive": "0x1840897F1",
+          "sha256": "5a4119a11dfc9d0a2b3a4d6b1b16c190a215c93040fbb15140583fac98be5fbb",
+          "ownerEntryVA": "0x184089780"
+        }
+      ],
+      "body": "return _quality.CompareTo(quality) == 0;",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001884",
+      "dummyToken": "0x06001884",
+      "declaringType": "RenderStackStructure.Data.QualitySettings`2",
+      "originalSignature": "TQuality RenderStackStructure.Data.QualitySettings`2::get_Default()",
+      "methodIndex": 124101,
+      "typeDefinitionIndex": 19948,
+      "sourceFile": "RenderStackStructure/Data/QualitySettings.cs",
+      "method": "get_Default",
+      "nativeRvas": [
+        "0x30A7530",
+        "0x804E20"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1830A7530",
+          "rva": "0x30A7530",
+          "fileOffset": 51011376,
+          "endExclusive": "0x1830A75DC",
+          "sha256": "fadd8a68c0d94e61886b9b14301305188b699b39666eb44e9fa4be2d376e39a2",
+          "ownerEntryVA": "0x1830A7530"
+        },
+        {
+          "va": "0x180804E20",
+          "rva": "0x804E20",
+          "fileOffset": 8402976,
+          "endExclusive": "0x180804E24",
+          "sha256": "74032ad0e931f3c4730df99da43479f9f5315cc898c7c8614278631cb2c16a62",
+          "ownerEntryVA": "0x180804E20"
+        }
+      ],
+      "body": "return _default;",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001885",
+      "dummyToken": "0x06001885",
+      "declaringType": "RenderStackStructure.Data.QualitySettings`2",
+      "originalSignature": "TData RenderStackStructure.Data.QualitySettings`2::Get()",
+      "methodIndex": 124102,
+      "typeDefinitionIndex": 19948,
+      "sourceFile": "RenderStackStructure/Data/QualitySettings.cs",
+      "method": "Get",
+      "nativeRvas": [
+        "0x37BA9F0",
+        "0x37BB000"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1837BA9F0",
+          "rva": "0x37BA9F0",
+          "fileOffset": 58430448,
+          "endExclusive": "0x1837BAAB0",
+          "sha256": "b150e6c3930f563c31de165520177937c1736dc248fd846ec746f1d1bfd2ea02",
+          "ownerEntryVA": "0x1837BA9F0"
+        },
+        {
+          "va": "0x1837BB000",
+          "rva": "0x37BB000",
+          "fileOffset": 58432000,
+          "endExclusive": "0x1837BB017",
+          "sha256": "38a595b9cb83d9366bd5a4c5f0ce93928ed407e9cb239250543fc33c507f6cae",
+          "ownerEntryVA": "0x1837BB000"
+        },
+        {
+          "va": "0x1837BB020",
+          "rva": "0x37BB020",
+          "fileOffset": 58432032,
+          "endExclusive": "0x1837BB110",
+          "sha256": "6e03627222bd6ea153ada1dd96c5bbe4f696a31a36de531c93896c6a839fb4ec",
+          "ownerEntryVA": "0x1837BB000"
+        }
+      ],
+      "body": "return Get(_default);",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001886",
+      "dummyToken": "0x06001886",
+      "declaringType": "RenderStackStructure.Data.QualitySettings`2",
+      "originalSignature": "TData RenderStackStructure.Data.QualitySettings`2::Get(TQuality)",
+      "methodIndex": 124103,
+      "typeDefinitionIndex": 19948,
+      "sourceFile": "RenderStackStructure/Data/QualitySettings.cs",
+      "method": "Get",
+      "nativeRvas": [
+        "0x37BAAB0",
+        "0x37BB020"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1837BAAB0",
+          "rva": "0x37BAAB0",
+          "fileOffset": 58430640,
+          "endExclusive": "0x1837BABF3",
+          "sha256": "2f32936591dd4f62910aef72f9b105b2af416cfb42e95f6bf14d5403ce9d293d",
+          "ownerEntryVA": "0x1837BAAB0"
+        },
+        {
+          "va": "0x1837BB020",
+          "rva": "0x37BB020",
+          "fileOffset": 58432032,
+          "endExclusive": "0x1837BB110",
+          "sha256": "6e03627222bd6ea153ada1dd96c5bbe4f696a31a36de531c93896c6a839fb4ec",
+          "ownerEntryVA": "0x1837BB020"
+        }
+      ],
+      "body": "foreach (Container container in _containers)\n{\n    if (container.Matches(key))\n    {\n        return container.Data;\n    }\n}\nreturn null;",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001887",
+      "dummyToken": "0x06001887",
+      "declaringType": "RenderStackStructure.Data.QualitySettings`2",
+      "originalSignature": "System.Void RenderStackStructure.Data.QualitySettings`2::OnBeforeSerialize()",
+      "methodIndex": 124104,
+      "typeDefinitionIndex": 19948,
+      "sourceFile": "RenderStackStructure/Data/QualitySettings.cs",
+      "method": "OnBeforeSerialize",
+      "nativeRvas": [
+        "0x37BAC00",
+        "0x37BB110"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1837BAC00",
+          "rva": "0x37BAC00",
+          "fileOffset": 58430976,
+          "endExclusive": "0x1837BAF9B",
+          "sha256": "f45099782b8a82b8a3299d005a50d9de19d61221f823c30552aa4ddc7f2a49f4",
+          "ownerEntryVA": "0x1837BAC00"
+        },
+        {
+          "va": "0x1837BAF9C",
+          "rva": "0x37BAF9C",
+          "fileOffset": 58431900,
+          "endExclusive": "0x1837BAFFC",
+          "sha256": "4b99572f7c2ede46c9e3616c46db99cf3acb3f9026531e6d14783c7cf6b2a19c",
+          "ownerEntryVA": "0x1837BAC00"
+        },
+        {
+          "va": "0x1837BB110",
+          "rva": "0x37BB110",
+          "fileOffset": 58432272,
+          "endExclusive": "0x1837BB3CB",
+          "sha256": "06e20b29f0316620f46008745e9b08e7e3ed4dfeab067845adeb74da28a4a852",
+          "ownerEntryVA": "0x1837BB110"
+        },
+        {
+          "va": "0x1837BB3CC",
+          "rva": "0x37BB3CC",
+          "fileOffset": 58432972,
+          "endExclusive": "0x1837BB426",
+          "sha256": "1a0cd5b042714aad44e85244428054e15cd50a22082387837ef8ba3a09a846a3",
+          "ownerEntryVA": "0x1837BB110"
+        }
+      ],
+      "body": "Array values = Enum.GetValues(typeof(TQuality));\nif (_containers == null || _containers.Length != values.Length)\n{\n    _containers = new Container[values.Length];\n    for (int i = 0; i < values.Length; i++)\n    {\n        _containers[i] = new Container((TQuality)values.GetValue(i));\n    }\n}",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001888",
+      "dummyToken": "0x06001888",
+      "declaringType": "RenderStackStructure.Data.QualitySettings`2",
+      "originalSignature": "System.Void RenderStackStructure.Data.QualitySettings`2::OnAfterDeserialize()",
+      "methodIndex": 124105,
+      "typeDefinitionIndex": 19948,
+      "sourceFile": "RenderStackStructure/Data/QualitySettings.cs",
+      "method": "OnAfterDeserialize",
+      "nativeRvas": [
+        "0x6C2000"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1806C2000",
+          "rva": "0x6C2000",
+          "fileOffset": 7080448,
+          "endExclusive": "0x1806C2003",
+          "sha256": "b6cbececf1b07e74f37d57710c68c31f0b92cb08d51093252b321b07542e177b",
+          "ownerEntryVA": "0x1806C2000"
+        }
+      ],
+      "body": "",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06001889",
+      "dummyToken": "0x06001889",
+      "declaringType": "RenderStackStructure.Data.QualitySettings`2",
+      "originalSignature": "System.Void RenderStackStructure.Data.QualitySettings`2::.ctor()",
+      "methodIndex": 124106,
+      "typeDefinitionIndex": 19948,
+      "sourceFile": "RenderStackStructure/Data/QualitySettings.cs",
+      "method": ".ctor",
+      "nativeRvas": [
+        "0x6C2000"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x1806C2000",
+          "rva": "0x6C2000",
+          "fileOffset": 7080448,
+          "endExclusive": "0x1806C2003",
+          "sha256": "b6cbececf1b07e74f37d57710c68c31f0b92cb08d51093252b321b07542e177b",
+          "ownerEntryVA": "0x1806C2000"
+        }
+      ],
+      "body": "",
+      "status": "managed-verified"
+    }
+  ],
+  "reviewedTypes": [
+    {
+      "declaringType": "RenderStackStructure.Data.QualitySettings`2/Container",
+      "typeDefinitionIndex": 19947,
+      "originalTypeToken": "0x020003A4",
+      "sourceFile": "RenderStackStructure/Data/QualitySettings.cs",
+      "fieldCount": 2,
+      "methodCount": 3,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    },
+    {
+      "declaringType": "RenderStackStructure.Data.QualitySettings`2",
+      "typeDefinitionIndex": 19948,
+      "originalTypeToken": "0x020003A3",
+      "sourceFile": "RenderStackStructure/Data/QualitySettings.cs",
+      "fieldCount": 2,
+      "methodCount": 6,
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    }
+  ],
+  "sourceFiles": [
+    {
+      "sourceFile": "RenderStackStructure/Data/FeatureProfile.cs",
+      "sha256": "ce9e2f9c3da6ee590ad24c6e679a3782af99c52b2fec5ccd0e83b4a64ea3e2d3"
+    },
+    {
+      "sourceFile": "RenderStackStructure/Data/ImageEffectProfile.cs",
+      "sha256": "971ff8df128a0c5fdea493b0056ba54d719a4d50875f6a6c70a7ade237e2f276"
+    },
+    {
+      "sourceFile": "RenderStackStructure/Data/QualitySettings.cs",
+      "sha256": "e85fdc9d8cab8693bb73e58678d2f9f1312800c08ce5a49f22c7f1a8f1db33d9"
+    }
+  ],
+  "counts": {
+    "newMethods": 14,
+    "abstractDeclarations": 2,
+    "completeTypes": 2,
+    "declarationTypes": 4,
+    "declarationMethods": 16,
+    "fields": 4,
+    "nativeEntries": 20,
+    "nativeFragments": 24,
+    "genericMappings": 23,
+    "checkedRawRanges": 501
+  },
+  "contractComparison": {
+    "status": "passed",
+    "scope": "Original metadata/native registrations and independent original/source Cecil full declaration contracts, attributes, generic ownership/constraints, fields, properties and methods. Physical layout is not reconstructed.",
+    "nativeOriginalMethodBindings": [
+      {
+        "originalToken": "0x06001862",
+        "dummyToken": "0x06001862",
+        "declaringType": "RenderStackStructure.Data.FeatureProfile`1",
+        "originalSignature": "RenderStackStructure.Core.IFeature RenderStackStructure.Data.FeatureProfile`1::Create()",
+        "methodIndex": 124067,
+        "typeDefinitionIndex": 19942
+      },
+      {
+        "originalToken": "0x06001863",
+        "dummyToken": "0x06001863",
+        "declaringType": "RenderStackStructure.Data.FeatureProfile`1",
+        "originalSignature": "T RenderStackStructure.Data.FeatureProfile`1::CreateInternal()",
+        "methodIndex": 124068,
+        "typeDefinitionIndex": 19942
+      },
+      {
+        "originalToken": "0x06001864",
+        "dummyToken": "0x06001864",
+        "declaringType": "RenderStackStructure.Data.FeatureProfile`1",
+        "originalSignature": "System.Void RenderStackStructure.Data.FeatureProfile`1::.ctor()",
+        "methodIndex": 124069,
+        "typeDefinitionIndex": 19942
+      },
+      {
+        "originalToken": "0x06001869",
+        "dummyToken": "0x06001869",
+        "declaringType": "RenderStackStructure.Data.ImageEffectProfile`1",
+        "originalSignature": "System.Type RenderStackStructure.Data.ImageEffectProfile`1::get_EffectType()",
+        "methodIndex": 124074,
+        "typeDefinitionIndex": 19944
+      },
+      {
+        "originalToken": "0x0600186A",
+        "dummyToken": "0x0600186A",
+        "declaringType": "RenderStackStructure.Data.ImageEffectProfile`1",
+        "originalSignature": "RenderStackStructure.Core.IImageEffect RenderStackStructure.Data.ImageEffectProfile`1::Create(RenderStackStructure.Core.ImageEffectContext)",
+        "methodIndex": 124075,
+        "typeDefinitionIndex": 19944
+      },
+      {
+        "originalToken": "0x0600186B",
+        "dummyToken": "0x0600186B",
+        "declaringType": "RenderStackStructure.Data.ImageEffectProfile`1",
+        "originalSignature": "TEffect RenderStackStructure.Data.ImageEffectProfile`1::CreateInternal(RenderStackStructure.Core.ImageEffectContext)",
+        "methodIndex": 124076,
+        "typeDefinitionIndex": 19944
+      },
+      {
+        "originalToken": "0x0600186C",
+        "dummyToken": "0x0600186C",
+        "declaringType": "RenderStackStructure.Data.ImageEffectProfile`1",
+        "originalSignature": "System.Void RenderStackStructure.Data.ImageEffectProfile`1::.ctor()",
+        "methodIndex": 124077,
+        "typeDefinitionIndex": 19944
+      },
+      {
+        "originalToken": "0x0600188A",
+        "dummyToken": "0x0600188A",
+        "declaringType": "RenderStackStructure.Data.QualitySettings`2/Container",
+        "originalSignature": "TData RenderStackStructure.Data.QualitySettings`2/Container::get_Data()",
+        "methodIndex": 124107,
+        "typeDefinitionIndex": 19947
+      },
+      {
+        "originalToken": "0x0600188B",
+        "dummyToken": "0x0600188B",
+        "declaringType": "RenderStackStructure.Data.QualitySettings`2/Container",
+        "originalSignature": "System.Void RenderStackStructure.Data.QualitySettings`2/Container::.ctor(TQuality)",
+        "methodIndex": 124108,
+        "typeDefinitionIndex": 19947
+      },
+      {
+        "originalToken": "0x0600188C",
+        "dummyToken": "0x0600188C",
+        "declaringType": "RenderStackStructure.Data.QualitySettings`2/Container",
+        "originalSignature": "System.Boolean RenderStackStructure.Data.QualitySettings`2/Container::Matches(TQuality)",
+        "methodIndex": 124109,
+        "typeDefinitionIndex": 19947
+      },
+      {
+        "originalToken": "0x06001884",
+        "dummyToken": "0x06001884",
+        "declaringType": "RenderStackStructure.Data.QualitySettings`2",
+        "originalSignature": "TQuality RenderStackStructure.Data.QualitySettings`2::get_Default()",
+        "methodIndex": 124101,
+        "typeDefinitionIndex": 19948
+      },
+      {
+        "originalToken": "0x06001885",
+        "dummyToken": "0x06001885",
+        "declaringType": "RenderStackStructure.Data.QualitySettings`2",
+        "originalSignature": "TData RenderStackStructure.Data.QualitySettings`2::Get()",
+        "methodIndex": 124102,
+        "typeDefinitionIndex": 19948
+      },
+      {
+        "originalToken": "0x06001886",
+        "dummyToken": "0x06001886",
+        "declaringType": "RenderStackStructure.Data.QualitySettings`2",
+        "originalSignature": "TData RenderStackStructure.Data.QualitySettings`2::Get(TQuality)",
+        "methodIndex": 124103,
+        "typeDefinitionIndex": 19948
+      },
+      {
+        "originalToken": "0x06001887",
+        "dummyToken": "0x06001887",
+        "declaringType": "RenderStackStructure.Data.QualitySettings`2",
+        "originalSignature": "System.Void RenderStackStructure.Data.QualitySettings`2::OnBeforeSerialize()",
+        "methodIndex": 124104,
+        "typeDefinitionIndex": 19948
+      },
+      {
+        "originalToken": "0x06001888",
+        "dummyToken": "0x06001888",
+        "declaringType": "RenderStackStructure.Data.QualitySettings`2",
+        "originalSignature": "System.Void RenderStackStructure.Data.QualitySettings`2::OnAfterDeserialize()",
+        "methodIndex": 124105,
+        "typeDefinitionIndex": 19948
+      },
+      {
+        "originalToken": "0x06001889",
+        "dummyToken": "0x06001889",
+        "declaringType": "RenderStackStructure.Data.QualitySettings`2",
+        "originalSignature": "System.Void RenderStackStructure.Data.QualitySettings`2::.ctor()",
+        "methodIndex": 124106,
+        "typeDefinitionIndex": 19948
+      }
+    ],
+    "retainedContracts": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-profile-factories\\final\\selected-contracts.json",
+      "bytes": 41673,
+      "sha256": "93d94b0d560a86307b0584b63e290a8191819f6dd2ec1d039e2da5d9a64e7a6c"
+    },
+    "requiredExternalApis": {
+      "status": "passed",
+      "requiredApis": 8,
+      "bindings": [
+        {
+          "image": "RenderStack.dll",
+          "originalToken": "0x06001868",
+          "methodIndex": 124073,
+          "signature": "System.Void RenderStackStructure.Data.FeatureProfileBase::.ctor()",
+          "actualSourceCalls": [
+            "System.Void RenderStackStructure.Data.FeatureProfile`1::.ctor() => System.Void RenderStackStructure.Data.FeatureProfileBase::.ctor()"
+          ]
+        },
+        {
+          "image": "RenderStack.dll",
+          "originalToken": "0x06001871",
+          "methodIndex": 124082,
+          "signature": "System.Void RenderStackStructure.Data.ImageEffectProfileBase::.ctor()",
+          "actualSourceCalls": [
+            "System.Void RenderStackStructure.Data.ImageEffectProfile`1::.ctor() => System.Void RenderStackStructure.Data.ImageEffectProfileBase::.ctor()"
+          ]
+        },
+        {
+          "image": "mscorlib.dll",
+          "originalToken": "0x06000DDB",
+          "methodIndex": 107552,
+          "signature": "System.Int32 System.Array::get_Length()",
+          "actualSourceCalls": [
+            "System.Void RenderStackStructure.Data.QualitySettings`2::OnBeforeSerialize() => System.Int32 System.Array::get_Length()",
+            "System.Void RenderStackStructure.Data.QualitySettings`2::OnBeforeSerialize() => System.Int32 System.Array::get_Length()",
+            "System.Void RenderStackStructure.Data.QualitySettings`2::OnBeforeSerialize() => System.Int32 System.Array::get_Length()"
+          ]
+        },
+        {
+          "image": "mscorlib.dll",
+          "originalToken": "0x06000DE7",
+          "methodIndex": 107564,
+          "signature": "System.Object System.Array::GetValue(System.Int32)",
+          "actualSourceCalls": [
+            "System.Void RenderStackStructure.Data.QualitySettings`2::OnBeforeSerialize() => System.Object System.Array::GetValue(System.Int32)"
+          ]
+        },
+        {
+          "image": "mscorlib.dll",
+          "originalToken": "0x06000ED1",
+          "methodIndex": 107798,
+          "signature": "System.Int32 System.Enum::CompareTo(System.Object)",
+          "actualSourceCalls": [
+            "System.Boolean RenderStackStructure.Data.QualitySettings`2/Container::Matches(TQuality) => System.Int32 System.Enum::CompareTo(System.Object)"
+          ]
+        },
+        {
+          "image": "mscorlib.dll",
+          "originalToken": "0x06000EC1",
+          "methodIndex": 107782,
+          "signature": "System.Array System.Enum::GetValues(System.Type)",
+          "actualSourceCalls": [
+            "System.Void RenderStackStructure.Data.QualitySettings`2::OnBeforeSerialize() => System.Array System.Enum::GetValues(System.Type)"
+          ]
+        },
+        {
+          "image": "mscorlib.dll",
+          "originalToken": "0x06001180",
+          "methodIndex": 108485,
+          "signature": "System.Void System.Object::.ctor()",
+          "actualSourceCalls": [
+            "System.Void RenderStackStructure.Data.QualitySettings`2::.ctor() => System.Void System.Object::.ctor()",
+            "System.Void RenderStackStructure.Data.QualitySettings`2/Container::.ctor(TQuality) => System.Void System.Object::.ctor()"
+          ]
+        },
+        {
+          "image": "mscorlib.dll",
+          "originalToken": "0x06000BF5",
+          "methodIndex": 107066,
+          "signature": "System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)",
+          "actualSourceCalls": [
+            "System.Type RenderStackStructure.Data.ImageEffectProfile`1::get_EffectType() => System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)",
+            "System.Void RenderStackStructure.Data.QualitySettings`2::OnBeforeSerialize() => System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)"
+          ]
+        }
+      ],
+      "scope": "Every external method reference in the four actual selected types binds to an independent original Cecil API and native metadata row. Two protected actual base constructors are explicitly allowed; BCL/Unity/runtime implementations remain boundaries."
+    },
+    "consumedInputs": [
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-profile-factories\\final\\read-selected-contracts.ps1",
+        "bytes": 4097,
+        "sha256": "2b9a27ef65c4935b1cc22b097b6acf3c6a6630557768b74ee6e21cdc642f45d4"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackProfileFactories\\Release\\net9.0\\GameAssembly.RenderStackProfileFactories.Verification.dll",
+        "bytes": 18944,
+        "sha256": "8cf39221c352d3d2e116bb5fe2a92c62c578b0b6388fc10e24ee575567fb90c9"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-profile-factories\\final\\selected-contracts.json",
+        "bytes": 41673,
+        "sha256": "93d94b0d560a86307b0584b63e290a8191819f6dd2ec1d039e2da5d9a64e7a6c"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-profile-factories\\final\\required-apis.json",
+        "bytes": 7620,
+        "sha256": "898f7a3d1a21c4976bda1da71b3d3ae927fb2d397293d2b28b6628305df4f2e4"
+      }
+    ]
+  },
+  "semanticNativeBindings": {
+    "status": "passed",
+    "virtualTableOffset": 312,
+    "featureFactorySlot": 5,
+    "effectFactorySlot": 6,
+    "enumValuesVirtualSlot": 165,
+    "genericContexts": [
+      {
+        "originalToken": "0x0200039E",
+        "entries": [
+          {
+            "slot": 0,
+            "kind": 2,
+            "index": 96006,
+            "definitionFileOffset": 110208992,
+            "definitionBytesHex": "02000000000000006840778601000000",
+            "dataFileOffset": 108470376,
+            "dataBytesHex": "06770100",
+            "type": {
+              "index": 96006,
+              "kind": "GENERICINST",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "definition": {
+                "index": 50575,
+                "kind": "CLASS",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "typeDefinitionIndex": 19942,
+                "name": "FeatureProfile`1",
+                "namespace": "RenderStackStructure.Data",
+                "image": "RenderStack.dll"
+              },
+              "arguments": [
+                {
+                  "index": 3622,
+                  "kind": "VAR",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "genericParameterIndex": 2480,
+                  "name": "T",
+                  "genericParameterNumber": 0
+                }
+              ]
+            }
+          },
+          {
+            "slot": 1,
+            "kind": 3,
+            "index": 88281,
+            "definitionFileOffset": 110209008,
+            "definitionBytesHex": "03000000000000006c40778601000000",
+            "dataFileOffset": 108470380,
+            "dataBytesHex": "d9580100",
+            "method": {
+              "methodIndex": 124068,
+              "type": "FeatureProfile`1",
+              "namespace": "RenderStackStructure.Data",
+              "method": "CreateInternal",
+              "image": "RenderStack.dll"
+            },
+            "classArguments": [
+              {
+                "index": 3622,
+                "kind": "VAR",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "genericParameterIndex": 2480,
+                "name": "T",
+                "genericParameterNumber": 0
+              }
+            ],
+            "methodArguments": []
+          },
+          {
+            "slot": 2,
+            "kind": 2,
+            "index": 3622,
+            "definitionFileOffset": 110209024,
+            "definitionBytesHex": "02000000000000001068768601000000",
+            "dataFileOffset": 108414992,
+            "dataBytesHex": "260e0000",
+            "type": {
+              "index": 3622,
+              "kind": "VAR",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "genericParameterIndex": 2480,
+              "name": "T",
+              "genericParameterNumber": 0
+            }
+          }
+        ],
+        "rangeFileOffset": 110205092,
+        "rangeBytesHex": "9e030002c900000003000000",
+        "moduleRangePointerFileOffset": 110204888,
+        "moduleRangePointerBytesHex": "20b8918601000000",
+        "moduleDefinitionPointerFileOffset": 110204904,
+        "moduleDefinitionPointerBytesHex": "50bb918601000000"
+      },
+      {
+        "originalToken": "0x020003A0",
+        "entries": [
+          {
+            "slot": 0,
+            "kind": 1,
+            "index": 3824,
+            "definitionFileOffset": 110209072,
+            "definitionBytesHex": "01000000000000003897768601000000",
+            "dataFileOffset": 108427064,
+            "dataBytesHex": "f00e0000",
+            "type": {
+              "index": 3824,
+              "kind": "VAR",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "genericParameterIndex": 2482,
+              "name": "TEffect",
+              "genericParameterNumber": 0
+            }
+          },
+          {
+            "slot": 1,
+            "kind": 2,
+            "index": 3824,
+            "definitionFileOffset": 110209088,
+            "definitionBytesHex": "02000000000000003897768601000000",
+            "dataFileOffset": 108427064,
+            "dataBytesHex": "f00e0000",
+            "type": {
+              "index": 3824,
+              "kind": "VAR",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "genericParameterIndex": 2482,
+              "name": "TEffect",
+              "genericParameterNumber": 0
+            }
+          },
+          {
+            "slot": 2,
+            "kind": 2,
+            "index": 99325,
+            "definitionFileOffset": 110209104,
+            "definitionBytesHex": "02000000000000006806778601000000",
+            "dataFileOffset": 108455528,
+            "dataBytesHex": "fd830100",
+            "type": {
+              "index": 99325,
+              "kind": "GENERICINST",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "definition": {
+                "index": 55723,
+                "kind": "CLASS",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "typeDefinitionIndex": 19944,
+                "name": "ImageEffectProfile`1",
+                "namespace": "RenderStackStructure.Data",
+                "image": "RenderStack.dll"
+              },
+              "arguments": [
+                {
+                  "index": 3824,
+                  "kind": "VAR",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "genericParameterIndex": 2482,
+                  "name": "TEffect",
+                  "genericParameterNumber": 0
+                }
+              ]
+            }
+          },
+          {
+            "slot": 3,
+            "kind": 3,
+            "index": 100146,
+            "definitionFileOffset": 110209120,
+            "definitionBytesHex": "03000000000000006c06778601000000",
+            "dataFileOffset": 108455532,
+            "dataBytesHex": "32870100",
+            "method": {
+              "methodIndex": 124076,
+              "type": "ImageEffectProfile`1",
+              "namespace": "RenderStackStructure.Data",
+              "method": "CreateInternal",
+              "image": "RenderStack.dll"
+            },
+            "classArguments": [
+              {
+                "index": 3824,
+                "kind": "VAR",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "genericParameterIndex": 2482,
+                "name": "TEffect",
+                "genericParameterNumber": 0
+              }
+            ],
+            "methodArguments": []
+          }
+        ],
+        "rangeFileOffset": 110205104,
+        "rangeBytesHex": "a0030002ce00000004000000",
+        "moduleRangePointerFileOffset": 110204888,
+        "moduleRangePointerBytesHex": "20b8918601000000",
+        "moduleDefinitionPointerFileOffset": 110204904,
+        "moduleDefinitionPointerBytesHex": "50bb918601000000"
+      },
+      {
+        "originalToken": "0x020003A3",
+        "entries": [
+          {
+            "slot": 0,
+            "kind": 2,
+            "index": 101480,
+            "definitionFileOffset": 110209136,
+            "definitionBytesHex": "020000000000000068c9768601000000",
+            "dataFileOffset": 108439912,
+            "dataBytesHex": "688c0100",
+            "type": {
+              "index": 101480,
+              "kind": "GENERICINST",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "definition": {
+                "index": 63261,
+                "kind": "CLASS",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "typeDefinitionIndex": 19948,
+                "name": "QualitySettings`2",
+                "namespace": "RenderStackStructure.Data",
+                "image": "RenderStack.dll"
+              },
+              "arguments": [
+                {
+                  "index": 4075,
+                  "kind": "VAR",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "genericParameterIndex": 2485,
+                  "name": "TData",
+                  "genericParameterNumber": 0
+                },
+                {
+                  "index": 6587,
+                  "kind": "VAR",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "genericParameterIndex": 2486,
+                  "name": "TQuality",
+                  "genericParameterNumber": 1
+                }
+              ]
+            }
+          },
+          {
+            "slot": 1,
+            "kind": 2,
+            "index": 6587,
+            "definitionFileOffset": 110209152,
+            "definitionBytesHex": "0200000000000000d48f768601000000",
+            "dataFileOffset": 108425172,
+            "dataBytesHex": "bb190000",
+            "type": {
+              "index": 6587,
+              "kind": "VAR",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "genericParameterIndex": 2486,
+              "name": "TQuality",
+              "genericParameterNumber": 1
+            }
+          },
+          {
+            "slot": 2,
+            "kind": 3,
+            "index": 170771,
+            "definitionFileOffset": 110209168,
+            "definitionBytesHex": "03000000000000006cc9768601000000",
+            "dataFileOffset": 108439916,
+            "dataBytesHex": "139b0200",
+            "method": {
+              "methodIndex": 124103,
+              "type": "QualitySettings`2",
+              "namespace": "RenderStackStructure.Data",
+              "method": "Get",
+              "image": "RenderStack.dll"
+            },
+            "classArguments": [
+              {
+                "index": 4075,
+                "kind": "VAR",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "genericParameterIndex": 2485,
+                "name": "TData",
+                "genericParameterNumber": 0
+              },
+              {
+                "index": 6587,
+                "kind": "VAR",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "genericParameterIndex": 2486,
+                "name": "TQuality",
+                "genericParameterNumber": 1
+              }
+            ],
+            "methodArguments": []
+          },
+          {
+            "slot": 3,
+            "kind": 2,
+            "index": 4075,
+            "definitionFileOffset": 110209184,
+            "definitionBytesHex": "02000000000000007c97768601000000",
+            "dataFileOffset": 108427132,
+            "dataBytesHex": "eb0f0000",
+            "type": {
+              "index": 4075,
+              "kind": "VAR",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "genericParameterIndex": 2485,
+              "name": "TData",
+              "genericParameterNumber": 0
+            }
+          },
+          {
+            "slot": 4,
+            "kind": 2,
+            "index": 104635,
+            "definitionFileOffset": 110209200,
+            "definitionBytesHex": "02000000000000001005768601000000",
+            "dataFileOffset": 108389648,
+            "dataBytesHex": "bb980100",
+            "type": {
+              "index": 104635,
+              "kind": "SZARRAY",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "element": {
+                "index": 12145,
+                "kind": "GENERICINST",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "definition": {
+                  "index": 84556,
+                  "kind": "CLASS",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "typeDefinitionIndex": 19947,
+                  "name": "Container",
+                  "namespace": "",
+                  "image": "RenderStack.dll",
+                  "declaringType": {
+                    "index": 63261,
+                    "kind": "CLASS",
+                    "attrs": "0x0000",
+                    "byref": false,
+                    "valuetype": false,
+                    "typeDefinitionIndex": 19948,
+                    "name": "QualitySettings`2",
+                    "namespace": "RenderStackStructure.Data",
+                    "image": "RenderStack.dll"
+                  }
+                },
+                "arguments": [
+                  {
+                    "index": 4075,
+                    "kind": "VAR",
+                    "attrs": "0x0000",
+                    "byref": false,
+                    "valuetype": false,
+                    "genericParameterIndex": 2485,
+                    "name": "TData",
+                    "genericParameterNumber": 0
+                  },
+                  {
+                    "index": 6587,
+                    "kind": "VAR",
+                    "attrs": "0x0000",
+                    "byref": false,
+                    "valuetype": false,
+                    "genericParameterIndex": 2486,
+                    "name": "TQuality",
+                    "genericParameterNumber": 1
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "slot": 5,
+            "kind": 2,
+            "index": 12145,
+            "definitionFileOffset": 110209216,
+            "definitionBytesHex": "0200000000000000f804768601000000",
+            "dataFileOffset": 108389624,
+            "dataBytesHex": "712f0000",
+            "type": {
+              "index": 12145,
+              "kind": "GENERICINST",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "definition": {
+                "index": 84556,
+                "kind": "CLASS",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "typeDefinitionIndex": 19947,
+                "name": "Container",
+                "namespace": "",
+                "image": "RenderStack.dll",
+                "declaringType": {
+                  "index": 63261,
+                  "kind": "CLASS",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "typeDefinitionIndex": 19948,
+                  "name": "QualitySettings`2",
+                  "namespace": "RenderStackStructure.Data",
+                  "image": "RenderStack.dll"
+                }
+              },
+              "arguments": [
+                {
+                  "index": 4075,
+                  "kind": "VAR",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "genericParameterIndex": 2485,
+                  "name": "TData",
+                  "genericParameterNumber": 0
+                },
+                {
+                  "index": 6587,
+                  "kind": "VAR",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "genericParameterIndex": 2486,
+                  "name": "TQuality",
+                  "genericParameterNumber": 1
+                }
+              ]
+            }
+          },
+          {
+            "slot": 6,
+            "kind": 3,
+            "index": 38881,
+            "definitionFileOffset": 110209232,
+            "definitionBytesHex": "03000000000000000405768601000000",
+            "dataFileOffset": 108389636,
+            "dataBytesHex": "e1970000",
+            "method": {
+              "methodIndex": 124109,
+              "type": "Container",
+              "namespace": "",
+              "method": "Matches",
+              "image": "RenderStack.dll"
+            },
+            "classArguments": [
+              {
+                "index": 4075,
+                "kind": "VAR",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "genericParameterIndex": 2485,
+                "name": "TData",
+                "genericParameterNumber": 0
+              },
+              {
+                "index": 6587,
+                "kind": "VAR",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "genericParameterIndex": 2486,
+                "name": "TQuality",
+                "genericParameterNumber": 1
+              }
+            ],
+            "methodArguments": []
+          },
+          {
+            "slot": 7,
+            "kind": 3,
+            "index": 38882,
+            "definitionFileOffset": 110209248,
+            "definitionBytesHex": "0300000000000000fc04768601000000",
+            "dataFileOffset": 108389628,
+            "dataBytesHex": "e2970000",
+            "method": {
+              "methodIndex": 124107,
+              "type": "Container",
+              "namespace": "",
+              "method": "get_Data",
+              "image": "RenderStack.dll"
+            },
+            "classArguments": [
+              {
+                "index": 4075,
+                "kind": "VAR",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "genericParameterIndex": 2485,
+                "name": "TData",
+                "genericParameterNumber": 0
+              },
+              {
+                "index": 6587,
+                "kind": "VAR",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "genericParameterIndex": 2486,
+                "name": "TQuality",
+                "genericParameterNumber": 1
+              }
+            ],
+            "methodArguments": []
+          },
+          {
+            "slot": 8,
+            "kind": 1,
+            "index": 6587,
+            "definitionFileOffset": 110209264,
+            "definitionBytesHex": "0100000000000000d48f768601000000",
+            "dataFileOffset": 108425172,
+            "dataBytesHex": "bb190000",
+            "type": {
+              "index": 6587,
+              "kind": "VAR",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "genericParameterIndex": 2486,
+              "name": "TQuality",
+              "genericParameterNumber": 1
+            }
+          },
+          {
+            "slot": 9,
+            "kind": 2,
+            "index": 104635,
+            "definitionFileOffset": 110209280,
+            "definitionBytesHex": "02000000000000001005768601000000",
+            "dataFileOffset": 108389648,
+            "dataBytesHex": "bb980100",
+            "type": {
+              "index": 104635,
+              "kind": "SZARRAY",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "element": {
+                "index": 12145,
+                "kind": "GENERICINST",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "definition": {
+                  "index": 84556,
+                  "kind": "CLASS",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "typeDefinitionIndex": 19947,
+                  "name": "Container",
+                  "namespace": "",
+                  "image": "RenderStack.dll",
+                  "declaringType": {
+                    "index": 63261,
+                    "kind": "CLASS",
+                    "attrs": "0x0000",
+                    "byref": false,
+                    "valuetype": false,
+                    "typeDefinitionIndex": 19948,
+                    "name": "QualitySettings`2",
+                    "namespace": "RenderStackStructure.Data",
+                    "image": "RenderStack.dll"
+                  }
+                },
+                "arguments": [
+                  {
+                    "index": 4075,
+                    "kind": "VAR",
+                    "attrs": "0x0000",
+                    "byref": false,
+                    "valuetype": false,
+                    "genericParameterIndex": 2485,
+                    "name": "TData",
+                    "genericParameterNumber": 0
+                  },
+                  {
+                    "index": 6587,
+                    "kind": "VAR",
+                    "attrs": "0x0000",
+                    "byref": false,
+                    "valuetype": false,
+                    "genericParameterIndex": 2486,
+                    "name": "TQuality",
+                    "genericParameterNumber": 1
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "slot": 10,
+            "kind": 3,
+            "index": 38880,
+            "definitionFileOffset": 110209296,
+            "definitionBytesHex": "03000000000000000805768601000000",
+            "dataFileOffset": 108389640,
+            "dataBytesHex": "e0970000",
+            "method": {
+              "methodIndex": 124108,
+              "type": "Container",
+              "namespace": "",
+              "method": ".ctor",
+              "image": "RenderStack.dll"
+            },
+            "classArguments": [
+              {
+                "index": 4075,
+                "kind": "VAR",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "genericParameterIndex": 2485,
+                "name": "TData",
+                "genericParameterNumber": 0
+              },
+              {
+                "index": 6587,
+                "kind": "VAR",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "genericParameterIndex": 2486,
+                "name": "TQuality",
+                "genericParameterNumber": 1
+              }
+            ],
+            "methodArguments": []
+          }
+        ],
+        "rangeFileOffset": 110205116,
+        "rangeBytesHex": "a3030002d20000000b000000",
+        "moduleRangePointerFileOffset": 110204888,
+        "moduleRangePointerBytesHex": "20b8918601000000",
+        "moduleDefinitionPointerFileOffset": 110204904,
+        "moduleDefinitionPointerBytesHex": "50bb918601000000"
+      },
+      {
+        "originalToken": "0x020003A4",
+        "entries": [
+          {
+            "slot": 0,
+            "kind": 2,
+            "index": 93721,
+            "definitionFileOffset": 110209312,
+            "definitionBytesHex": "02000000000000000005768601000000",
+            "dataFileOffset": 108389632,
+            "dataBytesHex": "196e0100",
+            "type": {
+              "index": 93721,
+              "kind": "GENERICINST",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "definition": {
+                "index": 84556,
+                "kind": "CLASS",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "typeDefinitionIndex": 19947,
+                "name": "Container",
+                "namespace": "",
+                "image": "RenderStack.dll",
+                "declaringType": {
+                  "index": 63261,
+                  "kind": "CLASS",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "typeDefinitionIndex": 19948,
+                  "name": "QualitySettings`2",
+                  "namespace": "RenderStackStructure.Data",
+                  "image": "RenderStack.dll"
+                }
+              },
+              "arguments": [
+                {
+                  "index": 5249,
+                  "kind": "VAR",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "genericParameterIndex": 2483,
+                  "name": "TData",
+                  "genericParameterNumber": 0
+                },
+                {
+                  "index": 6883,
+                  "kind": "VAR",
+                  "attrs": "0x0000",
+                  "byref": false,
+                  "valuetype": false,
+                  "genericParameterIndex": 2484,
+                  "name": "TQuality",
+                  "genericParameterNumber": 1
+                }
+              ]
+            }
+          },
+          {
+            "slot": 1,
+            "kind": 2,
+            "index": 5249,
+            "definitionFileOffset": 110209328,
+            "definitionBytesHex": "02000000000000007497768601000000",
+            "dataFileOffset": 108427124,
+            "dataBytesHex": "81140000",
+            "type": {
+              "index": 5249,
+              "kind": "VAR",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "genericParameterIndex": 2483,
+              "name": "TData",
+              "genericParameterNumber": 0
+            }
+          },
+          {
+            "slot": 2,
+            "kind": 2,
+            "index": 6883,
+            "definitionFileOffset": 110209344,
+            "definitionBytesHex": "0200000000000000e08f768601000000",
+            "dataFileOffset": 108425184,
+            "dataBytesHex": "e31a0000",
+            "type": {
+              "index": 6883,
+              "kind": "VAR",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "genericParameterIndex": 2484,
+              "name": "TQuality",
+              "genericParameterNumber": 1
+            }
+          },
+          {
+            "slot": 3,
+            "kind": 5,
+            "index": 6883,
+            "definitionFileOffset": 110209360,
+            "definitionBytesHex": "0500000000000000d88f768601000000",
+            "dataFileOffset": 108425176,
+            "dataBytesHex": "e31a00002d4a0360",
+            "type": {
+              "index": 6883,
+              "kind": "VAR",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "genericParameterIndex": 2484,
+              "name": "TQuality",
+              "genericParameterNumber": 1
+            },
+            "encodedMethodIndex": 1610828333,
+            "method": {
+              "methodIndex": 107798,
+              "type": "Enum",
+              "namespace": "System",
+              "method": "CompareTo",
+              "image": "mscorlib.dll"
+            }
+          }
+        ],
+        "rangeFileOffset": 110205128,
+        "rangeBytesHex": "a4030002dd00000004000000",
+        "moduleRangePointerFileOffset": 110204888,
+        "moduleRangePointerBytesHex": "20b8918601000000",
+        "moduleDefinitionPointerFileOffset": 110204904,
+        "moduleDefinitionPointerBytesHex": "50bb918601000000"
+      }
+    ],
+    "scope": "Exact registered slots, shared/specialized entries and public Type/Enum wrappers anchor source semantics. AOT allocation/boxing/field-copy/reflection helpers remain runtime boundaries; raw extents are retained without claiming their full internals. Open-generic offset zero annotations are registration placeholders, not physical layout.",
+    "rawTypeSlotDescriptions": [
+      {
+        "originalContextToken": "0x0200039E",
+        "slot": 0,
+        "typeIndex": 96006,
+        "description": {
+          "index": 96006,
+          "kind": "GENERICINST",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": false,
+          "definition": {
+            "index": 50575,
+            "kind": "CLASS",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": false,
+            "typeDefinitionIndex": 19942,
+            "name": "FeatureProfile`1",
+            "namespace": "RenderStackStructure.Data",
+            "image": "RenderStack.dll"
+          },
+          "arguments": [
+            {
+              "index": 3622,
+              "kind": "VAR",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "genericParameterIndex": 2480,
+              "name": "T",
+              "genericParameterNumber": 0
+            }
+          ]
+        },
+        "typePointerRegistrationOffset": 109422624,
+        "typePointerBytesHex": "e0d6898601000000",
+        "typeRecord": {
+          "fileOffset": 109688544,
+          "bytesHex": "28313a87010000000000150000000000",
+          "sha256": "ad62902865c9f51d9337bc208e82a472df20cea05668df381ef202ac05db2add"
+        }
+      },
+      {
+        "originalContextToken": "0x0200039E",
+        "slot": 2,
+        "typeIndex": 3622,
+        "description": {
+          "index": 3622,
+          "kind": "VAR",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": false,
+          "genericParameterIndex": 2480,
+          "name": "T",
+          "genericParameterNumber": 0
+        },
+        "typePointerRegistrationOffset": 108683552,
+        "typePointerBytesHex": "78ba378701000000",
+        "typeRecord": {
+          "fileOffset": 121080952,
+          "bytesHex": "b0090000000000000000130000000000",
+          "sha256": "71838310b77a9363e84b3706f912796f13d9ed17ed15c9abbf3748a9898b5489"
+        }
+      },
+      {
+        "originalContextToken": "0x020003A0",
+        "slot": 0,
+        "typeIndex": 3824,
+        "description": {
+          "index": 3824,
+          "kind": "VAR",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": false,
+          "genericParameterIndex": 2482,
+          "name": "TEffect",
+          "genericParameterNumber": 0
+        },
+        "typePointerRegistrationOffset": 108685168,
+        "typePointerBytesHex": "58a9378701000000",
+        "typeRecord": {
+          "fileOffset": 121076568,
+          "bytesHex": "b2090000000000000000130000000000",
+          "sha256": "38d6829fb00e0ca89d40da56c0c321c6c26de7534edbb1af6f4ed8cb397e1289"
+        }
+      },
+      {
+        "originalContextToken": "0x020003A0",
+        "slot": 1,
+        "typeIndex": 3824,
+        "description": {
+          "index": 3824,
+          "kind": "VAR",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": false,
+          "genericParameterIndex": 2482,
+          "name": "TEffect",
+          "genericParameterNumber": 0
+        },
+        "typePointerRegistrationOffset": 108685168,
+        "typePointerBytesHex": "58a9378701000000",
+        "typeRecord": {
+          "fileOffset": 121076568,
+          "bytesHex": "b2090000000000000000130000000000",
+          "sha256": "38d6829fb00e0ca89d40da56c0c321c6c26de7534edbb1af6f4ed8cb397e1289"
+        }
+      },
+      {
+        "originalContextToken": "0x020003A0",
+        "slot": 2,
+        "typeIndex": 99325,
+        "description": {
+          "index": 99325,
+          "kind": "GENERICINST",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": false,
+          "definition": {
+            "index": 55723,
+            "kind": "CLASS",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": false,
+            "typeDefinitionIndex": 19944,
+            "name": "ImageEffectProfile`1",
+            "namespace": "RenderStackStructure.Data",
+            "image": "RenderStack.dll"
+          },
+          "arguments": [
+            {
+              "index": 3824,
+              "kind": "VAR",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "genericParameterIndex": 2482,
+              "name": "TEffect",
+              "genericParameterNumber": 0
+            }
+          ]
+        },
+        "typePointerRegistrationOffset": 109449176,
+        "typePointerBytesHex": "6056898601000000",
+        "typeRecord": {
+          "fileOffset": 109655648,
+          "bytesHex": "38313987010000000000150000000000",
+          "sha256": "37b8b2ce4118396ac2ff95201e2cf5559f34cbf91e05067e78f886348bb64064"
+        }
+      },
+      {
+        "originalContextToken": "0x020003A3",
+        "slot": 0,
+        "typeIndex": 101480,
+        "description": {
+          "index": 101480,
+          "kind": "GENERICINST",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": false,
+          "definition": {
+            "index": 63261,
+            "kind": "CLASS",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": false,
+            "typeDefinitionIndex": 19948,
+            "name": "QualitySettings`2",
+            "namespace": "RenderStackStructure.Data",
+            "image": "RenderStack.dll"
+          },
+          "arguments": [
+            {
+              "index": 4075,
+              "kind": "VAR",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "genericParameterIndex": 2485,
+              "name": "TData",
+              "genericParameterNumber": 0
+            },
+            {
+              "index": 6587,
+              "kind": "VAR",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "genericParameterIndex": 2486,
+              "name": "TQuality",
+              "genericParameterNumber": 1
+            }
+          ]
+        },
+        "typePointerRegistrationOffset": 109466416,
+        "typePointerBytesHex": "800f898601000000",
+        "typeRecord": {
+          "fileOffset": 109637504,
+          "bytesHex": "389b4f87010000000000150000000000",
+          "sha256": "1e8623246e8b91fe6f93316d0094a76a0474a58ae79c177ea84eefbf7c19f335"
+        }
+      },
+      {
+        "originalContextToken": "0x020003A3",
+        "slot": 1,
+        "typeIndex": 6587,
+        "description": {
+          "index": 6587,
+          "kind": "VAR",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": false,
+          "genericParameterIndex": 2486,
+          "name": "TQuality",
+          "genericParameterNumber": 1
+        },
+        "typePointerRegistrationOffset": 108707272,
+        "typePointerBytesHex": "78c1338701000000",
+        "typeRecord": {
+          "fileOffset": 120820600,
+          "bytesHex": "b6090000000000000000130000000000",
+          "sha256": "36caf552825a67dfabceb8cd095d0d5a6b8e82e77d18917ea82709fd7a91830a"
+        }
+      },
+      {
+        "originalContextToken": "0x020003A3",
+        "slot": 3,
+        "typeIndex": 4075,
+        "description": {
+          "index": 4075,
+          "kind": "VAR",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": false,
+          "genericParameterIndex": 2485,
+          "name": "TData",
+          "genericParameterNumber": 0
+        },
+        "typePointerRegistrationOffset": 108687176,
+        "typePointerBytesHex": "68c1338701000000",
+        "typeRecord": {
+          "fileOffset": 120820584,
+          "bytesHex": "b5090000000000000000130000000000",
+          "sha256": "9c9b8533f24a21287fd01dbea889f1f31bbbcfa6a79284e2dc5ca1afaa6e7658"
+        }
+      },
+      {
+        "originalContextToken": "0x020003A3",
+        "slot": 4,
+        "typeIndex": 104635,
+        "description": {
+          "index": 104635,
+          "kind": "SZARRAY",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": false,
+          "element": {
+            "index": 12145,
+            "kind": "GENERICINST",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": false,
+            "definition": {
+              "index": 84556,
+              "kind": "CLASS",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "typeDefinitionIndex": 19947,
+              "name": "Container",
+              "namespace": "",
+              "image": "RenderStack.dll",
+              "declaringType": {
+                "index": 63261,
+                "kind": "CLASS",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "typeDefinitionIndex": 19948,
+                "name": "QualitySettings`2",
+                "namespace": "RenderStackStructure.Data",
+                "image": "RenderStack.dll"
+              }
+            },
+            "arguments": [
+              {
+                "index": 4075,
+                "kind": "VAR",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "genericParameterIndex": 2485,
+                "name": "TData",
+                "genericParameterNumber": 0
+              },
+              {
+                "index": 6587,
+                "kind": "VAR",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "genericParameterIndex": 2486,
+                "name": "TQuality",
+                "genericParameterNumber": 1
+              }
+            ]
+          }
+        },
+        "typePointerRegistrationOffset": 109491656,
+        "typePointerBytesHex": "c05b8e8601000000",
+        "typeRecord": {
+          "fileOffset": 109984704,
+          "bytesHex": "30588e860100000000001d0000000000",
+          "sha256": "344b4c6924a6dc53b73bb396724550bd8d4127a39625d839ffde73e51b5789de"
+        }
+      },
+      {
+        "originalContextToken": "0x020003A3",
+        "slot": 5,
+        "typeIndex": 12145,
+        "description": {
+          "index": 12145,
+          "kind": "GENERICINST",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": false,
+          "definition": {
+            "index": 84556,
+            "kind": "CLASS",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": false,
+            "typeDefinitionIndex": 19947,
+            "name": "Container",
+            "namespace": "",
+            "image": "RenderStack.dll",
+            "declaringType": {
+              "index": 63261,
+              "kind": "CLASS",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "typeDefinitionIndex": 19948,
+              "name": "QualitySettings`2",
+              "namespace": "RenderStackStructure.Data",
+              "image": "RenderStack.dll"
+            }
+          },
+          "arguments": [
+            {
+              "index": 4075,
+              "kind": "VAR",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "genericParameterIndex": 2485,
+              "name": "TData",
+              "genericParameterNumber": 0
+            },
+            {
+              "index": 6587,
+              "kind": "VAR",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "genericParameterIndex": 2486,
+              "name": "TQuality",
+              "genericParameterNumber": 1
+            }
+          ]
+        },
+        "typePointerRegistrationOffset": 108751736,
+        "typePointerBytesHex": "30588e8601000000",
+        "typeRecord": {
+          "fileOffset": 109983792,
+          "bytesHex": "48554587010000000000150000000000",
+          "sha256": "fcbac958be119495b9665034fb759021d770437d13b42a081780a17ca9daf32d"
+        }
+      },
+      {
+        "originalContextToken": "0x020003A3",
+        "slot": 8,
+        "typeIndex": 6587,
+        "description": {
+          "index": 6587,
+          "kind": "VAR",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": false,
+          "genericParameterIndex": 2486,
+          "name": "TQuality",
+          "genericParameterNumber": 1
+        },
+        "typePointerRegistrationOffset": 108707272,
+        "typePointerBytesHex": "78c1338701000000",
+        "typeRecord": {
+          "fileOffset": 120820600,
+          "bytesHex": "b6090000000000000000130000000000",
+          "sha256": "36caf552825a67dfabceb8cd095d0d5a6b8e82e77d18917ea82709fd7a91830a"
+        }
+      },
+      {
+        "originalContextToken": "0x020003A3",
+        "slot": 9,
+        "typeIndex": 104635,
+        "description": {
+          "index": 104635,
+          "kind": "SZARRAY",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": false,
+          "element": {
+            "index": 12145,
+            "kind": "GENERICINST",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": false,
+            "definition": {
+              "index": 84556,
+              "kind": "CLASS",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "typeDefinitionIndex": 19947,
+              "name": "Container",
+              "namespace": "",
+              "image": "RenderStack.dll",
+              "declaringType": {
+                "index": 63261,
+                "kind": "CLASS",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "typeDefinitionIndex": 19948,
+                "name": "QualitySettings`2",
+                "namespace": "RenderStackStructure.Data",
+                "image": "RenderStack.dll"
+              }
+            },
+            "arguments": [
+              {
+                "index": 4075,
+                "kind": "VAR",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "genericParameterIndex": 2485,
+                "name": "TData",
+                "genericParameterNumber": 0
+              },
+              {
+                "index": 6587,
+                "kind": "VAR",
+                "attrs": "0x0000",
+                "byref": false,
+                "valuetype": false,
+                "genericParameterIndex": 2486,
+                "name": "TQuality",
+                "genericParameterNumber": 1
+              }
+            ]
+          }
+        },
+        "typePointerRegistrationOffset": 109491656,
+        "typePointerBytesHex": "c05b8e8601000000",
+        "typeRecord": {
+          "fileOffset": 109984704,
+          "bytesHex": "30588e860100000000001d0000000000",
+          "sha256": "344b4c6924a6dc53b73bb396724550bd8d4127a39625d839ffde73e51b5789de"
+        }
+      },
+      {
+        "originalContextToken": "0x020003A4",
+        "slot": 0,
+        "typeIndex": 93721,
+        "description": {
+          "index": 93721,
+          "kind": "GENERICINST",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": false,
+          "definition": {
+            "index": 84556,
+            "kind": "CLASS",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": false,
+            "typeDefinitionIndex": 19947,
+            "name": "Container",
+            "namespace": "",
+            "image": "RenderStack.dll",
+            "declaringType": {
+              "index": 63261,
+              "kind": "CLASS",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "typeDefinitionIndex": 19948,
+              "name": "QualitySettings`2",
+              "namespace": "RenderStackStructure.Data",
+              "image": "RenderStack.dll"
+            }
+          },
+          "arguments": [
+            {
+              "index": 5249,
+              "kind": "VAR",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "genericParameterIndex": 2483,
+              "name": "TData",
+              "genericParameterNumber": 0
+            },
+            {
+              "index": 6883,
+              "kind": "VAR",
+              "attrs": "0x0000",
+              "byref": false,
+              "valuetype": false,
+              "genericParameterIndex": 2484,
+              "name": "TQuality",
+              "genericParameterNumber": 1
+            }
+          ]
+        },
+        "typePointerRegistrationOffset": 109404344,
+        "typePointerBytesHex": "202b8a8601000000",
+        "typeRecord": {
+          "fileOffset": 109710112,
+          "bytesHex": "58d83a87010000000000150000000000",
+          "sha256": "f828fcc886523314a2c087f55a8cfdb25e33cfdd1febc5c4dc87f90a7713293f"
+        }
+      },
+      {
+        "originalContextToken": "0x020003A4",
+        "slot": 1,
+        "typeIndex": 5249,
+        "description": {
+          "index": 5249,
+          "kind": "VAR",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": false,
+          "genericParameterIndex": 2483,
+          "name": "TData",
+          "genericParameterNumber": 0
+        },
+        "typePointerRegistrationOffset": 108696568,
+        "typePointerBytesHex": "d8bf378701000000",
+        "typeRecord": {
+          "fileOffset": 121082328,
+          "bytesHex": "b3090000000000000000130000000000",
+          "sha256": "7d6f6cb8fe529dc392e5b624804ba27a6858a0a419b717245ae1b79bb1db874d"
+        }
+      },
+      {
+        "originalContextToken": "0x020003A4",
+        "slot": 2,
+        "typeIndex": 6883,
+        "description": {
+          "index": 6883,
+          "kind": "VAR",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": false,
+          "genericParameterIndex": 2484,
+          "name": "TQuality",
+          "genericParameterNumber": 1
+        },
+        "typePointerRegistrationOffset": 108709640,
+        "typePointerBytesHex": "e8bf378701000000",
+        "typeRecord": {
+          "fileOffset": 121082344,
+          "bytesHex": "b4090000000000000000130000000000",
+          "sha256": "b972cf22ddabfa38fdf283c4ed9ab00daac98c280a7d143453f31e4f218f8a00"
+        }
+      },
+      {
+        "originalContextToken": "0x020003A4",
+        "slot": 3,
+        "typeIndex": 6883,
+        "description": {
+          "index": 6883,
+          "kind": "VAR",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": false,
+          "genericParameterIndex": 2484,
+          "name": "TQuality",
+          "genericParameterNumber": 1
+        },
+        "typePointerRegistrationOffset": 108709640,
+        "typePointerBytesHex": "e8bf378701000000",
+        "typeRecord": {
+          "fileOffset": 121082344,
+          "bytesHex": "b4090000000000000000130000000000",
+          "sha256": "b972cf22ddabfa38fdf283c4ed9ab00daac98c280a7d143453f31e4f218f8a00"
+        }
+      }
+    ]
+  },
+  "mutationGuards": {
+    "status": "passed",
+    "guards": [
+      "type visibility",
+      "type layout",
+      "parent type",
+      "interfaces",
+      "original type annotation",
+      "generic type constraints",
+      "generic flags",
+      "method annotation association",
+      "method flags",
+      "method return attributes",
+      "native generic parameter owner",
+      "native virtual return type",
+      "serialized field token",
+      "serialized field attributes",
+      "property accessor",
+      "invented data construction",
+      "open generic offset rewrite",
+      "invented open-generic source RVA",
+      "rgctx method target",
+      "identical RGCTX definition moved between slots",
+      "rgctx type primitive description",
+      "rgctx type owner",
+      "original code bytes",
+      "native field offset",
+      "public API pointer",
+      "native method slot",
+      "generic mapping method owner",
+      "API actual-source owner inventory",
+      "API original/source signature association"
+    ]
+  },
+  "managedVerification": {
+    "project": "tools/verify-renderstack-profile-factories/VerifyRenderStackProfileFactories.csproj",
+    "runs": [
+      {
+        "configuration": "Release",
+        "status": "passed",
+        "checks": 97,
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-profile-factories\\final\\Release.log",
+          "bytes": 43,
+          "sha256": "961de48fde3c7c0275e4be7bb97fb0f27fbe86fea96903ee803483a5b08f94df"
+        }
+      },
+      {
+        "configuration": "Debug",
+        "status": "passed",
+        "checks": 97,
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-profile-factories\\final\\Debug.log",
+          "bytes": 43,
+          "sha256": "961de48fde3c7c0275e4be7bb97fb0f27fbe86fea96903ee803483a5b08f94df"
+        }
+      }
+    ],
+    "sourceInputs": [
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_profile_factories_recovery.py",
+        "bytes": 45826,
+        "sha256": "8b992d82b3804a24b260076ac67e95a03007233c4c4df4d1f4e2ae9f9c13e1e5"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+        "bytes": 543,
+        "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\.type-reference-map.json",
+        "bytes": 331719,
+        "sha256": "bd7ff6a4c3551bcfdb809dd562a0cca578c1b635b63d8f81b0ead4c398133a2c"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\registration-feasibility.json",
+        "bytes": 63458,
+        "sha256": "57d34abe93209b6654abae2fbfd5c4804dadf968c9c3191e3953dd099ffd11cc"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+        "bytes": 129803232,
+        "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+        "bytes": 26858220,
+        "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Mono.Cecil.dll",
+        "bytes": 361472,
+        "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\BepInEx\\core\\Iced.dll",
+        "bytes": 1896448,
+        "sha256": "f058c01321b4cdfc9b9151879e88e59571c8d0ba176fbcf95bc936a8f3d073ed"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\RenderStack.dll",
+        "bytes": 1561600,
+        "sha256": "fea0d755453c440ec23db5a812fc2c98a39b5ebb2c04ffbf00547992ad81b071"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_profile_factories.py",
+        "bytes": 43607,
+        "sha256": "faf4715afa764180f8600293642d16d0df5a5ef9270d3f04541a421136886503"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\recover_renderstack_profile_factories.py",
+        "bytes": 3408,
+        "sha256": "e947fa61341e0885a31608b9bdf15df54418248bec2ac05fb318634d936d4140"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_buffers_recovery.py",
+        "bytes": 16306,
+        "sha256": "4a5718837982f0d682179c2302fb8893469b3656b24752b642e440992cc7ffb0"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_pool_tools_behavior.py",
+        "bytes": 16926,
+        "sha256": "58ecc063ba8f206bd326da380c2cbfe3b00037fab67738aa17bfd139d3e0e23d"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_runtime_startup.py",
+        "bytes": 22186,
+        "sha256": "b43b645c2ff40f529ff0d3248c02236fa17fc43d31aff6a694b714fc305f1e93"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_type_contracts.py",
+        "bytes": 37495,
+        "sha256": "e86caec0a280c492feab04ecee6153c995bc03673e0d7118d7f79d13c6eb7235"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_metadata107.py",
+        "bytes": 23121,
+        "sha256": "e78f11bfc91f0953bf21d9eef02ee29e75f1415884fee910b35a2dbcc964249d"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_registration.py",
+        "bytes": 18592,
+        "sha256": "51764729135a1c3a272e3adbee81d0c9243bee5fc9015e0d1a9da842e0b6fd6c"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_constant_buffer_dependencies.py",
+        "bytes": 7178,
+        "sha256": "176a99277e6b22da56b757e64ab2ff81aa214a6b4aed8dbd1d38bcecbdfe3b7d"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_camera_resources_dependencies.py",
+        "bytes": 17665,
+        "sha256": "0c7afb533dc2d3db7bc9f1d499a1179192f66f8a0f9f12e405431f72c51fed37"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_camera_renderer_eh.py",
+        "bytes": 7871,
+        "sha256": "ad2f04541253acde8e51143c56126e49a3e2558e9f9fce6853bdfa02a2fb6733"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_camera_resources_recovery.py",
+        "bytes": 39436,
+        "sha256": "307912ac208bcfe06f967aeb2721393161ccdfad0970557c617f18dba50f7e70"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_camera_renderer_recovery.py",
+        "bytes": 40362,
+        "sha256": "c31b1b38d7ea8b6519d51b45eed32873850331abf75b047c9e422962390e2841"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_leaf_accessors.py",
+        "bytes": 17622,
+        "sha256": "0aacfeca7d6ebd8496a9574cbbdd803136ce620331756b5922b67f985a8dbb93"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_simple_methods.py",
+        "bytes": 13702,
+        "sha256": "94cea62a777a1d7e989dd10ea154b532d1cf4d6ee9d1b377df201b2fa51c9a67"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\recover_renderstack_volumes.py",
+        "bytes": 11602,
+        "sha256": "bb35268a970447cac641ac7b0196ded11d76cfc4848ca6a7b22a607a3821d69d"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
+        "bytes": 3111,
+        "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\Prepare-AnimationReferences.ps1",
+        "bytes": 5202,
+        "sha256": "be1a3f95d7cca47f821c9dca3e433b22bdca7cb02de914d44e63895fa944f242"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Data\\FeatureProfile.cs",
+        "bytes": 1145,
+        "sha256": "ce9e2f9c3da6ee590ad24c6e679a3782af99c52b2fec5ccd0e83b4a64ea3e2d3"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Data\\ImageEffectProfile.cs",
+        "bytes": 1634,
+        "sha256": "971ff8df128a0c5fdea493b0056ba54d719a4d50875f6a6c70a7ade237e2f276"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Data\\QualitySettings.cs",
+        "bytes": 4535,
+        "sha256": "e85fdc9d8cab8693bb73e58678d2f9f1312800c08ce5a49f22c7f1a8f1db33d9"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Data\\FeatureProfileBase.cs",
+        "bytes": 1906,
+        "sha256": "5579c5f8d4ad4975396e93948dcb1b1be176450aa018414ebb90dd812bf79490"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Data\\ImageEffectProfileBase.cs",
+        "bytes": 2140,
+        "sha256": "f927d9c2c82732b5bbcc7ee9913587c7976a754f7723405ba59af3ed9988b54d"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-profile-factories\\Fixtures.cs",
+        "bytes": 1214,
+        "sha256": "a45b1688cc1582ff1664ffa0aadcbe8ab7824d15b8f35f363ac47242cf7a48fc"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-profile-factories\\Program.cs",
+        "bytes": 10518,
+        "sha256": "0347113e339b0b47f1b6c51ab626f4a0f2cbbf94ebff46f20e358ca301303e4c"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-profile-factories\\VerifyRenderStackProfileFactories.csproj",
+        "bytes": 1706,
+        "sha256": "de6d7997519a19c0205905d0548cc48580b9474875a20a2c61744bb001749e58"
+      },
+      {
+        "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
+        "bytes": 2359,
+        "sha256": "173bbdfa15b389ef4ac6375a476c68115abd338a390ca2b357982f01234a638d"
+      },
+      {
+        "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-class-internals.h",
+        "bytes": 23078,
+        "sha256": "199634e996c4a65856b8bd232f0c5209f05c51be83274b5d511ccc3fe5231fef"
+      },
+      {
+        "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-metadata.h",
+        "bytes": 4213,
+        "sha256": "490425d72fb6ee00078a7c1b9ca75b60104144066e8618eb7083d7917324866e"
+      },
+      {
+        "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm\\GlobalMetadata.cpp",
+        "bytes": 85355,
+        "sha256": "903b8b4c24cf3499b32b082e6a1ae6369e40e6afc33861d0669f0f3711fc7df8"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Il2CppDummyDll.dll",
+        "bytes": 4096,
+        "sha256": "fffc96de4efbb3194876808d582ed4aa286826e3bf06392ab41375343930d390"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\mscorlib.dll",
+        "bytes": 2716160,
+        "sha256": "34ee0ae93fc7796ea8e0f5f585561d2e03d67c1e098914bc3dddb11b47c052c2"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.CoreModule.dll",
+        "bytes": 1260544,
+        "sha256": "a122f983d2e52a2a9c2ed2c30aabdf307680974a3fc27cc5b615165fa1bcf9b9"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\Il2CppDummyDll.dll",
+        "bytes": 4096,
+        "sha256": "91961d0d474d649d1ef8c7a58591f31213e3652322f1f468f17e57f8c26509e9"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\reference-provenance.json",
+        "bytes": 3132,
+        "sha256": "dc16cc60c6d5259d50be1052ae6dcd8be6c14e7efd3e56f542395cf154ecf0eb"
+      },
+      {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_profile_factories_apis.ps1",
+        "bytes": 6929,
+        "sha256": "1b7ba6fb0af6a038838ecefccd768c201eb5b1ce6ad4990db7dc2d3de4a9d81c"
+      }
+    ],
+    "fixtureBoundary": "Actual FeatureProfile<T>, ImageEffectProfile<T>, QualitySettings<TData,TQuality> and both recovered base sources compile unchanged. Unity ScriptableObject/serialization interfaces and game effect/feature/context types are controlled boundaries. Host Enum/Array/reflection operations execute; no original engine/native/client execution.",
+    "scopedWarningSuppression": {
+      "diagnostic": "CS0649",
+      "reason": "Original serialized fields remain unassigned by managed bodies; tests supply serialization data through reflection."
+    }
+  },
+  "generatedInputsRechecked": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-profile-factories\\native\\bodies.json",
+      "bytes": 331256,
+      "sha256": "925ad190606a59b946c84ead79f11d80c1ff9b124dcbd4f6bb433feb4991b278"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-profile-factories\\native\\call-bindings.json",
+      "bytes": 4586,
+      "sha256": "18499ba2c8352a704ed3ba5f87cfd9eee9e28db1cd73f522a75d5dd4fecff585"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-profile-factories\\native\\support-bodies.json",
+      "bytes": 23838,
+      "sha256": "d7134af8fb6551bc012a82e2b36bf2900625643968487de58dd223ff7b1cc43a"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-profile-factories\\native\\exception-bodies.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_profile_factories.py",
+      "bytes": 43607,
+      "sha256": "faf4715afa764180f8600293642d16d0df5a5ef9270d3f04541a421136886503"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
+      "bytes": 2359,
+      "sha256": "173bbdfa15b389ef4ac6375a476c68115abd338a390ca2b357982f01234a638d"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm\\GlobalMetadata.cpp",
+      "bytes": 85355,
+      "sha256": "903b8b4c24cf3499b32b082e6a1ae6369e40e6afc33861d0669f0f3711fc7df8"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-class-internals.h",
+      "bytes": 23078,
+      "sha256": "199634e996c4a65856b8bd232f0c5209f05c51be83274b5d511ccc3fe5231fef"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-metadata.h",
+      "bytes": 4213,
+      "sha256": "490425d72fb6ee00078a7c1b9ca75b60104144066e8618eb7083d7917324866e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-profile-factories\\native\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\BepInEx\\core\\Iced.dll",
+      "bytes": 1896448,
+      "sha256": "f058c01321b4cdfc9b9151879e88e59571c8d0ba176fbcf95bc936a8f3d073ed"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-profile-factories\\native\\support\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-profile-factories\\native\\engine-wrappers\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_buffers_recovery.py",
+      "bytes": 16306,
+      "sha256": "4a5718837982f0d682179c2302fb8893469b3656b24752b642e440992cc7ffb0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_pool_tools_behavior.py",
+      "bytes": 16926,
+      "sha256": "58ecc063ba8f206bd326da380c2cbfe3b00037fab67738aa17bfd139d3e0e23d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_runtime_startup.py",
+      "bytes": 22186,
+      "sha256": "b43b645c2ff40f529ff0d3248c02236fa17fc43d31aff6a694b714fc305f1e93"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_type_contracts.py",
+      "bytes": 37495,
+      "sha256": "e86caec0a280c492feab04ecee6153c995bc03673e0d7118d7f79d13c6eb7235"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_metadata107.py",
+      "bytes": 23121,
+      "sha256": "e78f11bfc91f0953bf21d9eef02ee29e75f1415884fee910b35a2dbcc964249d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_registration.py",
+      "bytes": 18592,
+      "sha256": "51764729135a1c3a272e3adbee81d0c9243bee5fc9015e0d1a9da842e0b6fd6c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_constant_buffer_dependencies.py",
+      "bytes": 7178,
+      "sha256": "176a99277e6b22da56b757e64ab2ff81aa214a6b4aed8dbd1d38bcecbdfe3b7d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_camera_resources_dependencies.py",
+      "bytes": 17665,
+      "sha256": "0c7afb533dc2d3db7bc9f1d499a1179192f66f8a0f9f12e405431f72c51fed37"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_camera_renderer_eh.py",
+      "bytes": 7871,
+      "sha256": "ad2f04541253acde8e51143c56126e49a3e2558e9f9fce6853bdfa02a2fb6733"
+    }
+  ],
+  "inputConsistency": "Consumed original PE/metadata/registration/headers/DummyDll/readers/source/project/fixtures and generated native/Cecil inputs captured before use and rechecked after final raw/contract/negative replay immediately before publication.",
+  "reviewDecisions": [
+    "Factories dispatch to actual virtual CreateInternal slots once, forwarding context and result identity. EffectType resolves the generic type without constructing it. Actual bases retain enabled initialization before ScriptableObject construction.",
+    "Quality.Get snapshots its container array and returns the first CompareTo-equal entry data, including null. Missing key returns null; null arrays/elements retain natural dereference failures.",
+    "OnBeforeSerialize uses original public Enum.GetValues/Array.GetValue boundaries. It rebuilds only for null/wrong-count arrays, publishes replacement before filling, retains enum value order/aliases and creates no TData. Same count preserves keys/null elements/data. OnAfterDeserialize and outer constructor are empty.",
+    "Open-generic zero FieldOffset annotations remain registration placeholders. Specialized entries use offsets10/18; shared entries use runtime generic field information. Physical zero-offset layout is not inferred."
+  ],
+  "limitations": [
+    "No original native/game/Unity execution, full AOT reflection/boxing/allocator internals, engine serialization or malformed runtime metadata equivalence is established.",
+    "Allocation failure internals, asynchronous field mutation and host-versus-AOT runtime exception internals are outside the behavioral claim. Factory/interface implementations and original base proofs remain independent."
+  ]
+}

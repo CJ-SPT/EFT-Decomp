@@ -1,10 +1,11 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// REIMPLEMENTED GAME SOURCE. Native-backed color correction with retained reviewed leaves.
+// Evidence: evidence/renderstack-color-correction-recovery.json; evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
 using Il2CppDummyDll;
 using RenderStackStructure.ImageEffects.ColorCorrectionStructure;
+using UnityEngine;
 
 namespace ImageEffects.ColorCorrectionCurvesStructure;
 
@@ -30,13 +31,17 @@ public struct ColorCorrectionCurvesSettings : IEquatable<ColorCorrectionCurvesSe
     [Address(RVA = "0x49EFB70", Offset = "0x49EE570", VA = "0x1849EFB70", Slot = "4")]
     public bool Equals(ColorCorrectionCurvesSettings other)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000027 token=0x6000027 RVA=0x49EFB70");
+        // Reimplemented token=0x06000027; native variants in evidence/renderstack-color-correction-native.json.
+        // Evidence: evidence/renderstack-color-correction-recovery.json.
+        return Enabled == other.Enabled && Curves.Equals(other.Curves) && Saturation.Equals(other.Saturation);
     }
 
     [Token(Token = "0x6000028")]
     [Address(RVA = "0x49EFBF0", Offset = "0x49EE5F0", VA = "0x1849EFBF0")]
     public static void Normalize(ref ColorCorrectionCurvesSettings value)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000028 token=0x6000028 RVA=0x49EFBF0");
+        // Reimplemented token=0x06000028; native variants in evidence/renderstack-color-correction-native.json.
+        // Evidence: evidence/renderstack-color-correction-recovery.json.
+        value.Saturation = Mathf.Clamp(value.Saturation, 0f, MaxSaturation);
     }
 }
