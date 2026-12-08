@@ -25,7 +25,7 @@ dotnet csharpier check path/to/changed.cs
 dotnet csharpier format path/to/changed.cs
 ```
 
-`dotnet csharpier check . --include-generated` checks the repository's active C# and XML/project files without changing them. The pull-request/manual formatting workflow runs this same command with read-only repository permissions. `.gitignore` and `.csharpierignore` select the scope, including local-output/native-history exclusions and the identified context-only compiler fragment.
+`dotnet csharpier check . --include-generated` checks the repository's active C# and XML/project files without changing them. CI installs the formatter version from the same manifest into an isolated tool directory and runs `csharpier check . --include-generated` with read-only repository permissions. `.gitignore` and `.csharpierignore` select the scope, including local-output/native-history exclusions and the identified context-only compiler fragment.
 
 CSharpier reads `.editorconfig`; no separate formatter configuration overrides it. Nonempty type, constructor, method and control-flow blocks use Allman opening braces on their own lines. CSharpier keeps empty bodies and auto-properties compact, and does not add braces to existing unbraced statements. Editor naming and namespace suggestions are separate from formatting.
 

@@ -21,7 +21,14 @@ jobs:
         uses: actions/setup-dotnet@v5
         with:
           dotnet-version: 10.0.x
-      - name: Restore pinned local tools
-        run: dotnet tool restore --tool-manifest dotnet-tools.json
+      # Avoid cold-cache multi-tool restore misbinding: dotnet/sdk#53783.
+      - name: Install pinned formatter
+        shell: pwsh
+        run: |
+          $version = (Get-Content dotnet-tools.json -Raw | ConvertFrom-Json).tools.csharpier.version
+          $toolPath = Join-Path $env:RUNNER_TEMP "csharpier"
+          dotnet tool install csharpier --version $version --tool-path $toolPath
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $toolPath >> $env:GITHUB_PATH
       - name: Check C# and XML formatting
-        run: dotnet csharpier check . --include-generated
+        run: csharpier check . --include-generated
