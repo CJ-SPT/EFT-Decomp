@@ -1,5 +1,5 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+// REVIEWED GAME SOURCE. Volume component behavior recovered from native code.
+// Evidence: evidence/renderstack-volume-components-recovery.json and renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -30,6 +30,7 @@ public sealed class RenderStackGlobalVolume : RenderStackVolume
     [Address(RVA = "0x4B44920", Offset = "0x4B43320", VA = "0x184B44920")]
     public RenderStackGlobalVolume()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000F19 token=0x6000F19 RVA=0x4B44920");
+        // Reimplemented token=0x06000F19 nativeRVA=0x4B44920.
+        // Evidence: evidence/renderstack-volume-components-native.json.
     }
 }

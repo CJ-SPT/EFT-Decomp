@@ -20,7 +20,7 @@ internal static class Program
         internal readonly List<string> Log;
         internal readonly string Name;
         internal bool Fail;
-        internal Action Action;
+        internal Action Action = null;
 
         internal ParameterState(string name, List<string> log)
         {

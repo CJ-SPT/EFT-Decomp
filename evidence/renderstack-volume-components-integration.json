@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "assembly": "RenderStack",
+  "status": "managed-integration-verified",
+  "scope": "Actual base volume, zone, player and global source compile unchanged together; lifecycle reaches actual zone search and actual base Add/Remove. No method coverage is promoted.",
+  "methods": [],
+  "counts": {
+    "newMethods": 0,
+    "actualSourceFiles": 4
+  },
+  "methodProofs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-volume-components-recovery.json",
+      "bytes": 50460,
+      "sha256": "7c0bb7941473820ab90b458b705324bccca9bed3eb42257db7e3acdd672dd1ff"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-volume-base-recovery.json",
+      "bytes": 51884,
+      "sha256": "37bc3abd84afee863e53507cdb5d7671385dcecfb8f686e759979b54414935c2"
+    }
+  ],
+  "verificationInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\RenderStackVolume.cs",
+      "bytes": 19403,
+      "sha256": "1733fa7024daf21199bdd4a112f97f2a5e437b985046d69f7c1ba8c13219bdb4"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\RenderStackVolumeZone.cs",
+      "bytes": 17077,
+      "sha256": "08f413f696e2e85370b2c2d9bf738773b15fe020ca51afdce4868f0fa3cc30f5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\RenderStackPlayerVolume.cs",
+      "bytes": 2109,
+      "sha256": "60608bcccb12b0df484965de04196785e1b763f2bf2c423af32d6b4b663af15f"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\RenderStackGlobalVolume.cs",
+      "bytes": 1239,
+      "sha256": "9233d719e72052619fc4ff98810f6b08018070b8341980dcf979331bea28acb2"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_volume_components_integration.py",
+      "bytes": 5316,
+      "sha256": "cb6132dade864005244bfa596dec2eaa5f4ff5a907808a9deb519abc393e3766"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-volume-components-integration\\VerifyRenderStackVolumeComponentsIntegration.csproj",
+      "bytes": 1849,
+      "sha256": "fc21662822311d1bb04b797cb152ac1c70e13e09d3bbbe39b38192e484b709d0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-volume-components-integration\\Prepare.py",
+      "bytes": 1627,
+      "sha256": "687a8a11053fa9b79be8aa7a246954241c442a1d485676366b5415dc5e98beaf"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-volume-components-integration\\Program.cs",
+      "bytes": 7730,
+      "sha256": "5872e6d8a90f6417c6789555c92609580fdd290b62b982882ef56aa369151fc7"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-volume-components-integration\\Fixtures.cs",
+      "bytes": 1869,
+      "sha256": "acedd60f514116f47ba3a2637574f938fda32a445b9440ff59131d945509e860"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-volume-components\\Fixtures.cs",
+      "bytes": 9005,
+      "sha256": "4497ac54b2c78e5c3a5855b362417e52315f336545b0ea55a7900334bf0b1022"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+      "bytes": 543,
+      "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\Prepare-AnimationReferences.ps1",
+      "bytes": 5202,
+      "sha256": "be1a3f95d7cca47f821c9dca3e433b22bdca7cb02de914d44e63895fa944f242"
+    }
+  ],
+  "actualSourceFiles": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\RenderStackVolume.cs",
+      "bytes": 19403,
+      "sha256": "1733fa7024daf21199bdd4a112f97f2a5e437b985046d69f7c1ba8c13219bdb4"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\RenderStackVolumeZone.cs",
+      "bytes": 17077,
+      "sha256": "08f413f696e2e85370b2c2d9bf738773b15fe020ca51afdce4868f0fa3cc30f5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\RenderStackPlayerVolume.cs",
+      "bytes": 2109,
+      "sha256": "60608bcccb12b0df484965de04196785e1b763f2bf2c423af32d6b4b663af15f"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\RenderStackGlobalVolume.cs",
+      "bytes": 1239,
+      "sha256": "9233d719e72052619fc4ff98810f6b08018070b8341980dcf979331bea28acb2"
+    }
+  ],
+  "managedVerification": {
+    "project": "tools/verify-renderstack-volume-components-integration/VerifyRenderStackVolumeComponentsIntegration.csproj",
+    "runs": [
+      {
+        "configuration": "Release",
+        "status": "passed",
+        "checks": 23,
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-volume-components-integration\\final\\Release.log",
+          "bytes": 56,
+          "sha256": "aba7808cb5ae2f585273b74b7bb0f4812ef23d3c50920350d84cf49e3f842bbb"
+        }
+      },
+      {
+        "configuration": "Debug",
+        "status": "passed",
+        "checks": 23,
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-volume-components-integration\\final\\Debug.log",
+          "bytes": 56,
+          "sha256": "aba7808cb5ae2f585273b74b7bb0f4812ef23d3c50920350d84cf49e3f842bbb"
+        }
+      }
+    ],
+    "fixtureDerivation": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-volume-components-integration\\fixture-derivation.json",
+      "bytes": 809,
+      "sha256": "0a8b79c7e63e0bec8d670d1610857a1f656d53c01bc6e2a0e4bdd2ae038119b8"
+    },
+    "derivedFixture": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-volume-components-integration\\EngineGeometryFixtures.cs",
+      "bytes": 8246,
+      "sha256": "6493ccd189379da72d7a9b76e9bf602742b7ef3dbda3a2e566b2cf44b2e6437a"
+    }
+  },
+  "checks": [
+    "Base enable binds zones through public Bind before system registration and enabled notification.",
+    "Actual base Add/Remove lists and configuration callbacks observe pointer/mutation ordering, including partial failures.",
+    "Zone disable removes actual attachment; same target does not duplicate it; base disable leaves attachment intact.",
+    "Destroy excludes current volume and reparents to eligible ancestor before clearing original zones.",
+    "Parent changes move actual lists before geometry notification; inactive zones detach without geometry.",
+    "Player/global overrides and defaults execute with actual base constructor and registration; both nonlocal ancestor categories stop search."
+  ],
+  "limitations": [
+    "Engine hierarchy/liveness/matrix/discovery, geometry, property and system/registry behavior are explicit controlled boundaries.",
+    "Interpolation dependencies use a minimal abstract property boundary in this integration verifier; the separate base verifier executes actual property/parameter sources.",
+    "Original client/native code is not loaded or executed; static method recovery remains established by the separate method proofs.",
+    "Fixture derivation removes only the explicit base-volume stub and marks the fixture Object declaration partial. No original source is transformed or injected."
+  ]
+}

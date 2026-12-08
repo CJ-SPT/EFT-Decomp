@@ -74,7 +74,9 @@ namespace RenderStackStructure.Volumes
         where T : struct, IEquatable<T>
     {
         internal T Staged;
+#pragma warning disable CS0067 // Unused generic-binding boundary; this verifier does not invoke its events.
         internal event Action BaselineChanged;
+#pragma warning restore CS0067
 
         internal void Bind() => throw new NotImplementedException("Unused generic fixture");
 
@@ -113,9 +115,11 @@ namespace RenderStackStructure.Volumes
 
     internal readonly struct VolumePropertyMask
     {
+#pragma warning disable CS0649 // Unused property-set boundary fields intentionally retain zero defaults.
         public readonly uint Override,
             Add,
             Discrete;
+#pragma warning restore CS0649
     }
 
     public sealed class RenderStackPlayerVolume : RenderStackVolume { }
@@ -124,11 +128,13 @@ namespace RenderStackStructure.Volumes
     {
         public struct BlendData
         {
+#pragma warning disable CS0649 // Unused property-set boundary records intentionally retain zero defaults.
             public int PropertyIndex,
                 StateIndex;
             public uint SetMask,
                 AddMask;
             public float Opacity;
+#pragma warning restore CS0649
         }
     }
 }

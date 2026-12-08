@@ -1,0 +1,1349 @@
+{
+  "schemaVersion": 1,
+  "assembly": "RenderStack",
+  "status": "managed-verified",
+  "scope": "34 remaining RenderStackVolumeSystem bodies, including one generic shared registration and implicit original static initializer. Complete type contract37methods/31fields checked;3 earlier getters retain separate proofs.",
+  "binary": {
+    "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+    "bytes": 129803232,
+    "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+  },
+  "metadata": {
+    "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+    "bytes": 26858220,
+    "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+  },
+  "nativeEvidence": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-volume-system-native.json",
+    "bytes": 903462,
+    "sha256": "69c26d94982a0332b4e316e0274e2807946d6c1cd795e8ef4eab16c3d8df6277"
+  },
+  "proofTool": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_volume_system_recovery.py",
+    "bytes": 29231,
+    "sha256": "fad8500a871eb44e0ec7a9683ed041bd74de27d23b59c914e64aa97a0c8d6953"
+  },
+  "methods": [
+    {
+      "originalToken": "0x06000F66",
+      "dummyToken": "0x06000F66",
+      "methodIndex": 121767,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": "get_Volumes",
+      "signature": "[Address(RVA = \"0x747140\", Offset = \"0x745B40\", VA = \"0x180747140\")]\n        get",
+      "nativeRvas": [
+        "0x747140"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x180747140",
+          "rva": "0x747140",
+          "fileOffset": 7625536,
+          "endExclusive": "0x180747145",
+          "sha256": "01b97d2da374096b4359dfb781da44ea9eb61ba0541de9f2d557cfad9adef8d3"
+        }
+      ],
+      "body": "return _volumes;",
+      "sourceBodyNormalizedSha256": "e5470b1a819d88790f5815936050027e8c17e6a1372f59cc22235999ccb06b60",
+      "sourceRepresentation": "Original attributed member body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F69",
+      "dummyToken": "0x06000F69",
+      "methodIndex": 121770,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": "set_GlobalVolume",
+      "signature": "[Address(RVA = \"0x4B46750\", Offset = \"0x4B45150\", VA = \"0x184B46750\")]\n        set",
+      "nativeRvas": [
+        "0x4B46750"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B46750",
+          "rva": "0x4B46750",
+          "fileOffset": 78926160,
+          "endExclusive": "0x184B468B9",
+          "sha256": "661812c54f010149c92098b9d979e4c4b921b639a244a8c9962446645e30d0aa"
+        }
+      ],
+      "body": "if (value && !value.IsGlobal)\n            {\n                throw new ArgumentException(\"value\", \"GlobalVolume must be a global volume\");\n            }\n            SetVolume(ref _globalVolume, value);\n            _globalAssigned = true;",
+      "sourceBodyNormalizedSha256": "83b81fbe89e2238ff3812e624448a535d9ae89cc10e898b64681816ef2a82058",
+      "sourceRepresentation": "Original attributed member body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F6A",
+      "dummyToken": "0x06000F6A",
+      "methodIndex": 121771,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": "get_PlayerVolumes",
+      "signature": "[Address(RVA = \"0x765DD0\", Offset = \"0x7647D0\", VA = \"0x180765DD0\")]\n        get",
+      "nativeRvas": [
+        "0x765DD0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x180765DD0",
+          "rva": "0x765DD0",
+          "fileOffset": 7751632,
+          "endExclusive": "0x180765DD5",
+          "sha256": "0c6b8858e139e1a255688dfc8b1fca61c89ccea689e8da8bcd4276a9918f1dbe"
+        }
+      ],
+      "body": "return _playerVolumes;",
+      "sourceBodyNormalizedSha256": "12a74ecb89360539e61c2af8fa72de232f7cd9a692580a5bcfef2d41f2b06b9b",
+      "sourceRepresentation": "Original attributed member body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F6C",
+      "dummyToken": "0x06000F6C",
+      "methodIndex": 121773,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": "set_Source",
+      "signature": "[Address(RVA = \"0x4B468C0\", Offset = \"0x4B452C0\", VA = \"0x184B468C0\")]\n        set",
+      "nativeRvas": [
+        "0x4B468C0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B468C0",
+          "rva": "0x4B468C0",
+          "fileOffset": 78926528,
+          "endExclusive": "0x184B46A2B",
+          "sha256": "6fd61760d149c195b1c5e4d4fc8b7270c3d59aefa76b5867f64228d89823fd4b"
+        }
+      ],
+      "body": "if (_source == value)\n            {\n                return;\n            }\n            _source = value;\n            _resolved = false;",
+      "sourceBodyNormalizedSha256": "64bc65fdfa6fb9bdc4023f39b6e9af5ea75a41e1119ed905a898b59551613856",
+      "sourceRepresentation": "Original attributed member body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F6D",
+      "dummyToken": "0x06000F6D",
+      "methodIndex": 121774,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": "add_Attached",
+      "signature": "[Address(RVA = \"0x4B46A30\", Offset = \"0x4B45430\", VA = \"0x184B46A30\")]\n        [CompilerGenerated]\n        add",
+      "nativeRvas": [
+        "0x4B46A30"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B46A30",
+          "rva": "0x4B46A30",
+          "fileOffset": 78926896,
+          "endExclusive": "0x184B46B97",
+          "sha256": "c52ab6335466f750273a50dd3a1b9996148ee4125996f3436388a0d66aea495c"
+        }
+      ],
+      "body": "Action<RenderStackVolumeSystem> current = m_Attached;\n            Action<RenderStackVolumeSystem> previous;\n            do\n            {\n                previous = current;\n                Action<RenderStackVolumeSystem> updated = (Action<RenderStackVolumeSystem>)Delegate.Combine(previous, value);\n                current = Interlocked.CompareExchange(ref m_Attached, updated, previous);\n            } while (!ReferenceEquals(current, previous));",
+      "sourceBodyNormalizedSha256": "8ff60751d1211bda13d7d53adb43ce26a8468fbe8f56a686d5011b180bb54f40",
+      "sourceRepresentation": "Original attributed member body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F6E",
+      "dummyToken": "0x06000F6E",
+      "methodIndex": 121775,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": "remove_Attached",
+      "signature": "[Address(RVA = \"0x4B46BA0\", Offset = \"0x4B455A0\", VA = \"0x184B46BA0\")]\n        [CompilerGenerated]\n        remove",
+      "nativeRvas": [
+        "0x4B46BA0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B46BA0",
+          "rva": "0x4B46BA0",
+          "fileOffset": 78927264,
+          "endExclusive": "0x184B46D07",
+          "sha256": "a4319f316fac305dcf4164e92386cbc63b97901b5059a239febff3888bb73674"
+        }
+      ],
+      "body": "Action<RenderStackVolumeSystem> current = m_Attached;\n            Action<RenderStackVolumeSystem> previous;\n            do\n            {\n                previous = current;\n                Action<RenderStackVolumeSystem> updated = (Action<RenderStackVolumeSystem>)Delegate.Remove(previous, value);\n                current = Interlocked.CompareExchange(ref m_Attached, updated, previous);\n            } while (!ReferenceEquals(current, previous));",
+      "sourceBodyNormalizedSha256": "7cda55bf31c3395cc126e6e8dff408d402817bab16e845cafad35c9d5eee75cc",
+      "sourceRepresentation": "Original attributed member body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F6F",
+      "dummyToken": "0x06000F6F",
+      "methodIndex": 121776,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": "add_Disposed",
+      "signature": "[Address(RVA = \"0x4B46D10\", Offset = \"0x4B45710\", VA = \"0x184B46D10\")]\n        [CompilerGenerated]\n        add",
+      "nativeRvas": [
+        "0x4B46D10"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B46D10",
+          "rva": "0x4B46D10",
+          "fileOffset": 78927632,
+          "endExclusive": "0x184B46E0C",
+          "sha256": "931ca904f2f97f0edead106fb1b969d5bffa8f5355b2d347d13ba010dbfc0bc3"
+        }
+      ],
+      "body": "Action current = m_Disposed;\n            Action previous;\n            do\n            {\n                previous = current;\n                Action updated = (Action)Delegate.Combine(previous, value);\n                current = Interlocked.CompareExchange(ref m_Disposed, updated, previous);\n            } while (!ReferenceEquals(current, previous));",
+      "sourceBodyNormalizedSha256": "422491deda5745789680ce67a416fc2940840a9d73bbc420786078646fb5adb9",
+      "sourceRepresentation": "Original attributed member body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F70",
+      "dummyToken": "0x06000F70",
+      "methodIndex": 121777,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": "remove_Disposed",
+      "signature": "[Address(RVA = \"0x4B46E10\", Offset = \"0x4B45810\", VA = \"0x184B46E10\")]\n        [CompilerGenerated]\n        remove",
+      "nativeRvas": [
+        "0x4B46E10"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B46E10",
+          "rva": "0x4B46E10",
+          "fileOffset": 78927888,
+          "endExclusive": "0x184B46F0C",
+          "sha256": "f4552971f5c7b3782c41b7ea2cab444c1eadc64efb1b50e297028b2b28b78ebd"
+        }
+      ],
+      "body": "Action current = m_Disposed;\n            Action previous;\n            do\n            {\n                previous = current;\n                Action updated = (Action)Delegate.Remove(previous, value);\n                current = Interlocked.CompareExchange(ref m_Disposed, updated, previous);\n            } while (!ReferenceEquals(current, previous));",
+      "sourceBodyNormalizedSha256": "6886b9ae5aa62e74c211a4350552c140751c0df437922f5b3817cfd35074a175",
+      "sourceRepresentation": "Original attributed member body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F71",
+      "dummyToken": "0x06000F71",
+      "methodIndex": 121778,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": "add_GlobalRemoved",
+      "signature": "[Address(RVA = \"0x4B46F10\", Offset = \"0x4B45910\", VA = \"0x184B46F10\")]\n        [CompilerGenerated]\n        add",
+      "nativeRvas": [
+        "0x4B46F10"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B46F10",
+          "rva": "0x4B46F10",
+          "fileOffset": 78928144,
+          "endExclusive": "0x184B4700C",
+          "sha256": "bcf858da6a83457b7a8b008b5bfbcf15d7035c3d93a182652551e222bf737180"
+        }
+      ],
+      "body": "Action current = m_GlobalRemoved;\n            Action previous;\n            do\n            {\n                previous = current;\n                Action updated = (Action)Delegate.Combine(previous, value);\n                current = Interlocked.CompareExchange(ref m_GlobalRemoved, updated, previous);\n            } while (!ReferenceEquals(current, previous));",
+      "sourceBodyNormalizedSha256": "1977e121b9358bc61e1527c4531f6663f35bf07dc8197c8734c2a3a187fa3138",
+      "sourceRepresentation": "Original attributed member body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F72",
+      "dummyToken": "0x06000F72",
+      "methodIndex": 121779,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": "remove_GlobalRemoved",
+      "signature": "[Address(RVA = \"0x4B47010\", Offset = \"0x4B45A10\", VA = \"0x184B47010\")]\n        [CompilerGenerated]\n        remove",
+      "nativeRvas": [
+        "0x4B47010"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B47010",
+          "rva": "0x4B47010",
+          "fileOffset": 78928400,
+          "endExclusive": "0x184B4710C",
+          "sha256": "f1e959943cc37fab98f3f1491f172017ada3cc1b10c6d77052ccb3d8d0341b76"
+        }
+      ],
+      "body": "Action current = m_GlobalRemoved;\n            Action previous;\n            do\n            {\n                previous = current;\n                Action updated = (Action)Delegate.Remove(previous, value);\n                current = Interlocked.CompareExchange(ref m_GlobalRemoved, updated, previous);\n            } while (!ReferenceEquals(current, previous));",
+      "sourceBodyNormalizedSha256": "0e8d62b00b621adf5df822c4abc594d2efaa121ab45a753bc0154f96d491cced",
+      "sourceRepresentation": "Original attributed member body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F73",
+      "dummyToken": "0x06000F73",
+      "methodIndex": 121780,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": "add_BuildComplete",
+      "signature": "[Address(RVA = \"0x4B47110\", Offset = \"0x4B45B10\", VA = \"0x184B47110\")]\n        [CompilerGenerated]\n        add",
+      "nativeRvas": [
+        "0x4B47110"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B47110",
+          "rva": "0x4B47110",
+          "fileOffset": 78928656,
+          "endExclusive": "0x184B47227",
+          "sha256": "eaf7b098588554da80531be1b1eba81de6859c02f490053313f2cc97907d5c83"
+        }
+      ],
+      "body": "Action<IReadOnlyDictionary<Type, Type>> current = m_BuildComplete;\n            Action<IReadOnlyDictionary<Type, Type>> previous;\n            do\n            {\n                previous = current;\n                Action<IReadOnlyDictionary<Type, Type>> updated =\n                    (Action<IReadOnlyDictionary<Type, Type>>)Delegate.Combine(previous, value);\n                current = Interlocked.CompareExchange(ref m_BuildComplete, updated, previous);\n            } while (!ReferenceEquals(current, previous));",
+      "sourceBodyNormalizedSha256": "b48e1020d4c44f7093699d3315bff7c589171a6fad2962b2395e953a338e66f0",
+      "sourceRepresentation": "Original attributed member body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F74",
+      "dummyToken": "0x06000F74",
+      "methodIndex": 121781,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": "remove_BuildComplete",
+      "signature": "[Address(RVA = \"0x4B47230\", Offset = \"0x4B45C30\", VA = \"0x184B47230\")]\n        [CompilerGenerated]\n        remove",
+      "nativeRvas": [
+        "0x4B47230"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B47230",
+          "rva": "0x4B47230",
+          "fileOffset": 78928944,
+          "endExclusive": "0x184B47347",
+          "sha256": "ae4bfe809f781672902169c8aead7b6c761ce8e2ad0156b1d1ac49449766cd70"
+        }
+      ],
+      "body": "Action<IReadOnlyDictionary<Type, Type>> current = m_BuildComplete;\n            Action<IReadOnlyDictionary<Type, Type>> previous;\n            do\n            {\n                previous = current;\n                Action<IReadOnlyDictionary<Type, Type>> updated = (Action<IReadOnlyDictionary<Type, Type>>)Delegate.Remove(previous, value);\n                current = Interlocked.CompareExchange(ref m_BuildComplete, updated, previous);\n            } while (!ReferenceEquals(current, previous));",
+      "sourceBodyNormalizedSha256": "b5ea9007ed5e75e7d315ab9651cf136d3170a571e3c1d1c4f2567f7bb4814f7c",
+      "sourceRepresentation": "Original attributed member body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F75",
+      "dummyToken": "0x06000F75",
+      "methodIndex": 121782,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": ".ctor",
+      "signature": "[Address(RVA = \"0x4B47350\", Offset = \"0x4B45D50\", VA = \"0x184B47350\")]\n    public RenderStackVolumeSystem([Optional] Transform source)",
+      "nativeRvas": [
+        "0x4B47350"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B47350",
+          "rva": "0x4B47350",
+          "fileOffset": 78929232,
+          "endExclusive": "0x184B478EE",
+          "sha256": "cc153995506e6be058af21850a5a409cb19c64da1f0adc4df81b3fc0d43d3b8c"
+        }
+      ],
+      "body": "_volumes = new List<RenderStackVolume>();\n        _playerVolumes = new List<RenderStackPlayerVolume>();\n        _zoneBuffer = new List<RenderStackVolumeZone>();\n        _errors = new Dictionary<Type, Type>();\n        _spatial = new VolumeSpatialData();\n        _query = new VolumeBlendQuery();\n        _properties = new VolumePropertySet();\n        _bindingsDirty = true;\n        _source = source;\n        _invalidateProperties = InvalidateProperties;\n        _invalidateValues = InvalidateValues;",
+      "sourceBodyNormalizedSha256": "6d055d7d5a65de6a387f7a694f1b5e574878209e9e38afba764cf1762a371492",
+      "sourceRepresentation": "Original attributed member body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F76",
+      "dummyToken": "0x06000F76",
+      "methodIndex": 121783,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": "Attach",
+      "signature": "[Address(RVA = \"0x4B478F0\", Offset = \"0x4B462F0\", VA = \"0x184B478F0\")]\n    internal void Attach(RenderStack renderStack)",
+      "nativeRvas": [
+        "0x4B478F0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B478F0",
+          "rva": "0x4B478F0",
+          "fileOffset": 78930672,
+          "endExclusive": "0x184B47B23",
+          "sha256": "016a639ca7af274fdfbbd1e28c9cf28f8b880422737c8fa3b3b4f52f7f58de3f"
+        }
+      ],
+      "body": "if (_disposed)\n        {\n            throw new ObjectDisposedException(\"RenderStackVolumeSystem\");\n        }\n        if (renderStack == null)\n        {\n            throw new ArgumentNullException(\"renderStack\");\n        }\n        if (!ReferenceEquals(renderStack.Volumes, this))\n        {\n            throw new InvalidOperationException(\"Volume system must belong to its RenderStack\");\n        }\n        if (_renderStack != null)\n        {\n            throw new InvalidOperationException(\"Volume system already belongs to a RenderStack\");\n        }\n        _renderStack = renderStack;\n        renderStack.CamerasChanged += OnCamerasChanged;\n        m_Attached?.Invoke(this);",
+      "sourceBodyNormalizedSha256": "14ad440367e8eb0477675a49e6cc7631943aeadbf91a4e79dd975c98430b2a65",
+      "sourceRepresentation": "Original attributed member body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F77",
+      "dummyToken": "0x06000F77",
+      "methodIndex": 121784,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": "Add",
+      "signature": "[Address(RVA = \"0x4B47B30\", Offset = \"0x4B46530\", VA = \"0x184B47B30\")]\n    internal void Add(RenderStackVolume volume)",
+      "nativeRvas": [
+        "0x4B47B30"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B47B30",
+          "rva": "0x4B47B30",
+          "fileOffset": 78931248,
+          "endExclusive": "0x184B47E16",
+          "sha256": "3cda2d07e2456cc715de74a92cb96f0a3ca7ac34601ac2634b72c87758e1e38d"
+        }
+      ],
+      "body": "if (_disposed)\n        {\n            throw new ObjectDisposedException(\"RenderStackVolumeSystem\");\n        }\n        if (volume.IsGlobal && !_globalAssigned && _globalVolume)\n        {\n            throw new InvalidOperationException(\"Volume system already contains Global Volume '\" + _globalVolume.name + \"'\");\n        }\n        _volumes.Add(volume);\n        if (volume.IsLocal)\n        {\n            volume.ConfigurationChanged += Invalidate;\n            volume.ValuesChanged += InvalidateValues;\n        }\n        else if (!_globalAssigned)\n        {\n            SetVolume(ref _globalVolume, volume);\n        }\n        Invalidate();",
+      "sourceBodyNormalizedSha256": "227a55bfac237e291998d244014c58f3a9a48e8244a4db4b1d5db7b2b8fa23c1",
+      "sourceRepresentation": "Original attributed member body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F78",
+      "dummyToken": "0x06000F78",
+      "methodIndex": 121785,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": "Remove",
+      "signature": "[Address(RVA = \"0x4B47E20\", Offset = \"0x4B46820\", VA = \"0x184B47E20\")]\n    internal void Remove(RenderStackVolume volume)",
+      "nativeRvas": [
+        "0x4B47E20",
+        "0x4B47F72",
+        "0x4B47FEA"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B47E20",
+          "rva": "0x4B47E20",
+          "fileOffset": 78932000,
+          "endExclusive": "0x184B47F72",
+          "sha256": "2096f8b40f8170ab1c869ff27a1ec74aa000068c20cf73ea5635dd964b8a47d7"
+        },
+        {
+          "va": "0x184B47FEA",
+          "rva": "0x4B47FEA",
+          "fileOffset": 78932458,
+          "endExclusive": "0x184B48067",
+          "sha256": "7b396f3fdbb8c9950f1c61c46bc2e8d82b9bf9e7caf8f3d75e0768d46384fee3"
+        },
+        {
+          "va": "0x184B47F72",
+          "rva": "0x4B47F72",
+          "fileOffset": 78932338,
+          "endExclusive": "0x184B47FEA",
+          "sha256": "7afd825307b60be72becd45637acba84bfc55e01bc8ea84a0be76e4738d58326"
+        }
+      ],
+      "body": "if (!_volumes.Remove(volume))\n        {\n            return;\n        }\n        if (volume.IsLocal)\n        {\n            volume.ConfigurationChanged -= Invalidate;\n            volume.ValuesChanged -= InvalidateValues;\n        }\n        bool globalRemoved = !_globalAssigned && (object)_globalVolume != null && _globalVolume == volume;\n        if (globalRemoved)\n        {\n            SetVolume(ref _globalVolume, (RenderStackVolume)null);\n        }\n        Invalidate();\n        if (globalRemoved && !_disposed)\n        {\n            m_GlobalRemoved?.Invoke();\n        }",
+      "sourceBodyNormalizedSha256": "311085b2890c12caec9bc9ce1c21f6dd12f7ce6e8b1498296f0dda0178f21bcc",
+      "sourceRepresentation": "Original attributed member body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F79",
+      "dummyToken": "0x06000F79",
+      "methodIndex": 121786,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": "AddPlayerVolume",
+      "signature": "[Address(RVA = \"0x4B48070\", Offset = \"0x4B46A70\", VA = \"0x184B48070\")]\n    public void AddPlayerVolume(RenderStackPlayerVolume volume)",
+      "nativeRvas": [
+        "0x4B48070"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B48070",
+          "rva": "0x4B48070",
+          "fileOffset": 78932592,
+          "endExclusive": "0x184B482DA",
+          "sha256": "30bfdd0452c4e2ea821bdbc620a9901318a19a51ae5b71358676abdb7bd124f1"
+        }
+      ],
+      "body": "if (_disposed)\n        {\n            throw new ObjectDisposedException(\"RenderStackVolumeSystem\");\n        }\n        if (!volume)\n        {\n            throw new ArgumentNullException(\"volume\");\n        }\n        if (_playerVolumes.Contains(volume))\n        {\n            return;\n        }\n        _playerVolumes.Add(volume);\n        Subscribe(volume);\n        _propertiesDirty = true;",
+      "sourceBodyNormalizedSha256": "6159f3448f70601636de738946491aa0976267cf766669e650ef83f43fae114b",
+      "sourceRepresentation": "Original attributed member body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F7A",
+      "dummyToken": "0x06000F7A",
+      "methodIndex": 121787,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": "RemovePlayerVolume",
+      "signature": "[Address(RVA = \"0x4B482E0\", Offset = \"0x4B46CE0\", VA = \"0x184B482E0\")]\n    public void RemovePlayerVolume(RenderStackPlayerVolume volume)",
+      "nativeRvas": [
+        "0x4B482E0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B482E0",
+          "rva": "0x4B482E0",
+          "fileOffset": 78933216,
+          "endExclusive": "0x184B48365",
+          "sha256": "3755231b42640d557afea661ab56c6d5134dce3e072315e58c4fa02c91568d56"
+        }
+      ],
+      "body": "if (_playerVolumes.Remove(volume))\n        {\n            Unsubscribe(volume);\n            _propertiesDirty = true;\n        }",
+      "sourceBodyNormalizedSha256": "66ecd968903b14d7bc910267d8406a2feafdf1f27338806f930e44fc008f4840",
+      "sourceRepresentation": "Original attributed member body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F7B",
+      "dummyToken": "0x06000F7B",
+      "methodIndex": 121788,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": "NotifyZonesChanged",
+      "signature": "[Address(RVA = \"0x4B48370\", Offset = \"0x4B46D70\", VA = \"0x184B48370\")]\n    public void NotifyZonesChanged()",
+      "nativeRvas": [
+        "0x4B48370"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B48370",
+          "rva": "0x4B48370",
+          "fileOffset": 78933360,
+          "endExclusive": "0x184B48781",
+          "sha256": "41e76de913d06a124abd451f62102705c3263f8bb2c392b2e91996f676ab8e09"
+        }
+      ],
+      "body": "_zoneBuffer.Clear();\n        foreach (RenderStackVolume volume in _volumes)\n        {\n            _zoneBuffer.AddRange(volume.Zones);\n        }\n        foreach (RenderStackVolumeZone zone in _zoneBuffer)\n        {\n            zone.BindTo(zone.FindVolume());\n        }\n        _zoneBuffer.Clear();\n        if (!_structureDirty && _spatial.ZoneCount != 0)\n        {\n            _geometryDirty = true;\n            _resolved = false;\n        }",
+      "sourceBodyNormalizedSha256": "201e0de7668fe679c6f1678a01a2c34bbd896495b80ec5105b34dd227de3b7e2",
+      "sourceRepresentation": "Original attributed member body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F7C",
+      "dummyToken": "0x06000F7C",
+      "methodIndex": 121789,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": "Update",
+      "signature": "[Address(RVA = \"0x4B48790\", Offset = \"0x4B47190\", VA = \"0x184B48790\")]\n    internal void Update()",
+      "nativeRvas": [
+        "0x4B48790"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B48790",
+          "rva": "0x4B48790",
+          "fileOffset": 78934416,
+          "endExclusive": "0x184B48EB4",
+          "sha256": "b58fbf5efacbeb5ea3a2f683b84c4c103c202229e9fb0b3c1951e0c185e252b2"
+        }
+      ],
+      "body": "using (UpdateMarker.Auto())\n        {\n            if ((object)_globalVolume != null && !_globalVolume)\n            {\n                SetVolume(ref _globalVolume, (RenderStackVolume)null);\n            }\n            RemoveDestroyedPlayerVolumes();\n            if (_structureDirty || _propertiesDirty || _geometryDirty)\n            {\n                RebuildData();\n            }\n            if (_properties.IsEmpty)\n            {\n                return;\n            }\n            if (_bindingsDirty)\n            {\n                BindStates();\n            }\n            bool baselineChanged = _properties.BaselineChanged();\n            bool withSource = _source;\n            bool withZones = withSource && _spatial.ZoneCount > 0;\n            float3 position = withZones ? (float3)_source.position : default;\n            bool playersChanged = _query.SetPlayers(_properties.Players);\n            bool queryZones = !_resolved || withSource != _resolvedWithSource || _resolvedGeometryVersion != _spatial.Version;\n            if (!queryZones && withZones)\n            {\n                queryZones = math.lengthsq(_resolvedPosition - position) > PositionEpsilonSq;\n            }\n            if (queryZones || _blendsDirty || playersChanged)\n            {\n                int hitCount = withZones && queryZones ? _spatial.Find(position) : 0;\n                _query.Resolve(_spatial, _properties, position, hitCount, queryZones);\n                _properties.Blend(_query.Blends);\n                _resolvedPosition = position;\n                _resolvedGeometryVersion = _spatial.Version;\n                _resolvedWithSource = withSource;\n                _resolved = true;\n            }\n            else if (_valuesDirty)\n            {\n                _properties.Blend(_query.Blends);\n            }\n            else if (baselineChanged)\n            {\n                _properties.Evaluate();\n            }\n            else\n            {\n                return;\n            }\n            _valuesDirty = false;\n            _blendsDirty = false;\n            _properties.Apply();\n        }",
+      "sourceBodyNormalizedSha256": "1be0a15c22a18c10e2baf2cce0c1dee32aee2c49fe4d4fe447e3233746e7c480",
+      "sourceRepresentation": "Original attributed member body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F7D",
+      "dummyToken": "0x06000F7D",
+      "methodIndex": 121790,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": "Dispose",
+      "signature": "[Address(RVA = \"0x4B48EC0\", Offset = \"0x4B478C0\", VA = \"0x184B48EC0\", Slot = \"4\")]\n    public void Dispose()",
+      "nativeRvas": [
+        "0x4B48EC0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B48EC0",
+          "rva": "0x4B48EC0",
+          "fileOffset": 78936256,
+          "endExclusive": "0x184B496E9",
+          "sha256": "f66057f51074e725091c34c0eb1205fd34e31df78595d639f958c19d2118d9fa"
+        }
+      ],
+      "body": "if (_disposed)\n        {\n            return;\n        }\n        _disposed = true;\n        if (_renderStack != null)\n        {\n            _renderStack.CamerasChanged -= OnCamerasChanged;\n        }\n        _spatial.Dispose();\n        _query.Dispose();\n        for (int i = _volumes.Count - 1; i >= 0; i--)\n        {\n            RenderStackVolume volume = _volumes[i];\n            volume.ConfigurationChanged -= Invalidate;\n            volume.ValuesChanged -= InvalidateValues;\n            volume.Unregister();\n        }\n        _volumes.Clear();\n        _zoneBuffer.Clear();\n        SetVolume(ref _globalVolume, (RenderStackVolume)null);\n        foreach (RenderStackPlayerVolume volume in _playerVolumes)\n        {\n            Unsubscribe(volume);\n        }\n        _playerVolumes.Clear();\n        _source = null;\n        _properties.Dispose();\n        _errors.Clear();\n        _renderStack = null;\n        m_Disposed?.Invoke();\n        m_Disposed = null;\n        m_GlobalRemoved = null;\n        m_BuildComplete = null;",
+      "sourceBodyNormalizedSha256": "59e1c02daee413204032cc65195cdf49181d5bd471104d1e5189a0078dbe66f2",
+      "sourceRepresentation": "Original attributed member body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F7E",
+      "dummyToken": "0x06000F7E",
+      "methodIndex": 121791,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": "RebuildData",
+      "signature": "[Address(RVA = \"0x4B496F0\", Offset = \"0x4B480F0\", VA = \"0x184B496F0\")]\n    private void RebuildData()",
+      "nativeRvas": [
+        "0x4B496F0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B496F0",
+          "rva": "0x4B496F0",
+          "fileOffset": 78938352,
+          "endExclusive": "0x184B49831",
+          "sha256": "8dc61b3ffa3d11f4a168a787ee4d2ade4ab6aea997045909e1ca07f49f003d8e"
+        }
+      ],
+      "body": "using (RebuildMarker.Auto())\n        {\n            if (_structureDirty || _propertiesDirty)\n            {\n                Build();\n            }\n            else if (_geometryDirty)\n            {\n                _spatial.Rebuild();\n                _resolved = false;\n            }\n            _geometryDirty = false;\n        }",
+      "sourceBodyNormalizedSha256": "aff99e81404b4ffd2e47c0ea292d695b567f283ef538b1ea83b297964881303e",
+      "sourceRepresentation": "Original attributed member body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F7F",
+      "dummyToken": "0x06000F7F",
+      "methodIndex": 121792,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": "Build",
+      "signature": "[Address(RVA = \"0x4B49840\", Offset = \"0x4B48240\", VA = \"0x184B49840\")]\n    private void Build()",
+      "nativeRvas": [
+        "0x4B49840"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B49840",
+          "rva": "0x4B49840",
+          "fileOffset": 78938688,
+          "endExclusive": "0x184B49BAA",
+          "sha256": "74527c8ad80c79aee8be569c10386d8f08636c8a5993c3480a1cb72ee318d336"
+        }
+      ],
+      "body": "bool resetZones = _structureDirty || !_spatial.Volumes.IsCreated;\n        if (resetZones)\n        {\n            VolumePropertySet previous = _properties;\n            _properties = new VolumePropertySet();\n            try\n            {\n                _properties.Build(_volumes, _renderStack);\n                SortPlayerVolumes();\n                _properties.SetVolumes(_globalVolume, _playerVolumes, _renderStack, _errors);\n                _spatial.Build(_volumes, _properties.Ranges);\n            }\n            finally\n            {\n                previous.Dispose();\n            }\n            _resolved = false;\n            _bindingsDirty = false;\n        }\n        else\n        {\n            SortPlayerVolumes();\n            _properties.SetVolumes(_globalVolume, _playerVolumes, _renderStack, _errors);\n            if (_geometryDirty)\n            {\n                _spatial.Rebuild();\n                _resolved = false;\n            }\n        }\n        _query.Prepare(_volumes.Count, _properties.StateCount, _properties.Data.Length, resetZones);\n        _structureDirty = false;\n        _propertiesDirty = false;\n        _blendsDirty = true;\n        m_BuildComplete?.Invoke(_errors);",
+      "sourceBodyNormalizedSha256": "90d48f408640bc30b1211d0fdc7caa9b8a339ab4c42a7f17d82f36c58dc1a88c",
+      "sourceRepresentation": "Original attributed member body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F80",
+      "dummyToken": "0x06000F80",
+      "methodIndex": 121793,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": "BindStates",
+      "signature": "[Address(RVA = \"0x4B49BB0\", Offset = \"0x4B485B0\", VA = \"0x184B49BB0\")]\n    private void BindStates()",
+      "nativeRvas": [
+        "0x4B49BB0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B49BB0",
+          "rva": "0x4B49BB0",
+          "fileOffset": 78939568,
+          "endExclusive": "0x184B49BE2",
+          "sha256": "834d374362fcb7bdbaf74a0429614cf4ccf66310633098e6fdb0d4fe1fbd809e"
+        }
+      ],
+      "body": "_properties.Bind(_renderStack);\n        _bindingsDirty = false;\n        _resolved = false;",
+      "sourceBodyNormalizedSha256": "2a1029c99b0a51f546e2e5e70b77e0c9e9c8e45118af477873932116d9547b47",
+      "sourceRepresentation": "Original attributed member body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F81",
+      "dummyToken": "0x06000F81",
+      "methodIndex": 121794,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": "OnCamerasChanged",
+      "signature": "[Address(RVA = \"0x4B49BF0\", Offset = \"0x4B485F0\", VA = \"0x184B49BF0\")]\n    private void OnCamerasChanged()",
+      "nativeRvas": [
+        "0x4B49BF0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B49BF0",
+          "rva": "0x4B49BF0",
+          "fileOffset": 78939632,
+          "endExclusive": "0x184B49BF5",
+          "sha256": "9a847607c72fd6422a10f8948bcc992e5962776326fda62b561516051b65ccd5"
+        }
+      ],
+      "body": "_bindingsDirty = true;",
+      "sourceBodyNormalizedSha256": "477b72a390d17b3c17580ac03e388586be221820ec13ef84af13c0d657fb537a",
+      "sourceRepresentation": "Original attributed member body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F82",
+      "dummyToken": "0x06000F82",
+      "methodIndex": 121795,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": "InvalidateValues",
+      "signature": "[Address(RVA = \"0x4B49C00\", Offset = \"0x4B48600\", VA = \"0x184B49C00\")]\n    private void InvalidateValues()",
+      "nativeRvas": [
+        "0x4B49C00"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B49C00",
+          "rva": "0x4B49C00",
+          "fileOffset": 78939648,
+          "endExclusive": "0x184B49C05",
+          "sha256": "34dd745be5c7181dd46a1b8dd6803d8808e89fd1434eaec8ff193b8572f2b244"
+        }
+      ],
+      "body": "_valuesDirty = true;",
+      "sourceBodyNormalizedSha256": "83d20f97f6d4fcc4deac7f9244ff819b8675dd7d1e67d1d9ef544f0f2037b2ec",
+      "sourceRepresentation": "Original attributed member body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F83",
+      "dummyToken": "0x06000F83",
+      "methodIndex": 121796,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": "SetVolume",
+      "signature": "private void SetVolume<T>(ref T field, T value)\n        where T : RenderStackVolume",
+      "nativeRvas": [
+        "0x2C77690"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x182C77690",
+          "rva": "0x2C77690",
+          "fileOffset": 46620816,
+          "endExclusive": "0x182C77A39",
+          "sha256": "44913208e4e741b01ff51294abfa2c061cc6e5675baf7828a90c38d6c6a9dcd8"
+        }
+      ],
+      "body": "if (_disposed && value)\n        {\n            throw new ObjectDisposedException(\"RenderStackVolumeSystem\");\n        }\n        if (((object)field == null && (object)value == null) || (value && field == value))\n        {\n            return;\n        }\n        if ((object)field != null)\n        {\n            Unsubscribe(field);\n        }\n        field = value;\n        if (field)\n        {\n            Subscribe(field);\n        }\n        _propertiesDirty = true;",
+      "sourceBodyNormalizedSha256": "98d024d402d5d28dc8b4b8c3948e9276d565e7748c895e3d1e1bffdaceb6962c",
+      "sourceRepresentation": "Original attributed member body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F84",
+      "dummyToken": "0x06000F84",
+      "methodIndex": 121797,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": "Subscribe",
+      "signature": "[Address(RVA = \"0x4B49C10\", Offset = \"0x4B48610\", VA = \"0x184B49C10\")]\n    private void Subscribe(RenderStackVolume volume)",
+      "nativeRvas": [
+        "0x4B49C10"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B49C10",
+          "rva": "0x4B49C10",
+          "fileOffset": 78939664,
+          "endExclusive": "0x184B49C53",
+          "sha256": "ad02963969998c170c394605cada712af83439fb24ae54f845bcf2e0e778fb3a"
+        }
+      ],
+      "body": "volume.ConfigurationChanged += _invalidateProperties;\n        volume.ValuesChanged += _invalidateValues;",
+      "sourceBodyNormalizedSha256": "5acdd67336bc5fc1f4da71082cd83b8b60d5f1ee3015f19564dc1ed8f2b966b1",
+      "sourceRepresentation": "Original attributed member body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F85",
+      "dummyToken": "0x06000F85",
+      "methodIndex": 121798,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": "Unsubscribe",
+      "signature": "[Address(RVA = \"0x4B49C60\", Offset = \"0x4B48660\", VA = \"0x184B49C60\")]\n    private void Unsubscribe(RenderStackVolume volume)",
+      "nativeRvas": [
+        "0x4B49C60"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B49C60",
+          "rva": "0x4B49C60",
+          "fileOffset": 78939744,
+          "endExclusive": "0x184B49CA3",
+          "sha256": "3a0852715f06dee94de14b3ea376e4a6d60e8d066ad8346f03fb9e05759aedd4"
+        }
+      ],
+      "body": "volume.ConfigurationChanged -= _invalidateProperties;\n        volume.ValuesChanged -= _invalidateValues;",
+      "sourceBodyNormalizedSha256": "e1e9c51617be3d599f421b479c809a0c9f23d81f07c0927ab243379a415219f6",
+      "sourceRepresentation": "Original attributed member body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F86",
+      "dummyToken": "0x06000F86",
+      "methodIndex": 121799,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": "RemoveDestroyedPlayerVolumes",
+      "signature": "[Address(RVA = \"0x4B49CB0\", Offset = \"0x4B486B0\", VA = \"0x184B49CB0\")]\n    private void RemoveDestroyedPlayerVolumes()",
+      "nativeRvas": [
+        "0x4B49CB0"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B49CB0",
+          "rva": "0x4B49CB0",
+          "fileOffset": 78939824,
+          "endExclusive": "0x184B49E71",
+          "sha256": "188f468d491dcec07377694b5c2b6c94e723574fae1c9e9a5c7d9fb6438c4afb"
+        }
+      ],
+      "body": "for (int i = _playerVolumes.Count - 1; i >= 0; i--)\n        {\n            RenderStackPlayerVolume volume = _playerVolumes[i];\n            if (!volume)\n            {\n                _playerVolumes.RemoveAt(i);\n                Unsubscribe(volume);\n                _propertiesDirty = true;\n            }\n        }",
+      "sourceBodyNormalizedSha256": "69a3f611cd01c0158410a7c05761701a21c8ada745b9a2d91696e35cba09b2fa",
+      "sourceRepresentation": "Original attributed member body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F87",
+      "dummyToken": "0x06000F87",
+      "methodIndex": 121800,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": "SortPlayerVolumes",
+      "signature": "[Address(RVA = \"0x4B49E80\", Offset = \"0x4B48880\", VA = \"0x184B49E80\")]\n    private void SortPlayerVolumes()",
+      "nativeRvas": [
+        "0x4B49E80"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B49E80",
+          "rva": "0x4B49E80",
+          "fileOffset": 78940288,
+          "endExclusive": "0x184B4A002",
+          "sha256": "07ee9bcf79346d46e635a91742fade5b2d57cf765ffceaffcb9e417158b29bff"
+        }
+      ],
+      "body": "for (int i = 1; i < _playerVolumes.Count; i++)\n        {\n            RenderStackPlayerVolume volume = _playerVolumes[i];\n            int index = i;\n            while (index > 0 && _playerVolumes[index - 1].Priority < volume.Priority)\n            {\n                _playerVolumes[index] = _playerVolumes[index - 1];\n                index--;\n            }\n            _playerVolumes[index] = volume;\n        }",
+      "sourceBodyNormalizedSha256": "2656852238baa42c6a8e25d33503db1f26d35519cbdcf49ab49ab671e197b7ba",
+      "sourceRepresentation": "Original attributed member body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F88",
+      "dummyToken": "0x06000F88",
+      "methodIndex": 121801,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": "InvalidateProperties",
+      "signature": "[Address(RVA = \"0x4B4A010\", Offset = \"0x4B48A10\", VA = \"0x184B4A010\")]\n    private void InvalidateProperties()",
+      "nativeRvas": [
+        "0x4B4A010"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B4A010",
+          "rva": "0x4B4A010",
+          "fileOffset": 78940688,
+          "endExclusive": "0x184B4A015",
+          "sha256": "77e12400fc37919ccd3d46219cc4b7cb326515f924533c678cb80d11ec44be68"
+        }
+      ],
+      "body": "_propertiesDirty = true;",
+      "sourceBodyNormalizedSha256": "8e12274250bfebc8b58900d141c2f743da0db05ef2f2abf3733de9c3156e1621",
+      "sourceRepresentation": "Original attributed member body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F89",
+      "dummyToken": "0x06000F89",
+      "methodIndex": 121802,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": "Invalidate",
+      "signature": "[Address(RVA = \"0x4B4A020\", Offset = \"0x4B48A20\", VA = \"0x184B4A020\")]\n    private void Invalidate()",
+      "nativeRvas": [
+        "0x4B4A020"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B4A020",
+          "rva": "0x4B4A020",
+          "fileOffset": 78940704,
+          "endExclusive": "0x184B4A051",
+          "sha256": "df3d6535a6f730e8389cc8a30b03e953d481770ada846d1a533a552a6a5714b6"
+        }
+      ],
+      "body": "if (!_structureDirty)\n        {\n            _structureDirty = true;\n            _geometryDirty = false;\n            _resolved = false;\n            _spatial.Invalidate();\n        }",
+      "sourceBodyNormalizedSha256": "93df7bb42afeccdbbca8b6e281f124b83e86a53e337b95d6a28c52fb8fb3a5bd",
+      "sourceRepresentation": "Original attributed member body.",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06000F8A",
+      "dummyToken": "0x06000F8A",
+      "methodIndex": 121803,
+      "typeDefinitionIndex": 19578,
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "method": ".cctor",
+      "signature": "System.Void RenderStackStructure.Volumes.RenderStackVolumeSystem::.cctor()",
+      "nativeRvas": [
+        "0x4B4A060"
+      ],
+      "nativeBodies": [
+        {
+          "va": "0x184B4A060",
+          "rva": "0x4B4A060",
+          "fileOffset": 78940768,
+          "endExclusive": "0x184B4A107",
+          "sha256": "c55923727b12013de368199162b281dbf7975e9a81e57706e3e2bb62a3287fd1"
+        }
+      ],
+      "body": "UpdateMarker = new ProfilerMarker(\"[rs] Volumes.Update\");\nRebuildMarker = new ProfilerMarker(\"[rs] Volumes.Rebuild\");",
+      "sourceBodyNormalizedSha256": "5facf0e8d3d4ae25f096cd94cd20835b104c87754e2a88dd72ac094cd6f8cf1a",
+      "sourceRepresentation": "Two guarded static field initializers; exact compiler-generated .cctor signature/IL checked. Original Token/RVA navigation remains a comment, not a fake applied attribute.",
+      "status": "managed-verified"
+    }
+  ],
+  "sourceFiles": [
+    {
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "sha256": "28f22938df57b04dc2e37bdd1ae143cb948734fee0237a2e8fdaca0bfd948b27"
+    }
+  ],
+  "reviewedTypes": [
+    {
+      "declaringType": "RenderStackStructure.Volumes.RenderStackVolumeSystem",
+      "typeDefinitionIndex": 19578,
+      "originalTypeToken": "0x02000232",
+      "fieldCount": 31,
+      "methodCount": 37,
+      "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+      "wholeTypeReimplemented": true,
+      "wholeAssemblyReimplemented": false
+    }
+  ],
+  "counts": {
+    "types": 1,
+    "methods": 37,
+    "fields": 31,
+    "newMethodBodies": 34
+  },
+  "contractComparison": {
+    "status": "passed",
+    "types": 1,
+    "methods": 37,
+    "fields": 31,
+    "nativeFieldOffsetsChecked": 30,
+    "retainedContracts": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-volume-system\\final\\selected-contracts.json",
+      "bytes": 161304,
+      "sha256": "91c2560d26b9d939fdf4d7d70fefdb91a574578d95d164c600f16c9eb24c5944"
+    },
+    "readerTemplate": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
+      "bytes": 3111,
+      "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad"
+    },
+    "derivedReader": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-volume-system\\final\\read-selected-contracts.ps1",
+      "bytes": 3472,
+      "sha256": "09a2c97f9b2d7477fbf9794abd8b49738cdd8097d7aaff0dccbfb74d245e7838"
+    },
+    "cecil": {
+      "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Mono.Cecil.dll",
+      "bytes": 361472,
+      "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf"
+    },
+    "originalAssembly": {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\RenderStack.dll",
+      "bytes": 1561600,
+      "sha256": "fea0d755453c440ec23db5a812fc2c98a39b5ebb2c04ffbf00547992ad81b071"
+    },
+    "verifierAssembly": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyRenderStackVolumeSystem\\Release\\net9.0\\GameAssembly.RenderStackVolumeSystem.Verification.dll",
+      "bytes": 49152,
+      "sha256": "1d8de35c466134015fd774b374a9e3083a465650d92bbfb31d224ce49efcdc38"
+    },
+    "privateFieldNameRepresentations": [
+      {
+        "originalFieldToken": "0x04000F7C",
+        "originalName": "Attached",
+        "sourceName": "m_Attached",
+        "scope": "Preexisting private compiler event field spelling; original field Token association retained."
+      },
+      {
+        "originalFieldToken": "0x04000F7D",
+        "originalName": "Disposed",
+        "sourceName": "m_Disposed",
+        "scope": "Preexisting private compiler event field spelling; original field Token association retained."
+      },
+      {
+        "originalFieldToken": "0x04000F7E",
+        "originalName": "GlobalRemoved",
+        "sourceName": "m_GlobalRemoved",
+        "scope": "Preexisting private compiler event field spelling; original field Token association retained."
+      },
+      {
+        "originalFieldToken": "0x04000F7F",
+        "originalName": "BuildComplete",
+        "sourceName": "m_BuildComplete",
+        "scope": "Preexisting private compiler event field spelling; original field Token association retained."
+      }
+    ],
+    "orphanOptionalDefaultFlag": {
+      "methodToken": "0x06000F75",
+      "parameter": "source",
+      "originalFlags": "0x1010",
+      "sourceFlags": "0x0010",
+      "originalConstantPresent": false,
+      "sourceConstantPresent": false,
+      "reason": "Original DummyDll has Optional|HasDefault without a Constant row. Existing [Optional] source preserves omission semantics; only orphan HasDefault is ignored in this one exact parameter comparison."
+    },
+    "staticInitialization": "Original and reconstructed complete type retain exact BeforeFieldInit flag. Implicit compiler .cctor is bound by its unique exact original logical signature and exact2marker assignments/7ILinstructions.",
+    "flagsAndAttributesCompared": true,
+    "negativeGuardChecks": [
+      {
+        "mutation": "type flags",
+        "status": "rejected"
+      },
+      {
+        "mutation": "type attributes",
+        "status": "rejected"
+      },
+      {
+        "mutation": "method flags",
+        "status": "rejected"
+      },
+      {
+        "mutation": "method attributes",
+        "status": "rejected"
+      },
+      {
+        "mutation": "field flags",
+        "status": "rejected"
+      }
+    ]
+  },
+  "managedVerification": {
+    "project": "tools/verify-renderstack-volume-system/VerifyRenderStackVolumeSystem.csproj",
+    "runs": [
+      {
+        "configuration": "Release",
+        "status": "passed",
+        "checks": 178,
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-volume-system\\final\\Release.log",
+          "bytes": 41,
+          "sha256": "73b1adfe77a5092c72d47f87e1357b259782d6995e7e01ef70fc3987d88e52f4"
+        }
+      },
+      {
+        "configuration": "Debug",
+        "status": "passed",
+        "checks": 178,
+        "log": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-volume-system\\final\\Debug.log",
+          "bytes": 41,
+          "sha256": "73b1adfe77a5092c72d47f87e1357b259782d6995e7e01ef70fc3987d88e52f4"
+        }
+      }
+    ],
+    "dependencies": "Actual RenderStackVolumeSystem source executes. Volume/Player/Zone, RenderStack core, PropertySet, SpatialData, BlendQuery, Unity Object/Transform/math and ProfilerMarker are explicit recording boundary fixtures. Their separately recovered algorithms and external implementations do not execute in this verifier."
+  },
+  "verificationInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\RenderStackVolumeSystem.cs",
+      "bytes": 30544,
+      "sha256": "28f22938df57b04dc2e37bdd1ae143cb948734fee0237a2e8fdaca0bfd948b27"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-volume-system\\VerifyRenderStackVolumeSystem.csproj",
+      "bytes": 1181,
+      "sha256": "d02d3f8be360474d338f6fe9b2f7ef1f348b08eb4a13d672315f2e108194faa4"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-volume-system\\Program.cs",
+      "bytes": 29100,
+      "sha256": "64eb60078f3568acb7b28fe31cb654c5f572def7ae925f013cefed5a0211e109"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-renderstack-volume-system\\Fixtures.cs",
+      "bytes": 9568,
+      "sha256": "65032e99376eac2a53577ea56105661e408f518b2d162e0172243772537a4449"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+      "bytes": 543,
+      "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_volume_system_recovery.py",
+      "bytes": 29231,
+      "sha256": "fad8500a871eb44e0ec7a9683ed041bd74de27d23b59c914e64aa97a0c8d6953"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_choice_time_recovery.py",
+      "bytes": 10977,
+      "sha256": "0d84a4f97c23bc03872c378d6203b6e251b11ca6581dec1792f42a6e4facdf20"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
+      "bytes": 3111,
+      "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\Prepare-AnimationReferences.ps1",
+      "bytes": 5202,
+      "sha256": "be1a3f95d7cca47f821c9dca3e433b22bdca7cb02de914d44e63895fa944f242"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+      "bytes": 129803232,
+      "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+      "bytes": 26858220,
+      "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\registration-feasibility.json",
+      "bytes": 63458,
+      "sha256": "57d34abe93209b6654abae2fbfd5c4804dadf968c9c3191e3953dd099ffd11cc"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Mono.Cecil.dll",
+      "bytes": 361472,
+      "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\BepInEx\\core\\Iced.dll",
+      "bytes": 1896448,
+      "sha256": "f058c01321b4cdfc9b9151879e88e59571c8d0ba176fbcf95bc936a8f3d073ed"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\RenderStack.dll",
+      "bytes": 1561600,
+      "sha256": "fea0d755453c440ec23db5a812fc2c98a39b5ebb2c04ffbf00547992ad81b071"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_volume_system.py",
+      "bytes": 28684,
+      "sha256": "d4dd1955b9291350d55bc29bf2d07a5bbf88c6dc090b08f36b31e8b684180664"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_volume_system_eh.py",
+      "bytes": 6726,
+      "sha256": "a2b5fc2d5f27e5052c501aaf25a3e75cab50b16ec0e10e569b9f7c2da9f8a53c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_bindings.py",
+      "bytes": 21459,
+      "sha256": "4596239f1755f88aef959719d3fe959e22f6862d21cc8a977e55ed8d191aa312"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_buffers_recovery.py",
+      "bytes": 16306,
+      "sha256": "4a5718837982f0d682179c2302fb8893469b3656b24752b642e440992cc7ffb0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_pool_tools_behavior.py",
+      "bytes": 16926,
+      "sha256": "58ecc063ba8f206bd326da380c2cbfe3b00037fab67738aa17bfd139d3e0e23d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_runtime_startup.py",
+      "bytes": 22186,
+      "sha256": "b43b645c2ff40f529ff0d3248c02236fa17fc43d31aff6a694b714fc305f1e93"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_type_contracts.py",
+      "bytes": 37495,
+      "sha256": "e86caec0a280c492feab04ecee6153c995bc03673e0d7118d7f79d13c6eb7235"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_metadata107.py",
+      "bytes": 23121,
+      "sha256": "e78f11bfc91f0953bf21d9eef02ee29e75f1415884fee910b35a2dbcc964249d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_registration.py",
+      "bytes": 18592,
+      "sha256": "51764729135a1c3a272e3adbee81d0c9243bee5fc9015e0d1a9da842e0b6fd6c"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
+      "bytes": 2359,
+      "sha256": "173bbdfa15b389ef4ac6375a476c68115abd338a390ca2b357982f01234a638d"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm\\GlobalMetadata.cpp",
+      "bytes": 85355,
+      "sha256": "903b8b4c24cf3499b32b082e6a1ae6369e40e6afc33861d0669f0f3711fc7df8"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-class-internals.h",
+      "bytes": 23078,
+      "sha256": "199634e996c4a65856b8bd232f0c5209f05c51be83274b5d511ccc3fe5231fef"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-metadata.h",
+      "bytes": 4213,
+      "sha256": "490425d72fb6ee00078a7c1b9ca75b60104144066e8618eb7083d7917324866e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Il2CppDummyDll.dll",
+      "bytes": 4096,
+      "sha256": "fffc96de4efbb3194876808d582ed4aa286826e3bf06392ab41375343930d390"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.CoreModule.dll",
+      "bytes": 1260544,
+      "sha256": "a122f983d2e52a2a9c2ed2c30aabdf307680974a3fc27cc5b615165fa1bcf9b9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.AnimationModule.dll",
+      "bytes": 84480,
+      "sha256": "69e7c291641a0c24223b31d9d99bf0572ea7c5202a1c8330ea6738ad3ab7cf54"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\Il2CppDummyDll.dll",
+      "bytes": 4096,
+      "sha256": "91961d0d474d649d1ef8c7a58591f31213e3652322f1f468f17e57f8c26509e9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\UnityEngine.CoreModule.dll",
+      "bytes": 1260544,
+      "sha256": "df73cc3973fdd37924aa3032fbe23ad8d69b7e902e53b55ca47d0c74e279e1c7"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\UnityEngine.AnimationModule.dll",
+      "bytes": 84480,
+      "sha256": "53555dcc879276ab1754e89dd5ac78af1cca040b9b8aea2fee61c98763788fa9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\animation-reference-inputs\\reference-provenance.json",
+      "bytes": 3132,
+      "sha256": "dc16cc60c6d5259d50be1052ae6dcd8be6c14e7efd3e56f542395cf154ecf0eb"
+    }
+  ],
+  "nativeReaderInputsAfterCollectRechecked": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_volume_system.py",
+      "bytes": 28684,
+      "sha256": "d4dd1955b9291350d55bc29bf2d07a5bbf88c6dc090b08f36b31e8b684180664"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
+      "bytes": 2359,
+      "sha256": "173bbdfa15b389ef4ac6375a476c68115abd338a390ca2b357982f01234a638d"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\vm\\GlobalMetadata.cpp",
+      "bytes": 85355,
+      "sha256": "903b8b4c24cf3499b32b082e6a1ae6369e40e6afc33861d0669f0f3711fc7df8"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-class-internals.h",
+      "bytes": 23078,
+      "sha256": "199634e996c4a65856b8bd232f0c5209f05c51be83274b5d511ccc3fe5231fef"
+    },
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-metadata.h",
+      "bytes": 4213,
+      "sha256": "490425d72fb6ee00078a7c1b9ca75b60104144066e8618eb7083d7917324866e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\renderstack-volume-system\\native\\decode_iced.ps1",
+      "bytes": 1724,
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\BepInEx\\core\\Iced.dll",
+      "bytes": 1896448,
+      "sha256": "f058c01321b4cdfc9b9151879e88e59571c8d0ba176fbcf95bc936a8f3d073ed"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_bindings.py",
+      "bytes": 21459,
+      "sha256": "4596239f1755f88aef959719d3fe959e22f6862d21cc8a977e55ed8d191aa312"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_renderstack_volume_system_eh.py",
+      "bytes": 6726,
+      "sha256": "a2b5fc2d5f27e5052c501aaf25a3e75cab50b16ec0e10e569b9f7c2da9f8a53c"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_buffers_recovery.py",
+      "bytes": 16306,
+      "sha256": "4a5718837982f0d682179c2302fb8893469b3656b24752b642e440992cc7ffb0"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_pool_tools_behavior.py",
+      "bytes": 16926,
+      "sha256": "58ecc063ba8f206bd326da380c2cbfe3b00037fab67738aa17bfd139d3e0e23d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_runtime_startup.py",
+      "bytes": 22186,
+      "sha256": "b43b645c2ff40f529ff0d3248c02236fa17fc43d31aff6a694b714fc305f1e93"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_type_contracts.py",
+      "bytes": 37495,
+      "sha256": "e86caec0a280c492feab04ecee6153c995bc03673e0d7118d7f79d13c6eb7235"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_metadata107.py",
+      "bytes": 23121,
+      "sha256": "e78f11bfc91f0953bf21d9eef02ee29e75f1415884fee910b35a2dbcc964249d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_registration.py",
+      "bytes": 18592,
+      "sha256": "51764729135a1c3a272e3adbee81d0c9243bee5fc9015e0d1a9da842e0b6fd6c"
+    }
+  ],
+  "inputConsistency": "All permanent source/tool/PE/metadata/registration/header/reference/contract-reader inputs hashed before native collection and rechecked after managed runs and declaration guards. Generated decoder identities from the collector are separately rechecked after all verification.",
+  "reviewDecisions": [
+    "All original module entries and the one SetVolume<T> shared __Canon registration are retained. All conditional/fallthrough edges are closed; Subscribe/Unsubscribe tails bind original volume event methods through module registration.",
+    "Events retain delegate Combine/Remove and reference-identity CAS retry; callback failures propagate without later state writes.",
+    "GlobalVolume intentionally preserves reversed-looking ArgumentException arguments: message value; parameter name GlobalVolume must be a global volume. Setter marks explicit assignment only after successful generic helper.",
+    "SetVolume allows null/destroyed values after disposal, checks live equality, removes old callbacks using raw reference presence, assigns before subscribing, then marks properties dirty. Failed callbacks retain partial effects.",
+    "Add permits ordinary duplicates; automatic global validation occurs before append. Local configuration callbacks invalidate structure; global/player configuration callbacks invalidate properties.",
+    "Update profiles the entire operation, clears a destroyed global, removes destroyed players, rebuilds dirty data, skips empty property sets, then binds and checks baseline changes. Resolution cache uses source-presence, geometry-version and strict squared-distance >1e-8; NaN comparisons remain false.",
+    "Player/blend changes may resolve using cached zone activity; value-only changes replay blends, baseline-only changes evaluate, otherwise Apply is skipped. Cache commits follow successful Blend; dirty flags clear before Apply.",
+    "Build installs a newly constructed PropertySet before full compilation, always disposes the previous set in finally, and retains earlier mutations on failure. The properties-only branch reuses spatial ranges. Prepare and final flag commits precede BuildComplete.",
+    "Dispose marks disposed first, detaches camera callbacks, disposes spatial/query, unregisters volumes backwards, clears global and player callbacks, then disposes properties/errors and invokes Disposed before clearing events. Failure prevents retries and later cleanup.",
+    "Original FH4 regions retain profiler/property cleanup actions, exact catch RTTI, handler funclets, IP states and continuations. Typed wrapper/native-thread-abort handlers implement C# cleanup propagation, not additional invented recovery catches.",
+    "Explicit source .cctor scaffold was converted to static field initializers to preserve original BeforeFieldInit. Its original token/address remain a clear provenance comment; compiler-generated method is independently signature/IL bound."
+  ],
+  "limitations": [
+    "Original native/client code is inspected statically and never loaded or executed.",
+    "The178focused checks exercise actual System orchestration with recording boundaries. Full Unity/RenderStack integration, rendering, jobs, allocators, native object lifetime and external profiler behavior are not established.",
+    "Unity object truth/equality fixture models selected live/destroyed/null cases only; it does not establish native object identities, instance-ID reuse or engine lifecycle behavior.",
+    "The separate PropertySet/SpatialData/BlendQuery algorithms are identified boundaries here; their prior proofs remain independent, and this verifier does not claim full integrated pipeline equivalence.",
+    "Complete type coverage also depends on the3existing accessor proofs. No whole-assembly completion or client execution is claimed."
+  ]
+}

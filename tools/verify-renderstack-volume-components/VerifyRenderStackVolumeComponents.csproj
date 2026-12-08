@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <AssemblyName>GameAssembly.RenderStackVolumeComponents.Verification</AssemblyName>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/Volumes/RenderStackVolumeZone.cs"
+      Link="Recovered/RenderStackVolumeZone.cs"
+    />
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/Volumes/RenderStackPlayerVolume.cs"
+      Link="Recovered/RenderStackPlayerVolume.cs"
+    />
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/Volumes/RenderStackGlobalVolume.cs"
+      Link="Recovered/RenderStackGlobalVolume.cs"
+    />
+    <Compile Include="Fixtures.cs" />
+    <Compile Include="Program.cs" />
+    <Reference Include="Il2CppDummyDll">
+      <HintPath>../../out/animation-reference-inputs/Il2CppDummyDll.dll</HintPath>
+      <OriginalHintPath>../../../../IL2CPP Dump/DummyDll/Il2CppDummyDll.dll</OriginalHintPath>
+      <ReferenceProvenance>../../out/animation-reference-inputs/reference-provenance.json</ReferenceProvenance>
+    </Reference>
+  </ItemGroup>
+  <Target Name="PrepareAnnotationReference" BeforeTargets="ResolveAssemblyReferences">
+    <Exec Command="pwsh -NoProfile -File &quot;$(MSBuildProjectDirectory)/../Prepare-AnimationReferences.ps1&quot;" />
+  </Target>
+</Project>

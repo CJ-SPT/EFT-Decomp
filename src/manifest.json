@@ -67484,7 +67484,7 @@
           }
         ],
         "metadataModuleTypeOmitted": 1,
-        "verifiedUnrecoveredMethodMarkers": 4650,
+        "verifiedUnrecoveredMethodMarkers": 4540,
         "forcedTypeExports": [
           "Microsoft.CodeAnalysis.EmbeddedAttribute",
           "System.Runtime.CompilerServices.IsUnmanagedAttribute",
@@ -67492,8 +67492,8 @@
         ],
         "forcedMemberExports": [],
         "duplicateMarkerOccurrences": 0,
-        "reviewedMemberCount": 1946,
-        "fullyReviewedTypeCount": 28
+        "reviewedMemberCount": 2056,
+        "fullyReviewedTypeCount": 36
       },
       "preservedReasons": {
         "abstract-or-interface": 266,
@@ -67538,8 +67538,10 @@
         "RenderStackStructure/CloudsStructure/CloudsProfile.cs",
         "RenderStackStructure/Core/CameraConstantBuffer.cs",
         "RenderStackStructure/Core/CameraRenderer.cs",
+        "RenderStackStructure/Core/Collections/AabbStreams.cs",
         "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
         "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
+        "RenderStackStructure/Core/Collections/SearchHits.cs",
         "RenderStackStructure/Core/Collections/Texture2DAtlas.cs",
         "RenderStackStructure/Core/Collections/Texture2DList.cs",
         "RenderStackStructure/Core/Collections/Texture2DListStorage.cs",
@@ -78022,6 +78024,14 @@
           ],
           "status": "managed-verified"
         },
+        "0x06000F19": {
+          "dummyToken": "0x06000F19",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackGlobalVolume.cs",
+          "evidence": [
+            "evidence/renderstack-volume-components-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
         "0x06000F1A": {
           "dummyToken": "0x06000F1A",
           "sourceFile": "RenderStackStructure/Volumes/RenderStackPlayerVolume.cs",
@@ -78038,11 +78048,43 @@
           ],
           "status": "managed-verified"
         },
+        "0x06000F1C": {
+          "dummyToken": "0x06000F1C",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackPlayerVolume.cs",
+          "evidence": [
+            "evidence/renderstack-volume-components-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F1D": {
+          "dummyToken": "0x06000F1D",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackPlayerVolume.cs",
+          "evidence": [
+            "evidence/renderstack-volume-components-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F1E": {
+          "dummyToken": "0x06000F1E",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolume.cs",
+          "evidence": [
+            "evidence/renderstack-volume-base-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
         "0x06000F1F": {
           "dummyToken": "0x06000F1F",
           "sourceFile": "RenderStackStructure/Volumes/RenderStackVolume.cs",
           "evidence": [
             "evidence/renderstack-leaf-accessors-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F20": {
+          "dummyToken": "0x06000F20",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolume.cs",
+          "evidence": [
+            "evidence/renderstack-volume-base-recovery.json"
           ],
           "status": "managed-verified"
         },
@@ -78054,11 +78096,227 @@
           ],
           "status": "managed-verified"
         },
+        "0x06000F22": {
+          "dummyToken": "0x06000F22",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolume.cs",
+          "evidence": [
+            "evidence/renderstack-volume-base-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F23": {
+          "dummyToken": "0x06000F23",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolume.cs",
+          "evidence": [
+            "evidence/renderstack-volume-base-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
         "0x06000F24": {
           "dummyToken": "0x06000F24",
           "sourceFile": "RenderStackStructure/Volumes/RenderStackVolume.cs",
           "evidence": [
             "evidence/renderstack-leaf-accessors-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F25": {
+          "dummyToken": "0x06000F25",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolume.cs",
+          "evidence": [
+            "evidence/renderstack-volume-base-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F26": {
+          "dummyToken": "0x06000F26",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolume.cs",
+          "evidence": [
+            "evidence/renderstack-volume-base-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F27": {
+          "dummyToken": "0x06000F27",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolume.cs",
+          "evidence": [
+            "evidence/renderstack-volume-base-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F28": {
+          "dummyToken": "0x06000F28",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolume.cs",
+          "evidence": [
+            "evidence/renderstack-volume-base-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F29": {
+          "dummyToken": "0x06000F29",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolume.cs",
+          "evidence": [
+            "evidence/renderstack-volume-base-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F2A": {
+          "dummyToken": "0x06000F2A",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolume.cs",
+          "evidence": [
+            "evidence/renderstack-volume-base-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F2B": {
+          "dummyToken": "0x06000F2B",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolume.cs",
+          "evidence": [
+            "evidence/renderstack-volume-base-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F2C": {
+          "dummyToken": "0x06000F2C",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolume.cs",
+          "evidence": [
+            "evidence/renderstack-volume-base-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F2D": {
+          "dummyToken": "0x06000F2D",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolume.cs",
+          "evidence": [
+            "evidence/renderstack-volume-base-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F2E": {
+          "dummyToken": "0x06000F2E",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolume.cs",
+          "evidence": [
+            "evidence/renderstack-volume-base-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F2F": {
+          "dummyToken": "0x06000F2F",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolume.cs",
+          "evidence": [
+            "evidence/renderstack-volume-base-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F30": {
+          "dummyToken": "0x06000F30",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolume.cs",
+          "evidence": [
+            "evidence/renderstack-volume-base-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F31": {
+          "dummyToken": "0x06000F31",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolume.cs",
+          "evidence": [
+            "evidence/renderstack-volume-base-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F32": {
+          "dummyToken": "0x06000F32",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolume.cs",
+          "evidence": [
+            "evidence/renderstack-volume-base-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F33": {
+          "dummyToken": "0x06000F33",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolume.cs",
+          "evidence": [
+            "evidence/renderstack-volume-base-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F34": {
+          "dummyToken": "0x06000F34",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolume.cs",
+          "evidence": [
+            "evidence/renderstack-volume-base-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F35": {
+          "dummyToken": "0x06000F35",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolume.cs",
+          "evidence": [
+            "evidence/renderstack-volume-base-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F36": {
+          "dummyToken": "0x06000F36",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolume.cs",
+          "evidence": [
+            "evidence/renderstack-volume-base-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F37": {
+          "dummyToken": "0x06000F37",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolume.cs",
+          "evidence": [
+            "evidence/renderstack-volume-base-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F38": {
+          "dummyToken": "0x06000F38",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolume.cs",
+          "evidence": [
+            "evidence/renderstack-volume-base-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F39": {
+          "dummyToken": "0x06000F39",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolume.cs",
+          "evidence": [
+            "evidence/renderstack-volume-base-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F3A": {
+          "dummyToken": "0x06000F3A",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolume.cs",
+          "evidence": [
+            "evidence/renderstack-volume-base-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F3B": {
+          "dummyToken": "0x06000F3B",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolume.cs",
+          "evidence": [
+            "evidence/renderstack-volume-base-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F3C": {
+          "dummyToken": "0x06000F3C",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolume.cs",
+          "evidence": [
+            "evidence/renderstack-volume-base-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F3D": {
+          "dummyToken": "0x06000F3D",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolume.cs",
+          "evidence": [
+            "evidence/renderstack-volume-base-recovery.json"
           ],
           "status": "managed-verified"
         },
@@ -78334,6 +78592,14 @@
           ],
           "status": "managed-verified"
         },
+        "0x06000F66": {
+          "dummyToken": "0x06000F66",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
         "0x06000F67": {
           "dummyToken": "0x06000F67",
           "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
@@ -78350,11 +78616,275 @@
           ],
           "status": "managed-verified"
         },
+        "0x06000F69": {
+          "dummyToken": "0x06000F69",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F6A": {
+          "dummyToken": "0x06000F6A",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
         "0x06000F6B": {
           "dummyToken": "0x06000F6B",
           "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
           "evidence": [
             "evidence/renderstack-leaf-accessors-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F6C": {
+          "dummyToken": "0x06000F6C",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F6D": {
+          "dummyToken": "0x06000F6D",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F6E": {
+          "dummyToken": "0x06000F6E",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F6F": {
+          "dummyToken": "0x06000F6F",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F70": {
+          "dummyToken": "0x06000F70",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F71": {
+          "dummyToken": "0x06000F71",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F72": {
+          "dummyToken": "0x06000F72",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F73": {
+          "dummyToken": "0x06000F73",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F74": {
+          "dummyToken": "0x06000F74",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F75": {
+          "dummyToken": "0x06000F75",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F76": {
+          "dummyToken": "0x06000F76",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F77": {
+          "dummyToken": "0x06000F77",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F78": {
+          "dummyToken": "0x06000F78",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F79": {
+          "dummyToken": "0x06000F79",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F7A": {
+          "dummyToken": "0x06000F7A",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F7B": {
+          "dummyToken": "0x06000F7B",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F7C": {
+          "dummyToken": "0x06000F7C",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F7D": {
+          "dummyToken": "0x06000F7D",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F7E": {
+          "dummyToken": "0x06000F7E",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F7F": {
+          "dummyToken": "0x06000F7F",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F80": {
+          "dummyToken": "0x06000F80",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F81": {
+          "dummyToken": "0x06000F81",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F82": {
+          "dummyToken": "0x06000F82",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F83": {
+          "dummyToken": "0x06000F83",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F84": {
+          "dummyToken": "0x06000F84",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F85": {
+          "dummyToken": "0x06000F85",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F86": {
+          "dummyToken": "0x06000F86",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F87": {
+          "dummyToken": "0x06000F87",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F88": {
+          "dummyToken": "0x06000F88",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F89": {
+          "dummyToken": "0x06000F89",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F8A": {
+          "dummyToken": "0x06000F8A",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
+          "evidence": [
+            "evidence/renderstack-volume-system-recovery.json"
           ],
           "status": "managed-verified"
         },
@@ -78371,6 +78901,198 @@
           "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeZone.cs",
           "evidence": [
             "evidence/renderstack-leaf-accessors-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F8D": {
+          "dummyToken": "0x06000F8D",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeZone.cs",
+          "evidence": [
+            "evidence/renderstack-volume-components-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F8E": {
+          "dummyToken": "0x06000F8E",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeZone.cs",
+          "evidence": [
+            "evidence/renderstack-volume-components-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F8F": {
+          "dummyToken": "0x06000F8F",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeZone.cs",
+          "evidence": [
+            "evidence/renderstack-volume-components-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F90": {
+          "dummyToken": "0x06000F90",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeZone.cs",
+          "evidence": [
+            "evidence/renderstack-volume-components-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F91": {
+          "dummyToken": "0x06000F91",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeZone.cs",
+          "evidence": [
+            "evidence/renderstack-volume-components-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F92": {
+          "dummyToken": "0x06000F92",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeZone.cs",
+          "evidence": [
+            "evidence/renderstack-volume-components-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F93": {
+          "dummyToken": "0x06000F93",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeZone.cs",
+          "evidence": [
+            "evidence/renderstack-volume-components-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F94": {
+          "dummyToken": "0x06000F94",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeZone.cs",
+          "evidence": [
+            "evidence/renderstack-volume-components-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F95": {
+          "dummyToken": "0x06000F95",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeZone.cs",
+          "evidence": [
+            "evidence/renderstack-volume-components-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F96": {
+          "dummyToken": "0x06000F96",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeZone.cs",
+          "evidence": [
+            "evidence/renderstack-volume-components-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F97": {
+          "dummyToken": "0x06000F97",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeZone.cs",
+          "evidence": [
+            "evidence/renderstack-volume-components-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F98": {
+          "dummyToken": "0x06000F98",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeZone.cs",
+          "evidence": [
+            "evidence/renderstack-volume-components-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F99": {
+          "dummyToken": "0x06000F99",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeZone.cs",
+          "evidence": [
+            "evidence/renderstack-volume-components-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F9A": {
+          "dummyToken": "0x06000F9A",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeZone.cs",
+          "evidence": [
+            "evidence/renderstack-volume-components-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F9B": {
+          "dummyToken": "0x06000F9B",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeZone.cs",
+          "evidence": [
+            "evidence/renderstack-volume-components-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F9C": {
+          "dummyToken": "0x06000F9C",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeZone.cs",
+          "evidence": [
+            "evidence/renderstack-volume-components-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F9D": {
+          "dummyToken": "0x06000F9D",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeZone.cs",
+          "evidence": [
+            "evidence/renderstack-volume-components-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F9E": {
+          "dummyToken": "0x06000F9E",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeZone.cs",
+          "evidence": [
+            "evidence/renderstack-volume-components-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000F9F": {
+          "dummyToken": "0x06000F9F",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeZone.cs",
+          "evidence": [
+            "evidence/renderstack-volume-components-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000FA0": {
+          "dummyToken": "0x06000FA0",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeZone.cs",
+          "evidence": [
+            "evidence/renderstack-volume-components-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000FA1": {
+          "dummyToken": "0x06000FA1",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeZone.cs",
+          "evidence": [
+            "evidence/renderstack-volume-components-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000FA2": {
+          "dummyToken": "0x06000FA2",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeZone.cs",
+          "evidence": [
+            "evidence/renderstack-volume-components-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000FA3": {
+          "dummyToken": "0x06000FA3",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeZone.cs",
+          "evidence": [
+            "evidence/renderstack-volume-components-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06000FA4": {
+          "dummyToken": "0x06000FA4",
+          "sourceFile": "RenderStackStructure/Volumes/RenderStackVolumeZone.cs",
+          "evidence": [
+            "evidence/renderstack-volume-components-recovery.json"
           ],
           "status": "managed-verified"
         },
@@ -83150,6 +83872,78 @@
           ],
           "status": "managed-verified"
         },
+        "0x060019E2": {
+          "dummyToken": "0x060019E2",
+          "sourceFile": "RenderStackStructure/Core/Collections/AabbStreams.cs",
+          "evidence": [
+            "evidence/renderstack-search-storage-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060019E3": {
+          "dummyToken": "0x060019E3",
+          "sourceFile": "RenderStackStructure/Core/Collections/AabbStreams.cs",
+          "evidence": [
+            "evidence/renderstack-search-storage-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060019E4": {
+          "dummyToken": "0x060019E4",
+          "sourceFile": "RenderStackStructure/Core/Collections/AabbStreams.cs",
+          "evidence": [
+            "evidence/renderstack-search-storage-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060019E5": {
+          "dummyToken": "0x060019E5",
+          "sourceFile": "RenderStackStructure/Core/Collections/AabbStreams.cs",
+          "evidence": [
+            "evidence/renderstack-search-storage-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060019E6": {
+          "dummyToken": "0x060019E6",
+          "sourceFile": "RenderStackStructure/Core/Collections/AabbStreams.cs",
+          "evidence": [
+            "evidence/renderstack-search-storage-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060019E7": {
+          "dummyToken": "0x060019E7",
+          "sourceFile": "RenderStackStructure/Core/Collections/AabbStreams.cs",
+          "evidence": [
+            "evidence/renderstack-search-storage-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060019E8": {
+          "dummyToken": "0x060019E8",
+          "sourceFile": "RenderStackStructure/Core/Collections/AabbStreams.cs",
+          "evidence": [
+            "evidence/renderstack-search-storage-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060019E9": {
+          "dummyToken": "0x060019E9",
+          "sourceFile": "RenderStackStructure/Core/Collections/AabbStreams.cs",
+          "evidence": [
+            "evidence/renderstack-search-storage-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x060019EA": {
+          "dummyToken": "0x060019EA",
+          "sourceFile": "RenderStackStructure/Core/Collections/AabbStreams.cs",
+          "evidence": [
+            "evidence/renderstack-search-storage-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
         "0x06001A0A": {
           "dummyToken": "0x06001A0A",
           "sourceFile": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
@@ -83387,6 +84181,94 @@
           "sourceFile": "RenderStackStructure/Core/Collections/FastFrustumSearch.cs",
           "evidence": [
             "evidence/renderstack-leaf-accessors-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001A80": {
+          "dummyToken": "0x06001A80",
+          "sourceFile": "RenderStackStructure/Core/Collections/SearchHits.cs",
+          "evidence": [
+            "evidence/renderstack-search-storage-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001A81": {
+          "dummyToken": "0x06001A81",
+          "sourceFile": "RenderStackStructure/Core/Collections/SearchHits.cs",
+          "evidence": [
+            "evidence/renderstack-search-storage-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001A82": {
+          "dummyToken": "0x06001A82",
+          "sourceFile": "RenderStackStructure/Core/Collections/SearchHits.cs",
+          "evidence": [
+            "evidence/renderstack-search-storage-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001A83": {
+          "dummyToken": "0x06001A83",
+          "sourceFile": "RenderStackStructure/Core/Collections/SearchHits.cs",
+          "evidence": [
+            "evidence/renderstack-search-storage-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001A84": {
+          "dummyToken": "0x06001A84",
+          "sourceFile": "RenderStackStructure/Core/Collections/SearchHits.cs",
+          "evidence": [
+            "evidence/renderstack-search-storage-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001A85": {
+          "dummyToken": "0x06001A85",
+          "sourceFile": "RenderStackStructure/Core/Collections/SearchHits.cs",
+          "evidence": [
+            "evidence/renderstack-search-storage-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001A86": {
+          "dummyToken": "0x06001A86",
+          "sourceFile": "RenderStackStructure/Core/Collections/SearchHits.cs",
+          "evidence": [
+            "evidence/renderstack-search-storage-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001A87": {
+          "dummyToken": "0x06001A87",
+          "sourceFile": "RenderStackStructure/Core/Collections/SearchHits.cs",
+          "evidence": [
+            "evidence/renderstack-search-storage-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001A89": {
+          "dummyToken": "0x06001A89",
+          "sourceFile": "RenderStackStructure/Core/Collections/SearchHits.cs",
+          "evidence": [
+            "evidence/renderstack-search-storage-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001A8A": {
+          "dummyToken": "0x06001A8A",
+          "sourceFile": "RenderStackStructure/Core/Collections/SearchHits.cs",
+          "evidence": [
+            "evidence/renderstack-search-storage-recovery.json"
+          ],
+          "status": "managed-verified"
+        },
+        "0x06001A8B": {
+          "dummyToken": "0x06001A8B",
+          "sourceFile": "RenderStackStructure/Core/Collections/SearchHits.cs",
+          "evidence": [
+            "evidence/renderstack-search-storage-recovery.json"
           ],
           "status": "managed-verified"
         },
@@ -86363,8 +87245,8 @@
     "nativeMethodsRepresented": 115600,
     "nativeFieldsRepresented": 99086,
     "reviewedAssemblyMethods": 210,
-    "reviewedMemberMethods": 9816,
-    "explicitUnrecoveredMethods": 99682,
+    "reviewedMemberMethods": 9926,
+    "explicitUnrecoveredMethods": 99572,
     "preservedDeclarationMethods": 5892,
     "generatedCsharpTypeDeclarations": 19153,
     "generatedIlOnlyTypeDeclarations": 51

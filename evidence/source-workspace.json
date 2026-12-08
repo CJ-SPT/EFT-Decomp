@@ -5,18 +5,18 @@
   "inputs": [
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\GameAssembly.sln",
-      "sha256": "ce2edecd236bfafdadf270d10a74c99a7079c7652c7640b17268c1b1c0290db0",
-      "bytes": 83197
+      "sha256": "9b17ab99aac6ecf2ee029be407110aa4a57b33ce0bc729e10b343fc89fcf0c0a",
+      "bytes": 89577
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\manifest.json",
-      "sha256": "c477115f567582f7e1bc109919b70f3840f59392638bfd734af26455d21f5c2b",
-      "bytes": 3049726
+      "sha256": "dc836de4298ab659309097ebdc5eb078673ca85db1322358740119a983804bf4",
+      "bytes": 3082962
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\.generation-ledger.json",
-      "sha256": "e555a6f1e488bc2a83b8b1d5e7ffd8f9f37842acd51693eaeb274d2e0a342619",
-      "bytes": 1175682
+      "sha256": "e686d9dfa59de191c365c185f2dd8e3cf75c5c25c8eed49f9fd2ca800a49986d",
+      "bytes": 1175401
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\config\\source-scope.json",
@@ -30,8 +30,8 @@
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\member-ledger.json",
-      "sha256": "cf5142901d013e9ef4b9dae1f74da2e4e6686a9ea463e438c3cfaca41f259fee",
-      "bytes": 16824976
+      "sha256": "9c3cec2c566d489b8bcff7c01eee1c963d80f71d3410a56223074c4bf1691daa",
+      "bytes": 17032206
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\check_source_workspace.py",
@@ -47,20 +47,20 @@
     "mixedProjects": 2,
     "declarationProjects": 28,
     "unrecoveredProjects": 30,
-    "verifierProjects": 28,
-    "trackedGeneratedFiles": 9178,
-    "trackedGeneratedBytes": 84455954,
-    "protectedMixedFiles": 2297,
+    "verifierProjects": 33,
+    "trackedGeneratedFiles": 9176,
+    "trackedGeneratedBytes": 84487708,
+    "protectedMixedFiles": 2299,
     "duplicateOldSourceFiles": 0,
     "sourceTypes": 19306,
     "sourceMethods": 115600,
     "sourceFields": 99086,
-    "explicitUnrecoveredMethods": 99682,
+    "explicitUnrecoveredMethods": 99572,
     "preservedDeclarationMethods": 5892,
-    "reviewedMixedMethods": 9816,
-    "primaryMarkerOccurrences": 99619,
+    "reviewedMixedMethods": 9926,
+    "primaryMarkerOccurrences": 99509,
     "auxiliaryMarkerOccurrences": 63,
-    "methodsWithPrimaryMarkerView": 99619,
+    "methodsWithPrimaryMarkerView": 99509,
     "methodsWithAuxiliaryMarkerView": 63,
     "auxiliaryOnlyMethodViews": 63,
     "duplicatePrimaryMarkerViews": 0,
@@ -673,12 +673,12 @@
     {
       "assembly": "RenderStack",
       "role": "mixed",
-      "explicitUnrecoveredMethods": 4650,
+      "explicitUnrecoveredMethods": 4540,
       "preservedDeclarationMethods": 303,
-      "reviewedMixedMethods": 1946,
-      "primaryMarkerOccurrences": 4647,
+      "reviewedMixedMethods": 2056,
+      "primaryMarkerOccurrences": 4537,
       "auxiliaryMarkerOccurrences": 3,
-      "methodsWithPrimaryMarkerView": 4647,
+      "methodsWithPrimaryMarkerView": 4537,
       "methodsWithAuxiliaryMarkerView": 3,
       "auxiliaryOnlyMethodViews": 3,
       "duplicatePrimaryMarkerViews": 0,
@@ -2055,7 +2055,7 @@
     {
       "provenance": {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\renderstack-math-reference-contracts.json",
-        "sha256": "009b9fee0c06e6508c444ca78dfdd962790b08841e6a98935fe83716370b0522",
+        "sha256": "2a268592b0d98ac3db601dc7b7b59a8688b756334f7cb6c4d4c9ae8c63f6e938",
         "bytes": 59092
       },
       "verifier": {
@@ -21322,6 +21322,15 @@
     },
     {
       "assembly": "RenderStack",
+      "relativePath": "RenderStackStructure/Core/Collections/AabbStreams.cs",
+      "currentSource": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\AabbStreams.cs",
+        "sha256": "db9b3efa888e928b720040868b4b9907f6af8888d7b6e4d3c2c10bad57a4548b",
+        "bytes": 6348
+      }
+    },
+    {
+      "assembly": "RenderStack",
       "relativePath": "RenderStackStructure/Core/Collections/FastBoundingSearch.cs",
       "currentSource": {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\FastBoundingSearch.cs",
@@ -21336,6 +21345,15 @@
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\FastFrustumSearch.cs",
         "sha256": "5bc79ac9d38e533a97216f7282d3acbf48b284a049ed91d4db48489b4250f7e2",
         "bytes": 23104
+      }
+    },
+    {
+      "assembly": "RenderStack",
+      "relativePath": "RenderStackStructure/Core/Collections/SearchHits.cs",
+      "currentSource": {
+        "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Core\\Collections\\SearchHits.cs",
+        "sha256": "aefed70e98a0c61fbe54080baa2725374a0c0a124721b8d3db50f8e6efe2a207",
+        "bytes": 9629
       }
     },
     {
@@ -23872,8 +23890,8 @@
       "relativePath": "RenderStackStructure/Volumes/RenderStackGlobalVolume.cs",
       "currentSource": {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\RenderStackGlobalVolume.cs",
-        "sha256": "4dff018eef5aa51e12ebcb77d14e00fea49f84da7622e08245afb0b06aef0f49",
-        "bytes": 1181
+        "sha256": "9233d719e72052619fc4ff98810f6b08018070b8341980dcf979331bea28acb2",
+        "bytes": 1239
       }
     },
     {
@@ -23881,8 +23899,8 @@
       "relativePath": "RenderStackStructure/Volumes/RenderStackPlayerVolume.cs",
       "currentSource": {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\RenderStackPlayerVolume.cs",
-        "sha256": "fd594498169ef6d3d0c45851c5151d0ccb44119be7c973593d5b6e3653c9763c",
-        "bytes": 1956
+        "sha256": "60608bcccb12b0df484965de04196785e1b763f2bf2c423af32d6b4b663af15f",
+        "bytes": 2109
       }
     },
     {
@@ -23890,8 +23908,8 @@
       "relativePath": "RenderStackStructure/Volumes/RenderStackVolume.cs",
       "currentSource": {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\RenderStackVolume.cs",
-        "sha256": "d56f68d4525b097e8940e40962e676917024d1712ffb8e57682d84bfe1cfd2ba",
-        "bytes": 11728
+        "sha256": "1733fa7024daf21199bdd4a112f97f2a5e437b985046d69f7c1ba8c13219bdb4",
+        "bytes": 19403
       }
     },
     {
@@ -23926,8 +23944,8 @@
       "relativePath": "RenderStackStructure/Volumes/RenderStackVolumeSystem.cs",
       "currentSource": {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\RenderStackVolumeSystem.cs",
-        "sha256": "30549ae929a22f4916e231fd75f84942c6ebc85e81060e3e7579bf04218ce1a0",
-        "bytes": 15884
+        "sha256": "28f22938df57b04dc2e37bdd1ae143cb948734fee0237a2e8fdaca0bfd948b27",
+        "bytes": 30544
       }
     },
     {
@@ -23935,8 +23953,8 @@
       "relativePath": "RenderStackStructure/Volumes/RenderStackVolumeZone.cs",
       "currentSource": {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\RenderStack\\RenderStackStructure\\Volumes\\RenderStackVolumeZone.cs",
-        "sha256": "78ea535c84212d74edfca0ebadadf3437f8313e5d251fe98c8a12c0804837cf4",
-        "bytes": 10127
+        "sha256": "08f413f696e2e85370b2c2d9bf738773b15fe020ca51afdce4868f0fa3cc30f5",
+        "bytes": 17077
       }
     },
     {
@@ -24366,23 +24384,23 @@
   "reviewedSourceCoverage": {
     "originalMetadataImages": 157,
     "reviewedReimplementedAssemblies": 9,
-    "coveredOriginalTypeDefinitions": 100,
-    "authoredSourceTypeDefinitions": 71,
+    "coveredOriginalTypeDefinitions": 108,
+    "authoredSourceTypeDefinitions": 79,
     "compilerGeneratedNamedTypeDefinitions": 20,
     "compilerModuleDefinitions": 9,
-    "coveredOriginalMethodDefinitions": 10026,
+    "coveredOriginalMethodDefinitions": 10136,
     "compilerGeneratedConstructorDefinitions": 20,
-    "coveredOriginalFields": 477,
+    "coveredOriginalFields": 552,
     "frameworkDependenciesReimplemented": false,
     "wholeGameImplementationComplete": false,
-    "coveredConcreteMethodDefinitions": 9938,
+    "coveredConcreteMethodDefinitions": 10048,
     "coveredAbstractMethodDefinitions": 88,
     "authoredAbstractInterfaceMethodDefinitions": 88,
     "fullyReviewedAssemblyMethodDefinitions": 210,
     "fullyReviewedAssemblyConcreteMethodDefinitions": 122,
     "partiallyReviewedAssemblies": 2,
-    "partialTypeDefinitionsWithReviewedMethods": 2449,
-    "partialReviewedConcreteMethodDefinitions": 9816,
+    "partialTypeDefinitionsWithReviewedMethods": 2445,
+    "partialReviewedConcreteMethodDefinitions": 9926,
     "externalDllDependencies": 118,
     "externalDllImplementationsReconstructed": 0,
     "selectedGameSourceAssemblies": 39,
@@ -24392,14 +24410,14 @@
     "allMetadataImagesWithoutReviewedSourceMembers": 146,
     "sourceMetadataMethodDefinitions": 115600,
     "externalDllMetadataMethodDefinitions": 98384,
-    "reviewedConcreteMethodsInMixedAssemblies": 9816,
+    "reviewedConcreteMethodsInMixedAssemblies": 9926,
     "partialMainMethodDefinitions": 7870,
-    "fullyReviewedMixedTypeDefinitions": 28,
-    "fullyReviewedMixedTypeFields": 141,
-    "allFullyReviewedOriginalTypeDefinitions": 100,
+    "fullyReviewedMixedTypeDefinitions": 36,
+    "fullyReviewedMixedTypeFields": 216,
+    "allFullyReviewedOriginalTypeDefinitions": 108,
     "compilerGeneratedClosureMethodDefinitions": 3,
     "authoredConcreteMethodsInFullyReviewedAssemblies": 99,
-    "remainingExplicitUnrecoveredSourceMethods": 99682,
+    "remainingExplicitUnrecoveredSourceMethods": 99572,
     "preservedUnreviewedSourceDeclarations": 5892
   },
   "defaultBuildIncludesUnrecoveredOrMixedProjects": false,
@@ -24430,12 +24448,17 @@
     "tools/verify-renderstack-choice-time/VerifyRenderStackChoiceTime.csproj",
     "tools/verify-renderstack-leaf-accessors/VerifyRenderStackLeaves.csproj",
     "tools/verify-renderstack-property-set/VerifyRenderStackPropertySet.csproj",
+    "tools/verify-renderstack-search-storage/VerifyRenderStackSearchStorage.csproj",
     "tools/verify-renderstack-spatial-data-integration/VerifyRenderStackSpatialDataIntegration.csproj",
     "tools/verify-renderstack-spatial-data/VerifyRenderStackSpatialData.csproj",
     "tools/verify-renderstack-utility-next/VerifyRenderStackUtilityNext.csproj",
     "tools/verify-renderstack-utils/VerifyRenderStackUtils.csproj",
+    "tools/verify-renderstack-volume-base/VerifyRenderStackVolumeBase.csproj",
+    "tools/verify-renderstack-volume-components-integration/VerifyRenderStackVolumeComponentsIntegration.csproj",
+    "tools/verify-renderstack-volume-components/VerifyRenderStackVolumeComponents.csproj",
     "tools/verify-renderstack-volume-property/VerifyRenderStackVolumeProperty.csproj",
     "tools/verify-renderstack-volume-state/VerifyRenderStackVolumeState.csproj",
+    "tools/verify-renderstack-volume-system/VerifyRenderStackVolumeSystem.csproj",
     "tools/verify-renderstack-volume-value/VerifyRenderStackVolumeValue.csproj",
     "tools/verify-renderstack-volumes/VerifyRenderStackVolumes.csproj",
     "tools/verify-renderstack-zone-geometry/VerifyRenderStackZoneGeometry.csproj",
@@ -24469,12 +24492,17 @@
     "tools/verify-renderstack-choice-time/VerifyRenderStackChoiceTime.csproj",
     "tools/verify-renderstack-leaf-accessors/VerifyRenderStackLeaves.csproj",
     "tools/verify-renderstack-property-set/VerifyRenderStackPropertySet.csproj",
+    "tools/verify-renderstack-search-storage/VerifyRenderStackSearchStorage.csproj",
     "tools/verify-renderstack-spatial-data-integration/VerifyRenderStackSpatialDataIntegration.csproj",
     "tools/verify-renderstack-spatial-data/VerifyRenderStackSpatialData.csproj",
     "tools/verify-renderstack-utility-next/VerifyRenderStackUtilityNext.csproj",
     "tools/verify-renderstack-utils/VerifyRenderStackUtils.csproj",
+    "tools/verify-renderstack-volume-base/VerifyRenderStackVolumeBase.csproj",
+    "tools/verify-renderstack-volume-components-integration/VerifyRenderStackVolumeComponentsIntegration.csproj",
+    "tools/verify-renderstack-volume-components/VerifyRenderStackVolumeComponents.csproj",
     "tools/verify-renderstack-volume-property/VerifyRenderStackVolumeProperty.csproj",
     "tools/verify-renderstack-volume-state/VerifyRenderStackVolumeState.csproj",
+    "tools/verify-renderstack-volume-system/VerifyRenderStackVolumeSystem.csproj",
     "tools/verify-renderstack-volume-value/VerifyRenderStackVolumeValue.csproj",
     "tools/verify-renderstack-volumes/VerifyRenderStackVolumes.csproj",
     "tools/verify-renderstack-zone-geometry/VerifyRenderStackZoneGeometry.csproj",

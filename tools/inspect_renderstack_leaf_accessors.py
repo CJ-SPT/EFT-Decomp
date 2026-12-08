@@ -44,6 +44,14 @@ def source_fields(content):
             continue
         declaration = tail[:end + 1]
         plain = re.sub(r'\[[^\]]*\]', '', declaration)
+        # Initializers belong to construction; only the declared identifier is
+        # needed for the separately bound native leaf/field association. Keep
+        # rejecting property and method prefixes instead of parsing their RHS.
+        if "=" in plain:
+            prefix, _, initializer = plain.partition("=")
+            if initializer.lstrip().startswith(">"):
+                continue
+            plain = prefix.rstrip() + ";"
         if "{" in plain or "}" in plain or "=" in plain:
             continue
         name = re.search(r'(?P<name>@?[A-Za-z_][A-Za-z_0-9]*)\s*;\s*$', plain)
