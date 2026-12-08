@@ -11,9 +11,11 @@ namespace Bsg.GameSettings;
 [Token(Token = "0x2000016")]
 public interface ISettingsProvider
 {
-	[Token(Token = "0x6000078")]
-	Task<T> Load<T>([NotNull] T settingsGroup) where T : SettingsGroup<T>;
+    [Token(Token = "0x6000078")]
+    Task<T> Load<T>([NotNull] T settingsGroup)
+        where T : SettingsGroup<T>;
 
-	[Token(Token = "0x6000079")]
-	Task Save<T>([NotNull] T settingsGroup) where T : SettingsGroup<T>;
+    [Token(Token = "0x6000079")]
+    Task Save<T>([NotNull] T settingsGroup)
+        where T : SettingsGroup<T>;
 }

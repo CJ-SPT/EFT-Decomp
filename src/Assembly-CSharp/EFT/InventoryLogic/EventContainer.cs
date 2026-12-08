@@ -10,10 +10,10 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002E80")]
 public class EventContainer : SingleUseContainer
 {
-	[Token(Token = "0x6011DA3")]
-	[Address(RVA = "0x1099E70", Offset = "0x1098870", VA = "0x181099E70")]
-	public EventContainer(string id, EventContainerTemplate template)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06011DA3 token=0x6011DA3 RVA=0x1099E70");
-	}
+    [Token(Token = "0x6011DA3")]
+    [Address(RVA = "0x1099E70", Offset = "0x1098870", VA = "0x181099E70")]
+    public EventContainer(string id, EventContainerTemplate template)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06011DA3 token=0x6011DA3 RVA=0x1099E70");
+    }
 }

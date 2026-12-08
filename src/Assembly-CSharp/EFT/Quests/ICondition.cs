@@ -9,6 +9,6 @@ namespace EFT.Quests;
 [Token(Token = "0x2004194")]
 public interface ICondition<in TTestArgument>
 {
-	[Token(Token = "0x6018FCB")]
-	bool Test(TTestArgument context);
+    [Token(Token = "0x6018FCB")]
+    bool Test(TTestArgument context);
 }

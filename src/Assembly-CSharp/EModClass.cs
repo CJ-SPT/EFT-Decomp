@@ -9,18 +9,24 @@ using Il2CppDummyDll;
 [Flags]
 public enum EModClass
 {
-	[Token(Token = "0x4004A8E")]
-	None = 0,
-	[Token(Token = "0x4004A8F")]
-	Functional = 1,
-	[Token(Token = "0x4004A90")]
-	Master = 2,
-	[Token(Token = "0x4004A91")]
-	Gear = 4,
-	[Token(Token = "0x4004A92")]
-	Auxiliary = 8,
-	[Token(Token = "0x4004A93")]
-	ArmorPlate = 0x10,
-	[Token(Token = "0x4004A94")]
-	All = Functional | Master | Gear
+    [Token(Token = "0x4004A8E")]
+    None = 0,
+
+    [Token(Token = "0x4004A8F")]
+    Functional = 1,
+
+    [Token(Token = "0x4004A90")]
+    Master = 2,
+
+    [Token(Token = "0x4004A91")]
+    Gear = 4,
+
+    [Token(Token = "0x4004A92")]
+    Auxiliary = 8,
+
+    [Token(Token = "0x4004A93")]
+    ArmorPlate = 0x10,
+
+    [Token(Token = "0x4004A94")]
+    All = Functional | Master | Gear,
 }

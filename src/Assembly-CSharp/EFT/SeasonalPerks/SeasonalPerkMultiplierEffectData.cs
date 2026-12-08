@@ -10,16 +10,18 @@ namespace EFT.SeasonalPerks;
 
 [Token(Token = "0x2002944")]
 [JsonObject(MemberSerialization.OptIn)]
-public abstract class SeasonalPerkMultiplierEffectData<TPerkEffect, TPerkEffectData> : SeasonalPerkEffectData<TPerkEffect, TPerkEffectData> where TPerkEffect : SeasonalPerkEffect<TPerkEffect, TPerkEffectData> where TPerkEffectData : SeasonalPerkMultiplierEffectData<TPerkEffect, TPerkEffectData>
+public abstract class SeasonalPerkMultiplierEffectData<TPerkEffect, TPerkEffectData> : SeasonalPerkEffectData<TPerkEffect, TPerkEffectData>
+    where TPerkEffect : SeasonalPerkEffect<TPerkEffect, TPerkEffectData>
+    where TPerkEffectData : SeasonalPerkMultiplierEffectData<TPerkEffect, TPerkEffectData>
 {
-	[Token(Token = "0x400E441")]
-	[FieldOffset(Offset = "0x0")]
-	[JsonProperty("multiplicator")]
-	public readonly float Multiplier;
+    [Token(Token = "0x400E441")]
+    [FieldOffset(Offset = "0x0")]
+    [JsonProperty("multiplicator")]
+    public readonly float Multiplier;
 
-	[Token(Token = "0x60101B4")]
-	protected SeasonalPerkMultiplierEffectData()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060101B4 token=0x60101B4 RVA=unavailable");
-	}
+    [Token(Token = "0x60101B4")]
+    protected SeasonalPerkMultiplierEffectData()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060101B4 token=0x60101B4 RVA=unavailable");
+    }
 }

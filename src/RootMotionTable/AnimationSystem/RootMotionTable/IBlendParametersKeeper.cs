@@ -9,6 +9,6 @@ namespace AnimationSystem.RootMotionTable;
 [Token(Token = "0x2000013")]
 public interface IBlendParametersKeeper
 {
-	[Token(Token = "0x600007A")]
-	RootMotionBlendTable.ParameterSettings GetParameter(int paramHash);
+    [Token(Token = "0x600007A")]
+    RootMotionBlendTable.ParameterSettings GetParameter(int paramHash);
 }

@@ -7,12 +7,15 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000347")]
 public enum EBotLootSource
 {
-	[Token(Token = "0x4001122")]
-	WorldItem,
-	[Token(Token = "0x4001123")]
-	LootPointContainer,
-	[Token(Token = "0x4001124")]
-	LootPointItem,
-	[Token(Token = "0x4001125")]
-	DeadBody
+    [Token(Token = "0x4001122")]
+    WorldItem,
+
+    [Token(Token = "0x4001123")]
+    LootPointContainer,
+
+    [Token(Token = "0x4001124")]
+    LootPointItem,
+
+    [Token(Token = "0x4001125")]
+    DeadBody,
 }

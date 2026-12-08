@@ -9,10 +9,12 @@ namespace EFT.Interactive;
 [Token(Token = "0x2003574")]
 public enum ENodeStatus
 {
-	[Token(Token = "0x40111E2")]
-	FullySelected,
-	[Token(Token = "0x40111E3")]
-	PartiallySelected,
-	[Token(Token = "0x40111E4")]
-	Unselected
+    [Token(Token = "0x40111E2")]
+    FullySelected,
+
+    [Token(Token = "0x40111E3")]
+    PartiallySelected,
+
+    [Token(Token = "0x40111E4")]
+    Unselected,
 }

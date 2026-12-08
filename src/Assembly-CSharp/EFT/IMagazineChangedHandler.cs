@@ -10,6 +10,6 @@ namespace EFT;
 [Token(Token = "0x2001914")]
 public interface IMagazineChangedHandler : IItemRelatedView
 {
-	[Token(Token = "0x6009F4F")]
-	void OnMagazineChange(Magazine magazine);
+    [Token(Token = "0x6009F4F")]
+    void OnMagazineChange(Magazine magazine);
 }

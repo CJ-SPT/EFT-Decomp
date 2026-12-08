@@ -9,10 +9,12 @@ namespace EFT.Animations;
 [Token(Token = "0x20029A1")]
 public enum Target
 {
-	[Token(Token = "0x400E642")]
-	CameraRotation,
-	[Token(Token = "0x400E643")]
-	HandsPosition,
-	[Token(Token = "0x400E644")]
-	HandsRotation
+    [Token(Token = "0x400E642")]
+    CameraRotation,
+
+    [Token(Token = "0x400E643")]
+    HandsPosition,
+
+    [Token(Token = "0x400E644")]
+    HandsRotation,
 }

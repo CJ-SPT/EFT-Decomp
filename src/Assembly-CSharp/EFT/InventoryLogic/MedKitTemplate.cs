@@ -10,10 +10,10 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002EEB")]
 public class MedKitTemplate : MedsTemplate
 {
-	[Token(Token = "0x601204B")]
-	[Address(RVA = "0x10B9FC0", Offset = "0x10B89C0", VA = "0x1810B9FC0")]
-	public MedKitTemplate()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0601204B token=0x601204B RVA=0x10B9FC0");
-	}
+    [Token(Token = "0x601204B")]
+    [Address(RVA = "0x10B9FC0", Offset = "0x10B89C0", VA = "0x1810B9FC0")]
+    public MedKitTemplate()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0601204B token=0x601204B RVA=0x10B9FC0");
+    }
 }

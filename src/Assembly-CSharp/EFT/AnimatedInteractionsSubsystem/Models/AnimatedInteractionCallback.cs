@@ -9,11 +9,11 @@ namespace EFT.AnimatedInteractionsSubsystem.Models;
 [Token(Token = "0x20028DC")]
 public struct AnimatedInteractionCallback
 {
-	[Token(Token = "0x400E417")]
-	[FieldOffset(Offset = "0x0")]
-	public EInteraction Interaction;
+    [Token(Token = "0x400E417")]
+    [FieldOffset(Offset = "0x0")]
+    public EInteraction Interaction;
 
-	[Token(Token = "0x400E418")]
-	[FieldOffset(Offset = "0x4")]
-	public EInteractionStatus Status;
+    [Token(Token = "0x400E418")]
+    [FieldOffset(Offset = "0x4")]
+    public EInteractionStatus Status;
 }

@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000C23")]
 public enum EHueVariationEnabledState
 {
-	[Token(Token = "0x40048CD")]
-	Disabled,
-	[Token(Token = "0x40048CE")]
-	EnabledWithoutColorModification,
-	[Token(Token = "0x40048CF")]
-	EnabledWithColorModification
+    [Token(Token = "0x40048CD")]
+    Disabled,
+
+    [Token(Token = "0x40048CE")]
+    EnabledWithoutColorModification,
+
+    [Token(Token = "0x40048CF")]
+    EnabledWithColorModification,
 }

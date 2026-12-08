@@ -9,11 +9,11 @@ using Il2CppDummyDll;
 [Token(Token = "0x20006AD")]
 public struct UnblockBotZone
 {
-	[Token(Token = "0x4002870")]
-	[FieldOffset(Offset = "0x0")]
-	public int Stage;
+    [Token(Token = "0x4002870")]
+    [FieldOffset(Offset = "0x0")]
+    public int Stage;
 
-	[Token(Token = "0x4002871")]
-	[FieldOffset(Offset = "0x8")]
-	public AIPlaceLogicEventRaise Trigger;
+    [Token(Token = "0x4002871")]
+    [FieldOffset(Offset = "0x8")]
+    public AIPlaceLogicEventRaise Trigger;
 }

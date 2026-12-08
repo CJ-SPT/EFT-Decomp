@@ -9,7 +9,7 @@ namespace Comfort.Net;
 [Token(Token = "0x200001C")]
 public static class SoftReconnect
 {
-	[Token(Token = "0x400002C")]
-	[FieldOffset(Offset = "0x0")]
-	public static bool UsingPing;
+    [Token(Token = "0x400002C")]
+    [FieldOffset(Offset = "0x0")]
+    public static bool UsingPing;
 }

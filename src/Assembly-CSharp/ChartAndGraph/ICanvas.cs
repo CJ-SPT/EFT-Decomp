@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace ChartAndGraph;
 
 [Token(Token = "0x200166F")]
-public interface ICanvas
-{
-}
+public interface ICanvas { }

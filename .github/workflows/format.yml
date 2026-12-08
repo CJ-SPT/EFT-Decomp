@@ -1,0 +1,27 @@
+name: CSharpier check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  csharpier:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: 10.0.x
+      - name: Restore pinned local tools
+        run: dotnet tool restore --tool-manifest dotnet-tools.json
+      - name: Check C# and XML formatting
+        run: dotnet csharpier check . --include-generated

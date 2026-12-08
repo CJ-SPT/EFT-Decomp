@@ -31,6 +31,9 @@ SDK_REFERENCE_NAMES = {"mscorlib", "netstandard", "System", "System.Core", "Syst
     "System.Runtime.Serialization", "System.Configuration", "System.Globalization"}
 MARKER = re.compile(r"UNRECOVERED IL2CPP BODY dummyToken=(0x[0-9a-fA-F]+)")
 TOKEN = re.compile(r'\[\s*(?:Il2CppDummyDll\.)?Token(?:Attribute)?\s*\(\s*Token\s*=\s*"(0x[0-9a-fA-F]+)"')
+CSHARPIER_VERSION = "1.4.2"
+FORMAT_EXTENSIONS = {".cs", ".csx", ".csproj", ".props", ".targets", ".xml", ".config", ".slnx", ".xaml", ".axaml"}
+CONTEXT_ONLY_COMPILER_VIEWS = {"Assembly-CSharp": {"_ExplicitMembers/06019644.cs"}}
 
 
 def sha(path):
@@ -85,6 +88,63 @@ def source_index(directory):
     for path in sorted(directory.rglob("*.cs")):
         index_file(path, directory, markers, tokens)
     return markers, tokens
+
+
+def format_staged_sources(stage, project, run_root, assembly):
+    """Format only an owned out stage, before publishing or taking file hashes.
+
+    A supplied ignore file bypasses the repository's out/ ignore. The identified
+    context-only compiler fragment is a None item and stays intact. Valid
+    compiler views are formatted too, matching the repository check scope.
+    No analyzer/style-fix operation or validation-skipping option is invoked.
+    """
+    stage = inside(stage, project / "out")
+    run_root = inside(run_root, project / "out")
+    config = project / ".editorconfig"
+    manifest = project / "dotnet-tools.json"
+    pin = json.loads(manifest.read_text())["tools"].get("csharpier", {})
+    if pin.get("version") != CSHARPIER_VERSION or pin.get("commands") != ["csharpier"] or pin.get("rollForward") is not False:
+        raise ValueError(f"source generation requires pinned local CSharpier {CSHARPIER_VERSION}")
+    if not config.is_file():
+        raise ValueError("source generation requires the root .editorconfig")
+    version = subprocess.check_output(["dotnet", "csharpier", "--version"], cwd=project, text=True, timeout=30).strip()
+    if version != CSHARPIER_VERSION:
+        raise ValueError(f"resolved CSharpier {version!r} differs from pinned {CSHARPIER_VERSION}")
+    entries = sorted(stage.rglob("*"))
+    for entry in entries:
+        inside(entry, stage)  # Reject file or directory links that escape staging.
+    files = [p for p in entries if p.is_file() and p.suffix.lower() in FORMAT_EXTENSIONS]
+    excluded = [p for p in files if p.relative_to(stage).as_posix() in CONTEXT_ONLY_COMPILER_VIEWS.get(assembly, set())]
+    selected = [p for p in files if p not in excluded]
+    before_index = source_index(stage)
+    paths = {p.relative_to(stage).as_posix() for p in entries if p.is_file()}
+    def digest():
+        rows = [(p.relative_to(stage).as_posix(), sha(p)) for p in selected]
+        return hashlib.sha256(json.dumps(rows, separators=(",", ":")).encode()).hexdigest()
+    before = digest()
+    before_excluded = {p: sha(p) for p in excluded}
+    ignore = inside(run_root / "formatter-inputs" / (assembly + ".ignore"), project / "out")
+    ignore.parent.mkdir(parents=True, exist_ok=True)
+    content = "".join("**/" + p.relative_to(stage).as_posix() + "\n" for p in excluded)
+    ignore.write_text(content, encoding="utf-8", newline="\n")
+    log = inside(run_root / "logs" / (assembly + ".csharpier.log"), project / "out")
+    options = [str(stage), "--config-path", str(config.resolve()), "--ignore-path", str(ignore.resolve()), "--include-generated"]
+    run(["dotnet", "csharpier", "format", *options, "--no-cache"], project, log)
+    run(["dotnet", "csharpier", "check", *options], project, log)
+    if before_index != source_index(stage):
+        raise ValueError(f"{assembly}: formatter changed original token/body-marker inventory")
+    if paths != {p.relative_to(stage).as_posix() for p in stage.rglob("*") if p.is_file()}:
+        raise ValueError(f"{assembly}: formatter added or removed staged files")
+    if any(sha(p) != expected for p, expected in before_excluded.items()):
+        raise ValueError(f"{assembly}: formatter changed an auxiliary compiler fragment")
+    return {"tool": "CSharpier", "version": version, "configuration": identity(config), "toolManifest": identity(manifest),
+        "phase": "owned out staging before publication and ownership hashes", "log": str(log),
+        "formattedCsharpFiles": sum(p.suffix.lower() in {".cs", ".csx"} for p in selected),
+        "formattedXmlFiles": sum(p.suffix.lower() not in {".cs", ".csx"} for p in selected),
+        "excludedAuxiliaryCompilerViews": [p.relative_to(stage).as_posix() for p in excluded],
+        "exclusionReason": "Identified context-only compiler member view is excluded from Compile and is not a complete C# unit.",
+        "validation": "CSharpier default syntax-tree validation plus check mode and unchanged token/body-marker inventory; no style-fix renaming",
+        "beforeTreeSha256": before, "afterTreeSha256": digest()}
 
 
 def safe_type_path(name):
@@ -226,6 +286,8 @@ def export_one(record, assembly_graph, project, dummy_root, run_root, tool_dll, 
     final = project / "src" / name
     normalized_name = name + ".csproj"
     (stage / normalized_name).write_text(project_xml(name, assembly_graph, dummy_root, final), encoding="utf-8")
+    formatting = format_staged_sources(stage, project, run_root, name)
+    markers, tokens = source_index(stage)
     def primary_path(paths):
         return min(paths, key=lambda p: (p.startswith("_ExplicitMembers/"), p.startswith("_ExplicitTypes/"), p)) if paths else None
     method_map = [{"dummyToken": m["originalDummyToken"], "originalToken": m["originalToken"],
@@ -259,7 +321,7 @@ def export_one(record, assembly_graph, project, dummy_root, run_root, tool_dll, 
             "metadataModuleTypeOmitted": len(record["types"]) - len(expected_types),
             "verifiedUnrecoveredMethodMarkers": len(expected_markers), "forcedTypeExports": forced_types,
             "forcedMemberExports": forced_members, "duplicateMarkerOccurrences": sum(len(v) - 1 for v in markers.values())},
-        "preservedReasons": record["preservedReasons"], "decompilerLog": str(log), "rawProject": str(retained_raw),
+        "preservedReasons": record["preservedReasons"], "decompilerLog": str(log), "rawProject": str(retained_raw), "formatting": formatting,
         "limitations": ["Dummy declarations and address annotations are reference material; behavior remains unrecovered.",
             "ILSpy can rename identifiers that are illegal in C# and reconstruct syntax from metadata.",
             "Forced exports may repeat wrappers. Projects are navigation material, not certified compilable.",

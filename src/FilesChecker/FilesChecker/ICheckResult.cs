@@ -10,17 +10,17 @@ namespace FilesChecker;
 [Token(Token = "0x2000014")]
 public interface ICheckResult
 {
-	[Token(Token = "0x1700000D")]
-	TimeSpan ElapsedTime
-	{
-		[Token(Token = "0x6000040")]
-		get;
-	}
+    [Token(Token = "0x1700000D")]
+    TimeSpan ElapsedTime
+    {
+        [Token(Token = "0x6000040")]
+        get;
+    }
 
-	[Token(Token = "0x1700000E")]
-	Exception Exception
-	{
-		[Token(Token = "0x6000041")]
-		get;
-	}
+    [Token(Token = "0x1700000E")]
+    Exception Exception
+    {
+        [Token(Token = "0x6000041")]
+        get;
+    }
 }

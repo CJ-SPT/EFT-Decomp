@@ -11,15 +11,15 @@ namespace WindowsManagerUtilities;
 [Token(Token = "0x2000F28")]
 internal struct MeshOffsets
 {
-	[Token(Token = "0x4005EA0")]
-	[FieldOffset(Offset = "0x0")]
-	public int VerticesOffset;
+    [Token(Token = "0x4005EA0")]
+    [FieldOffset(Offset = "0x0")]
+    public int VerticesOffset;
 
-	[Token(Token = "0x4005EA1")]
-	[FieldOffset(Offset = "0x4")]
-	public int IndicesOffset;
+    [Token(Token = "0x4005EA1")]
+    [FieldOffset(Offset = "0x4")]
+    public int IndicesOffset;
 
-	[Token(Token = "0x4005EA2")]
-	[FieldOffset(Offset = "0x8")]
-	public int MeshIndex;
+    [Token(Token = "0x4005EA2")]
+    [FieldOffset(Offset = "0x8")]
+    public int MeshIndex;
 }

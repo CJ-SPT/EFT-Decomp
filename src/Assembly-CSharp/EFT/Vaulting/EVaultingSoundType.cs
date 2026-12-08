@@ -11,12 +11,15 @@ namespace EFT.Vaulting;
 [Token(Token = "0x200285B")]
 public enum EVaultingSoundType
 {
-	[Token(Token = "0x400E15D")]
-	None,
-	[Token(Token = "0x400E15E")]
-	Vault,
-	[Token(Token = "0x400E15F")]
-	SprintVault,
-	[Token(Token = "0x400E160")]
-	Climb
+    [Token(Token = "0x400E15D")]
+    None,
+
+    [Token(Token = "0x400E15E")]
+    Vault,
+
+    [Token(Token = "0x400E15F")]
+    SprintVault,
+
+    [Token(Token = "0x400E160")]
+    Climb,
 }

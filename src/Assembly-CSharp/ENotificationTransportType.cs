@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000CB0")]
 public enum ENotificationTransportType
 {
-	[Token(Token = "0x4004BD1")]
-	Default,
-	[Token(Token = "0x4004BD2")]
-	WebSocket
+    [Token(Token = "0x4004BD1")]
+    Default,
+
+    [Token(Token = "0x4004BD2")]
+    WebSocket,
 }

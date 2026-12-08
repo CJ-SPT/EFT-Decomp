@@ -10,9 +10,9 @@ namespace RenderStackStructure.WaterStructure;
 [Token(Token = "0x20000FA")]
 public interface IWater : IRenderStackObjectHost<WaterObject>, IRenderStackObjectHost, IFeature
 {
-	[Token(Token = "0x60006E5")]
-	void Synchronize(bool value);
+    [Token(Token = "0x60006E5")]
+    void Synchronize(bool value);
 
-	[Token(Token = "0x60006E6")]
-	void OnGraphicsSettingsChanged();
+    [Token(Token = "0x60006E6")]
+    void OnGraphicsSettingsChanged();
 }

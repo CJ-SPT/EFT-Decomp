@@ -10,6 +10,6 @@ namespace EFT.RocketLauncher.Explosion;
 [Token(Token = "0x2004146")]
 public interface ICollisionsHandler
 {
-	[Token(Token = "0x6018E09")]
-	bool HandleCollider(Collider collider, ComputableUnit unit);
+    [Token(Token = "0x6018E09")]
+    bool HandleCollider(Collider collider, ComputableUnit unit);
 }

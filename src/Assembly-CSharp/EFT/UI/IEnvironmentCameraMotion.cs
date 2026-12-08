@@ -10,19 +10,19 @@ namespace EFT.UI;
 [Token(Token = "0x2003822")]
 public interface IEnvironmentCameraMotion
 {
-	[Token(Token = "0x170037F6")]
-	Transform CameraContainer
-	{
-		[Token(Token = "0x60157C8")]
-		get;
-	}
+    [Token(Token = "0x170037F6")]
+    Transform CameraContainer
+    {
+        [Token(Token = "0x60157C8")]
+        get;
+    }
 
-	[Token(Token = "0x60157C9")]
-	void SetMain(bool isMain);
+    [Token(Token = "0x60157C9")]
+    void SetMain(bool isMain);
 
-	[Token(Token = "0x60157CA")]
-	void MoveSecondary();
+    [Token(Token = "0x60157CA")]
+    void MoveSecondary();
 
-	[Token(Token = "0x60157CB")]
-	void ResetMotion();
+    [Token(Token = "0x60157CB")]
+    void ResetMotion();
 }

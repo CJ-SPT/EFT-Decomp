@@ -9,21 +9,22 @@ using Il2CppDummyDll;
 namespace Bsg.GameSettings;
 
 [Token(Token = "0x2000014")]
-public interface IPresetManager<T> where T : SettingsGroup<T>, new()
+public interface IPresetManager<T>
+    where T : SettingsGroup<T>, new()
 {
-	[Token(Token = "0x1700000D")]
-	IReadOnlyList<SettingsPreset<T>> Presets
-	{
-		[Token(Token = "0x6000070")]
-		get;
-	}
+    [Token(Token = "0x1700000D")]
+    IReadOnlyList<SettingsPreset<T>> Presets
+    {
+        [Token(Token = "0x6000070")]
+        get;
+    }
 
-	[Token(Token = "0x6000071")]
-	Task RefreshPresetList();
+    [Token(Token = "0x6000071")]
+    Task RefreshPresetList();
 
-	[Token(Token = "0x6000072")]
-	Task<SettingsPreset<T>> CreateNewPreset(string name, T settingsGroup);
+    [Token(Token = "0x6000072")]
+    Task<SettingsPreset<T>> CreateNewPreset(string name, T settingsGroup);
 
-	[Token(Token = "0x6000073")]
-	Task RemovePreset(SettingsPreset<T> preset);
+    [Token(Token = "0x6000073")]
+    Task RemovePreset(SettingsPreset<T> preset);
 }

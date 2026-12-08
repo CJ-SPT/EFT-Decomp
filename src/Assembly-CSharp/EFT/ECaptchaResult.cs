@@ -9,12 +9,15 @@ namespace EFT;
 [Token(Token = "0x2001FDC")]
 public enum ECaptchaResult
 {
-	[Token(Token = "0x400B9C1")]
-	Succeeded,
-	[Token(Token = "0x400B9C2")]
-	WrongCaptcha,
-	[Token(Token = "0x400B9C3")]
-	Closed,
-	[Token(Token = "0x400B9C4")]
-	Failed
+    [Token(Token = "0x400B9C1")]
+    Succeeded,
+
+    [Token(Token = "0x400B9C2")]
+    WrongCaptcha,
+
+    [Token(Token = "0x400B9C3")]
+    Closed,
+
+    [Token(Token = "0x400B9C4")]
+    Failed,
 }

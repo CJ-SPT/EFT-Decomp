@@ -10,14 +10,14 @@ namespace EFT;
 [Token(Token = "0x200193D")]
 public sealed class RecodableComponentDescriptor : ItemComponentDescriptor
 {
-	[Token(Token = "0x40094BA")]
-	[FieldOffset(Offset = "0x10")]
-	public bool IsEncoded;
+    [Token(Token = "0x40094BA")]
+    [FieldOffset(Offset = "0x10")]
+    public bool IsEncoded;
 
-	[Token(Token = "0x6009FA5")]
-	[Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
-	public RecodableComponentDescriptor()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06009FA5 token=0x6009FA5 RVA=0x6C2000");
-	}
+    [Token(Token = "0x6009FA5")]
+    [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
+    public RecodableComponentDescriptor()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06009FA5 token=0x6009FA5 RVA=0x6C2000");
+    }
 }

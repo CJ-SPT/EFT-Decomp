@@ -9,8 +9,9 @@ namespace EFT.Console.Core;
 [Token(Token = "0x200003D")]
 public enum ERegisterMode
 {
-	[Token(Token = "0x40000A0")]
-	ScheduleAtStart,
-	[Token(Token = "0x40000A1")]
-	ScheduleAtEnd
+    [Token(Token = "0x40000A0")]
+    ScheduleAtStart,
+
+    [Token(Token = "0x40000A1")]
+    ScheduleAtEnd,
 }

@@ -9,8 +9,9 @@ namespace EFT.Vehicle;
 [Token(Token = "0x2003222")]
 public enum EBtrSide : byte
 {
-	[Token(Token = "0x40103F9")]
-	Left,
-	[Token(Token = "0x40103FA")]
-	Right
+    [Token(Token = "0x40103F9")]
+    Left,
+
+    [Token(Token = "0x40103FA")]
+    Right,
 }

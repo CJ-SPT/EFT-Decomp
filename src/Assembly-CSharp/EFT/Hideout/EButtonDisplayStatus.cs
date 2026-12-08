@@ -9,10 +9,12 @@ namespace EFT.Hideout;
 [Token(Token = "0x20025E0")]
 public enum EButtonDisplayStatus
 {
-	[Token(Token = "0x400D4AF")]
-	GrayedOut,
-	[Token(Token = "0x400D4B0")]
-	Enabled,
-	[Token(Token = "0x400D4B1")]
-	Disabled
+    [Token(Token = "0x400D4AF")]
+    GrayedOut,
+
+    [Token(Token = "0x400D4B0")]
+    Enabled,
+
+    [Token(Token = "0x400D4B1")]
+    Disabled,
 }

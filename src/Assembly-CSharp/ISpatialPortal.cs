@@ -8,9 +8,9 @@ using UnityEngine;
 [Token(Token = "0x200033A")]
 public interface ISpatialPortal
 {
-	[Token(Token = "0x60014FD")]
-	Vector3 Center();
+    [Token(Token = "0x60014FD")]
+    Vector3 Center();
 
-	[Token(Token = "0x60014FE")]
-	bool IsOpen();
+    [Token(Token = "0x60014FE")]
+    bool IsOpen();
 }

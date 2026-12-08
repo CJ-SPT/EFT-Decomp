@@ -9,10 +9,10 @@ namespace EFT;
 [Token(Token = "0x2001D3E")]
 public interface ISceneResource
 {
-	[Token(Token = "0x17001CBD")]
-	bool onlyOffline
-	{
-		[Token(Token = "0x600C074")]
-		get;
-	}
+    [Token(Token = "0x17001CBD")]
+    bool onlyOffline
+    {
+        [Token(Token = "0x600C074")]
+        get;
+    }
 }

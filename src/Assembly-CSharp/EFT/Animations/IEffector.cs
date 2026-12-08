@@ -9,12 +9,12 @@ namespace EFT.Animations;
 [Token(Token = "0x200298F")]
 public interface IEffector
 {
-	[Token(Token = "0x6010286")]
-	void Initialize(PlayerSpring playerSpring);
+    [Token(Token = "0x6010286")]
+    void Initialize(PlayerSpring playerSpring);
 
-	[Token(Token = "0x6010287")]
-	void Process(float deltaTime);
+    [Token(Token = "0x6010287")]
+    void Process(float deltaTime);
 
-	[Token(Token = "0x6010288")]
-	string DebugOutput();
+    [Token(Token = "0x6010288")]
+    string DebugOutput();
 }

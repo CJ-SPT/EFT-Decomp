@@ -9,17 +9,17 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x20030EB")]
 public interface IMissingChildrenContextComponent
 {
-	[Token(Token = "0x17002FF2")]
-	bool HasMissingChildren
-	{
-		[Token(Token = "0x6012A8E")]
-		get;
-	}
+    [Token(Token = "0x17002FF2")]
+    bool HasMissingChildren
+    {
+        [Token(Token = "0x6012A8E")]
+        get;
+    }
 
-	[Token(Token = "0x17002FF3")]
-	MissingItemsError Error
-	{
-		[Token(Token = "0x6012A8F")]
-		get;
-	}
+    [Token(Token = "0x17002FF3")]
+    MissingItemsError Error
+    {
+        [Token(Token = "0x6012A8F")]
+        get;
+    }
 }

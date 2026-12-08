@@ -11,6 +11,6 @@ namespace EFT;
 [Token(Token = "0x2001FE2")]
 public interface IImageLoader
 {
-	[Token(Token = "0x600CD83")]
-	Task<Texture2D> LoadTextureMain(string url);
+    [Token(Token = "0x600CD83")]
+    Task<Texture2D> LoadTextureMain(string url);
 }

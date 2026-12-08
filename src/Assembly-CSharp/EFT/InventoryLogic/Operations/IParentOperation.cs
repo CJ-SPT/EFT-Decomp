@@ -9,10 +9,10 @@ namespace EFT.InventoryLogic.Operations;
 [Token(Token = "0x2003117")]
 public interface IParentOperation : IInventoryOperation
 {
-	[Token(Token = "0x1700301E")]
-	AbstractOperation InternalOperation
-	{
-		[Token(Token = "0x6012B8C")]
-		get;
-	}
+    [Token(Token = "0x1700301E")]
+    AbstractOperation InternalOperation
+    {
+        [Token(Token = "0x6012B8C")]
+        get;
+    }
 }

@@ -11,6 +11,6 @@ namespace EFT;
 [Token(Token = "0x2001BBE")]
 public interface IDropBackPackEvents
 {
-	[Token(Token = "0x140001E9")]
-	event Action<IAnimatorEventParameter> OnBackpackDropEvent;
+    [Token(Token = "0x140001E9")]
+    event Action<IAnimatorEventParameter> OnBackpackDropEvent;
 }

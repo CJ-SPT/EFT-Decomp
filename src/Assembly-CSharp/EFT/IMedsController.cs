@@ -9,9 +9,9 @@ namespace EFT;
 [Token(Token = "0x2001B0E")]
 public interface IMedsController : IQuickUseItem, IHandsController
 {
-	[Token(Token = "0x600B1CB")]
-	void Remove();
+    [Token(Token = "0x600B1CB")]
+    void Remove();
 
-	[Token(Token = "0x600B1CC")]
-	void ClearQueue();
+    [Token(Token = "0x600B1CC")]
+    void ClearQueue();
 }

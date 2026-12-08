@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.HealthSystem;
 
 [Token(Token = "0x2002CB2")]
-public interface IFlash : IHealthEffect
-{
-}
+public interface IFlash : IHealthEffect { }

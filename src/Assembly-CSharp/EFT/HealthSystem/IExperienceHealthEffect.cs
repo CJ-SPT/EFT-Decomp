@@ -9,10 +9,10 @@ namespace EFT.HealthSystem;
 [Token(Token = "0x2002C93")]
 public interface IExperienceHealthEffect : IHealthEffect
 {
-	[Token(Token = "0x17002A93")]
-	int HealExperience
-	{
-		[Token(Token = "0x601157F")]
-		get;
-	}
+    [Token(Token = "0x17002A93")]
+    int HealExperience
+    {
+        [Token(Token = "0x601157F")]
+        get;
+    }
 }

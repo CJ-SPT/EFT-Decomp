@@ -11,12 +11,15 @@ namespace AmplifyImpostors;
 [Flags]
 public enum DeferredBuffers
 {
-	[Token(Token = "0x4015A0A")]
-	AlbedoAlpha = 1,
-	[Token(Token = "0x4015A0B")]
-	SpecularSmoothness = 2,
-	[Token(Token = "0x4015A0C")]
-	NormalDepth = 4,
-	[Token(Token = "0x4015A0D")]
-	EmissionOcclusion = 8
+    [Token(Token = "0x4015A0A")]
+    AlbedoAlpha = 1,
+
+    [Token(Token = "0x4015A0B")]
+    SpecularSmoothness = 2,
+
+    [Token(Token = "0x4015A0C")]
+    NormalDepth = 4,
+
+    [Token(Token = "0x4015A0D")]
+    EmissionOcclusion = 8,
 }

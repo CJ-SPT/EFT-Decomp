@@ -9,11 +9,11 @@ namespace EFT;
 [Token(Token = "0x2001AD6")]
 public struct RaidDialogEntryPointCommandPacket
 {
-	[Token(Token = "0x4009D29")]
-	[FieldOffset(Offset = "0x0")]
-	public string PointId;
+    [Token(Token = "0x4009D29")]
+    [FieldOffset(Offset = "0x0")]
+    public string PointId;
 
-	[Token(Token = "0x4009D2A")]
-	[FieldOffset(Offset = "0x8")]
-	public bool Release;
+    [Token(Token = "0x4009D2A")]
+    [FieldOffset(Offset = "0x8")]
+    public bool Release;
 }

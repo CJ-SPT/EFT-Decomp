@@ -11,11 +11,11 @@ namespace EFT.GameTriggers;
 [Token(Token = "0x20033A8")]
 public struct DamageData
 {
-	[Token(Token = "0x40108F8")]
-	[FieldOffset(Offset = "0x0")]
-	public float Amount;
+    [Token(Token = "0x40108F8")]
+    [FieldOffset(Offset = "0x0")]
+    public float Amount;
 
-	[Token(Token = "0x40108F9")]
-	[FieldOffset(Offset = "0x4")]
-	public EBodyPartColliderType BodyPartColliderType;
+    [Token(Token = "0x40108F9")]
+    [FieldOffset(Offset = "0x4")]
+    public EBodyPartColliderType BodyPartColliderType;
 }

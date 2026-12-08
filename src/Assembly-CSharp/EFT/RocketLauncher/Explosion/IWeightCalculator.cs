@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.RocketLauncher.Explosion;
 
 [Token(Token = "0x2004165")]
-public interface IWeightCalculator
-{
-}
+public interface IWeightCalculator { }

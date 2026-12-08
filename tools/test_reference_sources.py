@@ -3,12 +3,92 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
+from unittest import mock
 import xml.etree.ElementTree as ET
 
 import generate_reference_sources as generator
 
 
 class ReferenceGenerationTests(unittest.TestCase):
+    def test_formatter_refuses_publication_tree(self):
+        with tempfile.TemporaryDirectory() as directory:
+            project = Path(directory)
+            stage = project / "src" / "Original"
+            stage.mkdir(parents=True)
+            with mock.patch.object(generator, "run") as command:
+                with self.assertRaisesRegex(ValueError, "escapes"):
+                    generator.format_staged_sources(stage, project, project / "out" / "run", "Original")
+                command.assert_not_called()
+
+    def test_formatter_refuses_unpinned_tool_before_running(self):
+        with tempfile.TemporaryDirectory() as directory:
+            project = Path(directory)
+            stage = project / "out" / "run" / "exports" / "Original"
+            stage.mkdir(parents=True)
+            generator.write_json(project / "dotnet-tools.json", {"tools": {"csharpier": {"version": "0.1"}}})
+            with mock.patch.object(generator, "run") as command:
+                with self.assertRaisesRegex(ValueError, "pinned local CSharpier"):
+                    generator.format_staged_sources(stage, project, project / "out" / "run", "Original")
+                command.assert_not_called()
+
+    def test_formatter_invokes_validation_and_rejects_marker_changes(self):
+        with tempfile.TemporaryDirectory() as directory:
+            project = Path(directory)
+            run_root = project / "out" / "run"
+            stage = run_root / "exports" / "Original"
+            stage.mkdir(parents=True)
+            generator.write_json(project / "dotnet-tools.json", {"tools": {"csharpier": {
+                "version": generator.CSHARPIER_VERSION, "commands": ["csharpier"], "rollForward": False}}})
+            (project / ".editorconfig").write_text("root=true\n")
+            source = stage / "Type.cs"
+            source.write_text('throw new Exception("UNRECOVERED IL2CPP BODY dummyToken=0x06000001");')
+            calls = []
+            def command(args, cwd, log):
+                calls.append(args)
+                if args[2] == "format":
+                    source.write_text('throw new Exception("UNRECOVERED IL2CPP BODY dummyToken=0x06000002");')
+            with mock.patch.object(generator.subprocess, "check_output", return_value=generator.CSHARPIER_VERSION), mock.patch.object(generator, "run", side_effect=command):
+                with self.assertRaisesRegex(ValueError, "inventory"):
+                    generator.format_staged_sources(stage, project, run_root, "Original")
+            self.assertEqual([c[2] for c in calls], ["format", "check"])
+            self.assertIn("--no-cache", calls[0])
+            self.assertIn("--include-generated", calls[0])
+            self.assertNotIn("--skip-validation", calls[0])
+            self.assertTrue(Path(calls[0][calls[0].index("--ignore-path") + 1]).is_absolute())
+
+    def test_real_formatter_only_changes_owned_stage_and_preserves_metadata(self):
+        project = Path(generator.__file__).resolve().parent.parent
+        (project / "out").mkdir(exist_ok=True)
+        with tempfile.TemporaryDirectory(prefix="formatter-stage-test-", dir=project / "out") as directory:
+            run_root = Path(directory)
+            stage = run_root / "exports" / "Assembly-CSharp"
+            stage.mkdir(parents=True)
+            source = stage / "Type.cs"
+            source.write_text('using System;\n[Token(Token="0x2000001")] public class original_name { public void Run(){throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000001 token=0x6000001 RVA=0x10");} }')
+            compiler = stage / "_ExplicitMembers" / "06019644.cs"
+            compiler.parent.mkdir()
+            compiler.write_text("compiler fragment is not standalone C# (")
+            valid_compiler = compiler.with_name("06019643.cs")
+            valid_compiler.write_text("public class compiler_view {public int m_value;}")
+            valid_compiler_hash = generator.sha(valid_compiler)
+            xml = stage / "Original.csproj"
+            xml.write_text('<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><AssemblyName>Original</AssemblyName></PropertyGroup></Project>')
+            before = generator.source_index(stage)
+            compiler_hash = generator.sha(compiler)
+            report = generator.format_staged_sources(stage, project, run_root, "Assembly-CSharp")
+            self.assertEqual(generator.source_index(stage), before)
+            self.assertEqual(generator.sha(compiler), compiler_hash)
+            self.assertEqual(report["version"], generator.CSHARPIER_VERSION)
+            self.assertEqual(report["formattedCsharpFiles"], 2)
+            self.assertEqual(report["formattedXmlFiles"], 1)
+            self.assertEqual(report["excludedAuxiliaryCompilerViews"], ["_ExplicitMembers/06019644.cs"])
+            self.assertNotEqual(generator.sha(valid_compiler), valid_compiler_hash)
+            self.assertIn("m_value", valid_compiler.read_text())
+            self.assertIn("public class original_name\n{", source.read_text())
+            self.assertNotIn(b"\r", source.read_bytes())
+            self.assertEqual(ET.fromstring(xml.read_text()).findtext("PropertyGroup/AssemblyName"), "Original")
+            self.assertNotEqual(report["beforeTreeSha256"], report["afterTreeSha256"])
+
     def test_marker_index_uses_explicit_dummy_token(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

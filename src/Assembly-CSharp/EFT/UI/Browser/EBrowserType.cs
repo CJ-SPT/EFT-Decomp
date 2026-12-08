@@ -9,8 +9,9 @@ namespace EFT.UI.Browser;
 [Token(Token = "0x2003F67")]
 public enum EBrowserType
 {
-	[Token(Token = "0x40148D6")]
-	Default,
-	[Token(Token = "0x40148D7")]
-	Shop
+    [Token(Token = "0x40148D6")]
+    Default,
+
+    [Token(Token = "0x40148D7")]
+    Shop,
 }

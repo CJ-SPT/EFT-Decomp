@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x20000AC")]
 public enum TOD_ReflectionType
 {
-	[Token(Token = "0x4000376")]
-	None,
-	[Token(Token = "0x4000377")]
-	Cubemap
+    [Token(Token = "0x4000376")]
+    None,
+
+    [Token(Token = "0x4000377")]
+    Cubemap,
 }

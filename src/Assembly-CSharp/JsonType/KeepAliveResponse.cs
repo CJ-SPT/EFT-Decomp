@@ -12,8 +12,8 @@ namespace JsonType;
 [Token(Token = "0x200146E")]
 public struct KeepAliveResponse
 {
-	[Token(Token = "0x4007C7C")]
-	[FieldOffset(Offset = "0x0")]
-	[JsonProperty("utc_time")]
-	public double UtcTime;
+    [Token(Token = "0x4007C7C")]
+    [FieldOffset(Offset = "0x0")]
+    [JsonProperty("utc_time")]
+    public double UtcTime;
 }

@@ -10,13 +10,13 @@ namespace EFT;
 [Token(Token = "0x2001BAA")]
 public interface ICustomRotator
 {
-	[Token(Token = "0x17001B1E")]
-	bool IsValid
-	{
-		[Token(Token = "0x600B53A")]
-		get;
-	}
+    [Token(Token = "0x17001B1E")]
+    bool IsValid
+    {
+        [Token(Token = "0x600B53A")]
+        get;
+    }
 
-	[Token(Token = "0x600B53B")]
-	Quaternion GetRotation();
+    [Token(Token = "0x600B53B")]
+    Quaternion GetRotation();
 }

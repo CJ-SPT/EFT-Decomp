@@ -10,14 +10,14 @@ namespace EFT;
 [Token(Token = "0x200174E")]
 public sealed class HandbookSettings
 {
-	[Token(Token = "0x4008B52")]
-	[FieldOffset(Offset = "0x10")]
-	public string defaultCategory;
+    [Token(Token = "0x4008B52")]
+    [FieldOffset(Offset = "0x10")]
+    public string defaultCategory;
 
-	[Token(Token = "0x6009819")]
-	[Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
-	public HandbookSettings()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06009819 token=0x6009819 RVA=0x6C2000");
-	}
+    [Token(Token = "0x6009819")]
+    [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
+    public HandbookSettings()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06009819 token=0x6009819 RVA=0x6C2000");
+    }
 }

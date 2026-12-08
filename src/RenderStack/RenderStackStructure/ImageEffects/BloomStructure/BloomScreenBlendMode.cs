@@ -9,8 +9,9 @@ namespace RenderStackStructure.ImageEffects.BloomStructure;
 [Token(Token = "0x20000C5")]
 public enum BloomScreenBlendMode
 {
-	[Token(Token = "0x4000606")]
-	Screen,
-	[Token(Token = "0x4000607")]
-	Add
+    [Token(Token = "0x4000606")]
+    Screen,
+
+    [Token(Token = "0x4000607")]
+    Add,
 }

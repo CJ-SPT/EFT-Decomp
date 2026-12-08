@@ -11,9 +11,9 @@ namespace EFT.Network.Tools;
 [Token(Token = "0x2002D2D")]
 public static class ArrayPoolExtensions
 {
-	[Token(Token = "0x60117B1")]
-	public static DisposableArrayPool<T> Rent<T>(this ArrayPool<T> pool, int count, out T[] polledArray)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060117B1 token=0x60117B1 RVA=unavailable");
-	}
+    [Token(Token = "0x60117B1")]
+    public static DisposableArrayPool<T> Rent<T>(this ArrayPool<T> pool, int count, out T[] polledArray)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060117B1 token=0x60117B1 RVA=unavailable");
+    }
 }

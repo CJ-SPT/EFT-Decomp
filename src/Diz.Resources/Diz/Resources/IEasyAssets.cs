@@ -10,10 +10,10 @@ namespace Diz.Resources;
 [Token(Token = "0x2000006")]
 public interface IEasyAssets
 {
-	[Token(Token = "0x17000004")]
-	DependencyGraph<IEasyBundle> System
-	{
-		[Token(Token = "0x6000008")]
-		get;
-	}
+    [Token(Token = "0x17000004")]
+    DependencyGraph<IEasyBundle> System
+    {
+        [Token(Token = "0x6000008")]
+        get;
+    }
 }

@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000183")]
 public enum EStealthMove
 {
-	[Token(Token = "0x400086B")]
-	normal,
-	[Token(Token = "0x400086C")]
-	toSide
+    [Token(Token = "0x400086B")]
+    normal,
+
+    [Token(Token = "0x400086C")]
+    toSide,
 }

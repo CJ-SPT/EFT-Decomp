@@ -11,9 +11,9 @@ namespace DialogSystem.Sound;
 [Token(Token = "0x200103D")]
 public interface IDialogSoundscapeManager
 {
-	[Token(Token = "0x6006C65")]
-	void Initialize();
+    [Token(Token = "0x6006C65")]
+    void Initialize();
 
-	[Token(Token = "0x6006C66")]
-	void Release([Optional][DefaultParameterValue(false)] bool allowFadeOut, [Optional] Action onCompleted);
+    [Token(Token = "0x6006C66")]
+    void Release([Optional] [DefaultParameterValue(false)] bool allowFadeOut, [Optional] Action onCompleted);
 }

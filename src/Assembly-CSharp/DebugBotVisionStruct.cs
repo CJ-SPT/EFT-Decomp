@@ -7,11 +7,11 @@ using Il2CppDummyDll;
 [Token(Token = "0x200022F")]
 public struct DebugBotVisionStruct
 {
-	[Token(Token = "0x4000AE2")]
-	[FieldOffset(Offset = "0x0")]
-	public int EnemiesCount;
+    [Token(Token = "0x4000AE2")]
+    [FieldOffset(Offset = "0x0")]
+    public int EnemiesCount;
 
-	[Token(Token = "0x4000AE3")]
-	[FieldOffset(Offset = "0x8")]
-	public DebugEnemyVisionData[] EnemiesVisions;
+    [Token(Token = "0x4000AE3")]
+    [FieldOffset(Offset = "0x8")]
+    public DebugEnemyVisionData[] EnemiesVisions;
 }

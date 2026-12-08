@@ -9,6 +9,6 @@ namespace EFT.Passcodes;
 [Token(Token = "0x200326D")]
 public interface IHintObject
 {
-	[Token(Token = "0x6013229")]
-	void ApplyHint(string formattedHintData);
+    [Token(Token = "0x6013229")]
+    void ApplyHint(string formattedHintData);
 }

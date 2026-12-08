@@ -11,9 +11,9 @@ namespace EFT;
 [Token(Token = "0x20020A5")]
 public interface ILocalizationLoader
 {
-	[Token(Token = "0x600D2EA")]
-	Task LoadMainMenuLocale([Optional] string locale);
+    [Token(Token = "0x600D2EA")]
+    Task LoadMainMenuLocale([Optional] string locale);
 
-	[Token(Token = "0x600D2EB")]
-	Task LoadLocale([Optional] string locale);
+    [Token(Token = "0x600D2EB")]
+    Task LoadLocale([Optional] string locale);
 }

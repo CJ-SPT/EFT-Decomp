@@ -7,6 +7,6 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000A52")]
 public interface IWettingController
 {
-	[Token(Token = "0x6004927")]
-	void SetWetting(float value);
+    [Token(Token = "0x6004927")]
+    void SetWetting(float value);
 }

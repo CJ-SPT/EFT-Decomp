@@ -9,10 +9,10 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002D46")]
 public interface IAnimationVariantsComponentTemplate
 {
-	[Token(Token = "0x17002B05")]
-	int AnimationVariantsNumber
-	{
-		[Token(Token = "0x601181F")]
-		get;
-	}
+    [Token(Token = "0x17002B05")]
+    int AnimationVariantsNumber
+    {
+        [Token(Token = "0x601181F")]
+        get;
+    }
 }

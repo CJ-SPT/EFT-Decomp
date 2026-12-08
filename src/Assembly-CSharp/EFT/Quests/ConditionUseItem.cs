@@ -12,14 +12,14 @@ namespace EFT.Quests;
 [Obfuscation(Exclude = true)]
 public sealed class ConditionUseItem : Condition
 {
-	[Token(Token = "0x4015535")]
-	[FieldOffset(Offset = "0xE0")]
-	public string[] target;
+    [Token(Token = "0x4015535")]
+    [FieldOffset(Offset = "0xE0")]
+    public string[] target;
 
-	[Token(Token = "0x60190B7")]
-	[Address(RVA = "0x19D0F40", Offset = "0x19CF940", VA = "0x1819D0F40")]
-	public ConditionUseItem()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060190B7 token=0x60190B7 RVA=0x19D0F40");
-	}
+    [Token(Token = "0x60190B7")]
+    [Address(RVA = "0x19D0F40", Offset = "0x19CF940", VA = "0x1819D0F40")]
+    public ConditionUseItem()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060190B7 token=0x60190B7 RVA=0x19D0F40");
+    }
 }

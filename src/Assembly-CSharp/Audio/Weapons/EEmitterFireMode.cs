@@ -9,10 +9,12 @@ namespace Audio.Weapons;
 [Token(Token = "0x20010D0")]
 public enum EEmitterFireMode
 {
-	[Token(Token = "0x4006793")]
-	None,
-	[Token(Token = "0x4006794")]
-	Single,
-	[Token(Token = "0x4006795")]
-	Auto
+    [Token(Token = "0x4006793")]
+    None,
+
+    [Token(Token = "0x4006794")]
+    Single,
+
+    [Token(Token = "0x4006795")]
+    Auto,
 }

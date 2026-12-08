@@ -9,8 +9,9 @@ namespace EFT.Hideout;
 [Token(Token = "0x2002696")]
 public enum EHideoutAreaSpecialAction
 {
-	[Token(Token = "0x400D82C")]
-	Qte = 1,
-	[Token(Token = "0x400D82D")]
-	Dialog
+    [Token(Token = "0x400D82C")]
+    Qte = 1,
+
+    [Token(Token = "0x400D82D")]
+    Dialog,
 }

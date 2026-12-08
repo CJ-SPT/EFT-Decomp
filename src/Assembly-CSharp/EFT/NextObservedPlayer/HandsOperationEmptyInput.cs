@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.NextObservedPlayer;
 
 [Token(Token = "0x2002A5A")]
-public struct HandsOperationEmptyInput
-{
-}
+public struct HandsOperationEmptyInput { }

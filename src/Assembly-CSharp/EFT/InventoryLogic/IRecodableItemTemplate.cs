@@ -9,12 +9,12 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002F1A")]
 public interface IRecodableItemTemplate
 {
-	[Token(Token = "0x17002DC4")]
-	bool IsEncoded
-	{
-		[Token(Token = "0x60120FB")]
-		get;
-		[Token(Token = "0x60120FC")]
-		set;
-	}
+    [Token(Token = "0x17002DC4")]
+    bool IsEncoded
+    {
+        [Token(Token = "0x60120FB")]
+        get;
+        [Token(Token = "0x60120FC")]
+        set;
+    }
 }

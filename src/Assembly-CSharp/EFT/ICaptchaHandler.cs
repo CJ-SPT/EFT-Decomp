@@ -11,6 +11,6 @@ namespace EFT;
 [Token(Token = "0x2001FE1")]
 public interface ICaptchaHandler
 {
-	[Token(Token = "0x600CD82")]
-	Task<Result<ECaptchaResult>> RequestCaptcha();
+    [Token(Token = "0x600CD82")]
+    Task<Result<ECaptchaResult>> RequestCaptcha();
 }

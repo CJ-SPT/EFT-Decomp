@@ -9,10 +9,12 @@ namespace EFT;
 [Token(Token = "0x2001AA8")]
 public enum EStudyState
 {
-	[Token(Token = "0x4009BFA")]
-	Start,
-	[Token(Token = "0x4009BFB")]
-	Pause,
-	[Token(Token = "0x4009BFC")]
-	Stop
+    [Token(Token = "0x4009BFA")]
+    Start,
+
+    [Token(Token = "0x4009BFB")]
+    Pause,
+
+    [Token(Token = "0x4009BFC")]
+    Stop,
 }

@@ -9,10 +9,12 @@ namespace Prism.Utils;
 [Token(Token = "0x20012E8")]
 public enum NoiseType
 {
-	[Token(Token = "0x400725A")]
-	RandomNoise,
-	[Token(Token = "0x400725B")]
-	RandomTimeNoise,
-	[Token(Token = "0x400725C")]
-	GradientNoise
+    [Token(Token = "0x400725A")]
+    RandomNoise,
+
+    [Token(Token = "0x400725B")]
+    RandomTimeNoise,
+
+    [Token(Token = "0x400725C")]
+    GradientNoise,
 }

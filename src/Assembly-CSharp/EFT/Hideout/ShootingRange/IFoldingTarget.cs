@@ -11,12 +11,12 @@ namespace EFT.Hideout.ShootingRange;
 [Token(Token = "0x2002718")]
 public interface IFoldingTarget
 {
-	[Token(Token = "0x600F410")]
-	Task Fold(bool mute, CancellationToken token);
+    [Token(Token = "0x600F410")]
+    Task Fold(bool mute, CancellationToken token);
 
-	[Token(Token = "0x600F411")]
-	Task Unfold(bool mute, CancellationToken token);
+    [Token(Token = "0x600F411")]
+    Task Unfold(bool mute, CancellationToken token);
 
-	[Token(Token = "0x600F412")]
-	Task Rocking(CancellationToken token);
+    [Token(Token = "0x600F412")]
+    Task Rocking(CancellationToken token);
 }

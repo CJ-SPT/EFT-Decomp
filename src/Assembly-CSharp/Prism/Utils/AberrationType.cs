@@ -9,8 +9,9 @@ namespace Prism.Utils;
 [Token(Token = "0x20012EB")]
 public enum AberrationType
 {
-	[Token(Token = "0x4007266")]
-	Vignette,
-	[Token(Token = "0x4007267")]
-	Vertical
+    [Token(Token = "0x4007266")]
+    Vignette,
+
+    [Token(Token = "0x4007267")]
+    Vertical,
 }

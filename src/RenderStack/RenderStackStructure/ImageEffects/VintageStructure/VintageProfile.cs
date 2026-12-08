@@ -14,66 +14,57 @@ namespace RenderStackStructure.ImageEffects.VintageStructure;
 [CreateAssetMenu(menuName = "RenderStack/Image Effects/Vintage")]
 public class VintageProfile : ImageEffectProfile<Vintage>
 {
-	[Token(Token = "0x40000FE")]
-	[FieldOffset(Offset = "0x28")]
-	[SerializeField]
-	private Shader _shader;
+    [Token(Token = "0x40000FE")]
+    [FieldOffset(Offset = "0x28")]
+    [SerializeField]
+    private Shader _shader;
 
-	[Token(Token = "0x40000FF")]
-	[FieldOffset(Offset = "0x30")]
-	[SerializeField]
-	private Texture2D _lookupTexture;
+    [Token(Token = "0x40000FF")]
+    [FieldOffset(Offset = "0x30")]
+    [SerializeField]
+    private Texture2D _lookupTexture;
 
-	[Token(Token = "0x4000100")]
-	[FieldOffset(Offset = "0x38")]
-	[SerializeField]
-	[Range(0f, 1f)]
-	private float _amount;
+    [Token(Token = "0x4000100")]
+    [FieldOffset(Offset = "0x38")]
+    [SerializeField]
+    [Range(0f, 1f)]
+    private float _amount;
 
-	[Token(Token = "0x1700005F")]
-	public Shader Shader
-	{
-		[Token(Token = "0x60000ED")]
-		[Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000ED token=0x60000ED RVA=0x7246A0");
-		}
-	}
+    [Token(Token = "0x1700005F")]
+    public Shader Shader
+    {
+        [Token(Token = "0x60000ED")]
+        [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000ED token=0x60000ED RVA=0x7246A0"); }
+    }
 
-	[Token(Token = "0x17000060")]
-	public Texture2D LookupTexture
-	{
-		[Token(Token = "0x60000EE")]
-		[Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000EE token=0x60000EE RVA=0x78C440");
-		}
-	}
+    [Token(Token = "0x17000060")]
+    public Texture2D LookupTexture
+    {
+        [Token(Token = "0x60000EE")]
+        [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000EE token=0x60000EE RVA=0x78C440"); }
+    }
 
-	[Token(Token = "0x17000061")]
-	public float Amount
-	{
-		[Token(Token = "0x60000EF")]
-		[Address(RVA = "0x715F00", Offset = "0x714900", VA = "0x180715F00")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000EF token=0x60000EF RVA=0x715F00");
-		}
-	}
+    [Token(Token = "0x17000061")]
+    public float Amount
+    {
+        [Token(Token = "0x60000EF")]
+        [Address(RVA = "0x715F00", Offset = "0x714900", VA = "0x180715F00")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000EF token=0x60000EF RVA=0x715F00"); }
+    }
 
-	[Token(Token = "0x60000F0")]
-	[Address(RVA = "0x49FE280", Offset = "0x49FCC80", VA = "0x1849FE280", Slot = "6")]
-	protected override Vintage CreateInternal(ImageEffectContext context)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000F0 token=0x60000F0 RVA=0x49FE280");
-	}
+    [Token(Token = "0x60000F0")]
+    [Address(RVA = "0x49FE280", Offset = "0x49FCC80", VA = "0x1849FE280", Slot = "6")]
+    protected override Vintage CreateInternal(ImageEffectContext context)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000F0 token=0x60000F0 RVA=0x49FE280");
+    }
 
-	[Token(Token = "0x60000F1")]
-	[Address(RVA = "0x49FE2F0", Offset = "0x49FCCF0", VA = "0x1849FE2F0")]
-	public VintageProfile()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000F1 token=0x60000F1 RVA=0x49FE2F0");
-	}
+    [Token(Token = "0x60000F1")]
+    [Address(RVA = "0x49FE2F0", Offset = "0x49FCCF0", VA = "0x1849FE2F0")]
+    public VintageProfile()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000F1 token=0x60000F1 RVA=0x49FE2F0");
+    }
 }

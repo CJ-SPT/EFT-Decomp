@@ -10,6 +10,6 @@ namespace EFT;
 [Token(Token = "0x200191D")]
 public interface IRemoveFromHandsHandler : IItemRelatedView
 {
-	[Token(Token = "0x6009F58")]
-	void OnRemoveFromHands(RemoveFromHandsEventArgs args);
+    [Token(Token = "0x6009F58")]
+    void OnRemoveFromHands(RemoveFromHandsEventArgs args);
 }

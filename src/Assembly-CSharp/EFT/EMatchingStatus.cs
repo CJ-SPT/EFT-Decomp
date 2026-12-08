@@ -9,14 +9,18 @@ namespace EFT;
 [Token(Token = "0x20018B7")]
 public enum EMatchingStatus
 {
-	[Token(Token = "0x40092D8")]
-	NotReady,
-	[Token(Token = "0x40092D9")]
-	Ready,
-	[Token(Token = "0x40092DA")]
-	GroupPlayer,
-	[Token(Token = "0x40092DB")]
-	NotEnoughPlayers,
-	[Token(Token = "0x40092DC")]
-	GroupExceedsLocationLimit
+    [Token(Token = "0x40092D8")]
+    NotReady,
+
+    [Token(Token = "0x40092D9")]
+    Ready,
+
+    [Token(Token = "0x40092DA")]
+    GroupPlayer,
+
+    [Token(Token = "0x40092DB")]
+    NotEnoughPlayers,
+
+    [Token(Token = "0x40092DC")]
+    GroupExceedsLocationLimit,
 }

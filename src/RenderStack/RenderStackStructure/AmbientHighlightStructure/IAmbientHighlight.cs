@@ -11,15 +11,15 @@ namespace RenderStackStructure.AmbientHighlightStructure;
 [Token(Token = "0x2000378")]
 public interface IAmbientHighlight : IFeature
 {
-	[Token(Token = "0x17000894")]
-	bool UseFullHarmonics
-	{
-		[Token(Token = "0x6001763")]
-		get;
-		[Token(Token = "0x6001764")]
-		set;
-	}
+    [Token(Token = "0x17000894")]
+    bool UseFullHarmonics
+    {
+        [Token(Token = "0x6001763")]
+        get;
+        [Token(Token = "0x6001764")]
+        set;
+    }
 
-	[Token(Token = "0x6001765")]
-	void SetAdditionalLights(IEnumerable<AmbientDirectionalLight> lights);
+    [Token(Token = "0x6001765")]
+    void SetAdditionalLights(IEnumerable<AmbientDirectionalLight> lights);
 }

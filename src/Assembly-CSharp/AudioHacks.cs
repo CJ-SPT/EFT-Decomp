@@ -5,6 +5,4 @@
 using Il2CppDummyDll;
 
 [Token(Token = "0x2000ABD")]
-public static class AudioHacks
-{
-}
+public static class AudioHacks { }

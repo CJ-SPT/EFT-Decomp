@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000602")]
 public enum AimStatus
 {
-	[Token(Token = "0x40020CC")]
-	Aiming,
-	[Token(Token = "0x40020CD")]
-	NoTarget,
-	[Token(Token = "0x40020CE")]
-	AimComplete
+    [Token(Token = "0x40020CC")]
+    Aiming,
+
+    [Token(Token = "0x40020CD")]
+    NoTarget,
+
+    [Token(Token = "0x40020CE")]
+    AimComplete,
 }

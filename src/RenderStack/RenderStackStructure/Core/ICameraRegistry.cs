@@ -10,6 +10,6 @@ namespace RenderStackStructure.Core;
 [Token(Token = "0x20003A9")]
 public interface ICameraRegistry
 {
-	[Token(Token = "0x60018A9")]
-	void RegisterCamera(CameraInfo cameraInfo);
+    [Token(Token = "0x60018A9")]
+    void RegisterCamera(CameraInfo cameraInfo);
 }

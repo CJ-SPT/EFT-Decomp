@@ -9,10 +9,12 @@ namespace EFT.UI.Screens;
 [Token(Token = "0x2003DBB")]
 public enum EScreenState
 {
-	[Token(Token = "0x4013EEB")]
-	Temporary,
-	[Token(Token = "0x4013EEC")]
-	Queued,
-	[Token(Token = "0x4013EED")]
-	Root
+    [Token(Token = "0x4013EEB")]
+    Temporary,
+
+    [Token(Token = "0x4013EEC")]
+    Queued,
+
+    [Token(Token = "0x4013EED")]
+    Root,
 }

@@ -8,6 +8,4 @@ using Il2CppDummyDll;
 namespace EFT;
 
 [Token(Token = "0x2001C8E")]
-public interface ISearchableContainer : IContainer, IItemContainer
-{
-}
+public interface ISearchableContainer : IContainer, IItemContainer { }

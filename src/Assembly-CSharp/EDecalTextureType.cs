@@ -7,12 +7,15 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000BC8")]
 public enum EDecalTextureType
 {
-	[Token(Token = "0x400469A")]
-	Fabric,
-	[Token(Token = "0x400469B")]
-	Metal,
-	[Token(Token = "0x400469C")]
-	Blood,
-	[Token(Token = "0x400469D")]
-	Glass
+    [Token(Token = "0x400469A")]
+    Fabric,
+
+    [Token(Token = "0x400469B")]
+    Metal,
+
+    [Token(Token = "0x400469C")]
+    Blood,
+
+    [Token(Token = "0x400469D")]
+    Glass,
 }

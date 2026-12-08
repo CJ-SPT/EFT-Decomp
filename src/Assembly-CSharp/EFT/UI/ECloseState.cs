@@ -9,10 +9,12 @@ namespace EFT.UI;
 [Token(Token = "0x2003CBD")]
 public enum ECloseState
 {
-	[Token(Token = "0x40139D2")]
-	Accept,
-	[Token(Token = "0x40139D3")]
-	Decline,
-	[Token(Token = "0x40139D4")]
-	Silent
+    [Token(Token = "0x40139D2")]
+    Accept,
+
+    [Token(Token = "0x40139D3")]
+    Decline,
+
+    [Token(Token = "0x40139D4")]
+    Silent,
 }

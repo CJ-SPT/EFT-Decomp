@@ -1,0 +1,518 @@
+{
+  "schemaVersion": 1,
+  "assembly": "PlayerEnums",
+  "scope": "Current formatted managed source behavior/declaration validation. Historical native proofs are immutable and are not refreshed or reclassified.",
+  "status": "managed-verified",
+  "historicalNativeEvidence": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\behavioral-slice.json",
+      "sha256": "03651fcc65eb80e37b649c2f61d34d300f65626b1b4e664d5c2e22127ea3f9f6",
+      "sizeBytes": 58826
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\player-enums-contract-validation.json",
+      "sha256": "0eab55ddcd579b122940e6c35595be862ff9cabcf0d56abec43c38f3e84e0d7a",
+      "sizeBytes": 82338
+    }
+  ],
+  "nativeInspection": {
+    "nativeBinary": {
+      "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+      "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+    },
+    "seed": {
+      "path": "evidence/reconstruction-seed.json",
+      "sha256": "b95e8b4bc11428d2f181d8b58141d473a37f38fa889bc7969d784f6c07b09bc0"
+    },
+    "method": {
+      "assembly": "PlayerEnums.dll",
+      "type": "CollidersHelper",
+      "signature": "public static bool IsHeadCollider(this EBodyPartColliderType colliderType)",
+      "rva": "0x49E9C10",
+      "section": {
+        "name": "il2cpp",
+        "virtualAddress": "0x6C2000",
+        "virtualSize": 88053116,
+        "rawSize": 88053248,
+        "rawPointer": "0x6C0A00",
+        "fileOffset": 77497872
+      },
+      "byteCount": 22,
+      "bytesHex": "8D41F383F805760B85C9740783F90C0F94C0C3B001C3",
+      "bytesSha256": "3537bec37040799e50f9a7dde6dfe88d05b621acc0879a67072d492b350bdcdc"
+    }
+  },
+  "sourceInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+      "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66",
+      "sizeBytes": 543
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\probe\\Unity\\Assets\\PlayerEnumsBehavioralProbe.cs",
+      "sha256": "1d0dec92ee671819d223b12a4779baa94fe003453f4d2dc13b7d495dcfdb5a07",
+      "sizeBytes": 8098
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\probe\\Unity\\Assets\\PlayerEnumsContractProbe.cs",
+      "sha256": "92d6da6139ecbf291afed3209585a7af535e9c6ef9a0438b2e8c4f164a4d9fbd",
+      "sizeBytes": 19130
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\package.json",
+      "sha256": "d54d23e7e31596bb234d493b87dda4b11fcde48a77626a5fe8cffd5e9f4f4c6a",
+      "sizeBytes": 295
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\PlayerEnums.csproj",
+      "sha256": "e227c329aad1f1a78fe610a124b268cbf952971abf2c803035e418bbda046906",
+      "sizeBytes": 1391
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\CollidersHelper.cs",
+      "sha256": "eec2dc9f7178885e79d63da9e36f3ed2933394697413c6a048d5d85e3f77ba51",
+      "sizeBytes": 530
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\EBodyPartColliderType.cs",
+      "sha256": "a645930a0fe222c55b8372f750431a595ab1e9b8581325b4e6554770f4d9d365",
+      "sizeBytes": 805
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\PlayerEnums.asmdef",
+      "sha256": "31739ad5d728fcb71adb54ad6f726dbee980121fc4b507c4a050f6ad7ae2d30d",
+      "sizeBytes": 320
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\AssemblyContracts.cs",
+      "sha256": "5c85e5a66d9b10ab105cc3cbfd87e363e1d0014d13e8c4bea5364bd29612737a",
+      "sizeBytes": 708
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\AssemblyContracts.cs.meta",
+      "sha256": "b96c0d8d676897783eeee3900ef3b18fce45d608f15e0c28a935fb12b3f8bc3b",
+      "sizeBytes": 59
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\CollidersHelper.cs",
+      "sha256": "eec2dc9f7178885e79d63da9e36f3ed2933394697413c6a048d5d85e3f77ba51",
+      "sizeBytes": 530
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\CollidersHelper.cs.meta",
+      "sha256": "4b0bf0c27f7b774dcf9cf925012192bdd0a10ca0990969914be32735fa5213e9",
+      "sizeBytes": 59
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\CompilerGeneratedContracts.json",
+      "sha256": "920bef59462d396b080f9ef5086245958fe2ffe0c2704dbdc4dd894171fff1e7",
+      "sizeBytes": 837
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\CompilerGeneratedContracts.json.meta",
+      "sha256": "98d446f7b25230f17dfc458419fdec9b07d803a71b3da28a7836deff286027d8",
+      "sizeBytes": 158
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\csc.rsp",
+      "sha256": "c2a947d16c0ba76324f0a96cd405526d8bcd3bd0a281284aca83c3df1007bae0",
+      "sizeBytes": 16
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\csc.rsp.meta",
+      "sha256": "0e098db7bd6ed7a0b2668c8e7d918ccf2ce39907a9ed310ce5e5747e70da59bb",
+      "sizeBytes": 155
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\EArmorPlateCollider.cs",
+      "sha256": "9d82ea1c092d77d6f379e0dd1c91c694d120e4af38f7435279ff3a93ebd92ebf",
+      "sizeBytes": 664
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\EArmorPlateCollider.cs.meta",
+      "sha256": "8d4429856c471ae4001387a74dbf81f797c8a67bf3e0af320b0a46fb9e8b4cfc",
+      "sizeBytes": 59
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\EBodyPart.cs",
+      "sha256": "9e6c02ece391747f97ece94f03bcb6aabf8ec0eed137b8d1d241ecb520897385",
+      "sizeBytes": 316
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\EBodyPart.cs.meta",
+      "sha256": "2c1ca4a02eab18813e86732d1eb4d2eb0d47bbced62988cbf0d2955f5e6cc5b3",
+      "sizeBytes": 59
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\EBodyPartColliderType.cs",
+      "sha256": "a645930a0fe222c55b8372f750431a595ab1e9b8581325b4e6554770f4d9d365",
+      "sizeBytes": 805
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\EBodyPartColliderType.cs.meta",
+      "sha256": "b099d0cdfb3668ba385be41cd3262a17f16d2ee731413ca76d6392bea6d3180b",
+      "sizeBytes": 59
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\EFT.meta",
+      "sha256": "2fef334bdfb1ca4dfb291095d2a453ae52301687007e6bd78d111b5b0282ea35",
+      "sizeBytes": 172
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\EFT\\EDamageType.cs",
+      "sha256": "be372c1c06250ee71ad1d6a3f5991d62a4d02dc59ca1eb10bdfed1082317e45e",
+      "sizeBytes": 1048
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\EFT\\EDamageType.cs.meta",
+      "sha256": "8d99a75e8ed79caa2c91c4ec15064bb5a8780bd84955cb128b29bfa6f2af343c",
+      "sizeBytes": 59
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\EInteraction.cs",
+      "sha256": "f8edf35a6fb30695fc6b02772056b580f2f36bdeb3779c8695e401e91f485cc9",
+      "sizeBytes": 1326
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\EInteraction.cs.meta",
+      "sha256": "8feea370671437644c3b14655758595ab6dc0d21a1e42503feb36d6afd61fbca",
+      "sizeBytes": 59
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\EInteractionStatus.cs",
+      "sha256": "bbf7409979fde3551b42ea6e3e1a2036f6307dc2e0780889b2f84cb8b71dbf14",
+      "sizeBytes": 245
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\EInteractionStatus.cs.meta",
+      "sha256": "7f371014b45cb2fec2113c959e70afd26c87a3613e5415e029352067650d5259",
+      "sizeBytes": 59
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\EPhraseTrigger.cs",
+      "sha256": "9d106f2e8716167240504277b2687f5de9655104017b6442e639f3a6ff5d9361",
+      "sizeBytes": 2468
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\EPhraseTrigger.cs.meta",
+      "sha256": "1bc495291b11c3dad7ced00e4330fc0de1d01abb4208e4ef1e462a398f631d1c",
+      "sizeBytes": 59
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\ETagFilter.cs",
+      "sha256": "798e929fb575d560ba9f2089ab8a71624c19cc8f18f89c25f6da6afce9339b2a",
+      "sizeBytes": 242
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\ETagFilter.cs.meta",
+      "sha256": "95af00b822f67442e1490561f22fef92a803cd84c86c44c65a0989ea81353145",
+      "sizeBytes": 59
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\ETagStatus.cs",
+      "sha256": "74a390d4b11022003afecaed7ac0352ceda1b0ce2034607e258a0b65ea014f3c",
+      "sizeBytes": 640
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\ETagStatus.cs.meta",
+      "sha256": "7aaf866f41dd6bf91edfff79b7a4f4513d3af02b75c7bbddfae38ee450b42e47",
+      "sizeBytes": 59
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\link.xml",
+      "sha256": "ba553e3f092403514d85f8468ed10eeeb1cf7c048c3a48a7e7210519c1995021",
+      "sizeBytes": 329
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\link.xml.meta",
+      "sha256": "417f0c86a6d44cae7ca74ba846527f676e8daaee97044ba65ecd6049e5fd940c",
+      "sizeBytes": 158
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\Microsoft.meta",
+      "sha256": "91cc23d25c854fec0fe3c88581752591524ea49d707fa5e3c0cff7cae874243b",
+      "sizeBytes": 172
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\Microsoft\\CodeAnalysis.meta",
+      "sha256": "9929f5e328b97a22b300ae55e91b300d2304e2ec86fa5d59dddcd140c589259a",
+      "sizeBytes": 172
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\PlayerConstants.cs",
+      "sha256": "fe2c5390d6733d4a8a012de794f16df680cb3be538df30102feb170db711ee96",
+      "sizeBytes": 297
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\PlayerConstants.cs.meta",
+      "sha256": "cc5cde18225359c02fff3e170f681f72fd316acb78e4628bb170fbcf798820cc",
+      "sizeBytes": 59
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\PlayerEnums.asmdef",
+      "sha256": "31739ad5d728fcb71adb54ad6f726dbee980121fc4b507c4a050f6ad7ae2d30d",
+      "sizeBytes": 320
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\PlayerEnums.asmdef.meta",
+      "sha256": "38eccb47e86aed06ae9a266c8289267c8488b881ee7b4e7fe465a991a93f18df",
+      "sizeBytes": 166
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\System.meta",
+      "sha256": "e1b65958987f5a0bd43fbbd87e035330a3741be741d0c96ee39659dacf37fb1f",
+      "sizeBytes": 172
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\System\\Runtime.meta",
+      "sha256": "09bb5e533c3f321718998d98172999d29349097d01ed368428775cd430ba935e",
+      "sizeBytes": 172
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\System\\Runtime\\CompilerServices.meta",
+      "sha256": "828b8f44cbec238ed3ef52beb31162c32971ad6b1fdfc1582599e6e394613a56",
+      "sizeBytes": 172
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\Test-PlayerEnumsSlice.ps1",
+      "sha256": "76eef39f39e34728299acad53d6a6319e64907e8d03e4fe6a06e4f1b667a2dc3",
+      "sizeBytes": 8674
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-player-enums\\Program.cs",
+      "sha256": "f38c38f43c2288f9708e900841be26200cd2b4f6ef1b9df8e0ae09b6b6a46947",
+      "sizeBytes": 287
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-player-enums\\VerifyPlayerEnums.csproj",
+      "sha256": "3a6bf9d97dec7e9f1a5207ad42536742ca179030c8f052c9d03d7f05656ca5b5",
+      "sizeBytes": 628
+    }
+  ],
+  "readerInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\refresh_pool_player_managed_proofs.py",
+      "sha256": "515d67b2d1dc26b2458b221826f1dd3479299761dc18a1d35b662ae18ea10ad2",
+      "sizeBytes": 9195
+    }
+  ],
+  "managedVerification": {
+    "exitCode": 0,
+    "cases": 65678,
+    "contractChecks": 890,
+    "marker": "PLAYER_ENUMS_MANAGED_OK cases=65678",
+    "contractMarker": "PLAYER_ENUMS_CONTRACT_MANAGED_OK checks=890",
+    "log": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed-verification\\managed.log",
+      "sha256": "09112aa0cdb014c989718cd5ed0fa21f6e8976cb5d7f1f6c2509982298c6cf07",
+      "sizeBytes": 82
+    },
+    "includesProbeCodeInAssembly": false,
+    "runnerLog": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\current-managed-validation\\player-runner.log",
+      "sha256": "002d78d56d529bec3102a2c09432acc5fd5a869b2cc35d3136a544363a540c2c",
+      "sizeBytes": 119
+    },
+    "result": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\current-managed-validation\\PlayerEnums\\result.json",
+      "sha256": "1c881d2272fa4dad398bc08a975d6f5b630c3308cf54297363a26e21fa0d709b",
+      "sizeBytes": 10692
+    }
+  },
+  "compiledManagedAssembly": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\current-managed-validation\\PlayerEnums\\PlayerEnums.dll",
+    "sha256": "909296df8e0c9fec8f87171ba5116cf300cb32ef1e4888b3501e5e7ae158ddbf",
+    "sizeBytes": 11264
+  },
+  "verifierAssembly": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\current-managed-validation\\PlayerEnums\\GameAssembly.PlayerEnums.Verification.dll",
+    "sha256": "e6efd846508f12f52716b22e2ee2baf986e5969d21ca964059996c232e4cdb8b",
+    "sizeBytes": 29696
+  },
+  "coverage": {
+    "originalTypesIncludingCompilerModule": 14,
+    "originalMethods": 3,
+    "originalFields": 275,
+    "authoredBehaviorMethod": "CollidersHelper.IsHeadCollider",
+    "compilerPatternConstructors": 2
+  },
+  "formatRevision": {
+    "kind": "current-managed-validation-after-format",
+    "journal": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\formatting\\20261208-075712-4a54265e\\formatting.json",
+      "sha256": "eecddbb13838c90b5053d509f2f162aaa30501cf93148260286bb06032a7a5bd",
+      "sizeBytes": 4482494
+    },
+    "sourceInputChanges": [
+      {
+        "path": "Directory.Build.props",
+        "beforeSnapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\formatting\\20261208-075712-4a54265e\\before\\Directory.Build.props",
+          "sha256": "215adb8ba61f1cf72e7839cb2e16af834bfe1b28d8aef0d694d8e459d189e9ac",
+          "sizeBytes": 502
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+          "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66",
+          "sizeBytes": 543
+        },
+        "verification": "XML element/attribute/text scope matched"
+      },
+      {
+        "path": "src/PlayerEnums/Runtime/EArmorPlateCollider.cs",
+        "beforeSnapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\formatting\\20261208-075712-4a54265e\\before\\src\\PlayerEnums\\Runtime\\EArmorPlateCollider.cs",
+          "sha256": "08aee52f387abc0a1a357965a8ea5f5197b1f0ee5a1f4e2360dccea4a5ac9470",
+          "sizeBytes": 683
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\EArmorPlateCollider.cs",
+          "sha256": "9d82ea1c092d77d6f379e0dd1c91c694d120e4af38f7435279ff3a93ebd92ebf",
+          "sizeBytes": 664
+        },
+        "verification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "src/PlayerEnums/Runtime/EBodyPart.cs",
+        "beforeSnapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\formatting\\20261208-075712-4a54265e\\before\\src\\PlayerEnums\\Runtime\\EBodyPart.cs",
+          "sha256": "6e3b73321c490f6545fdd25daf86b766e031e066a203d2fa9f6f2d2a4cf2b683",
+          "sizeBytes": 330
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\EBodyPart.cs",
+          "sha256": "9e6c02ece391747f97ece94f03bcb6aabf8ec0eed137b8d1d241ecb520897385",
+          "sizeBytes": 316
+        },
+        "verification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "src/PlayerEnums/Runtime/EBodyPartColliderType.cs",
+        "beforeSnapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\formatting\\20261208-075712-4a54265e\\before\\src\\PlayerEnums\\Runtime\\EBodyPartColliderType.cs",
+          "sha256": "621d8dd69e76e1f1418543c02cf884d58d93c68b5822c5a84264a05ae4c13d34",
+          "sizeBytes": 804
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\EBodyPartColliderType.cs",
+          "sha256": "a645930a0fe222c55b8372f750431a595ab1e9b8581325b4e6554770f4d9d365",
+          "sizeBytes": 805
+        },
+        "verification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "src/PlayerEnums/Runtime/EFT/EDamageType.cs",
+        "beforeSnapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\formatting\\20261208-075712-4a54265e\\before\\src\\PlayerEnums\\Runtime\\EFT\\EDamageType.cs",
+          "sha256": "d9c623556126633690d73cd938d9073169d3ef93d08604a58ef537ed3dd10ead",
+          "sizeBytes": 1088
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\EFT\\EDamageType.cs",
+          "sha256": "be372c1c06250ee71ad1d6a3f5991d62a4d02dc59ca1eb10bdfed1082317e45e",
+          "sizeBytes": 1048
+        },
+        "verification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "src/PlayerEnums/Runtime/EInteraction.cs",
+        "beforeSnapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\formatting\\20261208-075712-4a54265e\\before\\src\\PlayerEnums\\Runtime\\EInteraction.cs",
+          "sha256": "6b77c4204e63132c6a319a6c661a0a24dd2eba8313371c77fc8c34cc3f3613f1",
+          "sizeBytes": 1378
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\EInteraction.cs",
+          "sha256": "f8edf35a6fb30695fc6b02772056b580f2f36bdeb3779c8695e401e91f485cc9",
+          "sizeBytes": 1326
+        },
+        "verification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "src/PlayerEnums/Runtime/EInteractionStatus.cs",
+        "beforeSnapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\formatting\\20261208-075712-4a54265e\\before\\src\\PlayerEnums\\Runtime\\EInteractionStatus.cs",
+          "sha256": "6be714f8e1c09042611f0134b23cfe78806a0c7cff17f5591c7262f8bc07ca41",
+          "sizeBytes": 254
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\EInteractionStatus.cs",
+          "sha256": "bbf7409979fde3551b42ea6e3e1a2036f6307dc2e0780889b2f84cb8b71dbf14",
+          "sizeBytes": 245
+        },
+        "verification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "src/PlayerEnums/Runtime/EPhraseTrigger.cs",
+        "beforeSnapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\formatting\\20261208-075712-4a54265e\\before\\src\\PlayerEnums\\Runtime\\EPhraseTrigger.cs",
+          "sha256": "cb25b165b5e7cacbdc5cdaf9f67c0b5d82fedfdea5e8a3d47bb7df98cc92aafe",
+          "sizeBytes": 2586
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\EPhraseTrigger.cs",
+          "sha256": "9d106f2e8716167240504277b2687f5de9655104017b6442e639f3a6ff5d9361",
+          "sizeBytes": 2468
+        },
+        "verification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "src/PlayerEnums/Runtime/ETagFilter.cs",
+        "beforeSnapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\formatting\\20261208-075712-4a54265e\\before\\src\\PlayerEnums\\Runtime\\ETagFilter.cs",
+          "sha256": "df59d21aa06506eed61189d8d52b04317666a086995b3a3985cedb99e788a9bc",
+          "sizeBytes": 251
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\ETagFilter.cs",
+          "sha256": "798e929fb575d560ba9f2089ab8a71624c19cc8f18f89c25f6da6afce9339b2a",
+          "sizeBytes": 242
+        },
+        "verification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "src/PlayerEnums/Runtime/ETagStatus.cs",
+        "beforeSnapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\formatting\\20261208-075712-4a54265e\\before\\src\\PlayerEnums\\Runtime\\ETagStatus.cs",
+          "sha256": "4a6777f2f324611af2859e14b1a44f6269db9fd016757b8d6c2c70fb897260ea",
+          "sizeBytes": 669
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PlayerEnums\\Runtime\\ETagStatus.cs",
+          "sha256": "74a390d4b11022003afecaed7ac0352ceda1b0ce2034607e258a0b65ea014f3c",
+          "sizeBytes": 640
+        },
+        "verification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "tools/verify-player-enums/VerifyPlayerEnums.csproj",
+        "beforeSnapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\formatting\\20261208-075712-4a54265e\\before\\tools\\verify-player-enums\\VerifyPlayerEnums.csproj",
+          "sha256": "79a639b9c5644cc127e07090bd744c11190ecaa8d78d1bb9e13778ad69fcf80d",
+          "sizeBytes": 643
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-player-enums\\VerifyPlayerEnums.csproj",
+          "sha256": "3a6bf9d97dec7e9f1a5207ad42536742ca179030c8f052c9d03d7f05656ca5b5",
+          "sizeBytes": 628
+        },
+        "verification": "XML element/attribute/text scope matched"
+      }
+    ],
+    "historicalNativeSourceInputsRewritten": false,
+    "compiledPrePostIlEquivalence": "not claimed by this current-only report; declaration and native-byte interpretation checks reran."
+  },
+  "executionBoundary": {
+    "originalGameExecuted": false,
+    "originalNativeFunctionCalled": false,
+    "nativeBytesExecutedAsCode": false,
+    "reconstructedManagedCodeExecuted": true
+  },
+  "limitations": [
+    "The native fixture is interpreted as instructions, not executed on a CPU.",
+    "The 65536 pseudo-random cases are sampled, not exhaustive int32 enumeration.",
+    "The managed verifier references the real PlayerEnums library project. Its .NET host is separate from Unity IL2CPP execution.",
+    "This run does not establish existing-client DLL/metadata compatibility.",
+    "Historical IL2CPP/client proof statuses are not newly established by this managed rerun."
+  ]
+}

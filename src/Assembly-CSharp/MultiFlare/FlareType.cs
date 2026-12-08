@@ -9,12 +9,15 @@ namespace MultiFlare;
 [Token(Token = "0x2000F40")]
 public enum FlareType
 {
-	[Token(Token = "0x4005F1C")]
-	Normal,
-	[Token(Token = "0x4005F1D")]
-	OffScreen,
-	[Token(Token = "0x4005F1E")]
-	Noise,
-	[Token(Token = "0x4005F1F")]
-	FlashLight
+    [Token(Token = "0x4005F1C")]
+    Normal,
+
+    [Token(Token = "0x4005F1D")]
+    OffScreen,
+
+    [Token(Token = "0x4005F1E")]
+    Noise,
+
+    [Token(Token = "0x4005F1F")]
+    FlashLight,
 }

@@ -10,11 +10,11 @@ namespace EFT;
 [Token(Token = "0x20018F1")]
 public struct LighthouseTraderZoneData
 {
-	[Token(Token = "0x40093E6")]
-	[FieldOffset(Offset = "0x0")]
-	public LighthouseTraderZonePlayerData[] AllowedPlayers;
+    [Token(Token = "0x40093E6")]
+    [FieldOffset(Offset = "0x0")]
+    public LighthouseTraderZonePlayerData[] AllowedPlayers;
 
-	[Token(Token = "0x40093E7")]
-	[FieldOffset(Offset = "0x8")]
-	public LighthouseTraderZonePlayerData[] UnallowedPlayers;
+    [Token(Token = "0x40093E7")]
+    [FieldOffset(Offset = "0x8")]
+    public LighthouseTraderZonePlayerData[] UnallowedPlayers;
 }

@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.HealthSystem;
 
 [Token(Token = "0x2002CC0")]
-public interface IHalloweenBuff : IHealthEffect
-{
-}
+public interface IHalloweenBuff : IHealthEffect { }

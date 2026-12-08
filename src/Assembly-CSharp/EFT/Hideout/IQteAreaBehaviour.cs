@@ -10,6 +10,6 @@ namespace EFT.Hideout;
 [Token(Token = "0x20025B3")]
 public interface IQteAreaBehaviour
 {
-	[Token(Token = "0x600ED49")]
-	void StartQte(HideoutPlayerOwner owner, QteHandleData type);
+    [Token(Token = "0x600ED49")]
+    void StartQte(HideoutPlayerOwner owner, QteHandleData type);
 }

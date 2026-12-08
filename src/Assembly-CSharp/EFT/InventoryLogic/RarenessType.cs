@@ -9,8 +9,9 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002FC1")]
 public enum RarenessType
 {
-	[Token(Token = "0x400FB02")]
-	Common,
-	[Token(Token = "0x400FB03")]
-	Rare
+    [Token(Token = "0x400FB02")]
+    Common,
+
+    [Token(Token = "0x400FB03")]
+    Rare,
 }

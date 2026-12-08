@@ -9,10 +9,12 @@ namespace EFT.Settings.Graphics;
 [Token(Token = "0x200229D")]
 public enum ENvidiaReflexMode
 {
-	[Token(Token = "0x400C715")]
-	Off,
-	[Token(Token = "0x400C716")]
-	On,
-	[Token(Token = "0x400C717")]
-	OnAndBoost
+    [Token(Token = "0x400C715")]
+    Off,
+
+    [Token(Token = "0x400C716")]
+    On,
+
+    [Token(Token = "0x400C717")]
+    OnAndBoost,
 }

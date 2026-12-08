@@ -9,8 +9,9 @@ namespace EFT.SynchronizableObjects;
 [Token(Token = "0x20027D9")]
 public enum ESynchronizableObjectState
 {
-	[Token(Token = "0x400DEDB")]
-	Active,
-	[Token(Token = "0x400DEDC")]
-	Static
+    [Token(Token = "0x400DEDB")]
+    Active,
+
+    [Token(Token = "0x400DEDC")]
+    Static,
 }

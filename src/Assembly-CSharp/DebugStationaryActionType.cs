@@ -7,12 +7,15 @@ using Il2CppDummyDll;
 [Token(Token = "0x20001F9")]
 public enum DebugStationaryActionType
 {
-	[Token(Token = "0x40009A4")]
-	goToStationary,
-	[Token(Token = "0x40009A5")]
-	shootFromStationary,
-	[Token(Token = "0x40009A6")]
-	goToPoint,
-	[Token(Token = "0x40009A7")]
-	stay
+    [Token(Token = "0x40009A4")]
+    goToStationary,
+
+    [Token(Token = "0x40009A5")]
+    shootFromStationary,
+
+    [Token(Token = "0x40009A6")]
+    goToPoint,
+
+    [Token(Token = "0x40009A7")]
+    stay,
 }

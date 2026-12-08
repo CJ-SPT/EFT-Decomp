@@ -10,30 +10,30 @@ namespace EFT.Vaulting.Models;
 [Token(Token = "0x20028A2")]
 public interface IGridPointsModel
 {
-	[Token(Token = "0x17002648")]
-	List<VaultingPoint> ForwardWorldHitPoints
-	{
-		[Token(Token = "0x600FF5B")]
-		get;
-	}
+    [Token(Token = "0x17002648")]
+    List<VaultingPoint> ForwardWorldHitPoints
+    {
+        [Token(Token = "0x600FF5B")]
+        get;
+    }
 
-	[Token(Token = "0x17002649")]
-	List<VaultingPoint> VerticalWorldHitPoints
-	{
-		[Token(Token = "0x600FF5C")]
-		get;
-	}
+    [Token(Token = "0x17002649")]
+    List<VaultingPoint> VerticalWorldHitPoints
+    {
+        [Token(Token = "0x600FF5C")]
+        get;
+    }
 
-	[Token(Token = "0x1700264A")]
-	List<VaultingPoint> AllWorldHitPoints
-	{
-		[Token(Token = "0x600FF5D")]
-		get;
-	}
+    [Token(Token = "0x1700264A")]
+    List<VaultingPoint> AllWorldHitPoints
+    {
+        [Token(Token = "0x600FF5D")]
+        get;
+    }
 
-	[Token(Token = "0x600FF5E")]
-	void RecalculateGrid(IGridSettingsDataTransferModel data);
+    [Token(Token = "0x600FF5E")]
+    void RecalculateGrid(IGridSettingsDataTransferModel data);
 
-	[Token(Token = "0x600FF5F")]
-	void CalculateHitPoints();
+    [Token(Token = "0x600FF5F")]
+    void CalculateHitPoints();
 }

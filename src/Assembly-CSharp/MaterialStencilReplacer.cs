@@ -10,19 +10,19 @@ using UnityEngine;
 [Token(Token = "0x2000D41")]
 public class MaterialStencilReplacer : MonoBehaviour
 {
-	[Token(Token = "0x4004EC5")]
-	[FieldOffset(Offset = "0x20")]
-	[HideInInspector]
-	public int StencilType;
+    [Token(Token = "0x4004EC5")]
+    [FieldOffset(Offset = "0x20")]
+    [HideInInspector]
+    public int StencilType;
 
-	[Token(Token = "0x4004EC6")]
-	[FieldOffset(Offset = "0x24")]
-	public SearchOption SearchOption;
+    [Token(Token = "0x4004EC6")]
+    [FieldOffset(Offset = "0x24")]
+    public SearchOption SearchOption;
 
-	[Token(Token = "0x6005A98")]
-	[Address(RVA = "0xE4B570", Offset = "0xE49F70", VA = "0x180E4B570")]
-	public MaterialStencilReplacer()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06005A98 token=0x6005A98 RVA=0xE4B570");
-	}
+    [Token(Token = "0x6005A98")]
+    [Address(RVA = "0xE4B570", Offset = "0xE49F70", VA = "0x180E4B570")]
+    public MaterialStencilReplacer()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06005A98 token=0x6005A98 RVA=0xE4B570");
+    }
 }

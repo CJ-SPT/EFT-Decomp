@@ -9,13 +9,13 @@ namespace EFT.HealthSystem;
 [Token(Token = "0x2002C9C")]
 public interface IStackableFromDifferentTemplates
 {
-	[Token(Token = "0x17002AA5")]
-	string ItemTemplateId
-	{
-		[Token(Token = "0x6011597")]
-		get;
-	}
+    [Token(Token = "0x17002AA5")]
+    string ItemTemplateId
+    {
+        [Token(Token = "0x6011597")]
+        get;
+    }
 
-	[Token(Token = "0x6011598")]
-	void UpdateWithSameOne(float strength);
+    [Token(Token = "0x6011598")]
+    void UpdateWithSameOne(float strength);
 }

@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000137")]
 public enum CoverLevel
 {
-	[Token(Token = "0x400073A")]
-	Stay,
-	[Token(Token = "0x400073B")]
-	Sit,
-	[Token(Token = "0x400073C")]
-	Lay
+    [Token(Token = "0x400073A")]
+    Stay,
+
+    [Token(Token = "0x400073B")]
+    Sit,
+
+    [Token(Token = "0x400073C")]
+    Lay,
 }

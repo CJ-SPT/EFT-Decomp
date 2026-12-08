@@ -10,15 +10,15 @@ namespace Comfort.Net;
 [Token(Token = "0x2000005")]
 public interface IClient : IPeer
 {
-	[Token(Token = "0x6000021")]
-	void Connect(string connectionPoint, string clientId, string versionId);
+    [Token(Token = "0x6000021")]
+    void Connect(string connectionPoint, string clientId, string versionId);
 
-	[Token(Token = "0x6000022")]
-	void Connect(string connectionPoint, string clientId, string versionId, TimeSpan connectTimeout, TimeSpan reconnectTimeout);
+    [Token(Token = "0x6000022")]
+    void Connect(string connectionPoint, string clientId, string versionId, TimeSpan connectTimeout, TimeSpan reconnectTimeout);
 
-	[Token(Token = "0x6000023")]
-	void Reconnect();
+    [Token(Token = "0x6000023")]
+    void Reconnect();
 
-	[Token(Token = "0x6000024")]
-	void Disconnect();
+    [Token(Token = "0x6000024")]
+    void Disconnect();
 }

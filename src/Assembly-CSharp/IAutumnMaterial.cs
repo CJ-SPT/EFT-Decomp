@@ -5,6 +5,4 @@
 using Il2CppDummyDll;
 
 [Token(Token = "0x2000C25")]
-public interface IAutumnMaterial : ISeasonMaterial
-{
-}
+public interface IAutumnMaterial : ISeasonMaterial { }

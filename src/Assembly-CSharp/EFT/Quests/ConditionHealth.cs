@@ -12,10 +12,10 @@ namespace EFT.Quests;
 [Obfuscation(Exclude = true)]
 public sealed class ConditionHealth : Condition
 {
-	[Token(Token = "0x6019061")]
-	[Address(RVA = "0x19D0F40", Offset = "0x19CF940", VA = "0x1819D0F40")]
-	public ConditionHealth()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06019061 token=0x6019061 RVA=0x19D0F40");
-	}
+    [Token(Token = "0x6019061")]
+    [Address(RVA = "0x19D0F40", Offset = "0x19CF940", VA = "0x1819D0F40")]
+    public ConditionHealth()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06019061 token=0x6019061 RVA=0x19D0F40");
+    }
 }

@@ -7,6 +7,6 @@ using Il2CppDummyDll;
 [Token(Token = "0x200060E")]
 public interface IAITaskUpdatable
 {
-	[Token(Token = "0x6002EB6")]
-	void AIPeriodicUpdate(float deltaTime);
+    [Token(Token = "0x6002EB6")]
+    void AIPeriodicUpdate(float deltaTime);
 }

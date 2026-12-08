@@ -11,10 +11,12 @@ namespace RootMotion;
 [Token(Token = "0x20014A8")]
 public enum Axis
 {
-	[Token(Token = "0x4007D76")]
-	X,
-	[Token(Token = "0x4007D77")]
-	Y,
-	[Token(Token = "0x4007D78")]
-	Z
+    [Token(Token = "0x4007D76")]
+    X,
+
+    [Token(Token = "0x4007D77")]
+    Y,
+
+    [Token(Token = "0x4007D78")]
+    Z,
 }

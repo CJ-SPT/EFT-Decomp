@@ -10,10 +10,10 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002E8B")]
 public class ForegripTemplate : FunctionalModTemplate
 {
-	[Token(Token = "0x6011DC5")]
-	[Address(RVA = "0x1099E60", Offset = "0x1098860", VA = "0x181099E60")]
-	public ForegripTemplate()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06011DC5 token=0x6011DC5 RVA=0x1099E60");
-	}
+    [Token(Token = "0x6011DC5")]
+    [Address(RVA = "0x1099E60", Offset = "0x1098860", VA = "0x181099E60")]
+    public ForegripTemplate()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06011DC5 token=0x6011DC5 RVA=0x1099E60");
+    }
 }

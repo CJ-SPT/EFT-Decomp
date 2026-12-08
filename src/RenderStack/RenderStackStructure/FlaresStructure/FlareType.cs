@@ -9,12 +9,15 @@ namespace RenderStackStructure.FlaresStructure;
 [Token(Token = "0x200028A")]
 public enum FlareType
 {
-	[Token(Token = "0x400113B")]
-	Normal,
-	[Token(Token = "0x400113C")]
-	OffScreen,
-	[Token(Token = "0x400113D")]
-	Noise,
-	[Token(Token = "0x400113E")]
-	FlashLight
+    [Token(Token = "0x400113B")]
+    Normal,
+
+    [Token(Token = "0x400113C")]
+    OffScreen,
+
+    [Token(Token = "0x400113D")]
+    Noise,
+
+    [Token(Token = "0x400113E")]
+    FlashLight,
 }

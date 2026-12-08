@@ -8,6 +8,6 @@ using UnityEngine;
 [Token(Token = "0x2000DCB")]
 public interface IFumeEmitter
 {
-	[Token(Token = "0x6005E17")]
-	void Emit(Vector3 position, Vector3 velocity, float size, float lifetime, Color32 color);
+    [Token(Token = "0x6005E17")]
+    void Emit(Vector3 position, Vector3 velocity, float size, float lifetime, Color32 color);
 }

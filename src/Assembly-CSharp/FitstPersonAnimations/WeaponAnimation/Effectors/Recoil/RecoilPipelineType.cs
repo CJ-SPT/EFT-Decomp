@@ -9,8 +9,9 @@ namespace FitstPersonAnimations.WeaponAnimation.Effectors.Recoil;
 [Token(Token = "0x200101B")]
 public enum RecoilPipelineType
 {
-	[Token(Token = "0x400644D")]
-	Old,
-	[Token(Token = "0x400644E")]
-	New
+    [Token(Token = "0x400644D")]
+    Old,
+
+    [Token(Token = "0x400644E")]
+    New,
 }

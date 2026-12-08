@@ -8,10 +8,10 @@ using Il2CppDummyDll;
 [Token(Token = "0x20005B1")]
 public class BotBossGroups
 {
-	[Token(Token = "0x6002A60")]
-	[Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
-	public BotBossGroups()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06002A60 token=0x6002A60 RVA=0x6C2000");
-	}
+    [Token(Token = "0x6002A60")]
+    [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
+    public BotBossGroups()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06002A60 token=0x6002A60 RVA=0x6C2000");
+    }
 }

@@ -9,22 +9,30 @@ namespace CommonAssets.Scripts.Audio;
 [Token(Token = "0x2001602")]
 public enum EAudioFadeType
 {
-	[Token(Token = "0x4008434")]
-	Linear,
-	[Token(Token = "0x4008435")]
-	EaseIn,
-	[Token(Token = "0x4008436")]
-	EaseOut,
-	[Token(Token = "0x4008437")]
-	EaseInOut,
-	[Token(Token = "0x4008438")]
-	Exponential,
-	[Token(Token = "0x4008439")]
-	InverseExponential,
-	[Token(Token = "0x400843A")]
-	Logarithmic,
-	[Token(Token = "0x400843B")]
-	SmoothStep,
-	[Token(Token = "0x400843C")]
-	Logistic
+    [Token(Token = "0x4008434")]
+    Linear,
+
+    [Token(Token = "0x4008435")]
+    EaseIn,
+
+    [Token(Token = "0x4008436")]
+    EaseOut,
+
+    [Token(Token = "0x4008437")]
+    EaseInOut,
+
+    [Token(Token = "0x4008438")]
+    Exponential,
+
+    [Token(Token = "0x4008439")]
+    InverseExponential,
+
+    [Token(Token = "0x400843A")]
+    Logarithmic,
+
+    [Token(Token = "0x400843B")]
+    SmoothStep,
+
+    [Token(Token = "0x400843C")]
+    Logistic,
 }

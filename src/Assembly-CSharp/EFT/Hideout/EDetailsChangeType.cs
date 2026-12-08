@@ -9,10 +9,12 @@ namespace EFT.Hideout;
 [Token(Token = "0x20025D9")]
 public enum EDetailsChangeType
 {
-	[Token(Token = "0x400D499")]
-	Added,
-	[Token(Token = "0x400D49A")]
-	Removed,
-	[Token(Token = "0x400D49B")]
-	Changed
+    [Token(Token = "0x400D499")]
+    Added,
+
+    [Token(Token = "0x400D49A")]
+    Removed,
+
+    [Token(Token = "0x400D49B")]
+    Changed,
 }

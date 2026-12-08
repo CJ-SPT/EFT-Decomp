@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace Koenigz.PerfectCulling.EFT;
 
 [Token(Token = "0x20012D7")]
-public static class LightVolumeGenerator
-{
-}
+public static class LightVolumeGenerator { }

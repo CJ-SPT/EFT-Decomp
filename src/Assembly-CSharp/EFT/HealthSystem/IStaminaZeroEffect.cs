@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.HealthSystem;
 
 [Token(Token = "0x2002CC2")]
-public interface IStaminaZeroEffect : IHealthEffect, IInitializable
-{
-}
+public interface IStaminaZeroEffect : IHealthEffect, IInitializable { }

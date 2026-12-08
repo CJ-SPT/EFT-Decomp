@@ -7,6 +7,6 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000B0B")]
 public interface IPlaybackStrategySelector
 {
-	[Token(Token = "0x6004E1E")]
-	IFirePlaybackStrategy Resolve(in ShooterPlaybackContext playbackContext, int shotsCount);
+    [Token(Token = "0x6004E1E")]
+    IFirePlaybackStrategy Resolve(in ShooterPlaybackContext playbackContext, int shotsCount);
 }

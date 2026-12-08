@@ -9,8 +9,9 @@ namespace EFT.WboitSmoke;
 [Token(Token = "0x2002214")]
 public enum EParticleMotionMode
 {
-	[Token(Token = "0x400C3D9")]
-	Synchronized,
-	[Token(Token = "0x400C3DA")]
-	RandomById
+    [Token(Token = "0x400C3D9")]
+    Synchronized,
+
+    [Token(Token = "0x400C3DA")]
+    RandomById,
 }

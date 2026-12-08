@@ -10,9 +10,9 @@ namespace ChartAndGraph;
 [Token(Token = "0x2001685")]
 public interface IInternalSettings
 {
-	[Token(Token = "0x1400017E")]
-	event EventHandler InternalOnDataUpdate;
+    [Token(Token = "0x1400017E")]
+    event EventHandler InternalOnDataUpdate;
 
-	[Token(Token = "0x1400017F")]
-	event EventHandler InternalOnDataChanged;
+    [Token(Token = "0x1400017F")]
+    event EventHandler InternalOnDataChanged;
 }

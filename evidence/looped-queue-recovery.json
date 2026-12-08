@@ -50,13 +50,13 @@
   "sourceInputs": [
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\LoopedQueue\\LoopedQueue.cs",
-      "bytes": 4441,
-      "sha256": "42e00706c4fa5c0701725991e120ebd5ccf1ecfb33c51eeb621e3246008a42c4"
+      "bytes": 4449,
+      "sha256": "7f89715b3dec1fde2c44910ee867ce768f4e52a258da068c3ac3e737c014c364"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\LoopedQueue\\LoopedQueue.csproj",
-      "bytes": 1130,
-      "sha256": "e633120fdee3831179b9ed2fcd1f16a4209f99c486cdd854a8530cc80a10d828"
+      "bytes": 1103,
+      "sha256": "3f762db841f8d20e8a9477732bad5f8b4234efa61fc6b47b572acb00f4a3170a"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\LoopedQueue\\Runtime\\AssemblyContracts.cs",
@@ -65,35 +65,35 @@
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\LoopedQueue\\Properties\\AssemblyInfo.cs",
-      "bytes": 64,
-      "sha256": "6eefe36d08fda22da4c9aef5935aede926a5377fb9cf9d23dad9385dad71c9bc"
+      "bytes": 65,
+      "sha256": "b220332e34997a9ca0277638e412b4d728cf6d333ffb1a10d564e0ff690b67dc"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-looped-queue\\VerifyLoopedQueue.csproj",
-      "bytes": 519,
-      "sha256": "670ede7f33d7c8737b13366081c02e2c184283eb3d25d43adafb2d0422befb51"
+      "bytes": 506,
+      "sha256": "22c02f8d7b471b51d98b046b55b93f266afb8e2f00e81b1f9ab0e48f2a7aacde"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-looped-queue\\Program.cs",
-      "bytes": 12649,
-      "sha256": "2216ae42ef791e109bec29697c47fa722fd139445943f9b284ca90c6f141550a"
+      "bytes": 15362,
+      "sha256": "f729b9fc81ef1f8292992e348a670e5343a79a63bf58bcfd460537c2173d3c00"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-looped-queue\\DependencyFixtures.cs",
-      "bytes": 637,
-      "sha256": "17b1480dca1f37d98e61b9f7ab3e51782ec4eb9a63fdc55a31637c06dfd31d8d"
+      "bytes": 662,
+      "sha256": "9627be95b0881465f2be1d828ac37c16b32c6f9f58b5513edeb33e9d0de43139"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
-      "bytes": 502,
-      "sha256": "215adb8ba61f1cf72e7839cb2e16af834bfe1b28d8aef0d694d8e459d189e9ac"
+      "bytes": 543,
+      "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66"
     }
   ],
   "readerInputs": [
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_looped_queue_recovery.py",
-      "bytes": 11780,
-      "sha256": "a7748777d9253ec89eee70b6aa8702531dda2c928b347ad90a1de0e8ee517573"
+      "bytes": 12378,
+      "sha256": "9c76f76bf7deabdab70f59c574d0b5814f62d802d9943fc31f72507480e9ee04"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_looped_queue.py",
@@ -109,6 +109,11 @@
       "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Mono.Cecil.dll",
       "bytes": 361472,
       "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\recovery_format_provenance.py",
+      "bytes": 5880,
+      "sha256": "3f9a2fdeae0ccfbe84bea46015af79e5ac2206a6ce7e04d2538b7930175daa55"
     }
   ],
   "methods": [
@@ -397,13 +402,13 @@
     },
     "buildLog": {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\looped-queue\\final\\managed-build.log",
-      "bytes": 283,
-      "sha256": "6003dc72b0efa66ed0b34c875714188aaa7289cc6fa65068c8348cccdcbda4f6"
+      "bytes": 337,
+      "sha256": "6eff6a73cbe59862fecb42af2a721f78b0bcbbb08d0b1d0965925ef9b9a4c1bf"
     },
     "artifactSnapshot": {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\looped-queue\\final\\managed\\LoopedQueue.dll",
       "bytes": 6144,
-      "sha256": "fae8bd2b260d263400e2b85abbe89a60a81c116c7d10b1c6cfd36cd2c125a832"
+      "sha256": "f735b89c43bc46cfed1261144dd7b30a3065a989ea82ccf54f1b06bb1aeedc92"
     },
     "scope": "Actual recovered source is linked into an isolated verifier with test-only ObjectPool/Debug shapes. Actual library separately compiles against original DLL API references; dummy DLL bodies are not executed.",
     "cases": [
@@ -460,5 +465,332 @@
     "Test dependency shapes record virtual pool and logging interactions; they are not recovered implementations of external DLLs.",
     "Original physical filenames/compiler inputs and native instruction scheduling/addresses are not reconstructed.",
     "Framework Array semantics and allocation failures remain delegated to the target framework. No thread-safety or added input validation is introduced."
-  ]
+  ],
+  "formatRevision": {
+    "kind": "format-only-current-proof-refresh",
+    "journal": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\formatting\\20261208-075712-4a54265e\\formatting.json",
+      "sha256": "eecddbb13838c90b5053d509f2f162aaa30501cf93148260286bb06032a7a5bd",
+      "sizeBytes": 4482494
+    },
+    "previousReport": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\looped-queue-recovery\\1d2e66bcc5df6f8ac6c0bdeca2279c1f28486df9ffc78b17c3b0774d401649ac\\report.json",
+      "sha256": "1d2e66bcc5df6f8ac6c0bdeca2279c1f28486df9ffc78b17c3b0774d401649ac",
+      "sizeBytes": 18820
+    },
+    "previousReportOriginalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\looped-queue-recovery.json",
+    "sourceInputChanges": [
+      {
+        "path": "src/LoopedQueue/LoopedQueue.cs",
+        "before": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\LoopedQueue\\LoopedQueue.cs",
+          "bytes": 4441,
+          "sha256": "42e00706c4fa5c0701725991e120ebd5ccf1ecfb33c51eeb621e3246008a42c4"
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\LoopedQueue\\LoopedQueue.cs",
+          "sha256": "7f89715b3dec1fde2c44910ee867ce768f4e52a258da068c3ac3e737c014c364",
+          "sizeBytes": 4449
+        },
+        "formatVerification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "src/LoopedQueue/LoopedQueue.csproj",
+        "before": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\LoopedQueue\\LoopedQueue.csproj",
+          "bytes": 1130,
+          "sha256": "e633120fdee3831179b9ed2fcd1f16a4209f99c486cdd854a8530cc80a10d828"
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\LoopedQueue\\LoopedQueue.csproj",
+          "sha256": "3f762db841f8d20e8a9477732bad5f8b4234efa61fc6b47b572acb00f4a3170a",
+          "sizeBytes": 1103
+        },
+        "formatVerification": "XML element/attribute/text scope matched"
+      },
+      {
+        "path": "src/LoopedQueue/Properties/AssemblyInfo.cs",
+        "before": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\LoopedQueue\\Properties\\AssemblyInfo.cs",
+          "bytes": 64,
+          "sha256": "6eefe36d08fda22da4c9aef5935aede926a5377fb9cf9d23dad9385dad71c9bc"
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\LoopedQueue\\Properties\\AssemblyInfo.cs",
+          "sha256": "b220332e34997a9ca0277638e412b4d728cf6d333ffb1a10d564e0ff690b67dc",
+          "sizeBytes": 65
+        },
+        "formatVerification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "tools/verify-looped-queue/VerifyLoopedQueue.csproj",
+        "before": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-looped-queue\\VerifyLoopedQueue.csproj",
+          "bytes": 519,
+          "sha256": "670ede7f33d7c8737b13366081c02e2c184283eb3d25d43adafb2d0422befb51"
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-looped-queue\\VerifyLoopedQueue.csproj",
+          "sha256": "22c02f8d7b471b51d98b046b55b93f266afb8e2f00e81b1f9ab0e48f2a7aacde",
+          "sizeBytes": 506
+        },
+        "formatVerification": "XML element/attribute/text scope matched"
+      },
+      {
+        "path": "tools/verify-looped-queue/Program.cs",
+        "before": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-looped-queue\\Program.cs",
+          "bytes": 12649,
+          "sha256": "2216ae42ef791e109bec29697c47fa722fd139445943f9b284ca90c6f141550a"
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-looped-queue\\Program.cs",
+          "sha256": "f729b9fc81ef1f8292992e348a670e5343a79a63bf58bcfd460537c2173d3c00",
+          "sizeBytes": 15362
+        },
+        "formatVerification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "tools/verify-looped-queue/DependencyFixtures.cs",
+        "before": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-looped-queue\\DependencyFixtures.cs",
+          "bytes": 637,
+          "sha256": "17b1480dca1f37d98e61b9f7ab3e51782ec4eb9a63fdc55a31637c06dfd31d8d"
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-looped-queue\\DependencyFixtures.cs",
+          "sha256": "9627be95b0881465f2be1d828ac37c16b32c6f9f58b5513edeb33e9d0de43139",
+          "sizeBytes": 662
+        },
+        "formatVerification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "Directory.Build.props",
+        "before": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+          "bytes": 502,
+          "sha256": "215adb8ba61f1cf72e7839cb2e16af834bfe1b28d8aef0d694d8e459d189e9ac"
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+          "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66",
+          "sizeBytes": 543
+        },
+        "formatVerification": "XML element/attribute/text scope matched"
+      }
+    ],
+    "archivedInputsAndOutputs": [
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\looped-queue-native.json",
+          "bytes": 63404,
+          "sha256": "d49fa4718a8b99eb858347a089a3306c0cf052ed96ec712da1eb47329852aa9c"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\looped-queue-recovery\\1d2e66bcc5df6f8ac6c0bdeca2279c1f28486df9ffc78b17c3b0774d401649ac\\files\\evidence\\looped-queue-native.json",
+          "sha256": "d49fa4718a8b99eb858347a089a3306c0cf052ed96ec712da1eb47329852aa9c",
+          "sizeBytes": 63404
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\LoopedQueue\\LoopedQueue.cs",
+          "bytes": 4441,
+          "sha256": "42e00706c4fa5c0701725991e120ebd5ccf1ecfb33c51eeb621e3246008a42c4"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\looped-queue-recovery\\1d2e66bcc5df6f8ac6c0bdeca2279c1f28486df9ffc78b17c3b0774d401649ac\\files\\src\\LoopedQueue\\LoopedQueue.cs",
+          "sha256": "42e00706c4fa5c0701725991e120ebd5ccf1ecfb33c51eeb621e3246008a42c4",
+          "sizeBytes": 4441
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\LoopedQueue\\LoopedQueue.csproj",
+          "bytes": 1130,
+          "sha256": "e633120fdee3831179b9ed2fcd1f16a4209f99c486cdd854a8530cc80a10d828"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\looped-queue-recovery\\1d2e66bcc5df6f8ac6c0bdeca2279c1f28486df9ffc78b17c3b0774d401649ac\\files\\src\\LoopedQueue\\LoopedQueue.csproj",
+          "sha256": "e633120fdee3831179b9ed2fcd1f16a4209f99c486cdd854a8530cc80a10d828",
+          "sizeBytes": 1130
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\LoopedQueue\\Runtime\\AssemblyContracts.cs",
+          "bytes": 384,
+          "sha256": "6a1a288d2a90eeaf482d5c622422939ac35660ec5a99bda86efe4ea666a2ebb6"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\looped-queue-recovery\\1d2e66bcc5df6f8ac6c0bdeca2279c1f28486df9ffc78b17c3b0774d401649ac\\files\\src\\LoopedQueue\\Runtime\\AssemblyContracts.cs",
+          "sha256": "6a1a288d2a90eeaf482d5c622422939ac35660ec5a99bda86efe4ea666a2ebb6",
+          "sizeBytes": 384
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\LoopedQueue\\Properties\\AssemblyInfo.cs",
+          "bytes": 64,
+          "sha256": "6eefe36d08fda22da4c9aef5935aede926a5377fb9cf9d23dad9385dad71c9bc"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\looped-queue-recovery\\1d2e66bcc5df6f8ac6c0bdeca2279c1f28486df9ffc78b17c3b0774d401649ac\\files\\src\\LoopedQueue\\Properties\\AssemblyInfo.cs",
+          "sha256": "6eefe36d08fda22da4c9aef5935aede926a5377fb9cf9d23dad9385dad71c9bc",
+          "sizeBytes": 64
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-looped-queue\\VerifyLoopedQueue.csproj",
+          "bytes": 519,
+          "sha256": "670ede7f33d7c8737b13366081c02e2c184283eb3d25d43adafb2d0422befb51"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\looped-queue-recovery\\1d2e66bcc5df6f8ac6c0bdeca2279c1f28486df9ffc78b17c3b0774d401649ac\\files\\tools\\verify-looped-queue\\VerifyLoopedQueue.csproj",
+          "sha256": "670ede7f33d7c8737b13366081c02e2c184283eb3d25d43adafb2d0422befb51",
+          "sizeBytes": 519
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-looped-queue\\Program.cs",
+          "bytes": 12649,
+          "sha256": "2216ae42ef791e109bec29697c47fa722fd139445943f9b284ca90c6f141550a"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\looped-queue-recovery\\1d2e66bcc5df6f8ac6c0bdeca2279c1f28486df9ffc78b17c3b0774d401649ac\\files\\tools\\verify-looped-queue\\Program.cs",
+          "sha256": "2216ae42ef791e109bec29697c47fa722fd139445943f9b284ca90c6f141550a",
+          "sizeBytes": 12649
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-looped-queue\\DependencyFixtures.cs",
+          "bytes": 637,
+          "sha256": "17b1480dca1f37d98e61b9f7ab3e51782ec4eb9a63fdc55a31637c06dfd31d8d"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\looped-queue-recovery\\1d2e66bcc5df6f8ac6c0bdeca2279c1f28486df9ffc78b17c3b0774d401649ac\\files\\tools\\verify-looped-queue\\DependencyFixtures.cs",
+          "sha256": "17b1480dca1f37d98e61b9f7ab3e51782ec4eb9a63fdc55a31637c06dfd31d8d",
+          "sizeBytes": 637
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+          "bytes": 502,
+          "sha256": "215adb8ba61f1cf72e7839cb2e16af834bfe1b28d8aef0d694d8e459d189e9ac"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\looped-queue-recovery\\1d2e66bcc5df6f8ac6c0bdeca2279c1f28486df9ffc78b17c3b0774d401649ac\\files\\Directory.Build.props",
+          "sha256": "215adb8ba61f1cf72e7839cb2e16af834bfe1b28d8aef0d694d8e459d189e9ac",
+          "sizeBytes": 502
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_looped_queue_recovery.py",
+          "bytes": 11780,
+          "sha256": "a7748777d9253ec89eee70b6aa8702531dda2c928b347ad90a1de0e8ee517573"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\looped-queue-recovery\\1d2e66bcc5df6f8ac6c0bdeca2279c1f28486df9ffc78b17c3b0774d401649ac\\files\\tools\\inspect_looped_queue_recovery.py",
+          "sha256": "a7748777d9253ec89eee70b6aa8702531dda2c928b347ad90a1de0e8ee517573",
+          "sizeBytes": 11780
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_looped_queue.py",
+          "bytes": 9500,
+          "sha256": "502f36dcf1256d273e00453c256604fc9df69a4dadb140d815c889202c9154f4"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\looped-queue-recovery\\1d2e66bcc5df6f8ac6c0bdeca2279c1f28486df9ffc78b17c3b0774d401649ac\\files\\tools\\inspect_looped_queue.py",
+          "sha256": "502f36dcf1256d273e00453c256604fc9df69a4dadb140d815c889202c9154f4",
+          "sizeBytes": 9500
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_item_types.py",
+          "bytes": 18877,
+          "sha256": "4b76489e96714c6a69d0f4d020ac3aa34b086ff1824f03e6de1943cc90622ea9"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\looped-queue-recovery\\1d2e66bcc5df6f8ac6c0bdeca2279c1f28486df9ffc78b17c3b0774d401649ac\\files\\tools\\inspect_item_types.py",
+          "sha256": "4b76489e96714c6a69d0f4d020ac3aa34b086ff1824f03e6de1943cc90622ea9",
+          "sizeBytes": 18877
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\looped-queue\\final\\managed-verification.log",
+          "bytes": 37,
+          "sha256": "320252016e87d1f222c8fd86c70464c26bf8593c7f859a14f000575e26f64a06"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\looped-queue-recovery\\1d2e66bcc5df6f8ac6c0bdeca2279c1f28486df9ffc78b17c3b0774d401649ac\\files\\out\\looped-queue\\final\\managed-verification.log",
+          "sha256": "320252016e87d1f222c8fd86c70464c26bf8593c7f859a14f000575e26f64a06",
+          "sizeBytes": 37
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\looped-queue\\final\\managed-build.log",
+          "bytes": 283,
+          "sha256": "6003dc72b0efa66ed0b34c875714188aaa7289cc6fa65068c8348cccdcbda4f6"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\looped-queue-recovery\\1d2e66bcc5df6f8ac6c0bdeca2279c1f28486df9ffc78b17c3b0774d401649ac\\files\\out\\looped-queue\\final\\managed-build.log",
+          "sha256": "6003dc72b0efa66ed0b34c875714188aaa7289cc6fa65068c8348cccdcbda4f6",
+          "sizeBytes": 283
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\looped-queue\\final\\managed\\LoopedQueue.dll",
+          "bytes": 6144,
+          "sha256": "fae8bd2b260d263400e2b85abbe89a60a81c116c7d10b1c6cfd36cd2c125a832"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\looped-queue-recovery\\1d2e66bcc5df6f8ac6c0bdeca2279c1f28486df9ffc78b17c3b0774d401649ac\\files\\out\\looped-queue\\final\\managed\\LoopedQueue.dll",
+          "sha256": "fae8bd2b260d263400e2b85abbe89a60a81c116c7d10b1c6cfd36cd2c125a832",
+          "sizeBytes": 6144
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\looped-queue\\final\\managed-contracts.json",
+          "bytes": 37817,
+          "sha256": "d08ae5f97238c2d3191916d9bb42bada0e4c50b4d0787ecdea857a0c8be5cf8c"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\looped-queue-recovery\\1d2e66bcc5df6f8ac6c0bdeca2279c1f28486df9ffc78b17c3b0774d401649ac\\files\\out\\looped-queue\\final\\managed-contracts.json",
+          "sha256": "d08ae5f97238c2d3191916d9bb42bada0e4c50b4d0787ecdea857a0c8be5cf8c",
+          "sizeBytes": 37817
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\looped-queue\\final\\read-contracts.ps1",
+          "bytes": 2262,
+          "sha256": "217ee2c250114ba51963fab73f449917bed3fcb5286b32cbaf0f7c64077f6362"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\looped-queue-recovery\\1d2e66bcc5df6f8ac6c0bdeca2279c1f28486df9ffc78b17c3b0774d401649ac\\files\\out\\looped-queue\\final\\read-contracts.ps1",
+          "sha256": "217ee2c250114ba51963fab73f449917bed3fcb5286b32cbaf0f7c64077f6362",
+          "sizeBytes": 2262
+        }
+      }
+    ],
+    "scope": "Historical report and source identities are retained; the new current proof rebuilds formatted source. No original/native runtime execution is introduced.",
+    "validation": {
+      "coverageAndNativeMethodSemanticsUnchanged": true,
+      "compiledDeclarationAndBodyIlRecordsUnchanged": true,
+      "formattedSourceRebuiltAndBehavioralChecksPassed": true,
+      "sourceInputsDescribeCurrentFormattedFiles": true
+    }
+  }
 }

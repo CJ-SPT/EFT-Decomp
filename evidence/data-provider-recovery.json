@@ -1,0 +1,945 @@
+{
+  "schemaVersion": 1,
+  "assembly": "NewAssembly",
+  "scope": "DataProvider remaining closure plus compiler constructors and enum/interface contracts; TypesDictionary source remains unchanged",
+  "evidenceKind": "ordinary offline original PE/metadata+reproduced installed-Iced decode+managed rebuilt-source tests; no game/Unity target execution",
+  "nativeEvidence": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\data-provider-native.json",
+    "sha256": "3be02082845d5c3f3fc476f483eac4751c5c2aaac2cea3085eaa45b78b44c50f",
+    "sizeBytes": 325774
+  },
+  "managedValidation": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\data-provider-validation.json",
+    "sha256": "14b1cc85860932e6cb6a5a2e22d2f9cafb3fb910f3f6ec203b66f81dd3d05e5c",
+    "sizeBytes": 19074
+  },
+  "checkedOverflowValidation": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\data-provider\\checked-validation.json",
+    "sha256": "bb259e4db352f5888f982bb56ace4aa9be60c6817700d5e9b0c42090a8ed062a",
+    "sizeBytes": 6861
+  },
+  "preexistingTypesDictionaryEvidence": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\types-dictionary-recovery.json",
+    "sha256": "5c6a6a8ec692414e61b2bae46838cea06713c5ed720dd4f9197585eb41272daf",
+    "sizeBytes": 29888
+  },
+  "originalCounts": {
+    "types": 8,
+    "methods": 31,
+    "fields": 13,
+    "properties": 5,
+    "events": 0
+  },
+  "coverage": {
+    "newReviewedMethods": 16,
+    "newBusinessBodies": 14,
+    "newCompilerConstructors": 2,
+    "preexistingReviewedMethods": 10,
+    "totalReviewedConcreteMethods": 26,
+    "preservedInterfaceDeclarations": 5,
+    "remainingUnrecoveredBodies": 0,
+    "sourceTypeDeclarations": 7,
+    "metadataModuleType": 1
+  },
+  "reviewedMethods": [
+    {
+      "originalToken": "0x06000001",
+      "methodIndex": 213637,
+      "declaringType": "Microsoft.CodeAnalysis.EmbeddedAttribute",
+      "method": ".ctor",
+      "status": "managed-verified",
+      "implementationKind": "compiler-generated-pattern",
+      "source": "src/NewAssembly/_ExplicitTypes/Microsoft/CodeAnalysis/EmbeddedAttribute.cs",
+      "behavior": "EmbeddedAttribute constructor returns without field effects.",
+      "nativeAnchors": [
+        "0x6C2000"
+      ],
+      "nativeVariants": [
+        {
+          "originalToken": "0x06000001",
+          "method": ".ctor",
+          "nativeRVA": "0x6C2000",
+          "nativeVA": "0x1806C2000",
+          "ranges": [
+            {
+              "nativeVA": "0x1806C2000",
+              "lengthBytes": 3,
+              "sha256": "b6cbececf1b07e74f37d57710c68c31f0b92cb08d51093252b321b07542e177b",
+              "bytesHex": "c20000"
+            }
+          ],
+          "decodedFragmentCount": 0
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000002",
+      "methodIndex": 213638,
+      "declaringType": "System.Runtime.CompilerServices.RefSafetyRulesAttribute",
+      "method": ".ctor",
+      "status": "managed-verified",
+      "implementationKind": "compiler-generated-pattern",
+      "source": "src/NewAssembly/_ExplicitTypes/System/Runtime/CompilerServices/RefSafetyRulesAttribute.cs",
+      "behavior": "RefSafetyRulesAttribute constructor stores its int argument in Version.",
+      "nativeAnchors": [
+        "0x6C2010"
+      ],
+      "nativeVariants": [
+        {
+          "originalToken": "0x06000002",
+          "method": ".ctor",
+          "nativeRVA": "0x6C2010",
+          "nativeVA": "0x1806C2010",
+          "ranges": [
+            {
+              "nativeVA": "0x1806C2010",
+              "lengthBytes": 4,
+              "sha256": "3118e42787a6f4545e3111ffd4f059154e0a2d5899f7b46c609eb89fb299f2b4",
+              "bytesHex": "895110c3"
+            }
+          ],
+          "decodedFragmentCount": 0
+        }
+      ]
+    },
+    {
+      "originalToken": "0x0600000D",
+      "methodIndex": 213649,
+      "declaringType": "EFT.DataProviding.DataProvider",
+      "method": "get_Instance",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/NewAssembly/EFT/DataProviding/DataProvider.cs",
+      "behavior": "Unsynchronized lazy singleton: construct only when static instance is null, publish after successful construction.",
+      "nativeAnchors": [
+        "0x4874B63",
+        "0x4874B7D",
+        "0x4874B90"
+      ],
+      "nativeVariants": [
+        {
+          "originalToken": "0x0600000D",
+          "method": "get_Instance",
+          "nativeRVA": "0x4874B30",
+          "nativeVA": "0x184874B30",
+          "ranges": [
+            {
+              "nativeVA": "0x184874B30",
+              "lengthBytes": 59,
+              "sha256": "60da285e6cb1b2249e215b9c9e7b091784dadb3f8b6ea00c4cb93d1040cb8bb5",
+              "bytesHex": "4883ec28803d6739d802007518488d0db4b79f02e84775d8fbf0830c2400c6054d39d80201488b0d9cb79f02488b81a0000000488b004885c0757e"
+            },
+            {
+              "nativeVA": "0x184874B6B",
+              "lengthBytes": 126,
+              "sha256": "eb239a7460d4ef95b220a8aa2b090cf6b6d2c4400db054f289ee281e2c495d80",
+              "bytesHex": "48895c2420e8bbd0defb33d2488bc8488bd8e81e040000488b056fb79f02488b88a0000000488919833d26d3d602007445488b0555b79f02488d0d5676dd024c8b80a000000049c1e80c4181e0ffff1f00418bc048c1e8064183e03f488d14c10f0d0a6690488b02488bc84c0fabc1f0480fb10a75ef488bc3488b5c2420"
+            },
+            {
+              "nativeVA": "0x184874BE9",
+              "lengthBytes": 5,
+              "sha256": "3297a0e4175e5d032a2be5212c1a1980cd3df21251db492413a47fcb4b6187ac",
+              "bytesHex": "4883c428c3"
+            }
+          ],
+          "decodedFragmentCount": 3
+        }
+      ]
+    },
+    {
+      "originalToken": "0x0600000E",
+      "methodIndex": 213650,
+      "declaringType": "EFT.DataProviding.DataProvider",
+      "method": "get_AllInitedData",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/NewAssembly/EFT/DataProviding/DataProvider.cs",
+      "behavior": "Return the permanent TypesDictionary live Values collection.",
+      "nativeAnchors": [
+        "0x4874C1A",
+        "0x4874C47"
+      ],
+      "nativeVariants": [
+        {
+          "originalToken": "0x0600000E",
+          "method": "get_AllInitedData",
+          "nativeRVA": "0x4874BF0",
+          "nativeVA": "0x184874BF0",
+          "ranges": [
+            {
+              "nativeVA": "0x184874BF0",
+              "lengthBytes": 98,
+              "sha256": "0efa43ddfec105a191ae9c13f7742505b97e552ea46ae179ecc4825771c2fc03",
+              "bytesHex": "40534883ec20803da638d80200488bd97518488d0d17b79f02e88274d8fbf0830c2400c6058938d80201488b43104885c07429488b48104885c97420488b05edb69f02488b5020488b92a8000000488b52104883c4205be924ad84ffe85ff0d5fbcc"
+            }
+          ],
+          "decodedFragmentCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x0600000F",
+      "methodIndex": 213651,
+      "declaringType": "EFT.DataProviding.DataProvider",
+      "method": "get_HasDataToTransfer",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/NewAssembly/EFT/DataProviding/DataProvider.cs",
+      "behavior": "Enumerate all sync lifetime groups and return on the first IsUpdated getter returning true.",
+      "nativeAnchors": [
+        "0x4874E1C",
+        "0x4874EEC",
+        "0x4874F08"
+      ],
+      "nativeVariants": [
+        {
+          "originalToken": "0x0600000F",
+          "method": "get_HasDataToTransfer",
+          "nativeRVA": "0x4874C60",
+          "nativeVA": "0x184874C60",
+          "ranges": [
+            {
+              "nativeVA": "0x184874C60",
+              "lengthBytes": 827,
+              "sha256": "35ce94ad116b902b00d8ce9d2fa27fbab3b23a3ee841ed162cd7d3515ee75d92",
+              "bytesHex": "48895c2408574881ecb0000000488bd9803d2d38d802000f85b1000000488d0decb59f02e80774d8fbf0830c2400488d0d2bb69f02e8f673d8fbf0830c2400488d0d2ab69f02e8e573d8fbf0830c2400488d0dc9b59f02e8d473d8fbf0830c2400488d0dd0b59f02e8c373d8fbf0830c2400488d0dd7b59f02e8b273d8fbf0830c2400488d0d46b79f02e8a173d8fbf0830c2400488d0d45b79f02e89073d8fbf0830c2400488d0d44b79f02e87f73d8fbf0830c2400488d0d43b79f02e86e73d8fbf0830c2400c6057637d802010f57c033c00f1144246048894424704c8b4b384d85c90f8424020000f30f7f4424400f57c9f30f7f4c24504c894c2438488d3dbb11d902390555d1d602744c4c8d44243849c1e80c4181e0ffff1f00418bc048c1e806488d14c74183e03f0f0d8ae06204000f1f4000660f1f840000000000488b82e0620400488bc84c0fabc1f0480fb18ae062040075e7418b412c8944244033db895c2444c7442458020000000f57c90f114c24480f104424380f114424780f118c2488000000f20f10442458f20f11842498000000488d442478488944243848895c2440885c24480f1f440000488b1569b49f02488d4c2478e82faf5bfe84c00f841f0100004c8b8c24900000004d85c90f844f0100000f57c0f30f7f4424284c894c2420833d71d0d6020074484c8d44242049c1e80c4181e0ffff1f00418bc048c1e806488d14c74183e03f0f0d8ae0620400660f1f840000000000488b82e0620400488bc84c0fabc1f0480fb18ae062040075e7895c24284d85c90f84de000000418b411c8944242c33c048894424300f104424200f11442460f20f104c2430f20f114c2470488d442460488944242048895c2428c64424300090488b15b1b39f02488d4c2460e86f6957fe84c0742f4c8b4424704d85c0747533c9488b1538b59f02e8a3f778fb84c074cfb001488b9c24c00000004881c4b00000005fc3e9e7feffff488b4c24284885c97547807c2430007545488d3ddf0fd90233dbe9c8feffffeb11488b4c24404885c9753b807c244800753a32c0488b9c24c00000004881c4b00000005fc3e83dedd5fb90e837edd5fb90e821edd5fbe87c76d7fbe827edd5fbe822edd5fb90e80cedd5fbcce86676d7fbcc"
+            }
+          ],
+          "decodedFragmentCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000010",
+      "methodIndex": 213652,
+      "declaringType": "EFT.DataProviding.DataProvider",
+      "method": ".ctor",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/NewAssembly/EFT/DataProviding/DataProvider.cs",
+      "behavior": "Allocate six empty stores in declared field order, leave packetId at zero, then FillTypeIdDict.",
+      "nativeAnchors": [
+        "0x487513F",
+        "0x487536E",
+        "0x48753D2"
+      ],
+      "nativeVariants": [
+        {
+          "originalToken": "0x06000010",
+          "method": ".ctor",
+          "nativeRVA": "0x4874FA0",
+          "nativeVA": "0x184874FA0",
+          "ranges": [
+            {
+              "nativeVA": "0x184874FA0",
+              "lengthBytes": 1079,
+              "sha256": "aa82d1f9425cfcf0bd5fb9f28bb9fee2c98e44cc8086a69d87b7ea4201f67017",
+              "bytesHex": "48895c240848896c24104889742418574883ec20803dea34d80200488bf10f85d3000000488d0d258da502e8c070d8fbf0830c2400488d0d2cb49f02e8af70d8fbf0830c2400488d0d0b8da502e89e70d8fbf0830c2400488d0d1ab49f02e88d70d8fbf0830c2400488d0d89b39f02e87c70d8fbf0830c2400488d0dc08ca502e86b70d8fbf0830c2400488d0d7fb39f02e85a70d8fbf0830c2400488d0de68ca502e84970d8fbf0830c2400488d0d75b39f02e83870d8fbf0830c2400488d0d7cb39f02e82770d8fbf0830c2400488d0de3b29f02e81670d8fbf0830c2400488d0de2b29f02e80570d8fbf0830c2400c6050e34d80201488b0dcab29f02e88dcbdefb488b3daeb29f02488be8488b4f20488b89a8000000488b4908e86fcbdefb488b4f20488bd8488b91a8000000488bc8488b5260e82559a1ff8b05dfcdd602488d3d380ed90248895d1085c0744f4c8d451049c1e80c4181e0ffff1f00418bc048c1e8064183e03f488d14c70f0d8ae06204006666660f1f840000000000488b82e0620400488bc84c0fabc1f0480fb18ae062040075e78b0581cdd60248896e1085c074424c8d461049c1e80c4181e0ffff1f00418bc048c1e8064183e03f488d14c70f0d8ae06204000f1f4000488b82e0620400488bc84c0fabc1f0480fb18ae062040075e7488b0d988ba502e89bcadefb488b155c8ba502488bc8488bd8e8694092ff833d12cdd6020048895e1874454c8d461849c1e80c4181e0ffff1f00418bc048c1e8064183e03f488d14c70f0d8ae06204000f1f8000000000488b82e0620400488bc84c0fabc1f0480fb18ae062040075e7488b0de08aa502e82bcadefb488b15e48aa502488bc8488bd8e8e957a1ff833da2ccd6020048895e2074454c8d462049c1e80c4181e0ffff1f00418bc048c1e8064183e03f488d14c70f0d8ae06204000f1f8000000000488b82e0620400488bc84c0fabc1f0480fb18ae062040075e7488b0d70b19f02e8bbc9defb488b159cb19f02488bc8488bd8e87957a1ff833d32ccd6020048895e2874454c8d462849c1e80c4181e0ffff1f00418bc048c1e8064183e03f488d14c70f0d8ae06204000f1f8000000000488b82e0620400488bc84c0fabc1f0480fb18ae062040075e7488b0dd0b09f02e84bc9defb488b15acb09f02488bc8488bd8e8092faeff833dc2cbd6020048895e3074454c8d463049c1e80c4181e0ffff1f00418bc048c1e8064183e03f488d14c70f0d8ae06204000f1f8000000000488b82e0620400488bc84c0fabc1f0480fb18ae062040075e7488b0d78b09f02e8dbc8defb488b15acb09f02488bc8488bd8e8992eaeff833d52cbd6020048895e3874454c8d463849c1e80c4181e0ffff1f00418bc048c1e8064183e03f488d14c70f0d8ae06204000f1f8000000000488b82e0620400488bc84c0fabc1f0480fb18ae062040075e733d2488bce488b5c2430488b6c2438488b7424404883c4205fe909000000"
+            }
+          ],
+          "decodedFragmentCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000011",
+      "methodIndex": 213653,
+      "declaringType": "EFT.DataProviding.DataProvider",
+      "method": "FillTypeIdDict",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/NewAssembly/EFT/DataProviding/DataProvider.cs",
+      "behavior": "Clear both ID maps; discover ISyncDataContainer classes; Add type.Name.GetHashCode and reverse mapping, without collision recovery.",
+      "nativeAnchors": [
+        "0x48754DB",
+        "0x48755BB",
+        "0x48755DA",
+        "0x4875612",
+        "0x4875647"
+      ],
+      "nativeVariants": [
+        {
+          "originalToken": "0x06000011",
+          "method": "FillTypeIdDict",
+          "nativeRVA": "0x48753E0",
+          "nativeVA": "0x1848753E0",
+          "ranges": [
+            {
+              "nativeVA": "0x1848753E0",
+              "lengthBytes": 702,
+              "sha256": "c1921f8f938f3aea4d43f810f3850c4b89fd4e4956a45751dd05dc463847c2ea",
+              "bytesHex": "48895c24084889742410574883ec70488bf9803dad30d802000f85a0000000488d0dc2b09f02e8856cd8fbf0830c2400488d0d2989a502e8746cd8fbf0830c2400488d0d1088a502e8636cd8fbf0830c2400488d0d97b09f02e8526cd8fbf0830c2400488d0d8eb09f02e8416cd8fbf0830c2400488d0ded65a602e8306cd8fbf0830c2400488d0dd465a602e81f6cd8fbf0830c2400488d0d5365a602e80e6cd8fbf0830c2400488d0d4a65a602e8fd6bd8fbf0830c2400c6050730d80201488b4f184885c90f84ec010000488b1525b09f02e848a984ff488b4f204885c90f84d3010000488b1504b09f02e82fa984ff488b15f0af9f02488bcfe8607824fe4c8bc84885c00f84ac0100000f57c0f30f7f4424404889442438833dbfc9d60200743e4c8d44243849c1e80c4181e0ffff1f00418bc048c1e806488d0ddf6cdd02488d14c14183e03f0f0d0a0f1f4000488b02488bc84c0fabc1f0480fb10a75ef33c9894c2440418b411c8944244433c048894424480f104424380f11442450f20f104c2448f20f114c2460488d442450488944243848894c2440884c244890488b15b964a602488d4c2450e8cf6257fe84c00f84b8000000488b5c24604885db0f84df000000488b13488b8208020000488b9210020000488bcbffd04885c00f84bb000000488b104c8b8258010000488b9260010000488bc841ffd08bf0488b4f184885c90f8490000000488b154586a5024c8b4220498b90a80000004c8b82100100004c8944242041b1024c8bc38bd0e8793195ff488b4f204885c97456488b051987a502488b5020488b82a8000000488b9010010000488954242041b102448bc6488bd3e854aaa4ffe92fffffffeb11488b4c24404885c9752f807c244800752e4c8d5c2470498b5b10498b7318498be35fc3e835e6d5fb90e82fe6d5fbe82ae6d5fbe825e6d5fb90e80fe6d5fbcce8696fd7fbcce813e6d5fbcc"
+            }
+          ],
+          "decodedFragmentCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000012",
+      "methodIndex": 213654,
+      "declaringType": "EFT.DataProviding.DataProvider",
+      "method": "GetDataContainersTypes",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/NewAssembly/EFT/DataProviding/DataProvider.cs",
+      "behavior": "Scan every current AppDomain assembly and GetTypes; include nonabstract classes whose GetInterfaces contains typeof(T); preserve order and exceptions.",
+      "nativeAnchors": [
+        "0x2ABCE18",
+        "0x2ABCE70",
+        "0x2ABCEB0",
+        "0x2ABCED3",
+        "0x2ABCEEE",
+        "0x2ABCF2B"
+      ],
+      "nativeVariants": [
+        {
+          "originalToken": "0x06000012",
+          "method": "GetDataContainersTypes",
+          "nativeRVA": "0x2ABCD40",
+          "nativeVA": "0x182ABCD40",
+          "ranges": [
+            {
+              "nativeVA": "0x182ABCD40",
+              "lengthBytes": 605,
+              "sha256": "f6aa5b792c431ac9911c53801bb58390d833b6729bc2db1bc03c8fcdd57aca7b",
+              "bytesHex": "48895424105341574883ec4848837a3800488bda7553488d0d4be18004e82ef3b3fdf0830c2400488d0d4a038604e81df3b3fdf0830c2400488d0d29038604e80cf3b3fdf0830c2400488d0d10038604e8fbf2b3fdf0830c240048837b38007508488bcbe89748b3fd488b0df002860448896c2460488974244048897c24384c896424304c896c24284c89742420e85d4ebafd488b15ce028604488bc84c8bf8e88bbe8700e8d60eb3fd488bd8488338007405488b00eb18488b0d3935b204e82c4ebafd4889034885c00f84810100004533c033d2488bc8e8438ed50133c948894424784533ed4885c00f8461010000488d582048895c24700f1f80000000003b48180f8d1f010000443b68180f8344010000488b0b4885c90f8432010000488b11488b8278020000488b9280020000ffd0488be86666660f1f84000000000033f64c8d70204885c00f8402010000903b75180f8db60000000f83f8000000498b3e4885ff0f84e600000033d2488bcfe87b9bd10184c00f8487000000488b17488bcf488b8288050000488b9290050000ffd0a980000000776a488b17488bcf488b82380b0000488b92400b0000ffd0488b0d1134b2044c8be0488b44246883b9e400000000488b5838488b1b7505e8cc79b2fd33d2488bcbe8e2c0d1014c8b0583df8004488bd0498bcce8f090030084c074104d85ff7458488bd7498bcfe82c5d59fdffc64983c608e941ffffff488b5c247041ffc5488b4424784883c308418bcde9ccfeffff4c8b742420498bc74c8b6c24284c8b642430488b7c2438488b742440488b6c24604883c448415f5bc3e81a6db1fdcce8246db1fdcc"
+            }
+          ],
+          "decodedFragmentCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000013",
+      "methodIndex": 213655,
+      "declaringType": "EFT.DataProviding.DataProvider",
+      "method": "Serialize",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/NewAssembly/EFT/DataProviding/DataProvider.cs",
+      "behavior": "Increment packetId unchecked and write it; enumerate permanent values; for sync values evaluate IsUpdated before full-update flag; write true/type-id/lifetime/payload, then reset IsUpdated; write false only after normal completion.",
+      "nativeAnchors": [
+        "0x487578E",
+        "0x4875943",
+        "0x4875948",
+        "0x48759F4",
+        "0x4875A04",
+        "0x4875A1B",
+        "0x4875A70"
+      ],
+      "nativeVariants": [
+        {
+          "originalToken": "0x06000013",
+          "method": "Serialize",
+          "nativeRVA": "0x48756A0",
+          "nativeVA": "0x1848756A0",
+          "ranges": [
+            {
+              "nativeVA": "0x1848756A0",
+              "lengthBytes": 1086,
+              "sha256": "de064bfb3a54efb700e8ee06c0cea109b6b37aba45f5bd85ce605a2709614ac6",
+              "bytesHex": "48895c2408488974241848897c242048895424104154415641574883ec70450fb6e04c8bf24c8bf9803dd82dd802000f85b1000000488d0d7484a502e8af69d8fbf0830c2400488d0dcbad9f02e89e69d8fbf0830c2400488d0de2ad9f02e88d69d8fbf0830c2400488d0db1ad9f02e87c69d8fbf0830c2400488d0d70ad9f02e86b69d8fbf0830c2400488d0d67ad9f02e85a69d8fbf0830c2400488d0d36ffaa02e84969d8fbf0830c2400488d0dedac9f02e83869d8fbf0830c2400488d0dbcab9f02e82769d8fbf0830c2400488d0d2bad9f02e81669d8fbf0830c2400c605212dd80201458b4f40418d4101418947404d8b064d85c00f84f202000041ffc1b90d000000488b15cbfeaa02e8aeec78fb498b4f104885c90f84d1020000488b49104885c90f84c4020000488b054dab9f02488b5020488b92a8000000488b5210e889a184ff4885c00f84a00200004c8b48100f57c0f30f7f4424584c894c2450833db7c6d6020074464c8d44245049c1e80c4181e0ffff1f00418bc048c1e806488d0dd769dd02488d14c14183e03f0f0d0a0f1f40000f1f840000000000488b02488bc84c0fabc1f0480fb10a75ef4d85c90f847e020000418b412c8944245c33c9894c245833c048894424600f104424500f11442438f20f104c2460f20f114c2448488d442438488944245048894c2458884c24600f1f8400000000004c8b4424384d85c00f8418020000418b402c394424440f85030200008b5424404d85c00f84f1010000413b50200f83520100004d8b48184c63d2ffc2895424404d85c90f84cc010000453b51180f83a30100004b8d0c5241837cc920007cc1498d4202488d0440498b0cc148894c2448488d4c2448e8d6d9d5fb488b151fab9f02488b4c2448e855c2defb488bd84885c00f8469ffffff33c94c8bc0488b15fdaa9f02e868ed78fb410ac40f844fffffff4d8b064d85c00f8453010000b91700000041b101488b150cfdaa02e8bf2779fb488b0b4883c120e8533eddfb488bf0498b3e498b4f204885c90f841b0100004c8b05b981a502488bd0e8619fa4ff4885ff0f84fe000000b90d000000448bc84c8bc7488b15befcaa02e8a1ea78fb498b3e498b4f284885c90f84d20000004c8b05e2aa9f02488bd6e8229fa4ff4885ff0f84b5000000448bc0488bd7488b0da4aa9f02e837fc79fb44886424204d8bce4c8bc3e84780ccfbb9010000004533c94c8bc3488b1525aa9f02e8102779fbe97bfeffff418b4020ffc08944244033c04889442448eb21488b4c24584885c90f8586000000807c2460000f85810000004c8bb424980000004d8b064d85c0742fb9170000004533c9488b1508fcaa02e8bb2679fb4c8d5c2470498b5b20498b7330498b7b38498be3415f415e415cc3e81be2d5fb90e825e2d5fb90e80fe2d5fbe80ae2d5fbe805e2d5fbe800e2d5fbe8fbe1d5fbe8f6e1d5fbe8f1e1d5fb33c9e8dab1f6ffe8e5e1d5fb90e8cfe1d5fbcce8296bd7fbcce8d3e1d5fbcc"
+            }
+          ],
+          "decodedFragmentCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000014",
+      "methodIndex": 213656,
+      "declaringType": "EFT.DataProviding.DataProvider",
+      "method": "Deserialize",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/NewAssembly/EFT/DataProviding/DataProvider.cs",
+      "behavior": "Read/store packetId; consume bool-framed entries; unknown ID logs and refills, aborting before lifetime if still absent; read lifetime, attempt creation, retrieve sync container, dispatch by ref reader, then continue using possibly replaced local reader.",
+      "nativeAnchors": [
+        "0x4875BD4",
+        "0x4875C48",
+        "0x4875C99",
+        "0x4875CA3",
+        "0x4875CD7",
+        "0x4875D12",
+        "0x4875D25",
+        "0x4875DAA"
+      ],
+      "nativeVariants": [
+        {
+          "originalToken": "0x06000014",
+          "method": "Deserialize",
+          "nativeRVA": "0x4875AE0",
+          "nativeVA": "0x184875AE0",
+          "ranges": [
+            {
+              "nativeVA": "0x184875AE0",
+              "lengthBytes": 788,
+              "sha256": "cb9413928c4691bada648d94164f39d898cf799a5d101d25f0511cb0c1cbbe20",
+              "bytesHex": "4889542410555741564883ec30803db429d80200418be8488bf90f85a5000000488d0d5915a802e88465d8fbf0830c2400488d0d1881a502e87365d8fbf0830c2400488d0d3fa99f02e86265d8fbf0830c2400488d0d6680a502e85165d8fbf0830c2400488d0d2da99f02e84065d8fbf0830c2400488d0d04fbaa02e82f65d8fbf0830c2400488d0dd3a89f02e81e65d8fbf0830c2400488d0d0aa99f02e80d65d8fbf0830c2400488d0dc9a99f02e8fc64d8fbf0830c2400488b542458c6050329d802014533f648895c245048897424604c897424284885d20f842e0200004c8bc2b90d000000488b1591faaa02e8dcea78fb894740488b4424584885c00f84090200006666660f1f840000000000488b1569faaa02b9170000004c8bc0e8acea78fb84c00f84cf0100004c8b4424584d85c00f84d4010000488b153ffaaa02b90d000000e885ea78fb488b4f188bd84885c90f84b40100004c8b0d27a89f024c8d4424288bd0e8933c95ff84c00f85a8000000488b0d14a6d602488d542420895c2420e826bcdefb488b0de7a89f024533c0488bd0e824cdd1ff488b0ddd13a802488bf04439b1e40000007505e84cecd6fb33d2488bcee812cdc20033d2488bcfe838f7ffff488b4f184885c90f8439010000488b05747fa502488b50204c8b82a80000008bd34d8b8008010000e87b0093ff85c00f88fe000000488b4f184885c90f84040100004c8b05af7ea5028bd3e8d82295ff4889442428488b5424584885d20f84e3000000488b0d66a79f02e849f779fb488b5424284533c9448bc0488bcfe896010000488b4f104885c90f84b70000004c8b054aa79f02488b542428e8080c50fe488bd84885c0745d4c8b10410fb7c64c8b0de2a69f02410fb7922e01000066443bf2731b4d8b82980000000fb7c84803c94d390cc8743d66ffc0663bc272ec41b803000000498bd1488bcbe838bdd7fb4c8b10488d5424584c8b4808448bc5488bcb41ffd2488b4424584885c07437e934feffff0fb7c84803c9418b44c80883c003489848c1e0044805380100004903c2ebbd488b742460488b5c24504883c430415e5f5dc3e8bdded5fbcc"
+            }
+          ],
+          "decodedFragmentCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000015",
+      "methodIndex": 213657,
+      "declaringType": "EFT.DataProviding.DataProvider",
+      "method": "TryGetData",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/NewAssembly/EFT/DataProviding/DataProvider.cs",
+      "behavior": "Get the declared generic key from Instance, assign out value, return reference non-null.",
+      "nativeAnchors": [
+        "0x2ABCFDC",
+        "0x2ABCFE8",
+        "0x2ABD031"
+      ],
+      "nativeVariants": [
+        {
+          "originalToken": "0x06000015",
+          "method": "TryGetData",
+          "nativeRVA": "0x2ABCFA0",
+          "nativeVA": "0x182ABCFA0",
+          "ranges": [
+            {
+              "nativeVA": "0x182ABCFA0",
+              "lengthBytes": 169,
+              "sha256": "b1dd9c228d76c5c9f709a66b04d264f56c425fad940be046e7a65c49fade6375",
+              "bytesHex": "48895c2408574883ec2048837a3800488bda488bf97508488bcae88146b3fd33c9e86a7bdb014885c07478488b48104885c9746f488b5338488b5208e80f982b00833dd84eb2040048890774444c8bc7488d0d09f2b80449c1e80c4181e0ffff1f00418bc048c1e8064183e03f488d14c10f0d0a0f1f40000f1f840000000000488b02488bc84c0fabc1f0480fb10a75ef48833f00488b5c24300f97c04883c4205fc3e8686cb1fdcc"
+            }
+          ],
+          "decodedFragmentCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000016",
+      "methodIndex": 213658,
+      "declaringType": "EFT.DataProviding.DataProvider",
+      "method": "TryGetData",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/NewAssembly/EFT/DataProviding/DataProvider.cs",
+      "behavior": "Get the supplied Type key as IDataContainer, assign out value, return reference non-null.",
+      "nativeAnchors": [
+        "0x4875E50",
+        "0x4875E5C",
+        "0x4875EA1"
+      ],
+      "nativeVariants": [
+        {
+          "originalToken": "0x06000016",
+          "method": "TryGetData",
+          "nativeRVA": "0x4875E00",
+          "nativeVA": "0x184875E00",
+          "ranges": [
+            {
+              "nativeVA": "0x184875E00",
+              "lengthBytes": 185,
+              "sha256": "d6c5cc66c64f70c46f26a6178015a3029e38a77adf0a3ff30c00adc24a54cde5",
+              "bytesHex": "48895c2408574883ec20803d9826d80200488bda488bf97518488d0d58a79f02e86b62d8fbf0830c2400c6057826d8020133c9e8f8ecffff4885c07476488b48104885c9746d4c8b052ba79f02488bd7e8fb0a50fe833d64c0d6020048890374404c8bc3488d0d9563dd0249c1e80c4181e0ffff1f00418bc048c1e8064183e03f488d14c10f0d0a0f1f840000000000488b02488bc84c0fabc1f0480fb10a75ef48833b00488b5c24300f97c04883c4205fc3e8f8ddd5fbcc"
+            }
+          ],
+          "decodedFragmentCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000017",
+      "methodIndex": 213659,
+      "declaringType": "EFT.DataProviding.DataProvider",
+      "method": "GetData",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/NewAssembly/EFT/DataProviding/DataProvider.cs",
+      "behavior": "Delegate to Instance permanent store Get<T>, including value-type generic variants.",
+      "nativeAnchors": [
+        "0x2ABCC66",
+        "0x2ABCD0E"
+      ],
+      "nativeVariants": [
+        {
+          "originalToken": "0x06000017",
+          "method": "GetData",
+          "nativeRVA": "0x2ABCC30",
+          "nativeVA": "0x182ABCC30",
+          "ranges": [
+            {
+              "nativeVA": "0x182ABCC30",
+              "lengthBytes": 65,
+              "sha256": "d79d8822ac4fc9ad94b11f3d34e3205a89ba8f03ceae43f499ee085885fc3b5d",
+              "bytesHex": "40534883ec204883793800488bd97505e8fb49b3fd33c9e8e47edb014885c0741a488b48104885c97411488b5338488b124883c4205be9859b2b00e84070b1fdcc"
+            }
+          ],
+          "decodedFragmentCount": 1
+        },
+        {
+          "originalToken": "0x06000017",
+          "method": "GetData",
+          "nativeRVA": "0x2ABCC80",
+          "nativeVA": "0x182ABCC80",
+          "ranges": [
+            {
+              "nativeVA": "0x182ABCC80",
+              "lengthBytes": 180,
+              "sha256": "f105e64d7c1af9026d34c3c6a477b63991f846788b2503ddd052c66263104c2b",
+              "bytesHex": "40555741564883ec30488d6c243048837a38004c8bf148895d20488bda488975307508488bcae89549b3fd488b43384c8b4008418bb8fc000000488d470f483bc7770a48b8f0ffffffffffff0f4883e0f0e88af0bcfd482be033c9488d742430e84b7edb014885c074444c8b40104d85c0743b488b43384c8d4d28488975284889742420488b10488b4210488b0affd04c8bc7488bd6498bcee892e7bffd488b5d20488b7530488be5415e5f5dc3e87d6fb1fdcc"
+            }
+          ],
+          "decodedFragmentCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000018",
+      "methodIndex": 213660,
+      "declaringType": "EFT.DataProviding.DataProvider",
+      "method": "CreateData",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/NewAssembly/EFT/DataProviding/DataProvider.cs",
+      "behavior": "Evaluate Instance then call private CreateData(typeof(T), lifetime); no generic constraints.",
+      "nativeAnchors": [
+        "0x2ABCBA5",
+        "0x2ABCC1A"
+      ],
+      "nativeVariants": [
+        {
+          "originalToken": "0x06000018",
+          "method": "CreateData",
+          "nativeRVA": "0x2ABCB80",
+          "nativeVA": "0x182ABCB80",
+          "ranges": [
+            {
+              "nativeVA": "0x182ABCB80",
+              "lengthBytes": 165,
+              "sha256": "350648851c554507b628e296126bb1d30efd9f11fd790e968e43cd2c42b02a8b",
+              "bytesHex": "48895c24084889742410574883ec2048837a3800488bda8bf17508488bcae89d4ab3fd33c9e8867fdb01488b0d5737b204488bf8488b5b3883b9e400000000488b1b750ce8177db2fd488b0d3837b2044885db742383b9e4000000007505e8fd7cb2fdb201488bcbe893a2b1fd488d4820e8dacbb8fdeb0233c04885ff74204533c9448bc6488bd0488bcf488b5c2430488b7424384883c4205fe9a192db01e88c70b1fdcc"
+            }
+          ],
+          "decodedFragmentCount": 1
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000019",
+      "methodIndex": 213661,
+      "declaringType": "EFT.DataProviding.DataProvider",
+      "method": "CreateData",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/NewAssembly/EFT/DataProviding/DataProvider.cs",
+      "behavior": "Existing key returns false. Otherwise activate public constructor with exception wrapping, checked cast to IDataContainer, Add keyed by requested Type, overwrite lifetime, append sync/all lifetime buckets in that order, with no rollback; return true.",
+      "nativeAnchors": [
+        "0x4876072",
+        "0x4876089",
+        "0x4876156",
+        "0x487618F",
+        "0x4876236",
+        "0x4876336",
+        "0x48763AA"
+      ],
+      "nativeVariants": [
+        {
+          "originalToken": "0x06000019",
+          "method": "CreateData",
+          "nativeRVA": "0x4875EC0",
+          "nativeVA": "0x184875EC0",
+          "ranges": [
+            {
+              "nativeVA": "0x184875EC0",
+              "lengthBytes": 332,
+              "sha256": "8bafef0214a89dafd21fbcebcaa54dd7c1d33f2f14c18e7ba5e52fdd9260e38b",
+              "bytesHex": "4057415541574883ec40803dd925d80200458bf84c8bea488bf90f8528010000488d0d59a69f02e8a461d8fbf0830c2400488d0d50a69f02e89361d8fbf0830c2400488d0d07a69f02e88261d8fbf0830c2400488d0d06a69f02e87161d8fbf0830c2400488d0d05a69f02e86061d8fbf0830c2400488d0dfca59f02e84f61d8fbf0830c2400488d0da3a59f02e83e61d8fbf0830c2400488d0d9aa59f02e82d61d8fbf0830c2400488d0dd1a49f02e81c61d8fbf0830c2400488d0d80a59f02e80b61d8fbf0830c2400488d0d77a59f02e8fa60d8fbf0830c2400488d0d6ea19f02e8e960d8fbf0830c2400488d0d65a19f02e8d860d8fbf0830c2400488d0d64a19f02e8c760d8fbf0830c2400488d0d63a19f02e8b660d8fbf0830c2400488d0d1aa19f02e8a560d8fbf0830c2400488d0d11a19f02e89460d8fbf0830c2400c605a224d80201488b4710"
+            },
+            {
+              "nativeVA": "0x18487600C",
+              "lengthBytes": 994,
+              "sha256": "2ff1df31c838d0f5596b89f7b51b0237fca2956d18ab586eb1a6c6faf7e40623",
+              "bytesHex": "48895c246848896c247048897424784c896424384c897424304885c00f84a2030000488b48104885c90f8495030000488b05c6a09f02488b5020488b82a8000000488b5020488b4220498bd54c8b80a80000004d8b8008010000e865fea1ff448bf041c1ee1f4585f6750733dbe92c0300004533c941b00133d2498bcde8026bf7ff4c8b2563a49f0233db488be84885c075048bf3eb17498bd4488bcde8d2badefb488bf04885c00f8428030000488b47104885c00f84090300004c8b6010488b152ea09f024d85e40f84f5020000488b4220488b88a8000000488b41304889442460488b4220488b88a8000000488b6928f6853501000001750b488bcde8f1b4d7fb488be84885f67417488bd5488bcee85ebadefb488bd84885c00f84a8020000488b44246041b1024c8bc3498bcc488b4020488b90a8000000488b8210010000498bd54889442420e8d503a9ff488b4f284885c90f8468020000488b0581a39f0241b101458bc7488b5020488b82a8000000488b90100100004889542420498bd5e81c70a9ff488b15a5a29f02488bcee8ddb9defb4c8be04885c00f8400010000488b4f384885c90f8414020000488b055da39f02488b50204c8b82a8000000418bd74d8b8008010000e8e3d2aeff85c0795a488b0d509f9f02488b5f38e83fbadefb488b15189f9f02488bc8488be8e86d2aacfe4885db0f84c4010000488b152da39f0241b102488bcb4c8b4220498b90a80000004c8b8210010000418bd74c894424204c8bc5e8058bb0ff488b4f384885c90f84880100004c8b05e1a29f02418bd7e859e3afff4c8bc84885c00f846d010000488b0596a29f0241ff411c498b49104885c90f8455010000496351183b5118721c488b4020498bd4498bc94c8b80a80000004d8b4070e822f3cafeeb0f8d42014d8bc441894118e831c178fb488b4f304885c90f8414010000488b054da29f02488b50204c8b82a8000000418bd74d8b8008010000e8e3d1aeff85c0795a488b0d409e9f02488b5f30e83fb9defb488b15209e9f02488bc8488be8e86d29acfe4885db0f84c4000000488b1535a29f0241b102488bcb4c8b4220498b90a80000004c8b8210010000418bd74c894424204c8bc5e8058ab0ff488b4f304885c90f84880000004c8b05e9a19f02418bd7e859e2afff4c8bc84885c07471488b05a2a19f0241ff411c498b49104885c9745d496351183b5118721c488b4020488bd6498bc94c8b80a80000004d8b4070e82af2cafeeb0f8d42014c8bc641894118e839c078fb418bde4c8b7424300fb6c3488b5c24684c8b642438488b742478488b6c24704883c440415f415d5fc3e8dbd8d5fbcc488bd5488bcee8dfe9d5fbcc498bd4488bcde8d3e9d5fbcc"
+            }
+          ],
+          "decodedFragmentCount": 2
+        }
+      ]
+    },
+    {
+      "originalToken": "0x0600001A",
+      "methodIndex": 213662,
+      "declaringType": "EFT.DataProviding.DataProvider",
+      "method": "Dispose",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/NewAssembly/EFT/DataProviding/DataProvider.cs",
+      "behavior": "Visit every permanent IDisposable container first. If Raid bucket exists, remove its values by runtime type in reverse list order; clear/remove Raid sync and data buckets. Retain application/other lifetimes, ID maps, lifetime metadata, packetId and singleton.",
+      "nativeAnchors": [
+        "0x48766CC",
+        "0x4876735",
+        "0x48767F1",
+        "0x4876897",
+        "0x48768F1"
+      ],
+      "nativeVariants": [
+        {
+          "originalToken": "0x0600001A",
+          "method": "Dispose",
+          "nativeRVA": "0x48763F0",
+          "nativeVA": "0x1848763F0",
+          "ranges": [
+            {
+              "nativeVA": "0x1848763F0",
+              "lengthBytes": 1379,
+              "sha256": "1701ce7d5aa7d09e6347e5f442204106abd008b0dc390cdd1e18e356471d60b5",
+              "bytesHex": "48895c2410488974241848894c24085741544155415641574883ec60488bf9803d9520d802000f8528010000488d0deda09f02e8685cd8fbf0830c2400488d0deca09f02e8575cd8fbf0830c2400488d0d839c9f02e8465cd8fbf0830c2400488d0d829c9f02e8355cd8fbf0830c2400488d0dc9a09f02e8245cd8fbf0830c2400488d0dc0a09f02e8135cd8fbf0830c2400488d0d57a09f02e8025cd8fbf0830c2400488d0d26a09f02e8f15bd8fbf0830c2400488d0de59f9f02e8e05bd8fbf0830c2400488d0dcc84a802e8cf5bd8fbf0830c2400488d0d1b9c9f02e8be5bd8fbf0830c2400488d0d1a9c9f02e8ad5bd8fbf0830c2400488d0db19b9f02e89c5bd8fbf0830c2400488d0db09b9f02e88b5bd8fbf0830c2400488d0da79b9f02e87a5bd8fbf0830c2400488d0dfe9d9f02e8695bd8fbf0830c2400488d0d6d9f9f02e8585bd8fbf0830c2400c605671fd80201488b47104885c00f84bf030000488b48104885c90f84b2030000488b05bb9d9f02488b5020488b92a8000000488b5210e8f79384ff4885c00f848e0300004c8b48100f57c0f30f7f4424484c894c2440833d25b9d6020074444c8d44244049c1e80c4181e0ffff1f00418bc048c1e806488d0d455cdd02488d14c14183e03f0f0d0a66660f1f840000000000488b02488bc84c0fabc1f0480fb10a75ef4d85c90f8463030000418b412c8944244c4533db44895c244833c048894424500f104424400f11442428f20f104c2450f20f114c2438488d44242848894424404c895c244844885c24500f1f4400004c8b4424284d85c00f84ef020000418b402c394424340f85da0200008b5424304d85c00f84c8020000413b502073774d8b48184c63d2ffc2895424304d85c90f84a7020000453b51180f83970200004b8d0c5241837cc920007cc5498d4202488d0440498b0cc148894c2438488d4c2438e84accd5fb488b15db82a802488b4c2438e8c9b4defb4885c00f8470ffffff33c94c8bc0488b15bc82a802e8dfdf78fbe95affffff418b4020ffc08944243033c04889442438eb21488b4c24484885c90f853c020000807c2450000f8537020000488bbc2490000000488b4f304885c90f84f9010000488b05f29d9f02488b50204c8b82a80000004d8b8008010000ba01000000e886cdaeff85c00f88b4010000488b4f304885c90f84c10100004c8b05e29d9f02ba01000000e850deafff488bf04885c00f84a40100008b581883eb010f888a0000004c63e34e8d3ce520000000488b4f103b5e180f83b5010000488b46104885c00f84730100003b58180f83990100004a8b14384885c90f845d0100004c8b2dfe989f024c8b71104885d20f8449010000488b0a4883c120e8fd2fddfb4d85f60f8434010000498b55204c8b82a80000004d8b4048488bd0498bcee87a09a9ffffcb4983ef084983ec017981488b4f384885c90f8401010000488b050a9d9f02488b50204c8b82a80000004d8b8008010000ba01000000e88eccaeff85c07866488b4f384885c90f84cd0000004c8b05e69c9f02ba01000000e85cddafff4885c00f84b3000000ff401c448b4018c74018000000004585c07e0e4533c933d2488b4810e8620ff7ff488b4f384885c90f84850000004c8b0546989f02ba01000000e8e4dbaeff488b4f304885c9746b4c8b058c9c9f02ba01000000e8fadcafff4885c07455ff401c448b4018c74018000000004585c07e0e4533c933d2488b4810e8040ff7ff488b4f304885c9742b4c8b05dc979f02ba01000000e88adbaeff4c8d5c2460498b5b38498b7340498be3415f415e415d415c5fc3e89bd3d5fb90e8a5d3d5fb90e88fd3d5fbe88ad3d5fb33c9e873a3f6ffe87ed3d5fb90e868d3d5fbcce8c25cd7fbcce87cd3d5fbcc33c9e864a5f6ffcce85ed3d5fbcc"
+            }
+          ],
+          "decodedFragmentCount": 1
+        }
+      ]
+    }
+  ],
+  "sourceInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\_ExplicitTypes\\Microsoft\\CodeAnalysis\\EmbeddedAttribute.cs",
+      "sha256": "f2ffdee2df5b4fe81a9256e94255d8c92687599c1f3f3468a6081c4543e70607",
+      "sizeBytes": 532
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\_ExplicitTypes\\System\\Runtime\\CompilerServices\\RefSafetyRulesAttribute.cs",
+      "sha256": "63ef436951e5fdc2e506b25326241a64732ed4a1457fcba9c78a6b3e6726ec61",
+      "sizeBytes": 681
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\EFT\\DataProviding\\DataProvider.cs",
+      "sha256": "6ec1025bc11a5bc67b938d651ce4f86106a4102ec6a2bb430e37b9eab0371dcb",
+      "sizeBytes": 8487
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\EFT\\DataProviding\\EDataLifeTime.cs",
+      "sha256": "5fba8fef11e43dad6d5cc383274bf38066ec336289fc2ef9925e48a3b654d672",
+      "sizeBytes": 314
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\EFT\\DataProviding\\IDataContainer.cs",
+      "sha256": "2e969bfa50e63515d8ae6cf8678c083f090b1286ded28b68f413defffe2c2d84",
+      "sizeBytes": 265
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\EFT\\DataProviding\\ISyncDataContainer.cs",
+      "sha256": "ede10fc543301ce26bfcb1884e3fc0d96347554e1662e49dfb5345dc0a1297ab",
+      "sizeBytes": 685
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\Properties\\AssemblyInfo.cs",
+      "sha256": "373a4df82509793ea31bff63ba79f85f04e915eac00c1e6e328848e8e1934db0",
+      "sizeBytes": 122
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\TypesDictionary.cs",
+      "sha256": "e9f028b3a68beccacb8b0f57653cea060f03fd0951977c84b374d281bc7d2a07",
+      "sizeBytes": 2955
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\NewAssembly.csproj",
+      "sha256": "b5c7807936a629d2e499b7fa62d7345fdfd9e328f84ee2f4d05b73be268484ca",
+      "sizeBytes": 1808
+    }
+  ],
+  "sourceMaps": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\.unrecovered-methods.json",
+      "sha256": "0e71066107b49a51fc5759039fa0aa0bad9b6b24e1ddddd0e8a16ebc1a952fca",
+      "sizeBytes": 15167
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\.type-reference-map.json",
+      "sha256": "56f0e3858271af280be0c0d30e0c314395b48b07613830e5ae347cafdc8dcca2",
+      "sizeBytes": 2059
+    }
+  ],
+  "typesDictionarySourceUnchanged": false,
+  "typesDictionarySource": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\TypesDictionary.cs",
+    "sha256": "e9f028b3a68beccacb8b0f57653cea060f03fd0951977c84b374d281bc7d2a07",
+    "sizeBytes": 2955
+  },
+  "verification": {
+    "productionBuild": "dotnet build src/NewAssembly/NewAssembly.csproj --configuration Release --nologo: PASS, zero warnings/errors",
+    "nativeReproduction": {
+      "status": "passed",
+      "nonLeafVariants": 15,
+      "fragments": 18,
+      "comparison": "fresh installed-Iced decode equals every cached selected fragment; compiler leaves match exact bytes"
+    },
+    "managedBehavioralChecks": 89,
+    "managedContractChecks": 62,
+    "managedTotalChecks": 151,
+    "fullAssemblyContractRecords": 58,
+    "checkedOverflowBuild": "PASS same151 checks with -p:CheckForOverflowUnderflow=true",
+    "preexistingTypesDictionaryVerifier": "PASS methods=10 checks=57"
+  },
+  "independentReview": "Another assigned agent reviewed Serialize/Deserialize/CreateData against cached native instructions and found no source mismatch; packet increment made explicitly unchecked to preserve native wrapping.",
+  "limitations": [
+    "Original game/Unity native code is never executed. All managed behavior runs rebuilt NewAssembly.",
+    "Managed execution uses explicit test-only API subsets: BitPacking retains only the six stream signatures exercised here, implemented by DispatchProxy recordings; Unity retains Debug.LogError and CanBeNullAttribute metadata, with logging replaced by a callback. These out fixtures avoid malformed/unloadable DummyDll records and are not recovered external implementations. Production compilation and declaration comparison use full original DLL inputs.",
+    "Type.Name.GetHashCode is deliberately delegated to the host BCL, as in the original call. Numeric IDs/assembly discovery ordering/protocol interoperability across runtimes are not certified.",
+    "Original unnamed RefSafetyRulesAttribute constructor parameter uses C# spelling P_0; build/debug assembly attributes are excluded from contract comparison."
+  ],
+  "typesDictionarySourceSemanticsUnchanged": true,
+  "typesDictionarySourceChangeReason": "Exact bytes changed only in the validated formatting migration; DataProvider recovery did not alter the previously reviewed type behavior.",
+  "formatRevision": {
+    "kind": "format-only-current-proof-refresh",
+    "journal": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\formatting\\20261208-075712-4a54265e\\formatting.json",
+      "sha256": "eecddbb13838c90b5053d509f2f162aaa30501cf93148260286bb06032a7a5bd",
+      "sizeBytes": 4482494
+    },
+    "previousReport": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-recovery\\da1848b9f94a1e333c03b1f8e42e518b31fa64d44afc486afeb8dd57b1bf5217\\report.json",
+      "sha256": "da1848b9f94a1e333c03b1f8e42e518b31fa64d44afc486afeb8dd57b1bf5217",
+      "sizeBytes": 43664
+    },
+    "sourceInputChanges": [
+      {
+        "path": "src/NewAssembly/_ExplicitTypes/Microsoft/CodeAnalysis/EmbeddedAttribute.cs",
+        "beforeSha256": "e418189c42fff24b0a600bb523d1c038ca4096e2067cc014fa1238a6c04daf96",
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\_ExplicitTypes\\Microsoft\\CodeAnalysis\\EmbeddedAttribute.cs",
+          "sha256": "f2ffdee2df5b4fe81a9256e94255d8c92687599c1f3f3468a6081c4543e70607",
+          "sizeBytes": 532
+        },
+        "formatVerification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "src/NewAssembly/_ExplicitTypes/System/Runtime/CompilerServices/RefSafetyRulesAttribute.cs",
+        "beforeSha256": "4b261a8f7f1ae4ac10562c7d3b8459dae9c704287bc2537bb5a9858072a93ca9",
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\_ExplicitTypes\\System\\Runtime\\CompilerServices\\RefSafetyRulesAttribute.cs",
+          "sha256": "63ef436951e5fdc2e506b25326241a64732ed4a1457fcba9c78a6b3e6726ec61",
+          "sizeBytes": 681
+        },
+        "formatVerification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "src/NewAssembly/EFT/DataProviding/DataProvider.cs",
+        "beforeSha256": "709db29e6c0130ff52fe1a03db6c1e715fe3e3c3de692bbe780040980c3e1839",
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\EFT\\DataProviding\\DataProvider.cs",
+          "sha256": "6ec1025bc11a5bc67b938d651ce4f86106a4102ec6a2bb430e37b9eab0371dcb",
+          "sizeBytes": 8487
+        },
+        "formatVerification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "src/NewAssembly/EFT/DataProviding/EDataLifeTime.cs",
+        "beforeSha256": "0da7e847615312971fb06898520cb26f70f5c6186b37ca393177d04627c41b22",
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\EFT\\DataProviding\\EDataLifeTime.cs",
+          "sha256": "5fba8fef11e43dad6d5cc383274bf38066ec336289fc2ef9925e48a3b654d672",
+          "sizeBytes": 314
+        },
+        "formatVerification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "src/NewAssembly/EFT/DataProviding/IDataContainer.cs",
+        "beforeSha256": "2f014303f717bc7030403af79b87da13be39e8dae39f3f8e221d5410bbfc4792",
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\EFT\\DataProviding\\IDataContainer.cs",
+          "sha256": "2e969bfa50e63515d8ae6cf8678c083f090b1286ded28b68f413defffe2c2d84",
+          "sizeBytes": 265
+        },
+        "formatVerification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "src/NewAssembly/EFT/DataProviding/ISyncDataContainer.cs",
+        "beforeSha256": "0f9b5d6111372cbc6ffaec716b62841b92396457a272e6b5c462577d1796ac7c",
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\EFT\\DataProviding\\ISyncDataContainer.cs",
+          "sha256": "ede10fc543301ce26bfcb1884e3fc0d96347554e1662e49dfb5345dc0a1297ab",
+          "sizeBytes": 685
+        },
+        "formatVerification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "src/NewAssembly/Properties/AssemblyInfo.cs",
+        "beforeSha256": "c058b24476918e89bdaef65cea7761538439ab99268ac381156397272475680e",
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\Properties\\AssemblyInfo.cs",
+          "sha256": "373a4df82509793ea31bff63ba79f85f04e915eac00c1e6e328848e8e1934db0",
+          "sizeBytes": 122
+        },
+        "formatVerification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "src/NewAssembly/TypesDictionary.cs",
+        "beforeSha256": "e6cbd0731abb8810ce5063151428172cea795acbaf9d93321f26fcdf3aca5525",
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\TypesDictionary.cs",
+          "sha256": "e9f028b3a68beccacb8b0f57653cea060f03fd0951977c84b374d281bc7d2a07",
+          "sizeBytes": 2955
+        },
+        "formatVerification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "src/NewAssembly/NewAssembly.csproj",
+        "beforeSha256": "b034a3d899df809642baedfc69497501ee0fcf18243eeeaa7eace51ee0a27f35",
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\NewAssembly.csproj",
+          "sha256": "b5c7807936a629d2e499b7fa62d7345fdfd9e328f84ee2f4d05b73be268484ca",
+          "sizeBytes": 1808
+        },
+        "formatVerification": "XML element/attribute/text scope matched"
+      }
+    ],
+    "archivedInputsAndOutputs": [
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\data-provider-native.json",
+        "recordedSha256": "3be02082845d5c3f3fc476f483eac4751c5c2aaac2cea3085eaa45b78b44c50f",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-recovery\\da1848b9f94a1e333c03b1f8e42e518b31fa64d44afc486afeb8dd57b1bf5217\\files\\evidence\\data-provider-native.json",
+          "sha256": "3be02082845d5c3f3fc476f483eac4751c5c2aaac2cea3085eaa45b78b44c50f",
+          "sizeBytes": 325774
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\data-provider-validation.json",
+        "recordedSha256": "c8e8551eded2c1659eafa293cfab55a043973e8f2101911fdb3faa3074ea2887",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-recovery\\da1848b9f94a1e333c03b1f8e42e518b31fa64d44afc486afeb8dd57b1bf5217\\files\\evidence\\data-provider-validation.json",
+          "sha256": "c8e8551eded2c1659eafa293cfab55a043973e8f2101911fdb3faa3074ea2887",
+          "sizeBytes": 6860
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\data-provider\\checked-validation.json",
+        "recordedSha256": "c8e8551eded2c1659eafa293cfab55a043973e8f2101911fdb3faa3074ea2887",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-recovery\\da1848b9f94a1e333c03b1f8e42e518b31fa64d44afc486afeb8dd57b1bf5217\\files\\out\\data-provider\\checked-validation.json",
+          "sha256": "c8e8551eded2c1659eafa293cfab55a043973e8f2101911fdb3faa3074ea2887",
+          "sizeBytes": 6860
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\types-dictionary-recovery.json",
+        "recordedSha256": "ec2f2f2cbb9f06b7becd4b961939a818a25cfe11960d047efc6ae11c60162c2f",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-recovery\\da1848b9f94a1e333c03b1f8e42e518b31fa64d44afc486afeb8dd57b1bf5217\\files\\evidence\\types-dictionary-recovery.json",
+          "sha256": "ec2f2f2cbb9f06b7becd4b961939a818a25cfe11960d047efc6ae11c60162c2f",
+          "sizeBytes": 20238
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\_ExplicitTypes\\Microsoft\\CodeAnalysis\\EmbeddedAttribute.cs",
+        "recordedSha256": "e418189c42fff24b0a600bb523d1c038ca4096e2067cc014fa1238a6c04daf96",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-recovery\\da1848b9f94a1e333c03b1f8e42e518b31fa64d44afc486afeb8dd57b1bf5217\\files\\src\\NewAssembly\\_ExplicitTypes\\Microsoft\\CodeAnalysis\\EmbeddedAttribute.cs",
+          "sha256": "e418189c42fff24b0a600bb523d1c038ca4096e2067cc014fa1238a6c04daf96",
+          "sizeBytes": 531
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\_ExplicitTypes\\System\\Runtime\\CompilerServices\\RefSafetyRulesAttribute.cs",
+        "recordedSha256": "4b261a8f7f1ae4ac10562c7d3b8459dae9c704287bc2537bb5a9858072a93ca9",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-recovery\\da1848b9f94a1e333c03b1f8e42e518b31fa64d44afc486afeb8dd57b1bf5217\\files\\src\\NewAssembly\\_ExplicitTypes\\System\\Runtime\\CompilerServices\\RefSafetyRulesAttribute.cs",
+          "sha256": "4b261a8f7f1ae4ac10562c7d3b8459dae9c704287bc2537bb5a9858072a93ca9",
+          "sizeBytes": 675
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\EFT\\DataProviding\\DataProvider.cs",
+        "recordedSha256": "709db29e6c0130ff52fe1a03db6c1e715fe3e3c3de692bbe780040980c3e1839",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-recovery\\da1848b9f94a1e333c03b1f8e42e518b31fa64d44afc486afeb8dd57b1bf5217\\files\\src\\NewAssembly\\EFT\\DataProviding\\DataProvider.cs",
+          "sha256": "709db29e6c0130ff52fe1a03db6c1e715fe3e3c3de692bbe780040980c3e1839",
+          "sizeBytes": 8323
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\EFT\\DataProviding\\EDataLifeTime.cs",
+        "recordedSha256": "0da7e847615312971fb06898520cb26f70f5c6186b37ca393177d04627c41b22",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-recovery\\da1848b9f94a1e333c03b1f8e42e518b31fa64d44afc486afeb8dd57b1bf5217\\files\\src\\NewAssembly\\EFT\\DataProviding\\EDataLifeTime.cs",
+          "sha256": "0da7e847615312971fb06898520cb26f70f5c6186b37ca393177d04627c41b22",
+          "sizeBytes": 314
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\EFT\\DataProviding\\IDataContainer.cs",
+        "recordedSha256": "2f014303f717bc7030403af79b87da13be39e8dae39f3f8e221d5410bbfc4792",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-recovery\\da1848b9f94a1e333c03b1f8e42e518b31fa64d44afc486afeb8dd57b1bf5217\\files\\src\\NewAssembly\\EFT\\DataProviding\\IDataContainer.cs",
+          "sha256": "2f014303f717bc7030403af79b87da13be39e8dae39f3f8e221d5410bbfc4792",
+          "sizeBytes": 271
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\EFT\\DataProviding\\ISyncDataContainer.cs",
+        "recordedSha256": "0f9b5d6111372cbc6ffaec716b62841b92396457a272e6b5c462577d1796ac7c",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-recovery\\da1848b9f94a1e333c03b1f8e42e518b31fa64d44afc486afeb8dd57b1bf5217\\files\\src\\NewAssembly\\EFT\\DataProviding\\ISyncDataContainer.cs",
+          "sha256": "0f9b5d6111372cbc6ffaec716b62841b92396457a272e6b5c462577d1796ac7c",
+          "sizeBytes": 661
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\Properties\\AssemblyInfo.cs",
+        "recordedSha256": "c058b24476918e89bdaef65cea7761538439ab99268ac381156397272475680e",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-recovery\\da1848b9f94a1e333c03b1f8e42e518b31fa64d44afc486afeb8dd57b1bf5217\\files\\src\\NewAssembly\\Properties\\AssemblyInfo.cs",
+          "sha256": "c058b24476918e89bdaef65cea7761538439ab99268ac381156397272475680e",
+          "sizeBytes": 127
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\TypesDictionary.cs",
+        "recordedSha256": "e6cbd0731abb8810ce5063151428172cea795acbaf9d93321f26fcdf3aca5525",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-recovery\\da1848b9f94a1e333c03b1f8e42e518b31fa64d44afc486afeb8dd57b1bf5217\\files\\src\\NewAssembly\\TypesDictionary.cs",
+          "sha256": "e6cbd0731abb8810ce5063151428172cea795acbaf9d93321f26fcdf3aca5525",
+          "sizeBytes": 2733
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\NewAssembly.csproj",
+        "recordedSha256": "b034a3d899df809642baedfc69497501ee0fcf18243eeeaa7eace51ee0a27f35",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-recovery\\da1848b9f94a1e333c03b1f8e42e518b31fa64d44afc486afeb8dd57b1bf5217\\files\\src\\NewAssembly\\NewAssembly.csproj",
+          "sha256": "b034a3d899df809642baedfc69497501ee0fcf18243eeeaa7eace51ee0a27f35",
+          "sizeBytes": 1847
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\.unrecovered-methods.json",
+        "recordedSha256": "0e71066107b49a51fc5759039fa0aa0bad9b6b24e1ddddd0e8a16ebc1a952fca",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-recovery\\da1848b9f94a1e333c03b1f8e42e518b31fa64d44afc486afeb8dd57b1bf5217\\files\\src\\NewAssembly\\.unrecovered-methods.json",
+          "sha256": "0e71066107b49a51fc5759039fa0aa0bad9b6b24e1ddddd0e8a16ebc1a952fca",
+          "sizeBytes": 15167
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\.type-reference-map.json",
+        "recordedSha256": "56f0e3858271af280be0c0d30e0c314395b48b07613830e5ae347cafdc8dcca2",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-recovery\\da1848b9f94a1e333c03b1f8e42e518b31fa64d44afc486afeb8dd57b1bf5217\\files\\src\\NewAssembly\\.type-reference-map.json",
+          "sha256": "56f0e3858271af280be0c0d30e0c314395b48b07613830e5ae347cafdc8dcca2",
+          "sizeBytes": 2059
+        }
+      }
+    ],
+    "unavailablePriorMutableOutputs": [],
+    "historicalRetentionComplete": true,
+    "validation": {
+      "formatterSyntaxTreeValidationPassed": true,
+      "preformatReferencedSourcesRetainedWhereJournalMatched": true,
+      "currentManagedChecksPassed": true,
+      "currentSourceInputsRefreshed": true,
+      "originalNativeEvidenceUnmodified": true
+    },
+    "limitation": "Missing mutable old outputs are not reconstructed or claimed retained. Historical report/source snapshots plus fresh current managed and contract checks establish current state."
+  }
+}

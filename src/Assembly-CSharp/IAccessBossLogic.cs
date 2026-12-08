@@ -7,6 +7,6 @@ using Il2CppDummyDll;
 [Token(Token = "0x200030D")]
 public interface IAccessBossLogic
 {
-	[Token(Token = "0x6001382")]
-	bool HaveAccess(int playerId);
+    [Token(Token = "0x6001382")]
+    bool HaveAccess(int playerId);
 }

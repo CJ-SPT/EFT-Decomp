@@ -9,10 +9,12 @@ namespace EFT.UI;
 [Token(Token = "0x2003B0D")]
 public enum EPocketMapContextInteractions
 {
-	[Token(Token = "0x40130F3")]
-	MarkerCreate,
-	[Token(Token = "0x40130F4")]
-	MarkerEdit,
-	[Token(Token = "0x40130F5")]
-	MarkerDelete
+    [Token(Token = "0x40130F3")]
+    MarkerCreate,
+
+    [Token(Token = "0x40130F4")]
+    MarkerEdit,
+
+    [Token(Token = "0x40130F5")]
+    MarkerDelete,
 }

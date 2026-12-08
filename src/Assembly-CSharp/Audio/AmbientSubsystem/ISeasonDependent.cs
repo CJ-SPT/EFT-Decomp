@@ -9,6 +9,6 @@ namespace Audio.AmbientSubsystem;
 [Token(Token = "0x2001247")]
 public interface ISeasonDependent
 {
-	[Token(Token = "0x60077DC")]
-	void SetSeasonStatus(ESeasonStatus targetSeasonStatus);
+    [Token(Token = "0x60077DC")]
+    void SetSeasonStatus(ESeasonStatus targetSeasonStatus);
 }

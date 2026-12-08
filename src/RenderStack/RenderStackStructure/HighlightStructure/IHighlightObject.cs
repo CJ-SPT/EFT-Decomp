@@ -10,30 +10,30 @@ namespace RenderStackStructure.HighlightStructure;
 [Token(Token = "0x20001DD")]
 public interface IHighlightObject
 {
-	[Token(Token = "0x170005A4")]
-	bool Enabled
-	{
-		[Token(Token = "0x6000D6B")]
-		get;
-		[Token(Token = "0x6000D6C")]
-		set;
-	}
+    [Token(Token = "0x170005A4")]
+    bool Enabled
+    {
+        [Token(Token = "0x6000D6B")]
+        get;
+        [Token(Token = "0x6000D6C")]
+        set;
+    }
 
-	[Token(Token = "0x170005A5")]
-	Transform Target
-	{
-		[Token(Token = "0x6000D6D")]
-		get;
-		[Token(Token = "0x6000D6E")]
-		set;
-	}
+    [Token(Token = "0x170005A5")]
+    Transform Target
+    {
+        [Token(Token = "0x6000D6D")]
+        get;
+        [Token(Token = "0x6000D6E")]
+        set;
+    }
 
-	[Token(Token = "0x170005A6")]
-	Color Color
-	{
-		[Token(Token = "0x6000D6F")]
-		get;
-		[Token(Token = "0x6000D70")]
-		set;
-	}
+    [Token(Token = "0x170005A6")]
+    Color Color
+    {
+        [Token(Token = "0x6000D6F")]
+        get;
+        [Token(Token = "0x6000D70")]
+        set;
+    }
 }

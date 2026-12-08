@@ -7,16 +7,21 @@ using Il2CppDummyDll;
 [Token(Token = "0x20000B2")]
 public enum TOD_CloudType
 {
-	[Token(Token = "0x400038C")]
-	Custom,
-	[Token(Token = "0x400038D")]
-	None,
-	[Token(Token = "0x400038E")]
-	Few,
-	[Token(Token = "0x400038F")]
-	Scattered,
-	[Token(Token = "0x4000390")]
-	Broken,
-	[Token(Token = "0x4000391")]
-	Overcast
+    [Token(Token = "0x400038C")]
+    Custom,
+
+    [Token(Token = "0x400038D")]
+    None,
+
+    [Token(Token = "0x400038E")]
+    Few,
+
+    [Token(Token = "0x400038F")]
+    Scattered,
+
+    [Token(Token = "0x4000390")]
+    Broken,
+
+    [Token(Token = "0x4000391")]
+    Overcast,
 }

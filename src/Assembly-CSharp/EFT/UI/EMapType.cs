@@ -9,10 +9,12 @@ namespace EFT.UI;
 [Token(Token = "0x20036A2")]
 public enum EMapType
 {
-	[Token(Token = "0x40117DF")]
-	Act1,
-	[Token(Token = "0x40117E0")]
-	Act2,
-	[Token(Token = "0x40117E1")]
-	Act3
+    [Token(Token = "0x40117DF")]
+    Act1,
+
+    [Token(Token = "0x40117E0")]
+    Act2,
+
+    [Token(Token = "0x40117E1")]
+    Act3,
 }

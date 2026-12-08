@@ -9,12 +9,12 @@ namespace Audio.AmbientSubsystem.GameEvents;
 [Token(Token = "0x200129A")]
 public interface IAudioEventsFactory
 {
-	[Token(Token = "0x6007996")]
-	IGameEventAudioPlayer CreateHalloweenEventPlayer();
+    [Token(Token = "0x6007996")]
+    IGameEventAudioPlayer CreateHalloweenEventPlayer();
 
-	[Token(Token = "0x6007997")]
-	IGameEventAudioPlayer CreateFakeEventPlayer();
+    [Token(Token = "0x6007997")]
+    IGameEventAudioPlayer CreateFakeEventPlayer();
 
-	[Token(Token = "0x6007998")]
-	IGameEventAudioPlayer CreateChristmasEventPlayer();
+    [Token(Token = "0x6007998")]
+    IGameEventAudioPlayer CreateChristmasEventPlayer();
 }

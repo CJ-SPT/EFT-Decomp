@@ -7,6 +7,6 @@ using Il2CppDummyDll;
 [Token(Token = "0x200060D")]
 public enum EAITaskGroupType
 {
-	[Token(Token = "0x400216C")]
-	LookSensor
+    [Token(Token = "0x400216C")]
+    LookSensor,
 }

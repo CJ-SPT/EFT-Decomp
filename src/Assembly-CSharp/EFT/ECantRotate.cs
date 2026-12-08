@@ -9,10 +9,12 @@ namespace EFT;
 [Token(Token = "0x2001BE8")]
 public enum ECantRotate
 {
-	[Token(Token = "0x400A340")]
-	Epsilon,
-	[Token(Token = "0x400A341")]
-	NotGround,
-	[Token(Token = "0x400A342")]
-	MinAng
+    [Token(Token = "0x400A340")]
+    Epsilon,
+
+    [Token(Token = "0x400A341")]
+    NotGround,
+
+    [Token(Token = "0x400A342")]
+    MinAng,
 }

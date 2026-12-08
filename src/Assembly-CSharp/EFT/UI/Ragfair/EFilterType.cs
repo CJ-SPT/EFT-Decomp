@@ -9,36 +9,51 @@ namespace EFT.UI.Ragfair;
 [Token(Token = "0x2004031")]
 public enum EFilterType
 {
-	[Token(Token = "0x4014D57")]
-	OfferId,
-	[Token(Token = "0x4014D58")]
-	BuildItems,
-	[Token(Token = "0x4014D59")]
-	FilterSearch,
-	[Token(Token = "0x4014D5A")]
-	NeededSearch,
-	[Token(Token = "0x4014D5B")]
-	LinkedSearch,
-	[Token(Token = "0x4014D5C")]
-	Currency,
-	[Token(Token = "0x4014D5D")]
-	PriceFrom,
-	[Token(Token = "0x4014D5E")]
-	PriceTo,
-	[Token(Token = "0x4014D5F")]
-	QuantityFrom,
-	[Token(Token = "0x4014D60")]
-	QuantityTo,
-	[Token(Token = "0x4014D61")]
-	ConditionFrom,
-	[Token(Token = "0x4014D62")]
-	ConditionTo,
-	[Token(Token = "0x4014D63")]
-	OneHourExpiration,
-	[Token(Token = "0x4014D64")]
-	RemoveBartering,
-	[Token(Token = "0x4014D65")]
-	OfferOwnerType,
-	[Token(Token = "0x4014D66")]
-	OnlyFunctional
+    [Token(Token = "0x4014D57")]
+    OfferId,
+
+    [Token(Token = "0x4014D58")]
+    BuildItems,
+
+    [Token(Token = "0x4014D59")]
+    FilterSearch,
+
+    [Token(Token = "0x4014D5A")]
+    NeededSearch,
+
+    [Token(Token = "0x4014D5B")]
+    LinkedSearch,
+
+    [Token(Token = "0x4014D5C")]
+    Currency,
+
+    [Token(Token = "0x4014D5D")]
+    PriceFrom,
+
+    [Token(Token = "0x4014D5E")]
+    PriceTo,
+
+    [Token(Token = "0x4014D5F")]
+    QuantityFrom,
+
+    [Token(Token = "0x4014D60")]
+    QuantityTo,
+
+    [Token(Token = "0x4014D61")]
+    ConditionFrom,
+
+    [Token(Token = "0x4014D62")]
+    ConditionTo,
+
+    [Token(Token = "0x4014D63")]
+    OneHourExpiration,
+
+    [Token(Token = "0x4014D64")]
+    RemoveBartering,
+
+    [Token(Token = "0x4014D65")]
+    OfferOwnerType,
+
+    [Token(Token = "0x4014D66")]
+    OnlyFunctional,
 }

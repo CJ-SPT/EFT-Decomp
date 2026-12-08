@@ -7,6 +7,6 @@ using Il2CppDummyDll;
 [Token(Token = "0x20000D7")]
 public interface IPreProcessHandler
 {
-	[Token(Token = "0x6000578")]
-	void OnPreProcess();
+    [Token(Token = "0x6000578")]
+    void OnPreProcess();
 }

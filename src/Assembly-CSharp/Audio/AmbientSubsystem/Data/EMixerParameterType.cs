@@ -11,16 +11,21 @@ namespace Audio.AmbientSubsystem.Data;
 [Token(Token = "0x20012A5")]
 public enum EMixerParameterType
 {
-	[Token(Token = "0x4007144")]
-	None,
-	[Token(Token = "0x4007145")]
-	Volume,
-	[Token(Token = "0x4007146")]
-	LowPassFreq,
-	[Token(Token = "0x4007147")]
-	HighPassFreq,
-	[Token(Token = "0x4007148")]
-	ReverbSend,
-	[Token(Token = "0x4007149")]
-	DelaySend
+    [Token(Token = "0x4007144")]
+    None,
+
+    [Token(Token = "0x4007145")]
+    Volume,
+
+    [Token(Token = "0x4007146")]
+    LowPassFreq,
+
+    [Token(Token = "0x4007147")]
+    HighPassFreq,
+
+    [Token(Token = "0x4007148")]
+    ReverbSend,
+
+    [Token(Token = "0x4007149")]
+    DelaySend,
 }

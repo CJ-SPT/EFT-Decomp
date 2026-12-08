@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x20002BF")]
 public enum EAimingType : ushort
 {
-	[Token(Token = "0x4000E26")]
-	CommonAiming,
-	[Token(Token = "0x4000E27")]
-	UnderbarrelLauncher
+    [Token(Token = "0x4000E26")]
+    CommonAiming,
+
+    [Token(Token = "0x4000E27")]
+    UnderbarrelLauncher,
 }

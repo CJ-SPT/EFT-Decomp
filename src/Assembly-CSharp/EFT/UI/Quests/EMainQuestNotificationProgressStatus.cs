@@ -9,10 +9,12 @@ namespace EFT.UI.Quests;
 [Token(Token = "0x2003DE2")]
 public enum EMainQuestNotificationProgressStatus
 {
-	[Token(Token = "0x4013F92")]
-	Started,
-	[Token(Token = "0x4013F93")]
-	Success,
-	[Token(Token = "0x4013F94")]
-	Fail
+    [Token(Token = "0x4013F92")]
+    Started,
+
+    [Token(Token = "0x4013F93")]
+    Success,
+
+    [Token(Token = "0x4013F94")]
+    Fail,
 }

@@ -9,12 +9,15 @@ namespace EFT.Vaulting.Enums;
 [Token(Token = "0x20028B7")]
 public enum SurfaceType
 {
-	[Token(Token = "0x400E2CF")]
-	None,
-	[Token(Token = "0x400E2D0")]
-	Sloped,
-	[Token(Token = "0x400E2D1")]
-	Rectangle,
-	[Token(Token = "0x400E2D2")]
-	Hole
+    [Token(Token = "0x400E2CF")]
+    None,
+
+    [Token(Token = "0x400E2D0")]
+    Sloped,
+
+    [Token(Token = "0x400E2D1")]
+    Rectangle,
+
+    [Token(Token = "0x400E2D2")]
+    Hole,
 }

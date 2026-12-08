@@ -10,10 +10,10 @@ namespace Audio.SpatialSystem;
 [Token(Token = "0x2001194")]
 public interface IIdentifiable
 {
-	[Token(Token = "0x170011C7")]
-	IReadOnlyCollection<string> Ids
-	{
-		[Token(Token = "0x60074AE")]
-		get;
-	}
+    [Token(Token = "0x170011C7")]
+    IReadOnlyCollection<string> Ids
+    {
+        [Token(Token = "0x60074AE")]
+        get;
+    }
 }

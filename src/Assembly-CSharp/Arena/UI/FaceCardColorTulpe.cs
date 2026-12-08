@@ -12,11 +12,11 @@ namespace Arena.UI;
 [Token(Token = "0x20016AE")]
 public struct FaceCardColorTulpe
 {
-	[Token(Token = "0x400878F")]
-	[FieldOffset(Offset = "0x0")]
-	public Color GlowColor;
+    [Token(Token = "0x400878F")]
+    [FieldOffset(Offset = "0x0")]
+    public Color GlowColor;
 
-	[Token(Token = "0x4008790")]
-	[FieldOffset(Offset = "0x10")]
-	public Color ShadowColor;
+    [Token(Token = "0x4008790")]
+    [FieldOffset(Offset = "0x10")]
+    public Color ShadowColor;
 }

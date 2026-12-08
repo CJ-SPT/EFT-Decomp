@@ -9,10 +9,12 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x20030E7")]
 public enum EHighlightScope
 {
-	[Token(Token = "0x400FF8D")]
-	All,
-	[Token(Token = "0x400FF8E")]
-	Merge,
-	[Token(Token = "0x400FF8F")]
-	None
+    [Token(Token = "0x400FF8D")]
+    All,
+
+    [Token(Token = "0x400FF8E")]
+    Merge,
+
+    [Token(Token = "0x400FF8F")]
+    None,
 }

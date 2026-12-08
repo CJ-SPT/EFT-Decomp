@@ -9,6 +9,6 @@ namespace CommonAssets.Scripts.ArtilleryShelling;
 [Token(Token = "0x2001624")]
 public enum EArtilleryProjectileType
 {
-	[Token(Token = "0x40084D9")]
-	Mortar
+    [Token(Token = "0x40084D9")]
+    Mortar,
 }

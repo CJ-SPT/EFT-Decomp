@@ -9,6 +9,6 @@ namespace EFT.NextObservedPlayer;
 [Token(Token = "0x2002A2E")]
 public interface ICommandExecutable
 {
-	[Token(Token = "0x601074C")]
-	void Execute(ICommandMessage command);
+    [Token(Token = "0x601074C")]
+    void Execute(ICommandMessage command);
 }

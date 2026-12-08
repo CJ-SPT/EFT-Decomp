@@ -9,6 +9,6 @@ namespace EFT.Vaulting.Controllers;
 [Token(Token = "0x20028BA")]
 public interface IGridCalculatorControllerDebug
 {
-	[Token(Token = "0x600FFED")]
-	void UpdateGridParameters();
+    [Token(Token = "0x600FFED")]
+    void UpdateGridParameters();
 }

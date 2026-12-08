@@ -11,13 +11,13 @@ namespace RenderStackStructure.CloudsStructure;
 [Token(Token = "0x2000350")]
 public interface IClouds : IFeature
 {
-	[Token(Token = "0x1700083F")]
-	CloudLayer CloudLayerSettings
-	{
-		[Token(Token = "0x6001663")]
-		get;
-	}
+    [Token(Token = "0x1700083F")]
+    CloudLayer CloudLayerSettings
+    {
+        [Token(Token = "0x6001663")]
+        get;
+    }
 
-	[Token(Token = "0x6001664")]
-	void ApplySettings(CloudLayer cloudLayer);
+    [Token(Token = "0x6001664")]
+    void ApplySettings(CloudLayer cloudLayer);
 }

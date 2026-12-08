@@ -9,6 +9,6 @@ namespace EFT;
 [Token(Token = "0x2001AB3")]
 public interface IRollable
 {
-	[Token(Token = "0x600AF02")]
-	void RollBack();
+    [Token(Token = "0x600AF02")]
+    void RollBack();
 }

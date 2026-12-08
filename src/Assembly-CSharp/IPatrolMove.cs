@@ -7,12 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000572")]
 public interface IPatrolMove
 {
-	[Token(Token = "0x6002896")]
-	void Update();
+    [Token(Token = "0x6002896")]
+    void Update();
 
-	[Token(Token = "0x6002897")]
-	void DrawGizmosSelected();
+    [Token(Token = "0x6002897")]
+    void DrawGizmosSelected();
 
-	[Token(Token = "0x6002898")]
-	void Dispose();
+    [Token(Token = "0x6002898")]
+    void Dispose();
 }

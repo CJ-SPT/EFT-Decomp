@@ -7,6 +7,6 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000A48")]
 public interface IRainCondensatorController
 {
-	[Token(Token = "0x60048F8")]
-	void Update(float intensity);
+    [Token(Token = "0x60048F8")]
+    void Update(float intensity);
 }

@@ -9,10 +9,10 @@ namespace EFT.InventoryLogic.Operations;
 [Token(Token = "0x2003119")]
 public interface IPossibleDestroyOperation : IObservedOperation, IOperationInfo
 {
-	[Token(Token = "0x1700301F")]
-	Item Item
-	{
-		[Token(Token = "0x6012B8E")]
-		get;
-	}
+    [Token(Token = "0x1700301F")]
+    Item Item
+    {
+        [Token(Token = "0x6012B8E")]
+        get;
+    }
 }

@@ -9,12 +9,15 @@ namespace EFT.InputSystem;
 [Token(Token = "0x2002314")]
 public enum EKeyPress
 {
-	[Token(Token = "0x400C8F8")]
-	None,
-	[Token(Token = "0x400C8F9")]
-	Down,
-	[Token(Token = "0x400C8FA")]
-	Hold,
-	[Token(Token = "0x400C8FB")]
-	Up
+    [Token(Token = "0x400C8F8")]
+    None,
+
+    [Token(Token = "0x400C8F9")]
+    Down,
+
+    [Token(Token = "0x400C8FA")]
+    Hold,
+
+    [Token(Token = "0x400C8FB")]
+    Up,
 }

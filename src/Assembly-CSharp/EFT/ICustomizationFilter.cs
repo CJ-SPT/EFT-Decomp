@@ -9,6 +9,6 @@ namespace EFT;
 [Token(Token = "0x200184B")]
 public interface ICustomizationFilter
 {
-	[Token(Token = "0x6009B26")]
-	BodyCustomization FilterCustomization(BodyCustomization customization);
+    [Token(Token = "0x6009B26")]
+    BodyCustomization FilterCustomization(BodyCustomization customization);
 }

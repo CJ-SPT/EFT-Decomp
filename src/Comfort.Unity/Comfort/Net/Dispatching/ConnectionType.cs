@@ -9,8 +9,9 @@ namespace Comfort.Net.Dispatching;
 [Token(Token = "0x200003D")]
 public enum ConnectionType
 {
-	[Token(Token = "0x4000092")]
-	Connect,
-	[Token(Token = "0x4000093")]
-	Reconnect
+    [Token(Token = "0x4000092")]
+    Connect,
+
+    [Token(Token = "0x4000093")]
+    Reconnect,
 }

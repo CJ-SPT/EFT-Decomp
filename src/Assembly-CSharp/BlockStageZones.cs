@@ -10,11 +10,11 @@ using Il2CppDummyDll;
 [Token(Token = "0x20006AC")]
 public struct BlockStageZones
 {
-	[Token(Token = "0x400286E")]
-	[FieldOffset(Offset = "0x0")]
-	public int Stage;
+    [Token(Token = "0x400286E")]
+    [FieldOffset(Offset = "0x0")]
+    public int Stage;
 
-	[Token(Token = "0x400286F")]
-	[FieldOffset(Offset = "0x8")]
-	public List<BotZone> Zone;
+    [Token(Token = "0x400286F")]
+    [FieldOffset(Offset = "0x8")]
+    public List<BotZone> Zone;
 }

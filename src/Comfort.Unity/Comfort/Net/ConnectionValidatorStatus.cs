@@ -9,12 +9,15 @@ namespace Comfort.Net;
 [Token(Token = "0x200000E")]
 public enum ConnectionValidatorStatus
 {
-	[Token(Token = "0x400000E")]
-	Unknown,
-	[Token(Token = "0x400000F")]
-	Approved,
-	[Token(Token = "0x4000010")]
-	Rejected,
-	[Token(Token = "0x4000011")]
-	Bannned
+    [Token(Token = "0x400000E")]
+    Unknown,
+
+    [Token(Token = "0x400000F")]
+    Approved,
+
+    [Token(Token = "0x4000010")]
+    Rejected,
+
+    [Token(Token = "0x4000011")]
+    Bannned,
 }

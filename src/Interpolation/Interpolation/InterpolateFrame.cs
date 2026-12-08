@@ -9,11 +9,11 @@ namespace Interpolation;
 [Token(Token = "0x2000007")]
 public struct InterpolateFrame<TValue>
 {
-	[Token(Token = "0x4000004")]
-	[FieldOffset(Offset = "0x0")]
-	public float DeltaTime;
+    [Token(Token = "0x4000004")]
+    [FieldOffset(Offset = "0x0")]
+    public float DeltaTime;
 
-	[Token(Token = "0x4000005")]
-	[FieldOffset(Offset = "0x0")]
-	public TValue Frame;
+    [Token(Token = "0x4000005")]
+    [FieldOffset(Offset = "0x0")]
+    public TValue Frame;
 }

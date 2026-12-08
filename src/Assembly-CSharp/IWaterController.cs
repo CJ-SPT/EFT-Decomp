@@ -7,9 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000A51")]
 public interface IWaterController
 {
-	[Token(Token = "0x6004925")]
-	void Initialize();
+    [Token(Token = "0x6004925")]
+    void Initialize();
 
-	[Token(Token = "0x6004926")]
-	void Synchronize(bool value);
+    [Token(Token = "0x6004926")]
+    void Synchronize(bool value);
 }

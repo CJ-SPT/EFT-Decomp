@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.SeasonalPerks;
 
 [Token(Token = "0x2002923")]
-public interface IPassiveSeasonalPerkEffect : ISeasonalPerkEffect
-{
-}
+public interface IPassiveSeasonalPerkEffect : ISeasonalPerkEffect { }

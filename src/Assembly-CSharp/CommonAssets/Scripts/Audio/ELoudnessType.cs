@@ -9,10 +9,12 @@ namespace CommonAssets.Scripts.Audio;
 [Token(Token = "0x2001604")]
 public enum ELoudnessType
 {
-	[Token(Token = "0x400844D")]
-	Quiet,
-	[Token(Token = "0x400844E")]
-	Normal,
-	[Token(Token = "0x400844F")]
-	Loud
+    [Token(Token = "0x400844D")]
+    Quiet,
+
+    [Token(Token = "0x400844E")]
+    Normal,
+
+    [Token(Token = "0x400844F")]
+    Loud,
 }

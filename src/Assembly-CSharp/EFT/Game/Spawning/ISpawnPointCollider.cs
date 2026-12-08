@@ -10,9 +10,9 @@ namespace EFT.Game.Spawning;
 [Token(Token = "0x2003233")]
 public interface ISpawnPointCollider
 {
-	[Token(Token = "0x60130D1")]
-	bool Contains(Vector3 point);
+    [Token(Token = "0x60130D1")]
+    bool Contains(Vector3 point);
 
-	[Token(Token = "0x60130D2")]
-	string DebugInfo();
+    [Token(Token = "0x60130D2")]
+    string DebugInfo();
 }

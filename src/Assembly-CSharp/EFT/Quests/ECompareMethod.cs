@@ -11,22 +11,27 @@ namespace EFT.Quests;
 [JsonConverter(typeof(EnumConverter<ECompareMethod>))]
 public enum ECompareMethod
 {
-	[Token(Token = "0x40154A0")]
-	[JsonEnumName(">=")]
-	MoreOrEqual,
-	[Token(Token = "0x40154A1")]
-	[JsonEnumName("==")]
-	Equal,
-	[Token(Token = "0x40154A2")]
-	[JsonEnumName("!=")]
-	NotEqual,
-	[Token(Token = "0x40154A3")]
-	[JsonEnumName(">")]
-	More,
-	[Token(Token = "0x40154A4")]
-	[JsonEnumName("<")]
-	Less,
-	[Token(Token = "0x40154A5")]
-	[JsonEnumName("<=")]
-	LessOrEqual
+    [Token(Token = "0x40154A0")]
+    [JsonEnumName(">=")]
+    MoreOrEqual,
+
+    [Token(Token = "0x40154A1")]
+    [JsonEnumName("==")]
+    Equal,
+
+    [Token(Token = "0x40154A2")]
+    [JsonEnumName("!=")]
+    NotEqual,
+
+    [Token(Token = "0x40154A3")]
+    [JsonEnumName(">")]
+    More,
+
+    [Token(Token = "0x40154A4")]
+    [JsonEnumName("<")]
+    Less,
+
+    [Token(Token = "0x40154A5")]
+    [JsonEnumName("<=")]
+    LessOrEqual,
 }

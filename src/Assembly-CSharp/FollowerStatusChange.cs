@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x20002FF")]
 public enum FollowerStatusChange
 {
-	[Token(Token = "0x4000FA6")]
-	Add = 1,
-	[Token(Token = "0x4000FA7")]
-	Remove
+    [Token(Token = "0x4000FA6")]
+    Add = 1,
+
+    [Token(Token = "0x4000FA7")]
+    Remove,
 }

@@ -9,12 +9,15 @@ namespace EFT.Communications;
 [Token(Token = "0x200239B")]
 public enum ENotificationDurationType
 {
-	[Token(Token = "0x400CC1B")]
-	Default,
-	[Token(Token = "0x400CC1C")]
-	Long,
-	[Token(Token = "0x400CC1D")]
-	Infinite,
-	[Token(Token = "0x400CC1E")]
-	Custom
+    [Token(Token = "0x400CC1B")]
+    Default,
+
+    [Token(Token = "0x400CC1C")]
+    Long,
+
+    [Token(Token = "0x400CC1D")]
+    Infinite,
+
+    [Token(Token = "0x400CC1E")]
+    Custom,
 }

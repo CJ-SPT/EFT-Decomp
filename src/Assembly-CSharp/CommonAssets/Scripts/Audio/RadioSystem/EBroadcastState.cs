@@ -9,12 +9,15 @@ namespace CommonAssets.Scripts.Audio.RadioSystem;
 [Token(Token = "0x2001614")]
 public enum EBroadcastState
 {
-	[Token(Token = "0x4008487")]
-	None,
-	[Token(Token = "0x4008488")]
-	Started,
-	[Token(Token = "0x4008489")]
-	Paused,
-	[Token(Token = "0x400848A")]
-	Stopped
+    [Token(Token = "0x4008487")]
+    None,
+
+    [Token(Token = "0x4008488")]
+    Started,
+
+    [Token(Token = "0x4008489")]
+    Paused,
+
+    [Token(Token = "0x400848A")]
+    Stopped,
 }

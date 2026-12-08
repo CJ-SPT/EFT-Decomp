@@ -10,11 +10,11 @@ namespace RenderStackStructure.AmbientLightStructure;
 [Token(Token = "0x2000372")]
 public struct SphericalHarmonicsContainer
 {
-	[Token(Token = "0x4001712")]
-	[FieldOffset(Offset = "0x0")]
-	public SphericalHarmonicsL2 FullSH;
+    [Token(Token = "0x4001712")]
+    [FieldOffset(Offset = "0x0")]
+    public SphericalHarmonicsL2 FullSH;
 
-	[Token(Token = "0x4001713")]
-	[FieldOffset(Offset = "0x6C")]
-	public SphericalHarmonicsL2 SHWithoutTop;
+    [Token(Token = "0x4001713")]
+    [FieldOffset(Offset = "0x6C")]
+    public SphericalHarmonicsL2 SHWithoutTop;
 }

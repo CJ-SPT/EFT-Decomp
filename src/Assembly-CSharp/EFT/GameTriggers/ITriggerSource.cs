@@ -10,16 +10,16 @@ namespace EFT.GameTriggers;
 [Token(Token = "0x2003386")]
 public interface ITriggerSource
 {
-	[Token(Token = "0x170032B0")]
-	bool IsClientAuthority
-	{
-		[Token(Token = "0x601388A")]
-		get;
-	}
+    [Token(Token = "0x170032B0")]
+    bool IsClientAuthority
+    {
+        [Token(Token = "0x601388A")]
+        get;
+    }
 
-	[Token(Token = "0x6013889")]
-	IEnumerable<string> GetTriggers();
+    [Token(Token = "0x6013889")]
+    IEnumerable<string> GetTriggers();
 
-	[Token(Token = "0x601388B")]
-	bool TryRename(string oldTriggerId, string newTriggerId);
+    [Token(Token = "0x601388B")]
+    bool TryRename(string oldTriggerId, string newTriggerId);
 }

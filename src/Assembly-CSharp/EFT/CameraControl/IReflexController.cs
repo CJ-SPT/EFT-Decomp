@@ -10,12 +10,12 @@ namespace EFT.CameraControl;
 [Token(Token = "0x2003483")]
 public interface IReflexController
 {
-	[Token(Token = "0x6013E4F")]
-	void DoReflexTriggerFlash();
+    [Token(Token = "0x6013E4F")]
+    void DoReflexTriggerFlash();
 
-	[Token(Token = "0x6013E50")]
-	void OnOffReflexIfCan();
+    [Token(Token = "0x6013E50")]
+    void OnOffReflexIfCan();
 
-	[Token(Token = "0x6013E51")]
-	void SetNvidiaReflexModeInstant(ENvidiaReflexMode obj);
+    [Token(Token = "0x6013E51")]
+    void SetNvidiaReflexModeInstant(ENvidiaReflexMode obj);
 }

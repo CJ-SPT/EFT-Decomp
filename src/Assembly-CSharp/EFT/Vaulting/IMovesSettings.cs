@@ -9,17 +9,17 @@ namespace EFT.Vaulting;
 [Token(Token = "0x2002841")]
 public interface IMovesSettings
 {
-	[Token(Token = "0x17002535")]
-	IVaultSettings VaultSettings
-	{
-		[Token(Token = "0x600FBDD")]
-		get;
-	}
+    [Token(Token = "0x17002535")]
+    IVaultSettings VaultSettings
+    {
+        [Token(Token = "0x600FBDD")]
+        get;
+    }
 
-	[Token(Token = "0x17002536")]
-	IClimbSettings ClimbSettings
-	{
-		[Token(Token = "0x600FBDE")]
-		get;
-	}
+    [Token(Token = "0x17002536")]
+    IClimbSettings ClimbSettings
+    {
+        [Token(Token = "0x600FBDE")]
+        get;
+    }
 }

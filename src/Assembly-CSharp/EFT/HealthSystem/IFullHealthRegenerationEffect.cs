@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.HealthSystem;
 
 [Token(Token = "0x2002CA2")]
-public interface IFullHealthRegenerationEffect : IHealthEffect, IRestorable
-{
-}
+public interface IFullHealthRegenerationEffect : IHealthEffect, IRestorable { }

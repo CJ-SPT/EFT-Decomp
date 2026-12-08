@@ -7,14 +7,18 @@ using Il2CppDummyDll;
 [Token(Token = "0x20000B3")]
 public enum TOD_WeatherType
 {
-	[Token(Token = "0x4000393")]
-	Custom,
-	[Token(Token = "0x4000394")]
-	Clear,
-	[Token(Token = "0x4000395")]
-	Storm,
-	[Token(Token = "0x4000396")]
-	Dust,
-	[Token(Token = "0x4000397")]
-	Fog
+    [Token(Token = "0x4000393")]
+    Custom,
+
+    [Token(Token = "0x4000394")]
+    Clear,
+
+    [Token(Token = "0x4000395")]
+    Storm,
+
+    [Token(Token = "0x4000396")]
+    Dust,
+
+    [Token(Token = "0x4000397")]
+    Fog,
 }

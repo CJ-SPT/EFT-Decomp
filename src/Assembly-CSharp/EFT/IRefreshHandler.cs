@@ -10,6 +10,6 @@ namespace EFT;
 [Token(Token = "0x2001918")]
 public interface IRefreshHandler : IItemRelatedView
 {
-	[Token(Token = "0x6009F53")]
-	void OnRefreshItem(RefreshItemEventArgs args);
+    [Token(Token = "0x6009F53")]
+    void OnRefreshItem(RefreshItemEventArgs args);
 }

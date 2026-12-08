@@ -9,9 +9,9 @@ namespace Audio.Weapons;
 [Token(Token = "0x20010DE")]
 public interface IWeaponModAudioController
 {
-	[Token(Token = "0x6006F31")]
-	void Init(int playerRaidId, FirearmsAnimator firearmsAnimator);
+    [Token(Token = "0x6006F31")]
+    void Init(int playerRaidId, FirearmsAnimator firearmsAnimator);
 
-	[Token(Token = "0x6006F32")]
-	void Clear();
+    [Token(Token = "0x6006F32")]
+    void Clear();
 }

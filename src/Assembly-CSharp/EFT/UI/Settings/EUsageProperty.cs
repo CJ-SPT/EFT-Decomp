@@ -11,20 +11,27 @@ namespace EFT.UI.Settings;
 [Flags]
 public enum EUsageProperty
 {
-	[Token(Token = "0x4013CCB")]
-	None = 0,
-	[Token(Token = "0x4013CCC")]
-	Cpu = 1,
-	[Token(Token = "0x4013CCD")]
-	Gpu = 2,
-	[Token(Token = "0x4013CCE")]
-	Ram = 4,
-	[Token(Token = "0x4013CCF")]
-	CpuGpu = Cpu | Gpu,
-	[Token(Token = "0x4013CD0")]
-	CpuRam = Cpu | Ram,
-	[Token(Token = "0x4013CD1")]
-	GpuRam = Gpu | Ram,
-	[Token(Token = "0x4013CD2")]
-	CpuGpuRam = CpuGpu | Ram
+    [Token(Token = "0x4013CCB")]
+    None = 0,
+
+    [Token(Token = "0x4013CCC")]
+    Cpu = 1,
+
+    [Token(Token = "0x4013CCD")]
+    Gpu = 2,
+
+    [Token(Token = "0x4013CCE")]
+    Ram = 4,
+
+    [Token(Token = "0x4013CCF")]
+    CpuGpu = Cpu | Gpu,
+
+    [Token(Token = "0x4013CD0")]
+    CpuRam = Cpu | Ram,
+
+    [Token(Token = "0x4013CD1")]
+    GpuRam = Gpu | Ram,
+
+    [Token(Token = "0x4013CD2")]
+    CpuGpuRam = CpuGpu | Ram,
 }

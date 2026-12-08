@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.ActiveHeadphones;
 
 [Token(Token = "0x2002488")]
-public interface IActiveHeadphones : IHeadphonesTemplateComponent
-{
-}
+public interface IActiveHeadphones : IHeadphonesTemplateComponent { }

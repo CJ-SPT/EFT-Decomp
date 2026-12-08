@@ -9,8 +9,9 @@ namespace EFT.UI.Seasons;
 [Token(Token = "0x2003FEB")]
 public enum EBattlePassUniversalDocumentsHandoverState
 {
-	[Token(Token = "0x4014BDB")]
-	CanHandover,
-	[Token(Token = "0x4014BDC")]
-	NotEnoughUniversalDocuments
+    [Token(Token = "0x4014BDB")]
+    CanHandover,
+
+    [Token(Token = "0x4014BDC")]
+    NotEnoughUniversalDocuments,
 }

@@ -10,9 +10,9 @@ namespace EFT.Visual;
 [Token(Token = "0x20022D3")]
 public interface IDress
 {
-	[Token(Token = "0x600DF05")]
-	void Init(Item item, bool isAnimated);
+    [Token(Token = "0x600DF05")]
+    void Init(Item item, bool isAnimated);
 
-	[Token(Token = "0x600DF06")]
-	void Deinit();
+    [Token(Token = "0x600DF06")]
+    void Deinit();
 }

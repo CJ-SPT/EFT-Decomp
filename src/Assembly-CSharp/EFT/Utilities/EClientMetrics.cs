@@ -9,10 +9,12 @@ namespace EFT.Utilities;
 [Token(Token = "0x20027B2")]
 public enum EClientMetrics
 {
-	[Token(Token = "0x400DE11")]
-	Online,
-	[Token(Token = "0x400DE12")]
-	OfflinePVE,
-	[Token(Token = "0x400DE13")]
-	Training
+    [Token(Token = "0x400DE11")]
+    Online,
+
+    [Token(Token = "0x400DE12")]
+    OfflinePVE,
+
+    [Token(Token = "0x400DE13")]
+    Training,
 }

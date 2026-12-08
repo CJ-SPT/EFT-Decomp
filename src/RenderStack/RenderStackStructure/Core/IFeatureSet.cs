@@ -9,6 +9,7 @@ namespace RenderStackStructure.Core;
 [Token(Token = "0x20003AB")]
 public interface IFeatureSet
 {
-	[Token(Token = "0x60018AF")]
-	T Get<T>() where T : class, IFeature;
+    [Token(Token = "0x60018AF")]
+    T Get<T>()
+        where T : class, IFeature;
 }

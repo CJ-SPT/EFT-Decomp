@@ -9,10 +9,10 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002DC4")]
 public interface IContainerResizeResult : IOperationResult, IRollable
 {
-	[Token(Token = "0x17002BEC")]
-	bool IsRealResize
-	{
-		[Token(Token = "0x6011A67")]
-		get;
-	}
+    [Token(Token = "0x17002BEC")]
+    bool IsRealResize
+    {
+        [Token(Token = "0x6011A67")]
+        get;
+    }
 }

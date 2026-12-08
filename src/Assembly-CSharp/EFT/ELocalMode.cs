@@ -9,12 +9,15 @@ namespace EFT;
 [Token(Token = "0x20018BB")]
 public enum ELocalMode
 {
-	[Token(Token = "0x40092F6")]
-	TRAINING,
-	[Token(Token = "0x40092F7")]
-	PVE_OFFLINE,
-	[Token(Token = "0x40092F8")]
-	NARRATE,
-	[Token(Token = "0x40092F9")]
-	TUTORIAL
+    [Token(Token = "0x40092F6")]
+    TRAINING,
+
+    [Token(Token = "0x40092F7")]
+    PVE_OFFLINE,
+
+    [Token(Token = "0x40092F8")]
+    NARRATE,
+
+    [Token(Token = "0x40092F9")]
+    TUTORIAL,
 }

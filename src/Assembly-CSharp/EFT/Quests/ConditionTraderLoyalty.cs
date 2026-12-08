@@ -12,10 +12,10 @@ namespace EFT.Quests;
 [Obfuscation(Exclude = true)]
 public sealed class ConditionTraderLoyalty : ConditionOneTarget
 {
-	[Token(Token = "0x60190AF")]
-	[Address(RVA = "0x19D0F40", Offset = "0x19CF940", VA = "0x1819D0F40")]
-	public ConditionTraderLoyalty()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060190AF token=0x60190AF RVA=0x19D0F40");
-	}
+    [Token(Token = "0x60190AF")]
+    [Address(RVA = "0x19D0F40", Offset = "0x19CF940", VA = "0x1819D0F40")]
+    public ConditionTraderLoyalty()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060190AF token=0x60190AF RVA=0x19D0F40");
+    }
 }

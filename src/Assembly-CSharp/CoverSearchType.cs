@@ -7,14 +7,18 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000130")]
 public enum CoverSearchType
 {
-	[Token(Token = "0x4000727")]
-	shoot_toCover_toBot_Distances,
-	[Token(Token = "0x4000728")]
-	distToBot,
-	[Token(Token = "0x4000729")]
-	distToBotAndToCenter,
-	[Token(Token = "0x400072A")]
-	distToToCenter,
-	[Token(Token = "0x400072B")]
-	closerToSelectedPoint
+    [Token(Token = "0x4000727")]
+    shoot_toCover_toBot_Distances,
+
+    [Token(Token = "0x4000728")]
+    distToBot,
+
+    [Token(Token = "0x4000729")]
+    distToBotAndToCenter,
+
+    [Token(Token = "0x400072A")]
+    distToToCenter,
+
+    [Token(Token = "0x400072B")]
+    closerToSelectedPoint,
 }

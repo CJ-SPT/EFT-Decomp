@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x20006B2")]
 public enum ETryChangeWaitLayer
 {
-	[Token(Token = "0x4002882")]
-	activate,
-	[Token(Token = "0x4002883")]
-	deactivate
+    [Token(Token = "0x4002882")]
+    activate,
+
+    [Token(Token = "0x4002883")]
+    deactivate,
 }

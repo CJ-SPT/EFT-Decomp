@@ -11,12 +11,12 @@ namespace EFT;
 [Token(Token = "0x2001BC0")]
 public interface IIntroActionsEvents
 {
-	[Token(Token = "0x140001ED")]
-	event Action<IAnimatorEventParameter> OnStartRaisingEvent;
+    [Token(Token = "0x140001ED")]
+    event Action<IAnimatorEventParameter> OnStartRaisingEvent;
 
-	[Token(Token = "0x140001EE")]
-	event Action<IAnimatorEventParameter> OnFinishRaisingEvent;
+    [Token(Token = "0x140001EE")]
+    event Action<IAnimatorEventParameter> OnFinishRaisingEvent;
 
-	[Token(Token = "0x140001EF")]
-	event Action<IAnimatorEventParameter> OnPlaySoundEvent;
+    [Token(Token = "0x140001EF")]
+    event Action<IAnimatorEventParameter> OnPlaySoundEvent;
 }

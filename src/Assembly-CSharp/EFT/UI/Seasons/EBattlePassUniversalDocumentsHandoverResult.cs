@@ -9,10 +9,12 @@ namespace EFT.UI.Seasons;
 [Token(Token = "0x2003FEA")]
 public enum EBattlePassUniversalDocumentsHandoverResult
 {
-	[Token(Token = "0x4014BD7")]
-	None,
-	[Token(Token = "0x4014BD8")]
-	Handover,
-	[Token(Token = "0x4014BD9")]
-	OpenShop
+    [Token(Token = "0x4014BD7")]
+    None,
+
+    [Token(Token = "0x4014BD8")]
+    Handover,
+
+    [Token(Token = "0x4014BD9")]
+    OpenShop,
 }

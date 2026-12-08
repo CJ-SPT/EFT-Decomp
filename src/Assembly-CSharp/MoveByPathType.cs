@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000855")]
 public enum MoveByPathType
 {
-	[Token(Token = "0x4003036")]
-	Once,
-	[Token(Token = "0x4003037")]
-	Loop,
-	[Token(Token = "0x4003038")]
-	Flip
+    [Token(Token = "0x4003036")]
+    Once,
+
+    [Token(Token = "0x4003037")]
+    Loop,
+
+    [Token(Token = "0x4003038")]
+    Flip,
 }

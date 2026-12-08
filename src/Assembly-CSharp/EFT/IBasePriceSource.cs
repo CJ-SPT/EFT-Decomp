@@ -9,6 +9,6 @@ namespace EFT;
 [Token(Token = "0x200201F")]
 public interface IBasePriceSource
 {
-	[Token(Token = "0x600CF99")]
-	double GetBasePrice(MongoID itemId);
+    [Token(Token = "0x600CF99")]
+    double GetBasePrice(MongoID itemId);
 }

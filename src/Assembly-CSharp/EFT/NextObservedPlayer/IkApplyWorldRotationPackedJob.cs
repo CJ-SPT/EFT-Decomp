@@ -15,15 +15,15 @@ namespace EFT.NextObservedPlayer;
 [BurstCompile]
 public struct IkApplyWorldRotationPackedJob : IJobParallelForTransform
 {
-	[Token(Token = "0x400EA1C")]
-	[FieldOffset(Offset = "0x0")]
-	[ReadOnly]
-	public NativeArray<quaternion> Rotations;
+    [Token(Token = "0x400EA1C")]
+    [FieldOffset(Offset = "0x0")]
+    [ReadOnly]
+    public NativeArray<quaternion> Rotations;
 
-	[Token(Token = "0x601093E")]
-	[Address(RVA = "0xF64320", Offset = "0xF62D20", VA = "0x180F64320", Slot = "4")]
-	public void Execute(int index, TransformAccess transform)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0601093E token=0x601093E RVA=0xF64320");
-	}
+    [Token(Token = "0x601093E")]
+    [Address(RVA = "0xF64320", Offset = "0xF62D20", VA = "0x180F64320", Slot = "4")]
+    public void Execute(int index, TransformAccess transform)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0601093E token=0x601093E RVA=0xF64320");
+    }
 }

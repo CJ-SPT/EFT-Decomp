@@ -8,4 +8,5 @@ using Il2CppDummyDll;
 namespace Comfort.Communication;
 
 [Token(Token = "0x2000073")]
-public delegate T InterfaceFactory<T>(Delegate[] delegates) where T : class;
+public delegate T InterfaceFactory<T>(Delegate[] delegates)
+    where T : class;

@@ -9,11 +9,11 @@ using Il2CppDummyDll;
 [Token(Token = "0x200029B")]
 public struct MiddleGraphStoredEdge
 {
-	[Token(Token = "0x4000D50")]
-	[FieldOffset(Offset = "0x0")]
-	public int A;
+    [Token(Token = "0x4000D50")]
+    [FieldOffset(Offset = "0x0")]
+    public int A;
 
-	[Token(Token = "0x4000D51")]
-	[FieldOffset(Offset = "0x4")]
-	public int B;
+    [Token(Token = "0x4000D51")]
+    [FieldOffset(Offset = "0x4")]
+    public int B;
 }

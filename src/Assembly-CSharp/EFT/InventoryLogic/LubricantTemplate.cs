@@ -10,10 +10,10 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002E52")]
 public class LubricantTemplate : BarterItemTemplate
 {
-	[Token(Token = "0x6011D00")]
-	[Address(RVA = "0x10B9FC0", Offset = "0x10B89C0", VA = "0x1810B9FC0")]
-	public LubricantTemplate()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06011D00 token=0x6011D00 RVA=0x10B9FC0");
-	}
+    [Token(Token = "0x6011D00")]
+    [Address(RVA = "0x10B9FC0", Offset = "0x10B89C0", VA = "0x1810B9FC0")]
+    public LubricantTemplate()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06011D00 token=0x6011D00 RVA=0x10B9FC0");
+    }
 }

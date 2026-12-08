@@ -9,12 +9,15 @@ namespace RenderStackStructure.SsrStructure;
 [Token(Token = "0x200015C")]
 public enum Quality
 {
-	[Token(Token = "0x4000AA7")]
-	Low,
-	[Token(Token = "0x4000AA8")]
-	Medium,
-	[Token(Token = "0x4000AA9")]
-	High,
-	[Token(Token = "0x4000AAA")]
-	Ultra
+    [Token(Token = "0x4000AA7")]
+    Low,
+
+    [Token(Token = "0x4000AA8")]
+    Medium,
+
+    [Token(Token = "0x4000AA9")]
+    High,
+
+    [Token(Token = "0x4000AAA")]
+    Ultra,
 }

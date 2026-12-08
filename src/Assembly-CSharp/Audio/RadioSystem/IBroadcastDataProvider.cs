@@ -11,6 +11,6 @@ namespace Audio.RadioSystem;
 [Token(Token = "0x200110C")]
 public interface IBroadcastDataProvider
 {
-	[Token(Token = "0x6007071")]
-	bool TryGetClipAndBroadcastTime(ERadioStation station, out AudioClip clip, out double broadcastTime);
+    [Token(Token = "0x6007071")]
+    bool TryGetClipAndBroadcastTime(ERadioStation station, out AudioClip clip, out double broadcastTime);
 }

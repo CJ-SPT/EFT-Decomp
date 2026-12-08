@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.HealthSystem;
 
 [Token(Token = "0x2002CA0")]
-public interface IInsignificant
-{
-}
+public interface IInsignificant { }

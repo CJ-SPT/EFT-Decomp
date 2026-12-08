@@ -10,15 +10,15 @@ namespace EFT.NetworkPackets;
 [Token(Token = "0x2000024")]
 public struct SyncPositionPacket
 {
-	[Token(Token = "0x40000B3")]
-	[FieldOffset(Offset = "0x0")]
-	public byte Iteration;
+    [Token(Token = "0x40000B3")]
+    [FieldOffset(Offset = "0x0")]
+    public byte Iteration;
 
-	[Token(Token = "0x40000B4")]
-	[FieldOffset(Offset = "0x4")]
-	public Vector3 Position;
+    [Token(Token = "0x40000B4")]
+    [FieldOffset(Offset = "0x4")]
+    public Vector3 Position;
 
-	[Token(Token = "0x40000B5")]
-	[FieldOffset(Offset = "0x10")]
-	public SyncPositionReason Reason;
+    [Token(Token = "0x40000B5")]
+    [FieldOffset(Offset = "0x10")]
+    public SyncPositionReason Reason;
 }

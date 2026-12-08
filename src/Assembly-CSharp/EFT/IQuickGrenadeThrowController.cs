@@ -8,6 +8,4 @@ using Il2CppDummyDll;
 namespace EFT;
 
 [Token(Token = "0x2001B12")]
-public interface IQuickGrenadeThrowController : IQuickUseHandsController<ThrowWeap>, IQuickUseHandsController, IHandsController
-{
-}
+public interface IQuickGrenadeThrowController : IQuickUseHandsController<ThrowWeap>, IQuickUseHandsController, IHandsController { }

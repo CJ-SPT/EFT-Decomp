@@ -9,12 +9,15 @@ namespace GPUInstancer;
 [Token(Token = "0x2001320")]
 public enum BillboardQuality
 {
-	[Token(Token = "0x40074BE")]
-	Low,
-	[Token(Token = "0x40074BF")]
-	Mid,
-	[Token(Token = "0x40074C0")]
-	High,
-	[Token(Token = "0x40074C1")]
-	VeryHigh
+    [Token(Token = "0x40074BE")]
+    Low,
+
+    [Token(Token = "0x40074BF")]
+    Mid,
+
+    [Token(Token = "0x40074C0")]
+    High,
+
+    [Token(Token = "0x40074C1")]
+    VeryHigh,
 }

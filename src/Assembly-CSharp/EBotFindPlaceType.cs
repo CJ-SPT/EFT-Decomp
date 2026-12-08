@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x20004F2")]
 public enum EBotFindPlaceType
 {
-	[Token(Token = "0x4001B2C")]
-	aroundMe,
-	[Token(Token = "0x4001B2D")]
-	aroundEnemy
+    [Token(Token = "0x4001B2C")]
+    aroundMe,
+
+    [Token(Token = "0x4001B2D")]
+    aroundEnemy,
 }

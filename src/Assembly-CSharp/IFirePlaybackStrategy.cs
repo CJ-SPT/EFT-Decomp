@@ -7,9 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000B0A")]
 public interface IFirePlaybackStrategy
 {
-	[Token(Token = "0x6004E1C")]
-	bool CanPlay(in ShooterPlaybackContext playbackContext, int shotsCount);
+    [Token(Token = "0x6004E1C")]
+    bool CanPlay(in ShooterPlaybackContext playbackContext, int shotsCount);
 
-	[Token(Token = "0x6004E1D")]
-	void PlaySequence(in ShooterPlaybackContext playbackContext, int shotsCount);
+    [Token(Token = "0x6004E1D")]
+    void PlaySequence(in ShooterPlaybackContext playbackContext, int shotsCount);
 }

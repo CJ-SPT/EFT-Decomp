@@ -9,8 +9,9 @@ namespace RenderStackStructure.WboitSmokeStructure;
 [Token(Token = "0x20000E4")]
 public enum EParticleRenderScale
 {
-	[Token(Token = "0x40006F6")]
-	Third = 33,
-	[Token(Token = "0x40006F7")]
-	Quarter = 25
+    [Token(Token = "0x40006F6")]
+    Third = 33,
+
+    [Token(Token = "0x40006F7")]
+    Quarter = 25,
 }

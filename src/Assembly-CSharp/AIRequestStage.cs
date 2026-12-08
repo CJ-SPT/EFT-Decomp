@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000587")]
 public enum AIRequestStage
 {
-	[Token(Token = "0x4001E69")]
-	none,
-	[Token(Token = "0x4001E6A")]
-	lookAt,
-	[Token(Token = "0x4001E6B")]
-	gestus
+    [Token(Token = "0x4001E69")]
+    none,
+
+    [Token(Token = "0x4001E6A")]
+    lookAt,
+
+    [Token(Token = "0x4001E6B")]
+    gestus,
 }

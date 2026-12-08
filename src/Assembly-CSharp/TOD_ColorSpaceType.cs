@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x20000AD")]
 public enum TOD_ColorSpaceType
 {
-	[Token(Token = "0x4000379")]
-	Auto,
-	[Token(Token = "0x400037A")]
-	Linear,
-	[Token(Token = "0x400037B")]
-	Gamma
+    [Token(Token = "0x4000379")]
+    Auto,
+
+    [Token(Token = "0x400037A")]
+    Linear,
+
+    [Token(Token = "0x400037B")]
+    Gamma,
 }

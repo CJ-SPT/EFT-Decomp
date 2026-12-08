@@ -11,12 +11,12 @@ namespace Audio.ConfiguredAudioPlayer;
 [Token(Token = "0x2001207")]
 public interface IConfiguredAudioPlayer
 {
-	[Token(Token = "0x600763D")]
-	void Play(AudioClipConfig config, bool force = false);
+    [Token(Token = "0x600763D")]
+    void Play(AudioClipConfig config, bool force = false);
 
-	[Token(Token = "0x600763E")]
-	void Stop([Optional][DefaultParameterValue(false)] bool allowFadeout, [Optional] Action onStopped);
+    [Token(Token = "0x600763E")]
+    void Stop([Optional] [DefaultParameterValue(false)] bool allowFadeout, [Optional] Action onStopped);
 
-	[Token(Token = "0x600763F")]
-	void Release([Optional][DefaultParameterValue(false)] bool allowFadeout, [Optional] Action onReleased);
+    [Token(Token = "0x600763F")]
+    void Release([Optional] [DefaultParameterValue(false)] bool allowFadeout, [Optional] Action onReleased);
 }

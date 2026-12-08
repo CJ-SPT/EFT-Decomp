@@ -9,6 +9,6 @@ namespace AnimationEventSystem;
 [Token(Token = "0x2001484")]
 public interface IAnimationEventsConsumer
 {
-	[Token(Token = "0x600841D")]
-	void ReceiveEvent(AnimationEvent @event, IAnimator animator, in AnimatorStateInfoWrapper stateInfo, float normalizedTime);
+    [Token(Token = "0x600841D")]
+    void ReceiveEvent(AnimationEvent @event, IAnimator animator, in AnimatorStateInfoWrapper stateInfo, float normalizedTime);
 }

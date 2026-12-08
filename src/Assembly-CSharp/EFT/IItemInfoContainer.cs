@@ -9,6 +9,6 @@ namespace EFT;
 [Token(Token = "0x20017E8")]
 public interface IItemInfoContainer
 {
-	[Token(Token = "0x600998A")]
-	void SetItemInfo(ItemInfo info);
+    [Token(Token = "0x600998A")]
+    void SetItemInfo(ItemInfo info);
 }

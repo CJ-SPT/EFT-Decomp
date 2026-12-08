@@ -11,6 +11,6 @@ namespace RenderStackStructure.HiZGpuCullingStructure;
 [Token(Token = "0x20001F1")]
 public interface IHiZGpuCulling : IFeature
 {
-	[Token(Token = "0x6000DDB")]
-	bool TryGetForCamera(CameraType cameraType, out IHiZCameraCulling culling);
+    [Token(Token = "0x6000DDB")]
+    bool TryGetForCamera(CameraType cameraType, out IHiZCameraCulling culling);
 }

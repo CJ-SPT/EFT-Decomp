@@ -10,22 +10,22 @@ namespace RenderStackStructure.Core;
 [Token(Token = "0x20003BD")]
 public interface IPresenter
 {
-	[Token(Token = "0x17000929")]
-	Vector2Int ScreenSize
-	{
-		[Token(Token = "0x6001900")]
-		get;
-	}
+    [Token(Token = "0x17000929")]
+    Vector2Int ScreenSize
+    {
+        [Token(Token = "0x6001900")]
+        get;
+    }
 
-	[Token(Token = "0x6001901")]
-	void Dispose();
+    [Token(Token = "0x6001901")]
+    void Dispose();
 
-	[Token(Token = "0x6001902")]
-	void SetUpscaler(IUpscaler upscaler);
+    [Token(Token = "0x6001902")]
+    void SetUpscaler(IUpscaler upscaler);
 
-	[Token(Token = "0x6001903")]
-	void Render();
+    [Token(Token = "0x6001903")]
+    void Render();
 
-	[Token(Token = "0x6001904")]
-	void PostRender();
+    [Token(Token = "0x6001904")]
+    void PostRender();
 }

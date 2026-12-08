@@ -12,12 +12,12 @@ namespace EFT.RocketLauncher.Explosion;
 [Token(Token = "0x200414B")]
 public interface IExplosionModel
 {
-	[Token(Token = "0x14000507")]
-	event Action OnExplosionCompleatedEvent;
+    [Token(Token = "0x14000507")]
+    event Action OnExplosionCompleatedEvent;
 
-	[Token(Token = "0x6018E23")]
-	IEnumerator Explode(Vector3 epicenter);
+    [Token(Token = "0x6018E23")]
+    IEnumerator Explode(Vector3 epicenter);
 
-	[Token(Token = "0x6018E24")]
-	void Dispose();
+    [Token(Token = "0x6018E24")]
+    void Dispose();
 }

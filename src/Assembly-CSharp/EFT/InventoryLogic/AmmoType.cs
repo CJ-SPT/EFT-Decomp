@@ -9,12 +9,15 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002FC0")]
 public enum AmmoType
 {
-	[Token(Token = "0x400FAFD")]
-	Bullet,
-	[Token(Token = "0x400FAFE")]
-	Buckshot,
-	[Token(Token = "0x400FAFF")]
-	Grenade,
-	[Token(Token = "0x400FB00")]
-	PropelledGrenade
+    [Token(Token = "0x400FAFD")]
+    Bullet,
+
+    [Token(Token = "0x400FAFE")]
+    Buckshot,
+
+    [Token(Token = "0x400FAFF")]
+    Grenade,
+
+    [Token(Token = "0x400FB00")]
+    PropelledGrenade,
 }

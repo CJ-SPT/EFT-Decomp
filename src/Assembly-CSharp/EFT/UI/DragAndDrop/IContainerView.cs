@@ -13,24 +13,24 @@ namespace EFT.UI.DragAndDrop;
 [Token(Token = "0x2003EBF")]
 public interface IContainerView
 {
-	[Token(Token = "0x6017E2B")]
-	void HighlightItemViewPosition(DragItemContext itemContext, [CanBeNull] ItemContext targetItemContext, bool preview);
+    [Token(Token = "0x6017E2B")]
+    void HighlightItemViewPosition(DragItemContext itemContext, [CanBeNull] ItemContext targetItemContext, bool preview);
 
-	[Token(Token = "0x6017E2C")]
-	void DisableHighlight();
+    [Token(Token = "0x6017E2C")]
+    void DisableHighlight();
 
-	[Token(Token = "0x6017E2D")]
-	void DragStarted();
+    [Token(Token = "0x6017E2D")]
+    void DragStarted();
 
-	[Token(Token = "0x6017E2E")]
-	void DragCancelled();
+    [Token(Token = "0x6017E2E")]
+    void DragCancelled();
 
-	[Token(Token = "0x6017E2F")]
-	bool CanAccept(DragItemContext itemContext, [CanBeNull] ItemContext targetItemContext, out OperationResult operation);
+    [Token(Token = "0x6017E2F")]
+    bool CanAccept(DragItemContext itemContext, [CanBeNull] ItemContext targetItemContext, out OperationResult operation);
 
-	[Token(Token = "0x6017E30")]
-	bool CanDrag(ItemContext itemContext);
+    [Token(Token = "0x6017E30")]
+    bool CanDrag(ItemContext itemContext);
 
-	[Token(Token = "0x6017E31")]
-	Task AcceptItem(DragItemContext itemContext, [CanBeNull] ItemContext targetItemContext);
+    [Token(Token = "0x6017E31")]
+    Task AcceptItem(DragItemContext itemContext, [CanBeNull] ItemContext targetItemContext);
 }

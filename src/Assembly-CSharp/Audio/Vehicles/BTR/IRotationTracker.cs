@@ -9,6 +9,6 @@ namespace Audio.Vehicles.BTR;
 [Token(Token = "0x2001101")]
 public interface IRotationTracker
 {
-	[Token(Token = "0x6007007")]
-	void UpdateRotation(float rotationAngle);
+    [Token(Token = "0x6007007")]
+    void UpdateRotation(float rotationAngle);
 }

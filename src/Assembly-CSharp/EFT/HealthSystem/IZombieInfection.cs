@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.HealthSystem;
 
 [Token(Token = "0x2002CB3")]
-public interface IZombieInfection : IHealthEffect
-{
-}
+public interface IZombieInfection : IHealthEffect { }

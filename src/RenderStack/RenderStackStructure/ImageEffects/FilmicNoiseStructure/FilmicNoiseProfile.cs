@@ -14,66 +14,57 @@ namespace RenderStackStructure.ImageEffects.FilmicNoiseStructure;
 [CreateAssetMenu(menuName = "RenderStack/Image Effects/Filmic Noise")]
 public class FilmicNoiseProfile : ImageEffectProfile<FilmicNoise>
 {
-	[Token(Token = "0x4000428")]
-	[FieldOffset(Offset = "0x28")]
-	[SerializeField]
-	private Texture2D _texture;
+    [Token(Token = "0x4000428")]
+    [FieldOffset(Offset = "0x28")]
+    [SerializeField]
+    private Texture2D _texture;
 
-	[Token(Token = "0x4000429")]
-	[FieldOffset(Offset = "0x30")]
-	[SerializeField]
-	[Range(0f, 1f)]
-	private float _intensity;
+    [Token(Token = "0x4000429")]
+    [FieldOffset(Offset = "0x30")]
+    [SerializeField]
+    [Range(0f, 1f)]
+    private float _intensity;
 
-	[Token(Token = "0x400042A")]
-	[FieldOffset(Offset = "0x38")]
-	[SerializeField]
-	private Shader _shader;
+    [Token(Token = "0x400042A")]
+    [FieldOffset(Offset = "0x38")]
+    [SerializeField]
+    private Shader _shader;
 
-	[Token(Token = "0x17000188")]
-	public Texture2D Texture
-	{
-		[Token(Token = "0x6000391")]
-		[Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000391 token=0x6000391 RVA=0x7246A0");
-		}
-	}
+    [Token(Token = "0x17000188")]
+    public Texture2D Texture
+    {
+        [Token(Token = "0x6000391")]
+        [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000391 token=0x6000391 RVA=0x7246A0"); }
+    }
 
-	[Token(Token = "0x17000189")]
-	public float Intensity
-	{
-		[Token(Token = "0x6000392")]
-		[Address(RVA = "0x8AF510", Offset = "0x8ADF10", VA = "0x1808AF510")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000392 token=0x6000392 RVA=0x8AF510");
-		}
-	}
+    [Token(Token = "0x17000189")]
+    public float Intensity
+    {
+        [Token(Token = "0x6000392")]
+        [Address(RVA = "0x8AF510", Offset = "0x8ADF10", VA = "0x1808AF510")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000392 token=0x6000392 RVA=0x8AF510"); }
+    }
 
-	[Token(Token = "0x1700018A")]
-	public Shader Shader
-	{
-		[Token(Token = "0x6000393")]
-		[Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000393 token=0x6000393 RVA=0x72C150");
-		}
-	}
+    [Token(Token = "0x1700018A")]
+    public Shader Shader
+    {
+        [Token(Token = "0x6000393")]
+        [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000393 token=0x6000393 RVA=0x72C150"); }
+    }
 
-	[Token(Token = "0x6000394")]
-	[Address(RVA = "0x4A21E10", Offset = "0x4A20810", VA = "0x184A21E10", Slot = "6")]
-	protected override FilmicNoise CreateInternal(ImageEffectContext context)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000394 token=0x6000394 RVA=0x4A21E10");
-	}
+    [Token(Token = "0x6000394")]
+    [Address(RVA = "0x4A21E10", Offset = "0x4A20810", VA = "0x184A21E10", Slot = "6")]
+    protected override FilmicNoise CreateInternal(ImageEffectContext context)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000394 token=0x6000394 RVA=0x4A21E10");
+    }
 
-	[Token(Token = "0x6000395")]
-	[Address(RVA = "0x4A21E80", Offset = "0x4A20880", VA = "0x184A21E80")]
-	public FilmicNoiseProfile()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000395 token=0x6000395 RVA=0x4A21E80");
-	}
+    [Token(Token = "0x6000395")]
+    [Address(RVA = "0x4A21E80", Offset = "0x4A20880", VA = "0x184A21E80")]
+    public FilmicNoiseProfile()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000395 token=0x6000395 RVA=0x4A21E80");
+    }
 }

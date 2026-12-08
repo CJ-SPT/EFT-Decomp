@@ -11,12 +11,15 @@ namespace EFT;
 [Flags]
 public enum IKSettings
 {
-	[Token(Token = "0x4009E12")]
-	None = 0,
-	[Token(Token = "0x4009E13")]
-	Left = 1,
-	[Token(Token = "0x4009E14")]
-	Right = 2,
-	[Token(Token = "0x4009E15")]
-	Both = Left | Right
+    [Token(Token = "0x4009E12")]
+    None = 0,
+
+    [Token(Token = "0x4009E13")]
+    Left = 1,
+
+    [Token(Token = "0x4009E14")]
+    Right = 2,
+
+    [Token(Token = "0x4009E15")]
+    Both = Left | Right,
 }

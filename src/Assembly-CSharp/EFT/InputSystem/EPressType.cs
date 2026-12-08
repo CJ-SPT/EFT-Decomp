@@ -9,12 +9,15 @@ namespace EFT.InputSystem;
 [Token(Token = "0x2002315")]
 public enum EPressType
 {
-	[Token(Token = "0x400C8FD")]
-	Release,
-	[Token(Token = "0x400C8FE")]
-	Continuous,
-	[Token(Token = "0x400C8FF")]
-	Press,
-	[Token(Token = "0x400C900")]
-	DoubleClick
+    [Token(Token = "0x400C8FD")]
+    Release,
+
+    [Token(Token = "0x400C8FE")]
+    Continuous,
+
+    [Token(Token = "0x400C8FF")]
+    Press,
+
+    [Token(Token = "0x400C900")]
+    DoubleClick,
 }

@@ -9,10 +9,10 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002D75")]
 public interface IFoodDrinkComponentTemplate
 {
-	[Token(Token = "0x17002B60")]
-	float MaxResource
-	{
-		[Token(Token = "0x6011921")]
-		get;
-	}
+    [Token(Token = "0x17002B60")]
+    float MaxResource
+    {
+        [Token(Token = "0x6011921")]
+        get;
+    }
 }

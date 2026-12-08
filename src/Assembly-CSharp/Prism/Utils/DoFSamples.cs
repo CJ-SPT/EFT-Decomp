@@ -9,8 +9,9 @@ namespace Prism.Utils;
 [Token(Token = "0x20012EC")]
 public enum DoFSamples
 {
-	[Token(Token = "0x4007269")]
-	Low,
-	[Token(Token = "0x400726A")]
-	Medium
+    [Token(Token = "0x4007269")]
+    Low,
+
+    [Token(Token = "0x400726A")]
+    Medium,
 }

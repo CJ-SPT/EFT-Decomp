@@ -9,7 +9,7 @@ namespace EFT;
 [Token(Token = "0x200173C")]
 public struct VolumetricSystemSourceRemovePacket
 {
-	[Token(Token = "0x4008AEC")]
-	[FieldOffset(Offset = "0x0")]
-	public int SourceId;
+    [Token(Token = "0x4008AEC")]
+    [FieldOffset(Offset = "0x0")]
+    public int SourceId;
 }

@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x200085A")]
 public enum EVehicleMoveDirection : byte
 {
-	[Token(Token = "0x4003048")]
-	Forward,
-	[Token(Token = "0x4003049")]
-	Backward
+    [Token(Token = "0x4003048")]
+    Forward,
+
+    [Token(Token = "0x4003049")]
+    Backward,
 }

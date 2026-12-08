@@ -7,9 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000980")]
 public interface ISpectatorAudio
 {
-	[Token(Token = "0x60044B1")]
-	void SetMuted(bool muted);
+    [Token(Token = "0x60044B1")]
+    void SetMuted(bool muted);
 
-	[Token(Token = "0x60044B2")]
-	void Restore();
+    [Token(Token = "0x60044B2")]
+    void Restore();
 }

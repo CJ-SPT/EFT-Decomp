@@ -11,6 +11,6 @@ namespace RenderStackStructure.HiZGpuCullingStructure;
 [Token(Token = "0x20001EF")]
 internal interface IHiZCullRequest : IDisposable
 {
-	[Token(Token = "0x6000DD7")]
-	void Record(CommandBuffer cmd, in HiZCullContext context);
+    [Token(Token = "0x6000DD7")]
+    void Record(CommandBuffer cmd, in HiZCullContext context);
 }

@@ -7,11 +7,12 @@ using Il2CppDummyDll;
 namespace Diz.Binding;
 
 [Token(Token = "0x2000032")]
-public interface IUpdatable<in T> where T : IUpdatable<T>
+public interface IUpdatable<in T>
+    where T : IUpdatable<T>
 {
-	[Token(Token = "0x600013C")]
-	bool Compare(T other);
+    [Token(Token = "0x600013C")]
+    bool Compare(T other);
 
-	[Token(Token = "0x600013D")]
-	void UpdateFromAnotherItem(T other);
+    [Token(Token = "0x600013D")]
+    void UpdateFromAnotherItem(T other);
 }

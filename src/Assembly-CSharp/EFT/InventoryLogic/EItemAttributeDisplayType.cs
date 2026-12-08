@@ -9,12 +9,15 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2003008")]
 public enum EItemAttributeDisplayType
 {
-	[Token(Token = "0x400FC3E")]
-	Special,
-	[Token(Token = "0x400FC3F")]
-	Compact,
-	[Token(Token = "0x400FC40")]
-	FullBar,
-	[Token(Token = "0x400FC41")]
-	CompactWithTooltip
+    [Token(Token = "0x400FC3E")]
+    Special,
+
+    [Token(Token = "0x400FC3F")]
+    Compact,
+
+    [Token(Token = "0x400FC40")]
+    FullBar,
+
+    [Token(Token = "0x400FC41")]
+    CompactWithTooltip,
 }

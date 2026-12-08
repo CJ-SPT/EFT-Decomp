@@ -10,6 +10,6 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002FCA")]
 internal interface IOperationHandler
 {
-	[Token(Token = "0x6012424")]
-	OperationCreationResult CreateOperationFromDescriptor(InventoryOperationDescriptor descriptor);
+    [Token(Token = "0x6012424")]
+    OperationCreationResult CreateOperationFromDescriptor(InventoryOperationDescriptor descriptor);
 }

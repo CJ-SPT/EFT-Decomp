@@ -11,16 +11,21 @@ namespace RenderStackStructure.WaterStructure.Logic;
 [Flags]
 public enum EFeatureDirty
 {
-	[Token(Token = "0x40008AA")]
-	None = 0,
-	[Token(Token = "0x40008AB")]
-	PropertiesChanged = 1,
-	[Token(Token = "0x40008AC")]
-	GraphicsSettingsChanged = 2,
-	[Token(Token = "0x40008AD")]
-	OpticSightChanged = 4,
-	[Token(Token = "0x40008AE")]
-	InitialRender = 8,
-	[Token(Token = "0x40008AF")]
-	DrawingResultsChanged = 0x10
+    [Token(Token = "0x40008AA")]
+    None = 0,
+
+    [Token(Token = "0x40008AB")]
+    PropertiesChanged = 1,
+
+    [Token(Token = "0x40008AC")]
+    GraphicsSettingsChanged = 2,
+
+    [Token(Token = "0x40008AD")]
+    OpticSightChanged = 4,
+
+    [Token(Token = "0x40008AE")]
+    InitialRender = 8,
+
+    [Token(Token = "0x40008AF")]
+    DrawingResultsChanged = 0x10,
 }

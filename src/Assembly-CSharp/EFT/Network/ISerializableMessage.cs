@@ -10,9 +10,9 @@ namespace EFT.Network;
 [Token(Token = "0x2002D06")]
 public interface ISerializableMessage
 {
-	[Token(Token = "0x6011698")]
-	void Serialize(NetworkWriter writer);
+    [Token(Token = "0x6011698")]
+    void Serialize(NetworkWriter writer);
 
-	[Token(Token = "0x6011699")]
-	void Deserialize(NetworkReader reader);
+    [Token(Token = "0x6011699")]
+    void Deserialize(NetworkReader reader);
 }

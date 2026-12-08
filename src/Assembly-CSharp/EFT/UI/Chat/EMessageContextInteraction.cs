@@ -9,12 +9,15 @@ namespace EFT.UI.Chat;
 [Token(Token = "0x2003F60")]
 public enum EMessageContextInteraction
 {
-	[Token(Token = "0x40148A3")]
-	SetMessageResponse,
-	[Token(Token = "0x40148A4")]
-	Ban,
-	[Token(Token = "0x40148A5")]
-	Unban,
-	[Token(Token = "0x40148A6")]
-	DeleteMessage
+    [Token(Token = "0x40148A3")]
+    SetMessageResponse,
+
+    [Token(Token = "0x40148A4")]
+    Ban,
+
+    [Token(Token = "0x40148A5")]
+    Unban,
+
+    [Token(Token = "0x40148A6")]
+    DeleteMessage,
 }

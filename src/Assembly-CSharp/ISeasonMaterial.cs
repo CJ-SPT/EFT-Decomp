@@ -7,6 +7,6 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000C26")]
 public interface ISeasonMaterial
 {
-	[Token(Token = "0x6005591")]
-	void Fix();
+    [Token(Token = "0x6005591")]
+    void Fix();
 }

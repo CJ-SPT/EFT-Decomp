@@ -11,6 +11,10 @@ namespace FilesChecker;
 [Token(Token = "0x2000015")]
 public interface IConsistencyController : IFilesChecker
 {
-	[Token(Token = "0x6000042")]
-	void EnsureConsistency(FileConsistencyMetadata fileConsistencyMetadata, ConsistencyEnsuranceMode ensuranceMode, [Optional] CancellationToken cancellationToken);
+    [Token(Token = "0x6000042")]
+    void EnsureConsistency(
+        FileConsistencyMetadata fileConsistencyMetadata,
+        ConsistencyEnsuranceMode ensuranceMode,
+        [Optional] CancellationToken cancellationToken
+    );
 }

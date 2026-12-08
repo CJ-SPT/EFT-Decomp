@@ -12,10 +12,10 @@ namespace EFT.UI;
 [Token(Token = "0x20039CB")]
 public sealed class ExpansionsNotificationBrowserIconDictionary : UnitySerializedDictionary<string, Sprite>
 {
-	[Token(Token = "0x60161C4")]
-	[Address(RVA = "0x15E3440", Offset = "0x15E1E40", VA = "0x1815E3440")]
-	public ExpansionsNotificationBrowserIconDictionary()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060161C4 token=0x60161C4 RVA=0x15E3440");
-	}
+    [Token(Token = "0x60161C4")]
+    [Address(RVA = "0x15E3440", Offset = "0x15E1E40", VA = "0x1815E3440")]
+    public ExpansionsNotificationBrowserIconDictionary()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060161C4 token=0x60161C4 RVA=0x15E3440");
+    }
 }

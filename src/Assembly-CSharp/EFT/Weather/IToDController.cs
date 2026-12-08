@@ -9,9 +9,9 @@ namespace EFT.Weather;
 [Token(Token = "0x2002748")]
 public interface IToDController
 {
-	[Token(Token = "0x600F520")]
-	void EnableAmbientLight(bool isEnabled);
+    [Token(Token = "0x600F520")]
+    void EnableAmbientLight(bool isEnabled);
 
-	[Token(Token = "0x600F521")]
-	void SetAmbientLightReflectionIntensity(float value);
+    [Token(Token = "0x600F521")]
+    void SetAmbientLightReflectionIntensity(float value);
 }

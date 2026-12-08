@@ -8,6 +8,17 @@ using UnityEngine;
 [Token(Token = "0x2000DDD")]
 public interface ISparksEmitter
 {
-	[Token(Token = "0x6005E5A")]
-	void Emit(Vector3 position, Vector3 velocity, float time, float gravity, float drag, float lifeTime, byte emission, byte size, byte turbulence, byte frequency);
+    [Token(Token = "0x6005E5A")]
+    void Emit(
+        Vector3 position,
+        Vector3 velocity,
+        float time,
+        float gravity,
+        float drag,
+        float lifeTime,
+        byte emission,
+        byte size,
+        byte turbulence,
+        byte frequency
+    );
 }

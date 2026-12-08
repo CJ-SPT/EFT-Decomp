@@ -10,7 +10,7 @@ namespace EFT;
 [Token(Token = "0x2001ADD")]
 public struct DevelopTeleportPacket
 {
-	[Token(Token = "0x4009D36")]
-	[FieldOffset(Offset = "0x0")]
-	public Vector3 Position;
+    [Token(Token = "0x4009D36")]
+    [FieldOffset(Offset = "0x0")]
+    public Vector3 Position;
 }

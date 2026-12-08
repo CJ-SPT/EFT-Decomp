@@ -9,8 +9,9 @@ namespace UnityStandardAssets.ImageEffects;
 [Token(Token = "0x2000027")]
 public enum BloomScreenBlendMode
 {
-	[Token(Token = "0x40000D6")]
-	Screen,
-	[Token(Token = "0x40000D7")]
-	Add
+    [Token(Token = "0x40000D6")]
+    Screen,
+
+    [Token(Token = "0x40000D7")]
+    Add,
 }

@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x200088F")]
 public enum AmbientType
 {
-	[Token(Token = "0x4003190")]
-	Default,
-	[Token(Token = "0x4003191")]
-	NightVision
+    [Token(Token = "0x4003190")]
+    Default,
+
+    [Token(Token = "0x4003191")]
+    NightVision,
 }

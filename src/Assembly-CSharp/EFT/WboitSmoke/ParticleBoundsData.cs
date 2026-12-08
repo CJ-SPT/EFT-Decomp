@@ -10,11 +10,11 @@ namespace EFT.WboitSmoke;
 [Token(Token = "0x2002219")]
 internal struct ParticleBoundsData
 {
-	[Token(Token = "0x400C41B")]
-	[FieldOffset(Offset = "0x0")]
-	public float3 Min;
+    [Token(Token = "0x400C41B")]
+    [FieldOffset(Offset = "0x0")]
+    public float3 Min;
 
-	[Token(Token = "0x400C41C")]
-	[FieldOffset(Offset = "0xC")]
-	public float3 Max;
+    [Token(Token = "0x400C41C")]
+    [FieldOffset(Offset = "0xC")]
+    public float3 Max;
 }

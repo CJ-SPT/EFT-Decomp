@@ -11,10 +11,10 @@ namespace EFT.BinarySerialization;
 [AttributeUsage(AttributeTargets.Class | AttributeTargets.Property | AttributeTargets.Field)]
 public sealed class IgnoreBinarySerializationAttribute : Attribute
 {
-	[Token(Token = "0x6014332")]
-	[Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
-	public IgnoreBinarySerializationAttribute()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06014332 token=0x6014332 RVA=0x6C2000");
-	}
+    [Token(Token = "0x6014332")]
+    [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
+    public IgnoreBinarySerializationAttribute()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06014332 token=0x6014332 RVA=0x6C2000");
+    }
 }

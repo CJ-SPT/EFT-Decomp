@@ -11,10 +11,12 @@ namespace EFT.Counters;
 [Flags]
 public enum ECompletableType
 {
-	[Token(Token = "0x400E368")]
-	None = 0,
-	[Token(Token = "0x400E369")]
-	Tapes = 1,
-	[Token(Token = "0x400E36A")]
-	Notes = 2
+    [Token(Token = "0x400E368")]
+    None = 0,
+
+    [Token(Token = "0x400E369")]
+    Tapes = 1,
+
+    [Token(Token = "0x400E36A")]
+    Notes = 2,
 }

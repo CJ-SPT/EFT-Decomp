@@ -11,10 +11,10 @@ namespace FastAnimatorSystem;
 [Token(Token = "0x2000004")]
 public static class AnimationClipPlayableExtensions
 {
-	[Token(Token = "0x6000003")]
-	[Address(RVA = "0x2870670", Offset = "0x286F070", VA = "0x182870670")]
-	public static void SwapHandles(AnimationClipPlayable original, AnimationClipPlayable handleSource)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000003 token=0x6000003 RVA=0x2870670");
-	}
+    [Token(Token = "0x6000003")]
+    [Address(RVA = "0x2870670", Offset = "0x286F070", VA = "0x182870670")]
+    public static void SwapHandles(AnimationClipPlayable original, AnimationClipPlayable handleSource)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000003 token=0x6000003 RVA=0x2870670");
+    }
 }

@@ -9,8 +9,9 @@ namespace EFT.UI;
 [Token(Token = "0x2003BF7")]
 public enum ETradeMode
 {
-	[Token(Token = "0x40135EB")]
-	Purchase,
-	[Token(Token = "0x40135EC")]
-	Sale
+    [Token(Token = "0x40135EB")]
+    Purchase,
+
+    [Token(Token = "0x40135EC")]
+    Sale,
 }

@@ -9,12 +9,15 @@ namespace EFT.UI.Screens;
 [Token(Token = "0x2003DBE")]
 public enum EScreenOrder
 {
-	[Token(Token = "0x4013EF8")]
-	None,
-	[Token(Token = "0x4013EF9")]
-	Any,
-	[Token(Token = "0x4013EFA")]
-	Key,
-	[Token(Token = "0x4013EFB")]
-	Root
+    [Token(Token = "0x4013EF8")]
+    None,
+
+    [Token(Token = "0x4013EF9")]
+    Any,
+
+    [Token(Token = "0x4013EFA")]
+    Key,
+
+    [Token(Token = "0x4013EFB")]
+    Root,
 }

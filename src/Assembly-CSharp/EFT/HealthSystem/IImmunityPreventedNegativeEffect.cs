@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.HealthSystem;
 
 [Token(Token = "0x2002CBF")]
-public interface IImmunityPreventedNegativeEffect : IHealthEffect, IEffectTriggersUIPanel
-{
-}
+public interface IImmunityPreventedNegativeEffect : IHealthEffect, IEffectTriggersUIPanel { }

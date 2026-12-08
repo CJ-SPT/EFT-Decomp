@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT;
 
 [Token(Token = "0x20018EC")]
-public interface IInteractive
-{
-}
+public interface IInteractive { }

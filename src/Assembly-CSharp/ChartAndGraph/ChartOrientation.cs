@@ -9,8 +9,9 @@ namespace ChartAndGraph;
 [Token(Token = "0x2001669")]
 public enum ChartOrientation
 {
-	[Token(Token = "0x400866C")]
-	Horizontal,
-	[Token(Token = "0x400866D")]
-	Vertical
+    [Token(Token = "0x400866C")]
+    Horizontal,
+
+    [Token(Token = "0x400866D")]
+    Vertical,
 }

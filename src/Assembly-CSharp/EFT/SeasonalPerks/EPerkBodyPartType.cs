@@ -11,10 +11,11 @@ namespace EFT.SeasonalPerks;
 [JsonConverter(typeof(EnumConverter<EPerkBodyPartType>))]
 public enum EPerkBodyPartType : byte
 {
-	[Token(Token = "0x400E45C")]
-	[JsonEnumName("arms")]
-	Arms,
-	[Token(Token = "0x400E45D")]
-	[JsonEnumName("legs")]
-	Legs
+    [Token(Token = "0x400E45C")]
+    [JsonEnumName("arms")]
+    Arms,
+
+    [Token(Token = "0x400E45D")]
+    [JsonEnumName("legs")]
+    Legs,
 }

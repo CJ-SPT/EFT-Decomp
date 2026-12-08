@@ -9,10 +9,12 @@ namespace RenderStackStructure.ImageEffects.TonemappingStructure;
 [Token(Token = "0x2000048")]
 public enum TonemapType
 {
-	[Token(Token = "0x40001F9")]
-	Filmic,
-	[Token(Token = "0x40001FA")]
-	RomB,
-	[Token(Token = "0x40001FB")]
-	ACES
+    [Token(Token = "0x40001F9")]
+    Filmic,
+
+    [Token(Token = "0x40001FA")]
+    RomB,
+
+    [Token(Token = "0x40001FB")]
+    ACES,
 }

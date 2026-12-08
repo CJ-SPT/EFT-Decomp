@@ -9,19 +9,19 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002F28")]
 public interface IResourceComponent : IItemComponent
 {
-	[Token(Token = "0x17002DD2")]
-	float MaxResource
-	{
-		[Token(Token = "0x6012128")]
-		get;
-	}
+    [Token(Token = "0x17002DD2")]
+    float MaxResource
+    {
+        [Token(Token = "0x6012128")]
+        get;
+    }
 
-	[Token(Token = "0x17002DD3")]
-	float Value
-	{
-		[Token(Token = "0x6012129")]
-		get;
-		[Token(Token = "0x601212A")]
-		set;
-	}
+    [Token(Token = "0x17002DD3")]
+    float Value
+    {
+        [Token(Token = "0x6012129")]
+        get;
+        [Token(Token = "0x601212A")]
+        set;
+    }
 }

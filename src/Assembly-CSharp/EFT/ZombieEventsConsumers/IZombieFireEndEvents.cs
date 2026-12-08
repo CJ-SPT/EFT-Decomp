@@ -11,6 +11,6 @@ namespace EFT.ZombieEventsConsumers;
 [Token(Token = "0x20028D5")]
 public interface IZombieFireEndEvents
 {
-	[Token(Token = "0x14000327")]
-	event Action<IAnimatorEventParameter> OnZombieFireEndEvent;
+    [Token(Token = "0x14000327")]
+    event Action<IAnimatorEventParameter> OnZombieFireEndEvent;
 }

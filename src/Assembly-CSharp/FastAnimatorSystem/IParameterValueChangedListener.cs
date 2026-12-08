@@ -9,6 +9,6 @@ namespace FastAnimatorSystem;
 [Token(Token = "0x20013DA")]
 public interface IParameterValueChangedListener
 {
-	[Token(Token = "0x60080A6")]
-	void OnParameterValueChanged();
+    [Token(Token = "0x60080A6")]
+    void OnParameterValueChanged();
 }

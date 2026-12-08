@@ -10,6 +10,6 @@ namespace EFT;
 [Token(Token = "0x2001B87")]
 public interface IShellCollisionListener
 {
-	[Token(Token = "0x600B435")]
-	void InvokeShellCollision(Vector3 position, BaseBallistic.ESurfaceSound material, ECaliber caliber);
+    [Token(Token = "0x600B435")]
+    void InvokeShellCollision(Vector3 position, BaseBallistic.ESurfaceSound material, ECaliber caliber);
 }

@@ -1,0 +1,647 @@
+{
+  "schemaVersion": 1,
+  "scope": "Thirteen additional original IntVec2 bodies promoted. Shared Main member-map/status merge is delegated to the parent; the type remains partial.",
+  "nativeEvidence": {
+    "path": "evidence/intvec2-native.json",
+    "sha256": "18849b956706ecdf3e94530033340988bf22a89cfb9a2b1e571acc9069a5f20e",
+    "sizeBytes": 68531
+  },
+  "sourceFiles": [
+    {
+      "path": "src/Assembly-CSharp/IntVec2.cs",
+      "sha256": "0d6e4959312d205f8441e770345c0b22d8a0b953d94844e20d348571f8a2813b",
+      "sizeBytes": 7359
+    }
+  ],
+  "sourceBaseline": {
+    "snapshot": {
+      "path": "out/intvec2-methods/history/IntVec2-before.cs",
+      "sha256": "32b7856678b5e7161ad72913355d15b1b9ba602972437172e91c7b9e66f759d1",
+      "sizeBytes": 6284
+    },
+    "baselineGitCommit": "dffe115d8b506b0e679226dc22c6d382060250a7",
+    "nonselectedTextAndDeclarationsPreserved": true,
+    "promotionScript": {
+      "path": "out/intvec2-methods/promote.py",
+      "sha256": "2b5ce9615a82f7f06d6ca9ff04cb6e0f6c557b7aeb1b99fd442cc9a786c00e26",
+      "sizeBytes": 4756
+    }
+  },
+  "methods": [
+    {
+      "originalToken": "0x06003C75",
+      "dummyToken": "0x06003C75",
+      "methodIndex": 15476,
+      "declaringType": "IntVec2",
+      "method": "Distance",
+      "sourceFile": "IntVec2.cs",
+      "body": "int x = unchecked(a.X - b.X);\nint y = unchecked(a.Y - b.Y);\nreturn (float)Math.Sqrt(unchecked(x * x + y * y));",
+      "nativeRva": "0x1CCB380",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06003C76",
+      "dummyToken": "0x06003C76",
+      "methodIndex": 15477,
+      "declaringType": "IntVec2",
+      "method": "op_Addition",
+      "sourceFile": "IntVec2.cs",
+      "body": "return new IntVec2(unchecked(a.X + b.X), unchecked(a.Y + b.Y));",
+      "nativeRva": "0x1CCB430",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06003C77",
+      "dummyToken": "0x06003C77",
+      "methodIndex": 15478,
+      "declaringType": "IntVec2",
+      "method": "op_Subtraction",
+      "sourceFile": "IntVec2.cs",
+      "body": "return new IntVec2(unchecked(a.X - b.X), unchecked(a.Y - b.Y));",
+      "nativeRva": "0x1CCB450",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06003C78",
+      "dummyToken": "0x06003C78",
+      "methodIndex": 15479,
+      "declaringType": "IntVec2",
+      "method": "op_UnaryNegation",
+      "sourceFile": "IntVec2.cs",
+      "body": "return new IntVec2(unchecked(-a.X), unchecked(-a.Y));",
+      "nativeRva": "0x1CCB470",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06003C7A",
+      "dummyToken": "0x06003C7A",
+      "methodIndex": 15481,
+      "declaringType": "IntVec2",
+      "method": "op_Multiply",
+      "sourceFile": "IntVec2.cs",
+      "body": "return new IntVec2(unchecked(a.X * d), unchecked(a.Y * d));",
+      "nativeRva": "0x1CCB4C0",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06003C7C",
+      "dummyToken": "0x06003C7C",
+      "methodIndex": 15483,
+      "declaringType": "IntVec2",
+      "method": "op_Multiply",
+      "sourceFile": "IntVec2.cs",
+      "body": "return new IntVec2(unchecked(d * a.X), unchecked(d * a.Y));",
+      "nativeRva": "0x1CCB510",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06003C7D",
+      "dummyToken": "0x06003C7D",
+      "methodIndex": 15484,
+      "declaringType": "IntVec2",
+      "method": "op_Multiply",
+      "sourceFile": "IntVec2.cs",
+      "body": "return new IntVec2(unchecked(a.X * b.X), unchecked(a.Y * b.Y));",
+      "nativeRva": "0x1CCB530",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06003C7F",
+      "dummyToken": "0x06003C7F",
+      "methodIndex": 15486,
+      "declaringType": "IntVec2",
+      "method": "op_Division",
+      "sourceFile": "IntVec2.cs",
+      "body": "return new IntVec2(a.X / d, a.Y / d);",
+      "nativeRva": "0x1CCB580",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06003C80",
+      "dummyToken": "0x06003C80",
+      "methodIndex": 15487,
+      "declaringType": "IntVec2",
+      "method": "op_Equality",
+      "sourceFile": "IntVec2.cs",
+      "body": "return lhs.X == rhs.X && lhs.Y == rhs.Y;",
+      "nativeRva": "0xC34850",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06003C81",
+      "dummyToken": "0x06003C81",
+      "methodIndex": 15488,
+      "declaringType": "IntVec2",
+      "method": "op_Inequality",
+      "sourceFile": "IntVec2.cs",
+      "body": "return lhs.X != rhs.X || lhs.Y != rhs.Y;",
+      "nativeRva": "0x1CCB5B0",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06003C82",
+      "dummyToken": "0x06003C82",
+      "methodIndex": 15489,
+      "declaringType": "IntVec2",
+      "method": "get_Length",
+      "sourceFile": "IntVec2.cs",
+      "body": "return (float)Math.Sqrt(unchecked(X * X + Y * Y));",
+      "nativeRva": "0x1CCB5D0",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06003C84",
+      "dummyToken": "0x06003C84",
+      "methodIndex": 15491,
+      "declaringType": "IntVec2",
+      "method": "Equals",
+      "sourceFile": "IntVec2.cs",
+      "body": "return other is IntVec2 value && X == value.X && Y == value.Y;",
+      "nativeRva": "0x1CCB660",
+      "status": "managed-verified"
+    },
+    {
+      "originalToken": "0x06003C85",
+      "dummyToken": "0x06003C85",
+      "methodIndex": 15492,
+      "declaringType": "IntVec2",
+      "method": "GetHashCode",
+      "sourceFile": "IntVec2.cs",
+      "body": "return X ^ (Y << 2);",
+      "nativeRva": "0x1CCB6F0",
+      "status": "managed-verified"
+    }
+  ],
+  "constructorDependency": {
+    "originalToken": "0x06003C83",
+    "sourceFile": "IntVec2.cs",
+    "nativeEvidence": {
+      "path": "evidence/inventory-methods-native.json",
+      "sha256": "572a31ffb1d59c4236a3420aea93999b5767542faccf6ae46851fe945da09ca8",
+      "sizeBytes": 76209
+    },
+    "body": "X = x;\nY = y;",
+    "scope": "Previously reviewed constructor; re-extracted from actual current source for integrated operator tests."
+  },
+  "previousInventoryProof": {
+    "snapshot": {
+      "path": "out/intvec2-methods/history/inventory-methods-promotion-before-intvec2.json",
+      "sha256": "0f603f969f1141b2b2d636c91ac72fe63b878e1803efdc0b99168a91bce1ae44",
+      "sizeBytes": 16277
+    },
+    "previousSourceFiles": [
+      {
+        "path": "src/Assembly-CSharp/EFT/InventoryLogic/AmmoTemplate.cs",
+        "sha256": "446c9efbc30070c606f03aa8f489b0d7ebb8b5ebfaa77c4dda7c7b0419f8ae00",
+        "sizeBytes": 26290
+      },
+      {
+        "path": "src/Assembly-CSharp/EFT/InventoryLogic/Item.cs",
+        "sha256": "e3fc46e8a2f3f745d7eebefdfdea5a7b52455066e2fbacc75787c8c1a4407778",
+        "sizeBytes": 50412
+      },
+      {
+        "path": "src/Assembly-CSharp/IntVec2.cs",
+        "sha256": "32b7856678b5e7161ad72913355d15b1b9ba602972437172e91c7b9e66f759d1",
+        "sizeBytes": 6284
+      }
+    ],
+    "previousVerification": {
+      "status": "passed",
+      "configuration": "Release",
+      "command": "dotnet run --project tools/verify-inventory-methods/VerifyInventoryMethods.csproj --configuration Release",
+      "marker": "INVENTORY_METHODS_OK methods=15 cases=809 checks=2192",
+      "exitCode": 0,
+      "log": {
+        "path": "out/inventory-methods/verification/managed-release.log",
+        "sha256": "6f0c3c24031ec10d2a9fc8e3dd41fc1d9f1c7a50fd98b615bf9e38352cc78d7a",
+        "sizeBytes": 55
+      },
+      "methods": 15,
+      "cases": 809,
+      "checks": 2192,
+      "kind": "Current promoted statements extracted from original source files after hash, Token/Address and field-contract checks; compiled and executed with minimal dependency scaffolding, without compiling Main.",
+      "coverage": [
+        "Virtual-call ordering and override dispatch, including stack mutation during Weight.",
+        "Signed stack count fallback, single precision limits, negative zero and field NaN payload preservation.",
+        "Width before Height; all nonzero rotation values swap, including unnamed enum values.",
+        "Full discard truth table, short-circuit getter order and exception propagation.",
+        "Nullable/reference/Boolean backing getter identity.",
+        "Ammo accuracy positive/nonpositive branches, signed int32 addition/negation overflow, 512 deterministic random values and boundary values; separate armor field and nonmutation."
+      ],
+      "scaffolding": "Only dependency shapes and overrides are scaffolding. Each of the fifteen tested bodies is extracted from its actual promoted source. The unrecovered original constructors/setters and whole declaring classes are not compiled."
+    },
+    "previousBodiesUnchanged": true,
+    "currentVerification": {
+      "status": "passed",
+      "configuration": "Release",
+      "command": "dotnet run --project tools/verify-inventory-methods/VerifyInventoryMethods.csproj --configuration Release",
+      "marker": "INVENTORY_METHODS_OK methods=15 cases=809 checks=2192",
+      "methods": 15,
+      "cases": 809,
+      "checks": 2192,
+      "exitCode": 0,
+      "log": {
+        "path": "out/format-proof-refresh/post-format/inventory-release.log",
+        "sha256": "6f0c3c24031ec10d2a9fc8e3dd41fc1d9f1c7a50fd98b615bf9e38352cc78d7a",
+        "sizeBytes": 55
+      }
+    }
+  },
+  "verification": {
+    "status": "passed",
+    "configuration": "Release",
+    "command": "dotnet run --project tools/verify-intvec2/VerifyIntVec2.csproj --configuration Release",
+    "marker": "INTVEC2_METHODS_OK methods=13 cases=3561 checks=14992",
+    "methods": 13,
+    "cases": 3561,
+    "checks": 14992,
+    "exitCode": 0,
+    "log": {
+      "path": "out/format-proof-refresh/post-format/intvec2-release.log",
+      "sha256": "15a1c56315c843b8ea181a390d1e780d3816d252b228aeb2e347efbf5e50cbab",
+      "sizeBytes": 55
+    },
+    "checkedOverflowCompilation": true,
+    "kind": "Thirteen actual current source bodies plus the prior reviewed constructor compiled as an integrated IntVec2 slice; no Main project build.",
+    "coverage": [
+      "Integer low32 add/subtract/multiply/negation, minimum/maximum boundaries and512 deterministic random cases.",
+      "Signed division truncation, zero/overflow failure conditions and unchanged value inputs.",
+      "Length/Distance preserve wrapping subtraction, squared sums and signed int32-to-double sqrt, including NaN and zero from overflow.",
+      "Equality/inequality, exact boxed type/null/nullable checks and original shift/XOR hash including collisions."
+    ]
+  },
+  "mainStatusMerge": "Parent merged these thirteen reviewed entries with the bulk accessor recovery. Current Main totals are recorded in currentCodeStatus; this formatting refresh did not change shared maps/status.",
+  "executionBoundary": {
+    "originalGameExecuted": false,
+    "originalNativeCodeExecuted": false,
+    "wholeMainProjectCompiled": false,
+    "unityOrNativePlayerRun": false
+  },
+  "limitations": [
+    "Thirteen new methods plus the previously reviewed constructor are usable within the integer/geometry slice. Six other IntVec2 methods remain explicit unknown bodies.",
+    "Native division-fault exception translation is unobserved; reconstructed CLR DivideByZeroException/OverflowException behavior is tested separately.",
+    "Static native proof and managed behavior checks do not establish a complete game or a reconstructed engine.",
+    "Current source formatting is bound to the explicit CSharpier journal and archived prior proof; selected reviewed statement tokens remain unchanged."
+  ],
+  "memberStatusUpdates": {
+    "0x06003C75": {
+      "dummyToken": "0x06003C75",
+      "sourceFile": "IntVec2.cs",
+      "evidence": [
+        "evidence/intvec2-native.json",
+        "evidence/intvec2-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06003C76": {
+      "dummyToken": "0x06003C76",
+      "sourceFile": "IntVec2.cs",
+      "evidence": [
+        "evidence/intvec2-native.json",
+        "evidence/intvec2-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06003C77": {
+      "dummyToken": "0x06003C77",
+      "sourceFile": "IntVec2.cs",
+      "evidence": [
+        "evidence/intvec2-native.json",
+        "evidence/intvec2-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06003C78": {
+      "dummyToken": "0x06003C78",
+      "sourceFile": "IntVec2.cs",
+      "evidence": [
+        "evidence/intvec2-native.json",
+        "evidence/intvec2-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06003C7A": {
+      "dummyToken": "0x06003C7A",
+      "sourceFile": "IntVec2.cs",
+      "evidence": [
+        "evidence/intvec2-native.json",
+        "evidence/intvec2-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06003C7C": {
+      "dummyToken": "0x06003C7C",
+      "sourceFile": "IntVec2.cs",
+      "evidence": [
+        "evidence/intvec2-native.json",
+        "evidence/intvec2-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06003C7D": {
+      "dummyToken": "0x06003C7D",
+      "sourceFile": "IntVec2.cs",
+      "evidence": [
+        "evidence/intvec2-native.json",
+        "evidence/intvec2-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06003C7F": {
+      "dummyToken": "0x06003C7F",
+      "sourceFile": "IntVec2.cs",
+      "evidence": [
+        "evidence/intvec2-native.json",
+        "evidence/intvec2-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06003C80": {
+      "dummyToken": "0x06003C80",
+      "sourceFile": "IntVec2.cs",
+      "evidence": [
+        "evidence/intvec2-native.json",
+        "evidence/intvec2-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06003C81": {
+      "dummyToken": "0x06003C81",
+      "sourceFile": "IntVec2.cs",
+      "evidence": [
+        "evidence/intvec2-native.json",
+        "evidence/intvec2-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06003C82": {
+      "dummyToken": "0x06003C82",
+      "sourceFile": "IntVec2.cs",
+      "evidence": [
+        "evidence/intvec2-native.json",
+        "evidence/intvec2-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06003C84": {
+      "dummyToken": "0x06003C84",
+      "sourceFile": "IntVec2.cs",
+      "evidence": [
+        "evidence/intvec2-native.json",
+        "evidence/intvec2-promotion.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06003C85": {
+      "dummyToken": "0x06003C85",
+      "sourceFile": "IntVec2.cs",
+      "evidence": [
+        "evidence/intvec2-native.json",
+        "evidence/intvec2-promotion.json"
+      ],
+      "status": "managed-verified"
+    }
+  },
+  "previousTwentyVerification": {
+    "status": "passed",
+    "configuration": "Release",
+    "command": "dotnet run --project tools/verify-simple-methods/VerifySimpleMethods.csproj --configuration Release -- \"E:\\SPT 5.0.x\\Development\\GameAssembly\"",
+    "marker": "MAIN_SIMPLE_METHODS_OK methods=20 cases=67 checks=128",
+    "methods": 20,
+    "cases": 67,
+    "checks": 128,
+    "exitCode": 0,
+    "log": {
+      "path": "out/format-proof-refresh/post-format/simple-release.log",
+      "sha256": "1a1b0cdede3251ceb27456d2461b747c7b2798fe6f56625e1ca116847a5f935f",
+      "sizeBytes": 55
+    }
+  },
+  "partialTypeCoverage": {
+    "originalTypeMethods": 20,
+    "previouslyReviewedConstructor": 1,
+    "newlyReviewedMethods": 13,
+    "reviewedMethodsInType": 14,
+    "remainingExplicitUnknownMethods": 6,
+    "wholeTypeRecovered": false
+  },
+  "verificationInputs": [
+    {
+      "path": "tools/verify-intvec2/VerifyIntVec2.csproj",
+      "sha256": "f5316abd10fe4d5cbaffb33457e0dbb7d1cbfa7eade72beb86321919cf516d01",
+      "sizeBytes": 675
+    },
+    {
+      "path": "tools/verify-intvec2/Prepare.py",
+      "sha256": "f54b0977283299b03984554b2c55d8247b0156bbc0c2d04edf144ef11f85b00d",
+      "sizeBytes": 3084
+    },
+    {
+      "path": "tools/verify-intvec2/Program.cs",
+      "sha256": "e34d5d83c72d437a33fce44dbb41e2fdc31d7dd2e8c99d96f7994a3ee04b87a6",
+      "sizeBytes": 8092
+    },
+    {
+      "path": "Directory.Build.props",
+      "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66",
+      "sizeBytes": 543
+    },
+    {
+      "path": "tools/recovery_source_checks.py",
+      "sha256": "12db162c582eef9d3016f4c78500fd3c14537acef18a2a66417cf7f982c05bb6",
+      "sizeBytes": 2394
+    },
+    {
+      "path": "tools/test_recovery_source_checks.py",
+      "sha256": "89899f1698feade90717ebe9ecba42ce70e7c16b1b208fbcfe770e00aed988dc",
+      "sizeBytes": 3206
+    },
+    {
+      "path": ".editorconfig",
+      "sha256": "be467f1258397bfb1ca89b346c6b3bb3acfe2883b9aef18d342ff6977c644f5f",
+      "sizeBytes": 6881
+    },
+    {
+      "path": "dotnet-tools.json",
+      "sha256": "e8e7496adb3ab89e4466e0928ff98913d798bd0d53368f5ce50520289873a67a",
+      "sizeBytes": 333
+    },
+    {
+      "path": ".csharpierignore",
+      "sha256": "08699c05d41976a76a8ad3c1e551d441826a2c9b452c3be0ce450152cf847768",
+      "sizeBytes": 234
+    }
+  ],
+  "isolatedVerifierAssembly": {
+    "path": "out/managed/VerifyIntVec2/Release/net9.0/GameAssembly.IntVec2.Verification.dll",
+    "sha256": "7199db32bd8c1126e05aa4c293cd59b6b335a4e554ffd9ae6dcbe49b896b83a0",
+    "sizeBytes": 13824
+  },
+  "extractedActualBodies": {
+    "path": "out/intvec2-methods/verification/RecoveredBodies.g.cs",
+    "sha256": "846a66a9ee9519a928f9aeac4faae41b007ff6ccc5156c5e7c9b4bcd55c783d9",
+    "sizeBytes": 1637
+  },
+  "extractedBodyHashes": {
+    "path": "out/intvec2-methods/verification/extracted-bodies.json",
+    "sha256": "3d8f2dab5b440acd72abc4201291c6784676ec954724d5a92329369314522413",
+    "sizeBytes": 2338
+  },
+  "formatRevisionHistory": [
+    {
+      "reason": "CSharpier formatting and formatting-tolerant verification adapters; original native bytes and reviewed statement tokens remain unchanged.",
+      "formatterVersion": "1.4.2",
+      "formatterSyntaxTreeValidationEnabled": true,
+      "formatJournal": {
+        "path": "out/formatting/20261208-075712-4a54265e/formatting.json",
+        "sha256": "eecddbb13838c90b5053d509f2f162aaa30501cf93148260286bb06032a7a5bd",
+        "sizeBytes": 4482494
+      },
+      "preFormatArchive": {
+        "path": "out/format-proof-refresh/pre-format/journal.json",
+        "sha256": "ae4ebfe0513f8db579ab30f1879d520800c0497e584ec9bc0fe8d2a7442ad96c",
+        "sizeBytes": 5324
+      },
+      "previousReport": {
+        "path": "evidence/intvec2-promotion.json",
+        "sha256": "8406ed05174013219f34f764a655788f6b0f039fdafe5b3b2eb6053f4b0706d1",
+        "sizeBytes": 17231
+      },
+      "previousReportSnapshot": {
+        "path": "out/format-proof-refresh/pre-format/reports/intvec2-promotion.json",
+        "sha256": "8406ed05174013219f34f764a655788f6b0f039fdafe5b3b2eb6053f4b0706d1",
+        "sizeBytes": 17231
+      },
+      "previousSourceFiles": [
+        {
+          "path": "src/Assembly-CSharp/IntVec2.cs",
+          "sha256": "470589335382c5c125d811474e73695500fbc75f57c6523718b7ca42ca7d62c4",
+          "sizeBytes": 6894
+        }
+      ],
+      "previousContractSourceFiles": [],
+      "previousVerification": {
+        "status": "passed",
+        "configuration": "Release",
+        "command": "dotnet run --project tools/verify-intvec2/VerifyIntVec2.csproj --configuration Release",
+        "marker": "INTVEC2_METHODS_OK methods=13 cases=3561 checks=14992",
+        "methods": 13,
+        "cases": 3561,
+        "checks": 14992,
+        "exitCode": 0,
+        "log": {
+          "path": "out/intvec2-methods/verification/managed-release.log",
+          "sha256": "15a1c56315c843b8ea181a390d1e780d3816d252b228aeb2e347efbf5e50cbab",
+          "sizeBytes": 55
+        },
+        "checkedOverflowCompilation": true,
+        "kind": "Thirteen actual current source bodies plus the prior reviewed constructor compiled as an integrated IntVec2 slice; no Main project build.",
+        "coverage": [
+          "Integer low32 add/subtract/multiply/negation, minimum/maximum boundaries and512 deterministic random cases.",
+          "Signed division truncation, zero/overflow failure conditions and unchanged value inputs.",
+          "Length/Distance preserve wrapping subtraction, squared sums and signed int32-to-double sqrt, including NaN and zero from overflow.",
+          "Equality/inequality, exact boxed type/null/nullable checks and original shift/XOR hash including collisions."
+        ]
+      },
+      "previousVerificationInputs": [
+        {
+          "path": "tools/verify-intvec2/VerifyIntVec2.csproj",
+          "sha256": "f5316abd10fe4d5cbaffb33457e0dbb7d1cbfa7eade72beb86321919cf516d01",
+          "sizeBytes": 675
+        },
+        {
+          "path": "tools/verify-intvec2/Prepare.py",
+          "sha256": "342a6aacf03bc806e39436051f3fd83263292fe1bf14381f7e67405f49b1443c",
+          "sizeBytes": 3763
+        },
+        {
+          "path": "tools/verify-intvec2/Program.cs",
+          "sha256": "370f1f2a39a1b48cb331481d30d05235c7693e02563ee4af32a4aa83106ba95b",
+          "sizeBytes": 7316
+        },
+        {
+          "path": "Directory.Build.props",
+          "sha256": "215adb8ba61f1cf72e7839cb2e16af834bfe1b28d8aef0d694d8e459d189e9ac",
+          "sizeBytes": 502
+        }
+      ],
+      "previousVerifierAssembly": {
+        "path": "out/managed/VerifyIntVec2/Release/net9.0/GameAssembly.IntVec2.Verification.dll",
+        "sha256": "ab297bb6c296012aa31d2bd80ca6ac909aa9e154e25fd9c08d28a2526b4ad7a9",
+        "sizeBytes": 13824
+      },
+      "previousExtractedBodies": {
+        "path": "out/intvec2-methods/verification/RecoveredBodies.g.cs",
+        "sha256": "846a66a9ee9519a928f9aeac4faae41b007ff6ccc5156c5e7c9b4bcd55c783d9",
+        "sizeBytes": 1637
+      },
+      "sourceBeforeAfterBindings": [
+        {
+          "path": "src/Assembly-CSharp/IntVec2.cs",
+          "beforeSha256": "470589335382c5c125d811474e73695500fbc75f57c6523718b7ca42ca7d62c4",
+          "afterSha256": "0d6e4959312d205f8441e770345c0b22d8a0b953d94844e20d348571f8a2813b",
+          "verification": "CSharpier C# syntax-tree validation enabled"
+        }
+      ],
+      "adapterChanges": {
+        "files": [
+          {
+            "path": "tools/recovery_source_checks.py",
+            "sha256": "12db162c582eef9d3016f4c78500fd3c14537acef18a2a66417cf7f982c05bb6",
+            "sizeBytes": 2394
+          },
+          {
+            "path": "tools/test_recovery_source_checks.py",
+            "sha256": "89899f1698feade90717ebe9ecba42ce70e7c16b1b208fbcfe770e00aed988dc",
+            "sizeBytes": 3206
+          },
+          {
+            "path": "tools/verify-simple-methods/Prepare.py",
+            "sha256": "880e6dc792e8d5074b4dec93991734f02815e375e08bd4cb2b517b40db4f9b1a",
+            "sizeBytes": 3233
+          },
+          {
+            "path": "tools/verify-inventory-methods/Prepare.py",
+            "sha256": "5c753efa40682932536b797bc0785a69af42ad951a3b6a1217983d71eb443e1e",
+            "sizeBytes": 5813
+          },
+          {
+            "path": "tools/verify-intvec2/Prepare.py",
+            "sha256": "f54b0977283299b03984554b2c55d8247b0156bbc0c2d04edf144ef11f85b00d",
+            "sizeBytes": 3084
+          }
+        ],
+        "scope": "Current reviewed bodies contain no string or character literals. Compare exact lexical tokens while ignoring whitespace; preserve unique original Token/Address/FieldOffset and provenance guards. ItemRotation accepts a trailing comma while checking exact member order, tokens and implicit values."
+      },
+      "historicalBaselineScope": "Existing sourceBaselines describe their original promotion transition. Their hashes and historical verification records are retained, not rewritten as formatting results.",
+      "postFormatVerification": {
+        "status": "passed",
+        "configuration": "Release",
+        "command": "dotnet run --project tools/verify-intvec2/VerifyIntVec2.csproj --configuration Release",
+        "marker": "INTVEC2_METHODS_OK methods=13 cases=3561 checks=14992",
+        "methods": 13,
+        "cases": 3561,
+        "checks": 14992,
+        "exitCode": 0,
+        "log": {
+          "path": "out/format-proof-refresh/post-format/intvec2-release.log",
+          "sha256": "15a1c56315c843b8ea181a390d1e780d3816d252b228aeb2e347efbf5e50cbab",
+          "sizeBytes": 55
+        }
+      }
+    }
+  ],
+  "currentCodeStatus": {
+    "path": "src/Assembly-CSharp/.source-status.json",
+    "role": "mixed",
+    "reviewedMemberCount": 7870,
+    "unrecoveredExplicitBodies": 91190,
+    "preservedDeclarations": 4946,
+    "protectedFileCount": 1937,
+    "sourceFilesCoveredByThisProof": [
+      "IntVec2.cs"
+    ],
+    "wholeAssemblyReimplemented": false
+  }
+}

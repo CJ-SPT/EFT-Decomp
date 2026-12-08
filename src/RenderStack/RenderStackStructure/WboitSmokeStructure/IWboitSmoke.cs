@@ -8,6 +8,4 @@ using RenderStackStructure.Core;
 namespace RenderStackStructure.WboitSmokeStructure;
 
 [Token(Token = "0x20000EC")]
-public interface IWboitSmoke : IFeature
-{
-}
+public interface IWboitSmoke : IFeature { }

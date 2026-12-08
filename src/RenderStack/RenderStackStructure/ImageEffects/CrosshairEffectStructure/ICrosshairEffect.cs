@@ -11,6 +11,6 @@ namespace RenderStackStructure.ImageEffects.CrosshairEffectStructure;
 [Token(Token = "0x20000B0")]
 public interface ICrosshairEffect : IImageEffect
 {
-	[Token(Token = "0x60004D9")]
-	void SetOpticSight(IOpticSight opticSight);
+    [Token(Token = "0x60004D9")]
+    void SetOpticSight(IOpticSight opticSight);
 }

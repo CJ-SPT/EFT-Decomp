@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x200088B")]
 public enum ItemRotation
 {
-	[Token(Token = "0x400318A")]
-	Horizontal,
-	[Token(Token = "0x400318B")]
-	Vertical
+    [Token(Token = "0x400318A")]
+    Horizontal,
+
+    [Token(Token = "0x400318B")]
+    Vertical,
 }

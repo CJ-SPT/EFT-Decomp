@@ -10,13 +10,13 @@ namespace EFT.Quests;
 [Token(Token = "0x200426E")]
 public struct QuestChangeCost
 {
-	[Token(Token = "0x40157A3")]
-	[FieldOffset(Offset = "0x0")]
-	[JsonProperty("templateId")]
-	public MongoID TemplateId;
+    [Token(Token = "0x40157A3")]
+    [FieldOffset(Offset = "0x0")]
+    [JsonProperty("templateId")]
+    public MongoID TemplateId;
 
-	[Token(Token = "0x40157A4")]
-	[FieldOffset(Offset = "0x18")]
-	[JsonProperty("count")]
-	public int Count;
+    [Token(Token = "0x40157A4")]
+    [FieldOffset(Offset = "0x18")]
+    [JsonProperty("count")]
+    public int Count;
 }

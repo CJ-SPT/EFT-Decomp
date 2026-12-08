@@ -9,10 +9,12 @@ namespace EFT.UI.Ragfair;
 [Token(Token = "0x2004032")]
 public enum EOfferOwnerType
 {
-	[Token(Token = "0x4014D68")]
-	AnyOwnerType,
-	[Token(Token = "0x4014D69")]
-	TraderOwnerType,
-	[Token(Token = "0x4014D6A")]
-	PlayerOwnerType
+    [Token(Token = "0x4014D68")]
+    AnyOwnerType,
+
+    [Token(Token = "0x4014D69")]
+    TraderOwnerType,
+
+    [Token(Token = "0x4014D6A")]
+    PlayerOwnerType,
 }

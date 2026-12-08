@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000328")]
 public enum DoorActionType
 {
-	[Token(Token = "0x4001048")]
-	none,
-	[Token(Token = "0x4001049")]
-	wantClose,
-	[Token(Token = "0x400104A")]
-	wantOpen
+    [Token(Token = "0x4001048")]
+    none,
+
+    [Token(Token = "0x4001049")]
+    wantClose,
+
+    [Token(Token = "0x400104A")]
+    wantOpen,
 }

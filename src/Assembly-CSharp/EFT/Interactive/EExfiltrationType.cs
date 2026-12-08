@@ -9,10 +9,12 @@ namespace EFT.Interactive;
 [Token(Token = "0x20034F0")]
 public enum EExfiltrationType
 {
-	[Token(Token = "0x4010F34")]
-	Individual,
-	[Token(Token = "0x4010F35")]
-	SharedTimer,
-	[Token(Token = "0x4010F36")]
-	Manual
+    [Token(Token = "0x4010F34")]
+    Individual,
+
+    [Token(Token = "0x4010F35")]
+    SharedTimer,
+
+    [Token(Token = "0x4010F36")]
+    Manual,
 }

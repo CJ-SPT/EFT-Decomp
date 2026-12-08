@@ -9,10 +9,10 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002D7A")]
 public interface IStimulatorBuffsComponentTemplate
 {
-	[Token(Token = "0x17002B64")]
-	string StimulatorBuffs
-	{
-		[Token(Token = "0x6011927")]
-		get;
-	}
+    [Token(Token = "0x17002B64")]
+    string StimulatorBuffs
+    {
+        [Token(Token = "0x6011927")]
+        get;
+    }
 }

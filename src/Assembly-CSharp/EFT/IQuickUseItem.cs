@@ -10,9 +10,9 @@ namespace EFT;
 [Token(Token = "0x2001B14")]
 public interface IQuickUseItem : IHandsController
 {
-	[Token(Token = "0x600B1D0")]
-	void SetOnUsedCallback(Callback<IQuickUseItem> callback);
+    [Token(Token = "0x600B1D0")]
+    void SetOnUsedCallback(Callback<IQuickUseItem> callback);
 
-	[Token(Token = "0x600B1D1")]
-	Callback<IQuickUseItem> GetOnUsedCallback();
+    [Token(Token = "0x600B1D1")]
+    Callback<IQuickUseItem> GetOnUsedCallback();
 }

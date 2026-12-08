@@ -12,13 +12,13 @@ namespace RenderStackStructure.ImageEffects.NoiseGlitchStructure;
 [Token(Token = "0x2000062")]
 public interface INoiseGlitch : IImageEffect
 {
-	[Token(Token = "0x1700010F")]
-	RenderTexture RenderTexture
-	{
-		[Token(Token = "0x6000274")]
-		get;
-	}
+    [Token(Token = "0x1700010F")]
+    RenderTexture RenderTexture
+    {
+        [Token(Token = "0x6000274")]
+        get;
+    }
 
-	[Token(Token = "0x14000001")]
-	event Action OnRenderTextureCreated;
+    [Token(Token = "0x14000001")]
+    event Action OnRenderTextureCreated;
 }

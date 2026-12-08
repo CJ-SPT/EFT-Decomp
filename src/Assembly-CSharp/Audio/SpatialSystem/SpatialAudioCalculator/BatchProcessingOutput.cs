@@ -9,15 +9,15 @@ namespace Audio.SpatialSystem.SpatialAudioCalculator;
 [Token(Token = "0x20011CE")]
 public struct BatchProcessingOutput
 {
-	[Token(Token = "0x4006D62")]
-	[FieldOffset(Offset = "0x0")]
-	public bool foundDirectPathClearThisBatch;
+    [Token(Token = "0x4006D62")]
+    [FieldOffset(Offset = "0x0")]
+    public bool foundDirectPathClearThisBatch;
 
-	[Token(Token = "0x4006D63")]
-	[FieldOffset(Offset = "0x8")]
-	public ShortestPathResultData bestOverallDataSoFar;
+    [Token(Token = "0x4006D63")]
+    [FieldOffset(Offset = "0x8")]
+    public ShortestPathResultData bestOverallDataSoFar;
 
-	[Token(Token = "0x4006D64")]
-	[FieldOffset(Offset = "0x98")]
-	public ShortestPathResultData bestReflectedDataSoFar;
+    [Token(Token = "0x4006D64")]
+    [FieldOffset(Offset = "0x98")]
+    public ShortestPathResultData bestReflectedDataSoFar;
 }

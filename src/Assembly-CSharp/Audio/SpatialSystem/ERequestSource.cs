@@ -9,8 +9,9 @@ namespace Audio.SpatialSystem;
 [Token(Token = "0x200117A")]
 public enum ERequestSource
 {
-	[Token(Token = "0x4006B3C")]
-	Spatializer,
-	[Token(Token = "0x4006B3D")]
-	Occluder
+    [Token(Token = "0x4006B3C")]
+    Spatializer,
+
+    [Token(Token = "0x4006B3D")]
+    Occluder,
 }

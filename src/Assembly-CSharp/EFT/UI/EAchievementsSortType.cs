@@ -9,8 +9,9 @@ namespace EFT.UI;
 [Token(Token = "0x2003676")]
 public enum EAchievementsSortType
 {
-	[Token(Token = "0x40116FD")]
-	UnlockPercentRarity,
-	[Token(Token = "0x40116FE")]
-	UnlockDate
+    [Token(Token = "0x40116FD")]
+    UnlockPercentRarity,
+
+    [Token(Token = "0x40116FE")]
+    UnlockDate,
 }

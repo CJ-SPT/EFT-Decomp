@@ -12,15 +12,15 @@ namespace Arena.UI;
 [Token(Token = "0x20016AF")]
 public struct FaceCardColorNode
 {
-	[Token(Token = "0x4008791")]
-	[FieldOffset(Offset = "0x0")]
-	public EToggleState State;
+    [Token(Token = "0x4008791")]
+    [FieldOffset(Offset = "0x0")]
+    public EToggleState State;
 
-	[Token(Token = "0x4008792")]
-	[FieldOffset(Offset = "0x4")]
-	public Color GlowColor;
+    [Token(Token = "0x4008792")]
+    [FieldOffset(Offset = "0x4")]
+    public Color GlowColor;
 
-	[Token(Token = "0x4008793")]
-	[FieldOffset(Offset = "0x14")]
-	public Color ShadowColor;
+    [Token(Token = "0x4008793")]
+    [FieldOffset(Offset = "0x14")]
+    public Color ShadowColor;
 }

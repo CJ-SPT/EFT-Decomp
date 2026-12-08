@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000627")]
 public enum AimingType
 {
-	[Token(Token = "0x400221C")]
-	normal,
-	[Token(Token = "0x400221D")]
-	regular
+    [Token(Token = "0x400221C")]
+    normal,
+
+    [Token(Token = "0x400221D")]
+    regular,
 }

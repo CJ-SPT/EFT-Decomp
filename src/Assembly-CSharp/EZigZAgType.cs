@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000681")]
 public enum EZigZAgType
 {
-	[Token(Token = "0x4002785")]
-	allSteps,
-	[Token(Token = "0x4002786")]
-	percentOffset
+    [Token(Token = "0x4002785")]
+    allSteps,
+
+    [Token(Token = "0x4002786")]
+    percentOffset,
 }

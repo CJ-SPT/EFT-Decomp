@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT;
 
 [Token(Token = "0x2001C28")]
-public interface IProfileBundleData
-{
-}
+public interface IProfileBundleData { }

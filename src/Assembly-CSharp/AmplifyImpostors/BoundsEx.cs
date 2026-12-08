@@ -11,10 +11,10 @@ namespace AmplifyImpostors;
 [Token(Token = "0x2004302")]
 public static class BoundsEx
 {
-	[Token(Token = "0x6019622")]
-	[Address(RVA = "0x1A61490", Offset = "0x1A5FE90", VA = "0x181A61490")]
-	public static Bounds Transform(this Bounds bounds, Matrix4x4 matrix)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06019622 token=0x6019622 RVA=0x1A61490");
-	}
+    [Token(Token = "0x6019622")]
+    [Address(RVA = "0x1A61490", Offset = "0x1A5FE90", VA = "0x181A61490")]
+    public static Bounds Transform(this Bounds bounds, Matrix4x4 matrix)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06019622 token=0x6019622 RVA=0x1A61490");
+    }
 }

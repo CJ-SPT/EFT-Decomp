@@ -10,6 +10,6 @@ namespace Audio.Weapons;
 [Token(Token = "0x20010DA")]
 public interface IAudioSourceFactory
 {
-	[Token(Token = "0x6006F2B")]
-	BetterSource Create(BetterAudio.AudioSourceGroupType groupType, bool persistent, Transform parent, bool isFirstPerson);
+    [Token(Token = "0x6006F2B")]
+    BetterSource Create(BetterAudio.AudioSourceGroupType groupType, bool persistent, Transform parent, bool isFirstPerson);
 }

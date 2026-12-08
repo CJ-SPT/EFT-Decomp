@@ -9,8 +9,9 @@ namespace RenderStackStructure.VolumetricsStructure;
 [Token(Token = "0x200011B")]
 public enum VolumetricLightKind
 {
-	[Token(Token = "0x40008CE")]
-	Point,
-	[Token(Token = "0x40008CF")]
-	Spot
+    [Token(Token = "0x40008CE")]
+    Point,
+
+    [Token(Token = "0x40008CF")]
+    Spot,
 }

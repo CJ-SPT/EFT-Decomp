@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000B21")]
 public enum EDebugPortalStatus
 {
-	[Token(Token = "0x400430C")]
-	Open,
-	[Token(Token = "0x400430D")]
-	Closed
+    [Token(Token = "0x400430C")]
+    Open,
+
+    [Token(Token = "0x400430D")]
+    Closed,
 }

@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000323")]
 public enum EDeadBodyWorkWay
 {
-	[Token(Token = "0x400101A")]
-	SimpleLook,
-	[Token(Token = "0x400101B")]
-	UseSurgicalKit,
-	[Token(Token = "0x400101C")]
-	LootBody
+    [Token(Token = "0x400101A")]
+    SimpleLook,
+
+    [Token(Token = "0x400101B")]
+    UseSurgicalKit,
+
+    [Token(Token = "0x400101C")]
+    LootBody,
 }

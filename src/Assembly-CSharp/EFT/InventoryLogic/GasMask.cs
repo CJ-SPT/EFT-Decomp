@@ -10,10 +10,10 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002E92")]
 public class GasMask : FaceCover
 {
-	[Token(Token = "0x6011DCD")]
-	[Address(RVA = "0x10B9320", Offset = "0x10B7D20", VA = "0x1810B9320")]
-	public GasMask(string id, GasMaskTemplate template)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06011DCD token=0x6011DCD RVA=0x10B9320");
-	}
+    [Token(Token = "0x6011DCD")]
+    [Address(RVA = "0x10B9320", Offset = "0x10B7D20", VA = "0x1810B9320")]
+    public GasMask(string id, GasMaskTemplate template)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06011DCD token=0x6011DCD RVA=0x10B9320");
+    }
 }

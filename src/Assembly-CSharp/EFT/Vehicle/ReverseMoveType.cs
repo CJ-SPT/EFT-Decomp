@@ -11,8 +11,9 @@ namespace EFT.Vehicle;
 [Token(Token = "0x200321A")]
 public enum ReverseMoveType
 {
-	[Token(Token = "0x40103BA")]
-	forward,
-	[Token(Token = "0x40103BB")]
-	backward
+    [Token(Token = "0x40103BA")]
+    forward,
+
+    [Token(Token = "0x40103BB")]
+    backward,
 }

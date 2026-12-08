@@ -9,10 +9,12 @@ namespace EFT.Hideout;
 [Token(Token = "0x20024A1")]
 public enum ELightStatus
 {
-	[Token(Token = "0x400CF2F")]
-	None,
-	[Token(Token = "0x400CF30")]
-	Working,
-	[Token(Token = "0x400CF31")]
-	OutOfFuel
+    [Token(Token = "0x400CF2F")]
+    None,
+
+    [Token(Token = "0x400CF30")]
+    Working,
+
+    [Token(Token = "0x400CF31")]
+    OutOfFuel,
 }

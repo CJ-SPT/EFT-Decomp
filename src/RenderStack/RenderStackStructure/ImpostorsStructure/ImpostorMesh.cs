@@ -11,10 +11,10 @@ namespace RenderStackStructure.ImpostorsStructure;
 [Token(Token = "0x20001CE")]
 internal static class ImpostorMesh
 {
-	[Token(Token = "0x6000CC8")]
-	[Address(RVA = "0x4B22730", Offset = "0x4B21130", VA = "0x184B22730")]
-	public static Mesh Create()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000CC8 token=0x6000CC8 RVA=0x4B22730");
-	}
+    [Token(Token = "0x6000CC8")]
+    [Address(RVA = "0x4B22730", Offset = "0x4B21130", VA = "0x184B22730")]
+    public static Mesh Create()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000CC8 token=0x6000CC8 RVA=0x4B22730");
+    }
 }

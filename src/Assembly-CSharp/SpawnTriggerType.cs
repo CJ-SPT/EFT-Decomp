@@ -7,14 +7,18 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000629")]
 public enum SpawnTriggerType
 {
-	[Token(Token = "0x4002227")]
-	none,
-	[Token(Token = "0x4002228")]
-	interactObject,
-	[Token(Token = "0x4002229")]
-	byQuest,
-	[Token(Token = "0x400222A")]
-	botEvent,
-	[Token(Token = "0x400222B")]
-	stayAlways
+    [Token(Token = "0x4002227")]
+    none,
+
+    [Token(Token = "0x4002228")]
+    interactObject,
+
+    [Token(Token = "0x4002229")]
+    byQuest,
+
+    [Token(Token = "0x400222A")]
+    botEvent,
+
+    [Token(Token = "0x400222B")]
+    stayAlways,
 }

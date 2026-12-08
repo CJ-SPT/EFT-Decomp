@@ -10,6 +10,6 @@ namespace RenderStackStructure.Features.CustomLights;
 [Token(Token = "0x200033E")]
 public interface ITubeLights : IRenderStackObjectHost<TubeLight>, IRenderStackObjectHost, IFeature
 {
-	[Token(Token = "0x60015C3")]
-	void SetInstancing(bool enabled);
+    [Token(Token = "0x60015C3")]
+    void SetInstancing(bool enabled);
 }

@@ -9,6 +9,6 @@ namespace EFT.Hideout;
 [Token(Token = "0x20024A0")]
 public interface IHideoutCameraFlashlight
 {
-	[Token(Token = "0x600E6E0")]
-	void SetState(bool flashlightAvailable);
+    [Token(Token = "0x600E6E0")]
+    void SetState(bool flashlightAvailable);
 }

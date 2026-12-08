@@ -9,14 +9,18 @@ namespace EFT;
 [Token(Token = "0x2001C16")]
 public enum EFinalType
 {
-	[Token(Token = "0x400A424")]
-	None,
-	[Token(Token = "0x400A425")]
-	YouDidntEscapeFromYourself,
-	[Token(Token = "0x400A426")]
-	EscapedFromTarkovAndSurvived,
-	[Token(Token = "0x400A427")]
-	EscapedFromTarkovToFallInTheDarkness,
-	[Token(Token = "0x400A428")]
-	EscapedFromTarkovForHumanity
+    [Token(Token = "0x400A424")]
+    None,
+
+    [Token(Token = "0x400A425")]
+    YouDidntEscapeFromYourself,
+
+    [Token(Token = "0x400A426")]
+    EscapedFromTarkovAndSurvived,
+
+    [Token(Token = "0x400A427")]
+    EscapedFromTarkovToFallInTheDarkness,
+
+    [Token(Token = "0x400A428")]
+    EscapedFromTarkovForHumanity,
 }

@@ -10,17 +10,17 @@ namespace EFT.GlobalEvents.AudioEvents;
 [Token(Token = "0x20032DF")]
 public class PortalDataUpdateEvent : BaseEvent
 {
-	[Token(Token = "0x60134A1")]
-	[Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000", Slot = "7")]
-	public override void Reset()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060134A1 token=0x60134A1 RVA=0x6C2000");
-	}
+    [Token(Token = "0x60134A1")]
+    [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000", Slot = "7")]
+    public override void Reset()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060134A1 token=0x60134A1 RVA=0x6C2000");
+    }
 
-	[Token(Token = "0x60134A2")]
-	[Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
-	public PortalDataUpdateEvent()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060134A2 token=0x60134A2 RVA=0x6C2000");
-	}
+    [Token(Token = "0x60134A2")]
+    [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
+    public PortalDataUpdateEvent()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060134A2 token=0x60134A2 RVA=0x6C2000");
+    }
 }

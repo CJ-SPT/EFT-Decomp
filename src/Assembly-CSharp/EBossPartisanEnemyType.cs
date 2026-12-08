@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x20002E8")]
 public enum EBossPartisanEnemyType
 {
-	[Token(Token = "0x4000F28")]
-	PMCatMyZone,
-	[Token(Token = "0x4000F29")]
-	BadSavage,
-	[Token(Token = "0x4000F2A")]
-	ZeroSavage
+    [Token(Token = "0x4000F28")]
+    PMCatMyZone,
+
+    [Token(Token = "0x4000F29")]
+    BadSavage,
+
+    [Token(Token = "0x4000F2A")]
+    ZeroSavage,
 }

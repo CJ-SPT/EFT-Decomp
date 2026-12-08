@@ -15,335 +15,281 @@ namespace RenderStackStructure.ImageEffects.ColorCorrectionStructure;
 [CreateAssetMenu(menuName = "RenderStack/Image Effects/Color Correction")]
 public class ColorCorrectionProfile : ImageEffectProfile<ColorCorrection>
 {
-	[Token(Token = "0x400059F")]
-	[FieldOffset(Offset = "0x28")]
-	[SerializeField]
-	private Shader _shader;
+    [Token(Token = "0x400059F")]
+    [FieldOffset(Offset = "0x28")]
+    [SerializeField]
+    private Shader _shader;
 
-	[Token(Token = "0x40005A0")]
-	[FieldOffset(Offset = "0x30")]
-	[Header("Color Correction")]
-	[SerializeField]
-	private ECorrectionMode _mode;
+    [Token(Token = "0x40005A0")]
+    [FieldOffset(Offset = "0x30")]
+    [Header("Color Correction")]
+    [SerializeField]
+    private ECorrectionMode _mode;
 
-	[Token(Token = "0x40005A1")]
-	[FieldOffset(Offset = "0x38")]
-	[Header("Curves")]
-	[SerializeField]
-	private AnimationCurve _redChannel;
+    [Token(Token = "0x40005A1")]
+    [FieldOffset(Offset = "0x38")]
+    [Header("Curves")]
+    [SerializeField]
+    private AnimationCurve _redChannel;
 
-	[Token(Token = "0x40005A2")]
-	[FieldOffset(Offset = "0x40")]
-	[SerializeField]
-	private AnimationCurve _greenChannel;
+    [Token(Token = "0x40005A2")]
+    [FieldOffset(Offset = "0x40")]
+    [SerializeField]
+    private AnimationCurve _greenChannel;
 
-	[Token(Token = "0x40005A3")]
-	[FieldOffset(Offset = "0x48")]
-	[SerializeField]
-	private AnimationCurve _blueChannel;
+    [Token(Token = "0x40005A3")]
+    [FieldOffset(Offset = "0x48")]
+    [SerializeField]
+    private AnimationCurve _blueChannel;
 
-	[Token(Token = "0x40005A4")]
-	[FieldOffset(Offset = "0x50")]
-	[Header("LUT")]
-	[CanBeNull]
-	[SerializeField]
-	private Texture2D _lutTexture;
+    [Token(Token = "0x40005A4")]
+    [FieldOffset(Offset = "0x50")]
+    [Header("LUT")]
+    [CanBeNull]
+    [SerializeField]
+    private Texture2D _lutTexture;
 
-	[Token(Token = "0x40005A5")]
-	[FieldOffset(Offset = "0x58")]
-	[Header("Adjustments")]
-	[SerializeField]
-	private bool _enableAdjustments;
+    [Token(Token = "0x40005A5")]
+    [FieldOffset(Offset = "0x58")]
+    [Header("Adjustments")]
+    [SerializeField]
+    private bool _enableAdjustments;
 
-	[Token(Token = "0x40005A6")]
-	[FieldOffset(Offset = "0x5C")]
-	[SerializeField]
-	[Range(-1f, 1f)]
-	private float _brightness;
+    [Token(Token = "0x40005A6")]
+    [FieldOffset(Offset = "0x5C")]
+    [SerializeField]
+    [Range(-1f, 1f)]
+    private float _brightness;
 
-	[Token(Token = "0x40005A7")]
-	[FieldOffset(Offset = "0x60")]
-	[SerializeField]
-	[Range(0f, 2f)]
-	private float _contrast;
+    [Token(Token = "0x40005A7")]
+    [FieldOffset(Offset = "0x60")]
+    [SerializeField]
+    [Range(0f, 2f)]
+    private float _contrast;
 
-	[Token(Token = "0x40005A8")]
-	[FieldOffset(Offset = "0x64")]
-	[SerializeField]
-	[Range(0.1f, 5f)]
-	private float _gamma;
+    [Token(Token = "0x40005A8")]
+    [FieldOffset(Offset = "0x64")]
+    [SerializeField]
+    [Range(0.1f, 5f)]
+    private float _gamma;
 
-	[Token(Token = "0x40005A9")]
-	[FieldOffset(Offset = "0x68")]
-	[SerializeField]
-	[Range(0f, 2f)]
-	private float _saturation;
+    [Token(Token = "0x40005A9")]
+    [FieldOffset(Offset = "0x68")]
+    [SerializeField]
+    [Range(0f, 2f)]
+    private float _saturation;
 
-	[Token(Token = "0x40005AA")]
-	[FieldOffset(Offset = "0x6C")]
-	[Header("White Balance")]
-	[SerializeField]
-	[Range(-100f, 100f)]
-	private float _temperature;
+    [Token(Token = "0x40005AA")]
+    [FieldOffset(Offset = "0x6C")]
+    [Header("White Balance")]
+    [SerializeField]
+    [Range(-100f, 100f)]
+    private float _temperature;
 
-	[Token(Token = "0x40005AB")]
-	[FieldOffset(Offset = "0x70")]
-	[SerializeField]
-	[Range(-100f, 100f)]
-	private float _tint;
+    [Token(Token = "0x40005AB")]
+    [FieldOffset(Offset = "0x70")]
+    [SerializeField]
+    [Range(-100f, 100f)]
+    private float _tint;
 
-	[Token(Token = "0x40005AC")]
-	[FieldOffset(Offset = "0x74")]
-	[Header("Tone")]
-	[SerializeField]
-	[Range(-180f, 180f)]
-	private float _hueShift;
+    [Token(Token = "0x40005AC")]
+    [FieldOffset(Offset = "0x74")]
+    [Header("Tone")]
+    [SerializeField]
+    [Range(-180f, 180f)]
+    private float _hueShift;
 
-	[Token(Token = "0x40005AD")]
-	[FieldOffset(Offset = "0x78")]
-	[SerializeField]
-	[ColorUsage(false, true)]
-	private Color _colorFilter;
+    [Token(Token = "0x40005AD")]
+    [FieldOffset(Offset = "0x78")]
+    [SerializeField]
+    [ColorUsage(false, true)]
+    private Color _colorFilter;
 
-	[Token(Token = "0x40005AE")]
-	[FieldOffset(Offset = "0x88")]
-	[SerializeField]
-	[ColorCorrectionWheel]
-	[Tooltip("RGB = color shift; W = lightness. Zero is neutral.")]
-	private Vector4 _lift;
+    [Token(Token = "0x40005AE")]
+    [FieldOffset(Offset = "0x88")]
+    [SerializeField]
+    [ColorCorrectionWheel]
+    [Tooltip("RGB = color shift; W = lightness. Zero is neutral.")]
+    private Vector4 _lift;
 
-	[Token(Token = "0x40005AF")]
-	[FieldOffset(Offset = "0x98")]
-	[SerializeField]
-	[ColorCorrectionWheel]
-	[Tooltip("RGB = midtone color shift; W = lightness. Zero is neutral.")]
-	private Vector4 _gammaWheel;
+    [Token(Token = "0x40005AF")]
+    [FieldOffset(Offset = "0x98")]
+    [SerializeField]
+    [ColorCorrectionWheel]
+    [Tooltip("RGB = midtone color shift; W = lightness. Zero is neutral.")]
+    private Vector4 _gammaWheel;
 
-	[Token(Token = "0x40005B0")]
-	[FieldOffset(Offset = "0xA8")]
-	[SerializeField]
-	[ColorCorrectionWheel]
-	[Tooltip("RGB = highlights color shift; W = lightness. Zero is neutral.")]
-	private Vector4 _gain;
+    [Token(Token = "0x40005B0")]
+    [FieldOffset(Offset = "0xA8")]
+    [SerializeField]
+    [ColorCorrectionWheel]
+    [Tooltip("RGB = highlights color shift; W = lightness. Zero is neutral.")]
+    private Vector4 _gain;
 
-	[Token(Token = "0x40005B1")]
-	public const string LiftPropertyName = "_lift";
+    [Token(Token = "0x40005B1")]
+    public const string LiftPropertyName = "_lift";
 
-	[Token(Token = "0x40005B2")]
-	public const string GammaWheelPropertyName = "_gammaWheel";
+    [Token(Token = "0x40005B2")]
+    public const string GammaWheelPropertyName = "_gammaWheel";
 
-	[Token(Token = "0x40005B3")]
-	public const string GainPropertyName = "_gain";
+    [Token(Token = "0x40005B3")]
+    public const string GainPropertyName = "_gain";
 
-	[Token(Token = "0x1700021C")]
-	public Shader Shader
-	{
-		[Token(Token = "0x60004F5")]
-		[Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060004F5 token=0x60004F5 RVA=0x7246A0");
-		}
-	}
+    [Token(Token = "0x1700021C")]
+    public Shader Shader
+    {
+        [Token(Token = "0x60004F5")]
+        [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060004F5 token=0x60004F5 RVA=0x7246A0"); }
+    }
 
-	[Token(Token = "0x1700021D")]
-	public ECorrectionMode Mode
-	{
-		[Token(Token = "0x60004F6")]
-		[Address(RVA = "0x7C63F0", Offset = "0x7C4DF0", VA = "0x1807C63F0")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060004F6 token=0x60004F6 RVA=0x7C63F0");
-		}
-	}
+    [Token(Token = "0x1700021D")]
+    public ECorrectionMode Mode
+    {
+        [Token(Token = "0x60004F6")]
+        [Address(RVA = "0x7C63F0", Offset = "0x7C4DF0", VA = "0x1807C63F0")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060004F6 token=0x60004F6 RVA=0x7C63F0"); }
+    }
 
-	[Token(Token = "0x1700021E")]
-	public AnimationCurve RedChannel
-	{
-		[Token(Token = "0x60004F7")]
-		[Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060004F7 token=0x60004F7 RVA=0x72C150");
-		}
-	}
+    [Token(Token = "0x1700021E")]
+    public AnimationCurve RedChannel
+    {
+        [Token(Token = "0x60004F7")]
+        [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060004F7 token=0x60004F7 RVA=0x72C150"); }
+    }
 
-	[Token(Token = "0x1700021F")]
-	public AnimationCurve GreenChannel
-	{
-		[Token(Token = "0x60004F8")]
-		[Address(RVA = "0x7397A0", Offset = "0x7381A0", VA = "0x1807397A0")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060004F8 token=0x60004F8 RVA=0x7397A0");
-		}
-	}
+    [Token(Token = "0x1700021F")]
+    public AnimationCurve GreenChannel
+    {
+        [Token(Token = "0x60004F8")]
+        [Address(RVA = "0x7397A0", Offset = "0x7381A0", VA = "0x1807397A0")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060004F8 token=0x60004F8 RVA=0x7397A0"); }
+    }
 
-	[Token(Token = "0x17000220")]
-	public AnimationCurve BlueChannel
-	{
-		[Token(Token = "0x60004F9")]
-		[Address(RVA = "0x718780", Offset = "0x717180", VA = "0x180718780")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060004F9 token=0x60004F9 RVA=0x718780");
-		}
-	}
+    [Token(Token = "0x17000220")]
+    public AnimationCurve BlueChannel
+    {
+        [Token(Token = "0x60004F9")]
+        [Address(RVA = "0x718780", Offset = "0x717180", VA = "0x180718780")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060004F9 token=0x60004F9 RVA=0x718780"); }
+    }
 
-	[Token(Token = "0x17000221")]
-	public Texture2D LutTexture
-	{
-		[Token(Token = "0x60004FA")]
-		[Address(RVA = "0x7226E0", Offset = "0x7210E0", VA = "0x1807226E0")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060004FA token=0x60004FA RVA=0x7226E0");
-		}
-	}
+    [Token(Token = "0x17000221")]
+    public Texture2D LutTexture
+    {
+        [Token(Token = "0x60004FA")]
+        [Address(RVA = "0x7226E0", Offset = "0x7210E0", VA = "0x1807226E0")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060004FA token=0x60004FA RVA=0x7226E0"); }
+    }
 
-	[Token(Token = "0x17000222")]
-	public bool EnableAdjustments
-	{
-		[Token(Token = "0x60004FB")]
-		[Address(RVA = "0xC20910", Offset = "0xC1F310", VA = "0x180C20910")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060004FB token=0x60004FB RVA=0xC20910");
-		}
-	}
+    [Token(Token = "0x17000222")]
+    public bool EnableAdjustments
+    {
+        [Token(Token = "0x60004FB")]
+        [Address(RVA = "0xC20910", Offset = "0xC1F310", VA = "0x180C20910")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060004FB token=0x60004FB RVA=0xC20910"); }
+    }
 
-	[Token(Token = "0x17000223")]
-	public float Brightness
-	{
-		[Token(Token = "0x60004FC")]
-		[Address(RVA = "0xBE6B20", Offset = "0xBE5520", VA = "0x180BE6B20")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060004FC token=0x60004FC RVA=0xBE6B20");
-		}
-	}
+    [Token(Token = "0x17000223")]
+    public float Brightness
+    {
+        [Token(Token = "0x60004FC")]
+        [Address(RVA = "0xBE6B20", Offset = "0xBE5520", VA = "0x180BE6B20")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060004FC token=0x60004FC RVA=0xBE6B20"); }
+    }
 
-	[Token(Token = "0x17000224")]
-	public float Contrast
-	{
-		[Token(Token = "0x60004FD")]
-		[Address(RVA = "0xBE6AA0", Offset = "0xBE54A0", VA = "0x180BE6AA0")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060004FD token=0x60004FD RVA=0xBE6AA0");
-		}
-	}
+    [Token(Token = "0x17000224")]
+    public float Contrast
+    {
+        [Token(Token = "0x60004FD")]
+        [Address(RVA = "0xBE6AA0", Offset = "0xBE54A0", VA = "0x180BE6AA0")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060004FD token=0x60004FD RVA=0xBE6AA0"); }
+    }
 
-	[Token(Token = "0x17000225")]
-	public float Gamma
-	{
-		[Token(Token = "0x60004FE")]
-		[Address(RVA = "0x78D420", Offset = "0x78BE20", VA = "0x18078D420")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060004FE token=0x60004FE RVA=0x78D420");
-		}
-	}
+    [Token(Token = "0x17000225")]
+    public float Gamma
+    {
+        [Token(Token = "0x60004FE")]
+        [Address(RVA = "0x78D420", Offset = "0x78BE20", VA = "0x18078D420")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060004FE token=0x60004FE RVA=0x78D420"); }
+    }
 
-	[Token(Token = "0x17000226")]
-	public float Saturation
-	{
-		[Token(Token = "0x60004FF")]
-		[Address(RVA = "0xBE6AB0", Offset = "0xBE54B0", VA = "0x180BE6AB0")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060004FF token=0x60004FF RVA=0xBE6AB0");
-		}
-	}
+    [Token(Token = "0x17000226")]
+    public float Saturation
+    {
+        [Token(Token = "0x60004FF")]
+        [Address(RVA = "0xBE6AB0", Offset = "0xBE54B0", VA = "0x180BE6AB0")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060004FF token=0x60004FF RVA=0xBE6AB0"); }
+    }
 
-	[Token(Token = "0x17000227")]
-	public float Temperature
-	{
-		[Token(Token = "0x6000500")]
-		[Address(RVA = "0xBE6AC0", Offset = "0xBE54C0", VA = "0x180BE6AC0")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000500 token=0x6000500 RVA=0xBE6AC0");
-		}
-	}
+    [Token(Token = "0x17000227")]
+    public float Temperature
+    {
+        [Token(Token = "0x6000500")]
+        [Address(RVA = "0xBE6AC0", Offset = "0xBE54C0", VA = "0x180BE6AC0")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000500 token=0x6000500 RVA=0xBE6AC0"); }
+    }
 
-	[Token(Token = "0x17000228")]
-	public float Tint
-	{
-		[Token(Token = "0x6000501")]
-		[Address(RVA = "0xA6F990", Offset = "0xA6E390", VA = "0x180A6F990")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000501 token=0x6000501 RVA=0xA6F990");
-		}
-	}
+    [Token(Token = "0x17000228")]
+    public float Tint
+    {
+        [Token(Token = "0x6000501")]
+        [Address(RVA = "0xA6F990", Offset = "0xA6E390", VA = "0x180A6F990")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000501 token=0x6000501 RVA=0xA6F990"); }
+    }
 
-	[Token(Token = "0x17000229")]
-	public float HueShift
-	{
-		[Token(Token = "0x6000502")]
-		[Address(RVA = "0xBE6AD0", Offset = "0xBE54D0", VA = "0x180BE6AD0")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000502 token=0x6000502 RVA=0xBE6AD0");
-		}
-	}
+    [Token(Token = "0x17000229")]
+    public float HueShift
+    {
+        [Token(Token = "0x6000502")]
+        [Address(RVA = "0xBE6AD0", Offset = "0xBE54D0", VA = "0x180BE6AD0")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000502 token=0x6000502 RVA=0xBE6AD0"); }
+    }
 
-	[Token(Token = "0x1700022A")]
-	public Color ColorFilter
-	{
-		[Token(Token = "0x6000503")]
-		[Address(RVA = "0x2057BE0", Offset = "0x20565E0", VA = "0x182057BE0")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000503 token=0x6000503 RVA=0x2057BE0");
-		}
-	}
+    [Token(Token = "0x1700022A")]
+    public Color ColorFilter
+    {
+        [Token(Token = "0x6000503")]
+        [Address(RVA = "0x2057BE0", Offset = "0x20565E0", VA = "0x182057BE0")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000503 token=0x6000503 RVA=0x2057BE0"); }
+    }
 
-	[Token(Token = "0x1700022B")]
-	public Vector4 Lift
-	{
-		[Token(Token = "0x6000504")]
-		[Address(RVA = "0x2057C00", Offset = "0x2056600", VA = "0x182057C00")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000504 token=0x6000504 RVA=0x2057C00");
-		}
-	}
+    [Token(Token = "0x1700022B")]
+    public Vector4 Lift
+    {
+        [Token(Token = "0x6000504")]
+        [Address(RVA = "0x2057C00", Offset = "0x2056600", VA = "0x182057C00")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000504 token=0x6000504 RVA=0x2057C00"); }
+    }
 
-	[Token(Token = "0x1700022C")]
-	public Vector4 GammaWheel
-	{
-		[Token(Token = "0x6000505")]
-		[Address(RVA = "0x21E9CF0", Offset = "0x21E86F0", VA = "0x1821E9CF0")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000505 token=0x6000505 RVA=0x21E9CF0");
-		}
-	}
+    [Token(Token = "0x1700022C")]
+    public Vector4 GammaWheel
+    {
+        [Token(Token = "0x6000505")]
+        [Address(RVA = "0x21E9CF0", Offset = "0x21E86F0", VA = "0x1821E9CF0")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000505 token=0x6000505 RVA=0x21E9CF0"); }
+    }
 
-	[Token(Token = "0x1700022D")]
-	public Vector4 Gain
-	{
-		[Token(Token = "0x6000506")]
-		[Address(RVA = "0x2879620", Offset = "0x2878020", VA = "0x182879620")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000506 token=0x6000506 RVA=0x2879620");
-		}
-	}
+    [Token(Token = "0x1700022D")]
+    public Vector4 Gain
+    {
+        [Token(Token = "0x6000506")]
+        [Address(RVA = "0x2879620", Offset = "0x2878020", VA = "0x182879620")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000506 token=0x6000506 RVA=0x2879620"); }
+    }
 
-	[Token(Token = "0x6000507")]
-	[Address(RVA = "0x4AA6090", Offset = "0x4AA4A90", VA = "0x184AA6090", Slot = "6")]
-	protected override ColorCorrection CreateInternal(ImageEffectContext context)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000507 token=0x6000507 RVA=0x4AA6090");
-	}
+    [Token(Token = "0x6000507")]
+    [Address(RVA = "0x4AA6090", Offset = "0x4AA4A90", VA = "0x184AA6090", Slot = "6")]
+    protected override ColorCorrection CreateInternal(ImageEffectContext context)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000507 token=0x6000507 RVA=0x4AA6090");
+    }
 
-	[Token(Token = "0x6000508")]
-	[Address(RVA = "0x4AA6100", Offset = "0x4AA4B00", VA = "0x184AA6100")]
-	public ColorCorrectionProfile()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000508 token=0x6000508 RVA=0x4AA6100");
-	}
+    [Token(Token = "0x6000508")]
+    [Address(RVA = "0x4AA6100", Offset = "0x4AA4B00", VA = "0x184AA6100")]
+    public ColorCorrectionProfile()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000508 token=0x6000508 RVA=0x4AA6100");
+    }
 }

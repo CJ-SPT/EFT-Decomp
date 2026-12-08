@@ -13,20 +13,20 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002F63")]
 public sealed class SubtitleDTO
 {
-	[Token(Token = "0x400F984")]
-	[FieldOffset(Offset = "0x10")]
-	[JsonProperty("id")]
-	public string SubtitleId;
+    [Token(Token = "0x400F984")]
+    [FieldOffset(Offset = "0x10")]
+    [JsonProperty("id")]
+    public string SubtitleId;
 
-	[Token(Token = "0x400F985")]
-	[FieldOffset(Offset = "0x18")]
-	[JsonProperty("subtitles")]
-	public SubtitleParams[] Subtitles;
+    [Token(Token = "0x400F985")]
+    [FieldOffset(Offset = "0x18")]
+    [JsonProperty("subtitles")]
+    public SubtitleParams[] Subtitles;
 
-	[Token(Token = "0x60121E2")]
-	[Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
-	public SubtitleDTO()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060121E2 token=0x60121E2 RVA=0x6C2000");
-	}
+    [Token(Token = "0x60121E2")]
+    [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
+    public SubtitleDTO()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060121E2 token=0x60121E2 RVA=0x6C2000");
+    }
 }

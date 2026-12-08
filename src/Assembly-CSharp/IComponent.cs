@@ -5,6 +5,4 @@
 using Il2CppDummyDll;
 
 [Token(Token = "0x2000A17")]
-public interface IComponent
-{
-}
+public interface IComponent { }

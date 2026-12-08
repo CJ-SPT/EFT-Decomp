@@ -8,6 +8,4 @@ using Il2CppDummyDll;
 namespace EFT.UI;
 
 [Token(Token = "0x2003C8B")]
-public interface IUIElement : IShowable, IUIView, IDisposable
-{
-}
+public interface IUIElement : IShowable, IUIView, IDisposable { }

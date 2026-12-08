@@ -12,6 +12,6 @@ namespace EFT.Game.Spawning;
 [Token(Token = "0x2003230")]
 public interface IPlayersCollection : IEnumerable<IPlayer>, IEnumerable
 {
-	[Token(Token = "0x140003D8")]
-	event Action<IPlayer> OnPersonAdd;
+    [Token(Token = "0x140003D8")]
+    event Action<IPlayer> OnPersonAdd;
 }

@@ -9,11 +9,11 @@ namespace EFT.HealthSystem;
 [Token(Token = "0x2002C50")]
 public struct MedEffectStore
 {
-	[Token(Token = "0x400F170")]
-	[FieldOffset(Offset = "0x0")]
-	public string ItemId;
+    [Token(Token = "0x400F170")]
+    [FieldOffset(Offset = "0x0")]
+    public string ItemId;
 
-	[Token(Token = "0x400F171")]
-	[FieldOffset(Offset = "0x8")]
-	public float Amount;
+    [Token(Token = "0x400F171")]
+    [FieldOffset(Offset = "0x8")]
+    public float Amount;
 }

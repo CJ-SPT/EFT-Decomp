@@ -9,10 +9,12 @@ namespace RenderStackStructure.ImageEffects.ColorCorrectionStructure;
 [Token(Token = "0x20000B5")]
 public enum ECorrectionMode
 {
-	[Token(Token = "0x400059C")]
-	None,
-	[Token(Token = "0x400059D")]
-	Curves,
-	[Token(Token = "0x400059E")]
-	Lut2D
+    [Token(Token = "0x400059C")]
+    None,
+
+    [Token(Token = "0x400059D")]
+    Curves,
+
+    [Token(Token = "0x400059E")]
+    Lut2D,
 }

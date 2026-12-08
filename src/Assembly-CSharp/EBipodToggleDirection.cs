@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000B41")]
 public enum EBipodToggleDirection
 {
-	[Token(Token = "0x400439F")]
-	Forward,
-	[Token(Token = "0x40043A0")]
-	Backward
+    [Token(Token = "0x400439F")]
+    Forward,
+
+    [Token(Token = "0x40043A0")]
+    Backward,
 }

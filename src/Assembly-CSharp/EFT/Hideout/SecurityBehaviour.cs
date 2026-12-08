@@ -11,10 +11,10 @@ namespace EFT.Hideout;
 [Token(Token = "0x20025BF")]
 public class SecurityBehaviour : AreaBehaviour
 {
-	[Token(Token = "0x600ED7D")]
-	[Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
-	public SecurityBehaviour()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600ED7D token=0x600ED7D RVA=0x6C2000");
-	}
+    [Token(Token = "0x600ED7D")]
+    [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
+    public SecurityBehaviour()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600ED7D token=0x600ED7D RVA=0x6C2000");
+    }
 }

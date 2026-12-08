@@ -9,10 +9,12 @@ namespace Prism.Utils;
 [Token(Token = "0x20012E9")]
 public enum SampleCount
 {
-	[Token(Token = "0x400725E")]
-	Low = 3,
-	[Token(Token = "0x400725F")]
-	Medium = 6,
-	[Token(Token = "0x4007260")]
-	High = 10
+    [Token(Token = "0x400725E")]
+    Low = 3,
+
+    [Token(Token = "0x400725F")]
+    Medium = 6,
+
+    [Token(Token = "0x4007260")]
+    High = 10,
 }

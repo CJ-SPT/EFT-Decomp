@@ -9,12 +9,15 @@ namespace RenderStackStructure.ImageEffects.UltimateBloomStructure;
 [Token(Token = "0x2000038")]
 public enum FlareStripeType
 {
-	[Token(Token = "0x4000138")]
-	Anamorphic,
-	[Token(Token = "0x4000139")]
-	Star,
-	[Token(Token = "0x400013A")]
-	DiagonalUpright,
-	[Token(Token = "0x400013B")]
-	DiagonalUpleft
+    [Token(Token = "0x4000138")]
+    Anamorphic,
+
+    [Token(Token = "0x4000139")]
+    Star,
+
+    [Token(Token = "0x400013A")]
+    DiagonalUpright,
+
+    [Token(Token = "0x400013B")]
+    DiagonalUpleft,
 }

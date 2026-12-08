@@ -10,11 +10,11 @@ using UnityEngine;
 [Token(Token = "0x2000BDA")]
 public struct CustomItemData
 {
-	[Token(Token = "0x4004722")]
-	[FieldOffset(Offset = "0x0")]
-	public Mesh Base;
+    [Token(Token = "0x4004722")]
+    [FieldOffset(Offset = "0x0")]
+    public Mesh Base;
 
-	[Token(Token = "0x4004723")]
-	[FieldOffset(Offset = "0x8")]
-	public Mesh Custom;
+    [Token(Token = "0x4004723")]
+    [FieldOffset(Offset = "0x8")]
+    public Mesh Custom;
 }

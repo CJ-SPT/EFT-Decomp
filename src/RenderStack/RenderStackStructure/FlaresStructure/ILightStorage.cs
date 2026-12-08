@@ -9,20 +9,20 @@ namespace RenderStackStructure.FlaresStructure;
 [Token(Token = "0x2000297")]
 public interface ILightStorage
 {
-	[Token(Token = "0x170006F0")]
-	int Count
-	{
-		[Token(Token = "0x6001181")]
-		get;
-	}
+    [Token(Token = "0x170006F0")]
+    int Count
+    {
+        [Token(Token = "0x6001181")]
+        get;
+    }
 
-	[Token(Token = "0x170006F1")]
-	int Capacity
-	{
-		[Token(Token = "0x6001182")]
-		get;
-	}
+    [Token(Token = "0x170006F1")]
+    int Capacity
+    {
+        [Token(Token = "0x6001182")]
+        get;
+    }
 
-	[Token(Token = "0x6001183")]
-	bool Contains(FlareLight light);
+    [Token(Token = "0x6001183")]
+    bool Contains(FlareLight light);
 }

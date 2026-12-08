@@ -9,24 +9,24 @@ namespace Comfort.Net.Monitoring;
 [Token(Token = "0x2000028")]
 public interface INetClientMonitor
 {
-	[Token(Token = "0x1700001C")]
-	ConnectionPerformance ConnectionPerformance
-	{
-		[Token(Token = "0x60000A3")]
-		get;
-	}
+    [Token(Token = "0x1700001C")]
+    ConnectionPerformance ConnectionPerformance
+    {
+        [Token(Token = "0x60000A3")]
+        get;
+    }
 
-	[Token(Token = "0x1700001D")]
-	NetClientPerformance Performance
-	{
-		[Token(Token = "0x60000A4")]
-		get;
-	}
+    [Token(Token = "0x1700001D")]
+    NetClientPerformance Performance
+    {
+        [Token(Token = "0x60000A4")]
+        get;
+    }
 
-	[Token(Token = "0x1700001E")]
-	NetLog NetLog
-	{
-		[Token(Token = "0x60000A5")]
-		get;
-	}
+    [Token(Token = "0x1700001E")]
+    NetLog NetLog
+    {
+        [Token(Token = "0x60000A5")]
+        get;
+    }
 }

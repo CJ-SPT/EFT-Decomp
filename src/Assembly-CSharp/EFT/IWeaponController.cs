@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT;
 
 [Token(Token = "0x2001B08")]
-public interface IWeaponController : IHandsController
-{
-}
+public interface IWeaponController : IHandsController { }

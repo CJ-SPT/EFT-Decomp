@@ -9,8 +9,9 @@ namespace RenderStackStructure.ImageEffects.UltimateBloomStructure;
 [Token(Token = "0x2000034")]
 public enum BlendMode
 {
-	[Token(Token = "0x4000122")]
-	ADD,
-	[Token(Token = "0x4000123")]
-	SCREEN
+    [Token(Token = "0x4000122")]
+    ADD,
+
+    [Token(Token = "0x4000123")]
+    SCREEN,
 }

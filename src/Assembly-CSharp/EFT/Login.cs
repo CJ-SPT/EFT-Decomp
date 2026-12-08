@@ -11,22 +11,22 @@ namespace EFT;
 [Token(Token = "0x2001D81")]
 public sealed class Login
 {
-	[Token(Token = "0x400ACCE")]
-	[FieldOffset(Offset = "0x10")]
-	public string email;
+    [Token(Token = "0x400ACCE")]
+    [FieldOffset(Offset = "0x10")]
+    public string email;
 
-	[Token(Token = "0x400ACCF")]
-	[FieldOffset(Offset = "0x18")]
-	public string password;
+    [Token(Token = "0x400ACCF")]
+    [FieldOffset(Offset = "0x18")]
+    public string password;
 
-	[Token(Token = "0x400ACD0")]
-	[FieldOffset(Offset = "0x20")]
-	public bool toggle;
+    [Token(Token = "0x400ACD0")]
+    [FieldOffset(Offset = "0x20")]
+    public bool toggle;
 
-	[Token(Token = "0x600C205")]
-	[Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
-	public Login()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600C205 token=0x600C205 RVA=0x6C2000");
-	}
+    [Token(Token = "0x600C205")]
+    [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
+    public Login()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600C205 token=0x600C205 RVA=0x6C2000");
+    }
 }

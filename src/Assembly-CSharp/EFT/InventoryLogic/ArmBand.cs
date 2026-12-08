@@ -10,10 +10,10 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002E2E")]
 public class ArmBand : Equipment
 {
-	[Token(Token = "0x6011C8F")]
-	[Address(RVA = "0x1099E80", Offset = "0x1098880", VA = "0x181099E80")]
-	public ArmBand(string id, ArmBandTemplate template)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06011C8F token=0x6011C8F RVA=0x1099E80");
-	}
+    [Token(Token = "0x6011C8F")]
+    [Address(RVA = "0x1099E80", Offset = "0x1098880", VA = "0x181099E80")]
+    public ArmBand(string id, ArmBandTemplate template)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06011C8F token=0x6011C8F RVA=0x1099E80");
+    }
 }

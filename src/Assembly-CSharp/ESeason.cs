@@ -9,16 +9,21 @@ using Il2CppDummyDll;
 [Obfuscation(Exclude = true)]
 public enum ESeason : byte
 {
-	[Token(Token = "0x4003790")]
-	Summer,
-	[Token(Token = "0x4003791")]
-	Autumn,
-	[Token(Token = "0x4003792")]
-	Winter,
-	[Token(Token = "0x4003793")]
-	Spring,
-	[Token(Token = "0x4003794")]
-	AutumnLate,
-	[Token(Token = "0x4003795")]
-	SpringEarly
+    [Token(Token = "0x4003790")]
+    Summer,
+
+    [Token(Token = "0x4003791")]
+    Autumn,
+
+    [Token(Token = "0x4003792")]
+    Winter,
+
+    [Token(Token = "0x4003793")]
+    Spring,
+
+    [Token(Token = "0x4003794")]
+    AutumnLate,
+
+    [Token(Token = "0x4003795")]
+    SpringEarly,
 }

@@ -11,12 +11,12 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x20030A9")]
 public interface IDialogLineActionResult : ISyncOperation, IRollable, IOperationResult
 {
-	[Token(Token = "0x601295D")]
-	InventoryOperationDescriptor ToDescriptor(IOperationInfo operation);
+    [Token(Token = "0x601295D")]
+    InventoryOperationDescriptor ToDescriptor(IOperationInfo operation);
 
-	[Token(Token = "0x601295E")]
-	Task LoadBundles();
+    [Token(Token = "0x601295E")]
+    Task LoadBundles();
 
-	[Token(Token = "0x601295F")]
-	BaseInventoryCommand GetBaseInventoryCommand();
+    [Token(Token = "0x601295F")]
+    BaseInventoryCommand GetBaseInventoryCommand();
 }

@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.Vaulting;
 
 [Token(Token = "0x2002843")]
-public interface IVaultSettings : IBaseMoveSettings
-{
-}
+public interface IVaultSettings : IBaseMoveSettings { }

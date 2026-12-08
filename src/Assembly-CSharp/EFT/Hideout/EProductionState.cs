@@ -9,8 +9,9 @@ namespace EFT.Hideout;
 [Token(Token = "0x2002584")]
 public enum EProductionState
 {
-	[Token(Token = "0x400D357")]
-	Active,
-	[Token(Token = "0x400D358")]
-	Error
+    [Token(Token = "0x400D357")]
+    Active,
+
+    [Token(Token = "0x400D358")]
+    Error,
 }

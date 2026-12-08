@@ -9,8 +9,9 @@ namespace EFT;
 [Token(Token = "0x2001C17")]
 public enum EPlayerGroup
 {
-	[Token(Token = "0x400A42A")]
-	Pmc,
-	[Token(Token = "0x400A42B")]
-	Scav
+    [Token(Token = "0x400A42A")]
+    Pmc,
+
+    [Token(Token = "0x400A42B")]
+    Scav,
 }

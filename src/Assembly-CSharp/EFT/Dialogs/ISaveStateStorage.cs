@@ -9,9 +9,9 @@ namespace EFT.Dialogs;
 [Token(Token = "0x20033EB")]
 public interface ISaveStateStorage
 {
-	[Token(Token = "0x6013B15")]
-	void SetVariableValue(DialogSetVariableAction.SaveStateData saveData);
+    [Token(Token = "0x6013B15")]
+    void SetVariableValue(DialogSetVariableAction.SaveStateData saveData);
 
-	[Token(Token = "0x6013B16")]
-	int GetVariableValue(MongoID variableId);
+    [Token(Token = "0x6013B16")]
+    int GetVariableValue(MongoID variableId);
 }

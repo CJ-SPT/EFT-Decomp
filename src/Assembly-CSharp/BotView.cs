@@ -9,10 +9,10 @@ using UnityEngine;
 [Token(Token = "0x2000C65")]
 public class BotView : MonoBehaviour
 {
-	[Token(Token = "0x60056BA")]
-	[Address(RVA = "0x6C3700", Offset = "0x6C2100", VA = "0x1806C3700")]
-	public BotView()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060056BA token=0x60056BA RVA=0x6C3700");
-	}
+    [Token(Token = "0x60056BA")]
+    [Address(RVA = "0x6C3700", Offset = "0x6C2100", VA = "0x1806C3700")]
+    public BotView()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060056BA token=0x60056BA RVA=0x6C3700");
+    }
 }

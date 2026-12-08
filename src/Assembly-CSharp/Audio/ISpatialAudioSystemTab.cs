@@ -10,6 +10,6 @@ namespace Audio;
 [Token(Token = "0x20010C6")]
 public interface ISpatialAudioSystemTab : ITab, IDisposable
 {
-	[Token(Token = "0x6006EAE")]
-	void StartBakePipeline();
+    [Token(Token = "0x6006EAE")]
+    void StartBakePipeline();
 }

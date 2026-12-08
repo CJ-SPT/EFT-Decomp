@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.HealthSystem;
 
 [Token(Token = "0x2002C5C")]
-public interface IPainSuppressed : ISuppressedEffect
-{
-}
+public interface IPainSuppressed : ISuppressedEffect { }

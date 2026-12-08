@@ -11,10 +11,11 @@ namespace EFT.Dialogs;
 [JsonConverter(typeof(EnumConverter<EDialogSide>))]
 public enum EDialogSide
 {
-	[Token(Token = "0x4010A16")]
-	[JsonEnumName("Player")]
-	Player,
-	[Token(Token = "0x4010A17")]
-	[JsonEnumName("Npc")]
-	Npc
+    [Token(Token = "0x4010A16")]
+    [JsonEnumName("Player")]
+    Player,
+
+    [Token(Token = "0x4010A17")]
+    [JsonEnumName("Npc")]
+    Npc,
 }

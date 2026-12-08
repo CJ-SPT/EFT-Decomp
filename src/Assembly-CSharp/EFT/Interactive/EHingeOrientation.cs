@@ -9,10 +9,12 @@ namespace EFT.Interactive;
 [Token(Token = "0x2003544")]
 public enum EHingeOrientation
 {
-	[Token(Token = "0x40110BB")]
-	None,
-	[Token(Token = "0x40110BC")]
-	Left,
-	[Token(Token = "0x40110BD")]
-	Right
+    [Token(Token = "0x40110BB")]
+    None,
+
+    [Token(Token = "0x40110BC")]
+    Left,
+
+    [Token(Token = "0x40110BD")]
+    Right,
 }

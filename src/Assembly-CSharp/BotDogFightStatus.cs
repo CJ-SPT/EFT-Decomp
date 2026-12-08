@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000326")]
 public enum BotDogFightStatus
 {
-	[Token(Token = "0x400103E")]
-	none,
-	[Token(Token = "0x400103F")]
-	dogFight,
-	[Token(Token = "0x4001040")]
-	shootFromPlace
+    [Token(Token = "0x400103E")]
+    none,
+
+    [Token(Token = "0x400103F")]
+    dogFight,
+
+    [Token(Token = "0x4001040")]
+    shootFromPlace,
 }

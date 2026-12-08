@@ -9,10 +9,12 @@ namespace Audio.SpatialSystem;
 [Token(Token = "0x2001172")]
 public enum EOcclusionApply
 {
-	[Token(Token = "0x4006B1E")]
-	Smooth,
-	[Token(Token = "0x4006B1F")]
-	Blend,
-	[Token(Token = "0x4006B20")]
-	Snap
+    [Token(Token = "0x4006B1E")]
+    Smooth,
+
+    [Token(Token = "0x4006B1F")]
+    Blend,
+
+    [Token(Token = "0x4006B20")]
+    Snap,
 }

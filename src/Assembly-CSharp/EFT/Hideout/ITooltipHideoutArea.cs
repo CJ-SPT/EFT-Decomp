@@ -9,6 +9,6 @@ namespace EFT.Hideout;
 [Token(Token = "0x20025A4")]
 public interface ITooltipHideoutArea
 {
-	[Token(Token = "0x600ECD9")]
-	bool TryGetTooltipText(out string tooltip);
+    [Token(Token = "0x600ECD9")]
+    bool TryGetTooltipText(out string tooltip);
 }

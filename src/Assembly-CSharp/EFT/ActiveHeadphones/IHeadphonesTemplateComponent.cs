@@ -9,6 +9,6 @@ namespace EFT.ActiveHeadphones;
 [Token(Token = "0x200248A")]
 public interface IHeadphonesTemplateComponent
 {
-	[Token(Token = "0x600E68C")]
-	void Configure(HeadphonesApplyContext context, bool doFade = true);
+    [Token(Token = "0x600E68C")]
+    void Configure(HeadphonesApplyContext context, bool doFade = true);
 }

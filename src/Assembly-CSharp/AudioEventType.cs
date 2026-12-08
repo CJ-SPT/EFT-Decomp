@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000B03")]
 public enum AudioEventType
 {
-	[Token(Token = "0x4004279")]
-	Gunshot,
-	[Token(Token = "0x400427A")]
-	Grenade
+    [Token(Token = "0x4004279")]
+    Gunshot,
+
+    [Token(Token = "0x400427A")]
+    Grenade,
 }

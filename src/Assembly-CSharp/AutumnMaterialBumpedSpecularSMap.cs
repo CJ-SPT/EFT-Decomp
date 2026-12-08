@@ -13,10 +13,10 @@ using UnityEngine;
 [Obfuscation(Exclude = true)]
 public sealed class AutumnMaterialBumpedSpecularSMap : AbstractMaterialBumpedSpecularSMap, IAutumnMaterial, ISeasonMaterial
 {
-	[Token(Token = "0x600556F")]
-	[Address(RVA = "0x1EEA170", Offset = "0x1EE8B70", VA = "0x181EEA170")]
-	public AutumnMaterialBumpedSpecularSMap()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600556F token=0x600556F RVA=0x1EEA170");
-	}
+    [Token(Token = "0x600556F")]
+    [Address(RVA = "0x1EEA170", Offset = "0x1EE8B70", VA = "0x181EEA170")]
+    public AutumnMaterialBumpedSpecularSMap()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600556F token=0x600556F RVA=0x1EEA170");
+    }
 }

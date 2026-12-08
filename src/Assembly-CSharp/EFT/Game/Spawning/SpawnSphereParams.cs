@@ -12,11 +12,11 @@ namespace EFT.Game.Spawning;
 [Obfuscation(Exclude = true)]
 public struct SpawnSphereParams : ISpawnColliderParams
 {
-	[Token(Token = "0x40104A8")]
-	[FieldOffset(Offset = "0x0")]
-	public Vector3 Center;
+    [Token(Token = "0x40104A8")]
+    [FieldOffset(Offset = "0x0")]
+    public Vector3 Center;
 
-	[Token(Token = "0x40104A9")]
-	[FieldOffset(Offset = "0xC")]
-	public float Radius;
+    [Token(Token = "0x40104A9")]
+    [FieldOffset(Offset = "0xC")]
+    public float Radius;
 }

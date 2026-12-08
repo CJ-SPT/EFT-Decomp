@@ -9,8 +9,9 @@ namespace EFT;
 [Token(Token = "0x2002079")]
 public enum SpawnedInstance
 {
-	[Token(Token = "0x400BC24")]
-	BotOnServer,
-	[Token(Token = "0x400BC25")]
-	BotOnClient
+    [Token(Token = "0x400BC24")]
+    BotOnServer,
+
+    [Token(Token = "0x400BC25")]
+    BotOnClient,
 }

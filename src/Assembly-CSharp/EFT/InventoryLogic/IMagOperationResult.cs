@@ -9,10 +9,10 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x20030A5")]
 public interface IMagOperationResult : IOperationResult, IRollable
 {
-	[Token(Token = "0x17002FC6")]
-	IOperationResult OperationResult
-	{
-		[Token(Token = "0x601295C")]
-		get;
-	}
+    [Token(Token = "0x17002FC6")]
+    IOperationResult OperationResult
+    {
+        [Token(Token = "0x601295C")]
+        get;
+    }
 }

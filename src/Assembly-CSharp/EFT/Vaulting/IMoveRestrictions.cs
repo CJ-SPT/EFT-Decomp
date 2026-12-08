@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.Vaulting;
 
 [Token(Token = "0x2002846")]
-public interface IMoveRestrictions : IVaultingRestrictions
-{
-}
+public interface IMoveRestrictions : IVaultingRestrictions { }

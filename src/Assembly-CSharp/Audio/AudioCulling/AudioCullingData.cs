@@ -8,17 +8,18 @@ using UnityEngine;
 namespace Audio.AudioCulling;
 
 [Token(Token = "0x2001223")]
-internal struct AudioCullingData<T> where T : Behaviour
+internal struct AudioCullingData<T>
+    where T : Behaviour
 {
-	[Token(Token = "0x4006F0F")]
-	[FieldOffset(Offset = "0x0")]
-	public EntityId entityId;
+    [Token(Token = "0x4006F0F")]
+    [FieldOffset(Offset = "0x0")]
+    public EntityId entityId;
 
-	[Token(Token = "0x4006F10")]
-	[FieldOffset(Offset = "0x0")]
-	public T cullingObject;
+    [Token(Token = "0x4006F10")]
+    [FieldOffset(Offset = "0x0")]
+    public T cullingObject;
 
-	[Token(Token = "0x4006F11")]
-	[FieldOffset(Offset = "0x0")]
-	public bool wasInRange;
+    [Token(Token = "0x4006F11")]
+    [FieldOffset(Offset = "0x0")]
+    public bool wasInRange;
 }

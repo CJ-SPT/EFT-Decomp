@@ -11,15 +11,15 @@ namespace EFT;
 [Token(Token = "0x2001BC2")]
 public interface ILeftHandInteractionEvents
 {
-	[Token(Token = "0x140001F4")]
-	event Action<IAnimatorEventParameter> OnTakeEvent;
+    [Token(Token = "0x140001F4")]
+    event Action<IAnimatorEventParameter> OnTakeEvent;
 
-	[Token(Token = "0x140001F5")]
-	event Action<IAnimatorEventParameter> OnRemoveEvent;
+    [Token(Token = "0x140001F5")]
+    event Action<IAnimatorEventParameter> OnRemoveEvent;
 
-	[Token(Token = "0x140001F6")]
-	event Action<IAnimatorEventParameter> OnActionStartedEvent;
+    [Token(Token = "0x140001F6")]
+    event Action<IAnimatorEventParameter> OnActionStartedEvent;
 
-	[Token(Token = "0x140001F7")]
-	event Action<IAnimatorEventParameter> OnActionEndedEvent;
+    [Token(Token = "0x140001F7")]
+    event Action<IAnimatorEventParameter> OnActionEndedEvent;
 }

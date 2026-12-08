@@ -12,19 +12,19 @@ namespace Diz.Resources;
 [Token(Token = "0x2000004")]
 public interface IEasyBundle : ILoadable
 {
-	[Token(Token = "0x17000001")]
-	[CanBeNull]
-	Object[] Assets
-	{
-		[Token(Token = "0x6000003")]
-		get;
-	}
+    [Token(Token = "0x17000001")]
+    [CanBeNull]
+    Object[] Assets
+    {
+        [Token(Token = "0x6000003")]
+        get;
+    }
 
-	[Token(Token = "0x17000002")]
-	[CanBeNull]
-	Object SameNameAsset
-	{
-		[Token(Token = "0x6000004")]
-		get;
-	}
+    [Token(Token = "0x17000002")]
+    [CanBeNull]
+    Object SameNameAsset
+    {
+        [Token(Token = "0x6000004")]
+        get;
+    }
 }

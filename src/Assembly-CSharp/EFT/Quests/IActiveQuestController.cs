@@ -9,6 +9,6 @@ namespace EFT.Quests;
 [Token(Token = "0x200423F")]
 public interface IActiveQuestController
 {
-	[Token(Token = "0x60192C5")]
-	void CompleteConditionExternal(string questTemplateId, string conditionTemplateId);
+    [Token(Token = "0x60192C5")]
+    void CompleteConditionExternal(string questTemplateId, string conditionTemplateId);
 }

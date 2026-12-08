@@ -9,6 +9,13 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000732")]
 internal interface ISender
 {
-	[Token(Token = "0x60034C6")]
-	Task<ResponseData> WaitResponse(string url, byte[] data, Dictionary<string, string> headers, int timeoutSeconds, string method = "POST", bool headersOnly = false);
+    [Token(Token = "0x60034C6")]
+    Task<ResponseData> WaitResponse(
+        string url,
+        byte[] data,
+        Dictionary<string, string> headers,
+        int timeoutSeconds,
+        string method = "POST",
+        bool headersOnly = false
+    );
 }

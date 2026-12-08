@@ -9,10 +9,12 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002E36")]
 public enum EDeafStrength : byte
 {
-	[Token(Token = "0x400F711")]
-	None,
-	[Token(Token = "0x400F712")]
-	Low,
-	[Token(Token = "0x400F713")]
-	High
+    [Token(Token = "0x400F711")]
+    None,
+
+    [Token(Token = "0x400F712")]
+    Low,
+
+    [Token(Token = "0x400F713")]
+    High,
 }

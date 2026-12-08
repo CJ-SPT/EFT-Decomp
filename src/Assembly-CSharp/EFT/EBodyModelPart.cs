@@ -9,16 +9,21 @@ namespace EFT;
 [Token(Token = "0x2001C32")]
 public enum EBodyModelPart
 {
-	[Token(Token = "0x400A4D7")]
-	Body,
-	[Token(Token = "0x400A4D8")]
-	Feet,
-	[Token(Token = "0x400A4D9")]
-	Head,
-	[Token(Token = "0x400A4DA")]
-	Hands,
-	[Token(Token = "0x400A4DB")]
-	DogTag,
-	[Token(Token = "0x400A4DC")]
-	Voice
+    [Token(Token = "0x400A4D7")]
+    Body,
+
+    [Token(Token = "0x400A4D8")]
+    Feet,
+
+    [Token(Token = "0x400A4D9")]
+    Head,
+
+    [Token(Token = "0x400A4DA")]
+    Hands,
+
+    [Token(Token = "0x400A4DB")]
+    DogTag,
+
+    [Token(Token = "0x400A4DC")]
+    Voice,
 }

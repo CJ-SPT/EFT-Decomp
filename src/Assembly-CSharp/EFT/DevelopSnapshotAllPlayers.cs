@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT;
 
 [Token(Token = "0x2001AE7")]
-public struct DevelopSnapshotAllPlayers
-{
-}
+public struct DevelopSnapshotAllPlayers { }

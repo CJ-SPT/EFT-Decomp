@@ -11,10 +11,10 @@ namespace EFT.NextObservedPlayer;
 [Token(Token = "0x2002AFC")]
 public sealed class ObservedPlayerInterpolator : SnapshotInterpolator<ObservedPlayerSnapshotMessage>
 {
-	[Token(Token = "0x6010C90")]
-	[Address(RVA = "0xFBCB50", Offset = "0xFBB550", VA = "0x180FBCB50")]
-	public ObservedPlayerInterpolator(int remoteFramerate, SnapshotInterpolator.SnapshotInterpolatorOptions options)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06010C90 token=0x6010C90 RVA=0xFBCB50");
-	}
+    [Token(Token = "0x6010C90")]
+    [Address(RVA = "0xFBCB50", Offset = "0xFBB550", VA = "0x180FBCB50")]
+    public ObservedPlayerInterpolator(int remoteFramerate, SnapshotInterpolator.SnapshotInterpolatorOptions options)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06010C90 token=0x6010C90 RVA=0xFBCB50");
+    }
 }

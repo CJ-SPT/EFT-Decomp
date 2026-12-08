@@ -9,10 +9,12 @@ namespace RenderStackStructure.HbaoStructure;
 [Token(Token = "0x2000266")]
 public enum Deinterleaving
 {
-	[Token(Token = "0x4001038")]
-	Disabled,
-	[Token(Token = "0x4001039")]
-	_2x,
-	[Token(Token = "0x400103A")]
-	_4x
+    [Token(Token = "0x4001038")]
+    Disabled,
+
+    [Token(Token = "0x4001039")]
+    _2x,
+
+    [Token(Token = "0x400103A")]
+    _4x,
 }

@@ -11,16 +11,16 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002EC3")]
 public class Key : Item
 {
-	[Token(Token = "0x400F843")]
-	[FieldOffset(Offset = "0x78")]
-	[JsonProperty("Key")]
-	[Component]
-	public KeyComponent KeyComponent;
+    [Token(Token = "0x400F843")]
+    [FieldOffset(Offset = "0x78")]
+    [JsonProperty("Key")]
+    [Component]
+    public KeyComponent KeyComponent;
 
-	[Token(Token = "0x6011F60")]
-	[Address(RVA = "0x10DD330", Offset = "0x10DBD30", VA = "0x1810DD330")]
-	public Key(string id, KeyTemplate template)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06011F60 token=0x6011F60 RVA=0x10DD330");
-	}
+    [Token(Token = "0x6011F60")]
+    [Address(RVA = "0x10DD330", Offset = "0x10DBD30", VA = "0x1810DD330")]
+    public Key(string id, KeyTemplate template)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06011F60 token=0x6011F60 RVA=0x10DD330");
+    }
 }

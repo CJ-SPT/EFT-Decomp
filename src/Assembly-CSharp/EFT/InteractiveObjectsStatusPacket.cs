@@ -10,7 +10,7 @@ namespace EFT;
 [Token(Token = "0x200173D")]
 public struct InteractiveObjectsStatusPacket
 {
-	[Token(Token = "0x4008AED")]
-	[FieldOffset(Offset = "0x0")]
-	public ArraySegment<byte> Segment;
+    [Token(Token = "0x4008AED")]
+    [FieldOffset(Offset = "0x0")]
+    public ArraySegment<byte> Segment;
 }

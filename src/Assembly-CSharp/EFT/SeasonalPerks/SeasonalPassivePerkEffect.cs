@@ -8,11 +8,16 @@ using Il2CppDummyDll;
 namespace EFT.SeasonalPerks;
 
 [Token(Token = "0x2002925")]
-public abstract class SeasonalPassivePerkEffect<TEffect, TEffectTemplate> : SeasonalPerkEffect<TEffect, TEffectTemplate>, IPassiveSeasonalPerkEffect, ISeasonalPerkEffect where TEffect : SeasonalPassivePerkEffect<TEffect, TEffectTemplate> where TEffectTemplate : SeasonalPerkEffectData<TEffect, TEffectTemplate>
+public abstract class SeasonalPassivePerkEffect<TEffect, TEffectTemplate>
+    : SeasonalPerkEffect<TEffect, TEffectTemplate>,
+        IPassiveSeasonalPerkEffect,
+        ISeasonalPerkEffect
+    where TEffect : SeasonalPassivePerkEffect<TEffect, TEffectTemplate>
+    where TEffectTemplate : SeasonalPerkEffectData<TEffect, TEffectTemplate>
 {
-	[Token(Token = "0x6010179")]
-	protected SeasonalPassivePerkEffect(TEffectTemplate template, ISeasonalPerk parent)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06010179 token=0x6010179 RVA=unavailable");
-	}
+    [Token(Token = "0x6010179")]
+    protected SeasonalPassivePerkEffect(TEffectTemplate template, ISeasonalPerk parent)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06010179 token=0x6010179 RVA=unavailable");
+    }
 }

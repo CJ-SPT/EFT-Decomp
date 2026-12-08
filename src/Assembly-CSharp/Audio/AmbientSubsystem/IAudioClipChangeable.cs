@@ -10,6 +10,6 @@ namespace Audio.AmbientSubsystem;
 [Token(Token = "0x2001283")]
 public interface IAudioClipChangeable
 {
-	[Token(Token = "0x6007922")]
-	void ChangeAudioClip(AudioClip newClip);
+    [Token(Token = "0x6007922")]
+    void ChangeAudioClip(AudioClip newClip);
 }

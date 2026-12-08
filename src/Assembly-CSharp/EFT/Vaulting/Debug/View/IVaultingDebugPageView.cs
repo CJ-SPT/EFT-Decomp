@@ -9,9 +9,9 @@ namespace EFT.Vaulting.Debug.View;
 [Token(Token = "0x200286D")]
 public interface IVaultingDebugPageView
 {
-	[Token(Token = "0x600FD28")]
-	void Show();
+    [Token(Token = "0x600FD28")]
+    void Show();
 
-	[Token(Token = "0x600FD29")]
-	void SetAsCurrent();
+    [Token(Token = "0x600FD29")]
+    void SetAsCurrent();
 }

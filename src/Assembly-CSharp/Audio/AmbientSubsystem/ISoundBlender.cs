@@ -10,9 +10,9 @@ namespace Audio.AmbientSubsystem;
 [Token(Token = "0x2001277")]
 public interface ISoundBlender : IDisposable
 {
-	[Token(Token = "0x60078E5")]
-	void Init();
+    [Token(Token = "0x60078E5")]
+    void Init();
 
-	[Token(Token = "0x60078E6")]
-	void ManualUpdate(float dt);
+    [Token(Token = "0x60078E6")]
+    void ManualUpdate(float dt);
 }

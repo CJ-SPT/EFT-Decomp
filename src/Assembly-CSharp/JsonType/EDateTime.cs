@@ -9,8 +9,9 @@ namespace JsonType;
 [Token(Token = "0x2001422")]
 public enum EDateTime
 {
-	[Token(Token = "0x4007A8C")]
-	CURR,
-	[Token(Token = "0x4007A8D")]
-	PAST
+    [Token(Token = "0x4007A8C")]
+    CURR,
+
+    [Token(Token = "0x4007A8D")]
+    PAST,
 }

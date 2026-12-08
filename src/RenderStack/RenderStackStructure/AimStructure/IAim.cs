@@ -10,12 +10,12 @@ namespace RenderStackStructure.AimStructure;
 [Token(Token = "0x200037D")]
 public interface IAim : IFeature
 {
-	[Token(Token = "0x17000898")]
-	bool IsEnabled
-	{
-		[Token(Token = "0x6001776")]
-		get;
-		[Token(Token = "0x6001777")]
-		set;
-	}
+    [Token(Token = "0x17000898")]
+    bool IsEnabled
+    {
+        [Token(Token = "0x6001776")]
+        get;
+        [Token(Token = "0x6001777")]
+        set;
+    }
 }

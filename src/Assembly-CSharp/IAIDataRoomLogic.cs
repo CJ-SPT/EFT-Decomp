@@ -8,15 +8,15 @@ using Il2CppDummyDll;
 [Token(Token = "0x20005E5")]
 public interface IAIDataRoomLogic
 {
-	[Token(Token = "0x6002C4D")]
-	void AddRoom(ISpatialRoom room);
+    [Token(Token = "0x6002C4D")]
+    void AddRoom(ISpatialRoom room);
 
-	[Token(Token = "0x6002C4E")]
-	void RemoveRoom(ISpatialRoom room);
+    [Token(Token = "0x6002C4E")]
+    void RemoveRoom(ISpatialRoom room);
 
-	[Token(Token = "0x6002C4F")]
-	bool HaveRoom();
+    [Token(Token = "0x6002C4F")]
+    bool HaveRoom();
 
-	[Token(Token = "0x6002C50")]
-	List<ISpatialPortal> GetPortals();
+    [Token(Token = "0x6002C50")]
+    List<ISpatialPortal> GetPortals();
 }

@@ -10,6 +10,6 @@ namespace Audio.AmbientSubsystem;
 [Token(Token = "0x2001286")]
 public interface ISoundBankChangeable
 {
-	[Token(Token = "0x6007925")]
-	void ChangeSoundBank(SoundBank newSoundBank);
+    [Token(Token = "0x6007925")]
+    void ChangeSoundBank(SoundBank newSoundBank);
 }

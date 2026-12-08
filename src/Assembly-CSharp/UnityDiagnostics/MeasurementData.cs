@@ -10,11 +10,11 @@ namespace UnityDiagnostics;
 [Token(Token = "0x200141B")]
 public struct MeasurementData
 {
-	[Token(Token = "0x4007A7A")]
-	[FieldOffset(Offset = "0x0")]
-	public double Value;
+    [Token(Token = "0x4007A7A")]
+    [FieldOffset(Offset = "0x0")]
+    public double Value;
 
-	[Token(Token = "0x4007A7B")]
-	[FieldOffset(Offset = "0x8")]
-	public DateTime DateTime;
+    [Token(Token = "0x4007A7B")]
+    [FieldOffset(Offset = "0x8")]
+    public DateTime DateTime;
 }

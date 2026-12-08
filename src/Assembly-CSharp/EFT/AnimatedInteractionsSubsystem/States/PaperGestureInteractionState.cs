@@ -10,10 +10,10 @@ namespace EFT.AnimatedInteractionsSubsystem.States;
 [Token(Token = "0x2002910")]
 public class PaperGestureInteractionState : BaseGestureInteractionState
 {
-	[Token(Token = "0x6010132")]
-	[Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
-	public PaperGestureInteractionState()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06010132 token=0x6010132 RVA=0x6C2000");
-	}
+    [Token(Token = "0x6010132")]
+    [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
+    public PaperGestureInteractionState()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06010132 token=0x6010132 RVA=0x6C2000");
+    }
 }

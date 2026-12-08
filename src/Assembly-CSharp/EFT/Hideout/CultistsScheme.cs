@@ -10,10 +10,10 @@ namespace EFT.Hideout;
 [Token(Token = "0x200258A")]
 public sealed class CultistsScheme : BaseHideoutScheme
 {
-	[Token(Token = "0x600EC49")]
-	[Address(RVA = "0xD47460", Offset = "0xD45E60", VA = "0x180D47460")]
-	public CultistsScheme()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600EC49 token=0x600EC49 RVA=0xD47460");
-	}
+    [Token(Token = "0x600EC49")]
+    [Address(RVA = "0xD47460", Offset = "0xD45E60", VA = "0x180D47460")]
+    public CultistsScheme()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600EC49 token=0x600EC49 RVA=0xD47460");
+    }
 }

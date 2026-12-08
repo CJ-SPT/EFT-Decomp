@@ -11,16 +11,16 @@ namespace EFT.Water;
 [Token(Token = "0x200222E")]
 public interface IWaterRenderer
 {
-	[Token(Token = "0x17001F81")]
-	bool Enabled
-	{
-		[Token(Token = "0x600DC0C")]
-		get;
-	}
+    [Token(Token = "0x17001F81")]
+    bool Enabled
+    {
+        [Token(Token = "0x600DC0C")]
+        get;
+    }
 
-	[Token(Token = "0x600DC0D")]
-	void Render(Camera camera, CommandBuffer cmd);
+    [Token(Token = "0x600DC0D")]
+    void Render(Camera camera, CommandBuffer cmd);
 
-	[Token(Token = "0x600DC0E")]
-	void Cleanup(CommandBuffer cmd);
+    [Token(Token = "0x600DC0E")]
+    void Cleanup(CommandBuffer cmd);
 }

@@ -10,10 +10,10 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002FA4")]
 public class SilencerTemplate : MuzzleModTemplate
 {
-	[Token(Token = "0x601233E")]
-	[Address(RVA = "0x109CBC0", Offset = "0x109B5C0", VA = "0x18109CBC0")]
-	public SilencerTemplate()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0601233E token=0x601233E RVA=0x109CBC0");
-	}
+    [Token(Token = "0x601233E")]
+    [Address(RVA = "0x109CBC0", Offset = "0x109B5C0", VA = "0x18109CBC0")]
+    public SilencerTemplate()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0601233E token=0x601233E RVA=0x109CBC0");
+    }
 }

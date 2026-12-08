@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x20006C9")]
 public enum ENavMeshObstacleType
 {
-	[Token(Token = "0x40028BB")]
-	door,
-	[Token(Token = "0x40028BC")]
-	dynamicEvent,
-	[Token(Token = "0x40028BD")]
-	groupCutter
+    [Token(Token = "0x40028BB")]
+    door,
+
+    [Token(Token = "0x40028BC")]
+    dynamicEvent,
+
+    [Token(Token = "0x40028BD")]
+    groupCutter,
 }

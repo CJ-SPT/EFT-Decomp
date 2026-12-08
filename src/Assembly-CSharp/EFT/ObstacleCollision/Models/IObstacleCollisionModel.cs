@@ -9,17 +9,17 @@ namespace EFT.ObstacleCollision.Models;
 [Token(Token = "0x2002983")]
 public interface IObstacleCollisionModel
 {
-	[Token(Token = "0x17002713")]
-	IKinematicModel KinematicModel
-	{
-		[Token(Token = "0x6010245")]
-		get;
-	}
+    [Token(Token = "0x17002713")]
+    IKinematicModel KinematicModel
+    {
+        [Token(Token = "0x6010245")]
+        get;
+    }
 
-	[Token(Token = "0x17002714")]
-	ICollisionCalculatorModel CollisionCalculatorModel
-	{
-		[Token(Token = "0x6010246")]
-		get;
-	}
+    [Token(Token = "0x17002714")]
+    ICollisionCalculatorModel CollisionCalculatorModel
+    {
+        [Token(Token = "0x6010246")]
+        get;
+    }
 }

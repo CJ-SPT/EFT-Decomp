@@ -10,7 +10,7 @@ namespace EFT.VolumePropagation;
 [Token(Token = "0x2002779")]
 public struct VolumeInitialStateMessage
 {
-	[Token(Token = "0x400DD63")]
-	[FieldOffset(Offset = "0x0")]
-	public List<VolumeInitialSourceState> Sources;
+    [Token(Token = "0x400DD63")]
+    [FieldOffset(Offset = "0x0")]
+    public List<VolumeInitialSourceState> Sources;
 }

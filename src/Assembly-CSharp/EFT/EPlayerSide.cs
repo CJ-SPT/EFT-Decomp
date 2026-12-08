@@ -9,10 +9,12 @@ namespace EFT;
 [Token(Token = "0x2001C15")]
 public enum EPlayerSide
 {
-	[Token(Token = "0x400A420")]
-	Usec = 1,
-	[Token(Token = "0x400A421")]
-	Bear = 2,
-	[Token(Token = "0x400A422")]
-	Savage = 4
+    [Token(Token = "0x400A420")]
+    Usec = 1,
+
+    [Token(Token = "0x400A421")]
+    Bear = 2,
+
+    [Token(Token = "0x400A422")]
+    Savage = 4,
 }

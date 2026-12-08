@@ -9,16 +9,21 @@ namespace EFT.Weather;
 [Token(Token = "0x200273D")]
 public enum ECloudinessType
 {
-	[Token(Token = "0x400DB72")]
-	Clear,
-	[Token(Token = "0x400DB73")]
-	PartlyCloudy,
-	[Token(Token = "0x400DB74")]
-	Cloudy,
-	[Token(Token = "0x400DB75")]
-	CloudyWithGaps,
-	[Token(Token = "0x400DB76")]
-	HeavyCloudCover,
-	[Token(Token = "0x400DB77")]
-	Thundercloud
+    [Token(Token = "0x400DB72")]
+    Clear,
+
+    [Token(Token = "0x400DB73")]
+    PartlyCloudy,
+
+    [Token(Token = "0x400DB74")]
+    Cloudy,
+
+    [Token(Token = "0x400DB75")]
+    CloudyWithGaps,
+
+    [Token(Token = "0x400DB76")]
+    HeavyCloudCover,
+
+    [Token(Token = "0x400DB77")]
+    Thundercloud,
 }

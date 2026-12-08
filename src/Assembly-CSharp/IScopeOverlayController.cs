@@ -8,12 +8,12 @@ using RenderStackStructure.ScopeMaskRenderingStructure;
 [Token(Token = "0x2000A4C")]
 public interface IScopeOverlayController
 {
-	[Token(Token = "0x6004906")]
-	void SetOpticSight(IOpticSight opticSight);
+    [Token(Token = "0x6004906")]
+    void SetOpticSight(IOpticSight opticSight);
 
-	[Token(Token = "0x6004907")]
-	void AddCollimator(ICollimatorSight collimatorSight);
+    [Token(Token = "0x6004907")]
+    void AddCollimator(ICollimatorSight collimatorSight);
 
-	[Token(Token = "0x6004908")]
-	void RemoveCollimator(ICollimatorSight collimatorSight);
+    [Token(Token = "0x6004908")]
+    void RemoveCollimator(ICollimatorSight collimatorSight);
 }

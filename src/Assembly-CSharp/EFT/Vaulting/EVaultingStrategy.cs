@@ -9,10 +9,12 @@ namespace EFT.Vaulting;
 [Token(Token = "0x2002852")]
 public enum EVaultingStrategy
 {
-	[Token(Token = "0x400E136")]
-	None,
-	[Token(Token = "0x400E137")]
-	Vault,
-	[Token(Token = "0x400E138")]
-	Climb
+    [Token(Token = "0x400E136")]
+    None,
+
+    [Token(Token = "0x400E137")]
+    Vault,
+
+    [Token(Token = "0x400E138")]
+    Climb,
 }

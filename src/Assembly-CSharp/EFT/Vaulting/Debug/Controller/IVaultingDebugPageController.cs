@@ -9,6 +9,6 @@ namespace EFT.Vaulting.Debug.Controller;
 [Token(Token = "0x2002880")]
 public interface IVaultingDebugPageController
 {
-	[Token(Token = "0x600FDED")]
-	void SetAsCurrent();
+    [Token(Token = "0x600FDED")]
+    void SetAsCurrent();
 }

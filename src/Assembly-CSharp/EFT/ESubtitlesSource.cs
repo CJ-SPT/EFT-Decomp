@@ -9,14 +9,18 @@ namespace EFT;
 [Token(Token = "0x2001F10")]
 public enum ESubtitlesSource
 {
-	[Token(Token = "0x400B60A")]
-	None,
-	[Token(Token = "0x400B60B")]
-	Common,
-	[Token(Token = "0x400B60C")]
-	Traders,
-	[Token(Token = "0x400B60D")]
-	RecorderSubtitles,
-	[Token(Token = "0x400B60E")]
-	CutsceneSubtitles
+    [Token(Token = "0x400B60A")]
+    None,
+
+    [Token(Token = "0x400B60B")]
+    Common,
+
+    [Token(Token = "0x400B60C")]
+    Traders,
+
+    [Token(Token = "0x400B60D")]
+    RecorderSubtitles,
+
+    [Token(Token = "0x400B60E")]
+    CutsceneSubtitles,
 }

@@ -11,18 +11,18 @@ namespace EFT.UI;
 [Token(Token = "0x2003CAB")]
 public interface IValidateDeviceIdScreenController
 {
-	[Token(Token = "0x1400049F")]
-	event Action<string> OnValidateDeviceId;
+    [Token(Token = "0x1400049F")]
+    event Action<string> OnValidateDeviceId;
 
-	[Token(Token = "0x60170F5")]
-	void ValidateDeviceId(string deviceId);
+    [Token(Token = "0x60170F5")]
+    void ValidateDeviceId(string deviceId);
 
-	[Token(Token = "0x60170F6")]
-	void ShowScreen(EScreenState queued);
+    [Token(Token = "0x60170F6")]
+    void ShowScreen(EScreenState queued);
 
-	[Token(Token = "0x60170F9")]
-	void CloseScreen();
+    [Token(Token = "0x60170F9")]
+    void CloseScreen();
 
-	[Token(Token = "0x60170FA")]
-	void ErrorShow(string resultError);
+    [Token(Token = "0x60170FA")]
+    void ErrorShow(string resultError);
 }

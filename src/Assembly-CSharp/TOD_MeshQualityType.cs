@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x20000B0")]
 public enum TOD_MeshQualityType
 {
-	[Token(Token = "0x4000385")]
-	Low,
-	[Token(Token = "0x4000386")]
-	Medium,
-	[Token(Token = "0x4000387")]
-	High
+    [Token(Token = "0x4000385")]
+    Low,
+
+    [Token(Token = "0x4000386")]
+    Medium,
+
+    [Token(Token = "0x4000387")]
+    High,
 }

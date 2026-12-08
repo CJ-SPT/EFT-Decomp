@@ -10,6 +10,6 @@ namespace EFT.Hideout;
 [Token(Token = "0x200250B")]
 public interface IHideoutMonoBehaviour : IEventSystemHandler
 {
-	[Token(Token = "0x600E8DC")]
-	void HideoutAwake();
+    [Token(Token = "0x600E8DC")]
+    void HideoutAwake();
 }

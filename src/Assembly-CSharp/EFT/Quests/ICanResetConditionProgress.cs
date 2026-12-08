@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.Quests;
 
 [Token(Token = "0x20041E1")]
-public interface ICanResetConditionProgress
-{
-}
+public interface ICanResetConditionProgress { }

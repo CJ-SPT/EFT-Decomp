@@ -10,11 +10,11 @@ namespace Comfort.Net;
 [Token(Token = "0x200001B")]
 public struct TransportInfo
 {
-	[Token(Token = "0x400002A")]
-	[FieldOffset(Offset = "0x0")]
-	public string Edition;
+    [Token(Token = "0x400002A")]
+    [FieldOffset(Offset = "0x0")]
+    public string Edition;
 
-	[Token(Token = "0x400002B")]
-	[FieldOffset(Offset = "0x8")]
-	public IPEndPoint EndPoint;
+    [Token(Token = "0x400002B")]
+    [FieldOffset(Offset = "0x8")]
+    public IPEndPoint EndPoint;
 }

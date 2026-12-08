@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x200014C")]
 public enum PlaceForCheckType : short
 {
-	[Token(Token = "0x40007B5")]
-	simple,
-	[Token(Token = "0x40007B6")]
-	danger,
-	[Token(Token = "0x40007B7")]
-	suspicious
+    [Token(Token = "0x40007B5")]
+    simple,
+
+    [Token(Token = "0x40007B6")]
+    danger,
+
+    [Token(Token = "0x40007B7")]
+    suspicious,
 }

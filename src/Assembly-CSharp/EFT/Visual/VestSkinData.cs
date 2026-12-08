@@ -12,11 +12,11 @@ namespace EFT.Visual;
 [Token(Token = "0x20022EF")]
 public struct VestSkinData
 {
-	[Token(Token = "0x400C85F")]
-	[FieldOffset(Offset = "0x0")]
-	public Mesh Body;
+    [Token(Token = "0x400C85F")]
+    [FieldOffset(Offset = "0x0")]
+    public Mesh Body;
 
-	[Token(Token = "0x400C860")]
-	[FieldOffset(Offset = "0x8")]
-	public Mesh Armor;
+    [Token(Token = "0x400C860")]
+    [FieldOffset(Offset = "0x8")]
+    public Mesh Armor;
 }

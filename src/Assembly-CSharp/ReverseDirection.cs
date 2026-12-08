@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x200085F")]
 public enum ReverseDirection
 {
-	[Token(Token = "0x40030AD")]
-	front,
-	[Token(Token = "0x40030AE")]
-	back
+    [Token(Token = "0x40030AD")]
+    front,
+
+    [Token(Token = "0x40030AE")]
+    back,
 }

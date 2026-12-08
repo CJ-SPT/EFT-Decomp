@@ -16,7 +16,7 @@ Unity, framework and third-party libraries are **DLL references**. The project f
 
 Open **[GameAssembly.sln](GameAssembly.sln)** in your C# IDE to browse the game projects.
 
-For the maintained build and managed checks, use the .NET 9 SDK or newer, the .NET 9 runtime, Python 3.11 or newer, and PowerShell 7:
+For the maintained build, formatter and managed checks, use the .NET 10 SDK or newer, the .NET 9 runtime, Python 3.11 or newer, and PowerShell 7:
 
 ```powershell
 # Build reviewed game projects and verification tools.
@@ -61,6 +61,19 @@ Each source project's `.source-status.json` records its state. Generated project
 2. Recover behavior from the matching client artifacts and record the evidence.
 3. Write readable C# in the existing game project and verify its meaningful edge cases.
 4. Update member status and the roadmap, then commit the verified milestone.
+
+## Code style
+
+The repository uses the SPT server's EditorConfig and a pinned local CSharpier tool: four spaces, LF line endings, a 140-column limit and Allman braces for code blocks.
+
+```powershell
+dotnet tool restore --tool-manifest dotnet-tools.json
+dotnet csharpier check . --include-generated
+```
+
+For a bulk format, `python .\tools\format_sources.py` runs CSharpier with syntax validation and records the before/after source hashes. Follow the [formatting and provenance workflow](docs/CONTRIBUTING.md) when refreshing recovery records.
+
+## Artifact-backed checks
 
 For artifact-backed source and dependency checks:
 

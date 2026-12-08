@@ -7,9 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000D88")]
 public interface IRelay<in TJ>
 {
-	[Token(Token = "0x6005CF1")]
-	void Init(TJ original);
+    [Token(Token = "0x6005CF1")]
+    void Init(TJ original);
 
-	[Token(Token = "0x6005CF2")]
-	void Relay(TJ original);
+    [Token(Token = "0x6005CF2")]
+    void Relay(TJ original);
 }

@@ -8,6 +8,4 @@ using RenderStackStructure.Core;
 namespace RenderStackStructure.WeaponDecalsStructure;
 
 [Token(Token = "0x20000DB")]
-public interface IWeaponDecals : IRenderStackObjectHost<WeaponDeferredDecal>, IRenderStackObjectHost, IFeature
-{
-}
+public interface IWeaponDecals : IRenderStackObjectHost<WeaponDeferredDecal>, IRenderStackObjectHost, IFeature { }

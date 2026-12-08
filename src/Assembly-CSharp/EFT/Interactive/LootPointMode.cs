@@ -9,8 +9,9 @@ namespace EFT.Interactive;
 [Token(Token = "0x20035C7")]
 public enum LootPointMode
 {
-	[Token(Token = "0x40113B6")]
-	LootSets,
-	[Token(Token = "0x40113B7")]
-	Filters
+    [Token(Token = "0x40113B6")]
+    LootSets,
+
+    [Token(Token = "0x40113B7")]
+    Filters,
 }

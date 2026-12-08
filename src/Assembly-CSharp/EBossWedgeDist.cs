@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000495")]
 public enum EBossWedgeDist
 {
-	[Token(Token = "0x400187A")]
-	close,
-	[Token(Token = "0x400187B")]
-	mid,
-	[Token(Token = "0x400187C")]
-	far
+    [Token(Token = "0x400187A")]
+    close,
+
+    [Token(Token = "0x400187B")]
+    mid,
+
+    [Token(Token = "0x400187C")]
+    far,
 }

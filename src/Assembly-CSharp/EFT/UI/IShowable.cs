@@ -9,9 +9,9 @@ namespace EFT.UI;
 [Token(Token = "0x2003C62")]
 public interface IShowable
 {
-	[Token(Token = "0x6016F49")]
-	void Display();
+    [Token(Token = "0x6016F49")]
+    void Display();
 
-	[Token(Token = "0x6016F4A")]
-	void Close();
+    [Token(Token = "0x6016F4A")]
+    void Close();
 }

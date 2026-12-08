@@ -7,12 +7,15 @@ using Il2CppDummyDll;
 [Token(Token = "0x200013D")]
 public enum ECheckSHootHide
 {
-	[Token(Token = "0x4000754")]
-	shootAndHide,
-	[Token(Token = "0x4000755")]
-	nothing,
-	[Token(Token = "0x4000756")]
-	shoot,
-	[Token(Token = "0x4000757")]
-	hide
+    [Token(Token = "0x4000754")]
+    shootAndHide,
+
+    [Token(Token = "0x4000755")]
+    nothing,
+
+    [Token(Token = "0x4000756")]
+    shoot,
+
+    [Token(Token = "0x4000757")]
+    hide,
 }

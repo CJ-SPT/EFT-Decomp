@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x20006E3")]
 public enum WeaponTarget
 {
-	[Token(Token = "0x4002957")]
-	CameraRotation,
-	[Token(Token = "0x4002958")]
-	WeaponPosition,
-	[Token(Token = "0x4002959")]
-	WeaponRotation
+    [Token(Token = "0x4002957")]
+    CameraRotation,
+
+    [Token(Token = "0x4002958")]
+    WeaponPosition,
+
+    [Token(Token = "0x4002959")]
+    WeaponRotation,
 }

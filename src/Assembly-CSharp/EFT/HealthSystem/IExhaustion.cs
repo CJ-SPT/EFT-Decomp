@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.HealthSystem;
 
 [Token(Token = "0x2002CA8")]
-public interface IExhaustion : IHealthEffect, IRestorable
-{
-}
+public interface IExhaustion : IHealthEffect, IRestorable { }

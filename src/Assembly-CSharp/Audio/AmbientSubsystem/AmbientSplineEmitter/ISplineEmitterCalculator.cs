@@ -10,12 +10,12 @@ namespace Audio.AmbientSubsystem.AmbientSplineEmitter;
 [Token(Token = "0x20012C0")]
 public interface ISplineEmitterCalculator
 {
-	[Token(Token = "0x60079F5")]
-	void Init(Transform target);
+    [Token(Token = "0x60079F5")]
+    void Init(Transform target);
 
-	[Token(Token = "0x60079F6")]
-	void Tick();
+    [Token(Token = "0x60079F6")]
+    void Tick();
 
-	[Token(Token = "0x60079F7")]
-	void LateTick(float dt = 1f);
+    [Token(Token = "0x60079F7")]
+    void LateTick(float dt = 1f);
 }

@@ -9,10 +9,12 @@ namespace EFT.Visual;
 [Token(Token = "0x20022D5")]
 public enum EWidth
 {
-	[Token(Token = "0x400C816")]
-	Thin = 1,
-	[Token(Token = "0x400C817")]
-	Normal = 2,
-	[Token(Token = "0x400C818")]
-	Thick = 4
+    [Token(Token = "0x400C816")]
+    Thin = 1,
+
+    [Token(Token = "0x400C817")]
+    Normal = 2,
+
+    [Token(Token = "0x400C818")]
+    Thick = 4,
 }

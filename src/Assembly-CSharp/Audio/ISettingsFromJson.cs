@@ -9,6 +9,6 @@ namespace Audio;
 [Token(Token = "0x20010C4")]
 public interface ISettingsFromJson
 {
-	[Token(Token = "0x6006EAA")]
-	void ApplyFromJson(string json);
+    [Token(Token = "0x6006EAA")]
+    void ApplyFromJson(string json);
 }

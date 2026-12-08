@@ -9,10 +9,12 @@ namespace EFT;
 [Token(Token = "0x2001B1F")]
 public enum EPointOfView
 {
-	[Token(Token = "0x4009E09")]
-	FirstPerson,
-	[Token(Token = "0x4009E0A")]
-	ThirdPerson,
-	[Token(Token = "0x4009E0B")]
-	FreeCamera
+    [Token(Token = "0x4009E09")]
+    FirstPerson,
+
+    [Token(Token = "0x4009E0A")]
+    ThirdPerson,
+
+    [Token(Token = "0x4009E0B")]
+    FreeCamera,
 }

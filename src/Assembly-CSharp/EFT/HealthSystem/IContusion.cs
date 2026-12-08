@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.HealthSystem;
 
 [Token(Token = "0x2002CB0")]
-public interface IContusion : IHealthEffect, IStackable
-{
-}
+public interface IContusion : IHealthEffect, IStackable { }

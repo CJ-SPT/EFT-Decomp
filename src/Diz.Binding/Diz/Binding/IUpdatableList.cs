@@ -8,8 +8,9 @@ using Il2CppDummyDll;
 namespace Diz.Binding;
 
 [Token(Token = "0x2000033")]
-public interface IUpdatableList<T> where T : IUpdatable<T>
+public interface IUpdatableList<T>
+    where T : IUpdatable<T>
 {
-	[Token(Token = "0x600013E")]
-	void UpdateItems(ICollection<T> newItems);
+    [Token(Token = "0x600013E")]
+    void UpdateItems(ICollection<T> newItems);
 }

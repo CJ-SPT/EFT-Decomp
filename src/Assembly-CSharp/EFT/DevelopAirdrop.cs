@@ -10,11 +10,11 @@ namespace EFT;
 [Token(Token = "0x2001AE8")]
 public struct DevelopAirdrop
 {
-	[Token(Token = "0x4009D41")]
-	[FieldOffset(Offset = "0x0")]
-	public bool SpawnNearPlayer;
+    [Token(Token = "0x4009D41")]
+    [FieldOffset(Offset = "0x0")]
+    public bool SpawnNearPlayer;
 
-	[Token(Token = "0x4009D42")]
-	[FieldOffset(Offset = "0x4")]
-	public Vector3 PlayerPosition;
+    [Token(Token = "0x4009D42")]
+    [FieldOffset(Offset = "0x4")]
+    public Vector3 PlayerPosition;
 }

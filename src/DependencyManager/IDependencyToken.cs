@@ -7,6 +7,6 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000004")]
 public interface IDependencyToken
 {
-	[Token(Token = "0x6000003")]
-	void Release();
+    [Token(Token = "0x6000003")]
+    void Release();
 }

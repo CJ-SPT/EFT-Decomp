@@ -11,14 +11,18 @@ namespace EFT.InventoryLogic;
 [Flags]
 public enum ETargetContainer
 {
-	[Token(Token = "0x400FF91")]
-	None = 1,
-	[Token(Token = "0x400FF92")]
-	Stash = 2,
-	[Token(Token = "0x400FF93")]
-	Equipment = 4,
-	[Token(Token = "0x400FF94")]
-	SortingTable = 8,
-	[Token(Token = "0x400FF95")]
-	All = Stash | Equipment | SortingTable
+    [Token(Token = "0x400FF91")]
+    None = 1,
+
+    [Token(Token = "0x400FF92")]
+    Stash = 2,
+
+    [Token(Token = "0x400FF93")]
+    Equipment = 4,
+
+    [Token(Token = "0x400FF94")]
+    SortingTable = 8,
+
+    [Token(Token = "0x400FF95")]
+    All = Stash | Equipment | SortingTable,
 }

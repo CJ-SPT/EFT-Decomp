@@ -11,15 +11,15 @@ namespace RenderStackStructure.FlaresStructure;
 [Token(Token = "0x2000290")]
 public interface IFlares : IRenderStackObjectHost<FlareLight>, IRenderStackObjectHost, IFeature
 {
-	[Token(Token = "0x600114A")]
-	void ToggleNightVisionMode(bool value);
+    [Token(Token = "0x600114A")]
+    void ToggleNightVisionMode(bool value);
 
-	[Token(Token = "0x600114B")]
-	void SetBlindnessProtectionFactor(float value);
+    [Token(Token = "0x600114B")]
+    void SetBlindnessProtectionFactor(float value);
 
-	[Token(Token = "0x600114C")]
-	bool Contains(FlareLight flareLight);
+    [Token(Token = "0x600114C")]
+    bool Contains(FlareLight flareLight);
 
-	[Token(Token = "0x600114D")]
-	ref FlareLightData AccessLightData(FlareLight flareLight);
+    [Token(Token = "0x600114D")]
+    ref FlareLightData AccessLightData(FlareLight flareLight);
 }

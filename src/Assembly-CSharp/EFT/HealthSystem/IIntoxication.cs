@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.HealthSystem;
 
 [Token(Token = "0x2002CAA")]
-public interface IIntoxication : IRestorable, IPermanent, IExperienceHealthEffect, IHealthEffect, IQuickHealHealthEffect
-{
-}
+public interface IIntoxication : IRestorable, IPermanent, IExperienceHealthEffect, IHealthEffect, IQuickHealHealthEffect { }

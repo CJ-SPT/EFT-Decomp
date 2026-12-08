@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.HealthSystem;
 
 [Token(Token = "0x2002CBA")]
-public interface IWound : IHealthEffect
-{
-}
+public interface IWound : IHealthEffect { }

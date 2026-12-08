@@ -9,13 +9,13 @@ namespace EFT.Hideout;
 [Token(Token = "0x20024B5")]
 public interface IInteractiveAmbianceObject
 {
-	[Token(Token = "0x17002162")]
-	bool Enabled
-	{
-		[Token(Token = "0x600E71B")]
-		get;
-	}
+    [Token(Token = "0x17002162")]
+    bool Enabled
+    {
+        [Token(Token = "0x600E71B")]
+        get;
+    }
 
-	[Token(Token = "0x600E71C")]
-	void SetEnable(bool value);
+    [Token(Token = "0x600E71C")]
+    void SetEnable(bool value);
 }

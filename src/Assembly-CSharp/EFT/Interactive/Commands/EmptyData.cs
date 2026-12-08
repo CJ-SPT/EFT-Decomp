@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.Interactive.Commands;
 
 [Token(Token = "0x200361A")]
-public struct EmptyData
-{
-}
+public struct EmptyData { }

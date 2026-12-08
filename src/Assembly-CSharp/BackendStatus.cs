@@ -7,12 +7,15 @@ using Il2CppDummyDll;
 [Token(Token = "0x200072D")]
 public enum BackendStatus
 {
-	[Token(Token = "0x4002AEA")]
-	Starting,
-	[Token(Token = "0x4002AEB")]
-	Started,
-	[Token(Token = "0x4002AEC")]
-	Stoping,
-	[Token(Token = "0x4002AED")]
-	Stopped
+    [Token(Token = "0x4002AEA")]
+    Starting,
+
+    [Token(Token = "0x4002AEB")]
+    Started,
+
+    [Token(Token = "0x4002AEC")]
+    Stoping,
+
+    [Token(Token = "0x4002AED")]
+    Stopped,
 }

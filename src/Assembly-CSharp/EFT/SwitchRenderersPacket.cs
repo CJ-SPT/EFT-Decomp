@@ -9,7 +9,7 @@ namespace EFT;
 [Token(Token = "0x2001CA2")]
 public struct SwitchRenderersPacket
 {
-	[Token(Token = "0x400A761")]
-	[FieldOffset(Offset = "0x0")]
-	public bool Value;
+    [Token(Token = "0x400A761")]
+    [FieldOffset(Offset = "0x0")]
+    public bool Value;
 }

@@ -10,14 +10,14 @@ namespace EFT;
 [Token(Token = "0x2001862")]
 public sealed class JsonEnumNameAttribute : Attribute
 {
-	[Token(Token = "0x4009161")]
-	[FieldOffset(Offset = "0x10")]
-	public readonly string Name;
+    [Token(Token = "0x4009161")]
+    [FieldOffset(Offset = "0x10")]
+    public readonly string Name;
 
-	[Token(Token = "0x6009B76")]
-	[Address(RVA = "0x700780", Offset = "0x6FF180", VA = "0x180700780")]
-	public JsonEnumNameAttribute(string name)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06009B76 token=0x6009B76 RVA=0x700780");
-	}
+    [Token(Token = "0x6009B76")]
+    [Address(RVA = "0x700780", Offset = "0x6FF180", VA = "0x180700780")]
+    public JsonEnumNameAttribute(string name)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06009B76 token=0x6009B76 RVA=0x700780");
+    }
 }

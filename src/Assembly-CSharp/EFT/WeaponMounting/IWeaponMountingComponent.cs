@@ -10,25 +10,25 @@ namespace EFT.WeaponMounting;
 [Token(Token = "0x2002828")]
 public interface IWeaponMountingComponent : IDisposable
 {
-	[Token(Token = "0x170024BB")]
-	IMountingPointDetectionSettings MountingPointDetectionSettings
-	{
-		[Token(Token = "0x600FAA6")]
-		get;
-	}
+    [Token(Token = "0x170024BB")]
+    IMountingPointDetectionSettings MountingPointDetectionSettings
+    {
+        [Token(Token = "0x600FAA6")]
+        get;
+    }
 
-	[Token(Token = "0x170024BC")]
-	Action OnNothingFound
-	{
-		[Token(Token = "0x600FAA7")]
-		get;
-		[Token(Token = "0x600FAA8")]
-		set;
-	}
+    [Token(Token = "0x170024BC")]
+    Action OnNothingFound
+    {
+        [Token(Token = "0x600FAA7")]
+        get;
+        [Token(Token = "0x600FAA8")]
+        set;
+    }
 
-	[Token(Token = "0x600FAA4")]
-	void TryMountWeapon(Player.FirearmController controller);
+    [Token(Token = "0x600FAA4")]
+    void TryMountWeapon(Player.FirearmController controller);
 
-	[Token(Token = "0x600FAA5")]
-	void CancelFindingPoint();
+    [Token(Token = "0x600FAA5")]
+    void CancelFindingPoint();
 }

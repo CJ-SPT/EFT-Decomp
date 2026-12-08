@@ -9,10 +9,12 @@ namespace EFT.UI.Ragfair;
 [Token(Token = "0x200405A")]
 public enum ERagFairOfferDataType
 {
-	[Token(Token = "0x4014E7D")]
-	OfferData,
-	[Token(Token = "0x4014E7E")]
-	UpdateData,
-	[Token(Token = "0x4014E7F")]
-	Warning
+    [Token(Token = "0x4014E7D")]
+    OfferData,
+
+    [Token(Token = "0x4014E7E")]
+    UpdateData,
+
+    [Token(Token = "0x4014E7F")]
+    Warning,
 }

@@ -11,10 +11,10 @@ namespace Diz.Jobs;
 [Token(Token = "0x200001A")]
 public class Utils : MonoBehaviour
 {
-	[Token(Token = "0x600007B")]
-	[Address(RVA = "0x6C3700", Offset = "0x6C2100", VA = "0x1806C3700")]
-	public Utils()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600007B token=0x600007B RVA=0x6C3700");
-	}
+    [Token(Token = "0x600007B")]
+    [Address(RVA = "0x6C3700", Offset = "0x6C2100", VA = "0x1806C3700")]
+    public Utils()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600007B token=0x600007B RVA=0x6C3700");
+    }
 }

@@ -9,10 +9,10 @@ using UnityEngine;
 [Token(Token = "0x2000968")]
 public class PreserveTopology : MonoBehaviour
 {
-	[Token(Token = "0x6004439")]
-	[Address(RVA = "0x6C3700", Offset = "0x6C2100", VA = "0x1806C3700")]
-	public PreserveTopology()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06004439 token=0x6004439 RVA=0x6C3700");
-	}
+    [Token(Token = "0x6004439")]
+    [Address(RVA = "0x6C3700", Offset = "0x6C2100", VA = "0x1806C3700")]
+    public PreserveTopology()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06004439 token=0x6004439 RVA=0x6C3700");
+    }
 }

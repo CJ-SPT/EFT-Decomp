@@ -15,200 +15,173 @@ namespace RenderStackStructure.Data;
 [CreateAssetMenu(menuName = "RenderStack/Data/RenderingProfile")]
 public class Profile : ScriptableObject
 {
-	[Token(Token = "0x4001879")]
-	[FieldOffset(Offset = "0x18")]
-	[SerializeField]
-	private AntialiasingSettings _antialiasing;
+    [Token(Token = "0x4001879")]
+    [FieldOffset(Offset = "0x18")]
+    [SerializeField]
+    private AntialiasingSettings _antialiasing;
 
-	[Token(Token = "0x400187A")]
-	[FieldOffset(Offset = "0x20")]
-	[SerializeField]
-	private UpscalerSettings _upscaler;
+    [Token(Token = "0x400187A")]
+    [FieldOffset(Offset = "0x20")]
+    [SerializeField]
+    private UpscalerSettings _upscaler;
 
-	[Token(Token = "0x400187B")]
-	[FieldOffset(Offset = "0x28")]
-	[SerializeField]
-	private RenderOrderProfile _orderProfile;
+    [Token(Token = "0x400187B")]
+    [FieldOffset(Offset = "0x28")]
+    [SerializeField]
+    private RenderOrderProfile _orderProfile;
 
-	[Token(Token = "0x400187C")]
-	[FieldOffset(Offset = "0x30")]
-	[SerializeField]
-	private List<FeatureProfileBase> _features;
+    [Token(Token = "0x400187C")]
+    [FieldOffset(Offset = "0x30")]
+    [SerializeField]
+    private List<FeatureProfileBase> _features;
 
-	[Token(Token = "0x400187D")]
-	[FieldOffset(Offset = "0x38")]
-	[SerializeField]
-	private List<ImageEffectProfileBase> _imageEffects;
+    [Token(Token = "0x400187D")]
+    [FieldOffset(Offset = "0x38")]
+    [SerializeField]
+    private List<ImageEffectProfileBase> _imageEffects;
 
-	[Token(Token = "0x400187E")]
-	[FieldOffset(Offset = "0x40")]
-	[SerializeField]
-	private CameraOutputSettingsPair[] _outputSettings;
+    [Token(Token = "0x400187E")]
+    [FieldOffset(Offset = "0x40")]
+    [SerializeField]
+    private CameraOutputSettingsPair[] _outputSettings;
 
-	[Token(Token = "0x400187F")]
-	[FieldOffset(Offset = "0x48")]
-	[SerializeField]
-	private InjectionPoint _imageEffectsPoint;
+    [Token(Token = "0x400187F")]
+    [FieldOffset(Offset = "0x48")]
+    [SerializeField]
+    private InjectionPoint _imageEffectsPoint;
 
-	[Token(Token = "0x17000908")]
-	public IEnumerable<FeatureProfileBase> Features
-	{
-		[Token(Token = "0x6001872")]
-		[Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001872 token=0x6001872 RVA=0x78C440");
-		}
-	}
+    [Token(Token = "0x17000908")]
+    public IEnumerable<FeatureProfileBase> Features
+    {
+        [Token(Token = "0x6001872")]
+        [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001872 token=0x6001872 RVA=0x78C440"); }
+    }
 
-	[Token(Token = "0x17000909")]
-	public IEnumerable<ImageEffectProfileBase> ImageEffects
-	{
-		[Token(Token = "0x6001873")]
-		[Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001873 token=0x6001873 RVA=0x72C150");
-		}
-	}
+    [Token(Token = "0x17000909")]
+    public IEnumerable<ImageEffectProfileBase> ImageEffects
+    {
+        [Token(Token = "0x6001873")]
+        [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001873 token=0x6001873 RVA=0x72C150"); }
+    }
 
-	[Token(Token = "0x1700090A")]
-	public UpscalerSettings Upscaler
-	{
-		[Token(Token = "0x6001874")]
-		[Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001874 token=0x6001874 RVA=0x710A10");
-		}
-	}
+    [Token(Token = "0x1700090A")]
+    public UpscalerSettings Upscaler
+    {
+        [Token(Token = "0x6001874")]
+        [Address(RVA = "0x710A10", Offset = "0x70F410", VA = "0x180710A10")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001874 token=0x6001874 RVA=0x710A10"); }
+    }
 
-	[Token(Token = "0x1700090B")]
-	public AntialiasingSettings Antialiasing
-	{
-		[Token(Token = "0x6001875")]
-		[Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001875 token=0x6001875 RVA=0x765DD0");
-		}
-	}
+    [Token(Token = "0x1700090B")]
+    public AntialiasingSettings Antialiasing
+    {
+        [Token(Token = "0x6001875")]
+        [Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001875 token=0x6001875 RVA=0x765DD0"); }
+    }
 
-	[Token(Token = "0x1700090C")]
-	public RenderOrderProfile RenderOrder
-	{
-		[Token(Token = "0x6001876")]
-		[Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001876 token=0x6001876 RVA=0x7246A0");
-		}
-	}
+    [Token(Token = "0x1700090C")]
+    public RenderOrderProfile RenderOrder
+    {
+        [Token(Token = "0x6001876")]
+        [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001876 token=0x6001876 RVA=0x7246A0"); }
+    }
 
-	[Token(Token = "0x1700090D")]
-	public IEnumerable<CameraOutputSettingsPair> OutputSettings
-	{
-		[Token(Token = "0x6001877")]
-		[Address(RVA = "0x7397A0", Offset = "0x7381A0", VA = "0x1807397A0")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001877 token=0x6001877 RVA=0x7397A0");
-		}
-	}
+    [Token(Token = "0x1700090D")]
+    public IEnumerable<CameraOutputSettingsPair> OutputSettings
+    {
+        [Token(Token = "0x6001877")]
+        [Address(RVA = "0x7397A0", Offset = "0x7381A0", VA = "0x1807397A0")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001877 token=0x6001877 RVA=0x7397A0"); }
+    }
 
-	[Token(Token = "0x1700090E")]
-	public InjectionPoint ImgEffectsPoint
-	{
-		[Token(Token = "0x6001878")]
-		[Address(RVA = "0x718780", Offset = "0x717180", VA = "0x180718780")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001878 token=0x6001878 RVA=0x718780");
-		}
-	}
+    [Token(Token = "0x1700090E")]
+    public InjectionPoint ImgEffectsPoint
+    {
+        [Token(Token = "0x6001878")]
+        [Address(RVA = "0x718780", Offset = "0x717180", VA = "0x180718780")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001878 token=0x6001878 RVA=0x718780"); }
+    }
 
-	[Token(Token = "0x1700090F")]
-	internal IList FeaturesList
-	{
-		[Token(Token = "0x6001879")]
-		[Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001879 token=0x6001879 RVA=0x78C440");
-		}
-	}
+    [Token(Token = "0x1700090F")]
+    internal IList FeaturesList
+    {
+        [Token(Token = "0x6001879")]
+        [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001879 token=0x6001879 RVA=0x78C440"); }
+    }
 
-	[Token(Token = "0x17000910")]
-	internal IList ImageEffectsList
-	{
-		[Token(Token = "0x600187A")]
-		[Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600187A token=0x600187A RVA=0x72C150");
-		}
-	}
+    [Token(Token = "0x17000910")]
+    internal IList ImageEffectsList
+    {
+        [Token(Token = "0x600187A")]
+        [Address(RVA = "0x72C150", Offset = "0x72AB50", VA = "0x18072C150")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600187A token=0x600187A RVA=0x72C150"); }
+    }
 
-	[Token(Token = "0x600187B")]
-	[Address(RVA = "0x759C30", Offset = "0x758630", VA = "0x180759C30")]
-	internal void SetAntialiasing(AntialiasingSettings antialiasing)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600187B token=0x600187B RVA=0x759C30");
-	}
+    [Token(Token = "0x600187B")]
+    [Address(RVA = "0x759C30", Offset = "0x758630", VA = "0x180759C30")]
+    internal void SetAntialiasing(AntialiasingSettings antialiasing)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600187B token=0x600187B RVA=0x759C30");
+    }
 
-	[Token(Token = "0x600187C")]
-	[Address(RVA = "0x710A20", Offset = "0x70F420", VA = "0x180710A20")]
-	internal void SetUpscaler(UpscalerSettings upscaler)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600187C token=0x600187C RVA=0x710A20");
-	}
+    [Token(Token = "0x600187C")]
+    [Address(RVA = "0x710A20", Offset = "0x70F420", VA = "0x180710A20")]
+    internal void SetUpscaler(UpscalerSettings upscaler)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600187C token=0x600187C RVA=0x710A20");
+    }
 
-	[Token(Token = "0x600187D")]
-	[Address(RVA = "0x4A76160", Offset = "0x4A74B60", VA = "0x184A76160")]
-	internal void AddFeature(FeatureProfileBase featureProfile)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600187D token=0x600187D RVA=0x4A76160");
-	}
+    [Token(Token = "0x600187D")]
+    [Address(RVA = "0x4A76160", Offset = "0x4A74B60", VA = "0x184A76160")]
+    internal void AddFeature(FeatureProfileBase featureProfile)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600187D token=0x600187D RVA=0x4A76160");
+    }
 
-	[Token(Token = "0x600187E")]
-	[Address(RVA = "0x4A76200", Offset = "0x4A74C00", VA = "0x184A76200")]
-	internal void RemoveFeature(FeatureProfileBase featureProfile)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600187E token=0x600187E RVA=0x4A76200");
-	}
+    [Token(Token = "0x600187E")]
+    [Address(RVA = "0x4A76200", Offset = "0x4A74C00", VA = "0x184A76200")]
+    internal void RemoveFeature(FeatureProfileBase featureProfile)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600187E token=0x600187E RVA=0x4A76200");
+    }
 
-	[Token(Token = "0x600187F")]
-	[Address(RVA = "0x4A76260", Offset = "0x4A74C60", VA = "0x184A76260")]
-	internal void SetFeatures(IList<FeatureProfileBase> features)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600187F token=0x600187F RVA=0x4A76260");
-	}
+    [Token(Token = "0x600187F")]
+    [Address(RVA = "0x4A76260", Offset = "0x4A74C60", VA = "0x184A76260")]
+    internal void SetFeatures(IList<FeatureProfileBase> features)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600187F token=0x600187F RVA=0x4A76260");
+    }
 
-	[Token(Token = "0x6001880")]
-	[Address(RVA = "0x4A76330", Offset = "0x4A74D30", VA = "0x184A76330")]
-	internal void AddEffect(ImageEffectProfileBase effectProfile)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001880 token=0x6001880 RVA=0x4A76330");
-	}
+    [Token(Token = "0x6001880")]
+    [Address(RVA = "0x4A76330", Offset = "0x4A74D30", VA = "0x184A76330")]
+    internal void AddEffect(ImageEffectProfileBase effectProfile)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001880 token=0x6001880 RVA=0x4A76330");
+    }
 
-	[Token(Token = "0x6001881")]
-	[Address(RVA = "0x4A763D0", Offset = "0x4A74DD0", VA = "0x184A763D0")]
-	internal void RemoveEffect(ImageEffectProfileBase effectProfile)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001881 token=0x6001881 RVA=0x4A763D0");
-	}
+    [Token(Token = "0x6001881")]
+    [Address(RVA = "0x4A763D0", Offset = "0x4A74DD0", VA = "0x184A763D0")]
+    internal void RemoveEffect(ImageEffectProfileBase effectProfile)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001881 token=0x6001881 RVA=0x4A763D0");
+    }
 
-	[Token(Token = "0x6001882")]
-	[Address(RVA = "0x4A76430", Offset = "0x4A74E30", VA = "0x184A76430")]
-	internal void SetEffects(IList<ImageEffectProfileBase> effects)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001882 token=0x6001882 RVA=0x4A76430");
-	}
+    [Token(Token = "0x6001882")]
+    [Address(RVA = "0x4A76430", Offset = "0x4A74E30", VA = "0x184A76430")]
+    internal void SetEffects(IList<ImageEffectProfileBase> effects)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001882 token=0x6001882 RVA=0x4A76430");
+    }
 
-	[Token(Token = "0x6001883")]
-	[Address(RVA = "0x9624C0", Offset = "0x960EC0", VA = "0x1809624C0")]
-	public Profile()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001883 token=0x6001883 RVA=0x9624C0");
-	}
+    [Token(Token = "0x6001883")]
+    [Address(RVA = "0x9624C0", Offset = "0x960EC0", VA = "0x1809624C0")]
+    public Profile()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001883 token=0x6001883 RVA=0x9624C0");
+    }
 }

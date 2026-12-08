@@ -9,19 +9,19 @@ namespace AnimationEventSystem;
 [Token(Token = "0x200148B")]
 public interface IEventBehaviour : IStateBehaviour
 {
-	[Token(Token = "0x1700137D")]
-	AnimationEventsContainer EventsContainer
-	{
-		[Token(Token = "0x6008435")]
-		get;
-		[Token(Token = "0x6008436")]
-		set;
-	}
+    [Token(Token = "0x1700137D")]
+    AnimationEventsContainer EventsContainer
+    {
+        [Token(Token = "0x6008435")]
+        get;
+        [Token(Token = "0x6008436")]
+        set;
+    }
 
-	[Token(Token = "0x1700137E")]
-	int FullNameHash
-	{
-		[Token(Token = "0x6008437")]
-		get;
-	}
+    [Token(Token = "0x1700137E")]
+    int FullNameHash
+    {
+        [Token(Token = "0x6008437")]
+        get;
+    }
 }

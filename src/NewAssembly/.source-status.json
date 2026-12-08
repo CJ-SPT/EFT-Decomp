@@ -1,9 +1,9 @@
 {
   "generator": "GameAssembly.SourceDeclarations",
   "assembly": "NewAssembly",
-  "status": "partially-reviewed",
+  "status": "managed-verified",
   "projectPath": "src/NewAssembly/NewAssembly.csproj",
-  "defaultSolutionBuild": false,
+  "defaultSolutionBuild": true,
   "input": {
     "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\NewAssembly.dll",
     "size": 7168,
@@ -43,14 +43,15 @@
     "ilOnlyTypeDeclarations": 0,
     "ilOnlyTypes": [],
     "metadataModuleTypeOmitted": 1,
-    "verifiedUnrecoveredMethodMarkers": 16,
+    "verifiedUnrecoveredMethodMarkers": 0,
     "forcedTypeExports": [
       "Microsoft.CodeAnalysis.EmbeddedAttribute",
       "System.Runtime.CompilerServices.RefSafetyRulesAttribute"
     ],
     "forcedMemberExports": [],
     "duplicateMarkerOccurrences": 0,
-    "reviewedMemberCount": 10
+    "reviewedMemberCount": 26,
+    "wholeAssemblyImplementationComplete": true
   },
   "preservedReasons": {
     "abstract-or-interface": 5
@@ -58,20 +59,27 @@
   "decompilerLog": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\reference-sources\\20261208-012748-0f02f58b\\logs\\NewAssembly.ilspy.log",
   "rawProject": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\reference-sources\\20261208-012748-0f02f58b\\exports\\NewAssembly\\NewAssembly.csproj",
   "limitations": [
-    "Dummy declarations and address annotations are reference material; behavior remains unrecovered.",
-    "ILSpy can rename identifiers that are illegal in C# and reconstruct syntax from metadata.",
-    "Forced exports may repeat wrappers. Projects are navigation material, not certified compilable.",
-    "netstandard2.1 is an IDE reference choice, not the original compiler target."
+    "The reviewed TypesDictionary and DataProvider code reconstructs native-observed behavior; exact original C# spelling is unavailable.",
+    "BCL, BitPacking, Newtonsoft.Json, Unity and annotation dependencies remain DLL APIs; no external implementation or original network-runtime parity is inferred.",
+    "Source compilation uses netstandard2.1 as a reconstruction target, not a claim about the original compiler target."
   ],
-  "role": "mixed",
+  "role": "reviewed",
   "originalCounts": {
     "types": 8,
     "methods": 31,
     "fields": 13
   },
-  "recoveryStatus": "partially-reviewed",
+  "recoveryStatus": "managed-verified",
   "protectedFiles": [
-    "TypesDictionary.cs"
+    "TypesDictionary.cs",
+    "EFT/DataProviding/DataProvider.cs",
+    "EFT/DataProviding/EDataLifeTime.cs",
+    "EFT/DataProviding/IDataContainer.cs",
+    "EFT/DataProviding/ISyncDataContainer.cs",
+    "_ExplicitTypes/Microsoft/CodeAnalysis/EmbeddedAttribute.cs",
+    "_ExplicitTypes/System/Runtime/CompilerServices/RefSafetyRulesAttribute.cs",
+    "Properties/AssemblyInfo.cs",
+    "NewAssembly.csproj"
   ],
   "reviewedMembers": {
     "0x06000003": {
@@ -153,6 +161,136 @@
         "evidence/types-dictionary-recovery.json"
       ],
       "status": "managed-verified"
+    },
+    "0x06000001": {
+      "dummyToken": "0x06000001",
+      "sourceFile": "_ExplicitTypes/Microsoft/CodeAnalysis/EmbeddedAttribute.cs",
+      "evidence": [
+        "evidence/data-provider-recovery.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06000002": {
+      "dummyToken": "0x06000002",
+      "sourceFile": "_ExplicitTypes/System/Runtime/CompilerServices/RefSafetyRulesAttribute.cs",
+      "evidence": [
+        "evidence/data-provider-recovery.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x0600000D": {
+      "dummyToken": "0x0600000D",
+      "sourceFile": "EFT/DataProviding/DataProvider.cs",
+      "evidence": [
+        "evidence/data-provider-recovery.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x0600000E": {
+      "dummyToken": "0x0600000E",
+      "sourceFile": "EFT/DataProviding/DataProvider.cs",
+      "evidence": [
+        "evidence/data-provider-recovery.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x0600000F": {
+      "dummyToken": "0x0600000F",
+      "sourceFile": "EFT/DataProviding/DataProvider.cs",
+      "evidence": [
+        "evidence/data-provider-recovery.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06000010": {
+      "dummyToken": "0x06000010",
+      "sourceFile": "EFT/DataProviding/DataProvider.cs",
+      "evidence": [
+        "evidence/data-provider-recovery.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06000011": {
+      "dummyToken": "0x06000011",
+      "sourceFile": "EFT/DataProviding/DataProvider.cs",
+      "evidence": [
+        "evidence/data-provider-recovery.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06000012": {
+      "dummyToken": "0x06000012",
+      "sourceFile": "EFT/DataProviding/DataProvider.cs",
+      "evidence": [
+        "evidence/data-provider-recovery.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06000013": {
+      "dummyToken": "0x06000013",
+      "sourceFile": "EFT/DataProviding/DataProvider.cs",
+      "evidence": [
+        "evidence/data-provider-recovery.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06000014": {
+      "dummyToken": "0x06000014",
+      "sourceFile": "EFT/DataProviding/DataProvider.cs",
+      "evidence": [
+        "evidence/data-provider-recovery.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06000015": {
+      "dummyToken": "0x06000015",
+      "sourceFile": "EFT/DataProviding/DataProvider.cs",
+      "evidence": [
+        "evidence/data-provider-recovery.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06000016": {
+      "dummyToken": "0x06000016",
+      "sourceFile": "EFT/DataProviding/DataProvider.cs",
+      "evidence": [
+        "evidence/data-provider-recovery.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06000017": {
+      "dummyToken": "0x06000017",
+      "sourceFile": "EFT/DataProviding/DataProvider.cs",
+      "evidence": [
+        "evidence/data-provider-recovery.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06000018": {
+      "dummyToken": "0x06000018",
+      "sourceFile": "EFT/DataProviding/DataProvider.cs",
+      "evidence": [
+        "evidence/data-provider-recovery.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x06000019": {
+      "dummyToken": "0x06000019",
+      "sourceFile": "EFT/DataProviding/DataProvider.cs",
+      "evidence": [
+        "evidence/data-provider-recovery.json"
+      ],
+      "status": "managed-verified"
+    },
+    "0x0600001A": {
+      "dummyToken": "0x0600001A",
+      "sourceFile": "EFT/DataProviding/DataProvider.cs",
+      "evidence": [
+        "evidence/data-provider-recovery.json"
+      ],
+      "status": "managed-verified"
     }
-  }
+  },
+  "remainingClosureEvidence": "evidence/data-provider-recovery.json",
+  "methodDetails": "evidence/data-provider-recovery.json"
 }

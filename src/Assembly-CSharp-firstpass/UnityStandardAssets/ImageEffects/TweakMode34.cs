@@ -9,8 +9,9 @@ namespace UnityStandardAssets.ImageEffects;
 [Token(Token = "0x2000025")]
 public enum TweakMode34
 {
-	[Token(Token = "0x40000CF")]
-	Basic,
-	[Token(Token = "0x40000D0")]
-	Complex
+    [Token(Token = "0x40000CF")]
+    Basic,
+
+    [Token(Token = "0x40000D0")]
+    Complex,
 }

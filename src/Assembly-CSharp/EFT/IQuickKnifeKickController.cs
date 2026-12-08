@@ -8,6 +8,4 @@ using Il2CppDummyDll;
 namespace EFT;
 
 [Token(Token = "0x2001B13")]
-public interface IQuickKnifeKickController : IQuickUseHandsController<Knife>, IQuickUseHandsController, IHandsController
-{
-}
+public interface IQuickKnifeKickController : IQuickUseHandsController<Knife>, IQuickUseHandsController, IHandsController { }

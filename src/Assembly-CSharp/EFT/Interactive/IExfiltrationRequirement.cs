@@ -9,18 +9,18 @@ namespace EFT.Interactive;
 [Token(Token = "0x2003511")]
 public interface IExfiltrationRequirement
 {
-	[Token(Token = "0x6014542")]
-	bool Met(Player player, ExfiltrationPoint point);
+    [Token(Token = "0x6014542")]
+    bool Met(Player player, ExfiltrationPoint point);
 
-	[Token(Token = "0x6014543")]
-	void Enter(Player player, ExfiltrationPoint point);
+    [Token(Token = "0x6014543")]
+    void Enter(Player player, ExfiltrationPoint point);
 
-	[Token(Token = "0x6014544")]
-	void Exit(Player player, ExfiltrationPoint point);
+    [Token(Token = "0x6014544")]
+    void Exit(Player player, ExfiltrationPoint point);
 
-	[Token(Token = "0x6014545")]
-	void Start(ExfiltrationPoint point);
+    [Token(Token = "0x6014545")]
+    void Start(ExfiltrationPoint point);
 
-	[Token(Token = "0x6014546")]
-	void OnDestroy();
+    [Token(Token = "0x6014546")]
+    void OnDestroy();
 }

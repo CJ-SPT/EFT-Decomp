@@ -7,6 +7,6 @@ using Il2CppDummyDll;
 [Token(Token = "0x200023F")]
 public enum ShortDecision
 {
-	[Token(Token = "0x4000BCE")]
-	None = 1
+    [Token(Token = "0x4000BCE")]
+    None = 1,
 }

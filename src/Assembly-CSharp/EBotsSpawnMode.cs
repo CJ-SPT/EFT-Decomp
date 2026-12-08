@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x20007F5")]
 public enum EBotsSpawnMode
 {
-	[Token(Token = "0x4002EB4")]
-	Anyway,
-	[Token(Token = "0x4002EB5")]
-	BeforeGameStarted,
-	[Token(Token = "0x4002EB6")]
-	AfterGameStarted
+    [Token(Token = "0x4002EB4")]
+    Anyway,
+
+    [Token(Token = "0x4002EB5")]
+    BeforeGameStarted,
+
+    [Token(Token = "0x4002EB6")]
+    AfterGameStarted,
 }

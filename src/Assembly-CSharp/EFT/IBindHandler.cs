@@ -10,6 +10,6 @@ namespace EFT;
 [Token(Token = "0x200191A")]
 public interface IBindHandler : IItemRelatedView
 {
-	[Token(Token = "0x6009F55")]
-	void OnBindItem(BindItemEventArgs args);
+    [Token(Token = "0x6009F55")]
+    void OnBindItem(BindItemEventArgs args);
 }

@@ -9,10 +9,12 @@ namespace UnityStandardAssets.ImageEffects;
 [Token(Token = "0x2000026")]
 public enum HDRBloomMode
 {
-	[Token(Token = "0x40000D2")]
-	Auto,
-	[Token(Token = "0x40000D3")]
-	On,
-	[Token(Token = "0x40000D4")]
-	Off
+    [Token(Token = "0x40000D2")]
+    Auto,
+
+    [Token(Token = "0x40000D3")]
+    On,
+
+    [Token(Token = "0x40000D4")]
+    Off,
 }

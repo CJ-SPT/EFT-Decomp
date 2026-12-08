@@ -9,10 +9,12 @@ namespace EFT.Settings.Graphics;
 [Token(Token = "0x200229E")]
 public enum CloudsMode
 {
-	[Token(Token = "0x400C719")]
-	Low,
-	[Token(Token = "0x400C71A")]
-	Medium,
-	[Token(Token = "0x400C71B")]
-	High
+    [Token(Token = "0x400C719")]
+    Low,
+
+    [Token(Token = "0x400C71A")]
+    Medium,
+
+    [Token(Token = "0x400C71B")]
+    High,
 }

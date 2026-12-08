@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.HealthSystem;
 
 [Token(Token = "0x2002CA5")]
-public interface IBleeding : IRestorable, IExperienceHealthEffect, IHealthEffect, IQuickHealHealthEffect
-{
-}
+public interface IBleeding : IRestorable, IExperienceHealthEffect, IHealthEffect, IQuickHealHealthEffect { }

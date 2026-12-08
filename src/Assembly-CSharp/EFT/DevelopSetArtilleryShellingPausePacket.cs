@@ -9,7 +9,7 @@ namespace EFT;
 [Token(Token = "0x2001AF0")]
 public struct DevelopSetArtilleryShellingPausePacket
 {
-	[Token(Token = "0x4009D4B")]
-	[FieldOffset(Offset = "0x0")]
-	public bool Value;
+    [Token(Token = "0x4009D4B")]
+    [FieldOffset(Offset = "0x0")]
+    public bool Value;
 }

@@ -11,10 +11,10 @@ namespace EFT.AnimatedInteractionsSubsystem.Models;
 [Token(Token = "0x20028E1")]
 public interface IAnimatedStates
 {
-	[Token(Token = "0x170026BD")]
-	Dictionary<EInteraction, BaseInteractionState> EncapsulatedStates
-	{
-		[Token(Token = "0x60100D8")]
-		get;
-	}
+    [Token(Token = "0x170026BD")]
+    Dictionary<EInteraction, BaseInteractionState> EncapsulatedStates
+    {
+        [Token(Token = "0x60100D8")]
+        get;
+    }
 }

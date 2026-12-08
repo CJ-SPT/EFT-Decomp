@@ -5,6 +5,4 @@
 using Il2CppDummyDll;
 
 [Token(Token = "0x2000111")]
-public static class CoverpointIconController
-{
-}
+public static class CoverpointIconController { }

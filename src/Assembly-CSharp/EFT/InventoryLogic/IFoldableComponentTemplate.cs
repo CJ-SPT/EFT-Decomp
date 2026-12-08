@@ -9,17 +9,17 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002D72")]
 public interface IFoldableComponentTemplate
 {
-	[Token(Token = "0x17002B5C")]
-	string FoldedSlot
-	{
-		[Token(Token = "0x6011919")]
-		get;
-	}
+    [Token(Token = "0x17002B5C")]
+    string FoldedSlot
+    {
+        [Token(Token = "0x6011919")]
+        get;
+    }
 
-	[Token(Token = "0x17002B5D")]
-	int SizeReduceRight
-	{
-		[Token(Token = "0x601191A")]
-		get;
-	}
+    [Token(Token = "0x17002B5D")]
+    int SizeReduceRight
+    {
+        [Token(Token = "0x601191A")]
+        get;
+    }
 }

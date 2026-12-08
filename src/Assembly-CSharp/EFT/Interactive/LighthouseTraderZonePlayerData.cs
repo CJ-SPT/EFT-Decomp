@@ -9,11 +9,11 @@ namespace EFT.Interactive;
 [Token(Token = "0x2003591")]
 public struct LighthouseTraderZonePlayerData
 {
-	[Token(Token = "0x401123E")]
-	[FieldOffset(Offset = "0x0")]
-	public string Nickname;
+    [Token(Token = "0x401123E")]
+    [FieldOffset(Offset = "0x0")]
+    public string Nickname;
 
-	[Token(Token = "0x401123F")]
-	[FieldOffset(Offset = "0x8")]
-	public RadioTransmitterStatus Status;
+    [Token(Token = "0x401123F")]
+    [FieldOffset(Offset = "0x8")]
+    public RadioTransmitterStatus Status;
 }

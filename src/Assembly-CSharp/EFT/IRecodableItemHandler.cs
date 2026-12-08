@@ -9,6 +9,6 @@ namespace EFT;
 [Token(Token = "0x20018F3")]
 public interface IRecodableItemHandler
 {
-	[Token(Token = "0x6009EAE")]
-	void Initialize();
+    [Token(Token = "0x6009EAE")]
+    void Initialize();
 }

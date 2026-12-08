@@ -9,8 +9,9 @@ namespace EFT.Quests;
 [Token(Token = "0x20041C7")]
 public enum ELocationTriggerState
 {
-	[Token(Token = "0x4015523")]
-	Failed,
-	[Token(Token = "0x4015524")]
-	Complete
+    [Token(Token = "0x4015523")]
+    Failed,
+
+    [Token(Token = "0x4015524")]
+    Complete,
 }

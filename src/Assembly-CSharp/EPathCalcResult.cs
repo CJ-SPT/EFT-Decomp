@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000530")]
 public enum EPathCalcResult
 {
-	[Token(Token = "0x4001CA8")]
-	NeedTeleport,
-	[Token(Token = "0x4001CA9")]
-	PathComplete
+    [Token(Token = "0x4001CA8")]
+    NeedTeleport,
+
+    [Token(Token = "0x4001CA9")]
+    PathComplete,
 }

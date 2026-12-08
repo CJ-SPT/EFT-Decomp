@@ -8,17 +8,17 @@ using UnityEngine;
 [Token(Token = "0x200024F")]
 public interface IAICorePointLink
 {
-	[Token(Token = "0x17000383")]
-	AICorePoint CorePointInGame
-	{
-		[Token(Token = "0x6000D2A")]
-		get;
-	}
+    [Token(Token = "0x17000383")]
+    AICorePoint CorePointInGame
+    {
+        [Token(Token = "0x6000D2A")]
+        get;
+    }
 
-	[Token(Token = "0x17000384")]
-	Vector3 Position
-	{
-		[Token(Token = "0x6000D2B")]
-		get;
-	}
+    [Token(Token = "0x17000384")]
+    Vector3 Position
+    {
+        [Token(Token = "0x6000D2B")]
+        get;
+    }
 }

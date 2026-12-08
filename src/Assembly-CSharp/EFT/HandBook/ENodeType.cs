@@ -9,8 +9,9 @@ namespace EFT.HandBook;
 [Token(Token = "0x20031E5")]
 public enum ENodeType
 {
-	[Token(Token = "0x4010263")]
-	Category,
-	[Token(Token = "0x4010264")]
-	Item
+    [Token(Token = "0x4010263")]
+    Category,
+
+    [Token(Token = "0x4010264")]
+    Item,
 }

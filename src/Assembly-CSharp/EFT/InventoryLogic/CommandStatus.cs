@@ -9,10 +9,12 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002FDD")]
 public enum CommandStatus
 {
-	[Token(Token = "0x400FB82")]
-	Begin,
-	[Token(Token = "0x400FB83")]
-	Succeed,
-	[Token(Token = "0x400FB84")]
-	Failed
+    [Token(Token = "0x400FB82")]
+    Begin,
+
+    [Token(Token = "0x400FB83")]
+    Succeed,
+
+    [Token(Token = "0x400FB84")]
+    Failed,
 }

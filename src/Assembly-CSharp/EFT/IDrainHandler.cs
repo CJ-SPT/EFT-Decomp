@@ -10,6 +10,6 @@ namespace EFT;
 [Token(Token = "0x2001919")]
 public interface IDrainHandler : IItemRelatedView
 {
-	[Token(Token = "0x6009F54")]
-	void OnDrain(DrainItemEventArgs args);
+    [Token(Token = "0x6009F54")]
+    void OnDrain(DrainItemEventArgs args);
 }

@@ -7,12 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000565")]
 internal interface IPatrolLook
 {
-	[Token(Token = "0x6002845")]
-	void Update();
+    [Token(Token = "0x6002845")]
+    void Update();
 
-	[Token(Token = "0x6002846")]
-	void SetDefault(bool max);
+    [Token(Token = "0x6002846")]
+    void SetDefault(bool max);
 
-	[Token(Token = "0x6002847")]
-	void SetComeToPoint();
+    [Token(Token = "0x6002847")]
+    void SetComeToPoint();
 }

@@ -10,10 +10,10 @@ namespace EFT.NextObservedPlayer;
 [Token(Token = "0x2002A56")]
 public interface IHandsOperationResult
 {
-	[Token(Token = "0x170027FF")]
-	Task Complete
-	{
-		[Token(Token = "0x6010875")]
-		get;
-	}
+    [Token(Token = "0x170027FF")]
+    Task Complete
+    {
+        [Token(Token = "0x6010875")]
+        get;
+    }
 }

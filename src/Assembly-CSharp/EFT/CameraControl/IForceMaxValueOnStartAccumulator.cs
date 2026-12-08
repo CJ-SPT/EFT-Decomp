@@ -10,6 +10,6 @@ namespace EFT.CameraControl;
 [Token(Token = "0x2003495")]
 internal interface IForceMaxValueOnStartAccumulator
 {
-	[Token(Token = "0x6013EB8")]
-	void ForceMaxValue(IHealthEffect effect);
+    [Token(Token = "0x6013EB8")]
+    void ForceMaxValue(IHealthEffect effect);
 }

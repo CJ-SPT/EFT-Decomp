@@ -9,11 +9,11 @@ using Il2CppDummyDll;
 [Token(Token = "0x200098A")]
 public struct Blocker
 {
-	[Token(Token = "0x40037FD")]
-	[FieldOffset(Offset = "0x0")]
-	public EPhraseTrigger Event;
+    [Token(Token = "0x40037FD")]
+    [FieldOffset(Offset = "0x0")]
+    public EPhraseTrigger Event;
 
-	[Token(Token = "0x40037FE")]
-	[FieldOffset(Offset = "0x4")]
-	public float Time;
+    [Token(Token = "0x40037FE")]
+    [FieldOffset(Offset = "0x4")]
+    public float Time;
 }

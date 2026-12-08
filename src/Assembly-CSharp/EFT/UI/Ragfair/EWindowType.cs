@@ -9,10 +9,12 @@ namespace EFT.UI.Ragfair;
 [Token(Token = "0x200404A")]
 public enum EWindowType
 {
-	[Token(Token = "0x4014DEC")]
-	Default,
-	[Token(Token = "0x4014DED")]
-	OpenBuild,
-	[Token(Token = "0x4014DEE")]
-	Handbook
+    [Token(Token = "0x4014DEC")]
+    Default,
+
+    [Token(Token = "0x4014DED")]
+    OpenBuild,
+
+    [Token(Token = "0x4014DEE")]
+    Handbook,
 }

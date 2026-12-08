@@ -9,10 +9,12 @@ namespace EFT;
 [Token(Token = "0x2001B23")]
 public enum EPlayerPose
 {
-	[Token(Token = "0x4009E17")]
-	Prone,
-	[Token(Token = "0x4009E18")]
-	Duck,
-	[Token(Token = "0x4009E19")]
-	Stand
+    [Token(Token = "0x4009E17")]
+    Prone,
+
+    [Token(Token = "0x4009E18")]
+    Duck,
+
+    [Token(Token = "0x4009E19")]
+    Stand,
 }

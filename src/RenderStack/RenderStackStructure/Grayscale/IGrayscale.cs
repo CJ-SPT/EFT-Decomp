@@ -10,12 +10,12 @@ namespace RenderStackStructure.Grayscale;
 [Token(Token = "0x2000280")]
 public interface IGrayscale : IFeature
 {
-	[Token(Token = "0x170006A9")]
-	float ChangeSpeed
-	{
-		[Token(Token = "0x60010D4")]
-		get;
-		[Token(Token = "0x60010D5")]
-		set;
-	}
+    [Token(Token = "0x170006A9")]
+    float ChangeSpeed
+    {
+        [Token(Token = "0x60010D4")]
+        get;
+        [Token(Token = "0x60010D5")]
+        set;
+    }
 }

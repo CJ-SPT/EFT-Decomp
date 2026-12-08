@@ -9,9 +9,9 @@ namespace EFT;
 [Token(Token = "0x2001859")]
 public interface ISerializer<T>
 {
-	[Token(Token = "0x6009B56")]
-	T Deserialize();
+    [Token(Token = "0x6009B56")]
+    T Deserialize();
 
-	[Token(Token = "0x6009B57")]
-	object Serialize(T t);
+    [Token(Token = "0x6009B57")]
+    object Serialize(T t);
 }

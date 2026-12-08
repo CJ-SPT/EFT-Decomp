@@ -33,8 +33,10 @@ internal static class Program
         var interfaceTemplate = new ReadonlyItemComponent<IItemTemplate>(template);
         Check(ReferenceEquals(interfaceTemplate.Template, template), "An interface type argument is valid.");
         var derived = new HiddenGetterComponent(template);
-        Check(!derived.Serialized && ((ReadonlyItemComponent<ReferenceTemplate>)derived).Serialized,
-            "The original class is unsealed but its interface getter implementation is non-overridable.");
+        Check(
+            !derived.Serialized && ((ReadonlyItemComponent<ReferenceTemplate>)derived).Serialized,
+            "The original class is unsealed but its interface getter implementation is non-overridable."
+        );
     }
 
     private static void VerifyValueTemplates()
@@ -78,14 +80,23 @@ internal static class Program
         Check(typeof(ITogglableComponent).GetProperty("On").PropertyType == typeof(bool), "On is Boolean.");
         Check(typeof(ITogglableComponent).GetMethod("Toggle").ReturnType == typeof(void), "Toggle returns void.");
         Check(typeof(ITogglableComponent).GetMethod("ToggleSilent").ReturnType == typeof(void), "ToggleSilent returns void.");
-        Check(typeof(ITogglableComponentContainer).GetProperty("Togglable").PropertyType == typeof(ITogglableComponent), "Nongeneric container property.");
-        Check(typeof(ITogglableComponentContainer<>).GetProperty("Togglable").PropertyType.IsGenericParameter, "Generic container hides with its exact type parameter.");
+        Check(
+            typeof(ITogglableComponentContainer).GetProperty("Togglable").PropertyType == typeof(ITogglableComponent),
+            "Nongeneric container property."
+        );
+        Check(
+            typeof(ITogglableComponentContainer<>).GetProperty("Togglable").PropertyType.IsGenericParameter,
+            "Generic container hides with its exact type parameter."
+        );
         try
         {
             definition.MakeGenericType(typeof(string));
             throw new InvalidOperationException("Invalid template generic constraint was not enforced.");
         }
-        catch (ArgumentException) { _checks++; }
+        catch (ArgumentException)
+        {
+            _checks++;
+        }
     }
 
     private static void CheckGenericConstraint(Type definition, Type constraint, string name)
@@ -114,32 +125,53 @@ internal static class Program
     private static void Check(bool condition, string message)
     {
         _checks++;
-        if (!condition) throw new InvalidOperationException(message);
+        if (!condition)
+            throw new InvalidOperationException(message);
     }
 
-    private sealed class ReferenceTemplate : IItemTemplate { public int Value; }
-    private struct ValueTemplate : IItemTemplate { public int Value; public string Text; }
+    private sealed class ReferenceTemplate : IItemTemplate
+    {
+        public int Value;
+    }
+
+    private struct ValueTemplate : IItemTemplate
+    {
+        public int Value;
+        public string Text;
+    }
+
     private sealed class HiddenGetterComponent : ReadonlyItemComponent<ReferenceTemplate>
     {
-        internal HiddenGetterComponent(ReferenceTemplate template) : base(template) { }
+        internal HiddenGetterComponent(ReferenceTemplate template)
+            : base(template) { }
+
         public new bool Serialized => false;
     }
+
     // These verifier fixtures exercise interface usability; their bodies are
     // test code and are not claimed as recovered game implementations.
     private sealed class ToggleFixture : ITogglableComponent
     {
         public bool Serialized => true;
         public bool On { get; private set; }
+
         public void Toggle() => On = !On;
+
         public void ToggleSilent() => On = !On;
     }
+
     private sealed class HolderFixture : ITogglableComponentContainer<ToggleFixture>
     {
-        internal HolderFixture(ToggleFixture toggle) { Togglable = toggle; }
+        internal HolderFixture(ToggleFixture toggle)
+        {
+            Togglable = toggle;
+        }
+
         public ToggleFixture Togglable { get; }
         ITogglableComponent ITogglableComponentContainer.Togglable => Togglable;
         public bool Serialized => true;
     }
+
     private sealed class RelativeFixture : IRelativeComponent
     {
         public float RelativeValue => 0.25f;

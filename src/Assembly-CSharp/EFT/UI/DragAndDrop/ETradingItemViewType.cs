@@ -9,8 +9,9 @@ namespace EFT.UI.DragAndDrop;
 [Token(Token = "0x2003F10")]
 public enum ETradingItemViewType
 {
-	[Token(Token = "0x4014682")]
-	Person,
-	[Token(Token = "0x4014683")]
-	TradingTable
+    [Token(Token = "0x4014682")]
+    Person,
+
+    [Token(Token = "0x4014683")]
+    TradingTable,
 }

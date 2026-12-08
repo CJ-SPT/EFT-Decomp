@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.HealthSystem;
 
 [Token(Token = "0x2002CB7")]
-public interface ISandingScreen : IHealthEffect
-{
-}
+public interface ISandingScreen : IHealthEffect { }

@@ -9,12 +9,15 @@ namespace EFT;
 [Token(Token = "0x2001B20")]
 public enum ETripwirePlanState
 {
-	[Token(Token = "0x4009E0D")]
-	None,
-	[Token(Token = "0x4009E0E")]
-	FirstPlant,
-	[Token(Token = "0x4009E0F")]
-	SecondPlant,
-	[Token(Token = "0x4009E10")]
-	Planned
+    [Token(Token = "0x4009E0D")]
+    None,
+
+    [Token(Token = "0x4009E0E")]
+    FirstPlant,
+
+    [Token(Token = "0x4009E0F")]
+    SecondPlant,
+
+    [Token(Token = "0x4009E10")]
+    Planned,
 }

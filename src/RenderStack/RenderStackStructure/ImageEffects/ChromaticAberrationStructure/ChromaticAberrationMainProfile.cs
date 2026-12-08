@@ -14,99 +14,84 @@ namespace RenderStackStructure.ImageEffects.ChromaticAberrationStructure;
 [CreateAssetMenu(menuName = "RenderStack/Image Effects/Chromatic Aberration Main")]
 public class ChromaticAberrationMainProfile : ImageEffectProfile<ChromaticAberrationMain>
 {
-	[Token(Token = "0x40005E0")]
-	[FieldOffset(Offset = "0x28")]
-	[SerializeField]
-	private Shader _shader;
+    [Token(Token = "0x40005E0")]
+    [FieldOffset(Offset = "0x28")]
+    [SerializeField]
+    private Shader _shader;
 
-	[Token(Token = "0x40005E1")]
-	[FieldOffset(Offset = "0x30")]
-	[SerializeField]
-	[Range(0f, 0.03f)]
-	private float _shift;
+    [Token(Token = "0x40005E1")]
+    [FieldOffset(Offset = "0x30")]
+    [SerializeField]
+    [Range(0f, 0.03f)]
+    private float _shift;
 
-	[Token(Token = "0x40005E2")]
-	[FieldOffset(Offset = "0x34")]
-	[SerializeField]
-	private float _width;
+    [Token(Token = "0x40005E2")]
+    [FieldOffset(Offset = "0x34")]
+    [SerializeField]
+    private float _width;
 
-	[Token(Token = "0x40005E3")]
-	[FieldOffset(Offset = "0x38")]
-	[SerializeField]
-	[Range(1f, 6f)]
-	private int _aniso;
+    [Token(Token = "0x40005E3")]
+    [FieldOffset(Offset = "0x38")]
+    [SerializeField]
+    [Range(1f, 6f)]
+    private int _aniso;
 
-	[Token(Token = "0x40005E4")]
-	[FieldOffset(Offset = "0x3C")]
-	[SerializeField]
-	private bool _simple;
+    [Token(Token = "0x40005E4")]
+    [FieldOffset(Offset = "0x3C")]
+    [SerializeField]
+    private bool _simple;
 
-	[Token(Token = "0x1700023D")]
-	public Shader Shader
-	{
-		[Token(Token = "0x600052E")]
-		[Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600052E token=0x600052E RVA=0x7246A0");
-		}
-	}
+    [Token(Token = "0x1700023D")]
+    public Shader Shader
+    {
+        [Token(Token = "0x600052E")]
+        [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600052E token=0x600052E RVA=0x7246A0"); }
+    }
 
-	[Token(Token = "0x1700023E")]
-	public int Aniso
-	{
-		[Token(Token = "0x600052F")]
-		[Address(RVA = "0x871A70", Offset = "0x870470", VA = "0x180871A70")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600052F token=0x600052F RVA=0x871A70");
-		}
-	}
+    [Token(Token = "0x1700023E")]
+    public int Aniso
+    {
+        [Token(Token = "0x600052F")]
+        [Address(RVA = "0x871A70", Offset = "0x870470", VA = "0x180871A70")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600052F token=0x600052F RVA=0x871A70"); }
+    }
 
-	[Token(Token = "0x1700023F")]
-	public bool Simple
-	{
-		[Token(Token = "0x6000530")]
-		[Address(RVA = "0xBD7B00", Offset = "0xBD6500", VA = "0x180BD7B00")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000530 token=0x6000530 RVA=0xBD7B00");
-		}
-	}
+    [Token(Token = "0x1700023F")]
+    public bool Simple
+    {
+        [Token(Token = "0x6000530")]
+        [Address(RVA = "0xBD7B00", Offset = "0xBD6500", VA = "0x180BD7B00")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000530 token=0x6000530 RVA=0xBD7B00"); }
+    }
 
-	[Token(Token = "0x17000240")]
-	public float Shift
-	{
-		[Token(Token = "0x6000531")]
-		[Address(RVA = "0x8AF510", Offset = "0x8ADF10", VA = "0x1808AF510")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000531 token=0x6000531 RVA=0x8AF510");
-		}
-	}
+    [Token(Token = "0x17000240")]
+    public float Shift
+    {
+        [Token(Token = "0x6000531")]
+        [Address(RVA = "0x8AF510", Offset = "0x8ADF10", VA = "0x1808AF510")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000531 token=0x6000531 RVA=0x8AF510"); }
+    }
 
-	[Token(Token = "0x17000241")]
-	public float Width
-	{
-		[Token(Token = "0x6000532")]
-		[Address(RVA = "0xCE5970", Offset = "0xCE4370", VA = "0x180CE5970")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000532 token=0x6000532 RVA=0xCE5970");
-		}
-	}
+    [Token(Token = "0x17000241")]
+    public float Width
+    {
+        [Token(Token = "0x6000532")]
+        [Address(RVA = "0xCE5970", Offset = "0xCE4370", VA = "0x180CE5970")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000532 token=0x6000532 RVA=0xCE5970"); }
+    }
 
-	[Token(Token = "0x6000533")]
-	[Address(RVA = "0x4AA8280", Offset = "0x4AA6C80", VA = "0x184AA8280", Slot = "6")]
-	protected override ChromaticAberrationMain CreateInternal(ImageEffectContext context)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000533 token=0x6000533 RVA=0x4AA8280");
-	}
+    [Token(Token = "0x6000533")]
+    [Address(RVA = "0x4AA8280", Offset = "0x4AA6C80", VA = "0x184AA8280", Slot = "6")]
+    protected override ChromaticAberrationMain CreateInternal(ImageEffectContext context)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000533 token=0x6000533 RVA=0x4AA8280");
+    }
 
-	[Token(Token = "0x6000534")]
-	[Address(RVA = "0x4AA82E0", Offset = "0x4AA6CE0", VA = "0x184AA82E0")]
-	public ChromaticAberrationMainProfile()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000534 token=0x6000534 RVA=0x4AA82E0");
-	}
+    [Token(Token = "0x6000534")]
+    [Address(RVA = "0x4AA82E0", Offset = "0x4AA6CE0", VA = "0x184AA82E0")]
+    public ChromaticAberrationMainProfile()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000534 token=0x6000534 RVA=0x4AA82E0");
+    }
 }

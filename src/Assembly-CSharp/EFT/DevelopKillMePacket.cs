@@ -9,11 +9,11 @@ namespace EFT;
 [Token(Token = "0x2001AE9")]
 public struct DevelopKillMePacket
 {
-	[Token(Token = "0x4009D43")]
-	[FieldOffset(Offset = "0x0")]
-	public EBodyPartColliderType Part;
+    [Token(Token = "0x4009D43")]
+    [FieldOffset(Offset = "0x0")]
+    public EBodyPartColliderType Part;
 
-	[Token(Token = "0x4009D44")]
-	[FieldOffset(Offset = "0x4")]
-	public float Damage;
+    [Token(Token = "0x4009D44")]
+    [FieldOffset(Offset = "0x4")]
+    public float Damage;
 }

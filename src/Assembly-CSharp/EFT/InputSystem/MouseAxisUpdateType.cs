@@ -9,8 +9,9 @@ namespace EFT.InputSystem;
 [Token(Token = "0x2002312")]
 public enum MouseAxisUpdateType
 {
-	[Token(Token = "0x400C8F3")]
-	InputMethod,
-	[Token(Token = "0x400C8F4")]
-	MousePosition
+    [Token(Token = "0x400C8F3")]
+    InputMethod,
+
+    [Token(Token = "0x400C8F4")]
+    MousePosition,
 }

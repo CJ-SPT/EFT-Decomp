@@ -9,10 +9,10 @@ namespace EFT.Hideout;
 [Token(Token = "0x20025A3")]
 public interface IConsumerAreaBehaviour
 {
-	[Token(Token = "0x17002244")]
-	ResourceConsumer ResourceConsumer
-	{
-		[Token(Token = "0x600ECD8")]
-		get;
-	}
+    [Token(Token = "0x17002244")]
+    ResourceConsumer ResourceConsumer
+    {
+        [Token(Token = "0x600ECD8")]
+        get;
+    }
 }

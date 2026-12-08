@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.AnimatedInteractionsSubsystem.Models;
 
 [Token(Token = "0x20028E7")]
-public interface IGestureInteractionModel
-{
-}
+public interface IGestureInteractionModel { }

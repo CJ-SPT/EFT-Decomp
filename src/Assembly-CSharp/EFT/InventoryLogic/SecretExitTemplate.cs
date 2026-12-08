@@ -10,10 +10,10 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002F43")]
 public sealed class SecretExitTemplate : ItemTemplate
 {
-	[Token(Token = "0x6012187")]
-	[Address(RVA = "0x10B9FC0", Offset = "0x10B89C0", VA = "0x1810B9FC0")]
-	public SecretExitTemplate()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06012187 token=0x6012187 RVA=0x10B9FC0");
-	}
+    [Token(Token = "0x6012187")]
+    [Address(RVA = "0x10B9FC0", Offset = "0x10B89C0", VA = "0x1810B9FC0")]
+    public SecretExitTemplate()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06012187 token=0x6012187 RVA=0x10B9FC0");
+    }
 }

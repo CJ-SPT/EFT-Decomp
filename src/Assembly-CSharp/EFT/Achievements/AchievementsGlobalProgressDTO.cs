@@ -11,8 +11,8 @@ namespace EFT.Achievements;
 [Token(Token = "0x20042BE")]
 public struct AchievementsGlobalProgressDTO
 {
-	[Token(Token = "0x401588A")]
-	[FieldOffset(Offset = "0x0")]
-	[JsonProperty("elements")]
-	public Dictionary<MongoID, float> Data;
+    [Token(Token = "0x401588A")]
+    [FieldOffset(Offset = "0x0")]
+    [JsonProperty("elements")]
+    public Dictionary<MongoID, float> Data;
 }

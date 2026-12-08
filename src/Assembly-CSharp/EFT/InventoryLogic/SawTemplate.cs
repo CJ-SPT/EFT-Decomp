@@ -10,10 +10,10 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002F3D")]
 public sealed class SawTemplate : MachineGunTemplate
 {
-	[Token(Token = "0x6012165")]
-	[Address(RVA = "0x10E0680", Offset = "0x10DF080", VA = "0x1810E0680")]
-	public SawTemplate()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06012165 token=0x6012165 RVA=0x10E0680");
-	}
+    [Token(Token = "0x6012165")]
+    [Address(RVA = "0x10E0680", Offset = "0x10DF080", VA = "0x1810E0680")]
+    public SawTemplate()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06012165 token=0x6012165 RVA=0x10E0680");
+    }
 }

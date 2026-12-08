@@ -11,31 +11,39 @@ namespace EFT;
 [JsonConverter(typeof(EnumConverter<ETraderServiceType>))]
 public enum ETraderServiceType
 {
-	[Token(Token = "0x400A43E")]
-	[JsonProperty("None")]
-	None = -1,
-	[Token(Token = "0x400A43F")]
-	[JsonProperty("ExUsecLoyalty")]
-	ExUsecLoyalty,
-	[Token(Token = "0x400A440")]
-	[JsonProperty("ZryachiyAid")]
-	ZryachiyAid,
-	[Token(Token = "0x400A441")]
-	[JsonProperty("CultistsAid")]
-	CultistsAid,
-	[Token(Token = "0x400A442")]
-	[JsonProperty("BtrItemsDelivery")]
-	BtrItemsDelivery,
-	[Token(Token = "0x400A443")]
-	[JsonProperty("PlayerTaxi")]
-	PlayerTaxi,
-	[Token(Token = "0x400A444")]
-	[JsonProperty("BtrBotCover")]
-	BtrBotCover,
-	[Token(Token = "0x400A445")]
-	[JsonProperty("TransitItemsDelivery")]
-	TransitItemsDelivery,
-	[Token(Token = "0x400A446")]
-	[JsonProperty("StoryCardBarter")]
-	StoryCardBarter
+    [Token(Token = "0x400A43E")]
+    [JsonProperty("None")]
+    None = -1,
+
+    [Token(Token = "0x400A43F")]
+    [JsonProperty("ExUsecLoyalty")]
+    ExUsecLoyalty,
+
+    [Token(Token = "0x400A440")]
+    [JsonProperty("ZryachiyAid")]
+    ZryachiyAid,
+
+    [Token(Token = "0x400A441")]
+    [JsonProperty("CultistsAid")]
+    CultistsAid,
+
+    [Token(Token = "0x400A442")]
+    [JsonProperty("BtrItemsDelivery")]
+    BtrItemsDelivery,
+
+    [Token(Token = "0x400A443")]
+    [JsonProperty("PlayerTaxi")]
+    PlayerTaxi,
+
+    [Token(Token = "0x400A444")]
+    [JsonProperty("BtrBotCover")]
+    BtrBotCover,
+
+    [Token(Token = "0x400A445")]
+    [JsonProperty("TransitItemsDelivery")]
+    TransitItemsDelivery,
+
+    [Token(Token = "0x400A446")]
+    [JsonProperty("StoryCardBarter")]
+    StoryCardBarter,
 }

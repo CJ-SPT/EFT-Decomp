@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x20004E0")]
 public enum EEnemyPriority
 {
-	[Token(Token = "0x4001AD4")]
-	High,
-	[Token(Token = "0x4001AD5")]
-	Medium,
-	[Token(Token = "0x4001AD6")]
-	Low
+    [Token(Token = "0x4001AD4")]
+    High,
+
+    [Token(Token = "0x4001AD5")]
+    Medium,
+
+    [Token(Token = "0x4001AD6")]
+    Low,
 }

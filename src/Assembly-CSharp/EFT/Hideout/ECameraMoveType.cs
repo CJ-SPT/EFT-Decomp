@@ -9,8 +9,9 @@ namespace EFT.Hideout;
 [Token(Token = "0x2002687")]
 public enum ECameraMoveType
 {
-	[Token(Token = "0x400D7C4")]
-	FreeSpace,
-	[Token(Token = "0x400D7C5")]
-	Rail
+    [Token(Token = "0x400D7C4")]
+    FreeSpace,
+
+    [Token(Token = "0x400D7C5")]
+    Rail,
 }

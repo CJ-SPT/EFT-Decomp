@@ -9,10 +9,12 @@ namespace EFT;
 [Token(Token = "0x2001AFD")]
 public enum EUpdateQueue
 {
-	[Token(Token = "0x4009DB1")]
-	Update,
-	[Token(Token = "0x4009DB2")]
-	FixedUpdate,
-	[Token(Token = "0x4009DB3")]
-	None
+    [Token(Token = "0x4009DB1")]
+    Update,
+
+    [Token(Token = "0x4009DB2")]
+    FixedUpdate,
+
+    [Token(Token = "0x4009DB3")]
+    None,
 }

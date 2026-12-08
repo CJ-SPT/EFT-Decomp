@@ -9,12 +9,12 @@ namespace Audio;
 [Token(Token = "0x20010C1")]
 public interface IAudioLogger
 {
-	[Token(Token = "0x6006EA0")]
-	void Log(EAudioLogLevel level, string message);
+    [Token(Token = "0x6006EA0")]
+    void Log(EAudioLogLevel level, string message);
 
-	[Token(Token = "0x6006EA1")]
-	void SetLogLevel(EAudioLogLevel levelMask);
+    [Token(Token = "0x6006EA1")]
+    void SetLogLevel(EAudioLogLevel levelMask);
 
-	[Token(Token = "0x6006EA2")]
-	EAudioLogLevel GetCurrentLogLevelMask();
+    [Token(Token = "0x6006EA2")]
+    EAudioLogLevel GetCurrentLogLevelMask();
 }

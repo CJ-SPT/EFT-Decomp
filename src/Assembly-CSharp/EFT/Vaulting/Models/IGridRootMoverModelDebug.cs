@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.Vaulting.Models;
 
 [Token(Token = "0x20028A6")]
-public interface IGridRootMoverModelDebug : IGridRootMoverModel
-{
-}
+public interface IGridRootMoverModelDebug : IGridRootMoverModel { }

@@ -10,14 +10,14 @@ namespace Comfort.Common;
 [Token(Token = "0x200000C")]
 public sealed class VersionAttribute : Attribute
 {
-	[Token(Token = "0x4000011")]
-	[FieldOffset(Offset = "0x10")]
-	public readonly string Id;
+    [Token(Token = "0x4000011")]
+    [FieldOffset(Offset = "0x10")]
+    public readonly string Id;
 
-	[Token(Token = "0x600004C")]
-	[Address(RVA = "0x700780", Offset = "0x6FF180", VA = "0x180700780")]
-	public VersionAttribute(string id)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600004C token=0x600004C RVA=0x700780");
-	}
+    [Token(Token = "0x600004C")]
+    [Address(RVA = "0x700780", Offset = "0x6FF180", VA = "0x180700780")]
+    public VersionAttribute(string id)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600004C token=0x600004C RVA=0x700780");
+    }
 }

@@ -15,40 +15,40 @@ namespace Audio.AmbientSubsystem.AmbientSplineEmitter;
 [BurstCompile]
 internal struct DistanceJob : IJobParallelFor
 {
-	[Token(Token = "0x4007181")]
-	[FieldOffset(Offset = "0x0")]
-	[ReadOnly]
-	public Vector3 listenerPos;
+    [Token(Token = "0x4007181")]
+    [FieldOffset(Offset = "0x0")]
+    [ReadOnly]
+    public Vector3 listenerPos;
 
-	[Token(Token = "0x4007182")]
-	[FieldOffset(Offset = "0x10")]
-	[ReadOnly]
-	public NativeArray<Vector3> lineStarts;
+    [Token(Token = "0x4007182")]
+    [FieldOffset(Offset = "0x10")]
+    [ReadOnly]
+    public NativeArray<Vector3> lineStarts;
 
-	[Token(Token = "0x4007183")]
-	[FieldOffset(Offset = "0x20")]
-	[ReadOnly]
-	public NativeArray<Vector3> lineEnds;
+    [Token(Token = "0x4007183")]
+    [FieldOffset(Offset = "0x20")]
+    [ReadOnly]
+    public NativeArray<Vector3> lineEnds;
 
-	[Token(Token = "0x4007184")]
-	[FieldOffset(Offset = "0x30")]
-	[ReadOnly]
-	public bool projectToXZ;
+    [Token(Token = "0x4007184")]
+    [FieldOffset(Offset = "0x30")]
+    [ReadOnly]
+    public bool projectToXZ;
 
-	[Token(Token = "0x4007185")]
-	[FieldOffset(Offset = "0x38")]
-	[WriteOnly]
-	public NativeArray<Vector3> calculatedClosestPoints;
+    [Token(Token = "0x4007185")]
+    [FieldOffset(Offset = "0x38")]
+    [WriteOnly]
+    public NativeArray<Vector3> calculatedClosestPoints;
 
-	[Token(Token = "0x4007186")]
-	[FieldOffset(Offset = "0x48")]
-	[WriteOnly]
-	public NativeArray<double> calculatedSqrDistances;
+    [Token(Token = "0x4007186")]
+    [FieldOffset(Offset = "0x48")]
+    [WriteOnly]
+    public NativeArray<double> calculatedSqrDistances;
 
-	[Token(Token = "0x60079E4")]
-	[Address(RVA = "0x2261220", Offset = "0x225FC20", VA = "0x182261220", Slot = "4")]
-	public void Execute(int index)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060079E4 token=0x60079E4 RVA=0x2261220");
-	}
+    [Token(Token = "0x60079E4")]
+    [Address(RVA = "0x2261220", Offset = "0x225FC20", VA = "0x182261220", Slot = "4")]
+    public void Execute(int index)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060079E4 token=0x60079E4 RVA=0x2261220");
+    }
 }

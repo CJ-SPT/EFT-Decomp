@@ -7,14 +7,15 @@ using Il2CppDummyDll;
 namespace EFT;
 
 [Token(Token = "0x2001C9E")]
-public interface INestable<T> where T : INestable<T>
+public interface INestable<T>
+    where T : INestable<T>
 {
-	[Token(Token = "0x17001C60")]
-	INestable<T> Nested
-	{
-		[Token(Token = "0x600BD7C")]
-		get;
-		[Token(Token = "0x600BD7D")]
-		set;
-	}
+    [Token(Token = "0x17001C60")]
+    INestable<T> Nested
+    {
+        [Token(Token = "0x600BD7C")]
+        get;
+        [Token(Token = "0x600BD7D")]
+        set;
+    }
 }

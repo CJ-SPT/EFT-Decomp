@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x200081F")]
 public enum EnvironmentType
 {
-	[Token(Token = "0x4002F74")]
-	Outdoor,
-	[Token(Token = "0x4002F75")]
-	Indoor
+    [Token(Token = "0x4002F74")]
+    Outdoor,
+
+    [Token(Token = "0x4002F75")]
+    Indoor,
 }

@@ -9,14 +9,14 @@ using UnityEngine;
 [Token(Token = "0x20000A4")]
 public class TOD_MaxAttribute : PropertyAttribute
 {
-	[Token(Token = "0x4000338")]
-	[FieldOffset(Offset = "0x18")]
-	public float max;
+    [Token(Token = "0x4000338")]
+    [FieldOffset(Offset = "0x18")]
+    public float max;
 
-	[Token(Token = "0x60003DF")]
-	[Address(RVA = "0x6F74A0", Offset = "0x6F5EA0", VA = "0x1806F74A0")]
-	public TOD_MaxAttribute(float max)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003DF token=0x60003DF RVA=0x6F74A0");
-	}
+    [Token(Token = "0x60003DF")]
+    [Address(RVA = "0x6F74A0", Offset = "0x6F5EA0", VA = "0x1806F74A0")]
+    public TOD_MaxAttribute(float max)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003DF token=0x60003DF RVA=0x6F74A0");
+    }
 }

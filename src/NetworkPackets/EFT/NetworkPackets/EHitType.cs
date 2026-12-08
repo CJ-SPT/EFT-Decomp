@@ -9,18 +9,24 @@ namespace EFT.NetworkPackets;
 [Token(Token = "0x200000F")]
 public enum EHitType
 {
-	[Token(Token = "0x4000050")]
-	Default,
-	[Token(Token = "0x4000051")]
-	Lamp,
-	[Token(Token = "0x4000052")]
-	Window,
-	[Token(Token = "0x4000053")]
-	Btr,
-	[Token(Token = "0x4000054")]
-	Tripwire,
-	[Token(Token = "0x4000055")]
-	Event,
-	[Token(Token = "0x4000056")]
-	QuestObject
+    [Token(Token = "0x4000050")]
+    Default,
+
+    [Token(Token = "0x4000051")]
+    Lamp,
+
+    [Token(Token = "0x4000052")]
+    Window,
+
+    [Token(Token = "0x4000053")]
+    Btr,
+
+    [Token(Token = "0x4000054")]
+    Tripwire,
+
+    [Token(Token = "0x4000055")]
+    Event,
+
+    [Token(Token = "0x4000056")]
+    QuestObject,
 }

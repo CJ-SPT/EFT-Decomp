@@ -9,8 +9,9 @@ namespace GPUInstancer;
 [Token(Token = "0x200133C")]
 public enum GPUIOcclusionCullingType
 {
-	[Token(Token = "0x4007631")]
-	Default,
-	[Token(Token = "0x4007632")]
-	CopyTexture
+    [Token(Token = "0x4007631")]
+    Default,
+
+    [Token(Token = "0x4007632")]
+    CopyTexture,
 }

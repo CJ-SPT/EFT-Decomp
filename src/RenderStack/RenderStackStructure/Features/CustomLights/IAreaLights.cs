@@ -10,6 +10,6 @@ namespace RenderStackStructure.Features.CustomLights;
 [Token(Token = "0x2000335")]
 public interface IAreaLights : IRenderStackObjectHost<AreaLight>, IRenderStackObjectHost, IFeature
 {
-	[Token(Token = "0x6001580")]
-	void SetInstancing(bool enabled);
+    [Token(Token = "0x6001580")]
+    void SetInstancing(bool enabled);
 }

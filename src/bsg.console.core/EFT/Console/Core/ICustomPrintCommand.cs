@@ -9,6 +9,6 @@ namespace EFT.Console.Core;
 [Token(Token = "0x2000043")]
 public interface ICustomPrintCommand
 {
-	[Token(Token = "0x6000118")]
-	string PrintCommand();
+    [Token(Token = "0x6000118")]
+    string PrintCommand();
 }

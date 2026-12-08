@@ -10,7 +10,7 @@ namespace Mirror;
 [Token(Token = "0x20013AA")]
 public static class Reader<T>
 {
-	[Token(Token = "0x40078A4")]
-	[FieldOffset(Offset = "0x0")]
-	public static Func<NetworkReader, T> read;
+    [Token(Token = "0x40078A4")]
+    [FieldOffset(Offset = "0x0")]
+    public static Func<NetworkReader, T> read;
 }

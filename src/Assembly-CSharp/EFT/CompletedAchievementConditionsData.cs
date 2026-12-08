@@ -9,7 +9,7 @@ namespace EFT;
 [Token(Token = "0x2001CAD")]
 public struct CompletedAchievementConditionsData
 {
-	[Token(Token = "0x400A77C")]
-	[FieldOffset(Offset = "0x0")]
-	public AchievementConditionValueChangedData[] Data;
+    [Token(Token = "0x400A77C")]
+    [FieldOffset(Offset = "0x0")]
+    public AchievementConditionValueChangedData[] Data;
 }

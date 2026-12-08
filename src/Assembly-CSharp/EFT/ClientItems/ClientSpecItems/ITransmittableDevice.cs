@@ -9,6 +9,6 @@ namespace EFT.ClientItems.ClientSpecItems;
 [Token(Token = "0x2002308")]
 public interface ITransmittableDevice
 {
-	[Token(Token = "0x600E024")]
-	bool TryToTransmitSignal();
+    [Token(Token = "0x600E024")]
+    bool TryToTransmitSignal();
 }

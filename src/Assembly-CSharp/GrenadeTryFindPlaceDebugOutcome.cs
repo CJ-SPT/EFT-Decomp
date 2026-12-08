@@ -7,12 +7,15 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000687")]
 public enum GrenadeTryFindPlaceDebugOutcome
 {
-	[Token(Token = "0x40027AF")]
-	AcceptedThrowPoint,
-	[Token(Token = "0x40027B0")]
-	NavMeshSampleFailed,
-	[Token(Token = "0x40027B1")]
-	OutsideZoneOabb,
-	[Token(Token = "0x40027B2")]
-	LinecastBlocked
+    [Token(Token = "0x40027AF")]
+    AcceptedThrowPoint,
+
+    [Token(Token = "0x40027B0")]
+    NavMeshSampleFailed,
+
+    [Token(Token = "0x40027B1")]
+    OutsideZoneOabb,
+
+    [Token(Token = "0x40027B2")]
+    LinecastBlocked,
 }

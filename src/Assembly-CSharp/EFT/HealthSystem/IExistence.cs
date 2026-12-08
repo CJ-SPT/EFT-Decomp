@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.HealthSystem;
 
 [Token(Token = "0x2002CAC")]
-public interface IExistence : IHealthEffect, IDesirable
-{
-}
+public interface IExistence : IHealthEffect, IDesirable { }

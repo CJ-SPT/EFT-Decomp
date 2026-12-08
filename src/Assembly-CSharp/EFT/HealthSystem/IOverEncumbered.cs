@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.HealthSystem;
 
 [Token(Token = "0x2002CBD")]
-public interface IOverEncumbered : IHealthEffect, IEffectTriggersUIPanel
-{
-}
+public interface IOverEncumbered : IHealthEffect, IEffectTriggersUIPanel { }

@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x20000AE")]
 public enum TOD_ColorRangeType
 {
-	[Token(Token = "0x400037D")]
-	Auto,
-	[Token(Token = "0x400037E")]
-	HDR,
-	[Token(Token = "0x400037F")]
-	LDR
+    [Token(Token = "0x400037D")]
+    Auto,
+
+    [Token(Token = "0x400037E")]
+    HDR,
+
+    [Token(Token = "0x400037F")]
+    LDR,
 }

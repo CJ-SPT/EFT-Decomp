@@ -9,8 +9,9 @@ namespace RenderStackStructure.ImageEffects.DepthOfFieldStructure;
 [Token(Token = "0x20000A4")]
 public enum EBlurType
 {
-	[Token(Token = "0x400052C")]
-	DiscBlur,
-	[Token(Token = "0x400052D")]
-	DX11
+    [Token(Token = "0x400052C")]
+    DiscBlur,
+
+    [Token(Token = "0x400052D")]
+    DX11,
 }

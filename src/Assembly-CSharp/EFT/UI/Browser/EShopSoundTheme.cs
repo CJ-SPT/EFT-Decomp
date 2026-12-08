@@ -9,11 +9,13 @@ namespace EFT.UI.Browser;
 [Token(Token = "0x2003F70")]
 public enum EShopSoundTheme
 {
-	[Token(Token = "0x4014929")]
-	Unknown,
-	[Token(Token = "0x401492A")]
-	Common,
-	[Token(Token = "0x401492B")]
-	[JsonEnumName("CurrencySound")]
-	CurrencySound
+    [Token(Token = "0x4014929")]
+    Unknown,
+
+    [Token(Token = "0x401492A")]
+    Common,
+
+    [Token(Token = "0x401492B")]
+    [JsonEnumName("CurrencySound")]
+    CurrencySound,
 }

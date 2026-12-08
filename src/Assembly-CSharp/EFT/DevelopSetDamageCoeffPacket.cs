@@ -9,7 +9,7 @@ namespace EFT;
 [Token(Token = "0x2001ADE")]
 public struct DevelopSetDamageCoeffPacket
 {
-	[Token(Token = "0x4009D37")]
-	[FieldOffset(Offset = "0x0")]
-	public float Value;
+    [Token(Token = "0x4009D37")]
+    [FieldOffset(Offset = "0x0")]
+    public float Value;
 }

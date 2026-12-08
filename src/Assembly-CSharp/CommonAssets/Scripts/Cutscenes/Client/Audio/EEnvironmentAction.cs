@@ -9,10 +9,12 @@ namespace CommonAssets.Scripts.Cutscenes.Client.Audio;
 [Token(Token = "0x20015F7")]
 public enum EEnvironmentAction
 {
-	[Token(Token = "0x40083DE")]
-	SwitchToIndoor,
-	[Token(Token = "0x40083DF")]
-	SwitchToOutdoor,
-	[Token(Token = "0x40083E0")]
-	Reset
+    [Token(Token = "0x40083DE")]
+    SwitchToIndoor,
+
+    [Token(Token = "0x40083DF")]
+    SwitchToOutdoor,
+
+    [Token(Token = "0x40083E0")]
+    Reset,
 }

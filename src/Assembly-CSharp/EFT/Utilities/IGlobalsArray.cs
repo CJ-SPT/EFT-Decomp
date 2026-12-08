@@ -10,6 +10,6 @@ namespace EFT.Utilities;
 [Token(Token = "0x20027AD")]
 public interface IGlobalsArray
 {
-	[Token(Token = "0x600F810")]
-	void Deserialize(JArray jToken);
+    [Token(Token = "0x600F810")]
+    void Deserialize(JArray jToken);
 }

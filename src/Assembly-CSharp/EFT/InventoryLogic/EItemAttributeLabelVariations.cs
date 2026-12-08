@@ -9,8 +9,9 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2003009")]
 public enum EItemAttributeLabelVariations
 {
-	[Token(Token = "0x400FC43")]
-	None,
-	[Token(Token = "0x400FC44")]
-	Colored
+    [Token(Token = "0x400FC43")]
+    None,
+
+    [Token(Token = "0x400FC44")]
+    Colored,
 }

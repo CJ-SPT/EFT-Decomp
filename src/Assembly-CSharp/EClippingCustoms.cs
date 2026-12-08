@@ -9,14 +9,18 @@ using Il2CppDummyDll;
 [Flags]
 public enum EClippingCustoms : byte
 {
-	[Token(Token = "0x40046DC")]
-	FaceCover = 1,
-	[Token(Token = "0x40046DD")]
-	Visor = 2,
-	[Token(Token = "0x40046DE")]
-	Hat = 4,
-	[Token(Token = "0x40046DF")]
-	Headphones = 8,
-	[Token(Token = "0x40046E0")]
-	Helmet = 0x10
+    [Token(Token = "0x40046DC")]
+    FaceCover = 1,
+
+    [Token(Token = "0x40046DD")]
+    Visor = 2,
+
+    [Token(Token = "0x40046DE")]
+    Hat = 4,
+
+    [Token(Token = "0x40046DF")]
+    Headphones = 8,
+
+    [Token(Token = "0x40046E0")]
+    Helmet = 0x10,
 }

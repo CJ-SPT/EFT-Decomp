@@ -10,10 +10,10 @@ using JetBrains.Annotations;
 [Token(Token = "0x200059D")]
 public class FollowerGluharScoutSubTactic : BotSubTactic
 {
-	[Token(Token = "0x60029CE")]
-	[Address(RVA = "0x700780", Offset = "0x6FF180", VA = "0x180700780")]
-	public FollowerGluharScoutSubTactic([NotNull] BotOwner owner)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060029CE token=0x60029CE RVA=0x700780");
-	}
+    [Token(Token = "0x60029CE")]
+    [Address(RVA = "0x700780", Offset = "0x6FF180", VA = "0x180700780")]
+    public FollowerGluharScoutSubTactic([NotNull] BotOwner owner)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060029CE token=0x60029CE RVA=0x700780");
+    }
 }

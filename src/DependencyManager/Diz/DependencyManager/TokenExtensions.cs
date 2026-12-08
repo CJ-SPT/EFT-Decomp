@@ -11,9 +11,10 @@ namespace Diz.DependencyManager;
 [Token(Token = "0x2000012")]
 public static class TokenExtensions
 {
-	[Token(Token = "0x600003B")]
-	public static void Release<T>(this IEnumerable<DependencyGraph<T>.Token> tokens) where T : ILoadable
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600003B token=0x600003B RVA=unavailable");
-	}
+    [Token(Token = "0x600003B")]
+    public static void Release<T>(this IEnumerable<DependencyGraph<T>.Token> tokens)
+        where T : ILoadable
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600003B token=0x600003B RVA=unavailable");
+    }
 }

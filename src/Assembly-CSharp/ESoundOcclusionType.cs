@@ -7,12 +7,15 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000B20")]
 public enum ESoundOcclusionType
 {
-	[Token(Token = "0x4004307")]
-	None,
-	[Token(Token = "0x4004308")]
-	Propagation,
-	[Token(Token = "0x4004309")]
-	Obstruction,
-	[Token(Token = "0x400430A")]
-	FullOcclusion
+    [Token(Token = "0x4004307")]
+    None,
+
+    [Token(Token = "0x4004308")]
+    Propagation,
+
+    [Token(Token = "0x4004309")]
+    Obstruction,
+
+    [Token(Token = "0x400430A")]
+    FullOcclusion,
 }

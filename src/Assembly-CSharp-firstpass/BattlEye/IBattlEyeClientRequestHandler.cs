@@ -9,9 +9,9 @@ namespace BattlEye;
 [Token(Token = "0x2000085")]
 public interface IBattlEyeClientRequestHandler
 {
-	[Token(Token = "0x6000224")]
-	void OnRequestRestart(BEClient.ERestartReason reason);
+    [Token(Token = "0x6000224")]
+    void OnRequestRestart(BEClient.ERestartReason reason);
 
-	[Token(Token = "0x6000225")]
-	void OnSendPacket(byte[] bePacket, int packetOffset, int packetLength);
+    [Token(Token = "0x6000225")]
+    void OnSendPacket(byte[] bePacket, int packetOffset, int packetLength);
 }

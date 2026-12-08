@@ -9,10 +9,12 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002D4A")]
 public enum EArmorType
 {
-	[Token(Token = "0x400F456")]
-	None,
-	[Token(Token = "0x400F457")]
-	Light,
-	[Token(Token = "0x400F458")]
-	Heavy
+    [Token(Token = "0x400F456")]
+    None,
+
+    [Token(Token = "0x400F457")]
+    Light,
+
+    [Token(Token = "0x400F458")]
+    Heavy,
 }

@@ -11,16 +11,21 @@ namespace CommonAssets.Scripts.Audio.RadioSystem;
 [Token(Token = "0x2001613")]
 public enum EBroadcastItemType : byte
 {
-	[Token(Token = "0x4008480")]
-	None,
-	[Token(Token = "0x4008481")]
-	Music,
-	[Token(Token = "0x4008482")]
-	Jingle,
-	[Token(Token = "0x4008483")]
-	Ad,
-	[Token(Token = "0x4008484")]
-	Show,
-	[Token(Token = "0x4008485")]
-	SFX
+    [Token(Token = "0x4008480")]
+    None,
+
+    [Token(Token = "0x4008481")]
+    Music,
+
+    [Token(Token = "0x4008482")]
+    Jingle,
+
+    [Token(Token = "0x4008483")]
+    Ad,
+
+    [Token(Token = "0x4008484")]
+    Show,
+
+    [Token(Token = "0x4008485")]
+    SFX,
 }

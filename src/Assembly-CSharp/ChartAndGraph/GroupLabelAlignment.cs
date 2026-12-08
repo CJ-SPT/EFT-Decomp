@@ -9,8 +9,9 @@ namespace ChartAndGraph;
 [Token(Token = "0x2001695")]
 public enum GroupLabelAlignment
 {
-	[Token(Token = "0x4008743")]
-	Center,
-	[Token(Token = "0x4008744")]
-	AlternateSides
+    [Token(Token = "0x4008743")]
+    Center,
+
+    [Token(Token = "0x4008744")]
+    AlternateSides,
 }

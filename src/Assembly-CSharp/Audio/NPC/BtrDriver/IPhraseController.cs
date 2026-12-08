@@ -10,6 +10,6 @@ namespace Audio.NPC.BtrDriver;
 [Token(Token = "0x2001117")]
 public interface IPhraseController : IDisposable
 {
-	[Token(Token = "0x60070A8")]
-	void ManualUpdate(float dt = 0f);
+    [Token(Token = "0x60070A8")]
+    void ManualUpdate(float dt = 0f);
 }

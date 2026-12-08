@@ -9,6 +9,6 @@ namespace AnimationSystem.RootMotionTable;
 [Token(Token = "0x2000010")]
 public interface IParametersCache
 {
-	[Token(Token = "0x600006D")]
-	float GetParameter(int nameHash);
+    [Token(Token = "0x600006D")]
+    float GetParameter(int nameHash);
 }

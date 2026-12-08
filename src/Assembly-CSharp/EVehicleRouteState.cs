@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x200085B")]
 public enum EVehicleRouteState : byte
 {
-	[Token(Token = "0x400304B")]
-	OnRoute,
-	[Token(Token = "0x400304C")]
-	OnDepot
+    [Token(Token = "0x400304B")]
+    OnRoute,
+
+    [Token(Token = "0x400304C")]
+    OnDepot,
 }

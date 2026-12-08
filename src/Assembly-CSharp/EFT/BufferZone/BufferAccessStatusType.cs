@@ -9,14 +9,18 @@ namespace EFT.BufferZone;
 [Token(Token = "0x20034DD")]
 public enum BufferAccessStatusType
 {
-	[Token(Token = "0x4010EB9")]
-	None,
-	[Token(Token = "0x4010EBA")]
-	Available,
-	[Token(Token = "0x4010EBB")]
-	UnavailableByTime,
-	[Token(Token = "0x4010EBC")]
-	UnavailableByAccess,
-	[Token(Token = "0x4010EBD")]
-	UnavailableGlobaly
+    [Token(Token = "0x4010EB9")]
+    None,
+
+    [Token(Token = "0x4010EBA")]
+    Available,
+
+    [Token(Token = "0x4010EBB")]
+    UnavailableByTime,
+
+    [Token(Token = "0x4010EBC")]
+    UnavailableByAccess,
+
+    [Token(Token = "0x4010EBD")]
+    UnavailableGlobaly,
 }

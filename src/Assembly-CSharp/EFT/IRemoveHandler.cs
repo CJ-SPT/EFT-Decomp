@@ -10,6 +10,6 @@ namespace EFT;
 [Token(Token = "0x2001913")]
 public interface IRemoveHandler : IItemRelatedView
 {
-	[Token(Token = "0x6009F4E")]
-	void OnItemRemoved(RemoveItemEventArgs obj);
+    [Token(Token = "0x6009F4E")]
+    void OnItemRemoved(RemoveItemEventArgs obj);
 }

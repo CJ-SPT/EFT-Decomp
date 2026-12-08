@@ -11,9 +11,9 @@ namespace Diz.Utils;
 [Token(Token = "0x2000018")]
 public static class EnumerableExtensions
 {
-	[Token(Token = "0x6000064")]
-	public static int IndexOf<T>(this IEnumerable<T> enumerable, T value)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000064 token=0x6000064 RVA=unavailable");
-	}
+    [Token(Token = "0x6000064")]
+    public static int IndexOf<T>(this IEnumerable<T> enumerable, T value)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000064 token=0x6000064 RVA=unavailable");
+    }
 }

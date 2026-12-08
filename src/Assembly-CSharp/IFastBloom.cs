@@ -7,16 +7,16 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000A40")]
 public interface IFastBloom
 {
-	[Token(Token = "0x17000B5A")]
-	bool IsEnabled
-	{
-		[Token(Token = "0x60048D6")]
-		get;
-	}
+    [Token(Token = "0x17000B5A")]
+    bool IsEnabled
+    {
+        [Token(Token = "0x60048D6")]
+        get;
+    }
 
-	[Token(Token = "0x60048D7")]
-	void Initialize();
+    [Token(Token = "0x60048D7")]
+    void Initialize();
 
-	[Token(Token = "0x60048D8")]
-	void Configure(IFastBloomSettings settings);
+    [Token(Token = "0x60048D8")]
+    void Configure(IFastBloomSettings settings);
 }

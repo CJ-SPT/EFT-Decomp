@@ -10,30 +10,30 @@ namespace Comfort.Net;
 [Token(Token = "0x2000015")]
 public interface IPeer
 {
-	[Token(Token = "0x17000015")]
-	Status Status
-	{
-		[Token(Token = "0x6000054")]
-		get;
-	}
+    [Token(Token = "0x17000015")]
+    Status Status
+    {
+        [Token(Token = "0x6000054")]
+        get;
+    }
 
-	[Token(Token = "0x17000016")]
-	ErrorCode ErrorCode
-	{
-		[Token(Token = "0x6000057")]
-		get;
-	}
+    [Token(Token = "0x17000016")]
+    ErrorCode ErrorCode
+    {
+        [Token(Token = "0x6000057")]
+        get;
+    }
 
-	[Token(Token = "0x17000017")]
-	bool ConnectionCached
-	{
-		[Token(Token = "0x6000058")]
-		get;
-	}
+    [Token(Token = "0x17000017")]
+    bool ConnectionCached
+    {
+        [Token(Token = "0x6000058")]
+        get;
+    }
 
-	[Token(Token = "0x14000006")]
-	event Action<StatusChangedEventArgs> StatusChangedEvent;
+    [Token(Token = "0x14000006")]
+    event Action<StatusChangedEventArgs> StatusChangedEvent;
 
-	[Token(Token = "0x6000059")]
-	void Destroy();
+    [Token(Token = "0x6000059")]
+    void Destroy();
 }

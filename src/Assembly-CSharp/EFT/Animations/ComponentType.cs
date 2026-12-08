@@ -9,10 +9,12 @@ namespace EFT.Animations;
 [Token(Token = "0x20029A2")]
 public enum ComponentType
 {
-	[Token(Token = "0x400E646")]
-	X,
-	[Token(Token = "0x400E647")]
-	Y,
-	[Token(Token = "0x400E648")]
-	Z
+    [Token(Token = "0x400E646")]
+    X,
+
+    [Token(Token = "0x400E647")]
+    Y,
+
+    [Token(Token = "0x400E648")]
+    Z,
 }

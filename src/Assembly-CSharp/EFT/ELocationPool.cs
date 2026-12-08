@@ -9,8 +9,9 @@ namespace EFT;
 [Token(Token = "0x20018B4")]
 public enum ELocationPool
 {
-	[Token(Token = "0x40092D1")]
-	Common,
-	[Token(Token = "0x40092D2")]
-	Seasonal
+    [Token(Token = "0x40092D1")]
+    Common,
+
+    [Token(Token = "0x40092D2")]
+    Seasonal,
 }

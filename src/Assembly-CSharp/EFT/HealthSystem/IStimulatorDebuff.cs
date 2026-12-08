@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.HealthSystem;
 
 [Token(Token = "0x2002C53")]
-public interface IStimulatorDebuff
-{
-}
+public interface IStimulatorDebuff { }

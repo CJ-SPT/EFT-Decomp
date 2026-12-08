@@ -11,11 +11,11 @@ namespace GPUInstancer;
 [Token(Token = "0x2001375")]
 public struct GrassData
 {
-	[Token(Token = "0x400775F")]
-	[Il2CppDummyDll.FieldOffset(Offset = "0x0")]
-	public byte[] bytes;
+    [Token(Token = "0x400775F")]
+    [Il2CppDummyDll.FieldOffset(Offset = "0x0")]
+    public byte[] bytes;
 
-	[Token(Token = "0x4007760")]
-	[Il2CppDummyDll.FieldOffset(Offset = "0x0")]
-	public GrassPrefabData[] prefabs;
+    [Token(Token = "0x4007760")]
+    [Il2CppDummyDll.FieldOffset(Offset = "0x0")]
+    public GrassPrefabData[] prefabs;
 }

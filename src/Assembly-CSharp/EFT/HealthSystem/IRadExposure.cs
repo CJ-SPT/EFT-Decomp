@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.HealthSystem;
 
 [Token(Token = "0x2002CA9")]
-public interface IRadExposure : IHealthEffect, IRestorable
-{
-}
+public interface IRadExposure : IHealthEffect, IRestorable { }

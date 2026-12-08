@@ -10,21 +10,21 @@ namespace RenderStackStructure.SsrStructure;
 [Token(Token = "0x200015A")]
 public interface IScreenSpaceReflections : IFeature
 {
-	[Token(Token = "0x170003EE")]
-	bool IsEnabled
-	{
-		[Token(Token = "0x6000965")]
-		get;
-		[Token(Token = "0x6000966")]
-		set;
-	}
+    [Token(Token = "0x170003EE")]
+    bool IsEnabled
+    {
+        [Token(Token = "0x6000965")]
+        get;
+        [Token(Token = "0x6000966")]
+        set;
+    }
 
-	[Token(Token = "0x170003EF")]
-	Quality Quality
-	{
-		[Token(Token = "0x6000967")]
-		get;
-		[Token(Token = "0x6000968")]
-		set;
-	}
+    [Token(Token = "0x170003EF")]
+    Quality Quality
+    {
+        [Token(Token = "0x6000967")]
+        get;
+        [Token(Token = "0x6000968")]
+        set;
+    }
 }

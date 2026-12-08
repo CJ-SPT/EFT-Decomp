@@ -9,10 +9,12 @@ namespace BezierSplineTools;
 [Token(Token = "0x200139B")]
 public enum BezierControlPointMode
 {
-	[Token(Token = "0x4007855")]
-	Free,
-	[Token(Token = "0x4007856")]
-	Aligned,
-	[Token(Token = "0x4007857")]
-	Mirrored
+    [Token(Token = "0x4007855")]
+    Free,
+
+    [Token(Token = "0x4007856")]
+    Aligned,
+
+    [Token(Token = "0x4007857")]
+    Mirrored,
 }

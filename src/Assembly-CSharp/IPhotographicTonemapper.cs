@@ -7,16 +7,16 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000A46")]
 public interface IPhotographicTonemapper
 {
-	[Token(Token = "0x17000B61")]
-	bool IsEnabled
-	{
-		[Token(Token = "0x60048F4")]
-		get;
-	}
+    [Token(Token = "0x17000B61")]
+    bool IsEnabled
+    {
+        [Token(Token = "0x60048F4")]
+        get;
+    }
 
-	[Token(Token = "0x60048F5")]
-	void Initialize();
+    [Token(Token = "0x60048F5")]
+    void Initialize();
 
-	[Token(Token = "0x60048F6")]
-	void Configure(ITonemappingSettings settings);
+    [Token(Token = "0x60048F6")]
+    void Configure(ITonemappingSettings settings);
 }

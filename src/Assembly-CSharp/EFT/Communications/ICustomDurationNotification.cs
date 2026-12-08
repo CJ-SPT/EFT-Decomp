@@ -9,10 +9,10 @@ namespace EFT.Communications;
 [Token(Token = "0x2002399")]
 public interface ICustomDurationNotification
 {
-	[Token(Token = "0x1700203A")]
-	float AnimatorSpeed
-	{
-		[Token(Token = "0x600E288")]
-		get;
-	}
+    [Token(Token = "0x1700203A")]
+    float AnimatorSpeed
+    {
+        [Token(Token = "0x600E288")]
+        get;
+    }
 }

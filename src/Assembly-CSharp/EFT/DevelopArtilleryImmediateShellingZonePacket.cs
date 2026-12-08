@@ -9,7 +9,7 @@ namespace EFT;
 [Token(Token = "0x2001AF1")]
 public struct DevelopArtilleryImmediateShellingZonePacket
 {
-	[Token(Token = "0x4009D4C")]
-	[FieldOffset(Offset = "0x0")]
-	public string Value;
+    [Token(Token = "0x4009D4C")]
+    [FieldOffset(Offset = "0x0")]
+    public string Value;
 }

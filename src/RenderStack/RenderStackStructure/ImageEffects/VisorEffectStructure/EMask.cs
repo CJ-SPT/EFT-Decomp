@@ -9,10 +9,12 @@ namespace RenderStackStructure.ImageEffects.VisorEffectStructure;
 [Token(Token = "0x2000026")]
 public enum EMask
 {
-	[Token(Token = "0x40000BD")]
-	NoMask,
-	[Token(Token = "0x40000BE")]
-	Narrow,
-	[Token(Token = "0x40000BF")]
-	Wide
+    [Token(Token = "0x40000BD")]
+    NoMask,
+
+    [Token(Token = "0x40000BE")]
+    Narrow,
+
+    [Token(Token = "0x40000BF")]
+    Wide,
 }

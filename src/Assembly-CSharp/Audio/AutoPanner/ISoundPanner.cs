@@ -9,13 +9,13 @@ namespace Audio.AutoPanner;
 [Token(Token = "0x200121D")]
 public interface ISoundPanner
 {
-	[Token(Token = "0x1700120D")]
-	float CurrentPan
-	{
-		[Token(Token = "0x60076A3")]
-		get;
-	}
+    [Token(Token = "0x1700120D")]
+    float CurrentPan
+    {
+        [Token(Token = "0x60076A3")]
+        get;
+    }
 
-	[Token(Token = "0x60076A4")]
-	void SetPan(float value);
+    [Token(Token = "0x60076A4")]
+    void SetPan(float value);
 }

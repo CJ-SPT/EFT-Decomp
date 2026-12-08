@@ -9,10 +9,12 @@ namespace BezierSplineTools;
 [Token(Token = "0x20013A3")]
 public enum SplineWalkerMode
 {
-	[Token(Token = "0x400786D")]
-	Once,
-	[Token(Token = "0x400786E")]
-	Loop,
-	[Token(Token = "0x400786F")]
-	PingPong
+    [Token(Token = "0x400786D")]
+    Once,
+
+    [Token(Token = "0x400786E")]
+    Loop,
+
+    [Token(Token = "0x400786F")]
+    PingPong,
 }

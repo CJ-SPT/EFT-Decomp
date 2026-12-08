@@ -14,97 +14,82 @@ namespace RenderStackStructure.ImageEffects.VignetteStructure;
 [CreateAssetMenu(menuName = "RenderStack/Image Effects/Vignette")]
 public class VignetteProfile : ImageEffectProfile<Vignette>
 {
-	[Token(Token = "0x400010B")]
-	[FieldOffset(Offset = "0x28")]
-	[SerializeField]
-	private Shader _shader;
+    [Token(Token = "0x400010B")]
+    [FieldOffset(Offset = "0x28")]
+    [SerializeField]
+    private Shader _shader;
 
-	[Token(Token = "0x400010C")]
-	[FieldOffset(Offset = "0x30")]
-	[SerializeField]
-	private float _start;
+    [Token(Token = "0x400010C")]
+    [FieldOffset(Offset = "0x30")]
+    [SerializeField]
+    private float _start;
 
-	[Token(Token = "0x400010D")]
-	[FieldOffset(Offset = "0x34")]
-	[SerializeField]
-	private float _end;
+    [Token(Token = "0x400010D")]
+    [FieldOffset(Offset = "0x34")]
+    [SerializeField]
+    private float _end;
 
-	[Token(Token = "0x400010E")]
-	[FieldOffset(Offset = "0x38")]
-	[SerializeField]
-	private float _strength;
+    [Token(Token = "0x400010E")]
+    [FieldOffset(Offset = "0x38")]
+    [SerializeField]
+    private float _strength;
 
-	[Token(Token = "0x400010F")]
-	[FieldOffset(Offset = "0x3C")]
-	[SerializeField]
-	private Color _color;
+    [Token(Token = "0x400010F")]
+    [FieldOffset(Offset = "0x3C")]
+    [SerializeField]
+    private Color _color;
 
-	[Token(Token = "0x17000064")]
-	public Shader Shader
-	{
-		[Token(Token = "0x60000FC")]
-		[Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000FC token=0x60000FC RVA=0x7246A0");
-		}
-	}
+    [Token(Token = "0x17000064")]
+    public Shader Shader
+    {
+        [Token(Token = "0x60000FC")]
+        [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000FC token=0x60000FC RVA=0x7246A0"); }
+    }
 
-	[Token(Token = "0x17000065")]
-	public float Start
-	{
-		[Token(Token = "0x60000FD")]
-		[Address(RVA = "0x8AF510", Offset = "0x8ADF10", VA = "0x1808AF510")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000FD token=0x60000FD RVA=0x8AF510");
-		}
-	}
+    [Token(Token = "0x17000065")]
+    public float Start
+    {
+        [Token(Token = "0x60000FD")]
+        [Address(RVA = "0x8AF510", Offset = "0x8ADF10", VA = "0x1808AF510")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000FD token=0x60000FD RVA=0x8AF510"); }
+    }
 
-	[Token(Token = "0x17000066")]
-	public float End
-	{
-		[Token(Token = "0x60000FE")]
-		[Address(RVA = "0xCE5970", Offset = "0xCE4370", VA = "0x180CE5970")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000FE token=0x60000FE RVA=0xCE5970");
-		}
-	}
+    [Token(Token = "0x17000066")]
+    public float End
+    {
+        [Token(Token = "0x60000FE")]
+        [Address(RVA = "0xCE5970", Offset = "0xCE4370", VA = "0x180CE5970")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000FE token=0x60000FE RVA=0xCE5970"); }
+    }
 
-	[Token(Token = "0x17000067")]
-	public float Strength
-	{
-		[Token(Token = "0x60000FF")]
-		[Address(RVA = "0x715F00", Offset = "0x714900", VA = "0x180715F00")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000FF token=0x60000FF RVA=0x715F00");
-		}
-	}
+    [Token(Token = "0x17000067")]
+    public float Strength
+    {
+        [Token(Token = "0x60000FF")]
+        [Address(RVA = "0x715F00", Offset = "0x714900", VA = "0x180715F00")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060000FF token=0x60000FF RVA=0x715F00"); }
+    }
 
-	[Token(Token = "0x17000068")]
-	public Color Color
-	{
-		[Token(Token = "0x6000100")]
-		[Address(RVA = "0x3E9A000", Offset = "0x3E98A00", VA = "0x183E9A000")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000100 token=0x6000100 RVA=0x3E9A000");
-		}
-	}
+    [Token(Token = "0x17000068")]
+    public Color Color
+    {
+        [Token(Token = "0x6000100")]
+        [Address(RVA = "0x3E9A000", Offset = "0x3E98A00", VA = "0x183E9A000")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000100 token=0x6000100 RVA=0x3E9A000"); }
+    }
 
-	[Token(Token = "0x6000101")]
-	[Address(RVA = "0x49FEFB0", Offset = "0x49FD9B0", VA = "0x1849FEFB0", Slot = "6")]
-	protected override Vignette CreateInternal(ImageEffectContext context)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000101 token=0x6000101 RVA=0x49FEFB0");
-	}
+    [Token(Token = "0x6000101")]
+    [Address(RVA = "0x49FEFB0", Offset = "0x49FD9B0", VA = "0x1849FEFB0", Slot = "6")]
+    protected override Vignette CreateInternal(ImageEffectContext context)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000101 token=0x6000101 RVA=0x49FEFB0");
+    }
 
-	[Token(Token = "0x6000102")]
-	[Address(RVA = "0x49FF020", Offset = "0x49FDA20", VA = "0x1849FF020")]
-	public VignetteProfile()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000102 token=0x6000102 RVA=0x49FF020");
-	}
+    [Token(Token = "0x6000102")]
+    [Address(RVA = "0x49FF020", Offset = "0x49FDA20", VA = "0x1849FF020")]
+    public VignetteProfile()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000102 token=0x6000102 RVA=0x49FF020");
+    }
 }

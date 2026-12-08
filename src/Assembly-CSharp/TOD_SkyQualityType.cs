@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x20000B1")]
 public enum TOD_SkyQualityType
 {
-	[Token(Token = "0x4000389")]
-	PerVertex,
-	[Token(Token = "0x400038A")]
-	PerPixel
+    [Token(Token = "0x4000389")]
+    PerVertex,
+
+    [Token(Token = "0x400038A")]
+    PerPixel,
 }

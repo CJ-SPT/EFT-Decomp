@@ -9,10 +9,12 @@ namespace EFT;
 [Token(Token = "0x2001EDE")]
 public enum EGameState
 {
-	[Token(Token = "0x400B4B1")]
-	Lobby,
-	[Token(Token = "0x400B4B2")]
-	Matching,
-	[Token(Token = "0x400B4B3")]
-	Raid
+    [Token(Token = "0x400B4B1")]
+    Lobby,
+
+    [Token(Token = "0x400B4B2")]
+    Matching,
+
+    [Token(Token = "0x400B4B3")]
+    Raid,
 }

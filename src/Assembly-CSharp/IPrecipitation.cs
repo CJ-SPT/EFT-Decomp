@@ -8,6 +8,6 @@ using UnityEngine;
 [Token(Token = "0x2000A47")]
 public interface IPrecipitation
 {
-	[Token(Token = "0x60048F7")]
-	bool CheckIfCameraUnderRain(Transform transform);
+    [Token(Token = "0x60048F7")]
+    bool CheckIfCameraUnderRain(Transform transform);
 }

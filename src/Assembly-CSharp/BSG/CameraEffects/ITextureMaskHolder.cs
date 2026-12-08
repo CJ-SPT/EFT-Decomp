@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace BSG.CameraEffects;
 
 [Token(Token = "0x20012F6")]
-public interface ITextureMaskHolder
-{
-}
+public interface ITextureMaskHolder { }

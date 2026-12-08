@@ -9,24 +9,24 @@ namespace Comfort.Net;
 [Token(Token = "0x2000007")]
 public interface IFrameIndexer
 {
-	[Token(Token = "0x1700000B")]
-	ulong LocalIndex
-	{
-		[Token(Token = "0x6000028")]
-		get;
-	}
+    [Token(Token = "0x1700000B")]
+    ulong LocalIndex
+    {
+        [Token(Token = "0x6000028")]
+        get;
+    }
 
-	[Token(Token = "0x1700000C")]
-	ulong RemoteIndex
-	{
-		[Token(Token = "0x6000029")]
-		get;
-	}
+    [Token(Token = "0x1700000C")]
+    ulong RemoteIndex
+    {
+        [Token(Token = "0x6000029")]
+        get;
+    }
 
-	[Token(Token = "0x1700000D")]
-	ulong EstimatedRemoteIndex
-	{
-		[Token(Token = "0x600002A")]
-		get;
-	}
+    [Token(Token = "0x1700000D")]
+    ulong EstimatedRemoteIndex
+    {
+        [Token(Token = "0x600002A")]
+        get;
+    }
 }

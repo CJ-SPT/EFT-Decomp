@@ -9,17 +9,17 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002DBC")]
 public interface IUnlootableComponentTemplate
 {
-	[Token(Token = "0x17002BE8")]
-	string SlotName
-	{
-		[Token(Token = "0x6011A4E")]
-		get;
-	}
+    [Token(Token = "0x17002BE8")]
+    string SlotName
+    {
+        [Token(Token = "0x6011A4E")]
+        get;
+    }
 
-	[Token(Token = "0x17002BE9")]
-	EPlayerSideMask Side
-	{
-		[Token(Token = "0x6011A4F")]
-		get;
-	}
+    [Token(Token = "0x17002BE9")]
+    EPlayerSideMask Side
+    {
+        [Token(Token = "0x6011A4F")]
+        get;
+    }
 }

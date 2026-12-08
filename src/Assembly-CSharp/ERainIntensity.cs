@@ -7,12 +7,15 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000A5A")]
 public enum ERainIntensity
 {
-	[Token(Token = "0x4003D22")]
-	None,
-	[Token(Token = "0x4003D23")]
-	Low,
-	[Token(Token = "0x4003D24")]
-	Med,
-	[Token(Token = "0x4003D25")]
-	High
+    [Token(Token = "0x4003D22")]
+    None,
+
+    [Token(Token = "0x4003D23")]
+    Low,
+
+    [Token(Token = "0x4003D24")]
+    Med,
+
+    [Token(Token = "0x4003D25")]
+    High,
 }

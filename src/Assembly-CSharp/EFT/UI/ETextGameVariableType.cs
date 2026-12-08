@@ -9,10 +9,12 @@ namespace EFT.UI;
 [Token(Token = "0x20036A5")]
 public enum ETextGameVariableType
 {
-	[Token(Token = "0x40117F0")]
-	Mapped,
-	[Token(Token = "0x40117F1")]
-	Boolean,
-	[Token(Token = "0x40117F2")]
-	Integer
+    [Token(Token = "0x40117F0")]
+    Mapped,
+
+    [Token(Token = "0x40117F1")]
+    Boolean,
+
+    [Token(Token = "0x40117F2")]
+    Integer,
 }

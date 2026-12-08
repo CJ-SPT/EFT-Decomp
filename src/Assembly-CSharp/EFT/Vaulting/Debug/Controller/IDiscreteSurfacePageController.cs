@@ -10,12 +10,12 @@ namespace EFT.Vaulting.Debug.Controller;
 [Token(Token = "0x200287E")]
 public interface IDiscreteSurfacePageController
 {
-	[Token(Token = "0x14000316")]
-	event Action OnClickBackButton;
+    [Token(Token = "0x14000316")]
+    event Action OnClickBackButton;
 
-	[Token(Token = "0x14000317")]
-	event Action OnParametersChanged;
+    [Token(Token = "0x14000317")]
+    event Action OnParametersChanged;
 
-	[Token(Token = "0x600FDDF")]
-	void SetAsCurrent();
+    [Token(Token = "0x600FDDF")]
+    void SetAsCurrent();
 }

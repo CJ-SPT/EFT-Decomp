@@ -9,8 +9,9 @@ namespace RenderStackStructure.HbaoStructure;
 [Token(Token = "0x200026A")]
 public enum NoiseType
 {
-	[Token(Token = "0x4001048")]
-	Random,
-	[Token(Token = "0x4001049")]
-	Dither
+    [Token(Token = "0x4001048")]
+    Random,
+
+    [Token(Token = "0x4001049")]
+    Dither,
 }

@@ -11,16 +11,16 @@ namespace EFT.UI.Screens;
 [Token(Token = "0x2003DCA")]
 public interface IScreenManager
 {
-	[Token(Token = "0x17003B65")]
-	Enum CurrentScreenType
-	{
-		[Token(Token = "0x6017797")]
-		get;
-	}
+    [Token(Token = "0x17003B65")]
+    Enum CurrentScreenType
+    {
+        [Token(Token = "0x6017797")]
+        get;
+    }
 
-	[Token(Token = "0x6017798")]
-	Task<bool> CloseAllScreens(bool forced);
+    [Token(Token = "0x6017798")]
+    Task<bool> CloseAllScreens(bool forced);
 
-	[Token(Token = "0x6017799")]
-	void CloseAllScreensForced();
+    [Token(Token = "0x6017799")]
+    void CloseAllScreensForced();
 }

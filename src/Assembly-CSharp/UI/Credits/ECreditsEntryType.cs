@@ -9,14 +9,18 @@ namespace UI.Credits;
 [Token(Token = "0x2000FF6")]
 public enum ECreditsEntryType
 {
-	[Token(Token = "0x400635B")]
-	H1,
-	[Token(Token = "0x400635C")]
-	H2,
-	[Token(Token = "0x400635D")]
-	H3,
-	[Token(Token = "0x400635E")]
-	Role,
-	[Token(Token = "0x400635F")]
-	Name
+    [Token(Token = "0x400635B")]
+    H1,
+
+    [Token(Token = "0x400635C")]
+    H2,
+
+    [Token(Token = "0x400635D")]
+    H3,
+
+    [Token(Token = "0x400635E")]
+    Role,
+
+    [Token(Token = "0x400635F")]
+    Name,
 }

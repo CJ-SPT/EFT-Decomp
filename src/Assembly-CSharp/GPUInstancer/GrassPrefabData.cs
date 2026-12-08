@@ -10,11 +10,11 @@ namespace GPUInstancer;
 [Token(Token = "0x2001376")]
 public struct GrassPrefabData
 {
-	[Token(Token = "0x4007761")]
-	[FieldOffset(Offset = "0x0")]
-	public int arrayIndex;
+    [Token(Token = "0x4007761")]
+    [FieldOffset(Offset = "0x0")]
+    public int arrayIndex;
 
-	[Token(Token = "0x4007762")]
-	[FieldOffset(Offset = "0x4")]
-	public Matrix4x4 matrix;
+    [Token(Token = "0x4007762")]
+    [FieldOffset(Offset = "0x4")]
+    public Matrix4x4 matrix;
 }

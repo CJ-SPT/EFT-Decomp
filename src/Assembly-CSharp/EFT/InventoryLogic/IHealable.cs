@@ -9,16 +9,16 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2003015")]
 public interface IHealable
 {
-	[Token(Token = "0x17002F2B")]
-	int Health
-	{
-		[Token(Token = "0x6012597")]
-		get;
-	}
+    [Token(Token = "0x17002F2B")]
+    int Health
+    {
+        [Token(Token = "0x6012597")]
+        get;
+    }
 
-	[Token(Token = "0x6012598")]
-	void RemoveBleeding();
+    [Token(Token = "0x6012598")]
+    void RemoveBleeding();
 
-	[Token(Token = "0x6012599")]
-	void RestoreHealth(int restoreHealthAmount);
+    [Token(Token = "0x6012599")]
+    void RestoreHealth(int restoreHealthAmount);
 }

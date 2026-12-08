@@ -10,9 +10,10 @@ namespace EFT.UI;
 [Token(Token = "0x20039CE")]
 public interface INotificationViewFactory
 {
-	[Token(Token = "0x60161D1")]
-	BaseNotificationView CreateNotificationView<TNotification>(TNotification notification) where TNotification : Notification;
+    [Token(Token = "0x60161D1")]
+    BaseNotificationView CreateNotificationView<TNotification>(TNotification notification)
+        where TNotification : Notification;
 
-	[Token(Token = "0x60161D2")]
-	BaseNotificationView CreateDefaultView(Notification notification);
+    [Token(Token = "0x60161D2")]
+    BaseNotificationView CreateDefaultView(Notification notification);
 }

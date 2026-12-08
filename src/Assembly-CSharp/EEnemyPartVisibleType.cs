@@ -7,12 +7,15 @@ using Il2CppDummyDll;
 [Token(Token = "0x20004FD")]
 public enum EEnemyPartVisibleType
 {
-	[Token(Token = "0x4001B62")]
-	NotVisible,
-	[Token(Token = "0x4001B63")]
-	GreenSence,
-	[Token(Token = "0x4001B64")]
-	Sence,
-	[Token(Token = "0x4001B65")]
-	Visible
+    [Token(Token = "0x4001B62")]
+    NotVisible,
+
+    [Token(Token = "0x4001B63")]
+    GreenSence,
+
+    [Token(Token = "0x4001B64")]
+    Sence,
+
+    [Token(Token = "0x4001B65")]
+    Visible,
 }

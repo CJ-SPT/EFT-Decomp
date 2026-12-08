@@ -11,13 +11,13 @@ namespace EFT.Repairing;
 [Token(Token = "0x200244D")]
 public interface IRepairController
 {
-	[Token(Token = "0x17002118")]
-	RepairController RepairController
-	{
-		[Token(Token = "0x600E52E")]
-		get;
-	}
+    [Token(Token = "0x17002118")]
+    RepairController RepairController
+    {
+        [Token(Token = "0x600E52E")]
+        get;
+    }
 
-	[Token(Token = "0x600E52F")]
-	Task<IResult> RepairItemsByRepairKit(RepairItem[] repairKitsInfo, string targetItemId);
+    [Token(Token = "0x600E52F")]
+    Task<IResult> RepairItemsByRepairKit(RepairItem[] repairKitsInfo, string targetItemId);
 }

@@ -8,20 +8,20 @@ using Il2CppDummyDll;
 [Token(Token = "0x200096D")]
 public interface ISeasonsController : IDisposable
 {
-	[Token(Token = "0x17000AEE")]
-	ESeason Season
-	{
-		[Token(Token = "0x6004442")]
-		get;
-	}
+    [Token(Token = "0x17000AEE")]
+    ESeason Season
+    {
+        [Token(Token = "0x6004442")]
+        get;
+    }
 
-	[Token(Token = "0x17000AEF")]
-	ESeasonStatus Status
-	{
-		[Token(Token = "0x6004443")]
-		get;
-	}
+    [Token(Token = "0x17000AEF")]
+    ESeasonStatus Status
+    {
+        [Token(Token = "0x6004443")]
+        get;
+    }
 
-	[Token(Token = "0x140000C9")]
-	event Action<ESeasonStatus> StatusChangedEvent;
+    [Token(Token = "0x140000C9")]
+    event Action<ESeasonStatus> StatusChangedEvent;
 }

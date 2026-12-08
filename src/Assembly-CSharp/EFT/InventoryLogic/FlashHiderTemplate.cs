@@ -10,10 +10,10 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002F86")]
 public class FlashHiderTemplate : MuzzleModTemplate
 {
-	[Token(Token = "0x601230C")]
-	[Address(RVA = "0x109CBC0", Offset = "0x109B5C0", VA = "0x18109CBC0")]
-	public FlashHiderTemplate()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0601230C token=0x601230C RVA=0x109CBC0");
-	}
+    [Token(Token = "0x601230C")]
+    [Address(RVA = "0x109CBC0", Offset = "0x109B5C0", VA = "0x18109CBC0")]
+    public FlashHiderTemplate()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0601230C token=0x601230C RVA=0x109CBC0");
+    }
 }

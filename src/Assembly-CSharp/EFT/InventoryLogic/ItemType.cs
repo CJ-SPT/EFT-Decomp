@@ -9,14 +9,18 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002FBE")]
 public enum ItemType
 {
-	[Token(Token = "0x400FAF4")]
-	Weapon,
-	[Token(Token = "0x400FAF5")]
-	WeaponMod,
-	[Token(Token = "0x400FAF6")]
-	Ammo,
-	[Token(Token = "0x400FAF7")]
-	Tool,
-	[Token(Token = "0x400FAF8")]
-	Medicines
+    [Token(Token = "0x400FAF4")]
+    Weapon,
+
+    [Token(Token = "0x400FAF5")]
+    WeaponMod,
+
+    [Token(Token = "0x400FAF6")]
+    Ammo,
+
+    [Token(Token = "0x400FAF7")]
+    Tool,
+
+    [Token(Token = "0x400FAF8")]
+    Medicines,
 }

@@ -12,9 +12,9 @@ namespace Comfort.Common;
 [Token(Token = "0x20000CE")]
 public interface IUnityScheduller
 {
-	[Token(Token = "0x1400000F")]
-	event Action Event;
+    [Token(Token = "0x1400000F")]
+    event Action Event;
 
-	[Token(Token = "0x60003D5")]
-	Coroutine StartCoroutine(IEnumerator enumerator);
+    [Token(Token = "0x60003D5")]
+    Coroutine StartCoroutine(IEnumerator enumerator);
 }

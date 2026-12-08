@@ -12,17 +12,17 @@ namespace EFT;
 [Token(Token = "0x2001BF0")]
 public static class DictionaryPlayerStateLimitsExtensions
 {
-	[Token(Token = "0x600B975")]
-	[Address(RVA = "0x8AEFD0", Offset = "0x8AD9D0", VA = "0x1808AEFD0")]
-	public static void Serialize(this Dictionary<EPlayerState, SpeedLimiter.PlayerStateLimits> playerStateLimits, NetworkWriter writer)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600B975 token=0x600B975 RVA=0x8AEFD0");
-	}
+    [Token(Token = "0x600B975")]
+    [Address(RVA = "0x8AEFD0", Offset = "0x8AD9D0", VA = "0x1808AEFD0")]
+    public static void Serialize(this Dictionary<EPlayerState, SpeedLimiter.PlayerStateLimits> playerStateLimits, NetworkWriter writer)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600B975 token=0x600B975 RVA=0x8AEFD0");
+    }
 
-	[Token(Token = "0x600B976")]
-	[Address(RVA = "0x8AF330", Offset = "0x8ADD30", VA = "0x1808AF330")]
-	public static void Deserialize(this Dictionary<EPlayerState, SpeedLimiter.PlayerStateLimits> playerStateLimits, NetworkReader reader)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600B976 token=0x600B976 RVA=0x8AF330");
-	}
+    [Token(Token = "0x600B976")]
+    [Address(RVA = "0x8AF330", Offset = "0x8ADD30", VA = "0x1808AF330")]
+    public static void Deserialize(this Dictionary<EPlayerState, SpeedLimiter.PlayerStateLimits> playerStateLimits, NetworkReader reader)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600B976 token=0x600B976 RVA=0x8AF330");
+    }
 }

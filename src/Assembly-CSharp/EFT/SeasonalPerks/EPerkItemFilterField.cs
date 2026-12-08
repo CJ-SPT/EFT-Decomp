@@ -11,10 +11,11 @@ namespace EFT.SeasonalPerks;
 [JsonConverter(typeof(EnumConverter<EPerkItemFilterField>))]
 public enum EPerkItemFilterField : byte
 {
-	[Token(Token = "0x400E462")]
-	[JsonEnumName("_tpl")]
-	TemplateId,
-	[Token(Token = "0x400E463")]
-	[JsonEnumName("ParentId")]
-	ParentId
+    [Token(Token = "0x400E462")]
+    [JsonEnumName("_tpl")]
+    TemplateId,
+
+    [Token(Token = "0x400E463")]
+    [JsonEnumName("ParentId")]
+    ParentId,
 }

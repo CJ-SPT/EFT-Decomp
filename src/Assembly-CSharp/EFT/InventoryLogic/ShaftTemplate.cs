@@ -10,10 +10,10 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002F45")]
 public class ShaftTemplate : GearModTemplate
 {
-	[Token(Token = "0x6012189")]
-	[Address(RVA = "0x1099E60", Offset = "0x1098860", VA = "0x181099E60")]
-	public ShaftTemplate()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06012189 token=0x6012189 RVA=0x1099E60");
-	}
+    [Token(Token = "0x6012189")]
+    [Address(RVA = "0x1099E60", Offset = "0x1098860", VA = "0x181099E60")]
+    public ShaftTemplate()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06012189 token=0x6012189 RVA=0x1099E60");
+    }
 }

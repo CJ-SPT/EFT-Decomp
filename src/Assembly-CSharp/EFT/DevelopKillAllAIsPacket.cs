@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT;
 
 [Token(Token = "0x2001AE3")]
-public struct DevelopKillAllAIsPacket
-{
-}
+public struct DevelopKillAllAIsPacket { }

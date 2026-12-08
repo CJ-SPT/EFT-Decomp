@@ -9,8 +9,9 @@ namespace RenderStackStructure.ImpostorsStructure;
 [Token(Token = "0x20001C7")]
 public enum ImpostorTypeChange
 {
-	[Token(Token = "0x4000D9D")]
-	Parameters,
-	[Token(Token = "0x4000D9E")]
-	Bake
+    [Token(Token = "0x4000D9D")]
+    Parameters,
+
+    [Token(Token = "0x4000D9E")]
+    Bake,
 }

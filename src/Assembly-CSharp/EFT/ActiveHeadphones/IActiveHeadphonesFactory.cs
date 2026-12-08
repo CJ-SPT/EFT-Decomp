@@ -12,6 +12,10 @@ namespace EFT.ActiveHeadphones;
 [Token(Token = "0x2002489")]
 public interface IActiveHeadphonesFactory
 {
-	[Token(Token = "0x600E68B")]
-	IActiveHeadphones CreateHeadphones(AudioMixer masterMixer, IAudioMixerFader mixerFader, ClientAudioSettings.ActiveHeadphonesSettings headphonesSettings);
+    [Token(Token = "0x600E68B")]
+    IActiveHeadphones CreateHeadphones(
+        AudioMixer masterMixer,
+        IAudioMixerFader mixerFader,
+        ClientAudioSettings.ActiveHeadphonesSettings headphonesSettings
+    );
 }

@@ -11,10 +11,12 @@ namespace EFT;
 [Flags]
 public enum EIgnoreInputSource
 {
-	[Token(Token = "0x400BF6A")]
-	None = 0,
-	[Token(Token = "0x400BF6B")]
-	Common = 1,
-	[Token(Token = "0x400BF6C")]
-	TutorialIntro = 2
+    [Token(Token = "0x400BF6A")]
+    None = 0,
+
+    [Token(Token = "0x400BF6B")]
+    Common = 1,
+
+    [Token(Token = "0x400BF6C")]
+    TutorialIntro = 2,
 }

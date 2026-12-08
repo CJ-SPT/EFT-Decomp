@@ -11,13 +11,13 @@ namespace EFT.UI.Ragfair;
 [Token(Token = "0x2003FF5")]
 public interface IGetOffersDataLoadManager
 {
-	[Token(Token = "0x17003CE5")]
-	string HandbookId
-	{
-		[Token(Token = "0x60185F2")]
-		get;
-	}
+    [Token(Token = "0x17003CE5")]
+    string HandbookId
+    {
+        [Token(Token = "0x60185F2")]
+        get;
+    }
 
-	[Token(Token = "0x60185F3")]
-	Task<Result<OffersData>> GetOffers(RagFair ragfair, bool updateCategories);
+    [Token(Token = "0x60185F3")]
+    Task<Result<OffersData>> GetOffers(RagFair ragfair, bool updateCategories);
 }

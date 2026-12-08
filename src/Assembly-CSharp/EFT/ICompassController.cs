@@ -9,9 +9,9 @@ namespace EFT;
 [Token(Token = "0x2001B06")]
 public interface ICompassController
 {
-	[Token(Token = "0x600B17E")]
-	void ToggleCompassState();
+    [Token(Token = "0x600B17E")]
+    void ToggleCompassState();
 
-	[Token(Token = "0x600B17F")]
-	void SetCompassState(bool active);
+    [Token(Token = "0x600B17F")]
+    void SetCompassState(bool active);
 }

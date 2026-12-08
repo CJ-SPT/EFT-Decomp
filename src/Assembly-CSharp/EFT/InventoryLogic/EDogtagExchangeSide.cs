@@ -9,10 +9,12 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002D5F")]
 public enum EDogtagExchangeSide
 {
-	[Token(Token = "0x400F4A9")]
-	Usec = 1,
-	[Token(Token = "0x400F4AA")]
-	Bear = 2,
-	[Token(Token = "0x400F4AB")]
-	Any = 4
+    [Token(Token = "0x400F4A9")]
+    Usec = 1,
+
+    [Token(Token = "0x400F4AA")]
+    Bear = 2,
+
+    [Token(Token = "0x400F4AB")]
+    Any = 4,
 }

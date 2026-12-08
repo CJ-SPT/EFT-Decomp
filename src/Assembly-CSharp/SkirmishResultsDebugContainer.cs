@@ -9,10 +9,10 @@ using UnityEngine;
 [Token(Token = "0x2000CFF")]
 public class SkirmishResultsDebugContainer : MonoBehaviour
 {
-	[Token(Token = "0x600594D")]
-	[Address(RVA = "0x6C3700", Offset = "0x6C2100", VA = "0x1806C3700")]
-	public SkirmishResultsDebugContainer()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600594D token=0x600594D RVA=0x6C3700");
-	}
+    [Token(Token = "0x600594D")]
+    [Address(RVA = "0x6C3700", Offset = "0x6C2100", VA = "0x1806C3700")]
+    public SkirmishResultsDebugContainer()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600594D token=0x600594D RVA=0x6C3700");
+    }
 }

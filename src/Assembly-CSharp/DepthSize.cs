@@ -9,10 +9,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000E8A")]
 public enum DepthSize
 {
-	[Token(Token = "0x40059C3")]
-	_0 = 0,
-	[Token(Token = "0x40059C4")]
-	_16 = 16,
-	[Token(Token = "0x40059C5")]
-	_24 = 24
+    [Token(Token = "0x40059C3")]
+    _0 = 0,
+
+    [Token(Token = "0x40059C4")]
+    _16 = 16,
+
+    [Token(Token = "0x40059C5")]
+    _24 = 24,
 }

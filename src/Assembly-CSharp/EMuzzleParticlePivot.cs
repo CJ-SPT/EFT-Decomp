@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000DC8")]
 public enum EMuzzleParticlePivot
 {
-	[Token(Token = "0x4005415")]
-	Front,
-	[Token(Token = "0x4005416")]
-	Back
+    [Token(Token = "0x4005415")]
+    Front,
+
+    [Token(Token = "0x4005416")]
+    Back,
 }

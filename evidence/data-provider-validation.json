@@ -1,0 +1,318 @@
+{
+  "schemaVersion": 1,
+  "assembly": "NewAssembly",
+  "status": "passed",
+  "behavioralChecks": 89,
+  "contractChecks": 62,
+  "totalChecks": 151,
+  "comparison": {
+    "original": {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\NewAssembly.dll",
+      "sha256": "5f99f95a03dd9440986149721d50030373d0bbb415c96170b57fd2584f958d05",
+      "sizeBytes": 7168
+    },
+    "rebuilt": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyDataProvider\\Release\\net9.0\\NewAssembly.dll",
+      "sha256": "e49b1c620eff18150d2d4e8ee0f743ccc3711ecc844679b78af79ff33c4f942c",
+      "sizeBytes": 11776
+    },
+    "records": 58,
+    "types": 8,
+    "methods": 31,
+    "fields": 13,
+    "comparison": "Names, type/member flags, bases/interfaces, field types/layout/constants, method signatures and generic constraints, parameter names/flags/defaults, property/event accessors and original attribute blobs (except navigation/build attributes). Framework assembly scopes normalize across compiler targets."
+  },
+  "nativeEvidence": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\data-provider-native.json",
+    "sha256": "3be02082845d5c3f3fc476f483eac4751c5c2aaac2cea3085eaa45b78b44c50f",
+    "sizeBytes": 325774
+  },
+  "sourceFiles": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\_ExplicitTypes\\Microsoft\\CodeAnalysis\\EmbeddedAttribute.cs",
+      "sha256": "f2ffdee2df5b4fe81a9256e94255d8c92687599c1f3f3468a6081c4543e70607",
+      "sizeBytes": 532
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\_ExplicitTypes\\System\\Runtime\\CompilerServices\\RefSafetyRulesAttribute.cs",
+      "sha256": "63ef436951e5fdc2e506b25326241a64732ed4a1457fcba9c78a6b3e6726ec61",
+      "sizeBytes": 681
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\EFT\\DataProviding\\DataProvider.cs",
+      "sha256": "6ec1025bc11a5bc67b938d651ce4f86106a4102ec6a2bb430e37b9eab0371dcb",
+      "sizeBytes": 8487
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\EFT\\DataProviding\\EDataLifeTime.cs",
+      "sha256": "5fba8fef11e43dad6d5cc383274bf38066ec336289fc2ef9925e48a3b654d672",
+      "sizeBytes": 314
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\EFT\\DataProviding\\IDataContainer.cs",
+      "sha256": "2e969bfa50e63515d8ae6cf8678c083f090b1286ded28b68f413defffe2c2d84",
+      "sizeBytes": 265
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\EFT\\DataProviding\\ISyncDataContainer.cs",
+      "sha256": "ede10fc543301ce26bfcb1884e3fc0d96347554e1662e49dfb5345dc0a1297ab",
+      "sizeBytes": 685
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\Properties\\AssemblyInfo.cs",
+      "sha256": "373a4df82509793ea31bff63ba79f85f04e915eac00c1e6e328848e8e1934db0",
+      "sizeBytes": 122
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\TypesDictionary.cs",
+      "sha256": "e9f028b3a68beccacb8b0f57653cea060f03fd0951977c84b374d281bc7d2a07",
+      "sizeBytes": 2955
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\NewAssembly.csproj",
+      "sha256": "b5c7807936a629d2e499b7fa62d7345fdfd9e328f84ee2f4d05b73be268484ca",
+      "sizeBytes": 1808
+    }
+  ],
+  "verifierInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-data-provider\\Program.cs",
+      "sha256": "a24d0ebfd0ae0a88d35bd2c287ce97fb23e64df5f8f6022ff7469c30ea2e2778",
+      "sizeBytes": 38716
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-data-provider\\VerifyDataProvider.csproj",
+      "sha256": "be2753c0c82dec6ead86d143b6bdfe17eccb4898045ce504ca86a137f172042b",
+      "sizeBytes": 1016
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyDataProvider\\Release\\net9.0\\GameAssembly.DataProvider.Verification.dll",
+      "sha256": "820796b52937521d5f6a5d4ff4a9fb020f07178ea54264b653d0dce9feb59583",
+      "sizeBytes": 52224
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyDataProvider\\Release\\net9.0\\Mono.Cecil.dll",
+      "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf",
+      "sizeBytes": 361472
+    }
+  ],
+  "externalCompileInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\BitPacking.dll",
+      "sha256": "9675665c0060b87a64bcb09b01a49294ba1c4fc93c488062093b926b06dde070",
+      "sizeBytes": 64000
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\UnityEngine.CoreModule.dll",
+      "sha256": "a122f983d2e52a2a9c2ed2c30aabdf307680974a3fc27cc5b615165fa1bcf9b9",
+      "sizeBytes": 1260544
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Newtonsoft.Json.dll",
+      "sha256": "497e235974fbf29eb761de03de3c435db6c8f727f56b066d8d2a04ab1bb4671c",
+      "sizeBytes": 838144
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\Il2CppDummyDll.dll",
+      "sha256": "fffc96de4efbb3194876808d582ed4aa286826e3bf06392ab41375343930d390",
+      "sizeBytes": 4096
+    }
+  ],
+  "testOnlyApiSubsets": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyDataProvider\\Release\\net9.0\\BitPacking.dll",
+      "sha256": "9582c9e7eee91d8203d0ba3777657d1b0c94c47e344191aa1ded8c8d7a4114aa",
+      "sizeBytes": 2560
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyDataProvider\\Release\\net9.0\\UnityEngine.CoreModule.dll",
+      "sha256": "ed1788cc7211f3a1a766404425d40cb08c0011fa2ad245f782ca7c6d428dbeda",
+      "sizeBytes": 3584
+    }
+  ],
+  "limitations": [
+    "Original game/Unity native code is never executed. All managed behavior runs rebuilt NewAssembly.",
+    "Managed execution uses explicit test-only API subsets: BitPacking retains only the six stream signatures exercised here, implemented by DispatchProxy recordings; Unity retains Debug.LogError and CanBeNullAttribute metadata, with logging replaced by a callback. These out fixtures avoid malformed/unloadable DummyDll records and are not recovered external implementations. Production compilation and declaration comparison use full original DLL inputs.",
+    "Type.Name.GetHashCode is deliberately delegated to the host BCL, as in the original call. Numeric IDs/assembly discovery ordering/protocol interoperability across runtimes are not certified.",
+    "Original unnamed RefSafetyRulesAttribute constructor parameter uses C# spelling P_0; build/debug assembly attributes are excluded from contract comparison."
+  ],
+  "formatRevision": {
+    "kind": "format-only-current-proof-refresh",
+    "journal": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\formatting\\20261208-075712-4a54265e\\formatting.json",
+      "sha256": "eecddbb13838c90b5053d509f2f162aaa30501cf93148260286bb06032a7a5bd",
+      "sizeBytes": 4482494
+    },
+    "previousReport": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-validation\\83e5e2f596d1a4bef68fe07a076198e0ea5e89440e5e3e71b8c286b7f65a0d7e\\report.json",
+      "sha256": "83e5e2f596d1a4bef68fe07a076198e0ea5e89440e5e3e71b8c286b7f65a0d7e",
+      "sizeBytes": 6851
+    },
+    "sourceInputChanges": [],
+    "archivedInputsAndOutputs": [
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyDataProvider\\Debug\\net9.0\\NewAssembly.dll",
+        "recordedSha256": "da617565a9cdc78f5d1c4603b6d2fde084eecca9795376e6ddb0ae7a0135119d",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-validation\\83e5e2f596d1a4bef68fe07a076198e0ea5e89440e5e3e71b8c286b7f65a0d7e\\files\\out\\managed\\VerifyDataProvider\\Debug\\net9.0\\NewAssembly.dll",
+          "sha256": "da617565a9cdc78f5d1c4603b6d2fde084eecca9795376e6ddb0ae7a0135119d",
+          "sizeBytes": 12288
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\data-provider-native.json",
+        "recordedSha256": "3be02082845d5c3f3fc476f483eac4751c5c2aaac2cea3085eaa45b78b44c50f",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-validation\\83e5e2f596d1a4bef68fe07a076198e0ea5e89440e5e3e71b8c286b7f65a0d7e\\files\\evidence\\data-provider-native.json",
+          "sha256": "3be02082845d5c3f3fc476f483eac4751c5c2aaac2cea3085eaa45b78b44c50f",
+          "sizeBytes": 325774
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\_ExplicitTypes\\Microsoft\\CodeAnalysis\\EmbeddedAttribute.cs",
+        "recordedSha256": "f2ffdee2df5b4fe81a9256e94255d8c92687599c1f3f3468a6081c4543e70607",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-validation\\83e5e2f596d1a4bef68fe07a076198e0ea5e89440e5e3e71b8c286b7f65a0d7e\\files\\src\\NewAssembly\\_ExplicitTypes\\Microsoft\\CodeAnalysis\\EmbeddedAttribute.cs",
+          "sha256": "f2ffdee2df5b4fe81a9256e94255d8c92687599c1f3f3468a6081c4543e70607",
+          "sizeBytes": 532
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\_ExplicitTypes\\System\\Runtime\\CompilerServices\\RefSafetyRulesAttribute.cs",
+        "recordedSha256": "63ef436951e5fdc2e506b25326241a64732ed4a1457fcba9c78a6b3e6726ec61",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-validation\\83e5e2f596d1a4bef68fe07a076198e0ea5e89440e5e3e71b8c286b7f65a0d7e\\files\\src\\NewAssembly\\_ExplicitTypes\\System\\Runtime\\CompilerServices\\RefSafetyRulesAttribute.cs",
+          "sha256": "63ef436951e5fdc2e506b25326241a64732ed4a1457fcba9c78a6b3e6726ec61",
+          "sizeBytes": 681
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\EFT\\DataProviding\\DataProvider.cs",
+        "recordedSha256": "6ec1025bc11a5bc67b938d651ce4f86106a4102ec6a2bb430e37b9eab0371dcb",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-validation\\83e5e2f596d1a4bef68fe07a076198e0ea5e89440e5e3e71b8c286b7f65a0d7e\\files\\src\\NewAssembly\\EFT\\DataProviding\\DataProvider.cs",
+          "sha256": "6ec1025bc11a5bc67b938d651ce4f86106a4102ec6a2bb430e37b9eab0371dcb",
+          "sizeBytes": 8487
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\EFT\\DataProviding\\EDataLifeTime.cs",
+        "recordedSha256": "5fba8fef11e43dad6d5cc383274bf38066ec336289fc2ef9925e48a3b654d672",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-validation\\83e5e2f596d1a4bef68fe07a076198e0ea5e89440e5e3e71b8c286b7f65a0d7e\\files\\src\\NewAssembly\\EFT\\DataProviding\\EDataLifeTime.cs",
+          "sha256": "5fba8fef11e43dad6d5cc383274bf38066ec336289fc2ef9925e48a3b654d672",
+          "sizeBytes": 314
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\EFT\\DataProviding\\IDataContainer.cs",
+        "recordedSha256": "2e969bfa50e63515d8ae6cf8678c083f090b1286ded28b68f413defffe2c2d84",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-validation\\83e5e2f596d1a4bef68fe07a076198e0ea5e89440e5e3e71b8c286b7f65a0d7e\\files\\src\\NewAssembly\\EFT\\DataProviding\\IDataContainer.cs",
+          "sha256": "2e969bfa50e63515d8ae6cf8678c083f090b1286ded28b68f413defffe2c2d84",
+          "sizeBytes": 265
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\EFT\\DataProviding\\ISyncDataContainer.cs",
+        "recordedSha256": "ede10fc543301ce26bfcb1884e3fc0d96347554e1662e49dfb5345dc0a1297ab",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-validation\\83e5e2f596d1a4bef68fe07a076198e0ea5e89440e5e3e71b8c286b7f65a0d7e\\files\\src\\NewAssembly\\EFT\\DataProviding\\ISyncDataContainer.cs",
+          "sha256": "ede10fc543301ce26bfcb1884e3fc0d96347554e1662e49dfb5345dc0a1297ab",
+          "sizeBytes": 685
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\Properties\\AssemblyInfo.cs",
+        "recordedSha256": "373a4df82509793ea31bff63ba79f85f04e915eac00c1e6e328848e8e1934db0",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-validation\\83e5e2f596d1a4bef68fe07a076198e0ea5e89440e5e3e71b8c286b7f65a0d7e\\files\\src\\NewAssembly\\Properties\\AssemblyInfo.cs",
+          "sha256": "373a4df82509793ea31bff63ba79f85f04e915eac00c1e6e328848e8e1934db0",
+          "sizeBytes": 122
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\TypesDictionary.cs",
+        "recordedSha256": "e9f028b3a68beccacb8b0f57653cea060f03fd0951977c84b374d281bc7d2a07",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-validation\\83e5e2f596d1a4bef68fe07a076198e0ea5e89440e5e3e71b8c286b7f65a0d7e\\files\\src\\NewAssembly\\TypesDictionary.cs",
+          "sha256": "e9f028b3a68beccacb8b0f57653cea060f03fd0951977c84b374d281bc7d2a07",
+          "sizeBytes": 2955
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\NewAssembly.csproj",
+        "recordedSha256": "b5c7807936a629d2e499b7fa62d7345fdfd9e328f84ee2f4d05b73be268484ca",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-validation\\83e5e2f596d1a4bef68fe07a076198e0ea5e89440e5e3e71b8c286b7f65a0d7e\\files\\src\\NewAssembly\\NewAssembly.csproj",
+          "sha256": "b5c7807936a629d2e499b7fa62d7345fdfd9e328f84ee2f4d05b73be268484ca",
+          "sizeBytes": 1808
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-data-provider\\Program.cs",
+        "recordedSha256": "a24d0ebfd0ae0a88d35bd2c287ce97fb23e64df5f8f6022ff7469c30ea2e2778",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-validation\\83e5e2f596d1a4bef68fe07a076198e0ea5e89440e5e3e71b8c286b7f65a0d7e\\files\\tools\\verify-data-provider\\Program.cs",
+          "sha256": "a24d0ebfd0ae0a88d35bd2c287ce97fb23e64df5f8f6022ff7469c30ea2e2778",
+          "sizeBytes": 38716
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-data-provider\\VerifyDataProvider.csproj",
+        "recordedSha256": "be2753c0c82dec6ead86d143b6bdfe17eccb4898045ce504ca86a137f172042b",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-validation\\83e5e2f596d1a4bef68fe07a076198e0ea5e89440e5e3e71b8c286b7f65a0d7e\\files\\tools\\verify-data-provider\\VerifyDataProvider.csproj",
+          "sha256": "be2753c0c82dec6ead86d143b6bdfe17eccb4898045ce504ca86a137f172042b",
+          "sizeBytes": 1016
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyDataProvider\\Debug\\net9.0\\GameAssembly.DataProvider.Verification.dll",
+        "recordedSha256": "c084b598f777d40e889f369c04b48be3ec298f43d8627ce553834cd173421cc2",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-validation\\83e5e2f596d1a4bef68fe07a076198e0ea5e89440e5e3e71b8c286b7f65a0d7e\\files\\out\\managed\\VerifyDataProvider\\Debug\\net9.0\\GameAssembly.DataProvider.Verification.dll",
+          "sha256": "c084b598f777d40e889f369c04b48be3ec298f43d8627ce553834cd173421cc2",
+          "sizeBytes": 53760
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyDataProvider\\Debug\\net9.0\\Mono.Cecil.dll",
+        "recordedSha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-validation\\83e5e2f596d1a4bef68fe07a076198e0ea5e89440e5e3e71b8c286b7f65a0d7e\\files\\out\\managed\\VerifyDataProvider\\Debug\\net9.0\\Mono.Cecil.dll",
+          "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf",
+          "sizeBytes": 361472
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyDataProvider\\Debug\\net9.0\\BitPacking.dll",
+        "recordedSha256": "9582c9e7eee91d8203d0ba3777657d1b0c94c47e344191aa1ded8c8d7a4114aa",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-validation\\83e5e2f596d1a4bef68fe07a076198e0ea5e89440e5e3e71b8c286b7f65a0d7e\\files\\out\\managed\\VerifyDataProvider\\Debug\\net9.0\\BitPacking.dll",
+          "sha256": "9582c9e7eee91d8203d0ba3777657d1b0c94c47e344191aa1ded8c8d7a4114aa",
+          "sizeBytes": 2560
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyDataProvider\\Debug\\net9.0\\UnityEngine.CoreModule.dll",
+        "recordedSha256": "ed1788cc7211f3a1a766404425d40cb08c0011fa2ad245f782ca7c6d428dbeda",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\data-provider-validation\\83e5e2f596d1a4bef68fe07a076198e0ea5e89440e5e3e71b8c286b7f65a0d7e\\files\\out\\managed\\VerifyDataProvider\\Debug\\net9.0\\UnityEngine.CoreModule.dll",
+          "sha256": "ed1788cc7211f3a1a766404425d40cb08c0011fa2ad245f782ca7c6d428dbeda",
+          "sizeBytes": 3584
+        }
+      }
+    ],
+    "unavailablePriorMutableOutputs": [],
+    "historicalRetentionComplete": true,
+    "validation": {
+      "formatterSyntaxTreeValidationPassed": true,
+      "preformatReferencedSourcesRetainedWhereJournalMatched": true,
+      "currentManagedChecksPassed": true,
+      "currentSourceInputsRefreshed": true,
+      "originalNativeEvidenceUnmodified": true
+    },
+    "limitation": "Missing mutable old outputs are not reconstructed or claimed retained. Historical report/source snapshots plus fresh current managed and contract checks establish current state."
+  }
+}

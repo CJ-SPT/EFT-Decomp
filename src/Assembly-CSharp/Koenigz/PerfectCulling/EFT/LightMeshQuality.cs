@@ -9,12 +9,15 @@ namespace Koenigz.PerfectCulling.EFT;
 [Token(Token = "0x20012D5")]
 public enum LightMeshQuality
 {
-	[Token(Token = "0x400721E")]
-	Low,
-	[Token(Token = "0x400721F")]
-	Medium,
-	[Token(Token = "0x4007220")]
-	High,
-	[Token(Token = "0x4007221")]
-	Ultra
+    [Token(Token = "0x400721E")]
+    Low,
+
+    [Token(Token = "0x400721F")]
+    Medium,
+
+    [Token(Token = "0x4007220")]
+    High,
+
+    [Token(Token = "0x4007221")]
+    Ultra,
 }

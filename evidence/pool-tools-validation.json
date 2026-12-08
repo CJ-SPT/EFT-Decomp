@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "scope": "Managed source reconstruction and behavior verification only; no original game/native execution",
   "evidenceKind": "Managed verification execution against artifact-derived declarations and statically reviewed behavior",
   "sourceInputs": [
@@ -25,18 +25,18 @@
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-pool-tools\\VerifyPoolTools.csproj",
-      "sha256": "32f7a5727fd244b6651cee873ecf15030b60425ef8e1e616714401cb31f738f5",
-      "sizeBytes": 445
+      "sha256": "e5ae4d0fafff16ce43d7b07239ae2a86ba09b38f2992c3c4901b182eef32a10f",
+      "sizeBytes": 433
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-pool-tools\\Program.cs",
-      "sha256": "6cd077eb773fb592d9bb689254ab9f39e2c586f75abfd4b58f6f54a59b4d9c41",
-      "sizeBytes": 19750
+      "sha256": "c9616a6a18c991827e0296aba0aebd4c98fee3a02729a01acad32e381c619d62",
+      "sizeBytes": 22037
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
-      "sha256": "215adb8ba61f1cf72e7839cb2e16af834bfe1b28d8aef0d694d8e459d189e9ac",
-      "sizeBytes": 502
+      "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66",
+      "sizeBytes": 543
     }
   ],
   "originalContract": {
@@ -58,19 +58,24 @@
     "declarationMethodCount": 9,
     "configuration": "Release",
     "log": {
-      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\pool-tools\\managed-verification-release.log",
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\current-managed-validation\\pool-verification.log",
       "sha256": "8331c2add28167dfb6e43d99a74237cea6c08acb4b8810699f3232e319e7dcba",
       "sizeBytes": 57
+    },
+    "buildLog": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\current-managed-validation\\pool-build.log",
+      "sha256": "c65f66481b30980c3f35dfb88fe284655ff5d6fa807d6b4ba404ba8664069c2d",
+      "sizeBytes": 277
     }
   },
   "compiledManagedAssembly": {
-    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\PoolTools\\Release\\netstandard2.1\\PoolTools.dll",
-    "sha256": "45ac65e6a4ea3feb8406ed400472fdfffdd750114cf0276646c6b8af2acecaa8",
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\current-managed-validation\\PoolTools\\PoolTools.dll",
+    "sha256": "e4c243e60bc0ae2b13f6442f345145551d0363ad9d451e39d4dcfe19f5843321",
     "sizeBytes": 5120
   },
   "verifierAssembly": {
-    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyPoolTools\\Release\\net9.0\\GameAssembly.PoolTools.Verification.dll",
-    "sha256": "45ab71a14e98aa47b836383e50241d44cab1960b62c884b163eda6eda8da955c",
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\current-managed-validation\\PoolTools\\GameAssembly.PoolTools.Verification.dll",
+    "sha256": "6ef81a1a6c999487689cc00213e108ac3eb66a65dee73124d6d843244e68fe42",
     "sizeBytes": 29184
   },
   "coverage": {
@@ -89,7 +94,12 @@
   ],
   "nativeReaderRegressionTests": {
     "command": "python -m unittest discover -s tools -p test_pool_tools_behavior.py -v",
-    "passed": 4
+    "passed": 4,
+    "log": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\current-managed-validation\\pool-reader-tests.log",
+      "sha256": "4706715888a10dcc5d968da22e5bc4e7699d43bb42cc3df7381b79f17fe5324a",
+      "sizeBytes": 671
+    }
   },
   "currentSourceProject": "src/PoolTools/PoolTools.csproj",
   "currentCodeStatus": {
@@ -98,5 +108,91 @@
     "recoveryStatus": "managed-verified",
     "methodDetails": "evidence/member-ledger.json"
   },
-  "sourceLayout": "Consolidated original assembly workspace under src/PoolTools; reviewed source bodies unchanged by relocation."
+  "sourceLayout": "Consolidated original assembly workspace under src/PoolTools; reviewed source bodies unchanged by relocation.",
+  "readerInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\refresh_pool_player_managed_proofs.py",
+      "sha256": "515d67b2d1dc26b2458b221826f1dd3479299761dc18a1d35b662ae18ea10ad2",
+      "sizeBytes": 9195
+    }
+  ],
+  "formatRevision": {
+    "kind": "format-only-current-managed-proof-refresh",
+    "journal": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\formatting\\20261208-075712-4a54265e\\formatting.json",
+      "sha256": "eecddbb13838c90b5053d509f2f162aaa30501cf93148260286bb06032a7a5bd",
+      "sizeBytes": 4482494
+    },
+    "previousReport": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\pool-tools-validation\\9b7e8ceb62a96a9acba110dde25b667cd84105d7c95cac0cf69351cce73b4174\\report.json",
+      "sha256": "9b7e8ceb62a96a9acba110dde25b667cd84105d7c95cac0cf69351cce73b4174",
+      "sizeBytes": 4870
+    },
+    "sourceInputChanges": [
+      {
+        "path": "Directory.Build.props",
+        "beforeSnapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\formatting\\20261208-075712-4a54265e\\before\\Directory.Build.props",
+          "sha256": "215adb8ba61f1cf72e7839cb2e16af834bfe1b28d8aef0d694d8e459d189e9ac",
+          "sizeBytes": 502
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+          "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66",
+          "sizeBytes": 543
+        },
+        "verification": "XML element/attribute/text scope matched"
+      },
+      {
+        "path": "tools/verify-pool-tools/Program.cs",
+        "beforeSnapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\formatting\\20261208-075712-4a54265e\\before\\tools\\verify-pool-tools\\Program.cs",
+          "sha256": "6cd077eb773fb592d9bb689254ab9f39e2c586f75abfd4b58f6f54a59b4d9c41",
+          "sizeBytes": 19750
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-pool-tools\\Program.cs",
+          "sha256": "c9616a6a18c991827e0296aba0aebd4c98fee3a02729a01acad32e381c619d62",
+          "sizeBytes": 22037
+        },
+        "verification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "tools/verify-pool-tools/VerifyPoolTools.csproj",
+        "beforeSnapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\formatting\\20261208-075712-4a54265e\\before\\tools\\verify-pool-tools\\VerifyPoolTools.csproj",
+          "sha256": "32f7a5727fd244b6651cee873ecf15030b60425ef8e1e616714401cb31f738f5",
+          "sizeBytes": 445
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-pool-tools\\VerifyPoolTools.csproj",
+          "sha256": "e5ae4d0fafff16ce43d7b07239ae2a86ba09b38f2992c3c4901b182eef32a10f",
+          "sizeBytes": 433
+        },
+        "verification": "XML element/attribute/text scope matched"
+      }
+    ],
+    "previousMutableCompiledOutputs": [
+      {
+        "role": "compiledManagedAssembly",
+        "recordedIdentity": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\PoolTools\\Release\\netstandard2.1\\PoolTools.dll",
+          "sha256": "45ac65e6a4ea3feb8406ed400472fdfffdd750114cf0276646c6b8af2acecaa8",
+          "sizeBytes": 5120
+        },
+        "availability": "unavailable; prior mutable output overwritten before refresh"
+      },
+      {
+        "role": "verifierAssembly",
+        "recordedIdentity": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyPoolTools\\Release\\net9.0\\GameAssembly.PoolTools.Verification.dll",
+          "sha256": "45ab71a14e98aa47b836383e50241d44cab1960b62c884b163eda6eda8da955c",
+          "sizeBytes": 29184
+        },
+        "availability": "unavailable; prior mutable output overwritten before refresh"
+      }
+    ],
+    "compiledPrePostIlEquivalence": "not established; prior mutable compiled outputs were unavailable. Current declaration/behavior verification reran.",
+    "nativeReportsUnchanged": true
+  }
 }

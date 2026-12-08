@@ -8,9 +8,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000535")]
 public interface IPathTargetPoint : IPositionPoint
 {
-	[Token(Token = "0x600270D")]
-	bool IsSame(IPathTargetPoint point);
+    [Token(Token = "0x600270D")]
+    bool IsSame(IPathTargetPoint point);
 
-	[Token(Token = "0x600270E")]
-	void BotCome(BotOwner owner);
+    [Token(Token = "0x600270E")]
+    void BotCome(BotOwner owner);
 }

@@ -9,10 +9,12 @@ namespace EFT;
 [Token(Token = "0x2001734")]
 public enum InitLevelStage
 {
-	[Token(Token = "0x4008ACE")]
-	LoadingBundles,
-	[Token(Token = "0x4008ACF")]
-	CreatingPools,
-	[Token(Token = "0x4008AD0")]
-	LoadingMap
+    [Token(Token = "0x4008ACE")]
+    LoadingBundles,
+
+    [Token(Token = "0x4008ACF")]
+    CreatingPools,
+
+    [Token(Token = "0x4008AD0")]
+    LoadingMap,
 }

@@ -9,12 +9,15 @@ namespace EFT;
 [Token(Token = "0x200206A")]
 public enum EHintDecalsType
 {
-	[Token(Token = "0x400BBEE")]
-	Draft,
-	[Token(Token = "0x400BBEF")]
-	Marker,
-	[Token(Token = "0x400BBF0")]
-	Paint,
-	[Token(Token = "0x400BBF1")]
-	HandDrawn
+    [Token(Token = "0x400BBEE")]
+    Draft,
+
+    [Token(Token = "0x400BBEF")]
+    Marker,
+
+    [Token(Token = "0x400BBF0")]
+    Paint,
+
+    [Token(Token = "0x400BBF1")]
+    HandDrawn,
 }

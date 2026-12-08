@@ -9,12 +9,15 @@ namespace EFT.UI;
 [Token(Token = "0x2003731")]
 public enum EButtonAnimationState
 {
-	[Token(Token = "0x4011B0C")]
-	Normal,
-	[Token(Token = "0x4011B0D")]
-	Highlighted,
-	[Token(Token = "0x4011B0E")]
-	Pressed,
-	[Token(Token = "0x4011B0F")]
-	Disabled
+    [Token(Token = "0x4011B0C")]
+    Normal,
+
+    [Token(Token = "0x4011B0D")]
+    Highlighted,
+
+    [Token(Token = "0x4011B0E")]
+    Pressed,
+
+    [Token(Token = "0x4011B0F")]
+    Disabled,
 }

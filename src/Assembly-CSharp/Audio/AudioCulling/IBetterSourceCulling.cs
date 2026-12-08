@@ -9,9 +9,9 @@ namespace Audio.AudioCulling;
 [Token(Token = "0x200122F")]
 public interface IBetterSourceCulling
 {
-	[Token(Token = "0x6007704")]
-	void Register(BetterSource source);
+    [Token(Token = "0x6007704")]
+    void Register(BetterSource source);
 
-	[Token(Token = "0x6007705")]
-	void Remove(BetterSource source);
+    [Token(Token = "0x6007705")]
+    void Remove(BetterSource source);
 }

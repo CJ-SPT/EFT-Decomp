@@ -9,10 +9,11 @@ namespace EFT;
 [Token(Token = "0x2001753")]
 public enum EBuffRarity
 {
-	[Token(Token = "0x4008B68")]
-	[JsonEnumName("common")]
-	Common,
-	[Token(Token = "0x4008B69")]
-	[JsonEnumName("rare")]
-	Rare
+    [Token(Token = "0x4008B68")]
+    [JsonEnumName("common")]
+    Common,
+
+    [Token(Token = "0x4008B69")]
+    [JsonEnumName("rare")]
+    Rare,
 }

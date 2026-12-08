@@ -9,6 +9,4 @@ namespace EFT.Game.Spawning;
 
 [Token(Token = "0x2003246")]
 [Obfuscation(Exclude = true)]
-public interface ISpawnColliderParams
-{
-}
+public interface ISpawnColliderParams { }

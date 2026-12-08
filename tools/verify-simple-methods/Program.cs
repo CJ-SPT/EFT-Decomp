@@ -26,8 +26,13 @@ internal static class Program
                 {
                     object actual = method.Invoke(instance, null);
                     string kind = candidate.GetProperty("returnType").GetProperty("kind").GetString();
-                    if (kind == "BOOLEAN") Check((bool)actual == (candidate.GetProperty("pattern").GetProperty("value").GetInt32() != 0), "AL boolean constant");
-                    else Check(actual == null, "RAX null constant");
+                    if (kind == "BOOLEAN")
+                        Check(
+                            (bool)actual == (candidate.GetProperty("pattern").GetProperty("value").GetInt32() != 0),
+                            "AL boolean constant"
+                        );
+                    else
+                        Check(actual == null, "RAX null constant");
                     cases++;
                     continue;
                 }
@@ -41,10 +46,12 @@ internal static class Program
                         // CMP r/m32,0 followed by SETLE: ZF || SF!=OF.
                         // Subtraction of zero cannot overflow; SF is bit31.
                         uint native = unchecked((uint)(int)value);
-                        bool zero = native == 0, sign = (native & 0x80000000u) != 0;
+                        bool zero = native == 0,
+                            sign = (native & 0x80000000u) != 0;
                         Check((bool)actual == (zero || sign), "signed CMP/SETLE flags");
                     }
-                    else Check(Same(actual, value), "native field load preserves value/reference/bits");
+                    else
+                        Check(Same(actual, value), "native field load preserves value/reference/bits");
                     Check(Same(field.GetValue(instance), value), "getter does not alter field");
                     cases++;
                 }
@@ -62,24 +69,41 @@ internal static class Program
 
     private static IEnumerable<object> Values(Type type)
     {
-        if (type == typeof(bool)) return new object[] { false, true };
-        if (type == typeof(int)) return new object[] { int.MinValue, -1, 0, 1, int.MaxValue };
-        if (type == typeof(float)) return new object[] { BitConverter.Int32BitsToSingle(unchecked((int)0x7FC01234)), float.NegativeInfinity, -0.0f, 0.0f, 1.25f, float.MaxValue, float.PositiveInfinity };
-        if (type == typeof(string)) return new object[] { null, "", new string('x', 3) };
-        if (type.IsArray) return new object[] { null, Array.CreateInstance(type.GetElementType(), 0), Array.CreateInstance(type.GetElementType(), 2) };
+        if (type == typeof(bool))
+            return new object[] { false, true };
+        if (type == typeof(int))
+            return new object[] { int.MinValue, -1, 0, 1, int.MaxValue };
+        if (type == typeof(float))
+            return new object[]
+            {
+                BitConverter.Int32BitsToSingle(unchecked((int)0x7FC01234)),
+                float.NegativeInfinity,
+                -0.0f,
+                0.0f,
+                1.25f,
+                float.MaxValue,
+                float.PositiveInfinity,
+            };
+        if (type == typeof(string))
+            return new object[] { null, "", new string('x', 3) };
+        if (type.IsArray)
+            return new object[] { null, Array.CreateInstance(type.GetElementType(), 0), Array.CreateInstance(type.GetElementType(), 2) };
         throw new NotSupportedException("Isolated verification type: " + type);
     }
 
     private static bool Same(object actual, object expected)
     {
-        if (expected is float number) return actual is float value && BitConverter.SingleToInt32Bits(value) == BitConverter.SingleToInt32Bits(number);
-        if (expected == null || expected is string || expected is Array) return ReferenceEquals(actual, expected);
+        if (expected is float number)
+            return actual is float value && BitConverter.SingleToInt32Bits(value) == BitConverter.SingleToInt32Bits(number);
+        if (expected == null || expected is string || expected is Array)
+            return ReferenceEquals(actual, expected);
         return Equals(actual, expected);
     }
 
     private static void Check(bool condition, string message)
     {
         checks++;
-        if (!condition) throw new InvalidOperationException(message);
+        if (!condition)
+            throw new InvalidOperationException(message);
     }
 }

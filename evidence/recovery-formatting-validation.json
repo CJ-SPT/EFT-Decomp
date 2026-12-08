@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "scope": "Formatting proof refresh only; no new method implementations, source edits, shared Main map/status edits or original execution.",
+  "status": "passed",
+  "formatJournal": {
+    "path": "out/formatting/20261208-075712-4a54265e/formatting.json",
+    "sha256": "eecddbb13838c90b5053d509f2f162aaa30501cf93148260286bb06032a7a5bd",
+    "sizeBytes": 4482494
+  },
+  "preFormatArchive": {
+    "path": "out/format-proof-refresh/pre-format/journal.json",
+    "sha256": "ae4ebfe0513f8db579ab30f1879d520800c0497e584ec9bc0fe8d2a7442ad96c",
+    "sizeBytes": 5324
+  },
+  "promotionProofs": [
+    {
+      "path": "evidence/main-simple-methods-promotion.json",
+      "sha256": "4d198eeadedfdcbba48d1e48ac237d05f9672527036647ae293b3500a87fb38f",
+      "sizeBytes": 27334
+    },
+    {
+      "path": "evidence/inventory-methods-promotion.json",
+      "sha256": "06a3cb9dd72a2c3b5f7167cf4cdd56ae709bf419fea9f5c348aea8127af5de69",
+      "sizeBytes": 30049
+    },
+    {
+      "path": "evidence/intvec2-promotion.json",
+      "sha256": "550b218ae89628ebb0985e8122a82e5de39e8a4bfbdcb3f96a648b80a856fd77",
+      "sizeBytes": 25404
+    }
+  ],
+  "currentVerification": {
+    "simple": {
+      "status": "passed",
+      "configuration": "Release",
+      "command": "dotnet run --project tools/verify-simple-methods/VerifySimpleMethods.csproj --configuration Release -- \"E:\\SPT 5.0.x\\Development\\GameAssembly\"",
+      "marker": "MAIN_SIMPLE_METHODS_OK methods=20 cases=67 checks=128",
+      "methods": 20,
+      "cases": 67,
+      "checks": 128,
+      "exitCode": 0,
+      "log": {
+        "path": "out/format-proof-refresh/post-format/simple-release.log",
+        "sha256": "1a1b0cdede3251ceb27456d2461b747c7b2798fe6f56625e1ca116847a5f935f",
+        "sizeBytes": 55
+      }
+    },
+    "inventory": {
+      "status": "passed",
+      "configuration": "Release",
+      "command": "dotnet run --project tools/verify-inventory-methods/VerifyInventoryMethods.csproj --configuration Release",
+      "marker": "INVENTORY_METHODS_OK methods=15 cases=809 checks=2192",
+      "methods": 15,
+      "cases": 809,
+      "checks": 2192,
+      "exitCode": 0,
+      "log": {
+        "path": "out/format-proof-refresh/post-format/inventory-release.log",
+        "sha256": "6f0c3c24031ec10d2a9fc8e3dd41fc1d9f1c7a50fd98b615bf9e38352cc78d7a",
+        "sizeBytes": 55
+      }
+    },
+    "intvec2": {
+      "status": "passed",
+      "configuration": "Release",
+      "command": "dotnet run --project tools/verify-intvec2/VerifyIntVec2.csproj --configuration Release",
+      "marker": "INTVEC2_METHODS_OK methods=13 cases=3561 checks=14992",
+      "methods": 13,
+      "cases": 3561,
+      "checks": 14992,
+      "exitCode": 0,
+      "log": {
+        "path": "out/format-proof-refresh/post-format/intvec2-release.log",
+        "sha256": "15a1c56315c843b8ea181a390d1e780d3816d252b228aeb2e347efbf5e50cbab",
+        "sizeBytes": 55
+      }
+    }
+  },
+  "identityGuardRegressions": {
+    "status": "passed",
+    "tests": 8,
+    "log": {
+      "path": "out/format-proof-refresh/post-format/guard-tests.log",
+      "sha256": "9f19866c8af7bd0425354480972b9749c259e92bd47393c4d7e76dcf44f46db3",
+      "sizeBytes": 111
+    }
+  },
+  "selectedReviewedMethods": 48,
+  "managedCases": 4437,
+  "managedChecks": 17312,
+  "allSelectedStatementTokensUnchanged": true,
+  "originalNativeEvidenceUnchanged": true,
+  "currentMainStatus": {
+    "path": "src/Assembly-CSharp/.source-status.json",
+    "role": "mixed",
+    "reviewedMemberCount": 7870,
+    "unrecoveredExplicitBodies": 91190,
+    "preservedDeclarations": 4946,
+    "protectedFileCount": 1937,
+    "sourceFilesCoveredByThisProof": [
+      "IntVec2.cs"
+    ],
+    "wholeAssemblyReimplemented": false
+  }
+}

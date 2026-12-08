@@ -10,6 +10,6 @@ namespace EFT;
 [Token(Token = "0x2001917")]
 public interface IInventoryMagazineCheckHandler : IItemRelatedView
 {
-	[Token(Token = "0x6009F52")]
-	void OnInventoryMagazineCheck(Magazine item, float time, bool status);
+    [Token(Token = "0x6009F52")]
+    void OnInventoryMagazineCheck(Magazine item, float time, bool status);
 }

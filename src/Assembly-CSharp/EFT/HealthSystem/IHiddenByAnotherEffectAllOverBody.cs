@@ -10,10 +10,10 @@ namespace EFT.HealthSystem;
 [Token(Token = "0x2002CA1")]
 public interface IHiddenByAnotherEffectAllOverBody
 {
-	[Token(Token = "0x17002AA6")]
-	Type[] HiddenByTypes
-	{
-		[Token(Token = "0x6011599")]
-		get;
-	}
+    [Token(Token = "0x17002AA6")]
+    Type[] HiddenByTypes
+    {
+        [Token(Token = "0x6011599")]
+        get;
+    }
 }

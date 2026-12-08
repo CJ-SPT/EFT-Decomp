@@ -10,6 +10,6 @@ namespace EFT.UI.DragAndDrop;
 [Token(Token = "0x2003EC0")]
 public interface IResizableGridView
 {
-	[Token(Token = "0x6017E32")]
-	void FitGridForItem(Item item);
+    [Token(Token = "0x6017E32")]
+    void FitGridForItem(Item item);
 }

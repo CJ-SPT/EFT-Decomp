@@ -6,4 +6,10 @@ using System.Runtime.InteropServices;
 using Il2CppDummyDll;
 
 [Token(Token = "0x2000542")]
-public delegate PatrolPointContainer FindNextPointDelegate(bool withSetting, bool withoutNext, [Optional][DefaultParameterValue(-1)] int minSubTargets, [Optional][DefaultParameterValue(true)] bool canCut, [Optional] PatrolPointFilterDelegate pointFilter);
+public delegate PatrolPointContainer FindNextPointDelegate(
+    bool withSetting,
+    bool withoutNext,
+    [Optional] [DefaultParameterValue(-1)] int minSubTargets,
+    [Optional] [DefaultParameterValue(true)] bool canCut,
+    [Optional] PatrolPointFilterDelegate pointFilter
+);

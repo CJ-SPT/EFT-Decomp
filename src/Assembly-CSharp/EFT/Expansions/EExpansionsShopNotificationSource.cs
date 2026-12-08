@@ -9,8 +9,9 @@ namespace EFT.Expansions;
 [Token(Token = "0x2002369")]
 public enum EExpansionsShopNotificationSource
 {
-	[Token(Token = "0x400CB05")]
-	Lobby,
-	[Token(Token = "0x400CB06")]
-	Browser
+    [Token(Token = "0x400CB05")]
+    Lobby,
+
+    [Token(Token = "0x400CB06")]
+    Browser,
 }

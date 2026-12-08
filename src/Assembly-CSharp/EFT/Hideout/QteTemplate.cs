@@ -11,11 +11,11 @@ namespace EFT.Hideout;
 [Token(Token = "0x20026A6")]
 public struct QteTemplate
 {
-	[Token(Token = "0x400D878")]
-	[FieldOffset(Offset = "0x0")]
-	public EQteType Type;
+    [Token(Token = "0x400D878")]
+    [FieldOffset(Offset = "0x0")]
+    public EQteType Type;
 
-	[Token(Token = "0x400D879")]
-	[FieldOffset(Offset = "0x8")]
-	public QTEAction Action;
+    [Token(Token = "0x400D879")]
+    [FieldOffset(Offset = "0x8")]
+    public QTEAction Action;
 }

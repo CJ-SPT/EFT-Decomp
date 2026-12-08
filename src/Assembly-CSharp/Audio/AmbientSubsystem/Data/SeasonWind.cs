@@ -11,10 +11,10 @@ namespace Audio.AmbientSubsystem.Data;
 [Token(Token = "0x20012B6")]
 public class SeasonWind : SerializableEnumDictionary<ESeasonStatus, WindBySpeed>
 {
-	[Token(Token = "0x60079D8")]
-	[Address(RVA = "0x225F950", Offset = "0x225E350", VA = "0x18225F950")]
-	public SeasonWind()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060079D8 token=0x60079D8 RVA=0x225F950");
-	}
+    [Token(Token = "0x60079D8")]
+    [Address(RVA = "0x225F950", Offset = "0x225E350", VA = "0x18225F950")]
+    public SeasonWind()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060079D8 token=0x60079D8 RVA=0x225F950");
+    }
 }

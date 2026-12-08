@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x20005ED")]
 public enum EBotRequestMode
 {
-	[Token(Token = "0x4002056")]
-	Fight,
-	[Token(Token = "0x4002057")]
-	Peace
+    [Token(Token = "0x4002056")]
+    Fight,
+
+    [Token(Token = "0x4002057")]
+    Peace,
 }

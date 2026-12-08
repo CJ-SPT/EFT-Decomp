@@ -9,8 +9,9 @@ namespace Prism.Utils;
 [Token(Token = "0x20012EF")]
 public enum AOBlurType
 {
-	[Token(Token = "0x400727E")]
-	Fast = 1,
-	[Token(Token = "0x400727F")]
-	Wide
+    [Token(Token = "0x400727E")]
+    Fast = 1,
+
+    [Token(Token = "0x400727F")]
+    Wide,
 }

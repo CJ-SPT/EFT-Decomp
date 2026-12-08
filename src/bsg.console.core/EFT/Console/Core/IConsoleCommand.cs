@@ -10,13 +10,13 @@ namespace EFT.Console.Core;
 [Token(Token = "0x2000042")]
 public interface IConsoleCommand
 {
-	[Token(Token = "0x17000027")]
-	object[] ArgumentsValue
-	{
-		[Token(Token = "0x6000117")]
-		get;
-	}
+    [Token(Token = "0x17000027")]
+    object[] ArgumentsValue
+    {
+        [Token(Token = "0x6000117")]
+        get;
+    }
 
-	[Token(Token = "0x6000116")]
-	void Execute(ConsoleProcessor processor, Action<Exception> onComplete);
+    [Token(Token = "0x6000116")]
+    void Execute(ConsoleProcessor processor, Action<Exception> onComplete);
 }

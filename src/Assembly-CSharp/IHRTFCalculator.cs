@@ -8,6 +8,6 @@ using UnityEngine;
 [Token(Token = "0x2000ADB")]
 public interface IHRTFCalculator
 {
-	[Token(Token = "0x6004C75")]
-	float CalculateHRTF(Vector3 sourcePosition);
+    [Token(Token = "0x6004C75")]
+    float CalculateHRTF(Vector3 sourcePosition);
 }

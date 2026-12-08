@@ -9,10 +9,12 @@ namespace RenderStackStructure.ImageEffects.UiBloom;
 [Token(Token = "0x2000042")]
 public enum UiBloomHdrMode
 {
-	[Token(Token = "0x40001CD")]
-	Auto,
-	[Token(Token = "0x40001CE")]
-	On,
-	[Token(Token = "0x40001CF")]
-	Off
+    [Token(Token = "0x40001CD")]
+    Auto,
+
+    [Token(Token = "0x40001CE")]
+    On,
+
+    [Token(Token = "0x40001CF")]
+    Off,
 }

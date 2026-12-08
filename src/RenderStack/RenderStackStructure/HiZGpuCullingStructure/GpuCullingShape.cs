@@ -9,8 +9,9 @@ namespace RenderStackStructure.HiZGpuCullingStructure;
 [Token(Token = "0x20001EC")]
 public enum GpuCullingShape
 {
-	[Token(Token = "0x4000E83")]
-	Sphere,
-	[Token(Token = "0x4000E84")]
-	Aabb
+    [Token(Token = "0x4000E83")]
+    Sphere,
+
+    [Token(Token = "0x4000E84")]
+    Aabb,
 }

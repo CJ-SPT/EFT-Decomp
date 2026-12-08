@@ -12,15 +12,15 @@ namespace EFT.Hideout;
 [Token(Token = "0x2002508")]
 public sealed class HideoutCustomizationGlobalOffer : HideoutCustomizationOffer
 {
-	[Token(Token = "0x400D0F0")]
-	[FieldOffset(Offset = "0x68")]
-	[JsonProperty("itemId")]
-	public MongoID ItemId;
+    [Token(Token = "0x400D0F0")]
+    [FieldOffset(Offset = "0x68")]
+    [JsonProperty("itemId")]
+    public MongoID ItemId;
 
-	[Token(Token = "0x600E8D6")]
-	[Address(RVA = "0xD01B00", Offset = "0xD00500", VA = "0x180D01B00")]
-	public HideoutCustomizationGlobalOffer()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600E8D6 token=0x600E8D6 RVA=0xD01B00");
-	}
+    [Token(Token = "0x600E8D6")]
+    [Address(RVA = "0xD01B00", Offset = "0xD00500", VA = "0x180D01B00")]
+    public HideoutCustomizationGlobalOffer()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600E8D6 token=0x600E8D6 RVA=0xD01B00");
+    }
 }

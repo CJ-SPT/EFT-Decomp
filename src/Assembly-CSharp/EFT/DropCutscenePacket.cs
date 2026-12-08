@@ -9,7 +9,7 @@ namespace EFT;
 [Token(Token = "0x2001ADB")]
 public struct DropCutscenePacket
 {
-	[Token(Token = "0x4009D33")]
-	[FieldOffset(Offset = "0x0")]
-	public bool Value;
+    [Token(Token = "0x4009D33")]
+    [FieldOffset(Offset = "0x0")]
+    public bool Value;
 }

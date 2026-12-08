@@ -9,16 +9,21 @@ namespace EFT.Settings.Graphics;
 [Token(Token = "0x2002297")]
 public enum ESSAOMode
 {
-	[Token(Token = "0x400C6F2")]
-	Off,
-	[Token(Token = "0x400C6F3")]
-	FastestPerformance,
-	[Token(Token = "0x400C6F4")]
-	FastPerformance,
-	[Token(Token = "0x400C6F5")]
-	HighQuality,
-	[Token(Token = "0x400C6F6")]
-	HighestQuality,
-	[Token(Token = "0x400C6F7")]
-	ColoredHighestQuality
+    [Token(Token = "0x400C6F2")]
+    Off,
+
+    [Token(Token = "0x400C6F3")]
+    FastestPerformance,
+
+    [Token(Token = "0x400C6F4")]
+    FastPerformance,
+
+    [Token(Token = "0x400C6F5")]
+    HighQuality,
+
+    [Token(Token = "0x400C6F6")]
+    HighestQuality,
+
+    [Token(Token = "0x400C6F7")]
+    ColoredHighestQuality,
 }

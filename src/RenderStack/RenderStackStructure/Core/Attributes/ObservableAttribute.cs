@@ -11,10 +11,10 @@ namespace RenderStackStructure.Core.Attributes;
 [AttributeUsage(AttributeTargets.Class | AttributeTargets.Property | AttributeTargets.Field)]
 public class ObservableAttribute : Attribute
 {
-	[Token(Token = "0x6001AF0")]
-	[Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
-	public ObservableAttribute()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001AF0 token=0x6001AF0 RVA=0x6C2000");
-	}
+    [Token(Token = "0x6001AF0")]
+    [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
+    public ObservableAttribute()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06001AF0 token=0x6001AF0 RVA=0x6C2000");
+    }
 }

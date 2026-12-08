@@ -10,10 +10,10 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002F16")]
 public sealed class PromoContainerTemplate : SingleUseContainerTemplate
 {
-	[Token(Token = "0x60120F7")]
-	[Address(RVA = "0x1099E60", Offset = "0x1098860", VA = "0x181099E60")]
-	public PromoContainerTemplate()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060120F7 token=0x60120F7 RVA=0x1099E60");
-	}
+    [Token(Token = "0x60120F7")]
+    [Address(RVA = "0x1099E60", Offset = "0x1098860", VA = "0x181099E60")]
+    public PromoContainerTemplate()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060120F7 token=0x60120F7 RVA=0x1099E60");
+    }
 }

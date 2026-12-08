@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000707")]
 public enum ERequestHandlingMode
 {
-	[Token(Token = "0x4002A0A")]
-	Default,
-	[Token(Token = "0x4002A0B")]
-	Ignore,
-	[Token(Token = "0x4002A0C")]
-	AbortOnFail
+    [Token(Token = "0x4002A0A")]
+    Default,
+
+    [Token(Token = "0x4002A0B")]
+    Ignore,
+
+    [Token(Token = "0x4002A0C")]
+    AbortOnFail,
 }

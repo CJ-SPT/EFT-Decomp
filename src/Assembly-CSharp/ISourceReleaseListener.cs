@@ -7,6 +7,6 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000AE4")]
 public interface ISourceReleaseListener
 {
-	[Token(Token = "0x6004CB2")]
-	void OnSourceReleased(BetterSource source);
+    [Token(Token = "0x6004CB2")]
+    void OnSourceReleased(BetterSource source);
 }

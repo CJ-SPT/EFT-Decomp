@@ -10,10 +10,10 @@ using Sirenix.OdinInspector;
 [AttributeUsage(AttributeTargets.Method)]
 public class EditorButtonAttribute : ButtonAttribute
 {
-	[Token(Token = "0x6000582")]
-	[Address(RVA = "0x16F7C10", Offset = "0x16F6610", VA = "0x1816F7C10")]
-	public EditorButtonAttribute()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000582 token=0x6000582 RVA=0x16F7C10");
-	}
+    [Token(Token = "0x6000582")]
+    [Address(RVA = "0x16F7C10", Offset = "0x16F6610", VA = "0x1816F7C10")]
+    public EditorButtonAttribute()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000582 token=0x6000582 RVA=0x16F7C10");
+    }
 }

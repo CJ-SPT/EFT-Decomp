@@ -8,6 +8,4 @@ using RenderStackStructure.Core;
 namespace RenderStackStructure.DistortionStructure;
 
 [Token(Token = "0x20002A4")]
-public interface IDistortion : IRenderStackObjectHost<DistortRenderer>, IRenderStackObjectHost, IFeature
-{
-}
+public interface IDistortion : IRenderStackObjectHost<DistortRenderer>, IRenderStackObjectHost, IFeature { }

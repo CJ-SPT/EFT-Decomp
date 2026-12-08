@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.HealthSystem;
 
 [Token(Token = "0x2002CA7")]
-public interface IDehydration : IHealthEffect, IRestorable
-{
-}
+public interface IDehydration : IHealthEffect, IRestorable { }

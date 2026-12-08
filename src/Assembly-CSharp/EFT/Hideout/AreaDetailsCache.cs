@@ -9,19 +9,19 @@ namespace EFT.Hideout;
 [Token(Token = "0x20025DA")]
 public struct AreaDetailsCache
 {
-	[Token(Token = "0x400D49C")]
-	[FieldOffset(Offset = "0x0")]
-	public EDetailsType Type;
+    [Token(Token = "0x400D49C")]
+    [FieldOffset(Offset = "0x0")]
+    public EDetailsType Type;
 
-	[Token(Token = "0x400D49D")]
-	[FieldOffset(Offset = "0x4")]
-	public bool IsActive;
+    [Token(Token = "0x400D49D")]
+    [FieldOffset(Offset = "0x4")]
+    public bool IsActive;
 
-	[Token(Token = "0x400D49E")]
-	[FieldOffset(Offset = "0x8")]
-	public int Percentages;
+    [Token(Token = "0x400D49E")]
+    [FieldOffset(Offset = "0x8")]
+    public int Percentages;
 
-	[Token(Token = "0x400D49F")]
-	[FieldOffset(Offset = "0xC")]
-	public int Value;
+    [Token(Token = "0x400D49F")]
+    [FieldOffset(Offset = "0xC")]
+    public int Value;
 }

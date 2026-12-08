@@ -8,10 +8,10 @@ using UnityEngine;
 [Token(Token = "0x200024D")]
 public interface IPositionPoint
 {
-	[Token(Token = "0x17000382")]
-	Vector3 Position
-	{
-		[Token(Token = "0x6000D1D")]
-		get;
-	}
+    [Token(Token = "0x17000382")]
+    Vector3 Position
+    {
+        [Token(Token = "0x6000D1D")]
+        get;
+    }
 }

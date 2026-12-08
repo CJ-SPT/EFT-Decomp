@@ -10,10 +10,10 @@ using UnityEngine;
 [AddComponentMenu("Image Effects/Amplify Motion Object")]
 public class AmplifyMotionObject : AmplifyMotionObjectBase
 {
-	[Token(Token = "0x6000300")]
-	[Address(RVA = "0x70E910", Offset = "0x70D310", VA = "0x18070E910")]
-	public AmplifyMotionObject()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000300 token=0x6000300 RVA=0x70E910");
-	}
+    [Token(Token = "0x6000300")]
+    [Address(RVA = "0x70E910", Offset = "0x70D310", VA = "0x18070E910")]
+    public AmplifyMotionObject()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000300 token=0x6000300 RVA=0x70E910");
+    }
 }

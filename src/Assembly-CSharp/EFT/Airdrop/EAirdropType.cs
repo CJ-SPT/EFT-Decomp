@@ -9,12 +9,15 @@ namespace EFT.Airdrop;
 [Token(Token = "0x20027EA")]
 public enum EAirdropType
 {
-	[Token(Token = "0x400DF43")]
-	Common,
-	[Token(Token = "0x400DF44")]
-	Supply,
-	[Token(Token = "0x400DF45")]
-	Medical,
-	[Token(Token = "0x400DF46")]
-	Weapon
+    [Token(Token = "0x400DF43")]
+    Common,
+
+    [Token(Token = "0x400DF44")]
+    Supply,
+
+    [Token(Token = "0x400DF45")]
+    Medical,
+
+    [Token(Token = "0x400DF46")]
+    Weapon,
 }

@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.HealthSystem;
 
 [Token(Token = "0x2002CBE")]
-public interface IChronicStaminaFatigue : IHealthEffect, IEffectTriggersUIPanel
-{
-}
+public interface IChronicStaminaFatigue : IHealthEffect, IEffectTriggersUIPanel { }

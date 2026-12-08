@@ -10,10 +10,10 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002EE9")]
 public class MasterModTemplate : ModTemplate
 {
-	[Token(Token = "0x6012049")]
-	[Address(RVA = "0x1099E60", Offset = "0x1098860", VA = "0x181099E60")]
-	public MasterModTemplate()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06012049 token=0x6012049 RVA=0x1099E60");
-	}
+    [Token(Token = "0x6012049")]
+    [Address(RVA = "0x1099E60", Offset = "0x1098860", VA = "0x181099E60")]
+    public MasterModTemplate()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06012049 token=0x6012049 RVA=0x1099E60");
+    }
 }

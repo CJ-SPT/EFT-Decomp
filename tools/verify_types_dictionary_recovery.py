@@ -74,7 +74,7 @@ def main():
                         "status": "managed-verified", "behavior": text, "nativeEntryPoints": entry_points,
                         "keyInstructions": [instructions[anchor] for anchor in anchors]})
     source = root / "src/NewAssembly/TypesDictionary.cs"
-    report = {"schemaVersion": 1, "assembly": "NewAssembly", "scope": "TypesDictionary<T> only; DataProvider and the remainder of NewAssembly remain unresolved.",
+    report = {"schemaVersion": 1, "assembly": "NewAssembly", "scope": "TypesDictionary<T> independent source/type verification; DataProvider coverage is recorded separately in evidence/data-provider-recovery.json.",
               "evidenceKind": "Offline original native/metadata inspection and reconstructed managed execution; no original methods executed.",
               "binary": native["binary"], "metadata": native["metadata"], "registration": native["registration"],
               "typeDefinitionIndex": original["typeDefinitionIndex"], "originalTypeToken": f"0x{original['token']:08X}",
@@ -85,7 +85,7 @@ def main():
               "sourceInputs": [fingerprint(path) for path in [source, project, project.with_name("Program.cs"), Path(__file__), root / "tools/inspect_types_dictionary.py", root / "Directory.Build.props"]],
               "limitations": ["Native instructions are statically reviewed; the installed game's runtime behavior is not executed.",
                               "Generic reference and fully shared native bodies are paired by registration. SDK dictionary and cast behavior implement the corresponding managed operations.",
-                              "The verifier compiles the actual selected source type in isolation; it does not execute unresolved DataProvider methods.",
+                              "The verifier compiles the actual selected source type in isolation; full NewAssembly/DataProvider verification is recorded separately.",
                               "The annotation helper is a derived metadata-only DLL reference; its framework scope normalization is independently verified by the reference preparer audit."]}
     destination = root / "evidence/types-dictionary-recovery.json"
     destination.write_text(json.dumps(report, indent=2)+"\n")

@@ -9,10 +9,12 @@ namespace RenderStackStructure.HbaoStructure;
 [Token(Token = "0x200026C")]
 public enum PerPixelNormals
 {
-	[Token(Token = "0x400107A")]
-	GBuffer,
-	[Token(Token = "0x400107B")]
-	Camera,
-	[Token(Token = "0x400107C")]
-	Reconstruct
+    [Token(Token = "0x400107A")]
+    GBuffer,
+
+    [Token(Token = "0x400107B")]
+    Camera,
+
+    [Token(Token = "0x400107C")]
+    Reconstruct,
 }

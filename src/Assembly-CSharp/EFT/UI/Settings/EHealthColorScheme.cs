@@ -9,8 +9,9 @@ namespace EFT.UI.Settings;
 [Token(Token = "0x2003D5B")]
 public enum EHealthColorScheme
 {
-	[Token(Token = "0x4013CE2")]
-	WhiteToRed,
-	[Token(Token = "0x4013CE3")]
-	GreenToRed
+    [Token(Token = "0x4013CE2")]
+    WhiteToRed,
+
+    [Token(Token = "0x4013CE3")]
+    GreenToRed,
 }

@@ -10,9 +10,9 @@ namespace EFT.Tripwire;
 [Token(Token = "0x2002469")]
 public interface ISoundInteractionController : IDisposable
 {
-	[Token(Token = "0x600E5E3")]
-	void PlayInteractionSound(bool hasSpecialItem = false);
+    [Token(Token = "0x600E5E3")]
+    void PlayInteractionSound(bool hasSpecialItem = false);
 
-	[Token(Token = "0x600E5E4")]
-	void StopInteractionSound(bool interactionSuccess, bool hasSpecialItem = false);
+    [Token(Token = "0x600E5E4")]
+    void StopInteractionSound(bool interactionSuccess, bool hasSpecialItem = false);
 }

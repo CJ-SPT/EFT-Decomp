@@ -10,16 +10,16 @@ namespace Audio;
 [Token(Token = "0x20010C5")]
 public interface ITab : IDisposable
 {
-	[Token(Token = "0x170010D4")]
-	string Title
-	{
-		[Token(Token = "0x6006EAB")]
-		get;
-	}
+    [Token(Token = "0x170010D4")]
+    string Title
+    {
+        [Token(Token = "0x6006EAB")]
+        get;
+    }
 
-	[Token(Token = "0x6006EAC")]
-	void OnEnable();
+    [Token(Token = "0x6006EAC")]
+    void OnEnable();
 
-	[Token(Token = "0x6006EAD")]
-	void Draw();
+    [Token(Token = "0x6006EAD")]
+    void Draw();
 }

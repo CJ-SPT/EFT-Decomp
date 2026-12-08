@@ -9,6 +9,6 @@ namespace EFT.Weather;
 [Token(Token = "0x2002737")]
 public interface IWeatherFactory<out TWeather>
 {
-	[Token(Token = "0x600F4DB")]
-	TWeather Create(WeatherNode node);
+    [Token(Token = "0x600F4DB")]
+    TWeather Create(WeatherNode node);
 }

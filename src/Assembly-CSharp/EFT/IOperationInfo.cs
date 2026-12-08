@@ -9,17 +9,17 @@ namespace EFT;
 [Token(Token = "0x200194C")]
 public interface IOperationInfo
 {
-	[Token(Token = "0x17001854")]
-	ushort OperationId
-	{
-		[Token(Token = "0x6009FCB")]
-		get;
-	}
+    [Token(Token = "0x17001854")]
+    ushort OperationId
+    {
+        [Token(Token = "0x6009FCB")]
+        get;
+    }
 
-	[Token(Token = "0x17001855")]
-	MongoID OwnerId
-	{
-		[Token(Token = "0x6009FCC")]
-		get;
-	}
+    [Token(Token = "0x17001855")]
+    MongoID OwnerId
+    {
+        [Token(Token = "0x6009FCC")]
+        get;
+    }
 }

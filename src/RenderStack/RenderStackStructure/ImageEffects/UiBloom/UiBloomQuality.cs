@@ -9,8 +9,9 @@ namespace RenderStackStructure.ImageEffects.UiBloom;
 [Token(Token = "0x2000045")]
 public enum UiBloomQuality
 {
-	[Token(Token = "0x40001ED")]
-	Cheap,
-	[Token(Token = "0x40001EE")]
-	High
+    [Token(Token = "0x40001ED")]
+    Cheap,
+
+    [Token(Token = "0x40001EE")]
+    High,
 }

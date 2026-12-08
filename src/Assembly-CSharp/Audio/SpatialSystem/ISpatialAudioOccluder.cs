@@ -9,12 +9,12 @@ namespace Audio.SpatialSystem;
 [Token(Token = "0x2001175")]
 public interface ISpatialAudioOccluder
 {
-	[Token(Token = "0x6007326")]
-	void SetAudioSourceContainer(AudioSourceContainer sourceContainer);
+    [Token(Token = "0x6007326")]
+    void SetAudioSourceContainer(AudioSourceContainer sourceContainer);
 
-	[Token(Token = "0x6007327")]
-	void UpdateOcclusionEffects(AudioSourceContainer sourceContainer, EOcclusionApply apply);
+    [Token(Token = "0x6007327")]
+    void UpdateOcclusionEffects(AudioSourceContainer sourceContainer, EOcclusionApply apply);
 
-	[Token(Token = "0x6007328")]
-	void Dispose();
+    [Token(Token = "0x6007328")]
+    void Dispose();
 }

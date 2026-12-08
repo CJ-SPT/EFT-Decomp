@@ -9,10 +9,12 @@ namespace RenderStackStructure.HbaoStructure;
 [Token(Token = "0x200026F")]
 public enum Resolution
 {
-	[Token(Token = "0x400108A")]
-	Full,
-	[Token(Token = "0x400108B")]
-	Half,
-	[Token(Token = "0x400108C")]
-	Quarter
+    [Token(Token = "0x400108A")]
+    Full,
+
+    [Token(Token = "0x400108B")]
+    Half,
+
+    [Token(Token = "0x400108C")]
+    Quarter,
 }

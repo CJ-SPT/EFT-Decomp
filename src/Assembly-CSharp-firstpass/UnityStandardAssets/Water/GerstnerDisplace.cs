@@ -13,10 +13,10 @@ namespace UnityStandardAssets.Water;
 [RequireComponent(typeof(WaterBase))]
 public class GerstnerDisplace : Displace
 {
-	[Token(Token = "0x6000067")]
-	[Address(RVA = "0x6C3700", Offset = "0x6C2100", VA = "0x1806C3700")]
-	public GerstnerDisplace()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000067 token=0x6000067 RVA=0x6C3700");
-	}
+    [Token(Token = "0x6000067")]
+    [Address(RVA = "0x6C3700", Offset = "0x6C2100", VA = "0x1806C3700")]
+    public GerstnerDisplace()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000067 token=0x6000067 RVA=0x6C3700");
+    }
 }

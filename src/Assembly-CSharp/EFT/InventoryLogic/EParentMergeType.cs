@@ -9,10 +9,12 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002DDC")]
 public enum EParentMergeType
 {
-	[Token(Token = "0x400F5BD")]
-	InheritFromItem,
-	[Token(Token = "0x400F5BE")]
-	Merge,
-	[Token(Token = "0x400F5BF")]
-	DontMerge
+    [Token(Token = "0x400F5BD")]
+    InheritFromItem,
+
+    [Token(Token = "0x400F5BE")]
+    Merge,
+
+    [Token(Token = "0x400F5BF")]
+    DontMerge,
 }

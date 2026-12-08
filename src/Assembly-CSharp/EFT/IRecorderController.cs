@@ -9,6 +9,6 @@ namespace EFT;
 [Token(Token = "0x2001B0F")]
 public interface IRecorderController : IQuickUseItem, IHandsController
 {
-	[Token(Token = "0x600B1CD")]
-	void Remove();
+    [Token(Token = "0x600B1CD")]
+    void Remove();
 }

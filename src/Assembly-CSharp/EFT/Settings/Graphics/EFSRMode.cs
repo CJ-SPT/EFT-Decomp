@@ -9,14 +9,18 @@ namespace EFT.Settings.Graphics;
 [Token(Token = "0x200229A")]
 public enum EFSRMode
 {
-	[Token(Token = "0x400C703")]
-	Off,
-	[Token(Token = "0x400C704")]
-	UltraQuality,
-	[Token(Token = "0x400C705")]
-	Quality,
-	[Token(Token = "0x400C706")]
-	Balanced,
-	[Token(Token = "0x400C707")]
-	Performance
+    [Token(Token = "0x400C703")]
+    Off,
+
+    [Token(Token = "0x400C704")]
+    UltraQuality,
+
+    [Token(Token = "0x400C705")]
+    Quality,
+
+    [Token(Token = "0x400C706")]
+    Balanced,
+
+    [Token(Token = "0x400C707")]
+    Performance,
 }

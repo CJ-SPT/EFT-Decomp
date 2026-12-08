@@ -11,18 +11,18 @@ namespace MultiFlare;
 [Token(Token = "0x2000F4F")]
 public interface IFlareRenderer
 {
-	[Token(Token = "0x17001008")]
-	bool IsDebugModeEnabled
-	{
-		[Token(Token = "0x600678F")]
-		get;
-		[Token(Token = "0x6006790")]
-		set;
-	}
+    [Token(Token = "0x17001008")]
+    bool IsDebugModeEnabled
+    {
+        [Token(Token = "0x600678F")]
+        get;
+        [Token(Token = "0x6006790")]
+        set;
+    }
 
-	[Token(Token = "0x6006791")]
-	IEnumerable<Camera> GetCameras();
+    [Token(Token = "0x6006791")]
+    IEnumerable<Camera> GetCameras();
 
-	[Token(Token = "0x6006792")]
-	IEnumerable<IFlareBatch> GetBatches();
+    [Token(Token = "0x6006792")]
+    IEnumerable<IFlareBatch> GetBatches();
 }

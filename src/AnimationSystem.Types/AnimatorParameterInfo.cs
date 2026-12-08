@@ -8,20 +8,20 @@ using UnityEngine;
 [Token(Token = "0x2000004")]
 public readonly struct AnimatorParameterInfo
 {
-	[Token(Token = "0x4000002")]
-	[FieldOffset(Offset = "0x0")]
-	public readonly int nameHash;
+    [Token(Token = "0x4000002")]
+    [FieldOffset(Offset = "0x0")]
+    public readonly int nameHash;
 
-	[Token(Token = "0x4000003")]
-	[FieldOffset(Offset = "0x4")]
-	public readonly AnimatorControllerParameterType type;
+    [Token(Token = "0x4000003")]
+    [FieldOffset(Offset = "0x4")]
+    public readonly AnimatorControllerParameterType type;
 
-	[Token(Token = "0x6000003")]
-	[Address(RVA = "0x6C2020", Offset = "0x6C0A20", VA = "0x1806C2020")]
-	public AnimatorParameterInfo(int nameHash, AnimatorControllerParameterType type)
-	{
-		// Original token 0x06000003, RVA 0x6C2020: two direct stores.
-		this.nameHash = nameHash;
-		this.type = type;
-	}
+    [Token(Token = "0x6000003")]
+    [Address(RVA = "0x6C2020", Offset = "0x6C0A20", VA = "0x1806C2020")]
+    public AnimatorParameterInfo(int nameHash, AnimatorControllerParameterType type)
+    {
+        // Original token 0x06000003, RVA 0x6C2020: two direct stores.
+        this.nameHash = nameHash;
+        this.type = type;
+    }
 }

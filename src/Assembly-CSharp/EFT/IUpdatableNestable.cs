@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 namespace EFT;
 
 [Token(Token = "0x2001C9D")]
-public interface IUpdatableNestable<T> : INestable<T> where T : IUpdatableNestable<T>
+public interface IUpdatableNestable<T> : INestable<T>
+    where T : IUpdatableNestable<T>
 {
-	[Token(Token = "0x600BD7B")]
-	bool TryUpdate(T source);
+    [Token(Token = "0x600BD7B")]
+    bool TryUpdate(T source);
 }

@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.HealthSystem;
 
 [Token(Token = "0x2002C9D")]
-public interface IRestorable
-{
-}
+public interface IRestorable { }

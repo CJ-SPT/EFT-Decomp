@@ -9,10 +9,12 @@ namespace UnityStandardAssets.Water;
 [Token(Token = "0x2000019")]
 public enum WaterQuality
 {
-	[Token(Token = "0x4000070")]
-	High = 2,
-	[Token(Token = "0x4000071")]
-	Medium = 1,
-	[Token(Token = "0x4000072")]
-	Low = 0
+    [Token(Token = "0x4000070")]
+    High = 2,
+
+    [Token(Token = "0x4000071")]
+    Medium = 1,
+
+    [Token(Token = "0x4000072")]
+    Low = 0,
 }

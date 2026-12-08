@@ -9,8 +9,9 @@ namespace RenderStackStructure.ImageEffects.UltimateBloomStructure;
 [Token(Token = "0x2000033")]
 public enum AnamorphicDirection
 {
-	[Token(Token = "0x400011F")]
-	Horizontal,
-	[Token(Token = "0x4000120")]
-	Vertical
+    [Token(Token = "0x400011F")]
+    Horizontal,
+
+    [Token(Token = "0x4000120")]
+    Vertical,
 }

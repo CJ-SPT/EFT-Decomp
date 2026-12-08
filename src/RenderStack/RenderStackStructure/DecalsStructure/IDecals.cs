@@ -8,6 +8,4 @@ using RenderStackStructure.Core;
 namespace RenderStackStructure.DecalsStructure;
 
 [Token(Token = "0x2000325")]
-public interface IDecals : IRenderStackObjectHost<StaticDeferredDecal>, IRenderStackObjectHost, IFeature
-{
-}
+public interface IDecals : IRenderStackObjectHost<StaticDeferredDecal>, IRenderStackObjectHost, IFeature { }

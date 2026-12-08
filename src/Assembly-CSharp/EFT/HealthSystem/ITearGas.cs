@@ -9,6 +9,6 @@ namespace EFT.HealthSystem;
 [Token(Token = "0x2002CC6")]
 public interface ITearGas : IHealthEffect, IEffectTriggersUIPanel
 {
-	[Token(Token = "0x601159A")]
-	void TryApplyBuffs();
+    [Token(Token = "0x601159A")]
+    void TryApplyBuffs();
 }

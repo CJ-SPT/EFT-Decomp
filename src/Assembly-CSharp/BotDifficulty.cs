@@ -7,12 +7,15 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000626")]
 public enum BotDifficulty
 {
-	[Token(Token = "0x4002217")]
-	easy,
-	[Token(Token = "0x4002218")]
-	normal,
-	[Token(Token = "0x4002219")]
-	hard,
-	[Token(Token = "0x400221A")]
-	impossible
+    [Token(Token = "0x4002217")]
+    easy,
+
+    [Token(Token = "0x4002218")]
+    normal,
+
+    [Token(Token = "0x4002219")]
+    hard,
+
+    [Token(Token = "0x400221A")]
+    impossible,
 }

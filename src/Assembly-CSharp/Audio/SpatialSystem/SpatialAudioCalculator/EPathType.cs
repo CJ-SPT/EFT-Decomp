@@ -9,10 +9,12 @@ namespace Audio.SpatialSystem.SpatialAudioCalculator;
 [Token(Token = "0x20011CC")]
 public enum EPathType : byte
 {
-	[Token(Token = "0x4006D5D")]
-	Obstructed,
-	[Token(Token = "0x4006D5E")]
-	Direct,
-	[Token(Token = "0x4006D5F")]
-	Reflection
+    [Token(Token = "0x4006D5D")]
+    Obstructed,
+
+    [Token(Token = "0x4006D5E")]
+    Direct,
+
+    [Token(Token = "0x4006D5F")]
+    Reflection,
 }

@@ -9,12 +9,15 @@ namespace EFT.CameraControl;
 [Token(Token = "0x200347F")]
 public enum ECameraType
 {
-	[Token(Token = "0x4010C68")]
-	Default,
-	[Token(Token = "0x4010C69")]
-	Spectator,
-	[Token(Token = "0x4010C6A")]
-	UIBackground,
-	[Token(Token = "0x4010C6B")]
-	KillCamera
+    [Token(Token = "0x4010C68")]
+    Default,
+
+    [Token(Token = "0x4010C69")]
+    Spectator,
+
+    [Token(Token = "0x4010C6A")]
+    UIBackground,
+
+    [Token(Token = "0x4010C6B")]
+    KillCamera,
 }

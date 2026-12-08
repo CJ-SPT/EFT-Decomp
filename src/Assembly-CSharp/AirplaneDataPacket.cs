@@ -7,7 +7,7 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000994")]
 public struct AirplaneDataPacket
 {
-	[Token(Token = "0x400381F")]
-	[FieldOffset(Offset = "0x0")]
-	public int AirplanePercent;
+    [Token(Token = "0x400381F")]
+    [FieldOffset(Offset = "0x0")]
+    public int AirplanePercent;
 }

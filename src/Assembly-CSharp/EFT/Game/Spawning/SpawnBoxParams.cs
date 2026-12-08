@@ -12,11 +12,11 @@ namespace EFT.Game.Spawning;
 [Obfuscation(Exclude = true)]
 public struct SpawnBoxParams : ISpawnColliderParams
 {
-	[Token(Token = "0x40104A6")]
-	[FieldOffset(Offset = "0x0")]
-	public Vector3 Center;
+    [Token(Token = "0x40104A6")]
+    [FieldOffset(Offset = "0x0")]
+    public Vector3 Center;
 
-	[Token(Token = "0x40104A7")]
-	[FieldOffset(Offset = "0xC")]
-	public Vector3 Size;
+    [Token(Token = "0x40104A7")]
+    [FieldOffset(Offset = "0xC")]
+    public Vector3 Size;
 }

@@ -12,8 +12,8 @@ namespace EFT;
 [Token(Token = "0x20021F0")]
 public struct FarewellPageData
 {
-	[Token(Token = "0x400C362")]
-	[FieldOffset(Offset = "0x0")]
-	[JsonProperty("textLocaleKey")]
-	public string textLocaleKey;
+    [Token(Token = "0x400C362")]
+    [FieldOffset(Offset = "0x0")]
+    [JsonProperty("textLocaleKey")]
+    public string textLocaleKey;
 }

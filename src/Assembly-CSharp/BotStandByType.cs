@@ -7,12 +7,15 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000368")]
 public enum BotStandByType
 {
-	[Token(Token = "0x40011DB")]
-	none,
-	[Token(Token = "0x40011DC")]
-	paused,
-	[Token(Token = "0x40011DD")]
-	goToSave,
-	[Token(Token = "0x40011DE")]
-	active
+    [Token(Token = "0x40011DB")]
+    none,
+
+    [Token(Token = "0x40011DC")]
+    paused,
+
+    [Token(Token = "0x40011DD")]
+    goToSave,
+
+    [Token(Token = "0x40011DE")]
+    active,
 }

@@ -7,12 +7,15 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000320")]
 public enum PanicType
 {
-	[Token(Token = "0x400100F")]
-	run,
-	[Token(Token = "0x4001010")]
-	sit,
-	[Token(Token = "0x4001011")]
-	lay,
-	[Token(Token = "0x4001012")]
-	none
+    [Token(Token = "0x400100F")]
+    run,
+
+    [Token(Token = "0x4001010")]
+    sit,
+
+    [Token(Token = "0x4001011")]
+    lay,
+
+    [Token(Token = "0x4001012")]
+    none,
 }

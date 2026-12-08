@@ -9,14 +9,18 @@ namespace AmplifyMotion;
 [Token(Token = "0x20042E5")]
 public enum ObjectType
 {
-	[Token(Token = "0x4015934")]
-	None,
-	[Token(Token = "0x4015935")]
-	Solid,
-	[Token(Token = "0x4015936")]
-	Skinned,
-	[Token(Token = "0x4015937")]
-	Cloth,
-	[Token(Token = "0x4015938")]
-	Particle
+    [Token(Token = "0x4015934")]
+    None,
+
+    [Token(Token = "0x4015935")]
+    Solid,
+
+    [Token(Token = "0x4015936")]
+    Skinned,
+
+    [Token(Token = "0x4015937")]
+    Cloth,
+
+    [Token(Token = "0x4015938")]
+    Particle,
 }

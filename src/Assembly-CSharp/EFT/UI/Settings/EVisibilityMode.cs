@@ -9,10 +9,12 @@ namespace EFT.UI.Settings;
 [Token(Token = "0x2003D5D")]
 public enum EVisibilityMode
 {
-	[Token(Token = "0x4013CE5")]
-	Autohide,
-	[Token(Token = "0x4013CE6")]
-	Always,
-	[Token(Token = "0x4013CE7")]
-	Never
+    [Token(Token = "0x4013CE5")]
+    Autohide,
+
+    [Token(Token = "0x4013CE6")]
+    Always,
+
+    [Token(Token = "0x4013CE7")]
+    Never,
 }

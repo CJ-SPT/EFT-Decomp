@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.HealthSystem;
 
 [Token(Token = "0x2002CC3")]
-public interface IPanicEffect : IHealthEffect
-{
-}
+public interface IPanicEffect : IHealthEffect { }

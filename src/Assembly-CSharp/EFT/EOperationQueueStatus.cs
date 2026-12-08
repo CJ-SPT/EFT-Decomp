@@ -9,12 +9,15 @@ namespace EFT;
 [Token(Token = "0x2001FDB")]
 public enum EOperationQueueStatus
 {
-	[Token(Token = "0x400B9BC")]
-	Idle,
-	[Token(Token = "0x400B9BD")]
-	AwaitingResponse,
-	[Token(Token = "0x400B9BE")]
-	Error,
-	[Token(Token = "0x400B9BF")]
-	Recovering
+    [Token(Token = "0x400B9BC")]
+    Idle,
+
+    [Token(Token = "0x400B9BD")]
+    AwaitingResponse,
+
+    [Token(Token = "0x400B9BE")]
+    Error,
+
+    [Token(Token = "0x400B9BF")]
+    Recovering,
 }

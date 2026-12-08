@@ -11,15 +11,15 @@ namespace EFT.Game.Spawning;
 [Token(Token = "0x2003234")]
 public interface ISpawnPointsCollection : IReadOnlyCollection<ISpawnPoint>, IEnumerable<ISpawnPoint>, IEnumerable
 {
-	[Token(Token = "0x60130D3")]
-	ISpawnPoint CreateSpawnPoint(SpawnPointParams @params);
+    [Token(Token = "0x60130D3")]
+    ISpawnPoint CreateSpawnPoint(SpawnPointParams @params);
 
-	[Token(Token = "0x60130D4")]
-	void DestroySpawnPoint(ISpawnPoint spawnPoint);
+    [Token(Token = "0x60130D4")]
+    void DestroySpawnPoint(ISpawnPoint spawnPoint);
 
-	[Token(Token = "0x60130D5")]
-	bool TryGetSpawnPointById(string id, out ISpawnPoint spawnPoint);
+    [Token(Token = "0x60130D5")]
+    bool TryGetSpawnPointById(string id, out ISpawnPoint spawnPoint);
 
-	[Token(Token = "0x60130D6")]
-	void Validate();
+    [Token(Token = "0x60130D6")]
+    void Validate();
 }

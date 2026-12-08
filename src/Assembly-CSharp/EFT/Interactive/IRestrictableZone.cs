@@ -9,6 +9,6 @@ namespace EFT.Interactive;
 [Token(Token = "0x200358F")]
 internal interface IRestrictableZone
 {
-	[Token(Token = "0x601489E")]
-	bool IsAllowedPlayer(Player player);
+    [Token(Token = "0x601489E")]
+    bool IsAllowedPlayer(Player player);
 }

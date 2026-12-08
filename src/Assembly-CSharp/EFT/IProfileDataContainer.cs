@@ -9,31 +9,31 @@ namespace EFT;
 [Token(Token = "0x2001C59")]
 public interface IProfileDataContainer
 {
-	[Token(Token = "0x17001C42")]
-	string ProfileId
-	{
-		[Token(Token = "0x600BC19")]
-		get;
-	}
+    [Token(Token = "0x17001C42")]
+    string ProfileId
+    {
+        [Token(Token = "0x600BC19")]
+        get;
+    }
 
-	[Token(Token = "0x17001C43")]
-	string Nickname
-	{
-		[Token(Token = "0x600BC1A")]
-		get;
-	}
+    [Token(Token = "0x17001C43")]
+    string Nickname
+    {
+        [Token(Token = "0x600BC1A")]
+        get;
+    }
 
-	[Token(Token = "0x17001C44")]
-	EPlayerSide Side
-	{
-		[Token(Token = "0x600BC1B")]
-		get;
-	}
+    [Token(Token = "0x17001C44")]
+    EPlayerSide Side
+    {
+        [Token(Token = "0x600BC1B")]
+        get;
+    }
 
-	[Token(Token = "0x17001C45")]
-	int PrestigeLevel
-	{
-		[Token(Token = "0x600BC1C")]
-		get;
-	}
+    [Token(Token = "0x17001C45")]
+    int PrestigeLevel
+    {
+        [Token(Token = "0x600BC1C")]
+        get;
+    }
 }

@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.InventoryLogic.Operations;
 
 [Token(Token = "0x2003141")]
-public interface IObservedOperation : IOperationInfo
-{
-}
+public interface IObservedOperation : IOperationInfo { }

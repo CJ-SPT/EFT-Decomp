@@ -11,10 +11,10 @@ namespace EFT.BinarySerialization;
 [AttributeUsage(AttributeTargets.Class)]
 public sealed class GenerateBinarySerializationAttribute : Attribute
 {
-	[Token(Token = "0x6014330")]
-	[Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
-	public GenerateBinarySerializationAttribute()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06014330 token=0x6014330 RVA=0x6C2000");
-	}
+    [Token(Token = "0x6014330")]
+    [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
+    public GenerateBinarySerializationAttribute()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06014330 token=0x6014330 RVA=0x6C2000");
+    }
 }

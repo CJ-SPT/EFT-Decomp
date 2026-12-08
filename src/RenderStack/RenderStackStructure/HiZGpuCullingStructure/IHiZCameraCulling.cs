@@ -9,6 +9,6 @@ namespace RenderStackStructure.HiZGpuCullingStructure;
 [Token(Token = "0x20001F2")]
 public interface IHiZCameraCulling
 {
-	[Token(Token = "0x6000DDC")]
-	HiZCullingRequest CreateRequest(in HiZCullingRequestDesc desc);
+    [Token(Token = "0x6000DDC")]
+    HiZCullingRequest CreateRequest(in HiZCullingRequestDesc desc);
 }

@@ -9,24 +9,24 @@ namespace Audio.SpatialSystem;
 [Token(Token = "0x2001174")]
 public interface IAudioOccluded
 {
-	[Token(Token = "0x17001172")]
-	float PropagationEffect
-	{
-		[Token(Token = "0x6007323")]
-		get;
-	}
+    [Token(Token = "0x17001172")]
+    float PropagationEffect
+    {
+        [Token(Token = "0x6007323")]
+        get;
+    }
 
-	[Token(Token = "0x17001173")]
-	float ObstructionEffect
-	{
-		[Token(Token = "0x6007324")]
-		get;
-	}
+    [Token(Token = "0x17001173")]
+    float ObstructionEffect
+    {
+        [Token(Token = "0x6007324")]
+        get;
+    }
 
-	[Token(Token = "0x17001174")]
-	float OcclusionEffect
-	{
-		[Token(Token = "0x6007325")]
-		get;
-	}
+    [Token(Token = "0x17001174")]
+    float OcclusionEffect
+    {
+        [Token(Token = "0x6007325")]
+        get;
+    }
 }

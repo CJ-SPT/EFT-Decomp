@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000329")]
 public enum DoorInteractionStatus
 {
-	[Token(Token = "0x400104C")]
-	CanRun = 1,
-	[Token(Token = "0x400104D")]
-	OpeningDoor
+    [Token(Token = "0x400104C")]
+    CanRun = 1,
+
+    [Token(Token = "0x400104D")]
+    OpeningDoor,
 }

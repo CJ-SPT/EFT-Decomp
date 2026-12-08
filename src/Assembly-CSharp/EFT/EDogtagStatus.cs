@@ -9,10 +9,12 @@ namespace EFT;
 [Token(Token = "0x2001937")]
 public enum EDogtagStatus : byte
 {
-	[Token(Token = "0x40094A3")]
-	Unknown,
-	[Token(Token = "0x40094A4")]
-	Died,
-	[Token(Token = "0x40094A5")]
-	KilledBy
+    [Token(Token = "0x40094A3")]
+    Unknown,
+
+    [Token(Token = "0x40094A4")]
+    Died,
+
+    [Token(Token = "0x40094A5")]
+    KilledBy,
 }

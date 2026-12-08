@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x200071A")]
 public enum ETransportProtocolType
 {
-	[Token(Token = "0x4002A5A")]
-	HTTPS,
-	[Token(Token = "0x4002A5B")]
-	WSS
+    [Token(Token = "0x4002A5A")]
+    HTTPS,
+
+    [Token(Token = "0x4002A5B")]
+    WSS,
 }

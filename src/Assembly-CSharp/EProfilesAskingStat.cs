@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000677")]
 public enum EProfilesAskingStat
 {
-	[Token(Token = "0x4002759")]
-	onStart,
-	[Token(Token = "0x400275A")]
-	byBackup,
-	[Token(Token = "0x400275B")]
-	external
+    [Token(Token = "0x4002759")]
+    onStart,
+
+    [Token(Token = "0x400275A")]
+    byBackup,
+
+    [Token(Token = "0x400275B")]
+    external,
 }

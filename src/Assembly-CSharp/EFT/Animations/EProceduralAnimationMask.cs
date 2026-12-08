@@ -11,20 +11,27 @@ namespace EFT.Animations;
 [Flags]
 public enum EProceduralAnimationMask
 {
-	[Token(Token = "0x400E564")]
-	Breathing = 1,
-	[Token(Token = "0x400E565")]
-	Walking = 2,
-	[Token(Token = "0x400E566")]
-	MotionReaction = 4,
-	[Token(Token = "0x400E567")]
-	ForceReaction = 8,
-	[Token(Token = "0x400E568")]
-	Shooting = 0x10,
-	[Token(Token = "0x400E569")]
-	DrawDown = 0x20,
-	[Token(Token = "0x400E56A")]
-	Aiming = 0x40,
-	[Token(Token = "0x400E56B")]
-	HandShake = 0x80
+    [Token(Token = "0x400E564")]
+    Breathing = 1,
+
+    [Token(Token = "0x400E565")]
+    Walking = 2,
+
+    [Token(Token = "0x400E566")]
+    MotionReaction = 4,
+
+    [Token(Token = "0x400E567")]
+    ForceReaction = 8,
+
+    [Token(Token = "0x400E568")]
+    Shooting = 0x10,
+
+    [Token(Token = "0x400E569")]
+    DrawDown = 0x20,
+
+    [Token(Token = "0x400E56A")]
+    Aiming = 0x40,
+
+    [Token(Token = "0x400E56B")]
+    HandShake = 0x80,
 }

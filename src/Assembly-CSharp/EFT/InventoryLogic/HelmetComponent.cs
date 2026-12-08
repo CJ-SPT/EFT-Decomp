@@ -10,10 +10,10 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002D83")]
 public class HelmetComponent : ItemComponent
 {
-	[Token(Token = "0x6011947")]
-	[Address(RVA = "0x700780", Offset = "0x6FF180", VA = "0x180700780")]
-	public HelmetComponent(Item item)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06011947 token=0x6011947 RVA=0x700780");
-	}
+    [Token(Token = "0x6011947")]
+    [Address(RVA = "0x700780", Offset = "0x6FF180", VA = "0x180700780")]
+    public HelmetComponent(Item item)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06011947 token=0x6011947 RVA=0x700780");
+    }
 }

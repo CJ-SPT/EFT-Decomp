@@ -10,24 +10,24 @@ namespace RenderStackStructure.ScatteringStructure;
 [Token(Token = "0x200016E")]
 public interface IScattering : IFeature
 {
-	[Token(Token = "0x1700041E")]
-	VolumeValue<FogSettings> VolumeValue
-	{
-		[Token(Token = "0x60009F2")]
-		get;
-	}
+    [Token(Token = "0x1700041E")]
+    VolumeValue<FogSettings> VolumeValue
+    {
+        [Token(Token = "0x60009F2")]
+        get;
+    }
 
-	[Token(Token = "0x1700041F")]
-	float HeightFalloff
-	{
-		[Token(Token = "0x60009F3")]
-		get;
-	}
+    [Token(Token = "0x1700041F")]
+    float HeightFalloff
+    {
+        [Token(Token = "0x60009F3")]
+        get;
+    }
 
-	[Token(Token = "0x17000420")]
-	float GlobalDensity
-	{
-		[Token(Token = "0x60009F4")]
-		get;
-	}
+    [Token(Token = "0x17000420")]
+    float GlobalDensity
+    {
+        [Token(Token = "0x60009F4")]
+        get;
+    }
 }

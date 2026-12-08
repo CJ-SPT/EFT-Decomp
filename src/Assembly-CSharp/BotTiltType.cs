@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x200036A")]
 public enum BotTiltType
 {
-	[Token(Token = "0x40011E8")]
-	left,
-	[Token(Token = "0x40011E9")]
-	right
+    [Token(Token = "0x40011E8")]
+    left,
+
+    [Token(Token = "0x40011E9")]
+    right,
 }

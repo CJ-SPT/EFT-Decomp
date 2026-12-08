@@ -9,9 +9,9 @@ namespace EFT.Vaulting;
 [Token(Token = "0x200284F")]
 public interface IVaultingMove
 {
-	[Token(Token = "0x600FC0F")]
-	bool CanMove();
+    [Token(Token = "0x600FC0F")]
+    bool CanMove();
 
-	[Token(Token = "0x600FC10")]
-	bool CanMoveAutomaticly();
+    [Token(Token = "0x600FC10")]
+    bool CanMoveAutomaticly();
 }

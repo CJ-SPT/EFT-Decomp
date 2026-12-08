@@ -9,6 +9,6 @@ namespace EFT;
 [Token(Token = "0x2001FDD")]
 public interface IProfileUpdatesHandler
 {
-	[Token(Token = "0x600CD7D")]
-	void UpdateProfile(ProfileChanges changes);
+    [Token(Token = "0x600CD7D")]
+    void UpdateProfile(ProfileChanges changes);
 }

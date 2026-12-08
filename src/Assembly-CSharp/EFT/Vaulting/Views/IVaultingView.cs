@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.Vaulting.Views;
 
 [Token(Token = "0x200288A")]
-public interface IVaultingView
-{
-}
+public interface IVaultingView { }

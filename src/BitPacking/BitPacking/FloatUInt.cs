@@ -11,11 +11,11 @@ namespace BitPacking;
 [Token(Token = "0x200001A")]
 public struct FloatUInt
 {
-	[Token(Token = "0x400011E")]
-	[Il2CppDummyDll.FieldOffset(Offset = "0x0")]
-	public float Float;
+    [Token(Token = "0x400011E")]
+    [Il2CppDummyDll.FieldOffset(Offset = "0x0")]
+    public float Float;
 
-	[Token(Token = "0x400011F")]
-	[Il2CppDummyDll.FieldOffset(Offset = "0x0")]
-	public uint UInt;
+    [Token(Token = "0x400011F")]
+    [Il2CppDummyDll.FieldOffset(Offset = "0x0")]
+    public uint UInt;
 }

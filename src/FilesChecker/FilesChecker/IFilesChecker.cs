@@ -13,9 +13,19 @@ namespace FilesChecker;
 [Token(Token = "0x2000016")]
 public interface IFilesChecker
 {
-	[Token(Token = "0x6000043")]
-	Task<ICheckResult> EnsureConsistencySingle(string path, [Optional][DefaultParameterValue(3)] ConsistencyEnsuranceMode ordinaryFileEnsuranceMode, [Optional][DefaultParameterValue(7)] ConsistencyEnsuranceMode criticalFileEnsuranceMode, [Optional] CancellationToken cancellationToken);
+    [Token(Token = "0x6000043")]
+    Task<ICheckResult> EnsureConsistencySingle(
+        string path,
+        [Optional] [DefaultParameterValue(3)] ConsistencyEnsuranceMode ordinaryFileEnsuranceMode,
+        [Optional] [DefaultParameterValue(7)] ConsistencyEnsuranceMode criticalFileEnsuranceMode,
+        [Optional] CancellationToken cancellationToken
+    );
 
-	[Token(Token = "0x6000044")]
-	Task<ICheckResult> EnsureConsistency([Optional][DefaultParameterValue(3)] ConsistencyEnsuranceMode ordinaryFileEnsuranceMode, [Optional][DefaultParameterValue(7)] ConsistencyEnsuranceMode criticalFileEnsuranceMode, [Optional] Action<int, int> onProgress, [Optional] CancellationToken cancellationToken);
+    [Token(Token = "0x6000044")]
+    Task<ICheckResult> EnsureConsistency(
+        [Optional] [DefaultParameterValue(3)] ConsistencyEnsuranceMode ordinaryFileEnsuranceMode,
+        [Optional] [DefaultParameterValue(7)] ConsistencyEnsuranceMode criticalFileEnsuranceMode,
+        [Optional] Action<int, int> onProgress,
+        [Optional] CancellationToken cancellationToken
+    );
 }

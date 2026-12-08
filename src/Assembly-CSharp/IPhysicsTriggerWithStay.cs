@@ -8,6 +8,6 @@ using UnityEngine;
 [Token(Token = "0x20008AE")]
 public interface IPhysicsTriggerWithStay : IPhysicsTrigger
 {
-	[Token(Token = "0x6003D3B")]
-	void OnTriggerStayCustom(Collider enteredCollider, Collider triggerCollider);
+    [Token(Token = "0x6003D3B")]
+    void OnTriggerStayCustom(Collider enteredCollider, Collider triggerCollider);
 }

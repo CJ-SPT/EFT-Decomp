@@ -10,13 +10,15 @@ using Newtonsoft.Json;
 [JsonConverter(typeof(EnumConverter<EGameMode>))]
 public enum EGameMode
 {
-	[Token(Token = "0x4002A06")]
-	[JsonEnumName("regular")]
-	Regular,
-	[Token(Token = "0x4002A07")]
-	[JsonEnumName("pve")]
-	Pve,
-	[Token(Token = "0x4002A08")]
-	[JsonEnumName("pvp-season")]
-	PvpSeason
+    [Token(Token = "0x4002A06")]
+    [JsonEnumName("regular")]
+    Regular,
+
+    [Token(Token = "0x4002A07")]
+    [JsonEnumName("pve")]
+    Pve,
+
+    [Token(Token = "0x4002A08")]
+    [JsonEnumName("pvp-season")]
+    PvpSeason,
 }

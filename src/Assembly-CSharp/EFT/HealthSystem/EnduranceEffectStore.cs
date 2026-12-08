@@ -9,7 +9,7 @@ namespace EFT.HealthSystem;
 [Token(Token = "0x2002C4F")]
 public struct EnduranceEffectStore
 {
-	[Token(Token = "0x400F16F")]
-	[FieldOffset(Offset = "0x0")]
-	public bool Absolute;
+    [Token(Token = "0x400F16F")]
+    [FieldOffset(Offset = "0x0")]
+    public bool Absolute;
 }

@@ -9,8 +9,9 @@ namespace AmplifyImpostors;
 [Token(Token = "0x20042F1")]
 public enum CutMode
 {
-	[Token(Token = "0x40159B3")]
-	Automatic,
-	[Token(Token = "0x40159B4")]
-	Manual
+    [Token(Token = "0x40159B3")]
+    Automatic,
+
+    [Token(Token = "0x40159B4")]
+    Manual,
 }

@@ -9,10 +9,12 @@ namespace EFT.Hideout;
 [Token(Token = "0x20025E9")]
 public enum ELevelType
 {
-	[Token(Token = "0x400D4F4")]
-	NotSet,
-	[Token(Token = "0x400D4F5")]
-	Current,
-	[Token(Token = "0x400D4F6")]
-	Next
+    [Token(Token = "0x400D4F4")]
+    NotSet,
+
+    [Token(Token = "0x400D4F5")]
+    Current,
+
+    [Token(Token = "0x400D4F6")]
+    Next,
 }

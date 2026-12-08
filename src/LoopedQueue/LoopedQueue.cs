@@ -37,7 +37,8 @@ public class LoopedQueue<T> : IDisposable
     }
 
     // Original method 0x06000008. The Count reads and unwrapped tail match the client.
-    public LoopedQueue(IList<T> list) : this(list.Count)
+    public LoopedQueue(IList<T> list)
+        : this(list.Count)
     {
         for (int i = 0; i < list.Count; i++)
             _array[i] = list[i];

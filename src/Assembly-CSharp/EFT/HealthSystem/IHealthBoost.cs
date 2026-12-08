@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.HealthSystem;
 
 [Token(Token = "0x2002CCA")]
-public interface IHealthBoost : IHealthEffect
-{
-}
+public interface IHealthBoost : IHealthEffect { }

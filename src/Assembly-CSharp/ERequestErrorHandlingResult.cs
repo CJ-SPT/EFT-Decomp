@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000730")]
 public enum ERequestErrorHandlingResult
 {
-	[Token(Token = "0x4002AEF")]
-	Default,
-	[Token(Token = "0x4002AF0")]
-	Expected,
-	[Token(Token = "0x4002AF1")]
-	Critical
+    [Token(Token = "0x4002AEF")]
+    Default,
+
+    [Token(Token = "0x4002AF0")]
+    Expected,
+
+    [Token(Token = "0x4002AF1")]
+    Critical,
 }

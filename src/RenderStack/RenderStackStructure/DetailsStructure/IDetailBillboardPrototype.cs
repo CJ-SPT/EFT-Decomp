@@ -10,24 +10,24 @@ namespace RenderStackStructure.DetailsStructure;
 [Token(Token = "0x2000308")]
 public interface IDetailBillboardPrototype
 {
-	[Token(Token = "0x170007DC")]
-	Texture2D BillboardTexture
-	{
-		[Token(Token = "0x600149B")]
-		get;
-	}
+    [Token(Token = "0x170007DC")]
+    Texture2D BillboardTexture
+    {
+        [Token(Token = "0x600149B")]
+        get;
+    }
 
-	[Token(Token = "0x170007DD")]
-	Color BillboardTint
-	{
-		[Token(Token = "0x600149C")]
-		get;
-	}
+    [Token(Token = "0x170007DD")]
+    Color BillboardTint
+    {
+        [Token(Token = "0x600149C")]
+        get;
+    }
 
-	[Token(Token = "0x170007DE")]
-	float BillboardCutoff
-	{
-		[Token(Token = "0x600149D")]
-		get;
-	}
+    [Token(Token = "0x170007DE")]
+    float BillboardCutoff
+    {
+        [Token(Token = "0x600149D")]
+        get;
+    }
 }

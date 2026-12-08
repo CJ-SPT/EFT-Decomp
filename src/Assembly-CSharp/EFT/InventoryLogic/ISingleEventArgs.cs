@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.InventoryLogic;
 
 [Token(Token = "0x2002FE0")]
-public interface ISingleEventArgs
-{
-}
+public interface ISingleEventArgs { }

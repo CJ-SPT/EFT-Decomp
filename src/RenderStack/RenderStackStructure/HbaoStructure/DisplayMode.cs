@@ -9,16 +9,21 @@ namespace RenderStackStructure.HbaoStructure;
 [Token(Token = "0x2000267")]
 public enum DisplayMode
 {
-	[Token(Token = "0x400103C")]
-	Normal,
-	[Token(Token = "0x400103D")]
-	AOOnly,
-	[Token(Token = "0x400103E")]
-	ColorBleedingOnly,
-	[Token(Token = "0x400103F")]
-	SplitWithoutAOAndWithAO,
-	[Token(Token = "0x4001040")]
-	SplitWithAOAndAOOnly,
-	[Token(Token = "0x4001041")]
-	SplitWithoutAOAndAOOnly
+    [Token(Token = "0x400103C")]
+    Normal,
+
+    [Token(Token = "0x400103D")]
+    AOOnly,
+
+    [Token(Token = "0x400103E")]
+    ColorBleedingOnly,
+
+    [Token(Token = "0x400103F")]
+    SplitWithoutAOAndWithAO,
+
+    [Token(Token = "0x4001040")]
+    SplitWithAOAndAOOnly,
+
+    [Token(Token = "0x4001041")]
+    SplitWithoutAOAndAOOnly,
 }

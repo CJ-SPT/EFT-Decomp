@@ -10,11 +10,11 @@ namespace EFT.Rendering.Clouds;
 [Token(Token = "0x2002258")]
 public struct CookieParameters
 {
-	[Token(Token = "0x400C5D8")]
-	[FieldOffset(Offset = "0x0")]
-	public Texture Texture;
+    [Token(Token = "0x400C5D8")]
+    [FieldOffset(Offset = "0x0")]
+    public Texture Texture;
 
-	[Token(Token = "0x400C5D9")]
-	[FieldOffset(Offset = "0x8")]
-	public Vector2 Size;
+    [Token(Token = "0x400C5D9")]
+    [FieldOffset(Offset = "0x8")]
+    public Vector2 Size;
 }

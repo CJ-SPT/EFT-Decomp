@@ -9,6 +9,6 @@ namespace EFT;
 [Token(Token = "0x20021F7")]
 public interface ISurveyAnswer
 {
-	[Token(Token = "0x600DADF")]
-	bool HasValue();
+    [Token(Token = "0x600DADF")]
+    bool HasValue();
 }

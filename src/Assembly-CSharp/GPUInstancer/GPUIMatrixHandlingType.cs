@@ -9,10 +9,12 @@ namespace GPUInstancer;
 [Token(Token = "0x200133A")]
 public enum GPUIMatrixHandlingType
 {
-	[Token(Token = "0x4007627")]
-	Default,
-	[Token(Token = "0x4007628")]
-	MatrixAppend,
-	[Token(Token = "0x4007629")]
-	CopyToTexture
+    [Token(Token = "0x4007627")]
+    Default,
+
+    [Token(Token = "0x4007628")]
+    MatrixAppend,
+
+    [Token(Token = "0x4007629")]
+    CopyToTexture,
 }

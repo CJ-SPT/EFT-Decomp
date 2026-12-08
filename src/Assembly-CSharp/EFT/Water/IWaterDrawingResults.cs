@@ -10,6 +10,6 @@ namespace EFT.Water;
 [Token(Token = "0x200222D")]
 public interface IWaterDrawingResults
 {
-	[Token(Token = "0x600DC0B")]
-	void SetDrawingResults(IReadOnlyList<WaterDrawingResults> results);
+    [Token(Token = "0x600DC0B")]
+    void SetDrawingResults(IReadOnlyList<WaterDrawingResults> results);
 }

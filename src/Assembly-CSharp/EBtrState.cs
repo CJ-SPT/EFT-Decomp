@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000859")]
 public enum EBtrState : byte
 {
-	[Token(Token = "0x4003044")]
-	Stop,
-	[Token(Token = "0x4003045")]
-	StopPaid,
-	[Token(Token = "0x4003046")]
-	Running
+    [Token(Token = "0x4003044")]
+    Stop,
+
+    [Token(Token = "0x4003045")]
+    StopPaid,
+
+    [Token(Token = "0x4003046")]
+    Running,
 }

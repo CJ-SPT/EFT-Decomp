@@ -9,10 +9,12 @@ namespace Diz.Jobs;
 [Token(Token = "0x200000A")]
 public enum EJobPriority
 {
-	[Token(Token = "0x4000013")]
-	Low,
-	[Token(Token = "0x4000014")]
-	General,
-	[Token(Token = "0x4000015")]
-	Immediate
+    [Token(Token = "0x4000013")]
+    Low,
+
+    [Token(Token = "0x4000014")]
+    General,
+
+    [Token(Token = "0x4000015")]
+    Immediate,
 }

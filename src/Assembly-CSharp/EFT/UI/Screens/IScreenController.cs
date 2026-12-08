@@ -9,22 +9,23 @@ using Il2CppDummyDll;
 namespace EFT.UI.Screens;
 
 [Token(Token = "0x2003DBF")]
-public interface IScreenController<T> where T : struct, Enum
+public interface IScreenController<T>
+    where T : struct, Enum
 {
-	[Token(Token = "0x17003B4C")]
-	bool Closed
-	{
-		[Token(Token = "0x6017728")]
-		get;
-	}
+    [Token(Token = "0x17003B4C")]
+    bool Closed
+    {
+        [Token(Token = "0x6017728")]
+        get;
+    }
 
-	[Token(Token = "0x17003B4D")]
-	T ScreenType
-	{
-		[Token(Token = "0x6017729")]
-		get;
-	}
+    [Token(Token = "0x17003B4D")]
+    T ScreenType
+    {
+        [Token(Token = "0x6017729")]
+        get;
+    }
 
-	[Token(Token = "0x601772A")]
-	Task<bool> TryCloseScreen();
+    [Token(Token = "0x601772A")]
+    Task<bool> TryCloseScreen();
 }

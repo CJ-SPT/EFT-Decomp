@@ -9,9 +9,9 @@ namespace Audio;
 [Token(Token = "0x20010C3")]
 public interface IManualUpdated
 {
-	[Token(Token = "0x6006EA8")]
-	void ManualUpdate();
+    [Token(Token = "0x6006EA8")]
+    void ManualUpdate();
 
-	[Token(Token = "0x6006EA9")]
-	void SetActive(bool active);
+    [Token(Token = "0x6006EA9")]
+    void SetActive(bool active);
 }

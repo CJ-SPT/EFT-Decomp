@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000AC4")]
 public enum EGroupResourcesState
 {
-	[Token(Token = "0x40040F4")]
-	Normal,
-	[Token(Token = "0x40040F5")]
-	Low,
-	[Token(Token = "0x40040F6")]
-	Critical
+    [Token(Token = "0x40040F4")]
+    Normal,
+
+    [Token(Token = "0x40040F5")]
+    Low,
+
+    [Token(Token = "0x40040F6")]
+    Critical,
 }

@@ -9,10 +9,10 @@ namespace EFT;
 [Token(Token = "0x2001819")]
 public interface IAttachedBonus
 {
-	[Token(Token = "0x17001788")]
-	EAreaType AreaType
-	{
-		[Token(Token = "0x6009A73")]
-		get;
-	}
+    [Token(Token = "0x17001788")]
+    EAreaType AreaType
+    {
+        [Token(Token = "0x6009A73")]
+        get;
+    }
 }

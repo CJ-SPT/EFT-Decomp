@@ -9,10 +9,12 @@ namespace EFT;
 [Token(Token = "0x20021CA")]
 public enum ETutorialHintLineStyle
 {
-	[Token(Token = "0x400C2CD")]
-	Title,
-	[Token(Token = "0x400C2CE")]
-	Text,
-	[Token(Token = "0x400C2CF")]
-	Hotkey
+    [Token(Token = "0x400C2CD")]
+    Title,
+
+    [Token(Token = "0x400C2CE")]
+    Text,
+
+    [Token(Token = "0x400C2CF")]
+    Hotkey,
 }

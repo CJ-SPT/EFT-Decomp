@@ -10,14 +10,14 @@ namespace EFT;
 [Token(Token = "0x200192A")]
 public sealed class FoodDrinkComponentDescriptor : ItemComponentDescriptor
 {
-	[Token(Token = "0x400948F")]
-	[FieldOffset(Offset = "0x10")]
-	public float HpPercent;
+    [Token(Token = "0x400948F")]
+    [FieldOffset(Offset = "0x10")]
+    public float HpPercent;
 
-	[Token(Token = "0x6009F93")]
-	[Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
-	public FoodDrinkComponentDescriptor()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06009F93 token=0x6009F93 RVA=0x6C2000");
-	}
+    [Token(Token = "0x6009F93")]
+    [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
+    public FoodDrinkComponentDescriptor()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06009F93 token=0x6009F93 RVA=0x6C2000");
+    }
 }

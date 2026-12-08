@@ -10,7 +10,7 @@ namespace RenderStackStructure.ImpostorsStructure;
 [Token(Token = "0x20001CA")]
 public struct ImpostorVertex
 {
-	[Token(Token = "0x4000DBD")]
-	[FieldOffset(Offset = "0x0")]
-	public Vector4 Vertex;
+    [Token(Token = "0x4000DBD")]
+    [FieldOffset(Offset = "0x0")]
+    public Vector4 Vertex;
 }

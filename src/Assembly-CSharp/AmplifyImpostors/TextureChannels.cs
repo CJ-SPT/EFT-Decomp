@@ -9,8 +9,9 @@ namespace AmplifyImpostors;
 [Token(Token = "0x20042FA")]
 public enum TextureChannels
 {
-	[Token(Token = "0x4015A27")]
-	RGBA,
-	[Token(Token = "0x4015A28")]
-	RGB
+    [Token(Token = "0x4015A27")]
+    RGBA,
+
+    [Token(Token = "0x4015A28")]
+    RGB,
 }

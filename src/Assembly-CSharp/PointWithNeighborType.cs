@@ -9,10 +9,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000138")]
 public enum PointWithNeighborType
 {
-	[Token(Token = "0x400073E")]
-	cover,
-	[Token(Token = "0x400073F")]
-	ambush,
-	[Token(Token = "0x4000740")]
-	both
+    [Token(Token = "0x400073E")]
+    cover,
+
+    [Token(Token = "0x400073F")]
+    ambush,
+
+    [Token(Token = "0x4000740")]
+    both,
 }

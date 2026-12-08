@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.InventoryLogic;
 
 [Token(Token = "0x20030A7")]
-public interface IUnloadMagOperationResult : IMagOperationResult, IOperationResult, IRollable
-{
-}
+public interface IUnloadMagOperationResult : IMagOperationResult, IOperationResult, IRollable { }

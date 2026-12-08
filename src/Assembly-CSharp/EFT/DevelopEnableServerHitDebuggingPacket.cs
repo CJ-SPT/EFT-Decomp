@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT;
 
 [Token(Token = "0x2001AE2")]
-public struct DevelopEnableServerHitDebuggingPacket
-{
-}
+public struct DevelopEnableServerHitDebuggingPacket { }

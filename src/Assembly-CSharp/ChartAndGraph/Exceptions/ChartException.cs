@@ -10,10 +10,10 @@ namespace ChartAndGraph.Exceptions;
 [Token(Token = "0x200169E")]
 internal class ChartException : Exception
 {
-	[Token(Token = "0x60092D0")]
-	[Address(RVA = "0x24D0760", Offset = "0x24CF160", VA = "0x1824D0760")]
-	public ChartException(string message)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060092D0 token=0x60092D0 RVA=0x24D0760");
-	}
+    [Token(Token = "0x60092D0")]
+    [Address(RVA = "0x24D0760", Offset = "0x24CF160", VA = "0x1824D0760")]
+    public ChartException(string message)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060092D0 token=0x60092D0 RVA=0x24D0760");
+    }
 }

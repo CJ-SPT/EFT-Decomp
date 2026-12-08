@@ -10,21 +10,21 @@ namespace RenderStackStructure.VolumetricsStructure;
 [Token(Token = "0x2000118")]
 public interface IVolumetricLight : IRenderStackObjectHost<VolumetricLight>, IRenderStackObjectHost, IFeature
 {
-	[Token(Token = "0x17000341")]
-	bool IsEnabled
-	{
-		[Token(Token = "0x600079D")]
-		get;
-		[Token(Token = "0x600079E")]
-		set;
-	}
+    [Token(Token = "0x17000341")]
+    bool IsEnabled
+    {
+        [Token(Token = "0x600079D")]
+        get;
+        [Token(Token = "0x600079E")]
+        set;
+    }
 
-	[Token(Token = "0x17000342")]
-	VolumetricResolution Resolution
-	{
-		[Token(Token = "0x600079F")]
-		get;
-		[Token(Token = "0x60007A0")]
-		set;
-	}
+    [Token(Token = "0x17000342")]
+    VolumetricResolution Resolution
+    {
+        [Token(Token = "0x600079F")]
+        get;
+        [Token(Token = "0x60007A0")]
+        set;
+    }
 }

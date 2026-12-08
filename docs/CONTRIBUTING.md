@@ -12,6 +12,27 @@ Keep reconstruction work focused on game code. Preserve the original assembly na
 
 The original physical project/source layout and exact compiler settings are unknown. Keep those representational choices distinct from recovered facts.
 
+## Format C#
+
+The root `.editorconfig` is copied byte for byte from [SPT server-csharp](https://github.com/sp-tarkov/server-csharp/blob/fe74b07c6361e2c6d1532dc21ba1c3b981d88d93/.editorconfig). It specifies four spaces, LF line endings, a 140-column print width and Allman braces (`csharp_new_line_before_open_brace = all`). Keep recovered assembly, namespace and member names intact when applying editor suggestions.
+
+CSharpier 1.4.2 is pinned locally in `dotnet-tools.json`, alongside ILSpy. Restore the tools from the repository root, then check or format a specific changed C# file:
+
+```powershell
+dotnet tool restore --tool-manifest dotnet-tools.json
+dotnet csharpier --version
+dotnet csharpier check path/to/changed.cs
+dotnet csharpier format path/to/changed.cs
+```
+
+`dotnet csharpier check . --include-generated` checks the repository's active C# and XML/project files without changing them. The pull-request/manual formatting workflow runs this same command with read-only repository permissions. `.gitignore` and `.csharpierignore` select the scope, including local-output/native-history exclusions and the identified context-only compiler fragment.
+
+CSharpier reads `.editorconfig`; no separate formatter configuration overrides it. Nonempty type, constructor, method and control-flow blocks use Allman opening braces on their own lines. CSharpier keeps empty bodies and auto-properties compact, and does not add braces to existing unbraced statements. Editor naming and namespace suggestions are separate from formatting.
+
+Keep CSharpier's syntax validation enabled. It can add optional trailing commas as well as changing whitespace. A bulk formatting milestone must verify equivalent C# structure/values and XML data, refresh affected byte-hash ownership and source proofs, and rerun the relevant managed checks. Pass C# paths when only C# formatting is intended. See the official [CLI](https://csharpier.com/docs/CLI) and [configuration](https://csharpier.com/docs/Configuration) documentation.
+
+Future declaration generation formats owned C#/XML staging under `out` before publication and ownership hashing. It retains original token/body markers and leaves the identified incomplete compiler member view untouched; generation fails if formatter validation or the subsequent formatting check fails.
+
 ## Check a milestone
 
 With the local DLL/artifact layout described in [DLL dependencies](DLL_DEPENDENCIES.md):
@@ -25,7 +46,7 @@ git diff --check
 
 Refresh affected native/source proofs and focused guard checks when their inputs change. The workspace audit checks scope, original identities, method states, generated-file ownership and DLL provenance; it does not establish every original behavior.
 
-Source ownership manifests hash exact file bytes. `.gitattributes` preserves those bytes across checkouts. Avoid blanket formatting or line-ending conversion of generated files.
+Source ownership manifests hash exact file bytes. `.gitattributes` preserves those bytes across checkouts. Coordinate bulk formatting and line-ending conversion with the ownership/proof refresh described above.
 
 ## Commit a milestone
 

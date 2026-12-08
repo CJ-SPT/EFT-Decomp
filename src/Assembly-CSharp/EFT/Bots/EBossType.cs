@@ -9,6 +9,6 @@ namespace EFT.Bots;
 [Token(Token = "0x20033C4")]
 public enum EBossType
 {
-	[Token(Token = "0x40109AD")]
-	AsOnline
+    [Token(Token = "0x40109AD")]
+    AsOnline,
 }

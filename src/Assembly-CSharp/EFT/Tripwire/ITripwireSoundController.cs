@@ -10,15 +10,15 @@ namespace EFT.Tripwire;
 [Token(Token = "0x200246B")]
 public interface ITripwireSoundController
 {
-	[Token(Token = "0x600E5EF")]
-	void PlayPlantSound(Vector3 startPos);
+    [Token(Token = "0x600E5EF")]
+    void PlayPlantSound(Vector3 startPos);
 
-	[Token(Token = "0x600E5F0")]
-	void PlayPinSound(Vector3 grenadePos);
+    [Token(Token = "0x600E5F0")]
+    void PlayPinSound(Vector3 grenadePos);
 
-	[Token(Token = "0x600E5F1")]
-	void PlayFuzeSound(Vector3 grenadePos);
+    [Token(Token = "0x600E5F1")]
+    void PlayFuzeSound(Vector3 grenadePos);
 
-	[Token(Token = "0x600E5F2")]
-	void PlayCollisionSound(Vector3 grenadePos);
+    [Token(Token = "0x600E5F2")]
+    void PlayCollisionSound(Vector3 grenadePos);
 }

@@ -9,10 +9,10 @@ namespace EFT.HealthSystem;
 [Token(Token = "0x2002CCB")]
 public interface IEndurance : IHealthEffect
 {
-	[Token(Token = "0x17002AA7")]
-	bool Absolute
-	{
-		[Token(Token = "0x601159C")]
-		get;
-	}
+    [Token(Token = "0x17002AA7")]
+    bool Absolute
+    {
+        [Token(Token = "0x601159C")]
+        get;
+    }
 }

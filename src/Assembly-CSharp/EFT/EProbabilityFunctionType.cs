@@ -9,13 +9,15 @@ namespace EFT;
 [Token(Token = "0x200174F")]
 public enum EProbabilityFunctionType
 {
-	[Token(Token = "0x4008B54")]
-	[JsonEnumName("Linear")]
-	Linear,
-	[Token(Token = "0x4008B55")]
-	[JsonEnumName("Quadratic")]
-	Quadratic,
-	[Token(Token = "0x4008B56")]
-	[JsonEnumName("SquareRoot")]
-	SquareRoot
+    [Token(Token = "0x4008B54")]
+    [JsonEnumName("Linear")]
+    Linear,
+
+    [Token(Token = "0x4008B55")]
+    [JsonEnumName("Quadratic")]
+    Quadratic,
+
+    [Token(Token = "0x4008B56")]
+    [JsonEnumName("SquareRoot")]
+    SquareRoot,
 }

@@ -10,6 +10,6 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002DDF")]
 public interface IMoveCheckable
 {
-	[Token(Token = "0x6011AF8")]
-	Option<bool> CanBeMoved(IContainer toContainer);
+    [Token(Token = "0x6011AF8")]
+    Option<bool> CanBeMoved(IContainer toContainer);
 }

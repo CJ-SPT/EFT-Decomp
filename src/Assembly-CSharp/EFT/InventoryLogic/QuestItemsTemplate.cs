@@ -10,10 +10,10 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002F18")]
 public sealed class QuestItemsTemplate : ItemTemplate
 {
-	[Token(Token = "0x60120F9")]
-	[Address(RVA = "0x10B9FC0", Offset = "0x10B89C0", VA = "0x1810B9FC0")]
-	public QuestItemsTemplate()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060120F9 token=0x60120F9 RVA=0x10B9FC0");
-	}
+    [Token(Token = "0x60120F9")]
+    [Address(RVA = "0x10B9FC0", Offset = "0x10B89C0", VA = "0x1810B9FC0")]
+    public QuestItemsTemplate()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060120F9 token=0x60120F9 RVA=0x10B9FC0");
+    }
 }

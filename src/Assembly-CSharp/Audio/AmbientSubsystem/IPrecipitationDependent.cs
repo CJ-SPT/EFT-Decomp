@@ -9,6 +9,6 @@ namespace Audio.AmbientSubsystem;
 [Token(Token = "0x2001246")]
 public interface IPrecipitationDependent
 {
-	[Token(Token = "0x60077DB")]
-	void ApplyPrecipitationsIntensity(ERainIntensity targetIntensity);
+    [Token(Token = "0x60077DB")]
+    void ApplyPrecipitationsIntensity(ERainIntensity targetIntensity);
 }

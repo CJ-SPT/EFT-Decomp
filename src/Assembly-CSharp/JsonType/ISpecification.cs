@@ -9,18 +9,18 @@ namespace JsonType;
 [Token(Token = "0x2001475")]
 public interface ISpecification
 {
-	[Token(Token = "0x1700135D")]
-	float Value
-	{
-		[Token(Token = "0x600838B")]
-		get;
-		[Token(Token = "0x600838C")]
-		set;
-	}
+    [Token(Token = "0x1700135D")]
+    float Value
+    {
+        [Token(Token = "0x600838B")]
+        get;
+        [Token(Token = "0x600838C")]
+        set;
+    }
 
-	[Token(Token = "0x600838D")]
-	string GetStringValue(string postfix = "");
+    [Token(Token = "0x600838D")]
+    string GetStringValue(string postfix = "");
 
-	[Token(Token = "0x600838E")]
-	string GetFullStringValue(string displayName);
+    [Token(Token = "0x600838E")]
+    string GetFullStringValue(string displayName);
 }

@@ -9,14 +9,18 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002D9A")]
 public enum EMuzzleType
 {
-	[Token(Token = "0x400F52E")]
-	silencer,
-	[Token(Token = "0x400F52F")]
-	conpensator,
-	[Token(Token = "0x400F530")]
-	pms,
-	[Token(Token = "0x400F531")]
-	brake,
-	[Token(Token = "0x400F532")]
-	muzzleCombo
+    [Token(Token = "0x400F52E")]
+    silencer,
+
+    [Token(Token = "0x400F52F")]
+    conpensator,
+
+    [Token(Token = "0x400F530")]
+    pms,
+
+    [Token(Token = "0x400F531")]
+    brake,
+
+    [Token(Token = "0x400F532")]
+    muzzleCombo,
 }

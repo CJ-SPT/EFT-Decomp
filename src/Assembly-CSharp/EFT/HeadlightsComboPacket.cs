@@ -9,11 +9,11 @@ namespace EFT;
 [Token(Token = "0x2001B49")]
 public struct HeadlightsComboPacket
 {
-	[Token(Token = "0x4009EF9")]
-	[FieldOffset(Offset = "0x0")]
-	public bool IsSilent;
+    [Token(Token = "0x4009EF9")]
+    [FieldOffset(Offset = "0x0")]
+    public bool IsSilent;
 
-	[Token(Token = "0x4009EFA")]
-	[FieldOffset(Offset = "0x8")]
-	public LightsState[] LightStates;
+    [Token(Token = "0x4009EFA")]
+    [FieldOffset(Offset = "0x8")]
+    public LightsState[] LightStates;
 }

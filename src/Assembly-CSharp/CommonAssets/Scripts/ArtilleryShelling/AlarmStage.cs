@@ -10,7 +10,7 @@ namespace CommonAssets.Scripts.ArtilleryShelling;
 [Token(Token = "0x2001622")]
 public struct AlarmStage
 {
-	[Token(Token = "0x40084D2")]
-	[FieldOffset(Offset = "0x0")]
-	public Vector2 Value;
+    [Token(Token = "0x40084D2")]
+    [FieldOffset(Offset = "0x0")]
+    public Vector2 Value;
 }

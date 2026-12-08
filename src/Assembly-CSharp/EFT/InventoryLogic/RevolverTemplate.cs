@@ -10,10 +10,10 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002F9C")]
 public class RevolverTemplate : WeaponTemplate
 {
-	[Token(Token = "0x6012326")]
-	[Address(RVA = "0x10E0680", Offset = "0x10DF080", VA = "0x1810E0680")]
-	public RevolverTemplate()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06012326 token=0x6012326 RVA=0x10E0680");
-	}
+    [Token(Token = "0x6012326")]
+    [Address(RVA = "0x10E0680", Offset = "0x10DF080", VA = "0x1810E0680")]
+    public RevolverTemplate()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06012326 token=0x6012326 RVA=0x10E0680");
+    }
 }

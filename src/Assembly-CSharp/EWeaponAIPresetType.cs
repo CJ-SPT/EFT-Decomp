@@ -7,12 +7,15 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000397")]
 public enum EWeaponAIPresetType
 {
-	[Token(Token = "0x40012CE")]
-	MainWeaponSingle,
-	[Token(Token = "0x40012CF")]
-	MainWeaponAuto,
-	[Token(Token = "0x40012D0")]
-	StationaryBullet,
-	[Token(Token = "0x40012D1")]
-	StationaryGrenade
+    [Token(Token = "0x40012CE")]
+    MainWeaponSingle,
+
+    [Token(Token = "0x40012CF")]
+    MainWeaponAuto,
+
+    [Token(Token = "0x40012D0")]
+    StationaryBullet,
+
+    [Token(Token = "0x40012D1")]
+    StationaryGrenade,
 }

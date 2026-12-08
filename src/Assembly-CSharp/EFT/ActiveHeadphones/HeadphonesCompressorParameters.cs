@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.ActiveHeadphones;
 
 [Token(Token = "0x2002485")]
-public struct HeadphonesCompressorParameters
-{
-}
+public struct HeadphonesCompressorParameters { }

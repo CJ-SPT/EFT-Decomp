@@ -10,10 +10,10 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002FF5")]
 public sealed class InventoryEquipmentTemplate : CompoundItemTemplate
 {
-	[Token(Token = "0x60124E5")]
-	[Address(RVA = "0x1099E60", Offset = "0x1098860", VA = "0x181099E60")]
-	public InventoryEquipmentTemplate()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060124E5 token=0x60124E5 RVA=0x1099E60");
-	}
+    [Token(Token = "0x60124E5")]
+    [Address(RVA = "0x1099E60", Offset = "0x1098860", VA = "0x181099E60")]
+    public InventoryEquipmentTemplate()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060124E5 token=0x60124E5 RVA=0x1099E60");
+    }
 }

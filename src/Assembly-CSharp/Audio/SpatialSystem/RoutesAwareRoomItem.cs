@@ -11,11 +11,11 @@ namespace Audio.SpatialSystem;
 [Token(Token = "0x2001142")]
 public struct RoutesAwareRoomItem
 {
-	[Token(Token = "0x40069C1")]
-	[FieldOffset(Offset = "0x0")]
-	public short Key;
+    [Token(Token = "0x40069C1")]
+    [FieldOffset(Offset = "0x0")]
+    public short Key;
 
-	[Token(Token = "0x40069C2")]
-	[FieldOffset(Offset = "0x8")]
-	public uint[] Value;
+    [Token(Token = "0x40069C2")]
+    [FieldOffset(Offset = "0x8")]
+    public uint[] Value;
 }

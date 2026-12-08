@@ -11,10 +11,10 @@ namespace EFT.UI;
 [Token(Token = "0x2003824")]
 public sealed class MenuEnvironmentAudioByType : SerializableEnumDictionary<EEnvironmentUIType, MenuEnvironmentAudioSet>
 {
-	[Token(Token = "0x60157CE")]
-	[Address(RVA = "0x14E9990", Offset = "0x14E8390", VA = "0x1814E9990")]
-	public MenuEnvironmentAudioByType()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060157CE token=0x60157CE RVA=0x14E9990");
-	}
+    [Token(Token = "0x60157CE")]
+    [Address(RVA = "0x14E9990", Offset = "0x14E8390", VA = "0x1814E9990")]
+    public MenuEnvironmentAudioByType()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060157CE token=0x60157CE RVA=0x14E9990");
+    }
 }

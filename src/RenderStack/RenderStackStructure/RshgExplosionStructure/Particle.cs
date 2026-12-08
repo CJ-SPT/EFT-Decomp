@@ -11,18 +11,18 @@ namespace RenderStackStructure.RshgExplosionStructure;
 [Token(Token = "0x2000174")]
 public struct Particle
 {
-	[Token(Token = "0x4000B6B")]
-	[FieldOffset(Offset = "0x0")]
-	[UsedImplicitly]
-	public float3 WorldPos;
+    [Token(Token = "0x4000B6B")]
+    [FieldOffset(Offset = "0x0")]
+    [UsedImplicitly]
+    public float3 WorldPos;
 
-	[Token(Token = "0x4000B6C")]
-	[FieldOffset(Offset = "0xC")]
-	[UsedImplicitly]
-	public float Size;
+    [Token(Token = "0x4000B6C")]
+    [FieldOffset(Offset = "0xC")]
+    [UsedImplicitly]
+    public float Size;
 
-	[Token(Token = "0x4000B6D")]
-	[FieldOffset(Offset = "0x10")]
-	[UsedImplicitly]
-	public float LifeTime;
+    [Token(Token = "0x4000B6D")]
+    [FieldOffset(Offset = "0x10")]
+    [UsedImplicitly]
+    public float LifeTime;
 }

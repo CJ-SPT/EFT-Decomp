@@ -9,7 +9,7 @@ namespace EFT;
 [Token(Token = "0x2001AED")]
 public struct DevelopSetEncodedRadioTransmitterPacket
 {
-	[Token(Token = "0x4009D46")]
-	[FieldOffset(Offset = "0x0")]
-	public bool IsEncoded;
+    [Token(Token = "0x4009D46")]
+    [FieldOffset(Offset = "0x0")]
+    public bool IsEncoded;
 }

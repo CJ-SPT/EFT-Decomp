@@ -9,14 +9,18 @@ namespace AmplifyImpostors;
 [Token(Token = "0x20042F3")]
 public enum RenderPipelineInUse
 {
-	[Token(Token = "0x40159B9")]
-	None = 0,
-	[Token(Token = "0x40159BA")]
-	LW = 1,
-	[Token(Token = "0x40159BB")]
-	HD = 2,
-	[Token(Token = "0x40159BC")]
-	URP = 3,
-	[Token(Token = "0x40159BD")]
-	Custom = URP
+    [Token(Token = "0x40159B9")]
+    None = 0,
+
+    [Token(Token = "0x40159BA")]
+    LW = 1,
+
+    [Token(Token = "0x40159BB")]
+    HD = 2,
+
+    [Token(Token = "0x40159BC")]
+    URP = 3,
+
+    [Token(Token = "0x40159BD")]
+    Custom = URP,
 }

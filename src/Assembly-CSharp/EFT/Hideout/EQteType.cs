@@ -9,6 +9,6 @@ namespace EFT.Hideout;
 [Token(Token = "0x20026A4")]
 public enum EQteType
 {
-	[Token(Token = "0x400D873")]
-	ShrinkingCircle
+    [Token(Token = "0x400D873")]
+    ShrinkingCircle,
 }

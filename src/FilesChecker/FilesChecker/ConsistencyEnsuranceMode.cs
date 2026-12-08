@@ -11,16 +11,21 @@ namespace FilesChecker;
 [Flags]
 public enum ConsistencyEnsuranceMode
 {
-	[Token(Token = "0x4000005")]
-	Skip = 0,
-	[Token(Token = "0x4000006")]
-	Availability = 1,
-	[Token(Token = "0x4000007")]
-	Size = 2,
-	[Token(Token = "0x4000008")]
-	Checksum = 4,
-	[Token(Token = "0x4000009")]
-	Fast = Availability | Size,
-	[Token(Token = "0x400000A")]
-	Full = Fast | Checksum
+    [Token(Token = "0x4000005")]
+    Skip = 0,
+
+    [Token(Token = "0x4000006")]
+    Availability = 1,
+
+    [Token(Token = "0x4000007")]
+    Size = 2,
+
+    [Token(Token = "0x4000008")]
+    Checksum = 4,
+
+    [Token(Token = "0x4000009")]
+    Fast = Availability | Size,
+
+    [Token(Token = "0x400000A")]
+    Full = Fast | Checksum,
 }

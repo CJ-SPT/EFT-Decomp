@@ -10,15 +10,15 @@ using Il2CppDummyDll;
 [Token(Token = "0x20006AB")]
 public struct BotMigrateStruct
 {
-	[Token(Token = "0x400286B")]
-	[FieldOffset(Offset = "0x0")]
-	public BotZone From;
+    [Token(Token = "0x400286B")]
+    [FieldOffset(Offset = "0x0")]
+    public BotZone From;
 
-	[Token(Token = "0x400286C")]
-	[FieldOffset(Offset = "0x8")]
-	public List<BotZone> To;
+    [Token(Token = "0x400286C")]
+    [FieldOffset(Offset = "0x8")]
+    public List<BotZone> To;
 
-	[Token(Token = "0x400286D")]
-	[FieldOffset(Offset = "0x10")]
-	public int Stage;
+    [Token(Token = "0x400286D")]
+    [FieldOffset(Offset = "0x10")]
+    public int Stage;
 }

@@ -9,12 +9,15 @@ namespace Comfort.Net;
 [Token(Token = "0x2000009")]
 public enum ConnectionState
 {
-	[Token(Token = "0x4000009")]
-	Closed,
-	[Token(Token = "0x400000A")]
-	Opened,
-	[Token(Token = "0x400000B")]
-	Losted,
-	[Token(Token = "0x400000C")]
-	Closing
+    [Token(Token = "0x4000009")]
+    Closed,
+
+    [Token(Token = "0x400000A")]
+    Opened,
+
+    [Token(Token = "0x400000B")]
+    Losted,
+
+    [Token(Token = "0x400000C")]
+    Closing,
 }

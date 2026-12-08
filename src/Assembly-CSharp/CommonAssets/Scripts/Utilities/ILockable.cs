@@ -10,10 +10,10 @@ namespace CommonAssets.Scripts.Utilities;
 [Token(Token = "0x2001552")]
 public interface ILockable
 {
-	[Token(Token = "0x17001429")]
-	BindableState<bool> Locked
-	{
-		[Token(Token = "0x6008A17")]
-		get;
-	}
+    [Token(Token = "0x17001429")]
+    BindableState<bool> Locked
+    {
+        [Token(Token = "0x6008A17")]
+        get;
+    }
 }

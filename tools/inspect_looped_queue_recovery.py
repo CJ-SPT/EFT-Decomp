@@ -4,6 +4,7 @@ Original binaries are inspected only. Managed behavioral tests link the actual
 recovered source with explicit test-only dependency shapes; metadata-only DLL
 bodies and original game/native methods are never executed.
 """
+import argparse
 import hashlib
 import json
 from pathlib import Path
@@ -12,6 +13,7 @@ import shutil
 import subprocess
 
 from inspect_buffers_recovery import identity
+from recovery_format_provenance import prepare as prepare_format_revision, attach as attach_format_revision
 from inspect_item_types import CECIL
 
 ROOT=Path(__file__).resolve().parent.parent
@@ -47,6 +49,10 @@ def run(command,log):
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--format-journal', type=Path)
+    args = parser.parse_args()
+    revision = prepare_format_revision(ROOT, ROOT / 'evidence/looped-queue-recovery.json', args.format_journal)
     out=ROOT/'out/looped-queue/final';out.mkdir(parents=True,exist_ok=True)
     native=ROOT/'evidence/looped-queue-native.json'
     run(['python',str(ROOT/'tools/inspect_looped_queue.py')],out/'native-reader.log')
@@ -98,7 +104,7 @@ def main():
         'evidenceKind':'Ordinary offline native-byte/metadata/Cecil inspection plus reconstructed managed tests; not REA Evidence.',
         'nativeEvidence':identity(native),'originalBinary':n['binary'],'metadata':n['metadata'],
         'originalAssemblyIdentity':n['assemblyIdentity'],'sourceInputs':[identity(p) for p in inputs],
-        'readerInputs':[identity(Path(__file__)),identity(ROOT/'tools/inspect_looped_queue.py'),identity(ROOT/'tools/inspect_item_types.py'),identity(cecil)],
+        'readerInputs':[identity(Path(__file__)),identity(ROOT/'tools/inspect_looped_queue.py'),identity(ROOT/'tools/inspect_item_types.py'),identity(cecil),identity(ROOT/'tools/recovery_format_provenance.py')],
         'methods':methods,'coverage':{'originalTypeDefinitions':4,'originalMethodDefinitions':18,'originalFields':6,
             'authoredTypes':1,'compilerGeneratedNamedTypes':2,'compilerModuleDefinitions':1,
             'authoredConcreteMethods':16,'compilerGeneratedConstructors':2,'abstractMethods':0,
@@ -125,6 +131,7 @@ def main():
             'Original physical filenames/compiler inputs and native instruction scheduling/addresses are not reconstructed.',
             'Framework Array semantics and allocation failures remain delegated to the target framework. No thread-safety or added input validation is introduced.']}
     output=ROOT/'evidence/looped-queue-recovery.json'
+    attach_format_revision(report, revision)
     output.write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8')
     print(json.dumps({'status':'managed-verified','types':4,'methods':18,'fields':6,'checks':int(marker.group(1))}))
 

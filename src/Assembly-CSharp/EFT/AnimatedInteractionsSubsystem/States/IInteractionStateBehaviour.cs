@@ -9,19 +9,19 @@ namespace EFT.AnimatedInteractionsSubsystem.States;
 [Token(Token = "0x2002914")]
 public interface IInteractionStateBehaviour : IStateBehaviour
 {
-	[Token(Token = "0x170026D7")]
-	EInteraction Interaction
-	{
-		[Token(Token = "0x6010136")]
-		get;
-	}
+    [Token(Token = "0x170026D7")]
+    EInteraction Interaction
+    {
+        [Token(Token = "0x6010136")]
+        get;
+    }
 
-	[Token(Token = "0x170026D8")]
-	BaseInteractionState EncapsulatedState
-	{
-		[Token(Token = "0x6010137")]
-		get;
-		[Token(Token = "0x6010138")]
-		set;
-	}
+    [Token(Token = "0x170026D8")]
+    BaseInteractionState EncapsulatedState
+    {
+        [Token(Token = "0x6010137")]
+        get;
+        [Token(Token = "0x6010138")]
+        set;
+    }
 }

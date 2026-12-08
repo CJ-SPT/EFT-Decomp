@@ -9,10 +9,12 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2003018")]
 public enum EItemPinLockState
 {
-	[Token(Token = "0x400FC6A")]
-	Free,
-	[Token(Token = "0x400FC6B")]
-	Pinned,
-	[Token(Token = "0x400FC6C")]
-	Locked
+    [Token(Token = "0x400FC6A")]
+    Free,
+
+    [Token(Token = "0x400FC6B")]
+    Pinned,
+
+    [Token(Token = "0x400FC6C")]
+    Locked,
 }

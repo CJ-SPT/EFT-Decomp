@@ -11,51 +11,48 @@ namespace EFT.Communications;
 [Token(Token = "0x20023AF")]
 public sealed class NotificationProfileLevel : ProfileChangeEventNotification
 {
-	[Token(Token = "0x20023B0")]
-	[CompilerGenerated]
-	private sealed class _003C_003Ec__DisplayClass2_0
-	{
-		[Token(Token = "0x400CC56")]
-		[FieldOffset(Offset = "0x10")]
-		public string profileId;
+    [Token(Token = "0x20023B0")]
+    [CompilerGenerated]
+    private sealed class _003C_003Ec__DisplayClass2_0
+    {
+        [Token(Token = "0x400CC56")]
+        [FieldOffset(Offset = "0x10")]
+        public string profileId;
 
-		[Token(Token = "0x600E2D5")]
-		[Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
-		public _003C_003Ec__DisplayClass2_0()
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600E2D5 token=0x600E2D5 RVA=0x6C2000");
-		}
+        [Token(Token = "0x600E2D5")]
+        [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
+        public _003C_003Ec__DisplayClass2_0()
+        {
+            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600E2D5 token=0x600E2D5 RVA=0x6C2000");
+        }
 
-		[Token(Token = "0x600E2D6")]
-		[Address(RVA = "0x966AF0", Offset = "0x9654F0", VA = "0x180966AF0")]
-		internal bool _003CApplySingleChange_003Eb__0(Profile prof)
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600E2D6 token=0x600E2D6 RVA=0x966AF0");
-		}
-	}
+        [Token(Token = "0x600E2D6")]
+        [Address(RVA = "0x966AF0", Offset = "0x9654F0", VA = "0x180966AF0")]
+        internal bool _003CApplySingleChange_003Eb__0(Profile prof)
+        {
+            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600E2D6 token=0x600E2D6 RVA=0x966AF0");
+        }
+    }
 
-	[Token(Token = "0x17002046")]
-	public override ENotificationRequirements Requirement
-	{
-		[Token(Token = "0x600E2D2")]
-		[Address(RVA = "0xB5B000", Offset = "0xB59A00", VA = "0x180B5B000", Slot = "14")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600E2D2 token=0x600E2D2 RVA=0xB5B000");
-		}
-	}
+    [Token(Token = "0x17002046")]
+    public override ENotificationRequirements Requirement
+    {
+        [Token(Token = "0x600E2D2")]
+        [Address(RVA = "0xB5B000", Offset = "0xB59A00", VA = "0x180B5B000", Slot = "14")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600E2D2 token=0x600E2D2 RVA=0xB5B000"); }
+    }
 
-	[Token(Token = "0x600E2D3")]
-	[Address(RVA = "0xC9A930", Offset = "0xC99330", VA = "0x180C9A930", Slot = "13")]
-	protected override void ApplySingleChange(IEftSession session, string profileId, double? experience)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600E2D3 token=0x600E2D3 RVA=0xC9A930");
-	}
+    [Token(Token = "0x600E2D3")]
+    [Address(RVA = "0xC9A930", Offset = "0xC99330", VA = "0x180C9A930", Slot = "13")]
+    protected override void ApplySingleChange(IEftSession session, string profileId, double? experience)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600E2D3 token=0x600E2D3 RVA=0xC9A930");
+    }
 
-	[Token(Token = "0x600E2D4")]
-	[Address(RVA = "0xC9A720", Offset = "0xC99120", VA = "0x180C9A720")]
-	public NotificationProfileLevel()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600E2D4 token=0x600E2D4 RVA=0xC9A720");
-	}
+    [Token(Token = "0x600E2D4")]
+    [Address(RVA = "0xC9A720", Offset = "0xC99120", VA = "0x180C9A720")]
+    public NotificationProfileLevel()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600E2D4 token=0x600E2D4 RVA=0xC9A720");
+    }
 }

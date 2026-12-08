@@ -9,8 +9,9 @@ namespace RenderStackStructure.WboitSmokeStructure;
 [Token(Token = "0x20000E5")]
 public enum EParticleMotionMode
 {
-	[Token(Token = "0x40006F9")]
-	Synchronized,
-	[Token(Token = "0x40006FA")]
-	RandomById
+    [Token(Token = "0x40006F9")]
+    Synchronized,
+
+    [Token(Token = "0x40006FA")]
+    RandomById,
 }

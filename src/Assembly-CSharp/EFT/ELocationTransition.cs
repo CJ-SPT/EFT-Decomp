@@ -11,10 +11,12 @@ namespace EFT;
 [Flags]
 public enum ELocationTransition
 {
-	[Token(Token = "0x40092DE")]
-	None = 0,
-	[Token(Token = "0x40092DF")]
-	Common = 1,
-	[Token(Token = "0x40092E0")]
-	Event = 2
+    [Token(Token = "0x40092DE")]
+    None = 0,
+
+    [Token(Token = "0x40092DF")]
+    Common = 1,
+
+    [Token(Token = "0x40092E0")]
+    Event = 2,
 }

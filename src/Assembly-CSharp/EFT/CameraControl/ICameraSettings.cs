@@ -11,18 +11,18 @@ namespace EFT.CameraControl;
 [Token(Token = "0x20034BC")]
 public interface ICameraSettings
 {
-	[Token(Token = "0x17003499")]
-	[CanBeNull]
-	PrismPreset PrismPresetPrefab
-	{
-		[Token(Token = "0x6014065")]
-		get;
-	}
+    [Token(Token = "0x17003499")]
+    [CanBeNull]
+    PrismPreset PrismPresetPrefab
+    {
+        [Token(Token = "0x6014065")]
+        get;
+    }
 
-	[Token(Token = "0x1700349A")]
-	bool DisableEffects
-	{
-		[Token(Token = "0x6014066")]
-		get;
-	}
+    [Token(Token = "0x1700349A")]
+    bool DisableEffects
+    {
+        [Token(Token = "0x6014066")]
+        get;
+    }
 }

@@ -12,10 +12,11 @@ namespace JsonType;
 [Token(Token = "0x2001430")]
 public enum EGame
 {
-	[Token(Token = "0x4007AC5")]
-	[JsonEnumName("enf")]
-	Eft,
-	[Token(Token = "0x4007AC6")]
-	[JsonEnumName("arena")]
-	Arena
+    [Token(Token = "0x4007AC5")]
+    [JsonEnumName("enf")]
+    Eft,
+
+    [Token(Token = "0x4007AC6")]
+    [JsonEnumName("arena")]
+    Arena,
 }

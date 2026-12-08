@@ -11,11 +11,11 @@ namespace EFT.Vehicle;
 [Token(Token = "0x2003219")]
 public struct PathReversePart
 {
-	[Token(Token = "0x40103B7")]
-	[FieldOffset(Offset = "0x0")]
-	public ReverseMoveType moveType;
+    [Token(Token = "0x40103B7")]
+    [FieldOffset(Offset = "0x0")]
+    public ReverseMoveType moveType;
 
-	[Token(Token = "0x40103B8")]
-	[FieldOffset(Offset = "0x8")]
-	public PathSpline spline;
+    [Token(Token = "0x40103B8")]
+    [FieldOffset(Offset = "0x8")]
+    public PathSpline spline;
 }

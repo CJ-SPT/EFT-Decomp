@@ -9,9 +9,9 @@ namespace EFT.InputSystem;
 [Token(Token = "0x2002327")]
 public interface IInputUpdater
 {
-	[Token(Token = "0x600E0A5")]
-	float GetValue();
+    [Token(Token = "0x600E0A5")]
+    float GetValue();
 
-	[Token(Token = "0x600E0A6")]
-	void Update();
+    [Token(Token = "0x600E0A6")]
+    void Update();
 }

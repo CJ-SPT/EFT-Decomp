@@ -9,10 +9,12 @@ namespace EFT.Network.Transport;
 [Token(Token = "0x2002D2B")]
 public enum SystemReasonDisconnection
 {
-	[Token(Token = "0x400F3E7")]
-	None,
-	[Token(Token = "0x400F3E8")]
-	Deadlink,
-	[Token(Token = "0x400F3E9")]
-	Timeout
+    [Token(Token = "0x400F3E7")]
+    None,
+
+    [Token(Token = "0x400F3E8")]
+    Deadlink,
+
+    [Token(Token = "0x400F3E9")]
+    Timeout,
 }

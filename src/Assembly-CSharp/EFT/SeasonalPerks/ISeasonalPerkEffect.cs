@@ -9,13 +9,13 @@ namespace EFT.SeasonalPerks;
 [Token(Token = "0x2002922")]
 public interface ISeasonalPerkEffect
 {
-	[Token(Token = "0x170026F8")]
-	ISeasonalPerk Parent
-	{
-		[Token(Token = "0x6010172")]
-		get;
-	}
+    [Token(Token = "0x170026F8")]
+    ISeasonalPerk Parent
+    {
+        [Token(Token = "0x6010172")]
+        get;
+    }
 
-	[Token(Token = "0x6010173")]
-	bool TryApply(PerkRuntimeState runtimeState);
+    [Token(Token = "0x6010173")]
+    bool TryApply(PerkRuntimeState runtimeState);
 }

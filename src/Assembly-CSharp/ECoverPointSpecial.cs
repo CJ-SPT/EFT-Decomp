@@ -9,10 +9,12 @@ using Il2CppDummyDll;
 [Flags]
 public enum ECoverPointSpecial
 {
-	[Token(Token = "0x40007D2")]
-	noSnipePatrol = 1,
-	[Token(Token = "0x40007D3")]
-	forFollowers = 2,
-	[Token(Token = "0x40007D4")]
-	forBoss = 4
+    [Token(Token = "0x40007D2")]
+    noSnipePatrol = 1,
+
+    [Token(Token = "0x40007D3")]
+    forFollowers = 2,
+
+    [Token(Token = "0x40007D4")]
+    forBoss = 4,
 }

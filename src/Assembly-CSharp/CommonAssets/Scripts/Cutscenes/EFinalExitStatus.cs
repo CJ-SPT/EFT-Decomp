@@ -9,12 +9,15 @@ namespace CommonAssets.Scripts.Cutscenes;
 [Token(Token = "0x20015D1")]
 public enum EFinalExitStatus
 {
-	[Token(Token = "0x4008338")]
-	available,
-	[Token(Token = "0x4008339")]
-	noItem,
-	[Token(Token = "0x400833A")]
-	overCount,
-	[Token(Token = "0x400833B")]
-	notInZone
+    [Token(Token = "0x4008338")]
+    available,
+
+    [Token(Token = "0x4008339")]
+    noItem,
+
+    [Token(Token = "0x400833A")]
+    overCount,
+
+    [Token(Token = "0x400833B")]
+    notInZone,
 }

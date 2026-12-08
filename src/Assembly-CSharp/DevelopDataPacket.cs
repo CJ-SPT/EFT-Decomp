@@ -7,11 +7,11 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000995")]
 public struct DevelopDataPacket
 {
-	[Token(Token = "0x4003820")]
-	[FieldOffset(Offset = "0x0")]
-	public int NextAirdropTimeRemaining;
+    [Token(Token = "0x4003820")]
+    [FieldOffset(Offset = "0x0")]
+    public int NextAirdropTimeRemaining;
 
-	[Token(Token = "0x4003821")]
-	[FieldOffset(Offset = "0x4")]
-	public int NextAirdropTimeByFlare;
+    [Token(Token = "0x4003821")]
+    [FieldOffset(Offset = "0x4")]
+    public int NextAirdropTimeByFlare;
 }

@@ -11,11 +11,11 @@ namespace EFT;
 [Token(Token = "0x200173B")]
 public struct VolumetricSystemSourceDeltaPacket
 {
-	[Token(Token = "0x4008AEA")]
-	[FieldOffset(Offset = "0x0")]
-	public int SourceId;
+    [Token(Token = "0x4008AEA")]
+    [FieldOffset(Offset = "0x0")]
+    public int SourceId;
 
-	[Token(Token = "0x4008AEB")]
-	[FieldOffset(Offset = "0x8")]
-	public List<VoxelUnit> Voxels;
+    [Token(Token = "0x4008AEB")]
+    [FieldOffset(Offset = "0x8")]
+    public List<VoxelUnit> Voxels;
 }

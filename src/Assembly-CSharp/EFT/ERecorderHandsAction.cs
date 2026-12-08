@@ -11,16 +11,21 @@ namespace EFT;
 [Flags]
 public enum ERecorderHandsAction
 {
-	[Token(Token = "0x4009F8D")]
-	None = 0,
-	[Token(Token = "0x4009F8E")]
-	UsePlay = 1,
-	[Token(Token = "0x4009F8F")]
-	UseStop = 2,
-	[Token(Token = "0x4009F90")]
-	InsertTape = UsePlay | UseStop,
-	[Token(Token = "0x4009F91")]
-	EjectTape = 4,
-	[Token(Token = "0x4009F92")]
-	CompleteListening = UsePlay | EjectTape
+    [Token(Token = "0x4009F8D")]
+    None = 0,
+
+    [Token(Token = "0x4009F8E")]
+    UsePlay = 1,
+
+    [Token(Token = "0x4009F8F")]
+    UseStop = 2,
+
+    [Token(Token = "0x4009F90")]
+    InsertTape = UsePlay | UseStop,
+
+    [Token(Token = "0x4009F91")]
+    EjectTape = 4,
+
+    [Token(Token = "0x4009F92")]
+    CompleteListening = UsePlay | EjectTape,
 }

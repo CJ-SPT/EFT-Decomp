@@ -9,10 +9,10 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002D9B")]
 public interface IMuzzleComponentTemplate
 {
-	[Token(Token = "0x17002B9B")]
-	EMuzzleType MuzzleModType
-	{
-		[Token(Token = "0x60119A8")]
-		get;
-	}
+    [Token(Token = "0x17002B9B")]
+    EMuzzleType MuzzleModType
+    {
+        [Token(Token = "0x60119A8")]
+        get;
+    }
 }

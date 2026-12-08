@@ -8,6 +8,6 @@ using UnityEngine;
 [Token(Token = "0x2000D90")]
 public interface IHeatHazeEmitter
 {
-	[Token(Token = "0x6005D0C")]
-	void Emit(Vector3 position, float rotation, Vector3 velocity, float size, float lifetime, Color32 color);
+    [Token(Token = "0x6005D0C")]
+    void Emit(Vector3 position, float rotation, Vector3 velocity, float size, float lifetime, Color32 color);
 }

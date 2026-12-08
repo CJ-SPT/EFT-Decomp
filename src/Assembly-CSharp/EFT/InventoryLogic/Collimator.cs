@@ -10,10 +10,10 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002E69")]
 public class Collimator : SightMod
 {
-	[Token(Token = "0x6011D26")]
-	[Address(RVA = "0x109CBB0", Offset = "0x109B5B0", VA = "0x18109CBB0")]
-	public Collimator(string id, CollimatorTemplate template)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06011D26 token=0x6011D26 RVA=0x109CBB0");
-	}
+    [Token(Token = "0x6011D26")]
+    [Address(RVA = "0x109CBB0", Offset = "0x109B5B0", VA = "0x18109CBB0")]
+    public Collimator(string id, CollimatorTemplate template)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06011D26 token=0x6011D26 RVA=0x109CBB0");
+    }
 }

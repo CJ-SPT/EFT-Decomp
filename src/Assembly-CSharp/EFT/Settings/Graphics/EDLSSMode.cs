@@ -9,14 +9,18 @@ namespace EFT.Settings.Graphics;
 [Token(Token = "0x2002299")]
 public enum EDLSSMode
 {
-	[Token(Token = "0x400C6FD")]
-	Off = 0,
-	[Token(Token = "0x400C6FE")]
-	Quality = 2,
-	[Token(Token = "0x400C6FF")]
-	Balanced = 3,
-	[Token(Token = "0x400C700")]
-	Performance = 4,
-	[Token(Token = "0x400C701")]
-	UltraPerformance = 5
+    [Token(Token = "0x400C6FD")]
+    Off = 0,
+
+    [Token(Token = "0x400C6FE")]
+    Quality = 2,
+
+    [Token(Token = "0x400C6FF")]
+    Balanced = 3,
+
+    [Token(Token = "0x400C700")]
+    Performance = 4,
+
+    [Token(Token = "0x400C701")]
+    UltraPerformance = 5,
 }

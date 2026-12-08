@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x200013C")]
 public enum CoverShootType
 {
-	[Token(Token = "0x4000750")]
-	shoot,
-	[Token(Token = "0x4000751")]
-	grenade,
-	[Token(Token = "0x4000752")]
-	hide
+    [Token(Token = "0x4000750")]
+    shoot,
+
+    [Token(Token = "0x4000751")]
+    grenade,
+
+    [Token(Token = "0x4000752")]
+    hide,
 }

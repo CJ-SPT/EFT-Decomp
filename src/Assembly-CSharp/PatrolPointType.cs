@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x20006CC")]
 public enum PatrolPointType
 {
-	[Token(Token = "0x40028DF")]
-	checkPoint,
-	[Token(Token = "0x40028E0")]
-	stayPoint,
-	[Token(Token = "0x40028E1")]
-	passagePoint
+    [Token(Token = "0x40028DF")]
+    checkPoint,
+
+    [Token(Token = "0x40028E0")]
+    stayPoint,
+
+    [Token(Token = "0x40028E1")]
+    passagePoint,
 }

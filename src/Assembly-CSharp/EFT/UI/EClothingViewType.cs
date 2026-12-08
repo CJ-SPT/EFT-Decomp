@@ -9,10 +9,12 @@ namespace EFT.UI;
 [Token(Token = "0x20037D9")]
 public enum EClothingViewType
 {
-	[Token(Token = "0x4011F8F")]
-	Common,
-	[Token(Token = "0x4011F90")]
-	Upper,
-	[Token(Token = "0x4011F91")]
-	Lower
+    [Token(Token = "0x4011F8F")]
+    Common,
+
+    [Token(Token = "0x4011F90")]
+    Upper,
+
+    [Token(Token = "0x4011F91")]
+    Lower,
 }

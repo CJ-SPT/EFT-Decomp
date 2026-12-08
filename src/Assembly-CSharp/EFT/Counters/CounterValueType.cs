@@ -9,10 +9,12 @@ namespace EFT.Counters;
 [Token(Token = "0x20028C0")]
 public enum CounterValueType
 {
-	[Token(Token = "0x400E2E2")]
-	Undefined,
-	[Token(Token = "0x400E2E3")]
-	Long,
-	[Token(Token = "0x400E2E4")]
-	Float
+    [Token(Token = "0x400E2E2")]
+    Undefined,
+
+    [Token(Token = "0x400E2E3")]
+    Long,
+
+    [Token(Token = "0x400E2E4")]
+    Float,
 }

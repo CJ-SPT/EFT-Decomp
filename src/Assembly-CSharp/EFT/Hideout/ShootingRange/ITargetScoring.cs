@@ -9,9 +9,9 @@ namespace EFT.Hideout.ShootingRange;
 [Token(Token = "0x20026CE")]
 public interface ITargetScoring
 {
-	[Token(Token = "0x600F315")]
-	int Score();
+    [Token(Token = "0x600F315")]
+    int Score();
 
-	[Token(Token = "0x600F316")]
-	void ResetScore();
+    [Token(Token = "0x600F316")]
+    void ResetScore();
 }

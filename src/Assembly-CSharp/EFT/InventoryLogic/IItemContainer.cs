@@ -9,6 +9,6 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002DDD")]
 public interface IItemContainer
 {
-	[Token(Token = "0x6011AEE")]
-	bool TryFindItem(string itemId, out Item item);
+    [Token(Token = "0x6011AEE")]
+    bool TryFindItem(string itemId, out Item item);
 }

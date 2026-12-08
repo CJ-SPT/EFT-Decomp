@@ -9,8 +9,9 @@ namespace EFT.UI.Matchmaker;
 [Token(Token = "0x2003E83")]
 public enum EMatchingWarning
 {
-	[Token(Token = "0x401434A")]
-	HighServerLoad,
-	[Token(Token = "0x401434B")]
-	LongTimeWaiting
+    [Token(Token = "0x401434A")]
+    HighServerLoad,
+
+    [Token(Token = "0x401434B")]
+    LongTimeWaiting,
 }

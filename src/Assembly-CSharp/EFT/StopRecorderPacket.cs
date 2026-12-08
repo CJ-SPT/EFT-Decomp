@@ -9,7 +9,7 @@ namespace EFT;
 [Token(Token = "0x2001AD5")]
 public struct StopRecorderPacket
 {
-	[Token(Token = "0x4009D28")]
-	[FieldOffset(Offset = "0x0")]
-	public bool Immediate;
+    [Token(Token = "0x4009D28")]
+    [FieldOffset(Offset = "0x0")]
+    public bool Immediate;
 }

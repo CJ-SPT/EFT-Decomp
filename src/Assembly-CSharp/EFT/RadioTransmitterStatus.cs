@@ -9,14 +9,18 @@ namespace EFT;
 [Token(Token = "0x20018F4")]
 public enum RadioTransmitterStatus
 {
-	[Token(Token = "0x40093EA")]
-	NotInitialized,
-	[Token(Token = "0x40093EB")]
-	NoRadioTransmitter,
-	[Token(Token = "0x40093EC")]
-	Red,
-	[Token(Token = "0x40093ED")]
-	Green,
-	[Token(Token = "0x40093EE")]
-	Yellow
+    [Token(Token = "0x40093EA")]
+    NotInitialized,
+
+    [Token(Token = "0x40093EB")]
+    NoRadioTransmitter,
+
+    [Token(Token = "0x40093EC")]
+    Red,
+
+    [Token(Token = "0x40093ED")]
+    Green,
+
+    [Token(Token = "0x40093EE")]
+    Yellow,
 }

@@ -12,16 +12,16 @@ namespace RenderStackStructure.StaticSkyStructure;
 [Token(Token = "0x2000152")]
 public interface IStaticSky : ISky, IFeature
 {
-	[Token(Token = "0x170003C9")]
-	VolumeValue<StaticSkyOverrides> Lighting
-	{
-		[Token(Token = "0x6000916")]
-		get;
-	}
+    [Token(Token = "0x170003C9")]
+    VolumeValue<StaticSkyOverrides> Lighting
+    {
+        [Token(Token = "0x6000916")]
+        get;
+    }
 
-	[Token(Token = "0x6000917")]
-	void ProvideGlobalReflection(Cubemap atmosphereCubemap);
+    [Token(Token = "0x6000917")]
+    void ProvideGlobalReflection(Cubemap atmosphereCubemap);
 
-	[Token(Token = "0x6000918")]
-	void ProvideSkyMaterial(Material material);
+    [Token(Token = "0x6000918")]
+    void ProvideSkyMaterial(Material material);
 }

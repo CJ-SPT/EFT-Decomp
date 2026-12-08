@@ -9,10 +9,12 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002DB0")]
 public enum ESmoothScopeState
 {
-	[Token(Token = "0x400F568")]
-	Min,
-	[Token(Token = "0x400F569")]
-	SmoothValue,
-	[Token(Token = "0x400F56A")]
-	Max
+    [Token(Token = "0x400F568")]
+    Min,
+
+    [Token(Token = "0x400F569")]
+    SmoothValue,
+
+    [Token(Token = "0x400F56A")]
+    Max,
 }

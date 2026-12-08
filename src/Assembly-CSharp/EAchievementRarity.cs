@@ -7,12 +7,15 @@ using Il2CppDummyDll;
 [Token(Token = "0x20006DD")]
 public enum EAchievementRarity
 {
-	[Token(Token = "0x400293F")]
-	Common,
-	[Token(Token = "0x4002940")]
-	Rare,
-	[Token(Token = "0x4002941")]
-	Legendary,
-	[Token(Token = "0x4002942")]
-	Seasonal
+    [Token(Token = "0x400293F")]
+    Common,
+
+    [Token(Token = "0x4002940")]
+    Rare,
+
+    [Token(Token = "0x4002941")]
+    Legendary,
+
+    [Token(Token = "0x4002942")]
+    Seasonal,
 }

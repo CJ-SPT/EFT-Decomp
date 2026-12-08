@@ -9,11 +9,11 @@ namespace CommonAssets.Scripts.Game.Syncable;
 [Token(Token = "0x200157B")]
 public struct PlaybackSnapshot
 {
-	[Token(Token = "0x4008238")]
-	[FieldOffset(Offset = "0x0")]
-	public bool isPlaying;
+    [Token(Token = "0x4008238")]
+    [FieldOffset(Offset = "0x0")]
+    public bool isPlaying;
 
-	[Token(Token = "0x4008239")]
-	[FieldOffset(Offset = "0x4")]
-	public float playbackElapsedSeconds;
+    [Token(Token = "0x4008239")]
+    [FieldOffset(Offset = "0x4")]
+    public float playbackElapsedSeconds;
 }

@@ -9,15 +9,15 @@ namespace EFT.AnimatedInteractionsSubsystem.View;
 [Token(Token = "0x20028DB")]
 public interface IAnimatedInteractionsView
 {
-	[Token(Token = "0x60100AD")]
-	void ShowInteraction(byte interactionIndex);
+    [Token(Token = "0x60100AD")]
+    void ShowInteraction(byte interactionIndex);
 
-	[Token(Token = "0x60100AE")]
-	void StopInteraction();
+    [Token(Token = "0x60100AE")]
+    void StopInteraction();
 
-	[Token(Token = "0x60100AF")]
-	void ResetInteraction();
+    [Token(Token = "0x60100AF")]
+    void ResetInteraction();
 
-	[Token(Token = "0x60100B0")]
-	void Dispose();
+    [Token(Token = "0x60100B0")]
+    void Dispose();
 }

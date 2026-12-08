@@ -10,6 +10,6 @@ namespace Audio.SpatialSystem;
 [Token(Token = "0x200115C")]
 public interface ISpatialAudioCalculator
 {
-	[Token(Token = "0x6007290")]
-	float CalculateScore(Vector3 listenerPosition, AudioSourceContainer sourceContainer);
+    [Token(Token = "0x6007290")]
+    float CalculateScore(Vector3 listenerPosition, AudioSourceContainer sourceContainer);
 }

@@ -10,18 +10,18 @@ namespace EFT.NextObservedPlayer;
 [Token(Token = "0x2002A58")]
 public interface IHandOperationLifeCircle
 {
-	[Token(Token = "0x6010879")]
-	void Entry(IHandOperation from);
+    [Token(Token = "0x6010879")]
+    void Entry(IHandOperation from);
 
-	[Token(Token = "0x601087A")]
-	void Exit(IHandOperation to);
+    [Token(Token = "0x601087A")]
+    void Exit(IHandOperation to);
 
-	[Token(Token = "0x601087B")]
-	void FastForward();
+    [Token(Token = "0x601087B")]
+    void FastForward();
 
-	[Token(Token = "0x601087C")]
-	void Transition(Type toOperation, IHandOperation operation);
+    [Token(Token = "0x601087C")]
+    void Transition(Type toOperation, IHandOperation operation);
 
-	[Token(Token = "0x601087D")]
-	void CheckAbort(CommandMessageType messageType);
+    [Token(Token = "0x601087D")]
+    void CheckAbort(CommandMessageType messageType);
 }

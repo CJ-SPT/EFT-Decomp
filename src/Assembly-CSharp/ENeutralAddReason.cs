@@ -7,12 +7,15 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000633")]
 public enum ENeutralAddReason
 {
-	[Token(Token = "0x400232E")]
-	FromEnemy,
-	[Token(Token = "0x400232F")]
-	FromAlly,
-	[Token(Token = "0x4002330")]
-	FromWarn,
-	[Token(Token = "0x4002331")]
-	New
+    [Token(Token = "0x400232E")]
+    FromEnemy,
+
+    [Token(Token = "0x400232F")]
+    FromAlly,
+
+    [Token(Token = "0x4002330")]
+    FromWarn,
+
+    [Token(Token = "0x4002331")]
+    New,
 }

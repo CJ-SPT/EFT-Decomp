@@ -10,13 +10,13 @@ namespace Diz.Jobs;
 [Token(Token = "0x2000010")]
 public interface IJobAwaiter : INotifyCompletion
 {
-	[Token(Token = "0x17000006")]
-	bool IsCompleted
-	{
-		[Token(Token = "0x600002C")]
-		get;
-	}
+    [Token(Token = "0x17000006")]
+    bool IsCompleted
+    {
+        [Token(Token = "0x600002C")]
+        get;
+    }
 
-	[Token(Token = "0x600002D")]
-	void GetResult();
+    [Token(Token = "0x600002D")]
+    void GetResult();
 }

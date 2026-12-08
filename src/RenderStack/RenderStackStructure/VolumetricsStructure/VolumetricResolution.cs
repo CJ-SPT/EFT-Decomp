@@ -9,10 +9,12 @@ namespace RenderStackStructure.VolumetricsStructure;
 [Token(Token = "0x2000128")]
 public enum VolumetricResolution
 {
-	[Token(Token = "0x400093C")]
-	Full,
-	[Token(Token = "0x400093D")]
-	Half,
-	[Token(Token = "0x400093E")]
-	Quarter
+    [Token(Token = "0x400093C")]
+    Full,
+
+    [Token(Token = "0x400093D")]
+    Half,
+
+    [Token(Token = "0x400093E")]
+    Quarter,
 }

@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.HealthSystem;
 
 [Token(Token = "0x2002CD0")]
-public interface ISevereMusclePain : IMusclePain, IRestorable, IHealthEffect, IInsignificant
-{
-}
+public interface ISevereMusclePain : IMusclePain, IRestorable, IHealthEffect, IInsignificant { }

@@ -9,12 +9,15 @@ namespace RenderStackStructure.ImageEffects.GradingPostFxStructure;
 [Token(Token = "0x200007B")]
 public enum ColorBlindMode
 {
-	[Token(Token = "0x4000391")]
-	None,
-	[Token(Token = "0x4000392")]
-	Deuteranopia,
-	[Token(Token = "0x4000393")]
-	Tritanopia,
-	[Token(Token = "0x4000394")]
-	Protanopia
+    [Token(Token = "0x4000391")]
+    None,
+
+    [Token(Token = "0x4000392")]
+    Deuteranopia,
+
+    [Token(Token = "0x4000393")]
+    Tritanopia,
+
+    [Token(Token = "0x4000394")]
+    Protanopia,
 }

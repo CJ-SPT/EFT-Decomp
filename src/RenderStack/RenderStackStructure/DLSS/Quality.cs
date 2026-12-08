@@ -9,12 +9,15 @@ namespace RenderStackStructure.DLSS;
 [Token(Token = "0x200038C")]
 public enum Quality
 {
-	[Token(Token = "0x4001802")]
-	Performance,
-	[Token(Token = "0x4001803")]
-	Balanced,
-	[Token(Token = "0x4001804")]
-	Quality,
-	[Token(Token = "0x4001805")]
-	UltraPerformance
+    [Token(Token = "0x4001802")]
+    Performance,
+
+    [Token(Token = "0x4001803")]
+    Balanced,
+
+    [Token(Token = "0x4001804")]
+    Quality,
+
+    [Token(Token = "0x4001805")]
+    UltraPerformance,
 }

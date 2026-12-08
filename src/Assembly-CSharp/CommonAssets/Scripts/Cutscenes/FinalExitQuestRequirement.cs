@@ -11,11 +11,11 @@ namespace CommonAssets.Scripts.Cutscenes;
 [Token(Token = "0x20015E1")]
 public struct FinalExitQuestRequirement
 {
-	[Token(Token = "0x400838A")]
-	[FieldOffset(Offset = "0x0")]
-	public string questId;
+    [Token(Token = "0x400838A")]
+    [FieldOffset(Offset = "0x0")]
+    public string questId;
 
-	[Token(Token = "0x400838B")]
-	[FieldOffset(Offset = "0x8")]
-	public string itemId;
+    [Token(Token = "0x400838B")]
+    [FieldOffset(Offset = "0x8")]
+    public string itemId;
 }

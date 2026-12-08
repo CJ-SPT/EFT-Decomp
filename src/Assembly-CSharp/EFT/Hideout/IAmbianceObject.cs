@@ -10,16 +10,16 @@ namespace EFT.Hideout;
 [Token(Token = "0x20024A5")]
 public interface IAmbianceObject
 {
-	[Token(Token = "0x1700215F")]
-	EAreaType AreaType
-	{
-		[Token(Token = "0x600E6ED")]
-		get;
-	}
+    [Token(Token = "0x1700215F")]
+    EAreaType AreaType
+    {
+        [Token(Token = "0x600E6ED")]
+        get;
+    }
 
-	[Token(Token = "0x600E6EE")]
-	void Init(AreaTemplate areaTemplate);
+    [Token(Token = "0x600E6EE")]
+    void Init(AreaTemplate areaTemplate);
 
-	[Token(Token = "0x600E6EF")]
-	Task<bool> PerformInteraction(ELightStatus status);
+    [Token(Token = "0x600E6EF")]
+    Task<bool> PerformInteraction(ELightStatus status);
 }

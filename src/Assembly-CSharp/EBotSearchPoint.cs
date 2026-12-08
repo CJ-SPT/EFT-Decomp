@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x20004D5")]
 public enum EBotSearchPoint
 {
-	[Token(Token = "0x4001A9D")]
-	playerPosition,
-	[Token(Token = "0x4001A9E")]
-	mapPosition
+    [Token(Token = "0x4001A9D")]
+    playerPosition,
+
+    [Token(Token = "0x4001A9E")]
+    mapPosition,
 }

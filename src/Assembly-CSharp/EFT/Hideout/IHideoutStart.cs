@@ -9,6 +9,6 @@ namespace EFT.Hideout;
 [Token(Token = "0x20025A1")]
 public interface IHideoutStart
 {
-	[Token(Token = "0x600ECC5")]
-	void Start(float profileDecayTime);
+    [Token(Token = "0x600ECC5")]
+    void Start(float profileDecayTime);
 }

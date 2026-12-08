@@ -10,16 +10,16 @@ namespace EFT.StreamingAnimatorSystem;
 [Token(Token = "0x2002804")]
 public interface IStreamingAnimator
 {
-	[Token(Token = "0x17002483")]
-	IEventBehaviour[] EventBehaviours
-	{
-		[Token(Token = "0x600FA01")]
-		get;
-	}
+    [Token(Token = "0x17002483")]
+    IEventBehaviour[] EventBehaviours
+    {
+        [Token(Token = "0x600FA01")]
+        get;
+    }
 
-	[Token(Token = "0x600FA02")]
-	void SetDonorAnimator(IAnimator weaponAnimator);
+    [Token(Token = "0x600FA02")]
+    void SetDonorAnimator(IAnimator weaponAnimator);
 
-	[Token(Token = "0x600FA03")]
-	void ClearData();
+    [Token(Token = "0x600FA03")]
+    void ClearData();
 }

@@ -10,6 +10,6 @@ namespace Audio.NPC;
 [Token(Token = "0x2001112")]
 public interface IDialogueEventHandler : IDisposable
 {
-	[Token(Token = "0x14000132")]
-	event Action EventReceived;
+    [Token(Token = "0x14000132")]
+    event Action EventReceived;
 }

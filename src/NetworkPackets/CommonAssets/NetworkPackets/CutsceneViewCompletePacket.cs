@@ -9,15 +9,15 @@ namespace CommonAssets.NetworkPackets;
 [Token(Token = "0x2000004")]
 public struct CutsceneViewCompletePacket
 {
-	[Token(Token = "0x4000002")]
-	[FieldOffset(Offset = "0x0")]
-	public string CutsceneID;
+    [Token(Token = "0x4000002")]
+    [FieldOffset(Offset = "0x0")]
+    public string CutsceneID;
 
-	[Token(Token = "0x4000003")]
-	[FieldOffset(Offset = "0x8")]
-	public int CutsceneProcessId;
+    [Token(Token = "0x4000003")]
+    [FieldOffset(Offset = "0x8")]
+    public int CutsceneProcessId;
 
-	[Token(Token = "0x4000004")]
-	[FieldOffset(Offset = "0xC")]
-	public int PlayerID;
+    [Token(Token = "0x4000004")]
+    [FieldOffset(Offset = "0xC")]
+    public int PlayerID;
 }

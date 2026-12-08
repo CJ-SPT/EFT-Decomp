@@ -10,6 +10,6 @@ namespace Audio.AmbientSubsystem;
 [Token(Token = "0x2001249")]
 public interface IWindDependent
 {
-	[Token(Token = "0x60077EB")]
-	void ApplyWindSpeed(EWindSpeed targetWindSpeed);
+    [Token(Token = "0x60077EB")]
+    void ApplyWindSpeed(EWindSpeed targetWindSpeed);
 }

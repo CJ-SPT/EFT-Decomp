@@ -9,16 +9,21 @@ namespace GPUInstancer;
 [Token(Token = "0x2001346")]
 public enum GPUInstancerTreeType
 {
-	[Token(Token = "0x4007658")]
-	None,
-	[Token(Token = "0x4007659")]
-	MeshTree,
-	[Token(Token = "0x400765A")]
-	TreeCreatorTree,
-	[Token(Token = "0x400765B")]
-	SoftOcclusionTree,
-	[Token(Token = "0x400765C")]
-	SpeedTree,
-	[Token(Token = "0x400765D")]
-	SpeedTree8
+    [Token(Token = "0x4007658")]
+    None,
+
+    [Token(Token = "0x4007659")]
+    MeshTree,
+
+    [Token(Token = "0x400765A")]
+    TreeCreatorTree,
+
+    [Token(Token = "0x400765B")]
+    SoftOcclusionTree,
+
+    [Token(Token = "0x400765C")]
+    SpeedTree,
+
+    [Token(Token = "0x400765D")]
+    SpeedTree8,
 }

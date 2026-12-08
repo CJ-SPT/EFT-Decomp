@@ -9,6 +9,8 @@ using RenderStackStructure.StencilShadowsStructure.SceneObjects;
 namespace RenderStackStructure.StencilShadowsStructure;
 
 [Token(Token = "0x2000149")]
-public interface IStencilShadows : IRenderStackObjectHost<StencilShadow>, IRenderStackObjectHost, IFeature, IRenderStackObjectHost<AnalyticSource>
-{
-}
+public interface IStencilShadows
+    : IRenderStackObjectHost<StencilShadow>,
+        IRenderStackObjectHost,
+        IFeature,
+        IRenderStackObjectHost<AnalyticSource> { }

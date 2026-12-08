@@ -11,6 +11,6 @@ namespace Bsg.GameSettings;
 [Token(Token = "0x2000012")]
 public interface IAccessor<T> : IBindable<T>
 {
-	[Token(Token = "0x6000068")]
-	Task<T> Set(T t);
+    [Token(Token = "0x6000068")]
+    Task<T> Set(T t);
 }

@@ -9,10 +9,10 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002D8E")]
 public interface ILockableComponentTemplate
 {
-	[Token(Token = "0x17002B88")]
-	string[] KeyIds
-	{
-		[Token(Token = "0x601197C")]
-		get;
-	}
+    [Token(Token = "0x17002B88")]
+    string[] KeyIds
+    {
+        [Token(Token = "0x601197C")]
+        get;
+    }
 }

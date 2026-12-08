@@ -9,13 +9,13 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x200301B")]
 public interface IDatabaseIdGenerator
 {
-	[Token(Token = "0x17002F2C")]
-	MongoID NextId
-	{
-		[Token(Token = "0x60125A6")]
-		get;
-	}
+    [Token(Token = "0x17002F2C")]
+    MongoID NextId
+    {
+        [Token(Token = "0x60125A6")]
+        get;
+    }
 
-	[Token(Token = "0x60125A7")]
-	void RollBack();
+    [Token(Token = "0x60125A7")]
+    void RollBack();
 }

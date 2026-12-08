@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.InventoryLogic;
 
 [Token(Token = "0x2002DAD")]
-public interface IPoisonComponentTemplate : IStimulatorBuffsComponentTemplate, IResourceItemTemplate
-{
-}
+public interface IPoisonComponentTemplate : IStimulatorBuffsComponentTemplate, IResourceItemTemplate { }

@@ -9,8 +9,9 @@ namespace AmplifyImpostors;
 [Token(Token = "0x20042F7")]
 public enum RenderingMaps
 {
-	[Token(Token = "0x4015A0F")]
-	Standard,
-	[Token(Token = "0x4015A10")]
-	Custom
+    [Token(Token = "0x4015A0F")]
+    Standard,
+
+    [Token(Token = "0x4015A10")]
+    Custom,
 }

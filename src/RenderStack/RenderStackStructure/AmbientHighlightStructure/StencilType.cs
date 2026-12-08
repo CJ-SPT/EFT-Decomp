@@ -9,10 +9,12 @@ namespace RenderStackStructure.AmbientHighlightStructure;
 [Token(Token = "0x2000379")]
 public enum StencilType
 {
-	[Token(Token = "0x4001733")]
-	Static,
-	[Token(Token = "0x4001734")]
-	Characters,
-	[Token(Token = "0x4001735")]
-	Hands
+    [Token(Token = "0x4001733")]
+    Static,
+
+    [Token(Token = "0x4001734")]
+    Characters,
+
+    [Token(Token = "0x4001735")]
+    Hands,
 }

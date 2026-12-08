@@ -4,6 +4,4 @@
 using Il2CppDummyDll;
 
 [Token(Token = "0x2000006")]
-public interface IStateBehaviour
-{
-}
+public interface IStateBehaviour { }

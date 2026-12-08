@@ -10,6 +10,6 @@ namespace EFT;
 [Token(Token = "0x2001912")]
 public interface IAddHandler : IItemRelatedView
 {
-	[Token(Token = "0x6009F4D")]
-	void OnItemAdded(AddItemEventArgs obj);
+    [Token(Token = "0x6009F4D")]
+    void OnItemAdded(AddItemEventArgs obj);
 }

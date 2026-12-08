@@ -9,16 +9,21 @@ namespace Comfort.Net;
 [Token(Token = "0x2000016")]
 public enum Status
 {
-	[Token(Token = "0x4000015")]
-	Disconnected,
-	[Token(Token = "0x4000016")]
-	Connecting,
-	[Token(Token = "0x4000017")]
-	Connected,
-	[Token(Token = "0x4000018")]
-	Disconnecting,
-	[Token(Token = "0x4000019")]
-	Reconnecting,
-	[Token(Token = "0x400001A")]
-	ConnectingTimeout
+    [Token(Token = "0x4000015")]
+    Disconnected,
+
+    [Token(Token = "0x4000016")]
+    Connecting,
+
+    [Token(Token = "0x4000017")]
+    Connected,
+
+    [Token(Token = "0x4000018")]
+    Disconnecting,
+
+    [Token(Token = "0x4000019")]
+    Reconnecting,
+
+    [Token(Token = "0x400001A")]
+    ConnectingTimeout,
 }

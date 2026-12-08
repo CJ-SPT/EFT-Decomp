@@ -9,13 +9,13 @@ namespace EFT;
 [Token(Token = "0x2001FDE")]
 public interface IInventoryWarning
 {
-	[Token(Token = "0x17001DCC")]
-	int ErrorCode
-	{
-		[Token(Token = "0x600CD7E")]
-		get;
-	}
+    [Token(Token = "0x17001DCC")]
+    int ErrorCode
+    {
+        [Token(Token = "0x600CD7E")]
+        get;
+    }
 
-	[Token(Token = "0x600CD7F")]
-	bool TryGetMessage(out string header, out string description);
+    [Token(Token = "0x600CD7F")]
+    bool TryGetMessage(out string header, out string description);
 }

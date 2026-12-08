@@ -9,10 +9,12 @@ namespace RenderStackStructure.ImageEffects.UiBloom;
 [Token(Token = "0x2000043")]
 public enum UiBloomLensFlareStyle
 {
-	[Token(Token = "0x40001D1")]
-	Ghosting,
-	[Token(Token = "0x40001D2")]
-	Anamorphic,
-	[Token(Token = "0x40001D3")]
-	Combined
+    [Token(Token = "0x40001D1")]
+    Ghosting,
+
+    [Token(Token = "0x40001D2")]
+    Anamorphic,
+
+    [Token(Token = "0x40001D3")]
+    Combined,
 }

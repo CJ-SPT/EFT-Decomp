@@ -9,12 +9,15 @@ namespace EFT;
 [Token(Token = "0x2001716")]
 public enum ENetLogsLevel
 {
-	[Token(Token = "0x40089E5")]
-	None,
-	[Token(Token = "0x40089E6")]
-	Minimum,
-	[Token(Token = "0x40089E7")]
-	Normal,
-	[Token(Token = "0x40089E8")]
-	Maximun
+    [Token(Token = "0x40089E5")]
+    None,
+
+    [Token(Token = "0x40089E6")]
+    Minimum,
+
+    [Token(Token = "0x40089E7")]
+    Normal,
+
+    [Token(Token = "0x40089E8")]
+    Maximun,
 }

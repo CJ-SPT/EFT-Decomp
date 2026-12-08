@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000AEF")]
 public enum EAudioCullingMode
 {
-	[Token(Token = "0x40041E8")]
-	None,
-	[Token(Token = "0x40041E9")]
-	FullVirtualization
+    [Token(Token = "0x40041E8")]
+    None,
+
+    [Token(Token = "0x40041E9")]
+    FullVirtualization,
 }

@@ -10,9 +10,9 @@ namespace EFT.UI.Map;
 [Token(Token = "0x20040E6")]
 public interface IPocketMapBundleLoader
 {
-	[Token(Token = "0x14000503")]
-	event Action<PocketMapConfig> BundleReceived;
+    [Token(Token = "0x14000503")]
+    event Action<PocketMapConfig> BundleReceived;
 
-	[Token(Token = "0x6018C23")]
-	void RequestBundle(int scaleVariant);
+    [Token(Token = "0x6018C23")]
+    void RequestBundle(int scaleVariant);
 }

@@ -11,12 +11,15 @@ namespace RootMotion.FinalIK;
 [Token(Token = "0x2001506")]
 public enum FullBodyBipedChain
 {
-	[Token(Token = "0x4008016")]
-	LeftArm,
-	[Token(Token = "0x4008017")]
-	RightArm,
-	[Token(Token = "0x4008018")]
-	LeftLeg,
-	[Token(Token = "0x4008019")]
-	RightLeg
+    [Token(Token = "0x4008016")]
+    LeftArm,
+
+    [Token(Token = "0x4008017")]
+    RightArm,
+
+    [Token(Token = "0x4008018")]
+    LeftLeg,
+
+    [Token(Token = "0x4008019")]
+    RightLeg,
 }

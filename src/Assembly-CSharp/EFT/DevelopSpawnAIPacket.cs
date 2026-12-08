@@ -9,7 +9,7 @@ namespace EFT;
 [Token(Token = "0x2001AE4")]
 public struct DevelopSpawnAIPacket
 {
-	[Token(Token = "0x4009D3D")]
-	[FieldOffset(Offset = "0x0")]
-	public int Count;
+    [Token(Token = "0x4009D3D")]
+    [FieldOffset(Offset = "0x0")]
+    public int Count;
 }

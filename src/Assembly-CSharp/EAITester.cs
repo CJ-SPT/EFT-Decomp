@@ -7,16 +7,21 @@ using Il2CppDummyDll;
 [Token(Token = "0x200026E")]
 public enum EAITester
 {
-	[Token(Token = "0x4000C95")]
-	NetCalcAIPos = 1,
-	[Token(Token = "0x4000C96")]
-	ClosestsCounter,
-	[Token(Token = "0x4000C97")]
-	CutEdge,
-	[Token(Token = "0x4000C98")]
-	FindVoxel,
-	[Token(Token = "0x4000C99")]
-	ComparePoints1,
-	[Token(Token = "0x4000C9A")]
-	ComparePoints2
+    [Token(Token = "0x4000C95")]
+    NetCalcAIPos = 1,
+
+    [Token(Token = "0x4000C96")]
+    ClosestsCounter,
+
+    [Token(Token = "0x4000C97")]
+    CutEdge,
+
+    [Token(Token = "0x4000C98")]
+    FindVoxel,
+
+    [Token(Token = "0x4000C99")]
+    ComparePoints1,
+
+    [Token(Token = "0x4000C9A")]
+    ComparePoints2,
 }

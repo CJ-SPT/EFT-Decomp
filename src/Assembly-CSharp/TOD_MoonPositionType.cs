@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x20000A8")]
 public enum TOD_MoonPositionType
 {
-	[Token(Token = "0x4000367")]
-	OppositeToSun,
-	[Token(Token = "0x4000368")]
-	Realistic
+    [Token(Token = "0x4000367")]
+    OppositeToSun,
+
+    [Token(Token = "0x4000368")]
+    Realistic,
 }

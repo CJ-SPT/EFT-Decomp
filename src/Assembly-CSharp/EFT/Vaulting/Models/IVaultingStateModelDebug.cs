@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.Vaulting.Models;
 
 [Token(Token = "0x20028B0")]
-public interface IVaultingStateModelDebug : IVaultingStateModel
-{
-}
+public interface IVaultingStateModelDebug : IVaultingStateModel { }

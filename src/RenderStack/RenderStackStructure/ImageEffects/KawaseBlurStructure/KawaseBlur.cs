@@ -14,162 +14,132 @@ namespace RenderStackStructure.ImageEffects.KawaseBlurStructure;
 [Token(Token = "0x200006B")]
 public class KawaseBlur : IImageEffect
 {
-	[Token(Token = "0x4000330")]
-	[FieldOffset(Offset = "0x0")]
-	private static readonly int StepId;
+    [Token(Token = "0x4000330")]
+    [FieldOffset(Offset = "0x0")]
+    private static readonly int StepId;
 
-	[Token(Token = "0x4000331")]
-	[FieldOffset(Offset = "0x4")]
-	private static readonly int BlurredTexId;
+    [Token(Token = "0x4000331")]
+    [FieldOffset(Offset = "0x4")]
+    private static readonly int BlurredTexId;
 
-	[Token(Token = "0x4000332")]
-	[FieldOffset(Offset = "0x8")]
-	private static readonly int IntensityId;
+    [Token(Token = "0x4000332")]
+    [FieldOffset(Offset = "0x8")]
+    private static readonly int IntensityId;
 
-	[Token(Token = "0x4000333")]
-	[FieldOffset(Offset = "0x10")]
-	private readonly Material _material;
+    [Token(Token = "0x4000333")]
+    [FieldOffset(Offset = "0x10")]
+    private readonly Material _material;
 
-	[Token(Token = "0x4000334")]
-	[FieldOffset(Offset = "0x18")]
-	private float _intensity;
+    [Token(Token = "0x4000334")]
+    [FieldOffset(Offset = "0x18")]
+    private float _intensity;
 
-	[Token(Token = "0x4000335")]
-	[FieldOffset(Offset = "0x1C")]
-	private float _radius;
+    [Token(Token = "0x4000335")]
+    [FieldOffset(Offset = "0x1C")]
+    private float _radius;
 
-	[Token(Token = "0x4000336")]
-	[FieldOffset(Offset = "0x20")]
-	private int _iterations;
+    [Token(Token = "0x4000336")]
+    [FieldOffset(Offset = "0x20")]
+    private int _iterations;
 
-	[Token(Token = "0x4000337")]
-	[FieldOffset(Offset = "0x24")]
-	private int _downsample;
+    [Token(Token = "0x4000337")]
+    [FieldOffset(Offset = "0x24")]
+    private int _downsample;
 
-	[Token(Token = "0x4000338")]
-	[FieldOffset(Offset = "0x28")]
-	[CompilerGenerated]
-	private bool IsEnabled__BackingField;
+    [Token(Token = "0x4000338")]
+    [FieldOffset(Offset = "0x28")]
+    [CompilerGenerated]
+    private bool IsEnabled__BackingField;
 
-	[Token(Token = "0x17000122")]
-	public bool IsEnabled
-	{
-		[Token(Token = "0x60002B4")]
-		[Address(RVA = "0x90B210", Offset = "0x909C10", VA = "0x18090B210", Slot = "4")]
-		[CompilerGenerated]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002B4 token=0x60002B4 RVA=0x90B210");
-		}
-		[Token(Token = "0x60002B5")]
-		[Address(RVA = "0x90B200", Offset = "0x909C00", VA = "0x18090B200", Slot = "5")]
-		[CompilerGenerated]
-		set
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002B5 token=0x60002B5 RVA=0x90B200");
-		}
-	}
+    [Token(Token = "0x17000122")]
+    public bool IsEnabled
+    {
+        [Token(Token = "0x60002B4")]
+        [Address(RVA = "0x90B210", Offset = "0x909C10", VA = "0x18090B210", Slot = "4")]
+        [CompilerGenerated]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002B4 token=0x60002B4 RVA=0x90B210"); }
+        [Token(Token = "0x60002B5")]
+        [Address(RVA = "0x90B200", Offset = "0x909C00", VA = "0x18090B200", Slot = "5")]
+        [CompilerGenerated]
+        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002B5 token=0x60002B5 RVA=0x90B200"); }
+    }
 
-	[Token(Token = "0x17000123")]
-	public float Intensity
-	{
-		[Token(Token = "0x60002B6")]
-		[Address(RVA = "0x8B9A90", Offset = "0x8B8490", VA = "0x1808B9A90")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002B6 token=0x60002B6 RVA=0x8B9A90");
-		}
-		[Token(Token = "0x60002B7")]
-		[Address(RVA = "0x4A17A90", Offset = "0x4A16490", VA = "0x184A17A90")]
-		set
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002B7 token=0x60002B7 RVA=0x4A17A90");
-		}
-	}
+    [Token(Token = "0x17000123")]
+    public float Intensity
+    {
+        [Token(Token = "0x60002B6")]
+        [Address(RVA = "0x8B9A90", Offset = "0x8B8490", VA = "0x1808B9A90")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002B6 token=0x60002B6 RVA=0x8B9A90"); }
+        [Token(Token = "0x60002B7")]
+        [Address(RVA = "0x4A17A90", Offset = "0x4A16490", VA = "0x184A17A90")]
+        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002B7 token=0x60002B7 RVA=0x4A17A90"); }
+    }
 
-	[Token(Token = "0x17000124")]
-	public float Radius
-	{
-		[Token(Token = "0x60002B8")]
-		[Address(RVA = "0x8ADD10", Offset = "0x8AC710", VA = "0x1808ADD10")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002B8 token=0x60002B8 RVA=0x8ADD10");
-		}
-		[Token(Token = "0x60002B9")]
-		[Address(RVA = "0x4A17AB0", Offset = "0x4A164B0", VA = "0x184A17AB0")]
-		set
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002B9 token=0x60002B9 RVA=0x4A17AB0");
-		}
-	}
+    [Token(Token = "0x17000124")]
+    public float Radius
+    {
+        [Token(Token = "0x60002B8")]
+        [Address(RVA = "0x8ADD10", Offset = "0x8AC710", VA = "0x1808ADD10")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002B8 token=0x60002B8 RVA=0x8ADD10"); }
+        [Token(Token = "0x60002B9")]
+        [Address(RVA = "0x4A17AB0", Offset = "0x4A164B0", VA = "0x184A17AB0")]
+        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002B9 token=0x60002B9 RVA=0x4A17AB0"); }
+    }
 
-	[Token(Token = "0x17000125")]
-	public int Iterations
-	{
-		[Token(Token = "0x60002BA")]
-		[Address(RVA = "0x8093C0", Offset = "0x807DC0", VA = "0x1808093C0")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002BA token=0x60002BA RVA=0x8093C0");
-		}
-		[Token(Token = "0x60002BB")]
-		[Address(RVA = "0x4A17AD0", Offset = "0x4A164D0", VA = "0x184A17AD0")]
-		set
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002BB token=0x60002BB RVA=0x4A17AD0");
-		}
-	}
+    [Token(Token = "0x17000125")]
+    public int Iterations
+    {
+        [Token(Token = "0x60002BA")]
+        [Address(RVA = "0x8093C0", Offset = "0x807DC0", VA = "0x1808093C0")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002BA token=0x60002BA RVA=0x8093C0"); }
+        [Token(Token = "0x60002BB")]
+        [Address(RVA = "0x4A17AD0", Offset = "0x4A164D0", VA = "0x184A17AD0")]
+        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002BB token=0x60002BB RVA=0x4A17AD0"); }
+    }
 
-	[Token(Token = "0x17000126")]
-	public int Downsample
-	{
-		[Token(Token = "0x60002BC")]
-		[Address(RVA = "0x70EAE0", Offset = "0x70D4E0", VA = "0x18070EAE0")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002BC token=0x60002BC RVA=0x70EAE0");
-		}
-		[Token(Token = "0x60002BD")]
-		[Address(RVA = "0x4A17AF0", Offset = "0x4A164F0", VA = "0x184A17AF0")]
-		set
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002BD token=0x60002BD RVA=0x4A17AF0");
-		}
-	}
+    [Token(Token = "0x17000126")]
+    public int Downsample
+    {
+        [Token(Token = "0x60002BC")]
+        [Address(RVA = "0x70EAE0", Offset = "0x70D4E0", VA = "0x18070EAE0")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002BC token=0x60002BC RVA=0x70EAE0"); }
+        [Token(Token = "0x60002BD")]
+        [Address(RVA = "0x4A17AF0", Offset = "0x4A164F0", VA = "0x184A17AF0")]
+        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002BD token=0x60002BD RVA=0x4A17AF0"); }
+    }
 
-	[Token(Token = "0x60002BE")]
-	[Address(RVA = "0x4A17B10", Offset = "0x4A16510", VA = "0x184A17B10")]
-	public KawaseBlur(KawaseBlurProfile profile)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002BE token=0x60002BE RVA=0x4A17B10");
-	}
+    [Token(Token = "0x60002BE")]
+    [Address(RVA = "0x4A17B10", Offset = "0x4A16510", VA = "0x184A17B10")]
+    public KawaseBlur(KawaseBlurProfile profile)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002BE token=0x60002BE RVA=0x4A17B10");
+    }
 
-	[Token(Token = "0x60002BF")]
-	[Address(RVA = "0x4A17C60", Offset = "0x4A16660", VA = "0x184A17C60", Slot = "6")]
-	public RenderResult Render(ImageEffectContext context)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002BF token=0x60002BF RVA=0x4A17C60");
-	}
+    [Token(Token = "0x60002BF")]
+    [Address(RVA = "0x4A17C60", Offset = "0x4A16660", VA = "0x184A17C60", Slot = "6")]
+    public RenderResult Render(ImageEffectContext context)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002BF token=0x60002BF RVA=0x4A17C60");
+    }
 
-	[Token(Token = "0x60002C0")]
-	[Address(RVA = "0x4A18440", Offset = "0x4A16E40", VA = "0x184A18440")]
-	private void SetStep(CommandBuffer cmd, int iteration, int width, int height)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002C0 token=0x60002C0 RVA=0x4A18440");
-	}
+    [Token(Token = "0x60002C0")]
+    [Address(RVA = "0x4A18440", Offset = "0x4A16E40", VA = "0x184A18440")]
+    private void SetStep(CommandBuffer cmd, int iteration, int width, int height)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002C0 token=0x60002C0 RVA=0x4A18440");
+    }
 
-	[Token(Token = "0x60002C1")]
-	[Address(RVA = "0x4A18580", Offset = "0x4A16F80", VA = "0x184A18580", Slot = "7")]
-	public void Dispose()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002C1 token=0x60002C1 RVA=0x4A18580");
-	}
+    [Token(Token = "0x60002C1")]
+    [Address(RVA = "0x4A18580", Offset = "0x4A16F80", VA = "0x184A18580", Slot = "7")]
+    public void Dispose()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002C1 token=0x60002C1 RVA=0x4A18580");
+    }
 
-	[Token(Token = "0x60002C2")]
-	[Address(RVA = "0x4A185E0", Offset = "0x4A16FE0", VA = "0x184A185E0")]
-	static KawaseBlur()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002C2 token=0x60002C2 RVA=0x4A185E0");
-	}
+    [Token(Token = "0x60002C2")]
+    [Address(RVA = "0x4A185E0", Offset = "0x4A16FE0", VA = "0x184A185E0")]
+    static KawaseBlur()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002C2 token=0x60002C2 RVA=0x4A185E0");
+    }
 }

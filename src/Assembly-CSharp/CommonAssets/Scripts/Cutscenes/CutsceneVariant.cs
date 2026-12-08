@@ -11,11 +11,11 @@ namespace CommonAssets.Scripts.Cutscenes;
 [Token(Token = "0x20015E0")]
 public struct CutsceneVariant
 {
-	[Token(Token = "0x4008388")]
-	[FieldOffset(Offset = "0x0")]
-	public string questId;
+    [Token(Token = "0x4008388")]
+    [FieldOffset(Offset = "0x0")]
+    public string questId;
 
-	[Token(Token = "0x4008389")]
-	[FieldOffset(Offset = "0x8")]
-	public string finalCutsceneId;
+    [Token(Token = "0x4008389")]
+    [FieldOffset(Offset = "0x8")]
+    public string finalCutsceneId;
 }

@@ -10,6 +10,6 @@ namespace EFT;
 [Token(Token = "0x2001915")]
 public interface ILoadMagazineHandler : IItemRelatedView
 {
-	[Token(Token = "0x6009F50")]
-	void OnLoadMagazine(LoadMagazineEventArgs args);
+    [Token(Token = "0x6009F50")]
+    void OnLoadMagazine(LoadMagazineEventArgs args);
 }

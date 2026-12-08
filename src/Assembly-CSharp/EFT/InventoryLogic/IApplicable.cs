@@ -10,6 +10,6 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002DDB")]
 public interface IApplicable
 {
-	[Token(Token = "0x6011AED")]
-	OperationResult Apply(ItemController itemController, Item item, int count, bool simulate);
+    [Token(Token = "0x6011AED")]
+    OperationResult Apply(ItemController itemController, Item item, int count, bool simulate);
 }

@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT;
 
 [Token(Token = "0x2001911")]
-public interface IItemRelatedView
-{
-}
+public interface IItemRelatedView { }

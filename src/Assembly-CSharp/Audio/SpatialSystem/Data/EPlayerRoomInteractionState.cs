@@ -9,8 +9,9 @@ namespace Audio.SpatialSystem.Data;
 [Token(Token = "0x20011E3")]
 public enum EPlayerRoomInteractionState : byte
 {
-	[Token(Token = "0x4006DF8")]
-	Enter,
-	[Token(Token = "0x4006DF9")]
-	Exit
+    [Token(Token = "0x4006DF8")]
+    Enter,
+
+    [Token(Token = "0x4006DF9")]
+    Exit,
 }

@@ -9,10 +9,12 @@ namespace GPUInstancer;
 [Token(Token = "0x2001361")]
 public enum PrefabInstancingState
 {
-	[Token(Token = "0x400771D")]
-	None,
-	[Token(Token = "0x400771E")]
-	Disabled,
-	[Token(Token = "0x400771F")]
-	Instanced
+    [Token(Token = "0x400771D")]
+    None,
+
+    [Token(Token = "0x400771E")]
+    Disabled,
+
+    [Token(Token = "0x400771F")]
+    Instanced,
 }

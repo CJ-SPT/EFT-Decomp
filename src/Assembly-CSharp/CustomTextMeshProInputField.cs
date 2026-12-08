@@ -10,10 +10,10 @@ using TMPro;
 [Obsolete("Use TMP_InputField or ValidationInputField instead.")]
 public class CustomTextMeshProInputField : TMP_InputField
 {
-	[Token(Token = "0x600573F")]
-	[Address(RVA = "0x1F11460", Offset = "0x1F0FE60", VA = "0x181F11460")]
-	public CustomTextMeshProInputField()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600573F token=0x600573F RVA=0x1F11460");
-	}
+    [Token(Token = "0x600573F")]
+    [Address(RVA = "0x1F11460", Offset = "0x1F0FE60", VA = "0x181F11460")]
+    public CustomTextMeshProInputField()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600573F token=0x600573F RVA=0x1F11460");
+    }
 }

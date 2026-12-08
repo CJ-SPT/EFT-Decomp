@@ -9,8 +9,9 @@ namespace RenderStackStructure.Core;
 [Token(Token = "0x20003B1")]
 public enum RenderResult
 {
-	[Token(Token = "0x400189D")]
-	Execute,
-	[Token(Token = "0x400189E")]
-	Skip
+    [Token(Token = "0x400189D")]
+    Execute,
+
+    [Token(Token = "0x400189E")]
+    Skip,
 }

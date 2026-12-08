@@ -10,8 +10,8 @@ namespace EFT.Achievements;
 [Token(Token = "0x20042BD")]
 public struct AchievementsListDTO
 {
-	[Token(Token = "0x4015889")]
-	[FieldOffset(Offset = "0x0")]
-	[JsonProperty("elements")]
-	public AchievementTemplate[] Templates;
+    [Token(Token = "0x4015889")]
+    [FieldOffset(Offset = "0x0")]
+    [JsonProperty("elements")]
+    public AchievementTemplate[] Templates;
 }

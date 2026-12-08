@@ -9,18 +9,18 @@ namespace Audio.SpatialSystem;
 [Token(Token = "0x2001183")]
 public interface IAudioFilterRequestProvider : IManualUpdated
 {
-	[Token(Token = "0x60073B5")]
-	void SetSpatialRequest(in FilterBandRequest request, bool applyImmediately = false);
+    [Token(Token = "0x60073B5")]
+    void SetSpatialRequest(in FilterBandRequest request, bool applyImmediately = false);
 
-	[Token(Token = "0x60073B6")]
-	void SetOcclusionRequest(in FilterBandRequest request, bool applyImmediately = false);
+    [Token(Token = "0x60073B6")]
+    void SetOcclusionRequest(in FilterBandRequest request, bool applyImmediately = false);
 
-	[Token(Token = "0x60073B7")]
-	void ClearSpatialRequest();
+    [Token(Token = "0x60073B7")]
+    void ClearSpatialRequest();
 
-	[Token(Token = "0x60073B8")]
-	void ClearOcclusionRequest(bool applyImmediately = false);
+    [Token(Token = "0x60073B8")]
+    void ClearOcclusionRequest(bool applyImmediately = false);
 
-	[Token(Token = "0x60073B9")]
-	void ClearAll();
+    [Token(Token = "0x60073B9")]
+    void ClearAll();
 }

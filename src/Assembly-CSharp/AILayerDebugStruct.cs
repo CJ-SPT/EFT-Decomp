@@ -7,15 +7,15 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000105")]
 public struct AILayerDebugStruct
 {
-	[Token(Token = "0x4000671")]
-	[FieldOffset(Offset = "0x0")]
-	public int id;
+    [Token(Token = "0x4000671")]
+    [FieldOffset(Offset = "0x0")]
+    public int id;
 
-	[Token(Token = "0x4000672")]
-	[FieldOffset(Offset = "0x8")]
-	public string Name;
+    [Token(Token = "0x4000672")]
+    [FieldOffset(Offset = "0x8")]
+    public string Name;
 
-	[Token(Token = "0x4000673")]
-	[FieldOffset(Offset = "0x10")]
-	public int Priority;
+    [Token(Token = "0x4000673")]
+    [FieldOffset(Offset = "0x10")]
+    public int Priority;
 }

@@ -9,11 +9,11 @@ namespace EFT;
 [Token(Token = "0x2001EFB")]
 public struct ShuffledClipIndexState
 {
-	[Token(Token = "0x400B55F")]
-	[FieldOffset(Offset = "0x0")]
-	public byte[] Shuffle;
+    [Token(Token = "0x400B55F")]
+    [FieldOffset(Offset = "0x0")]
+    public byte[] Shuffle;
 
-	[Token(Token = "0x400B560")]
-	[FieldOffset(Offset = "0x8")]
-	public byte ShuffleIndex;
+    [Token(Token = "0x400B560")]
+    [FieldOffset(Offset = "0x8")]
+    public byte ShuffleIndex;
 }

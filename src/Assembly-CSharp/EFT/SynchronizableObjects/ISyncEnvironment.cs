@@ -9,9 +9,9 @@ namespace EFT.SynchronizableObjects;
 [Token(Token = "0x20027D7")]
 public interface ISyncEnvironment
 {
-	[Token(Token = "0x600F8A3")]
-	void TriggerTripwire(TripwireSynchronizableObject tripwire);
+    [Token(Token = "0x600F8A3")]
+    void TriggerTripwire(TripwireSynchronizableObject tripwire);
 
-	[Token(Token = "0x600F8A4")]
-	void DeActivateTripwire(TripwireSynchronizableObject tripwire);
+    [Token(Token = "0x600F8A4")]
+    void DeActivateTripwire(TripwireSynchronizableObject tripwire);
 }

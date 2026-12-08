@@ -9,7 +9,7 @@ namespace EFT.Expansions;
 [Token(Token = "0x200235C")]
 public enum EExpansionsShopNotificationSeverity
 {
-	[Token(Token = "0x400CAE0")]
-	[JsonEnumName("error")]
-	Error
+    [Token(Token = "0x400CAE0")]
+    [JsonEnumName("error")]
+    Error,
 }

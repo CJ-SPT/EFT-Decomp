@@ -10,9 +10,9 @@ namespace EFT;
 [Token(Token = "0x2002138")]
 public interface IHandsInputTranslator
 {
-	[Token(Token = "0x600D736")]
-	InputNode.ETranslateResult TranslateCommand(ECommand command);
+    [Token(Token = "0x600D736")]
+    InputNode.ETranslateResult TranslateCommand(ECommand command);
 
-	[Token(Token = "0x600D737")]
-	void TranslateAxes(ref float[] axes);
+    [Token(Token = "0x600D737")]
+    void TranslateAxes(ref float[] axes);
 }

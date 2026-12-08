@@ -9,12 +9,12 @@ namespace EFT.Vehicle;
 [Token(Token = "0x2003211")]
 public interface IMoveByPath
 {
-	[Token(Token = "0x170030DA")]
-	PathSpline CurrentPath
-	{
-		[Token(Token = "0x601300B")]
-		get;
-		[Token(Token = "0x601300C")]
-		set;
-	}
+    [Token(Token = "0x170030DA")]
+    PathSpline CurrentPath
+    {
+        [Token(Token = "0x601300B")]
+        get;
+        [Token(Token = "0x601300C")]
+        set;
+    }
 }

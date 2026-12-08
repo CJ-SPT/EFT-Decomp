@@ -9,10 +9,10 @@ namespace EFT.Hideout;
 [Token(Token = "0x20024DD")]
 public interface IHideoutAreaWrapper
 {
-	[Token(Token = "0x17002181")]
-	HideoutArea Area
-	{
-		[Token(Token = "0x600E7EB")]
-		get;
-	}
+    [Token(Token = "0x17002181")]
+    HideoutArea Area
+    {
+        [Token(Token = "0x600E7EB")]
+        get;
+    }
 }

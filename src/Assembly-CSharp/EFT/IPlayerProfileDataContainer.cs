@@ -9,17 +9,17 @@ namespace EFT;
 [Token(Token = "0x2001C5A")]
 public interface IPlayerProfileDataContainer : IProfileDataContainer
 {
-	[Token(Token = "0x17001C46")]
-	EGameMode PrestigeGameMode
-	{
-		[Token(Token = "0x600BC1D")]
-		get;
-	}
+    [Token(Token = "0x17001C46")]
+    EGameMode PrestigeGameMode
+    {
+        [Token(Token = "0x600BC1D")]
+        get;
+    }
 
-	[Token(Token = "0x17001C47")]
-	EndingInfo Ending
-	{
-		[Token(Token = "0x600BC1E")]
-		get;
-	}
+    [Token(Token = "0x17001C47")]
+    EndingInfo Ending
+    {
+        [Token(Token = "0x600BC1E")]
+        get;
+    }
 }

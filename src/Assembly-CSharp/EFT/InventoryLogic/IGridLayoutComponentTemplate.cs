@@ -9,10 +9,10 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002D77")]
 public interface IGridLayoutComponentTemplate
 {
-	[Token(Token = "0x17002B63")]
-	string LayoutName
-	{
-		[Token(Token = "0x6011925")]
-		get;
-	}
+    [Token(Token = "0x17002B63")]
+    string LayoutName
+    {
+        [Token(Token = "0x6011925")]
+        get;
+    }
 }

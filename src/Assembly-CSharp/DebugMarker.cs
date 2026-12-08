@@ -9,14 +9,14 @@ using UnityEngine;
 [Token(Token = "0x20001E8")]
 public class DebugMarker : MonoBehaviour
 {
-	[Token(Token = "0x400095D")]
-	[FieldOffset(Offset = "0x20")]
-	public EObjectDebugMarker Marker;
+    [Token(Token = "0x400095D")]
+    [FieldOffset(Offset = "0x20")]
+    public EObjectDebugMarker Marker;
 
-	[Token(Token = "0x6000AE8")]
-	[Address(RVA = "0x6C3700", Offset = "0x6C2100", VA = "0x1806C3700")]
-	public DebugMarker()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000AE8 token=0x6000AE8 RVA=0x6C3700");
-	}
+    [Token(Token = "0x6000AE8")]
+    [Address(RVA = "0x6C3700", Offset = "0x6C2100", VA = "0x1806C3700")]
+    public DebugMarker()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000AE8 token=0x6000AE8 RVA=0x6C3700");
+    }
 }

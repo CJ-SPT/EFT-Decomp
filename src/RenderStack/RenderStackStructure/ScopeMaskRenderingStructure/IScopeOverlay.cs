@@ -10,12 +10,12 @@ namespace RenderStackStructure.ScopeMaskRenderingStructure;
 [Token(Token = "0x2000169")]
 public interface IScopeOverlay : IFeature
 {
-	[Token(Token = "0x60009C5")]
-	void AddCollimator(ICollimatorSight collimatorSight);
+    [Token(Token = "0x60009C5")]
+    void AddCollimator(ICollimatorSight collimatorSight);
 
-	[Token(Token = "0x60009C6")]
-	void RemoveCollimator(ICollimatorSight collimatorSight);
+    [Token(Token = "0x60009C6")]
+    void RemoveCollimator(ICollimatorSight collimatorSight);
 
-	[Token(Token = "0x60009C7")]
-	void SetOpticSight(IOpticSight opticSight);
+    [Token(Token = "0x60009C7")]
+    void SetOpticSight(IOpticSight opticSight);
 }

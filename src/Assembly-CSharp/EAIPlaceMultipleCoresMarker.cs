@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x20006A6")]
 public enum EAIPlaceMultipleCoresMarker
 {
-	[Token(Token = "0x4002854")]
-	None,
-	[Token(Token = "0x4002855")]
-	exUsecFreePlaces
+    [Token(Token = "0x4002854")]
+    None,
+
+    [Token(Token = "0x4002855")]
+    exUsecFreePlaces,
 }

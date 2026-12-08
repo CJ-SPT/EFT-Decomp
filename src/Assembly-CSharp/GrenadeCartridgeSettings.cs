@@ -9,10 +9,10 @@ using UnityEngine;
 [Token(Token = "0x20008FE")]
 public class GrenadeCartridgeSettings : MonoBehaviour
 {
-	[Token(Token = "0x60040C8")]
-	[Address(RVA = "0x6C3700", Offset = "0x6C2100", VA = "0x1806C3700")]
-	public GrenadeCartridgeSettings()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060040C8 token=0x60040C8 RVA=0x6C3700");
-	}
+    [Token(Token = "0x60040C8")]
+    [Address(RVA = "0x6C3700", Offset = "0x6C2100", VA = "0x1806C3700")]
+    public GrenadeCartridgeSettings()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060040C8 token=0x60040C8 RVA=0x6C3700");
+    }
 }

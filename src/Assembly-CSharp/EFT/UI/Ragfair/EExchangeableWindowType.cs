@@ -9,8 +9,9 @@ namespace EFT.UI.Ragfair;
 [Token(Token = "0x200401A")]
 public enum EExchangeableWindowType
 {
-	[Token(Token = "0x4014CD7")]
-	Ragfair,
-	[Token(Token = "0x4014CD8")]
-	Hideout
+    [Token(Token = "0x4014CD7")]
+    Ragfair,
+
+    [Token(Token = "0x4014CD8")]
+    Hideout,
 }

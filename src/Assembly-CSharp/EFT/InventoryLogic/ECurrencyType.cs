@@ -9,16 +9,19 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002E21")]
 public enum ECurrencyType
 {
-	[Token(Token = "0x400F66D")]
-	[JsonEnumName("RUB")]
-	RUB,
-	[Token(Token = "0x400F66E")]
-	[JsonEnumName("USD")]
-	USD,
-	[Token(Token = "0x400F66F")]
-	[JsonEnumName("EUR")]
-	EUR,
-	[Token(Token = "0x400F670")]
-	[JsonEnumName("GP")]
-	GP
+    [Token(Token = "0x400F66D")]
+    [JsonEnumName("RUB")]
+    RUB,
+
+    [Token(Token = "0x400F66E")]
+    [JsonEnumName("USD")]
+    USD,
+
+    [Token(Token = "0x400F66F")]
+    [JsonEnumName("EUR")]
+    EUR,
+
+    [Token(Token = "0x400F670")]
+    [JsonEnumName("GP")]
+    GP,
 }

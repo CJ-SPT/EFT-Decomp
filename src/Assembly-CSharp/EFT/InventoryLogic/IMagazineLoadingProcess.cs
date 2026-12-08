@@ -11,12 +11,12 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x20030CE")]
 internal interface IMagazineLoadingProcess
 {
-	[Token(Token = "0x6012A0E")]
-	Task<IResult> Start();
+    [Token(Token = "0x6012A0E")]
+    Task<IResult> Start();
 
-	[Token(Token = "0x6012A0F")]
-	void Proceed(bool success = true);
+    [Token(Token = "0x6012A0F")]
+    void Proceed(bool success = true);
 
-	[Token(Token = "0x6012A10")]
-	void TryProceedForItem(Item magazine);
+    [Token(Token = "0x6012A10")]
+    void TryProceedForItem(Item magazine);
 }

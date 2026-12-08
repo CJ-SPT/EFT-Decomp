@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x20000AF")]
 public enum TOD_CloudQualityType
 {
-	[Token(Token = "0x4000381")]
-	Fastest,
-	[Token(Token = "0x4000382")]
-	Density,
-	[Token(Token = "0x4000383")]
-	Bumped
+    [Token(Token = "0x4000381")]
+    Fastest,
+
+    [Token(Token = "0x4000382")]
+    Density,
+
+    [Token(Token = "0x4000383")]
+    Bumped,
 }

@@ -10,24 +10,24 @@ namespace EFT.RocketLauncher.Explosion;
 [Token(Token = "0x200415A")]
 public interface IBackBlastSettings
 {
-	[Token(Token = "0x17003E09")]
-	float BackBlastDistance
-	{
-		[Token(Token = "0x6018E88")]
-		get;
-	}
+    [Token(Token = "0x17003E09")]
+    float BackBlastDistance
+    {
+        [Token(Token = "0x6018E88")]
+        get;
+    }
 
-	[Token(Token = "0x17003E0A")]
-	Vector2 BackBlastDamage
-	{
-		[Token(Token = "0x6018E89")]
-		get;
-	}
+    [Token(Token = "0x17003E0A")]
+    Vector2 BackBlastDamage
+    {
+        [Token(Token = "0x6018E89")]
+        get;
+    }
 
-	[Token(Token = "0x17003E0B")]
-	float BackBlastConeAngle
-	{
-		[Token(Token = "0x6018E8A")]
-		get;
-	}
+    [Token(Token = "0x17003E0B")]
+    float BackBlastConeAngle
+    {
+        [Token(Token = "0x6018E8A")]
+        get;
+    }
 }

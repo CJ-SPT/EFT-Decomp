@@ -9,8 +9,9 @@ namespace GPUInstancer;
 [Token(Token = "0x200132F")]
 public enum GPUInstancerEventType
 {
-	[Token(Token = "0x40075C3")]
-	DetailInitializationFinished,
-	[Token(Token = "0x40075C4")]
-	TreeInitializationFinished
+    [Token(Token = "0x40075C3")]
+    DetailInitializationFinished,
+
+    [Token(Token = "0x40075C4")]
+    TreeInitializationFinished,
 }

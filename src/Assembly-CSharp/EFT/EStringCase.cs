@@ -9,12 +9,15 @@ namespace EFT;
 [Token(Token = "0x20020A7")]
 public enum EStringCase
 {
-	[Token(Token = "0x400BD21")]
-	None,
-	[Token(Token = "0x400BD22")]
-	Lower,
-	[Token(Token = "0x400BD23")]
-	Upper,
-	[Token(Token = "0x400BD24")]
-	Camel
+    [Token(Token = "0x400BD21")]
+    None,
+
+    [Token(Token = "0x400BD22")]
+    Lower,
+
+    [Token(Token = "0x400BD23")]
+    Upper,
+
+    [Token(Token = "0x400BD24")]
+    Camel,
 }

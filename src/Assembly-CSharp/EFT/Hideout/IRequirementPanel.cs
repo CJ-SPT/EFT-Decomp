@@ -12,6 +12,12 @@ namespace EFT.Hideout;
 [Token(Token = "0x200265D")]
 public interface IRequirementPanel : IUIView, IDisposable
 {
-	[Token(Token = "0x600F086")]
-	void Show(ItemUiContext itemUiContext, InventoryController inventoryController, Requirement requirement, EAreaType areaType, bool ignoreFulfillment);
+    [Token(Token = "0x600F086")]
+    void Show(
+        ItemUiContext itemUiContext,
+        InventoryController inventoryController,
+        Requirement requirement,
+        EAreaType areaType,
+        bool ignoreFulfillment
+    );
 }

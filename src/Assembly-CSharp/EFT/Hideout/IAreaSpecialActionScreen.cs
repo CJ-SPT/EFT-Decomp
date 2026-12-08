@@ -9,6 +9,6 @@ namespace EFT.Hideout;
 [Token(Token = "0x20026A0")]
 public interface IAreaSpecialActionScreen
 {
-	[Token(Token = "0x600F242")]
-	void Show(HideoutPlayerOwner player, AreaData areaData, HideoutScreenRear hideoutRear);
+    [Token(Token = "0x600F242")]
+    void Show(HideoutPlayerOwner player, AreaData areaData, HideoutScreenRear hideoutRear);
 }

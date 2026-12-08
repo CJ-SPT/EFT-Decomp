@@ -8,6 +8,6 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000803")]
 public interface ITokenGetter
 {
-	[Token(Token = "0x60038D5")]
-	CancellationToken GetCancelToken();
+    [Token(Token = "0x60038D5")]
+    CancellationToken GetCancelToken();
 }

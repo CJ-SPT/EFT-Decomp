@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000286")]
 public enum EBotPairActionType
 {
-	[Token(Token = "0x4000D06")]
-	none,
-	[Token(Token = "0x4000D07")]
-	clap
+    [Token(Token = "0x4000D06")]
+    none,
+
+    [Token(Token = "0x4000D07")]
+    clap,
 }

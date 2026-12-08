@@ -9,11 +9,11 @@ namespace EFT;
 [Token(Token = "0x2001746")]
 public struct PlatformSyncPacket
 {
-	[Token(Token = "0x4008B27")]
-	[FieldOffset(Offset = "0x0")]
-	public byte Id;
+    [Token(Token = "0x4008B27")]
+    [FieldOffset(Offset = "0x0")]
+    public byte Id;
 
-	[Token(Token = "0x4008B28")]
-	[FieldOffset(Offset = "0x4")]
-	public float Position;
+    [Token(Token = "0x4008B28")]
+    [FieldOffset(Offset = "0x4")]
+    public float Position;
 }

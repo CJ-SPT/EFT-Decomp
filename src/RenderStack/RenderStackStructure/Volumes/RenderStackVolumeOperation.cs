@@ -9,8 +9,9 @@ namespace RenderStackStructure.Volumes;
 [Token(Token = "0x200022A")]
 public enum RenderStackVolumeOperation : byte
 {
-	[Token(Token = "0x4000F4E")]
-	Set,
-	[Token(Token = "0x4000F4F")]
-	Add
+    [Token(Token = "0x4000F4E")]
+    Set,
+
+    [Token(Token = "0x4000F4F")]
+    Add,
 }

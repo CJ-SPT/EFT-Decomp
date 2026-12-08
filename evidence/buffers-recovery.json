@@ -1014,8 +1014,8 @@
   "sourceInputs": [
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
-      "bytes": 502,
-      "sha256": "215adb8ba61f1cf72e7839cb2e16af834bfe1b28d8aef0d694d8e459d189e9ac"
+      "bytes": 543,
+      "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\bsg.system.buffers\\bsg.system.buffers.csproj",
@@ -1034,13 +1034,13 @@
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-buffers\\VerifyBuffers.csproj",
-      "bytes": 337,
-      "sha256": "c22109827a8362dcc9d31d9d8ac3c941ef972c268ea7b7ffee6aaea1ddbe9699"
+      "bytes": 327,
+      "sha256": "0dfc71cadf2ce0bb297e05a98622bd13cdd9ac27a810cd0e02ea5527c65b051c"
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-buffers\\Program.cs",
-      "bytes": 7294,
-      "sha256": "50f03955499ca4356e6b4f0f48e90387a0b03f2a76f1decb3200e6215e49cfd5"
+      "bytes": 7430,
+      "sha256": "77faa7b1385949235aa04b2881bb97c58a9d0c56e61326576b8c936f06867372"
     }
   ],
   "managedVerification": {
@@ -1056,7 +1056,7 @@
     "artifactSnapshot": {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\buffers-recovery\\final\\bsg.system.buffers.dll",
       "bytes": 4608,
-      "sha256": "4e651b73cd6ccdeda38b936408a23263764ba432b89b603da8ea11c044948d70"
+      "sha256": "cebe887a7bc63ab1b4e4d024a1bcd401d82454b664750ba31c30caadd5e12e1e"
     },
     "signatureCheck": "All four reference type names and four method signatures match the compiled source assembly, including compiler-generated attributes.",
     "referenceFramework": "Original metadata references only mscorlib. Source verification targets netstandard2.1 and the compiled assembly references netstandard 2.1.0.0; both are core-framework-only dependency shapes, not byte-identical framework references.",
@@ -1122,5 +1122,224 @@
     "Compiler-generated attribute implementations use the C# 11 compiler pattern already documented in the source workspace; their native reference bodies are not original source files.",
     "The supplied ArrayPool and framework List implementations are dependencies, not newly recovered source.",
     "No claims are made about game runtime, UnityPlayer, metadata replacement, loader hooks, or original assets."
-  ]
+  ],
+  "formatRevision": {
+    "kind": "format-only-current-proof-refresh",
+    "journal": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\formatting\\20261208-075712-4a54265e\\formatting.json",
+      "sha256": "eecddbb13838c90b5053d509f2f162aaa30501cf93148260286bb06032a7a5bd",
+      "sizeBytes": 4482494
+    },
+    "previousReport": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\buffers-recovery\\437a53b7621eb94e2a52bf40029b1b66cf2a80a7d5dcbbab7b0c33cf1cdc367b\\report.json",
+      "sha256": "437a53b7621eb94e2a52bf40029b1b66cf2a80a7d5dcbbab7b0c33cf1cdc367b",
+      "sizeBytes": 43097
+    },
+    "sourceInputChanges": [
+      {
+        "path": "Directory.Build.props",
+        "beforeSha256": "215adb8ba61f1cf72e7839cb2e16af834bfe1b28d8aef0d694d8e459d189e9ac",
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+          "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66",
+          "sizeBytes": 543
+        },
+        "formatVerification": "XML element/attribute/text scope matched"
+      },
+      {
+        "path": "tools/verify-buffers/VerifyBuffers.csproj",
+        "beforeSha256": "c22109827a8362dcc9d31d9d8ac3c941ef972c268ea7b7ffee6aaea1ddbe9699",
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-buffers\\VerifyBuffers.csproj",
+          "sha256": "0dfc71cadf2ce0bb297e05a98622bd13cdd9ac27a810cd0e02ea5527c65b051c",
+          "sizeBytes": 327
+        },
+        "formatVerification": "XML element/attribute/text scope matched"
+      },
+      {
+        "path": "tools/verify-buffers/Program.cs",
+        "beforeSha256": "50f03955499ca4356e6b4f0f48e90387a0b03f2a76f1decb3200e6215e49cfd5",
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-buffers\\Program.cs",
+          "sha256": "77faa7b1385949235aa04b2881bb97c58a9d0c56e61326576b8c936f06867372",
+          "sizeBytes": 7430
+        },
+        "formatVerification": "CSharpier C# syntax-tree validation enabled"
+      }
+    ],
+    "archivedInputsAndOutputs": [
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\registration-feasibility.json",
+        "recordedSha256": "57d34abe93209b6654abae2fbfd5c4804dadf968c9c3191e3953dd099ffd11cc",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\buffers-recovery\\437a53b7621eb94e2a52bf40029b1b66cf2a80a7d5dcbbab7b0c33cf1cdc367b\\files\\evidence\\registration-feasibility.json",
+          "sha256": "57d34abe93209b6654abae2fbfd5c4804dadf968c9c3191e3953dd099ffd11cc",
+          "sizeBytes": 63458
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_buffers_recovery.py",
+        "recordedSha256": "4a5718837982f0d682179c2302fb8893469b3656b24752b642e440992cc7ffb0",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\buffers-recovery\\437a53b7621eb94e2a52bf40029b1b66cf2a80a7d5dcbbab7b0c33cf1cdc367b\\files\\tools\\inspect_buffers_recovery.py",
+          "sha256": "4a5718837982f0d682179c2302fb8893469b3656b24752b642e440992cc7ffb0",
+          "sizeBytes": 16306
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_type_contracts.py",
+        "recordedSha256": "e86caec0a280c492feab04ecee6153c995bc03673e0d7118d7f79d13c6eb7235",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\buffers-recovery\\437a53b7621eb94e2a52bf40029b1b66cf2a80a7d5dcbbab7b0c33cf1cdc367b\\files\\tools\\inspect_type_contracts.py",
+          "sha256": "e86caec0a280c492feab04ecee6153c995bc03673e0d7118d7f79d13c6eb7235",
+          "sizeBytes": 37495
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_metadata107.py",
+        "recordedSha256": "e78f11bfc91f0953bf21d9eef02ee29e75f1415884fee910b35a2dbcc964249d",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\buffers-recovery\\437a53b7621eb94e2a52bf40029b1b66cf2a80a7d5dcbbab7b0c33cf1cdc367b\\files\\tools\\inspect_metadata107.py",
+          "sha256": "e78f11bfc91f0953bf21d9eef02ee29e75f1415884fee910b35a2dbcc964249d",
+          "sizeBytes": 23121
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_registration.py",
+        "recordedSha256": "51764729135a1c3a272e3adbee81d0c9243bee5fc9015e0d1a9da842e0b6fd6c",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\buffers-recovery\\437a53b7621eb94e2a52bf40029b1b66cf2a80a7d5dcbbab7b0c33cf1cdc367b\\files\\tools\\inspect_registration.py",
+          "sha256": "51764729135a1c3a272e3adbee81d0c9243bee5fc9015e0d1a9da842e0b6fd6c",
+          "sizeBytes": 18592
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_runtime_startup.py",
+        "recordedSha256": "b43b645c2ff40f529ff0d3248c02236fa17fc43d31aff6a694b714fc305f1e93",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\buffers-recovery\\437a53b7621eb94e2a52bf40029b1b66cf2a80a7d5dcbbab7b0c33cf1cdc367b\\files\\tools\\inspect_runtime_startup.py",
+          "sha256": "b43b645c2ff40f529ff0d3248c02236fa17fc43d31aff6a694b714fc305f1e93",
+          "sizeBytes": 22186
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+        "recordedSha256": "215adb8ba61f1cf72e7839cb2e16af834bfe1b28d8aef0d694d8e459d189e9ac",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\buffers-recovery\\437a53b7621eb94e2a52bf40029b1b66cf2a80a7d5dcbbab7b0c33cf1cdc367b\\files\\Directory.Build.props",
+          "sha256": "215adb8ba61f1cf72e7839cb2e16af834bfe1b28d8aef0d694d8e459d189e9ac",
+          "sizeBytes": 502
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\bsg.system.buffers\\bsg.system.buffers.csproj",
+        "recordedSha256": "cbe819d8dba8413752d7b5355ed09339cdf4e8eb2bfdcd5b18c7773ee2e635df",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\buffers-recovery\\437a53b7621eb94e2a52bf40029b1b66cf2a80a7d5dcbbab7b0c33cf1cdc367b\\files\\src\\bsg.system.buffers\\bsg.system.buffers.csproj",
+          "sha256": "cbe819d8dba8413752d7b5355ed09339cdf4e8eb2bfdcd5b18c7773ee2e635df",
+          "sizeBytes": 444
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\bsg.system.buffers\\Runtime\\System\\Buffers\\ArrayPoolExtensions.cs",
+        "recordedSha256": "cb4a1b8e67c7dad5b165e91fb0d1513d1878fddb4efd6bb394829681c2c41fa0",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\buffers-recovery\\437a53b7621eb94e2a52bf40029b1b66cf2a80a7d5dcbbab7b0c33cf1cdc367b\\files\\src\\bsg.system.buffers\\Runtime\\System\\Buffers\\ArrayPoolExtensions.cs",
+          "sha256": "cb4a1b8e67c7dad5b165e91fb0d1513d1878fddb4efd6bb394829681c2c41fa0",
+          "sizeBytes": 1003
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\bsg.system.buffers\\Runtime\\AssemblyContracts.cs",
+        "recordedSha256": "ae4491e0cb38ecdecf772d53a716105326b9b01c19d17abd98b823a93879f049",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\buffers-recovery\\437a53b7621eb94e2a52bf40029b1b66cf2a80a7d5dcbbab7b0c33cf1cdc367b\\files\\src\\bsg.system.buffers\\Runtime\\AssemblyContracts.cs",
+          "sha256": "ae4491e0cb38ecdecf772d53a716105326b9b01c19d17abd98b823a93879f049",
+          "sizeBytes": 452
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-buffers\\VerifyBuffers.csproj",
+        "recordedSha256": "c22109827a8362dcc9d31d9d8ac3c941ef972c268ea7b7ffee6aaea1ddbe9699",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\buffers-recovery\\437a53b7621eb94e2a52bf40029b1b66cf2a80a7d5dcbbab7b0c33cf1cdc367b\\files\\tools\\verify-buffers\\VerifyBuffers.csproj",
+          "sha256": "c22109827a8362dcc9d31d9d8ac3c941ef972c268ea7b7ffee6aaea1ddbe9699",
+          "sizeBytes": 337
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-buffers\\Program.cs",
+        "recordedSha256": "50f03955499ca4356e6b4f0f48e90387a0b03f2a76f1decb3200e6215e49cfd5",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\buffers-recovery\\437a53b7621eb94e2a52bf40029b1b66cf2a80a7d5dcbbab7b0c33cf1cdc367b\\files\\tools\\verify-buffers\\Program.cs",
+          "sha256": "50f03955499ca4356e6b4f0f48e90387a0b03f2a76f1decb3200e6215e49cfd5",
+          "sizeBytes": 7294
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\buffers-recovery\\final\\managed-verification.log",
+        "recordedSha256": "a589c1f3fe09c26589ed1fdb793d4e8264577e85998e732c5ddc152f87b6960f",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\buffers-recovery\\437a53b7621eb94e2a52bf40029b1b66cf2a80a7d5dcbbab7b0c33cf1cdc367b\\files\\out\\buffers-recovery\\final\\managed-verification.log",
+          "sha256": "a589c1f3fe09c26589ed1fdb793d4e8264577e85998e732c5ddc152f87b6960f",
+          "sizeBytes": 30
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\buffers-recovery\\final\\bsg.system.buffers.dll",
+        "recordedSha256": "4e651b73cd6ccdeda38b936408a23263764ba432b89b603da8ea11c044948d70",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\buffers-recovery\\437a53b7621eb94e2a52bf40029b1b66cf2a80a7d5dcbbab7b0c33cf1cdc367b\\files\\out\\buffers-recovery\\final\\bsg.system.buffers.dll",
+          "sha256": "4e651b73cd6ccdeda38b936408a23263764ba432b89b603da8ea11c044948d70",
+          "sizeBytes": 4608
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\buffers-recovery\\final\\native\\decoded-instructions.json",
+        "recordedSha256": "1ebf62a16ecdea03da02d5b96b05f63fe33ed8866a7a26fd870bf8b7bfc21321",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\buffers-recovery\\437a53b7621eb94e2a52bf40029b1b66cf2a80a7d5dcbbab7b0c33cf1cdc367b\\files\\out\\buffers-recovery\\final\\native\\decoded-instructions.json",
+          "sha256": "1ebf62a16ecdea03da02d5b96b05f63fe33ed8866a7a26fd870bf8b7bfc21321",
+          "sizeBytes": 65350
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\buffers-recovery\\final\\native\\decode_iced.ps1",
+        "recordedSha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\buffers-recovery\\437a53b7621eb94e2a52bf40029b1b66cf2a80a7d5dcbbab7b0c33cf1cdc367b\\files\\out\\buffers-recovery\\final\\native\\decode_iced.ps1",
+          "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5",
+          "sizeBytes": 1724
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\buffers-recovery\\final\\managed-declarations.json",
+        "recordedSha256": "8581642a970cf1eedc9e64c83853dc09f3abf6abe4c1805c817e8a4553575941",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\buffers-recovery\\437a53b7621eb94e2a52bf40029b1b66cf2a80a7d5dcbbab7b0c33cf1cdc367b\\files\\out\\buffers-recovery\\final\\managed-declarations.json",
+          "sha256": "8581642a970cf1eedc9e64c83853dc09f3abf6abe4c1805c817e8a4553575941",
+          "sizeBytes": 8255
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\buffers-recovery\\final\\read-declarations.ps1",
+        "recordedSha256": "937e89de678a436ac21993382c4a44a141928d759a522f7ef174fba085ea3d4d",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\buffers-recovery\\437a53b7621eb94e2a52bf40029b1b66cf2a80a7d5dcbbab7b0c33cf1cdc367b\\files\\out\\buffers-recovery\\final\\read-declarations.ps1",
+          "sha256": "937e89de678a436ac21993382c4a44a141928d759a522f7ef174fba085ea3d4d",
+          "sizeBytes": 1231
+        }
+      }
+    ],
+    "unavailablePriorMutableOutputs": [],
+    "historicalRetentionComplete": true,
+    "validation": {
+      "formatterSyntaxTreeValidationPassed": true,
+      "preformatReferencedSourcesRetainedWhereJournalMatched": true,
+      "currentManagedChecksPassed": true,
+      "currentSourceInputsRefreshed": true,
+      "originalNativeEvidenceUnmodified": true
+    },
+    "limitation": "Missing mutable old outputs are not reconstructed or claimed retained. Historical report/source snapshots plus fresh current managed and contract checks establish current state."
+  }
 }

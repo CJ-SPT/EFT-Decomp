@@ -9,12 +9,15 @@ namespace EFT.UI.Settings;
 [Token(Token = "0x2003D58")]
 public enum EUsageStyle
 {
-	[Token(Token = "0x4013CC6")]
-	None,
-	[Token(Token = "0x4013CC7")]
-	Increase,
-	[Token(Token = "0x4013CC8")]
-	LowDecrease,
-	[Token(Token = "0x4013CC9")]
-	HighDecrease
+    [Token(Token = "0x4013CC6")]
+    None,
+
+    [Token(Token = "0x4013CC7")]
+    Increase,
+
+    [Token(Token = "0x4013CC8")]
+    LowDecrease,
+
+    [Token(Token = "0x4013CC9")]
+    HighDecrease,
 }

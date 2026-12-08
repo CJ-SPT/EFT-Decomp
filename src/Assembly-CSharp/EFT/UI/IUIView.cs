@@ -11,17 +11,17 @@ namespace EFT.UI;
 [Token(Token = "0x2003C63")]
 public interface IUIView : IDisposable
 {
-	[Token(Token = "0x17003A53")]
-	GameObject GameObject
-	{
-		[Token(Token = "0x6016F4B")]
-		get;
-	}
+    [Token(Token = "0x17003A53")]
+    GameObject GameObject
+    {
+        [Token(Token = "0x6016F4B")]
+        get;
+    }
 
-	[Token(Token = "0x17003A54")]
-	Transform Transform
-	{
-		[Token(Token = "0x6016F4C")]
-		get;
-	}
+    [Token(Token = "0x17003A54")]
+    Transform Transform
+    {
+        [Token(Token = "0x6016F4C")]
+        get;
+    }
 }

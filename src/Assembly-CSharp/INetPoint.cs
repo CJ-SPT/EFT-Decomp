@@ -8,23 +8,23 @@ using UnityEngine;
 [Token(Token = "0x2000250")]
 public interface INetPoint
 {
-	[Token(Token = "0x17000385")]
-	Vector3 Position
-	{
-		[Token(Token = "0x6000D2C")]
-		get;
-	}
+    [Token(Token = "0x17000385")]
+    Vector3 Position
+    {
+        [Token(Token = "0x6000D2C")]
+        get;
+    }
 
-	[Token(Token = "0x17000386")]
-	int Id
-	{
-		[Token(Token = "0x6000D2D")]
-		get;
-	}
+    [Token(Token = "0x17000386")]
+    int Id
+    {
+        [Token(Token = "0x6000D2D")]
+        get;
+    }
 
-	[Token(Token = "0x6000D2E")]
-	void AddWay(int id, INetPoint wayTo);
+    [Token(Token = "0x6000D2E")]
+    void AddWay(int id, INetPoint wayTo);
 
-	[Token(Token = "0x6000D2F")]
-	void ClearConnections();
+    [Token(Token = "0x6000D2F")]
+    void ClearConnections();
 }

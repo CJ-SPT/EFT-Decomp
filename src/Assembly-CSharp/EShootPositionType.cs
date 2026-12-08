@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x20004F1")]
 public enum EShootPositionType
 {
-	[Token(Token = "0x4001B28")]
-	stand,
-	[Token(Token = "0x4001B29")]
-	sit,
-	[Token(Token = "0x4001B2A")]
-	lay
+    [Token(Token = "0x4001B28")]
+    stand,
+
+    [Token(Token = "0x4001B29")]
+    sit,
+
+    [Token(Token = "0x4001B2A")]
+    lay,
 }

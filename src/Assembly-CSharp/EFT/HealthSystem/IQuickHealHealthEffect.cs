@@ -9,10 +9,10 @@ namespace EFT.HealthSystem;
 [Token(Token = "0x2002C94")]
 public interface IQuickHealHealthEffect : IHealthEffect
 {
-	[Token(Token = "0x17002A94")]
-	float RemovePrice
-	{
-		[Token(Token = "0x6011580")]
-		get;
-	}
+    [Token(Token = "0x17002A94")]
+    float RemovePrice
+    {
+        [Token(Token = "0x6011580")]
+        get;
+    }
 }

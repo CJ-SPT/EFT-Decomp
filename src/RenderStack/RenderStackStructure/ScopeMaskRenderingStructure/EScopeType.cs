@@ -9,8 +9,9 @@ namespace RenderStackStructure.ScopeMaskRenderingStructure;
 [Token(Token = "0x2000166")]
 public enum EScopeType
 {
-	[Token(Token = "0x4000B0F")]
-	Optic,
-	[Token(Token = "0x4000B10")]
-	Collimator
+    [Token(Token = "0x4000B0F")]
+    Optic,
+
+    [Token(Token = "0x4000B10")]
+    Collimator,
 }

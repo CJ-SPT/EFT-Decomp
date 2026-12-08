@@ -12,10 +12,16 @@ namespace EFT.Prestige;
 [Token(Token = "0x2002822")]
 public sealed class ConditionsConnectorsManagerPrestigeClientBackend : ConditionsConnectorsManagerClientBackend<PrestigeLevel>
 {
-	[Token(Token = "0x600FA95")]
-	[Address(RVA = "0xE7DC90", Offset = "0xE7C690", VA = "0x180E7DC90")]
-	public ConditionsConnectorsManagerPrestigeClientBackend(Profile profile, InventoryController inventoryController, QuestBook questBook, IQuestSession session, bool inRaid)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600FA95 token=0x600FA95 RVA=0xE7DC90");
-	}
+    [Token(Token = "0x600FA95")]
+    [Address(RVA = "0xE7DC90", Offset = "0xE7C690", VA = "0x180E7DC90")]
+    public ConditionsConnectorsManagerPrestigeClientBackend(
+        Profile profile,
+        InventoryController inventoryController,
+        QuestBook questBook,
+        IQuestSession session,
+        bool inRaid
+    )
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600FA95 token=0x600FA95 RVA=0xE7DC90");
+    }
 }

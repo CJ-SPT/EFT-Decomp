@@ -13,72 +13,63 @@ namespace RenderStackStructure.SuperSampling;
 [CreateAssetMenu(menuName = "RenderStack/Upscalers/SuperSampling")]
 public class SuperSamplingSettings : UpscalerSettings
 {
-	[Token(Token = "0x4001741")]
-	[FieldOffset(Offset = "0x20")]
-	[SerializeField]
-	private ESuperSamplingMode _superSamplingMode;
+    [Token(Token = "0x4001741")]
+    [FieldOffset(Offset = "0x20")]
+    [SerializeField]
+    private ESuperSamplingMode _superSamplingMode;
 
-	[Token(Token = "0x4001742")]
-	[FieldOffset(Offset = "0x28")]
-	[SerializeField]
-	private Shader _bicubicSamplingShader;
+    [Token(Token = "0x4001742")]
+    [FieldOffset(Offset = "0x28")]
+    [SerializeField]
+    private Shader _bicubicSamplingShader;
 
-	[Token(Token = "0x4001743")]
-	[FieldOffset(Offset = "0x30")]
-	[SerializeField]
-	private InjectionPoint _injectionPoint;
+    [Token(Token = "0x4001743")]
+    [FieldOffset(Offset = "0x30")]
+    [SerializeField]
+    private InjectionPoint _injectionPoint;
 
-	[Token(Token = "0x17000899")]
-	public ESuperSamplingMode SuperSamplingMode
-	{
-		[Token(Token = "0x600177A")]
-		[Address(RVA = "0x8093C0", Offset = "0x807DC0", VA = "0x1808093C0")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600177A token=0x600177A RVA=0x8093C0");
-		}
-	}
+    [Token(Token = "0x17000899")]
+    public ESuperSamplingMode SuperSamplingMode
+    {
+        [Token(Token = "0x600177A")]
+        [Address(RVA = "0x8093C0", Offset = "0x807DC0", VA = "0x1808093C0")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600177A token=0x600177A RVA=0x8093C0"); }
+    }
 
-	[Token(Token = "0x1700089A")]
-	public Shader BicubicSamplingShader
-	{
-		[Token(Token = "0x600177B")]
-		[Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600177B token=0x600177B RVA=0x7246A0");
-		}
-	}
+    [Token(Token = "0x1700089A")]
+    public Shader BicubicSamplingShader
+    {
+        [Token(Token = "0x600177B")]
+        [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600177B token=0x600177B RVA=0x7246A0"); }
+    }
 
-	[Token(Token = "0x1700089B")]
-	public InjectionPoint InjectionPoint
-	{
-		[Token(Token = "0x600177C")]
-		[Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600177C token=0x600177C RVA=0x78C440");
-		}
-	}
+    [Token(Token = "0x1700089B")]
+    public InjectionPoint InjectionPoint
+    {
+        [Token(Token = "0x600177C")]
+        [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600177C token=0x600177C RVA=0x78C440"); }
+    }
 
-	[Token(Token = "0x600177D")]
-	[Address(RVA = "0x746A10", Offset = "0x745410", VA = "0x180746A10", Slot = "4")]
-	public override bool IsSupported()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600177D token=0x600177D RVA=0x746A10");
-	}
+    [Token(Token = "0x600177D")]
+    [Address(RVA = "0x746A10", Offset = "0x745410", VA = "0x180746A10", Slot = "4")]
+    public override bool IsSupported()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600177D token=0x600177D RVA=0x746A10");
+    }
 
-	[Token(Token = "0x600177E")]
-	[Address(RVA = "0x4A5FBC0", Offset = "0x4A5E5C0", VA = "0x184A5FBC0", Slot = "5")]
-	public override IUpscaler Create(FeatureContext context)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600177E token=0x600177E RVA=0x4A5FBC0");
-	}
+    [Token(Token = "0x600177E")]
+    [Address(RVA = "0x4A5FBC0", Offset = "0x4A5E5C0", VA = "0x184A5FBC0", Slot = "5")]
+    public override IUpscaler Create(FeatureContext context)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600177E token=0x600177E RVA=0x4A5FBC0");
+    }
 
-	[Token(Token = "0x600177F")]
-	[Address(RVA = "0x9624C0", Offset = "0x960EC0", VA = "0x1809624C0")]
-	public SuperSamplingSettings()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600177F token=0x600177F RVA=0x9624C0");
-	}
+    [Token(Token = "0x600177F")]
+    [Address(RVA = "0x9624C0", Offset = "0x960EC0", VA = "0x1809624C0")]
+    public SuperSamplingSettings()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600177F token=0x600177F RVA=0x9624C0");
+    }
 }

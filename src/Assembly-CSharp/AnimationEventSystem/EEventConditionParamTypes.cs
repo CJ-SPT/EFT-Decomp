@@ -9,10 +9,12 @@ namespace AnimationEventSystem;
 [Token(Token = "0x2001479")]
 public enum EEventConditionParamTypes
 {
-	[Token(Token = "0x4007CAF")]
-	Int,
-	[Token(Token = "0x4007CB0")]
-	Float,
-	[Token(Token = "0x4007CB1")]
-	Boolean
+    [Token(Token = "0x4007CAF")]
+    Int,
+
+    [Token(Token = "0x4007CB0")]
+    Float,
+
+    [Token(Token = "0x4007CB1")]
+    Boolean,
 }

@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.Quests;
 
 [Token(Token = "0x20041BE")]
-public interface IConditionHandoverItem
-{
-}
+public interface IConditionHandoverItem { }

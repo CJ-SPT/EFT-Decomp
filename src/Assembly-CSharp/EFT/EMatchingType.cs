@@ -9,10 +9,12 @@ namespace EFT;
 [Token(Token = "0x20018B6")]
 public enum EMatchingType
 {
-	[Token(Token = "0x40092D4")]
-	Single,
-	[Token(Token = "0x40092D5")]
-	GroupPlayer,
-	[Token(Token = "0x40092D6")]
-	GroupLeader
+    [Token(Token = "0x40092D4")]
+    Single,
+
+    [Token(Token = "0x40092D5")]
+    GroupPlayer,
+
+    [Token(Token = "0x40092D6")]
+    GroupLeader,
 }

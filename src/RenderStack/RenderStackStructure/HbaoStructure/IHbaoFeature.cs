@@ -10,19 +10,19 @@ namespace RenderStackStructure.HbaoStructure;
 [Token(Token = "0x2000278")]
 public interface IHbaoFeature : IFeature
 {
-	[Token(Token = "0x1700069C")]
-	VolumeValue<HbaoSettings> VolumeValue
-	{
-		[Token(Token = "0x60010B1")]
-		get;
-	}
+    [Token(Token = "0x1700069C")]
+    VolumeValue<HbaoSettings> VolumeValue
+    {
+        [Token(Token = "0x60010B1")]
+        get;
+    }
 
-	[Token(Token = "0x1700069D")]
-	QualityPreset QualityPreset
-	{
-		[Token(Token = "0x60010B2")]
-		get;
-		[Token(Token = "0x60010B3")]
-		set;
-	}
+    [Token(Token = "0x1700069D")]
+    QualityPreset QualityPreset
+    {
+        [Token(Token = "0x60010B2")]
+        get;
+        [Token(Token = "0x60010B3")]
+        set;
+    }
 }

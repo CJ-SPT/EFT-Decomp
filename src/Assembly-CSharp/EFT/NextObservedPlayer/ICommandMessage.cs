@@ -11,13 +11,13 @@ namespace EFT.NextObservedPlayer;
 [Token(Token = "0x2002A2F")]
 public interface ICommandMessage : ISerializableMessage, IDisposable
 {
-	[Token(Token = "0x170027EA")]
-	CommandMessageType Type
-	{
-		[Token(Token = "0x601074D")]
-		get;
-	}
+    [Token(Token = "0x170027EA")]
+    CommandMessageType Type
+    {
+        [Token(Token = "0x601074D")]
+        get;
+    }
 
-	[Token(Token = "0x601074E")]
-	ICommandMessage CloneCommand();
+    [Token(Token = "0x601074E")]
+    ICommandMessage CloneCommand();
 }

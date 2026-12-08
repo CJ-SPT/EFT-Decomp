@@ -10,6 +10,6 @@ namespace Audio.AmbientSubsystem;
 [Token(Token = "0x2001285")]
 public interface IEventSoundContentChanger
 {
-	[Token(Token = "0x6007924")]
-	void ChangeSoundContent(EEventType eventType);
+    [Token(Token = "0x6007924")]
+    void ChangeSoundContent(EEventType eventType);
 }

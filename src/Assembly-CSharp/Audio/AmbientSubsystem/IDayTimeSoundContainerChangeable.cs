@@ -9,6 +9,6 @@ namespace Audio.AmbientSubsystem;
 [Token(Token = "0x2001284")]
 public interface IDayTimeSoundContainerChangeable
 {
-	[Token(Token = "0x6007923")]
-	void ChangeSoundContainer(DayTimeAmbientSoundContainer soundContainer);
+    [Token(Token = "0x6007923")]
+    void ChangeSoundContainer(DayTimeAmbientSoundContainer soundContainer);
 }

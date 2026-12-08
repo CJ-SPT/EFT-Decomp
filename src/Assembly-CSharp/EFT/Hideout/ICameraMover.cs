@@ -11,18 +11,18 @@ namespace EFT.Hideout;
 [Token(Token = "0x20026A1")]
 public interface ICameraMover : IDisposable
 {
-	[Token(Token = "0x600F243")]
-	void Move(Vector3 direction);
+    [Token(Token = "0x600F243")]
+    void Move(Vector3 direction);
 
-	[Token(Token = "0x600F244")]
-	void Rotate();
+    [Token(Token = "0x600F244")]
+    void Rotate();
 
-	[Token(Token = "0x600F245")]
-	void MoveAccordingMousePosition();
+    [Token(Token = "0x600F245")]
+    void MoveAccordingMousePosition();
 
-	[Token(Token = "0x600F246")]
-	void SuppressEdgePan();
+    [Token(Token = "0x600F246")]
+    void SuppressEdgePan();
 
-	[Token(Token = "0x600F247")]
-	void SetPosition(object position);
+    [Token(Token = "0x600F247")]
+    void SetPosition(object position);
 }

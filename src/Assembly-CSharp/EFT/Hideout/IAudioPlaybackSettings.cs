@@ -9,9 +9,9 @@ namespace EFT.Hideout;
 [Token(Token = "0x20024A9")]
 public interface IAudioPlaybackSettings
 {
-	[Token(Token = "0x600E6F8")]
-	void Play(AudioArray audioArray, ELightStatus status, bool firstStart);
+    [Token(Token = "0x600E6F8")]
+    void Play(AudioArray audioArray, ELightStatus status, bool firstStart);
 
-	[Token(Token = "0x600E6F9")]
-	void Pause(AudioArray audioArray);
+    [Token(Token = "0x600E6F9")]
+    void Pause(AudioArray audioArray);
 }

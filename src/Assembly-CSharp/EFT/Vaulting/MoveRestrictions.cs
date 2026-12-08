@@ -10,10 +10,10 @@ namespace EFT.Vaulting;
 [Token(Token = "0x200284C")]
 public class MoveRestrictions : BaseVaultingMoveRestrictions, IMoveRestrictions, IVaultingRestrictions
 {
-	[Token(Token = "0x600FC06")]
-	[Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
-	public MoveRestrictions()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600FC06 token=0x600FC06 RVA=0x6C2000");
-	}
+    [Token(Token = "0x600FC06")]
+    [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
+    public MoveRestrictions()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600FC06 token=0x600FC06 RVA=0x6C2000");
+    }
 }

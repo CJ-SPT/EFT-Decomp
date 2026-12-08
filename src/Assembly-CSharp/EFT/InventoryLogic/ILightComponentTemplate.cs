@@ -9,10 +9,10 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002D8C")]
 public interface ILightComponentTemplate
 {
-	[Token(Token = "0x17002B86")]
-	int ModesCount
-	{
-		[Token(Token = "0x6011975")]
-		get;
-	}
+    [Token(Token = "0x17002B86")]
+    int ModesCount
+    {
+        [Token(Token = "0x6011975")]
+        get;
+    }
 }

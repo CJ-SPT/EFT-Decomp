@@ -9,13 +9,15 @@ namespace EFT;
 [Token(Token = "0x2001751")]
 public enum ERepairStrategyType
 {
-	[Token(Token = "0x4008B5D")]
-	[JsonEnumName("MeleeWeapon")]
-	MeleeWeapon,
-	[Token(Token = "0x4008B5E")]
-	[JsonEnumName("Firearms")]
-	Firearms,
-	[Token(Token = "0x4008B5F")]
-	[JsonEnumName("Armor")]
-	Armor
+    [Token(Token = "0x4008B5D")]
+    [JsonEnumName("MeleeWeapon")]
+    MeleeWeapon,
+
+    [Token(Token = "0x4008B5E")]
+    [JsonEnumName("Firearms")]
+    Firearms,
+
+    [Token(Token = "0x4008B5F")]
+    [JsonEnumName("Armor")]
+    Armor,
 }

@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000953")]
 public enum EProfileType
 {
-	[Token(Token = "0x40036FA")]
-	All = -1,
-	[Token(Token = "0x40036FB")]
-	Eft,
-	[Token(Token = "0x40036FC")]
-	Arena
+    [Token(Token = "0x40036FA")]
+    All = -1,
+
+    [Token(Token = "0x40036FB")]
+    Eft,
+
+    [Token(Token = "0x40036FC")]
+    Arena,
 }

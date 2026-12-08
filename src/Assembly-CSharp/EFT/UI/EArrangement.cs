@@ -9,8 +9,9 @@ namespace EFT.UI;
 [Token(Token = "0x2003BBA")]
 public enum EArrangement
 {
-	[Token(Token = "0x401347B")]
-	Top,
-	[Token(Token = "0x401347C")]
-	Bottom
+    [Token(Token = "0x401347B")]
+    Top,
+
+    [Token(Token = "0x401347C")]
+    Bottom,
 }

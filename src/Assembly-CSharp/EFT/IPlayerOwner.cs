@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT;
 
 [Token(Token = "0x2001B15")]
-public interface IPlayerOwner
-{
-}
+public interface IPlayerOwner { }

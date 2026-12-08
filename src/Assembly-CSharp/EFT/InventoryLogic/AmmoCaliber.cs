@@ -9,8 +9,9 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002FBF")]
 public enum AmmoCaliber
 {
-	[Token(Token = "0x400FAFA")]
-	_5_56,
-	[Token(Token = "0x400FAFB")]
-	_7_62
+    [Token(Token = "0x400FAFA")]
+    _5_56,
+
+    [Token(Token = "0x400FAFB")]
+    _7_62,
 }

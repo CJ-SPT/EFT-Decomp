@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x20001E7")]
 public enum EObjectDebugMarker
 {
-	[Token(Token = "0x400095B")]
-	BotShootPosition,
-	[Token(Token = "0x400095C")]
-	AimTarget
+    [Token(Token = "0x400095B")]
+    BotShootPosition,
+
+    [Token(Token = "0x400095C")]
+    AimTarget,
 }

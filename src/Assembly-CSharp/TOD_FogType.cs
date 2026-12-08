@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x20000AA")]
 public enum TOD_FogType
 {
-	[Token(Token = "0x400036D")]
-	None,
-	[Token(Token = "0x400036E")]
-	Color,
-	[Token(Token = "0x400036F")]
-	Directional
+    [Token(Token = "0x400036D")]
+    None,
+
+    [Token(Token = "0x400036E")]
+    Color,
+
+    [Token(Token = "0x400036F")]
+    Directional,
 }

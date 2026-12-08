@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.HealthSystem;
 
 [Token(Token = "0x2002CC7")]
-public interface ITearGasWeak : ITearGas, IHealthEffect, IEffectTriggersUIPanel
-{
-}
+public interface ITearGasWeak : ITearGas, IHealthEffect, IEffectTriggersUIPanel { }

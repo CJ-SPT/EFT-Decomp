@@ -11,11 +11,11 @@ namespace Audio.SpatialSystem;
 [Token(Token = "0x2001143")]
 public struct RoutesByRoomPairIDItem
 {
-	[Token(Token = "0x40069C3")]
-	[FieldOffset(Offset = "0x0")]
-	public uint roomPairID;
+    [Token(Token = "0x40069C3")]
+    [FieldOffset(Offset = "0x0")]
+    public uint roomPairID;
 
-	[Token(Token = "0x40069C4")]
-	[FieldOffset(Offset = "0x8")]
-	public AudioRouteData[] routesData;
+    [Token(Token = "0x40069C4")]
+    [FieldOffset(Offset = "0x8")]
+    public AudioRouteData[] routesData;
 }

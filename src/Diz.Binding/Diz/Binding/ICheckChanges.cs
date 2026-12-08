@@ -9,6 +9,6 @@ namespace Diz.Binding;
 [Token(Token = "0x2000027")]
 public interface ICheckChanges
 {
-	[Token(Token = "0x60000F2")]
-	void CheckChanges();
+    [Token(Token = "0x60000F2")]
+    void CheckChanges();
 }

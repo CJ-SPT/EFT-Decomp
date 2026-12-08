@@ -1,0 +1,2442 @@
+{
+  "schemaVersion": 1,
+  "scope": "Complete original GlobalEvents managed source reconstruction; original project identity retained, external libraries are DLL references.",
+  "evidenceKind": "Ordinary offline native-byte/metadata/Cecil inspection and isolated reconstructed managed tests; not REA Evidence.",
+  "nativeEvidence": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\global-events-native.json",
+    "bytes": 298927,
+    "sha256": "dd9f521e8ee2e73c4522887f9f03d6af3ee24961b04aaa32f8bd288e96e3d4bf"
+  },
+  "originalBinary": {
+    "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+    "bytes": 129803232,
+    "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
+  },
+  "metadata": {
+    "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+    "bytes": 26858220,
+    "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0"
+  },
+  "originalAssemblyIdentity": {
+    "assemblyIndex": 124,
+    "imageIndex": 124,
+    "token": "0x20000001",
+    "moduleToken": "0x00000001",
+    "name": "GlobalEvents",
+    "culture": "",
+    "publicKey": "",
+    "hashAlgorithm": 32772,
+    "hashLength": 0,
+    "flags": "0x00000000",
+    "version": "0.0.0.0",
+    "publicKeyTokenRaw": "0000000000000000",
+    "references": [
+      {
+        "assemblyIndex": 1,
+        "name": "mscorlib"
+      },
+      {
+        "assemblyIndex": 53,
+        "name": "BitPacking"
+      },
+      {
+        "assemblyIndex": 132,
+        "name": "NewAssembly"
+      },
+      {
+        "assemblyIndex": 8,
+        "name": "Newtonsoft.Json"
+      },
+      {
+        "assemblyIndex": 145,
+        "name": "PoolTools"
+      },
+      {
+        "assemblyIndex": 7,
+        "name": "UnityEngine.CoreModule"
+      }
+    ],
+    "metadataFileOffset": 5619396,
+    "raw68Bytes": "7c00000001000020010000000403000006000000e38e400010000000f08e4000048000000000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "sourceInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\BaseEvent.cs",
+      "bytes": 537,
+      "sha256": "247ebecb5b7e5dae88cc91b6301a83538845d8c7f6dd5b35104d888de9bb09e8"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\CommonEventData.cs",
+      "bytes": 6820,
+      "sha256": "823b919a57d30fc24fc27167e42009d0ca463bef677aa1336d7a18325127e626"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\GlobalEventsController.cs",
+      "bytes": 2540,
+      "sha256": "49b0eb5d3aa128de94b65192c273dd61e94b0cc60a8114fa712012f1ecfe0c09"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\IEvent.cs",
+      "bytes": 165,
+      "sha256": "4602b2b0b759f30e84b07d84ce906afcfd90fbceda515bb0e4c853b323e1a0ce"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\ISyncEvent.cs",
+      "bytes": 201,
+      "sha256": "e487b4a961324571e44929d6890076356b69630096ad35931092d12ba32998e7"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\ISyncFromClientEvent.cs",
+      "bytes": 133,
+      "sha256": "60a9795f413b5f0fa978b30dcac5758b4d17ca240cb6a32a994ebb59b8ba0d73"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\ISyncFromServerEvent.cs",
+      "bytes": 92,
+      "sha256": "efefb6cb406525bfafde2f0587f912796f10b94b5627fe2f1384b4fc62d9d4eb"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\SyncEvent.cs",
+      "bytes": 346,
+      "sha256": "1d6a4f020607d9a834fa882928a4e234f64100e064c1e3e79c12e8e5946ca9f4"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\SyncEventFromClient.cs",
+      "bytes": 274,
+      "sha256": "e5f0b414f54dcaf5545e845c672b827264c78f71f2d3daf8706d535d1ea5706d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\SyncEventFromServer.cs",
+      "bytes": 225,
+      "sha256": "04830d3029b4d9df13ebcdad4e07950876641705c9146ff7f00cb8939954aba4"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\Properties\\AssemblyInfo.cs",
+      "bytes": 360,
+      "sha256": "43751322d26fb200af3cf4d1e576b2a21d3ce937368a52490d84ef7d07bcd8bd"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\GlobalEvents.csproj",
+      "bytes": 1733,
+      "sha256": "8fd2181be16a832f8c607579c017d1fa9937a6a64bc1dde032396d23ea156eef"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\.source-status.json",
+      "bytes": 1079,
+      "sha256": "97dfb4b2150f13453f49b597a4e1fedf50f2a7ee831a3d06b17b3772f4f7b395"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-global-events\\DependencyFixtures.cs",
+      "bytes": 2245,
+      "sha256": "9df9e14f291dc722b1271662bdc616e3b95e6da6ac0015feacb62b6098dfba51"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-global-events\\Program.cs",
+      "bytes": 26028,
+      "sha256": "af89702701712edd79489190fc9182711a13cbe37ddc969bfb3be95a12e6f1ca"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-global-events\\VerifyGlobalEvents.csproj",
+      "bytes": 574,
+      "sha256": "a8b18d9436c538a0dbff0429e9582c16c05013cc4d2983db2939069e85fcde0d"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PoolTools\\Runtime\\ObjectPool.cs",
+      "bytes": 1227,
+      "sha256": "50e92f9da671646979e3e0eb84d621c80af622097f702820c2c4407f87f878f9"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+      "bytes": 543,
+      "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66"
+    }
+  ],
+  "readerInputs": [
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_global_events_recovery.py",
+      "bytes": 21218,
+      "sha256": "3bf91ff5deba15902443d03a6276a5a09679a6f1e0ab0cdddf9f321e672590ee"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_global_events.py",
+      "bytes": 14510,
+      "sha256": "5f115431228bb9277770e2117c32038df14b4d1740201191fd31bb717926108e"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
+      "bytes": 3111,
+      "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\SPT_Runtime\\Mono.Cecil.dll",
+      "bytes": 361472,
+      "sha256": "831dca77470d85cb6ffbea3072daa7a3df5b7c9fcfd9c3f43674a9be99d4bfcf"
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\recovery_format_provenance.py",
+      "bytes": 5880,
+      "sha256": "3f9a2fdeae0ccfbe84bea46015af79e5ac2206a6ce7e04d2538b7930175daa55"
+    }
+  ],
+  "methods": [
+    {
+      "originalToken": "0x06000001",
+      "methodIndex": 213269,
+      "declaringType": "Microsoft.CodeAnalysis.EmbeddedAttribute",
+      "method": ".ctor",
+      "signature": "System.Void Microsoft.CodeAnalysis.EmbeddedAttribute::.ctor()",
+      "status": "managed-verified",
+      "implementationKind": "compiler-generated-pattern",
+      "behavior": "Empty compiler EmbeddedAttribute constructor.",
+      "source": null,
+      "nativeBodies": [
+        {
+          "rva": "0x6C2000",
+          "endExclusive": "0x1806C2003",
+          "sha256": "b6cbececf1b07e74f37d57710c68c31f0b92cb08d51093252b321b07542e177b",
+          "ownerEntryVA": "0x1806C2000"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000002",
+      "methodIndex": 213270,
+      "declaringType": "System.Runtime.CompilerServices.RefSafetyRulesAttribute",
+      "method": ".ctor",
+      "signature": "System.Void System.Runtime.CompilerServices.RefSafetyRulesAttribute::.ctor(System.Int32)",
+      "status": "managed-verified",
+      "implementationKind": "compiler-generated-pattern",
+      "behavior": "Compiler RefSafetyRulesAttribute constructor stores int32 Version at +0x10.",
+      "source": null,
+      "nativeBodies": [
+        {
+          "rva": "0x6C2010",
+          "endExclusive": "0x1806C2014",
+          "sha256": "3118e42787a6f4545e3111ffd4f059154e0a2d5899f7b46c609eb89fb299f2b4",
+          "ownerEntryVA": "0x1806C2010"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000003",
+      "methodIndex": 213271,
+      "declaringType": "EFT.GlobalEvents.BaseEvent",
+      "method": "add_InvokeAction",
+      "signature": "System.Void EFT.GlobalEvents.BaseEvent::add_InvokeAction(System.Action`2<System.Type,EFT.GlobalEvents.BaseEvent>)",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Atomic compare/exchange delegate-combine loop for the static InvokeAction event.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/BaseEvent.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x4424D80",
+          "endExclusive": "0x184424EA6",
+          "sha256": "4b4f418b46237e04d3071460a78a44299fdbca633f0696206df00595e9d7639a",
+          "ownerEntryVA": "0x184424D80"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000004",
+      "methodIndex": 213272,
+      "declaringType": "EFT.GlobalEvents.BaseEvent",
+      "method": "remove_InvokeAction",
+      "signature": "System.Void EFT.GlobalEvents.BaseEvent::remove_InvokeAction(System.Action`2<System.Type,EFT.GlobalEvents.BaseEvent>)",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Atomic compare/exchange delegate-remove loop for the static InvokeAction event.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/BaseEvent.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x4424EB0",
+          "endExclusive": "0x184424FD6",
+          "sha256": "c5328969ebcd2964eae5f51cb720b08eb6eec60bbb318eb2aae10239bd8b7b19",
+          "ownerEntryVA": "0x184424EB0"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000005",
+      "methodIndex": 213273,
+      "declaringType": "EFT.GlobalEvents.BaseEvent",
+      "method": "Invoke",
+      "signature": "System.Void EFT.GlobalEvents.BaseEvent::Invoke()",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Dispatch to DataProvider CommonEventData using runtime GetType, then notify InvokeAction using a second GetType; notification failure leaves pending dispatch.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/BaseEvent.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x4424FE0",
+          "endExclusive": "0x1844250C3",
+          "sha256": "ce1298b785aa034af00e3e24465e926de6b4b10772b1f32bce47c8ea6a183db4",
+          "ownerEntryVA": "0x184424FE0"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000006",
+      "methodIndex": 213274,
+      "declaringType": "EFT.GlobalEvents.BaseEvent",
+      "method": "Reset",
+      "signature": "System.Void EFT.GlobalEvents.BaseEvent::Reset()",
+      "status": "abstract-declaration",
+      "implementationKind": "abstract-or-interface",
+      "behavior": "Abstract Reset declaration; no implementation claimed.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/BaseEvent.cs",
+      "nativeBodies": []
+    },
+    {
+      "originalToken": "0x06000007",
+      "methodIndex": 213275,
+      "declaringType": "EFT.GlobalEvents.BaseEvent",
+      "method": "ParseParams",
+      "signature": "System.Void EFT.GlobalEvents.BaseEvent::ParseParams(System.Collections.Generic.Dictionary`2<System.String,System.Object>)",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Virtual ParseParams is intentionally empty in the original native body.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/BaseEvent.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x6C2000",
+          "endExclusive": "0x1806C2003",
+          "sha256": "b6cbececf1b07e74f37d57710c68c31f0b92cb08d51093252b321b07542e177b",
+          "ownerEntryVA": "0x1806C2000"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000008",
+      "methodIndex": 213276,
+      "declaringType": "EFT.GlobalEvents.BaseEvent",
+      "method": ".ctor",
+      "signature": "System.Void EFT.GlobalEvents.BaseEvent::.ctor()",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Protected BaseEvent constructor has no additional work.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/BaseEvent.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x6C2000",
+          "endExclusive": "0x1806C2003",
+          "sha256": "b6cbececf1b07e74f37d57710c68c31f0b92cb08d51093252b321b07542e177b",
+          "ownerEntryVA": "0x1806C2000"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000009",
+      "methodIndex": 213277,
+      "declaringType": "EFT.GlobalEvents.SyncEvent",
+      "method": "Serialize",
+      "signature": "System.Void EFT.GlobalEvents.SyncEvent::Serialize(BitPacking.IBitWriterStream&)",
+      "status": "abstract-declaration",
+      "implementationKind": "abstract-or-interface",
+      "behavior": "Abstract ref-writer serialization declaration.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/SyncEvent.cs",
+      "nativeBodies": []
+    },
+    {
+      "originalToken": "0x0600000A",
+      "methodIndex": 213278,
+      "declaringType": "EFT.GlobalEvents.SyncEvent",
+      "method": "Deserialize",
+      "signature": "System.Void EFT.GlobalEvents.SyncEvent::Deserialize(BitPacking.IBitReaderStream&)",
+      "status": "abstract-declaration",
+      "implementationKind": "abstract-or-interface",
+      "behavior": "Abstract ref-reader deserialization declaration.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/SyncEvent.cs",
+      "nativeBodies": []
+    },
+    {
+      "originalToken": "0x0600000B",
+      "methodIndex": 213279,
+      "declaringType": "EFT.GlobalEvents.SyncEvent",
+      "method": ".ctor",
+      "signature": "System.Void EFT.GlobalEvents.SyncEvent::.ctor()",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Protected SyncEvent constructor has no additional work.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/SyncEvent.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x6C2000",
+          "endExclusive": "0x1806C2003",
+          "sha256": "b6cbececf1b07e74f37d57710c68c31f0b92cb08d51093252b321b07542e177b",
+          "ownerEntryVA": "0x1806C2000"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x0600000C",
+      "methodIndex": 213280,
+      "declaringType": "EFT.GlobalEvents.SyncEventFromClient",
+      "method": "get_OriginPlayerRaidId",
+      "signature": "System.Int32 EFT.GlobalEvents.SyncEventFromClient::get_OriginPlayerRaidId()",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Read OriginPlayerRaidId backing int32 field at +0x14.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/SyncEventFromClient.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x78F5F0",
+          "endExclusive": "0x18078F5F4",
+          "sha256": "38058506e8e859d5be73a33baa621352c08ea01f2224ee170173253757193941",
+          "ownerEntryVA": "0x18078F5F0"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x0600000D",
+      "methodIndex": 213281,
+      "declaringType": "EFT.GlobalEvents.SyncEventFromClient",
+      "method": "set_OriginPlayerRaidId",
+      "signature": "System.Void EFT.GlobalEvents.SyncEventFromClient::set_OriginPlayerRaidId(System.Int32)",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Write OriginPlayerRaidId backing int32 field at +0x14.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/SyncEventFromClient.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x7D6760",
+          "endExclusive": "0x1807D6764",
+          "sha256": "61c0057b461fa7383c0683f7603ad1454f0c40a6fcdf98cba1a1a51da1d1c61f",
+          "ownerEntryVA": "0x1807D6760"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x0600000E",
+      "methodIndex": 213282,
+      "declaringType": "EFT.GlobalEvents.SyncEventFromClient",
+      "method": ".ctor",
+      "signature": "System.Void EFT.GlobalEvents.SyncEventFromClient::.ctor()",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Protected SyncEventFromClient constructor has no additional work.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/SyncEventFromClient.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x6C2000",
+          "endExclusive": "0x1806C2003",
+          "sha256": "b6cbececf1b07e74f37d57710c68c31f0b92cb08d51093252b321b07542e177b",
+          "ownerEntryVA": "0x1806C2000"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x0600000F",
+      "methodIndex": 213283,
+      "declaringType": "EFT.GlobalEvents.SyncEventFromServer",
+      "method": ".ctor",
+      "signature": "System.Void EFT.GlobalEvents.SyncEventFromServer::.ctor()",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Protected SyncEventFromServer constructor has no additional work.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/SyncEventFromServer.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x6C2000",
+          "endExclusive": "0x1806C2003",
+          "sha256": "b6cbececf1b07e74f37d57710c68c31f0b92cb08d51093252b321b07542e177b",
+          "ownerEntryVA": "0x1806C2000"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000010",
+      "methodIndex": 213284,
+      "declaringType": "EFT.GlobalEvents.CommonEventData",
+      "method": "get_IsUpdated",
+      "signature": "System.Boolean EFT.GlobalEvents.CommonEventData::get_IsUpdated()",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Read IsUpdated backing bool field at +0x10.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/CommonEventData.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x805030",
+          "endExclusive": "0x180805035",
+          "sha256": "0c9a9058ca329de094f9781a80b2a824d55ef3a30ee752602cd90653f00b832c",
+          "ownerEntryVA": "0x180805030"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000011",
+      "methodIndex": 213285,
+      "declaringType": "EFT.GlobalEvents.CommonEventData",
+      "method": "set_IsUpdated",
+      "signature": "System.Void EFT.GlobalEvents.CommonEventData::set_IsUpdated(System.Boolean)",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Write IsUpdated backing bool field at +0x10.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/CommonEventData.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x805040",
+          "endExclusive": "0x180805044",
+          "sha256": "58fe1e82336f83a497f332af7b8969520db58aa636e1f67822bb1e7699c22b3a",
+          "ownerEntryVA": "0x180805040"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000012",
+      "methodIndex": 213286,
+      "declaringType": "EFT.GlobalEvents.CommonEventData",
+      "method": "get_Outgoing",
+      "signature": "System.Type EFT.GlobalEvents.CommonEventData::get_Outgoing()",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Return typeof(ISyncFromClientEvent), with no runtime-role flag.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/CommonEventData.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x44250D0",
+          "endExclusive": "0x18442514D",
+          "sha256": "f935b13c0c0f3481aaef4a3a5b4fdbc1ffd3dbb7a156b45fb6468f82b7b5b098",
+          "ownerEntryVA": "0x1844250D0"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000013",
+      "methodIndex": 213287,
+      "declaringType": "EFT.GlobalEvents.CommonEventData",
+      "method": "get_Incoming",
+      "signature": "System.Type EFT.GlobalEvents.CommonEventData::get_Incoming()",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Return typeof(ISyncFromServerEvent), with no runtime-role flag.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/CommonEventData.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x4425150",
+          "endExclusive": "0x1844251CD",
+          "sha256": "91623a6b1f2ec19158a29ca29d616a206b3cbb5eacf77b7fb6b556e3c208909f",
+          "ownerEntryVA": "0x184425150"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000014",
+      "methodIndex": 213288,
+      "declaringType": "EFT.GlobalEvents.CommonEventData",
+      "method": ".ctor",
+      "signature": "System.Void EFT.GlobalEvents.CommonEventData::.ctor()",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Construct six dictionaries, then scan every loaded assembly.GetTypes; register each concrete IEvent class. Reflection, constructor and registration failures propagate.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/CommonEventData.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x44251D0",
+          "endExclusive": "0x184425549",
+          "sha256": "6ad04d8d7e6aaef962897ecf6460eb5597c0188787d95dd7e4a60e87e1f5e868",
+          "ownerEntryVA": "0x1844251D0"
+        },
+        {
+          "rva": "0x4425549",
+          "endExclusive": "0x1844256EE",
+          "sha256": "6c0d17e7cf5fb32b7f748d1a1e953f40408cc43f6714003c085be464bb043b74",
+          "ownerEntryVA": "0x1844251D0"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000015",
+      "methodIndex": 213289,
+      "declaringType": "EFT.GlobalEvents.CommonEventData",
+      "method": "Add",
+      "signature": "System.Void EFT.GlobalEvents.CommonEventData::Add()",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Generic Add<T> delegates to Add(typeof(T)); constraint IEvent.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/CommonEventData.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x2AA4200",
+          "endExclusive": "0x182AA4284",
+          "sha256": "34454a6e161a056cd93813df3ebaab5e2644e012282f415afcbf27a3e296181b",
+          "ownerEntryVA": "0x182AA4200"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000016",
+      "methodIndex": 213290,
+      "declaringType": "EFT.GlobalEvents.CommonEventData",
+      "method": "Add",
+      "signature": "System.Void EFT.GlobalEvents.CommonEventData::Add(System.Type)",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Create twenty-entry pool through Activator closure if missing; register first short name; return for interface/value type; derive id using Type.Name.GetHashCode and first-wins outgoing type/incoming id maps. No Reset callbacks.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/CommonEventData.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x44256F0",
+          "endExclusive": "0x1844257FD",
+          "sha256": "98faf04cfb528bb2b0e2651b6a0d30fd182e806eb580e0bf36a4b78fe9891972",
+          "ownerEntryVA": "0x1844256F0"
+        },
+        {
+          "rva": "0x44257FD",
+          "endExclusive": "0x184425C88",
+          "sha256": "7de17be6f546a0bd7d952a742401adafb0fcffdbed620d0f0148ce14a5f9fa64",
+          "ownerEntryVA": "0x1844256F0"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000017",
+      "methodIndex": 213291,
+      "declaringType": "EFT.GlobalEvents.CommonEventData",
+      "method": "Create",
+      "signature": "T EFT.GlobalEvents.CommonEventData::Create()",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Withdraw typed BaseEvent, store current ID first, then increment int32 counter with unchecked wrap. Null result fails before counter increment.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/CommonEventData.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x2AA4290",
+          "endExclusive": "0x182AA4378",
+          "sha256": "299d4e33cc6eee4cd677dffee24dbb3a2e6ccf1fcd65611153e94dbe06d50566",
+          "ownerEntryVA": "0x182AA4290"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000018",
+      "methodIndex": 213292,
+      "declaringType": "EFT.GlobalEvents.CommonEventData",
+      "method": "Create",
+      "signature": "EFT.GlobalEvents.IEvent EFT.GlobalEvents.CommonEventData::Create(System.Type)",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Register missing Type pool, then Withdraw; no ID assignment or Reset.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/CommonEventData.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x4425C90",
+          "endExclusive": "0x184425DA2",
+          "sha256": "1a3e6b53934e196b9e5f65d35df6d38d6a592eb6fe1579510a7a1d94a3daa405",
+          "ownerEntryVA": "0x184425C90"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000019",
+      "methodIndex": 213293,
+      "declaringType": "EFT.GlobalEvents.CommonEventData",
+      "method": "Dispatch",
+      "signature": "System.Void EFT.GlobalEvents.CommonEventData::Dispatch(System.Collections.Generic.Dictionary`2<System.String,System.Object>)",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Read Event key with TryGetValue then Convert.ToString; log exact error prefix for unknown short name, otherwise private-create, ParseParams and pending-dispatch. No BaseEvent.Invoke or public ID increment.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/CommonEventData.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x4425DB0",
+          "endExclusive": "0x18442602C",
+          "sha256": "1789dd8ae54e372097000ca615f5cff92597d6b7aae681356b7d4edebfababb2",
+          "ownerEntryVA": "0x184425DB0"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x0600001A",
+      "methodIndex": 213294,
+      "declaringType": "EFT.GlobalEvents.CommonEventData",
+      "method": "Dispatch",
+      "signature": "System.Void EFT.GlobalEvents.CommonEventData::Dispatch(T)",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Generic Dispatch uses typeof(T), boxing value types, rather than runtime event type.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/CommonEventData.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x2AA4380",
+          "endExclusive": "0x182AA4489",
+          "sha256": "fe718b6e465c8ad3c75f5d0d5376fe81781633dafa4f8195c27015de70bcd8d9",
+          "ownerEntryVA": "0x182AA4380"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x0600001B",
+      "methodIndex": 213295,
+      "declaringType": "EFT.GlobalEvents.CommonEventData",
+      "method": "Dispatch",
+      "signature": "System.Void EFT.GlobalEvents.CommonEventData::Dispatch(System.Type,EFT.GlobalEvents.IEvent)",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Append to pending list; create a new list for missing key or existing null value; no validation or IsUpdated update.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/CommonEventData.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x4426030",
+          "endExclusive": "0x184426235",
+          "sha256": "342182253dc9e3d3ea62b7f97a2340457169bd165c21afc3e0b80bc4ba8de623",
+          "ownerEntryVA": "0x184426030"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x0600001C",
+      "methodIndex": 213296,
+      "declaringType": "EFT.GlobalEvents.CommonEventData",
+      "method": "TryGet",
+      "signature": "System.Boolean EFT.GlobalEvents.CommonEventData::TryGet(System.Collections.Generic.List`1<T>&)",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Typed TryGet delegates using typeof(T).",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/CommonEventData.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x2AA4490",
+          "endExclusive": "0x182AA4533",
+          "sha256": "2676a05d9e56d30d17584644f6aa57e7233a7937ff3784940e696e330653736c",
+          "ownerEntryVA": "0x182AA4490"
+        },
+        {
+          "rva": "0x2AA4540",
+          "endExclusive": "0x182AA45E7",
+          "sha256": "50d119d7616a1ae29071f3575635dced807f3c19cd3b5cb8adc1e7d90a55e922",
+          "ownerEntryVA": "0x182AA4540"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x0600001D",
+      "methodIndex": 213297,
+      "declaringType": "EFT.GlobalEvents.CommonEventData",
+      "method": "TryGet",
+      "signature": "System.Boolean EFT.GlobalEvents.CommonEventData::TryGet(System.String,System.Collections.Generic.List`1<EFT.GlobalEvents.IEvent>&)",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "String TryGet indexes short-name map before typed retrieval; unknown names throw.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/CommonEventData.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x4426240",
+          "endExclusive": "0x1844262CC",
+          "sha256": "7eec56b29075c478b9c51535fae68a38b67365535a53d9ffd9e1fefe11fadcab",
+          "ownerEntryVA": "0x184426240"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x0600001E",
+      "methodIndex": 213298,
+      "declaringType": "EFT.GlobalEvents.CommonEventData",
+      "method": "TryGet",
+      "signature": "System.Boolean EFT.GlobalEvents.CommonEventData::TryGet(System.Type,System.Collections.Generic.List`1<T>&)",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Missing/empty active list yields false/null. Otherwise assign new output list before checked cast-copy, preserving partial output on failure.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/CommonEventData.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x2AA45F0",
+          "endExclusive": "0x182AA49C8",
+          "sha256": "6678f25da3a8bf8e3cc08eb73c68aa7a40b17fcbe29975396910f981c6a338a3",
+          "ownerEntryVA": "0x182AA45F0"
+        },
+        {
+          "rva": "0x2AA49D0",
+          "endExclusive": "0x182AA4F0C",
+          "sha256": "2af06e226ffda33ebfdeffa52f03c7ac130d98863b7f2e39a14b77408252fdee",
+          "ownerEntryVA": "0x182AA49D0"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x0600001F",
+      "methodIndex": 213299,
+      "declaringType": "EFT.GlobalEvents.CommonEventData",
+      "method": "Apply",
+      "signature": "System.Void EFT.GlobalEvents.CommonEventData::Apply()",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "For every pending key, mark IsUpdated before copying nonempty outgoing events; append/copy to active list then null-conditional clear. Keep pending keys and existing update flag.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/CommonEventData.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x44262D0",
+          "endExclusive": "0x1844266AA",
+          "sha256": "2ecdf5c96e59677e94f7c32afa64e104ccf315bf1f1f841759d76ca9c9316e53",
+          "ownerEntryVA": "0x1844262D0"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000020",
+      "methodIndex": 213300,
+      "declaringType": "EFT.GlobalEvents.CommonEventData",
+      "method": "Clear",
+      "signature": "System.Void EFT.GlobalEvents.CommonEventData::Clear()",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Return each active event to the pool keyed by dictionary event type if present, then clear that active list. No Reset or update/id/pending reset.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/CommonEventData.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x44266B0",
+          "endExclusive": "0x184426AB8",
+          "sha256": "75f10890f5577806c14d5ddd677e4b7c1258706b81c99ce74f12d4da299c09b1",
+          "ownerEntryVA": "0x1844266B0"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000021",
+      "methodIndex": 213301,
+      "declaringType": "EFT.GlobalEvents.CommonEventData",
+      "method": "Serialize",
+      "signature": "System.Void EFT.GlobalEvents.CommonEventData::Serialize(BitPacking.IBitWriterStream&,System.Boolean)",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Snapshot outgoing active values using as ISyncEvent; for each write true, actual-runtime-type hash id, then virtual payload; finish false. Full-update argument ignored; ref writer replacement honored; no clearing or flag reset.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/CommonEventData.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x4426AC0",
+          "endExclusive": "0x184427273",
+          "sha256": "cb5605297eae839635d1db3c7209f0a9f8f036aeae800fe74be968f89f200a53",
+          "ownerEntryVA": "0x184426AC0"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000022",
+      "methodIndex": 213302,
+      "declaringType": "EFT.GlobalEvents.CommonEventData",
+      "method": "Deserialize",
+      "signature": "System.Void EFT.GlobalEvents.CommonEventData::Deserialize(BitPacking.IBitReaderStream&,System.Int32)",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Loop bool/int tags, ignore unknown ids without payload skipping; create and deserialize known sync type, then set client origin; call virtual BaseEvent.Invoke when applicable, otherwise receiver Dispatch. Ref-reader replacement honored.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/CommonEventData.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x4427280",
+          "endExclusive": "0x1844275A2",
+          "sha256": "bb596d87ec1d37edfe562b0e4079cff59480fc3b67fe98838491f96c4a3a7651",
+          "ownerEntryVA": "0x184427280"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000023",
+      "methodIndex": 213303,
+      "declaringType": "EFT.GlobalEvents.CommonEventData",
+      "method": "Dispose",
+      "signature": "System.Void EFT.GlobalEvents.CommonEventData::Dispose()",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "For every active object dispose the pool keyed by its actual GetType, clear its list; clear active dictionary; dispose every remaining pool and clear pools. Retain pending/name/id/update state and propagate partial failures.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/CommonEventData.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x44275B0",
+          "endExclusive": "0x184427C3D",
+          "sha256": "44b6f8c6f46d7a84a6003c4eca52d911e9829b078be7dfbbbb419112cfc2636e",
+          "ownerEntryVA": "0x1844275B0"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000024",
+      "methodIndex": 213304,
+      "declaringType": "EFT.GlobalEvents.CommonEventData/<>c__DisplayClass18_0",
+      "method": ".ctor",
+      "signature": "System.Void EFT.GlobalEvents.CommonEventData/<>c__DisplayClass18_0::.ctor()",
+      "status": "managed-verified",
+      "implementationKind": "compiler-generated-pattern",
+      "behavior": "Empty generated Add capture constructor.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/CommonEventData.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x6C2000",
+          "endExclusive": "0x1806C2003",
+          "sha256": "b6cbececf1b07e74f37d57710c68c31f0b92cb08d51093252b321b07542e177b",
+          "ownerEntryVA": "0x1806C2000"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000025",
+      "methodIndex": 213305,
+      "declaringType": "EFT.GlobalEvents.CommonEventData/<>c__DisplayClass18_0",
+      "method": "<Add>b__0",
+      "signature": "EFT.GlobalEvents.IEvent EFT.GlobalEvents.CommonEventData/<>c__DisplayClass18_0::<Add>b__0()",
+      "status": "managed-verified",
+      "implementationKind": "compiler-generated-pattern",
+      "behavior": "Activator.CreateInstance(captured Type) then checked cast to IEvent.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/CommonEventData.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x4427C40",
+          "endExclusive": "0x184427CB5",
+          "sha256": "5286143e9c10722c30b1565d36ac6391f996d1749e23135a9bb2c5d03c0e9a68",
+          "ownerEntryVA": "0x184427C40"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000026",
+      "methodIndex": 213306,
+      "declaringType": "EFT.GlobalEvents.GlobalEventsController",
+      "method": "get_Instance",
+      "signature": "EFT.GlobalEvents.GlobalEventsController EFT.GlobalEvents.GlobalEventsController::get_Instance()",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Lazily create static controller; does not Initialize it.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/GlobalEventsController.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x4427CC0",
+          "endExclusive": "0x184427CFD",
+          "sha256": "a7fb751d5ddccb89687a91dd96b498277bb9b85491d8f61fafb33a1901feccae",
+          "ownerEntryVA": "0x184427CC0"
+        },
+        {
+          "rva": "0x4427DDF",
+          "endExclusive": "0x184427E3F",
+          "sha256": "949b6b273c3aeadd4bdcec61a931460b541f7e62e305fd109b061b00eda40ae0",
+          "ownerEntryVA": "0x184427CC0"
+        },
+        {
+          "rva": "0x4427CFD",
+          "endExclusive": "0x184427D78",
+          "sha256": "87db5bafa35c2573618a2630a5746777c770a76ad1577ab78c9c40d410c4c4df",
+          "ownerEntryVA": "0x184427CC0"
+        },
+        {
+          "rva": "0x4427D78",
+          "endExclusive": "0x184427DDF",
+          "sha256": "4897c173d7ea537fdb0644df2dd10ab88ef05e23d69171b5c6aac7ce12547a19",
+          "ownerEntryVA": "0x184427CC0"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000027",
+      "methodIndex": 213307,
+      "declaringType": "EFT.GlobalEvents.GlobalEventsController",
+      "method": "add_OnEventInvoked",
+      "signature": "System.Void EFT.GlobalEvents.GlobalEventsController::add_OnEventInvoked(System.Action`1<EFT.GlobalEvents.BaseEvent>)",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Atomic compare/exchange delegate-combine loop for static OnEventInvoked.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/GlobalEventsController.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x4427E40",
+          "endExclusive": "0x184427F71",
+          "sha256": "77a088132dd41bc8cbff687d1b6c72ddeccc2d15c3d0377626518e95517025ce",
+          "ownerEntryVA": "0x184427E40"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000028",
+      "methodIndex": 213308,
+      "declaringType": "EFT.GlobalEvents.GlobalEventsController",
+      "method": "remove_OnEventInvoked",
+      "signature": "System.Void EFT.GlobalEvents.GlobalEventsController::remove_OnEventInvoked(System.Action`1<EFT.GlobalEvents.BaseEvent>)",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Atomic compare/exchange delegate-remove loop for static OnEventInvoked.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/GlobalEventsController.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x4427F80",
+          "endExclusive": "0x1844280B1",
+          "sha256": "b5804c8ef34348554c9a94e0768e505a9f0598edfa2a92d380f3b81b4cf526fd",
+          "ownerEntryVA": "0x184427F80"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000029",
+      "methodIndex": 213309,
+      "declaringType": "EFT.GlobalEvents.GlobalEventsController",
+      "method": "Initialize",
+      "signature": "System.Void EFT.GlobalEvents.GlobalEventsController::Initialize()",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "If receiver already initialized return; CreateData<CommonEventData>(ApplicationLifecycle=0); subscribe static _instance.OnBaseEventInvoked, not receiver method; then mark receiver initialized. Propagate failures.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/GlobalEventsController.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x44280C0",
+          "endExclusive": "0x184428128",
+          "sha256": "84add2ce465f78a558a5e45160667529a2e75fa6c4919b9c44ac6f536600fa33",
+          "ownerEntryVA": "0x1844280C0"
+        },
+        {
+          "rva": "0x442828F",
+          "endExclusive": "0x184428296",
+          "sha256": "56fb5be530e2cb204fed3ab9f0b3a13a8523a0c8006735ca992c3da0ded6f23c",
+          "ownerEntryVA": "0x1844280C0"
+        },
+        {
+          "rva": "0x4428128",
+          "endExclusive": "0x18442828F",
+          "sha256": "56b70d3c718b8fbee64c882c52422d547bb684f5782ebae2223355c8f002a8b7",
+          "ownerEntryVA": "0x1844280C0"
+        },
+        {
+          "rva": "0x4428296",
+          "endExclusive": "0x1844282A2",
+          "sha256": "30e03972c7c0ba457d796684f5c56ff4b7c9192588fa5244d99eeb341e14ca8d",
+          "ownerEntryVA": "0x1844280C0"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x0600002A",
+      "methodIndex": 213310,
+      "declaringType": "EFT.GlobalEvents.GlobalEventsController",
+      "method": "OnBaseEventInvoked",
+      "signature": "System.Void EFT.GlobalEvents.GlobalEventsController::OnBaseEventInvoked(System.Type,EFT.GlobalEvents.BaseEvent)",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Notify global OnEventInvoked first, then exact-type callbacks in reverse index order from initial Count-1; mutations affect later indexing, and exceptions stop delivery.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/GlobalEventsController.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x44282B0",
+          "endExclusive": "0x184428402",
+          "sha256": "9b14dc618dd4d0245812239d314d3f09e33dcc5e5fd1a256c19ad89780394e3c",
+          "ownerEntryVA": "0x1844282B0"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x0600002B",
+      "methodIndex": 213311,
+      "declaringType": "EFT.GlobalEvents.GlobalEventsController",
+      "method": "CreateCommonEvent",
+      "signature": "T EFT.GlobalEvents.GlobalEventsController::CreateCommonEvent()",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Get CommonEventData then Create<T>; no singleton initialization.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/GlobalEventsController.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x2B72B40",
+          "endExclusive": "0x182B72BCF",
+          "sha256": "5e46449f331a49c2ce113bd9d6d16d791373dd838d203955564d66ec9276ca03",
+          "ownerEntryVA": "0x182B72B40"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x0600002C",
+      "methodIndex": 213312,
+      "declaringType": "EFT.GlobalEvents.GlobalEventsController",
+      "method": "CreateEvent",
+      "signature": "T EFT.GlobalEvents.GlobalEventsController::CreateEvent()",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Static Get CommonEventData then Create<T>; no singleton initialization.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/GlobalEventsController.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x2B72BD0",
+          "endExclusive": "0x182B72C5F",
+          "sha256": "c2786354b99759369098705cdf36b7549a4bf0bd53d7c0ed89a6d9618694ab6b",
+          "ownerEntryVA": "0x182B72BD0"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x0600002D",
+      "methodIndex": 213313,
+      "declaringType": "EFT.GlobalEvents.GlobalEventsController",
+      "method": "TryGetEvents",
+      "signature": "System.Boolean EFT.GlobalEvents.GlobalEventsController::TryGetEvents(System.Collections.Generic.List`1<T>&)",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Static Get CommonEventData then typed TryGet.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/GlobalEventsController.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x2B730D0",
+          "endExclusive": "0x182B731F0",
+          "sha256": "fce677e21eb15ed7d100f6169f1d480f7b96a87bd5e8780a8c6cb3eb285d55ed",
+          "ownerEntryVA": "0x182B730D0"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x0600002E",
+      "methodIndex": 213314,
+      "declaringType": "EFT.GlobalEvents.GlobalEventsController",
+      "method": "TryGetEvents",
+      "signature": "System.Boolean EFT.GlobalEvents.GlobalEventsController::TryGetEvents(System.String,System.Collections.Generic.List`1<EFT.GlobalEvents.IEvent>&)",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Static Get CommonEventData then string TryGet.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/GlobalEventsController.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x4428410",
+          "endExclusive": "0x184428501",
+          "sha256": "e5d3fbf3492c010b472f62298c6510267f5f6fbea5a01e22ebba9d6a8ed5fb9d",
+          "ownerEntryVA": "0x184428410"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x0600002F",
+      "methodIndex": 213315,
+      "declaringType": "EFT.GlobalEvents.GlobalEventsController",
+      "method": "CreateEvent",
+      "signature": "G EFT.GlobalEvents.GlobalEventsController::CreateEvent()",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Get data-container type T then Create<G>, retaining both original generic constraints.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/GlobalEventsController.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x2B72C60",
+          "endExclusive": "0x182B72CD8",
+          "sha256": "1fd4a37f812c1b2d44a576acb07774c3688dbd58fd9786e7d8e7a6751c79be67",
+          "ownerEntryVA": "0x182B72C60"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000030",
+      "methodIndex": 213316,
+      "declaringType": "EFT.GlobalEvents.GlobalEventsController",
+      "method": "SubscribeOnEvent",
+      "signature": "System.Action EFT.GlobalEvents.GlobalEventsController::SubscribeOnEvent(System.Action`1<T>)",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Create exact-type list if missing; add typed-cast callback closure; return removal closure. No null guard, deduplication or once-only unsubscribe state.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/GlobalEventsController.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x2B72CE0",
+          "endExclusive": "0x182B730CF",
+          "sha256": "ee9bbd2e1a5883733c3556da74ccb9f98258fcf93af8cbb066257e73bd4d8cb8",
+          "ownerEntryVA": "0x182B72CE0"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000031",
+      "methodIndex": 213317,
+      "declaringType": "EFT.GlobalEvents.GlobalEventsController",
+      "method": "ApplyEvents",
+      "signature": "System.Void EFT.GlobalEvents.GlobalEventsController::ApplyEvents()",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Get CommonEventData then Apply.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/GlobalEventsController.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x4428510",
+          "endExclusive": "0x184428588",
+          "sha256": "ff2271ffffca64889ed38b0ed9f4393eff89265f626f95fe4548f423c8f5108f",
+          "ownerEntryVA": "0x184428510"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000032",
+      "methodIndex": 213318,
+      "declaringType": "EFT.GlobalEvents.GlobalEventsController",
+      "method": "ClearEvents",
+      "signature": "System.Void EFT.GlobalEvents.GlobalEventsController::ClearEvents()",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Get CommonEventData then Clear.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/GlobalEventsController.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x4428590",
+          "endExclusive": "0x184428608",
+          "sha256": "037d9f4a806e1b6762231f31837b296f64a3108873f4097fad73a2b26a410d5f",
+          "ownerEntryVA": "0x184428590"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000033",
+      "methodIndex": 213319,
+      "declaringType": "EFT.GlobalEvents.GlobalEventsController",
+      "method": ".ctor",
+      "signature": "System.Void EFT.GlobalEvents.GlobalEventsController::.ctor()",
+      "status": "managed-verified",
+      "implementationKind": "reviewed-concrete-method",
+      "behavior": "Initialize callback dictionary; no initialization or singleton assignment.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/GlobalEventsController.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x4428610",
+          "endExclusive": "0x1844286CC",
+          "sha256": "1bbf3818933bb26de25d9c7478d83c65c5778f199707c97fca48988a4e481a39",
+          "ownerEntryVA": "0x184428610"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000034",
+      "methodIndex": 213320,
+      "declaringType": "EFT.GlobalEvents.GlobalEventsController/<>c__DisplayClass15_0`1",
+      "method": ".ctor",
+      "signature": "System.Void EFT.GlobalEvents.GlobalEventsController/<>c__DisplayClass15_0`1::.ctor()",
+      "status": "managed-verified",
+      "implementationKind": "compiler-generated-pattern",
+      "behavior": "Empty generated subscription capture constructor.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/GlobalEventsController.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x6C2000",
+          "endExclusive": "0x1806C2003",
+          "sha256": "b6cbececf1b07e74f37d57710c68c31f0b92cb08d51093252b321b07542e177b",
+          "ownerEntryVA": "0x1806C2000"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000035",
+      "methodIndex": 213321,
+      "declaringType": "EFT.GlobalEvents.GlobalEventsController/<>c__DisplayClass15_0`1",
+      "method": "<SubscribeOnEvent>b__0",
+      "signature": "System.Void EFT.GlobalEvents.GlobalEventsController/<>c__DisplayClass15_0`1::<SubscribeOnEvent>b__0(EFT.GlobalEvents.BaseEvent)",
+      "status": "managed-verified",
+      "implementationKind": "compiler-generated-pattern",
+      "behavior": "Checked cast BaseEvent to captured generic T then invoke captured callback.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/GlobalEventsController.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x2D9BB00",
+          "endExclusive": "0x182D9BB1A",
+          "sha256": "1c299f8e6af69ec46c939809fa91c9847b998338c5c37a0621a07530cabf45f6",
+          "ownerEntryVA": "0x182D9BB00"
+        },
+        {
+          "rva": "0x2D9BB78",
+          "endExclusive": "0x182D9BB7E",
+          "sha256": "b543e89a68a9008216cafd9d7a6d8319623a1c5e9ac803fac1e4af13d4b3e7ca",
+          "ownerEntryVA": "0x182D9BB00"
+        },
+        {
+          "rva": "0x2D9BB1A",
+          "endExclusive": "0x182D9BB78",
+          "sha256": "1075250ab37a3eba3dbcfcc14e01639ca664b5eae3218ddd02b95d42d480ab4a",
+          "ownerEntryVA": "0x182D9BB00"
+        },
+        {
+          "rva": "0x2D9BB7E",
+          "endExclusive": "0x182D9BB8A",
+          "sha256": "8c32e0632cfc7aa7d35984f653850f4a5b28bb8c183ff8bdff6006924ac0db0b",
+          "ownerEntryVA": "0x182D9BB00"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000036",
+      "methodIndex": 213322,
+      "declaringType": "EFT.GlobalEvents.GlobalEventsController/<>c__DisplayClass15_0`1",
+      "method": "<SubscribeOnEvent>b__1",
+      "signature": "System.Void EFT.GlobalEvents.GlobalEventsController/<>c__DisplayClass15_0`1::<SubscribeOnEvent>b__1()",
+      "status": "managed-verified",
+      "implementationKind": "compiler-generated-pattern",
+      "behavior": "Look up controller dictionary by captured type then Remove captured callback; discard bool result.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/GlobalEventsController.cs",
+      "nativeBodies": [
+        {
+          "rva": "0x2D9BB90",
+          "endExclusive": "0x182D9BC10",
+          "sha256": "24d7562889a5bd4c966d8b0c176a5cdc75a5f5dd7399f6faabf7271e91348d86",
+          "ownerEntryVA": "0x182D9BB90"
+        }
+      ]
+    },
+    {
+      "originalToken": "0x06000037",
+      "methodIndex": 213323,
+      "declaringType": "EFT.GlobalEvents.IEvent",
+      "method": "Reset",
+      "signature": "System.Void EFT.GlobalEvents.IEvent::Reset()",
+      "status": "abstract-declaration",
+      "implementationKind": "abstract-or-interface",
+      "behavior": "IEvent Reset interface declaration.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/IEvent.cs",
+      "nativeBodies": []
+    },
+    {
+      "originalToken": "0x06000038",
+      "methodIndex": 213324,
+      "declaringType": "EFT.GlobalEvents.IEvent",
+      "method": "ParseParams",
+      "signature": "System.Void EFT.GlobalEvents.IEvent::ParseParams(System.Collections.Generic.Dictionary`2<System.String,System.Object>)",
+      "status": "abstract-declaration",
+      "implementationKind": "abstract-or-interface",
+      "behavior": "IEvent ParseParams interface declaration.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/IEvent.cs",
+      "nativeBodies": []
+    },
+    {
+      "originalToken": "0x06000039",
+      "methodIndex": 213325,
+      "declaringType": "EFT.GlobalEvents.ISyncFromClientEvent",
+      "method": "get_OriginPlayerRaidId",
+      "signature": "System.Int32 EFT.GlobalEvents.ISyncFromClientEvent::get_OriginPlayerRaidId()",
+      "status": "abstract-declaration",
+      "implementationKind": "abstract-or-interface",
+      "behavior": "ISyncFromClientEvent origin getter declaration.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/ISyncFromClientEvent.cs",
+      "nativeBodies": []
+    },
+    {
+      "originalToken": "0x0600003A",
+      "methodIndex": 213326,
+      "declaringType": "EFT.GlobalEvents.ISyncFromClientEvent",
+      "method": "set_OriginPlayerRaidId",
+      "signature": "System.Void EFT.GlobalEvents.ISyncFromClientEvent::set_OriginPlayerRaidId(System.Int32)",
+      "status": "abstract-declaration",
+      "implementationKind": "abstract-or-interface",
+      "behavior": "ISyncFromClientEvent origin setter declaration.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/ISyncFromClientEvent.cs",
+      "nativeBodies": []
+    },
+    {
+      "originalToken": "0x0600003B",
+      "methodIndex": 213327,
+      "declaringType": "EFT.GlobalEvents.ISyncEvent",
+      "method": "Serialize",
+      "signature": "System.Void EFT.GlobalEvents.ISyncEvent::Serialize(BitPacking.IBitWriterStream&)",
+      "status": "abstract-declaration",
+      "implementationKind": "abstract-or-interface",
+      "behavior": "ISyncEvent ref-writer serialization declaration.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/ISyncEvent.cs",
+      "nativeBodies": []
+    },
+    {
+      "originalToken": "0x0600003C",
+      "methodIndex": 213328,
+      "declaringType": "EFT.GlobalEvents.ISyncEvent",
+      "method": "Deserialize",
+      "signature": "System.Void EFT.GlobalEvents.ISyncEvent::Deserialize(BitPacking.IBitReaderStream&)",
+      "status": "abstract-declaration",
+      "implementationKind": "abstract-or-interface",
+      "behavior": "ISyncEvent ref-reader deserialization declaration.",
+      "source": "src/GlobalEvents/EFT/GlobalEvents/ISyncEvent.cs",
+      "nativeBodies": []
+    }
+  ],
+  "nativeInstructionFindings": [
+    {
+      "originalToken": "0x06000017",
+      "finding": "Returned-object null failure precedes counter read; event ID field store precedes counter increment.",
+      "instructions": [
+        {
+          "va": "0x182AA4333",
+          "text": "test rbp,rbp"
+        },
+        {
+          "va": "0x182AA4336",
+          "text": "je short 0000000182AA4366h"
+        },
+        {
+          "va": "0x182AA4348",
+          "text": "mov ecx,[rsi+48h]"
+        },
+        {
+          "va": "0x182AA4355",
+          "text": "mov [rax+10h],ecx"
+        },
+        {
+          "va": "0x182AA4358",
+          "text": "inc dword ptr [rsi+48h]"
+        }
+      ],
+      "regression": "Public null Dispatch/Apply/Clear poisons the pool; null withdrawal must leave the next ID unconsumed."
+    }
+  ],
+  "coverage": {
+    "originalTypeDefinitions": 15,
+    "originalMethodDefinitions": 60,
+    "originalFields": 22,
+    "originalProperties": 6,
+    "originalEvents": 2,
+    "authoredTypes": 10,
+    "compilerGeneratedNamedTypes": 4,
+    "compilerModuleDefinitions": 1,
+    "authoredConcreteMethods": 44,
+    "compilerGeneratedAttributeConstructors": 2,
+    "compilerGeneratedClosureConstructors": 2,
+    "compilerGeneratedClosureMethods": 3,
+    "concreteMethodBodies": 51,
+    "abstractMethods": 9,
+    "unsupportedPlaceholderBodies": 0,
+    "wholeAssemblyImplementationComplete": true,
+    "status": "managed-verified"
+  },
+  "managedVerification": {
+    "status": "passed",
+    "checks": 86,
+    "marker": "GLOBAL_EVENTS_MANAGED_OK checks=86",
+    "log": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\global-events\\final\\managed-verification.log",
+      "bytes": 36,
+      "sha256": "d8cf1ee914e234e3c2129b144102e42a98379d46f462016f94effb76acb5a532"
+    },
+    "buildLog": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\global-events\\final\\managed-build.log",
+      "bytes": 766,
+      "sha256": "0720a986e0f0c189d67aa04832d1a6416c047263cac7f58a3656cf339b70ea87"
+    },
+    "artifactSnapshot": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\global-events\\final\\GlobalEvents.dll",
+      "bytes": 12800,
+      "sha256": "ed7c550c0e210a14c281aa57baf4406f1200e289d0a06b57f01ff2feb4b1bb68"
+    },
+    "scope": "Verifier links actual live recovered GlobalEvents and PoolTools source. Explicit test-only DataProvider/BitPacking/Unity/Json shapes isolate callback and stream interactions; production project separately compiles against reviewed game project APIs and full original external DLL API references.",
+    "cases": [
+      "Pending/active state transitions, copied lists, null events and partial checked-cast output",
+      "Twenty-object pool initialization, FIFO reuse without Reset, int32 ID wrap, null withdrawal field-store-before-counter ordering and disposal state",
+      "JSON missing/unknown key, parse/log/constructor failure propagation",
+      "Global-first reverse callbacks, exact event type, removal/addition/reentrancy and exception ordering",
+      "Singleton getter versus Initialize and static-instance subscription target",
+      "Outgoing snapshot, exact bool/int/payload/terminator trace, ignored full-update argument, callback and stream failures",
+      "Incoming known/unknown tags, origin assignment after payload, virtual Invoke versus direct Dispatch, ref stream replacement",
+      "Return/destructor failures preserve original partially modified containers"
+    ]
+  },
+  "contractComparison": {
+    "status": "matched-logical-declarations",
+    "logicalRecordCount": 105,
+    "assemblyIdentity": "GlobalEvents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "details": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\global-events\\final\\managed-contracts.json",
+      "bytes": 179688,
+      "sha256": "68590540604d28e12647281b5434c7a44e318554291f9fcf1d35016ec804d8f7"
+    },
+    "originalDummyAssembly": {
+      "path": "E:\\SPT 5.0.x\\IL2CPP Dump\\DummyDll\\GlobalEvents.dll",
+      "bytes": 11776,
+      "sha256": "c5765d7cabaa6cabb90999b06bec46655bf59426cb978dff0a0db6b56d6aead6"
+    },
+    "typeFieldsPropertiesEventsMethodOrderSignaturesFlagsConstraintsAttributesParameterNamesDefaults": "matched",
+    "originalTokenBindings": "retained; compiled physical tokens mapped rather than claimed identical",
+    "typeTokenMap": [
+      {
+        "type": "<Module>",
+        "originalToken": "0x02000001",
+        "managedToken": "0x02000001"
+      },
+      {
+        "type": "Microsoft.CodeAnalysis.EmbeddedAttribute",
+        "originalToken": "0x02000002",
+        "managedToken": "0x02000002"
+      },
+      {
+        "type": "System.Runtime.CompilerServices.RefSafetyRulesAttribute",
+        "originalToken": "0x02000003",
+        "managedToken": "0x02000003"
+      },
+      {
+        "type": "EFT.GlobalEvents.BaseEvent",
+        "originalToken": "0x02000004",
+        "managedToken": "0x02000004"
+      },
+      {
+        "type": "EFT.GlobalEvents.SyncEvent",
+        "originalToken": "0x02000005",
+        "managedToken": "0x02000005"
+      },
+      {
+        "type": "EFT.GlobalEvents.SyncEventFromClient",
+        "originalToken": "0x02000006",
+        "managedToken": "0x02000006"
+      },
+      {
+        "type": "EFT.GlobalEvents.SyncEventFromServer",
+        "originalToken": "0x02000007",
+        "managedToken": "0x02000007"
+      },
+      {
+        "type": "EFT.GlobalEvents.CommonEventData",
+        "originalToken": "0x02000008",
+        "managedToken": "0x02000008"
+      },
+      {
+        "type": "EFT.GlobalEvents.CommonEventData/<>c__DisplayClass18_0",
+        "originalToken": "0x02000009",
+        "managedToken": "0x0200000E"
+      },
+      {
+        "type": "EFT.GlobalEvents.GlobalEventsController",
+        "originalToken": "0x0200000A",
+        "managedToken": "0x02000009"
+      },
+      {
+        "type": "EFT.GlobalEvents.GlobalEventsController/<>c__DisplayClass15_0`1",
+        "originalToken": "0x0200000B",
+        "managedToken": "0x0200000F"
+      },
+      {
+        "type": "EFT.GlobalEvents.IEvent",
+        "originalToken": "0x0200000C",
+        "managedToken": "0x0200000A"
+      },
+      {
+        "type": "EFT.GlobalEvents.ISyncFromClientEvent",
+        "originalToken": "0x0200000D",
+        "managedToken": "0x0200000B"
+      },
+      {
+        "type": "EFT.GlobalEvents.ISyncFromServerEvent",
+        "originalToken": "0x0200000E",
+        "managedToken": "0x0200000C"
+      },
+      {
+        "type": "EFT.GlobalEvents.ISyncEvent",
+        "originalToken": "0x0200000F",
+        "managedToken": "0x0200000D"
+      }
+    ],
+    "methodTokenMap": [
+      {
+        "method": "System.Void Microsoft.CodeAnalysis.EmbeddedAttribute::.ctor()",
+        "originalToken": "0x06000001",
+        "managedToken": "0x06000001"
+      },
+      {
+        "method": "System.Void System.Runtime.CompilerServices.RefSafetyRulesAttribute::.ctor(System.Int32)",
+        "originalToken": "0x06000002",
+        "managedToken": "0x06000002"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.BaseEvent::add_InvokeAction(System.Action`2<System.Type,EFT.GlobalEvents.BaseEvent>)",
+        "originalToken": "0x06000003",
+        "managedToken": "0x06000003"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.BaseEvent::remove_InvokeAction(System.Action`2<System.Type,EFT.GlobalEvents.BaseEvent>)",
+        "originalToken": "0x06000004",
+        "managedToken": "0x06000004"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.BaseEvent::Invoke()",
+        "originalToken": "0x06000005",
+        "managedToken": "0x06000005"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.BaseEvent::Reset()",
+        "originalToken": "0x06000006",
+        "managedToken": "0x06000006"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.BaseEvent::ParseParams(System.Collections.Generic.Dictionary`2<System.String,System.Object>)",
+        "originalToken": "0x06000007",
+        "managedToken": "0x06000007"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.BaseEvent::.ctor()",
+        "originalToken": "0x06000008",
+        "managedToken": "0x06000008"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.SyncEvent::Serialize(BitPacking.IBitWriterStream&)",
+        "originalToken": "0x06000009",
+        "managedToken": "0x06000009"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.SyncEvent::Deserialize(BitPacking.IBitReaderStream&)",
+        "originalToken": "0x0600000A",
+        "managedToken": "0x0600000A"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.SyncEvent::.ctor()",
+        "originalToken": "0x0600000B",
+        "managedToken": "0x0600000B"
+      },
+      {
+        "method": "System.Int32 EFT.GlobalEvents.SyncEventFromClient::get_OriginPlayerRaidId()",
+        "originalToken": "0x0600000C",
+        "managedToken": "0x0600000C"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.SyncEventFromClient::set_OriginPlayerRaidId(System.Int32)",
+        "originalToken": "0x0600000D",
+        "managedToken": "0x0600000D"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.SyncEventFromClient::.ctor()",
+        "originalToken": "0x0600000E",
+        "managedToken": "0x0600000E"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.SyncEventFromServer::.ctor()",
+        "originalToken": "0x0600000F",
+        "managedToken": "0x0600000F"
+      },
+      {
+        "method": "System.Boolean EFT.GlobalEvents.CommonEventData::get_IsUpdated()",
+        "originalToken": "0x06000010",
+        "managedToken": "0x06000010"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.CommonEventData::set_IsUpdated(System.Boolean)",
+        "originalToken": "0x06000011",
+        "managedToken": "0x06000011"
+      },
+      {
+        "method": "System.Type EFT.GlobalEvents.CommonEventData::get_Outgoing()",
+        "originalToken": "0x06000012",
+        "managedToken": "0x06000012"
+      },
+      {
+        "method": "System.Type EFT.GlobalEvents.CommonEventData::get_Incoming()",
+        "originalToken": "0x06000013",
+        "managedToken": "0x06000013"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.CommonEventData::.ctor()",
+        "originalToken": "0x06000014",
+        "managedToken": "0x06000014"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.CommonEventData::Add()",
+        "originalToken": "0x06000015",
+        "managedToken": "0x06000015"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.CommonEventData::Add(System.Type)",
+        "originalToken": "0x06000016",
+        "managedToken": "0x06000016"
+      },
+      {
+        "method": "T EFT.GlobalEvents.CommonEventData::Create()",
+        "originalToken": "0x06000017",
+        "managedToken": "0x06000017"
+      },
+      {
+        "method": "EFT.GlobalEvents.IEvent EFT.GlobalEvents.CommonEventData::Create(System.Type)",
+        "originalToken": "0x06000018",
+        "managedToken": "0x06000018"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.CommonEventData::Dispatch(System.Collections.Generic.Dictionary`2<System.String,System.Object>)",
+        "originalToken": "0x06000019",
+        "managedToken": "0x06000019"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.CommonEventData::Dispatch(T)",
+        "originalToken": "0x0600001A",
+        "managedToken": "0x0600001A"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.CommonEventData::Dispatch(System.Type,EFT.GlobalEvents.IEvent)",
+        "originalToken": "0x0600001B",
+        "managedToken": "0x0600001B"
+      },
+      {
+        "method": "System.Boolean EFT.GlobalEvents.CommonEventData::TryGet(System.Collections.Generic.List`1<T>&)",
+        "originalToken": "0x0600001C",
+        "managedToken": "0x0600001C"
+      },
+      {
+        "method": "System.Boolean EFT.GlobalEvents.CommonEventData::TryGet(System.String,System.Collections.Generic.List`1<EFT.GlobalEvents.IEvent>&)",
+        "originalToken": "0x0600001D",
+        "managedToken": "0x0600001D"
+      },
+      {
+        "method": "System.Boolean EFT.GlobalEvents.CommonEventData::TryGet(System.Type,System.Collections.Generic.List`1<T>&)",
+        "originalToken": "0x0600001E",
+        "managedToken": "0x0600001E"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.CommonEventData::Apply()",
+        "originalToken": "0x0600001F",
+        "managedToken": "0x0600001F"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.CommonEventData::Clear()",
+        "originalToken": "0x06000020",
+        "managedToken": "0x06000020"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.CommonEventData::Serialize(BitPacking.IBitWriterStream&,System.Boolean)",
+        "originalToken": "0x06000021",
+        "managedToken": "0x06000021"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.CommonEventData::Deserialize(BitPacking.IBitReaderStream&,System.Int32)",
+        "originalToken": "0x06000022",
+        "managedToken": "0x06000022"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.CommonEventData::Dispose()",
+        "originalToken": "0x06000023",
+        "managedToken": "0x06000023"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.CommonEventData/<>c__DisplayClass18_0::.ctor()",
+        "originalToken": "0x06000024",
+        "managedToken": "0x06000038"
+      },
+      {
+        "method": "EFT.GlobalEvents.IEvent EFT.GlobalEvents.CommonEventData/<>c__DisplayClass18_0::<Add>b__0()",
+        "originalToken": "0x06000025",
+        "managedToken": "0x06000039"
+      },
+      {
+        "method": "EFT.GlobalEvents.GlobalEventsController EFT.GlobalEvents.GlobalEventsController::get_Instance()",
+        "originalToken": "0x06000026",
+        "managedToken": "0x06000024"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.GlobalEventsController::add_OnEventInvoked(System.Action`1<EFT.GlobalEvents.BaseEvent>)",
+        "originalToken": "0x06000027",
+        "managedToken": "0x06000025"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.GlobalEventsController::remove_OnEventInvoked(System.Action`1<EFT.GlobalEvents.BaseEvent>)",
+        "originalToken": "0x06000028",
+        "managedToken": "0x06000026"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.GlobalEventsController::Initialize()",
+        "originalToken": "0x06000029",
+        "managedToken": "0x06000027"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.GlobalEventsController::OnBaseEventInvoked(System.Type,EFT.GlobalEvents.BaseEvent)",
+        "originalToken": "0x0600002A",
+        "managedToken": "0x06000028"
+      },
+      {
+        "method": "T EFT.GlobalEvents.GlobalEventsController::CreateCommonEvent()",
+        "originalToken": "0x0600002B",
+        "managedToken": "0x06000029"
+      },
+      {
+        "method": "T EFT.GlobalEvents.GlobalEventsController::CreateEvent()",
+        "originalToken": "0x0600002C",
+        "managedToken": "0x0600002A"
+      },
+      {
+        "method": "System.Boolean EFT.GlobalEvents.GlobalEventsController::TryGetEvents(System.Collections.Generic.List`1<T>&)",
+        "originalToken": "0x0600002D",
+        "managedToken": "0x0600002B"
+      },
+      {
+        "method": "System.Boolean EFT.GlobalEvents.GlobalEventsController::TryGetEvents(System.String,System.Collections.Generic.List`1<EFT.GlobalEvents.IEvent>&)",
+        "originalToken": "0x0600002E",
+        "managedToken": "0x0600002C"
+      },
+      {
+        "method": "G EFT.GlobalEvents.GlobalEventsController::CreateEvent()",
+        "originalToken": "0x0600002F",
+        "managedToken": "0x0600002D"
+      },
+      {
+        "method": "System.Action EFT.GlobalEvents.GlobalEventsController::SubscribeOnEvent(System.Action`1<T>)",
+        "originalToken": "0x06000030",
+        "managedToken": "0x0600002E"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.GlobalEventsController::ApplyEvents()",
+        "originalToken": "0x06000031",
+        "managedToken": "0x0600002F"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.GlobalEventsController::ClearEvents()",
+        "originalToken": "0x06000032",
+        "managedToken": "0x06000030"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.GlobalEventsController::.ctor()",
+        "originalToken": "0x06000033",
+        "managedToken": "0x06000031"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.GlobalEventsController/<>c__DisplayClass15_0`1::.ctor()",
+        "originalToken": "0x06000034",
+        "managedToken": "0x0600003A"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.GlobalEventsController/<>c__DisplayClass15_0`1::<SubscribeOnEvent>b__0(EFT.GlobalEvents.BaseEvent)",
+        "originalToken": "0x06000035",
+        "managedToken": "0x0600003B"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.GlobalEventsController/<>c__DisplayClass15_0`1::<SubscribeOnEvent>b__1()",
+        "originalToken": "0x06000036",
+        "managedToken": "0x0600003C"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.IEvent::Reset()",
+        "originalToken": "0x06000037",
+        "managedToken": "0x06000032"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.IEvent::ParseParams(System.Collections.Generic.Dictionary`2<System.String,System.Object>)",
+        "originalToken": "0x06000038",
+        "managedToken": "0x06000033"
+      },
+      {
+        "method": "System.Int32 EFT.GlobalEvents.ISyncFromClientEvent::get_OriginPlayerRaidId()",
+        "originalToken": "0x06000039",
+        "managedToken": "0x06000034"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.ISyncFromClientEvent::set_OriginPlayerRaidId(System.Int32)",
+        "originalToken": "0x0600003A",
+        "managedToken": "0x06000035"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.ISyncEvent::Serialize(BitPacking.IBitWriterStream&)",
+        "originalToken": "0x0600003B",
+        "managedToken": "0x06000036"
+      },
+      {
+        "method": "System.Void EFT.GlobalEvents.ISyncEvent::Deserialize(BitPacking.IBitReaderStream&)",
+        "originalToken": "0x0600003C",
+        "managedToken": "0x06000037"
+      }
+    ],
+    "originalNativeDependencyNames": [
+      "BitPacking",
+      "NewAssembly",
+      "Newtonsoft.Json",
+      "PoolTools",
+      "UnityEngine.CoreModule"
+    ],
+    "managedReferences": [
+      "netstandard, Version=2.1.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51",
+      "BitPacking, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "NewAssembly, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "PoolTools, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    ],
+    "originalDummyReferences": [
+      "Il2CppDummyDll, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "NewAssembly, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "BitPacking, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "PoolTools, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=null"
+    ],
+    "dummySyntheticHelperExcluded": true,
+    "originalDummyAssemblyAttributes": [],
+    "managedCompilerAssemblyAttributes": [
+      "System.Void System.Diagnostics.DebuggableAttribute::.ctor(System.Diagnostics.DebuggableAttribute/DebuggingModes):AQACAAAAAAA=",
+      "System.Void System.Runtime.CompilerServices.CompilationRelaxationsAttribute::.ctor(System.Int32):AQAIAAAAAAA=",
+      "System.Void System.Runtime.CompilerServices.RuntimeCompatibilityAttribute::.ctor():AQABAFQCFldyYXBOb25FeGNlcHRpb25UaHJvd3MB"
+    ],
+    "frameworkProfile": "SDK netstandard2.1 represents original mscorlib profile; byte-identical framework identity is not claimed.",
+    "compilerParameterNames": "Original stripped compiler-helper parameter names are excluded; business and closure parameter names match.",
+    "physicalTokens": "Current Roslyn appends closure metadata definitions; token equality is excluded only after matching complete logical declarations. Native original token-to-body bindings remain unchanged.",
+    "assemblyAttributes": "DummyDll omits assembly compiler attributes. Reconstructed CLR compiler attributes are recorded, not attributed to original native metadata."
+  },
+  "independentReview": {
+    "status": "passed-after-one-correction",
+    "reviewers": [
+      "registration_feasibility",
+      "metadata_reader"
+    ],
+    "reviewedBehavior": [
+      "Add Type guards/maps and runtime Name hash",
+      "Apply/Clear transfer and failure order",
+      "Create null withdrawal and ID field-store/counter order",
+      "Controller callback and unsubscribe reentrancy",
+      "Serialize snapshot and stream failure order",
+      "Deserialize tags/origin/virtual dispatch/ref replacement",
+      "Dispose retained state and Initialize static delegate target"
+    ],
+    "resolvedFinding": "Create<T> originally consumed ID before a null object field-store failure. Live source now stores first, then increments; public null-poisoned-pool regression passes.",
+    "nativeEvidenceSha256": "dd9f521e8ee2e73c4522887f9f03d6af3ee24961b04aaa32f8bd288e96e3d4bf"
+  },
+  "executionBoundary": {
+    "originalGameExecuted": false,
+    "originalNativeCodeExecuted": false,
+    "unityEditorLaunched": false,
+    "externalDummyBodiesExecuted": false,
+    "gameOrNativeBuildRun": false,
+    "reconstructedManagedSourceExecuted": true
+  },
+  "limitations": [
+    "Original runtime behavior was not observed; native semantics are inferred from complete bounded method bodies, metadata, direct/generic registrations and interface slots.",
+    "Test dependency fixtures are explicit behavioral interaction shapes, not recovered implementations of external DLLs or the full DataProvider.",
+    "String.GetHashCode wire IDs and reflection enumeration order are supplied by the runtime; modern managed tests do not certify original-runtime wire hash values or process load order.",
+    "Original physical source filenames, compiler inputs, method/type token ordering, native addresses and thread scheduling are not reconstructed.",
+    "No added synchronization, validation, recovery on callback failure or disposal guard is introduced. No actual game compatibility or deployment is claimed."
+  ],
+  "formatRevision": {
+    "kind": "format-only-current-proof-refresh",
+    "journal": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\formatting\\20261208-075712-4a54265e\\formatting.json",
+      "sha256": "eecddbb13838c90b5053d509f2f162aaa30501cf93148260286bb06032a7a5bd",
+      "sizeBytes": 4482494
+    },
+    "previousReport": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\global-events-recovery\\d7b6ed192a16bb2e2eabb37421f59495b000909c06737d3f74ea9d338597887e\\report.json",
+      "sha256": "d7b6ed192a16bb2e2eabb37421f59495b000909c06737d3f74ea9d338597887e",
+      "sizeBytes": 80471
+    },
+    "previousReportOriginalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\global-events-recovery.json",
+    "sourceInputChanges": [
+      {
+        "path": "src/GlobalEvents/EFT/GlobalEvents/BaseEvent.cs",
+        "before": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\BaseEvent.cs",
+          "bytes": 534,
+          "sha256": "53f3793651bc65fbb1cb8e3a31eb688cc815f6c4d02f6fa8e3d6dad376f59dc9"
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\BaseEvent.cs",
+          "sha256": "247ebecb5b7e5dae88cc91b6301a83538845d8c7f6dd5b35104d888de9bb09e8",
+          "sizeBytes": 537
+        },
+        "formatVerification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "src/GlobalEvents/EFT/GlobalEvents/CommonEventData.cs",
+        "before": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\CommonEventData.cs",
+          "bytes": 6955,
+          "sha256": "e7039ea17e43f4fa06cbedd2499a6df08eae177b4ca976eaaf488e279dae2876"
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\CommonEventData.cs",
+          "sha256": "823b919a57d30fc24fc27167e42009d0ca463bef677aa1336d7a18325127e626",
+          "sizeBytes": 6820
+        },
+        "formatVerification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "src/GlobalEvents/EFT/GlobalEvents/GlobalEventsController.cs",
+        "before": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\GlobalEventsController.cs",
+          "bytes": 2478,
+          "sha256": "5d2b88dae424b3e2c53f6e53c8903a4c39b14b53191c8df0396f2b56158c1e55"
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\GlobalEventsController.cs",
+          "sha256": "49b0eb5d3aa128de94b65192c273dd61e94b0cc60a8114fa712012f1ecfe0c09",
+          "sizeBytes": 2540
+        },
+        "formatVerification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "src/GlobalEvents/EFT/GlobalEvents/IEvent.cs",
+        "before": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\IEvent.cs",
+          "bytes": 163,
+          "sha256": "4b4931d003617e533cfa4d6c02a35d54222a4e2520dd4ad607da692657223703"
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\IEvent.cs",
+          "sha256": "4602b2b0b759f30e84b07d84ce906afcfd90fbceda515bb0e4c853b323e1a0ce",
+          "sizeBytes": 165
+        },
+        "formatVerification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "src/GlobalEvents/EFT/GlobalEvents/ISyncEvent.cs",
+        "before": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\ISyncEvent.cs",
+          "bytes": 199,
+          "sha256": "8592f25a3a8ee4974ad50dfa3dec2f0d934d5f82a1f5831d1325d9e070d9e9c0"
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\ISyncEvent.cs",
+          "sha256": "e487b4a961324571e44929d6890076356b69630096ad35931092d12ba32998e7",
+          "sizeBytes": 201
+        },
+        "formatVerification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "src/GlobalEvents/EFT/GlobalEvents/ISyncFromClientEvent.cs",
+        "before": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\ISyncFromClientEvent.cs",
+          "bytes": 132,
+          "sha256": "b0526146f42bfa32eb19bbcfb2cb726a0641f90833443a86440e42678186009d"
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\ISyncFromClientEvent.cs",
+          "sha256": "60a9795f413b5f0fa978b30dcac5758b4d17ca240cb6a32a994ebb59b8ba0d73",
+          "sizeBytes": 133
+        },
+        "formatVerification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "src/GlobalEvents/EFT/GlobalEvents/ISyncFromServerEvent.cs",
+        "before": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\ISyncFromServerEvent.cs",
+          "bytes": 91,
+          "sha256": "eb9e49a4b5cc2a8441b24b87e73d897ea4b80989c7452058c902e78f964ab42c"
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\ISyncFromServerEvent.cs",
+          "sha256": "efefb6cb406525bfafde2f0587f912796f10b94b5627fe2f1384b4fc62d9d4eb",
+          "sizeBytes": 92
+        },
+        "formatVerification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "src/GlobalEvents/EFT/GlobalEvents/SyncEvent.cs",
+        "before": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\SyncEvent.cs",
+          "bytes": 343,
+          "sha256": "afd0aae1b33f3398937d8a6a1de401b69ccad22c8bb7aaecdfd9546c196d5743"
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\SyncEvent.cs",
+          "sha256": "1d6a4f020607d9a834fa882928a4e234f64100e064c1e3e79c12e8e5946ca9f4",
+          "sizeBytes": 346
+        },
+        "formatVerification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "src/GlobalEvents/EFT/GlobalEvents/SyncEventFromClient.cs",
+        "before": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\SyncEventFromClient.cs",
+          "bytes": 271,
+          "sha256": "381ec309ada22a0d165b38f378fa539479c198b054b2da480c77b132d963fe59"
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\SyncEventFromClient.cs",
+          "sha256": "e5f0b414f54dcaf5545e845c672b827264c78f71f2d3daf8706d535d1ea5706d",
+          "sizeBytes": 274
+        },
+        "formatVerification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "src/GlobalEvents/EFT/GlobalEvents/SyncEventFromServer.cs",
+        "before": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\SyncEventFromServer.cs",
+          "bytes": 223,
+          "sha256": "2f682974cc1515ae2be5f54e2970be32c1fdfb2d0762ef326674ff5d16d0637a"
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\SyncEventFromServer.cs",
+          "sha256": "04830d3029b4d9df13ebcdad4e07950876641705c9146ff7f00cb8939954aba4",
+          "sizeBytes": 225
+        },
+        "formatVerification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "src/GlobalEvents/Properties/AssemblyInfo.cs",
+        "before": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\Properties\\AssemblyInfo.cs",
+          "bytes": 359,
+          "sha256": "ecfd0c1001cb8493fbc120a7ec59ca34f6491b880feb133a4ee304725f1b4763"
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\Properties\\AssemblyInfo.cs",
+          "sha256": "43751322d26fb200af3cf4d1e576b2a21d3ce937368a52490d84ef7d07bcd8bd",
+          "sizeBytes": 360
+        },
+        "formatVerification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "src/GlobalEvents/GlobalEvents.csproj",
+        "before": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\GlobalEvents.csproj",
+          "bytes": 1737,
+          "sha256": "3e68f5326be5a9627b8c3af5c4fef75e7a04315487fa6cacb6d40f92b701bdec"
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\GlobalEvents.csproj",
+          "sha256": "8fd2181be16a832f8c607579c017d1fa9937a6a64bc1dde032396d23ea156eef",
+          "sizeBytes": 1733
+        },
+        "formatVerification": "XML element/attribute/text scope matched"
+      },
+      {
+        "path": "tools/verify-global-events/DependencyFixtures.cs",
+        "before": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-global-events\\DependencyFixtures.cs",
+          "bytes": 1989,
+          "sha256": "73d9f5bf244b0aa1aca0ccfbe05f57911749428934f68b2a5b34fec1249580ad"
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-global-events\\DependencyFixtures.cs",
+          "sha256": "9df9e14f291dc722b1271662bdc616e3b95e6da6ac0015feacb62b6098dfba51",
+          "sizeBytes": 2245
+        },
+        "formatVerification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "tools/verify-global-events/Program.cs",
+        "before": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-global-events\\Program.cs",
+          "bytes": 22437,
+          "sha256": "3697d0170d01f01e67787b40247b43fb98a523029959b33577ccc3bfb02209f1"
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-global-events\\Program.cs",
+          "sha256": "af89702701712edd79489190fc9182711a13cbe37ddc969bfb3be95a12e6f1ca",
+          "sizeBytes": 26028
+        },
+        "formatVerification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "tools/verify-global-events/VerifyGlobalEvents.csproj",
+        "before": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-global-events\\VerifyGlobalEvents.csproj",
+          "bytes": 586,
+          "sha256": "681ef8aedb9f55fc2eab7a8f05cf27d70dc9974d490353c6f664b8644c0cf5ee"
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-global-events\\VerifyGlobalEvents.csproj",
+          "sha256": "a8b18d9436c538a0dbff0429e9582c16c05013cc4d2983db2939069e85fcde0d",
+          "sizeBytes": 574
+        },
+        "formatVerification": "XML element/attribute/text scope matched"
+      },
+      {
+        "path": "Directory.Build.props",
+        "before": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+          "bytes": 502,
+          "sha256": "215adb8ba61f1cf72e7839cb2e16af834bfe1b28d8aef0d694d8e459d189e9ac"
+        },
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+          "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66",
+          "sizeBytes": 543
+        },
+        "formatVerification": "XML element/attribute/text scope matched"
+      }
+    ],
+    "archivedInputsAndOutputs": [
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\global-events-native.json",
+          "bytes": 298927,
+          "sha256": "dd9f521e8ee2e73c4522887f9f03d6af3ee24961b04aaa32f8bd288e96e3d4bf"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\global-events-recovery\\d7b6ed192a16bb2e2eabb37421f59495b000909c06737d3f74ea9d338597887e\\files\\evidence\\global-events-native.json",
+          "sha256": "dd9f521e8ee2e73c4522887f9f03d6af3ee24961b04aaa32f8bd288e96e3d4bf",
+          "sizeBytes": 298927
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\BaseEvent.cs",
+          "bytes": 534,
+          "sha256": "53f3793651bc65fbb1cb8e3a31eb688cc815f6c4d02f6fa8e3d6dad376f59dc9"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\global-events-recovery\\d7b6ed192a16bb2e2eabb37421f59495b000909c06737d3f74ea9d338597887e\\files\\src\\GlobalEvents\\EFT\\GlobalEvents\\BaseEvent.cs",
+          "sha256": "53f3793651bc65fbb1cb8e3a31eb688cc815f6c4d02f6fa8e3d6dad376f59dc9",
+          "sizeBytes": 534
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\CommonEventData.cs",
+          "bytes": 6955,
+          "sha256": "e7039ea17e43f4fa06cbedd2499a6df08eae177b4ca976eaaf488e279dae2876"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\global-events-recovery\\d7b6ed192a16bb2e2eabb37421f59495b000909c06737d3f74ea9d338597887e\\files\\src\\GlobalEvents\\EFT\\GlobalEvents\\CommonEventData.cs",
+          "sha256": "e7039ea17e43f4fa06cbedd2499a6df08eae177b4ca976eaaf488e279dae2876",
+          "sizeBytes": 6955
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\GlobalEventsController.cs",
+          "bytes": 2478,
+          "sha256": "5d2b88dae424b3e2c53f6e53c8903a4c39b14b53191c8df0396f2b56158c1e55"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\global-events-recovery\\d7b6ed192a16bb2e2eabb37421f59495b000909c06737d3f74ea9d338597887e\\files\\src\\GlobalEvents\\EFT\\GlobalEvents\\GlobalEventsController.cs",
+          "sha256": "5d2b88dae424b3e2c53f6e53c8903a4c39b14b53191c8df0396f2b56158c1e55",
+          "sizeBytes": 2478
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\IEvent.cs",
+          "bytes": 163,
+          "sha256": "4b4931d003617e533cfa4d6c02a35d54222a4e2520dd4ad607da692657223703"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\global-events-recovery\\d7b6ed192a16bb2e2eabb37421f59495b000909c06737d3f74ea9d338597887e\\files\\src\\GlobalEvents\\EFT\\GlobalEvents\\IEvent.cs",
+          "sha256": "4b4931d003617e533cfa4d6c02a35d54222a4e2520dd4ad607da692657223703",
+          "sizeBytes": 163
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\ISyncEvent.cs",
+          "bytes": 199,
+          "sha256": "8592f25a3a8ee4974ad50dfa3dec2f0d934d5f82a1f5831d1325d9e070d9e9c0"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\global-events-recovery\\d7b6ed192a16bb2e2eabb37421f59495b000909c06737d3f74ea9d338597887e\\files\\src\\GlobalEvents\\EFT\\GlobalEvents\\ISyncEvent.cs",
+          "sha256": "8592f25a3a8ee4974ad50dfa3dec2f0d934d5f82a1f5831d1325d9e070d9e9c0",
+          "sizeBytes": 199
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\ISyncFromClientEvent.cs",
+          "bytes": 132,
+          "sha256": "b0526146f42bfa32eb19bbcfb2cb726a0641f90833443a86440e42678186009d"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\global-events-recovery\\d7b6ed192a16bb2e2eabb37421f59495b000909c06737d3f74ea9d338597887e\\files\\src\\GlobalEvents\\EFT\\GlobalEvents\\ISyncFromClientEvent.cs",
+          "sha256": "b0526146f42bfa32eb19bbcfb2cb726a0641f90833443a86440e42678186009d",
+          "sizeBytes": 132
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\ISyncFromServerEvent.cs",
+          "bytes": 91,
+          "sha256": "eb9e49a4b5cc2a8441b24b87e73d897ea4b80989c7452058c902e78f964ab42c"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\global-events-recovery\\d7b6ed192a16bb2e2eabb37421f59495b000909c06737d3f74ea9d338597887e\\files\\src\\GlobalEvents\\EFT\\GlobalEvents\\ISyncFromServerEvent.cs",
+          "sha256": "eb9e49a4b5cc2a8441b24b87e73d897ea4b80989c7452058c902e78f964ab42c",
+          "sizeBytes": 91
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\SyncEvent.cs",
+          "bytes": 343,
+          "sha256": "afd0aae1b33f3398937d8a6a1de401b69ccad22c8bb7aaecdfd9546c196d5743"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\global-events-recovery\\d7b6ed192a16bb2e2eabb37421f59495b000909c06737d3f74ea9d338597887e\\files\\src\\GlobalEvents\\EFT\\GlobalEvents\\SyncEvent.cs",
+          "sha256": "afd0aae1b33f3398937d8a6a1de401b69ccad22c8bb7aaecdfd9546c196d5743",
+          "sizeBytes": 343
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\SyncEventFromClient.cs",
+          "bytes": 271,
+          "sha256": "381ec309ada22a0d165b38f378fa539479c198b054b2da480c77b132d963fe59"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\global-events-recovery\\d7b6ed192a16bb2e2eabb37421f59495b000909c06737d3f74ea9d338597887e\\files\\src\\GlobalEvents\\EFT\\GlobalEvents\\SyncEventFromClient.cs",
+          "sha256": "381ec309ada22a0d165b38f378fa539479c198b054b2da480c77b132d963fe59",
+          "sizeBytes": 271
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\EFT\\GlobalEvents\\SyncEventFromServer.cs",
+          "bytes": 223,
+          "sha256": "2f682974cc1515ae2be5f54e2970be32c1fdfb2d0762ef326674ff5d16d0637a"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\global-events-recovery\\d7b6ed192a16bb2e2eabb37421f59495b000909c06737d3f74ea9d338597887e\\files\\src\\GlobalEvents\\EFT\\GlobalEvents\\SyncEventFromServer.cs",
+          "sha256": "2f682974cc1515ae2be5f54e2970be32c1fdfb2d0762ef326674ff5d16d0637a",
+          "sizeBytes": 223
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\Properties\\AssemblyInfo.cs",
+          "bytes": 359,
+          "sha256": "ecfd0c1001cb8493fbc120a7ec59ca34f6491b880feb133a4ee304725f1b4763"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\global-events-recovery\\d7b6ed192a16bb2e2eabb37421f59495b000909c06737d3f74ea9d338597887e\\files\\src\\GlobalEvents\\Properties\\AssemblyInfo.cs",
+          "sha256": "ecfd0c1001cb8493fbc120a7ec59ca34f6491b880feb133a4ee304725f1b4763",
+          "sizeBytes": 359
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\GlobalEvents.csproj",
+          "bytes": 1737,
+          "sha256": "3e68f5326be5a9627b8c3af5c4fef75e7a04315487fa6cacb6d40f92b701bdec"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\global-events-recovery\\d7b6ed192a16bb2e2eabb37421f59495b000909c06737d3f74ea9d338597887e\\files\\src\\GlobalEvents\\GlobalEvents.csproj",
+          "sha256": "3e68f5326be5a9627b8c3af5c4fef75e7a04315487fa6cacb6d40f92b701bdec",
+          "sizeBytes": 1737
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\GlobalEvents\\.source-status.json",
+          "bytes": 1079,
+          "sha256": "97dfb4b2150f13453f49b597a4e1fedf50f2a7ee831a3d06b17b3772f4f7b395"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\global-events-recovery\\d7b6ed192a16bb2e2eabb37421f59495b000909c06737d3f74ea9d338597887e\\files\\src\\GlobalEvents\\.source-status.json",
+          "sha256": "97dfb4b2150f13453f49b597a4e1fedf50f2a7ee831a3d06b17b3772f4f7b395",
+          "sizeBytes": 1079
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-global-events\\DependencyFixtures.cs",
+          "bytes": 1989,
+          "sha256": "73d9f5bf244b0aa1aca0ccfbe05f57911749428934f68b2a5b34fec1249580ad"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\global-events-recovery\\d7b6ed192a16bb2e2eabb37421f59495b000909c06737d3f74ea9d338597887e\\files\\tools\\verify-global-events\\DependencyFixtures.cs",
+          "sha256": "73d9f5bf244b0aa1aca0ccfbe05f57911749428934f68b2a5b34fec1249580ad",
+          "sizeBytes": 1989
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-global-events\\Program.cs",
+          "bytes": 22437,
+          "sha256": "3697d0170d01f01e67787b40247b43fb98a523029959b33577ccc3bfb02209f1"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\global-events-recovery\\d7b6ed192a16bb2e2eabb37421f59495b000909c06737d3f74ea9d338597887e\\files\\tools\\verify-global-events\\Program.cs",
+          "sha256": "3697d0170d01f01e67787b40247b43fb98a523029959b33577ccc3bfb02209f1",
+          "sizeBytes": 22437
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-global-events\\VerifyGlobalEvents.csproj",
+          "bytes": 586,
+          "sha256": "681ef8aedb9f55fc2eab7a8f05cf27d70dc9974d490353c6f664b8644c0cf5ee"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\global-events-recovery\\d7b6ed192a16bb2e2eabb37421f59495b000909c06737d3f74ea9d338597887e\\files\\tools\\verify-global-events\\VerifyGlobalEvents.csproj",
+          "sha256": "681ef8aedb9f55fc2eab7a8f05cf27d70dc9974d490353c6f664b8644c0cf5ee",
+          "sizeBytes": 586
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\PoolTools\\Runtime\\ObjectPool.cs",
+          "bytes": 1227,
+          "sha256": "50e92f9da671646979e3e0eb84d621c80af622097f702820c2c4407f87f878f9"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\global-events-recovery\\d7b6ed192a16bb2e2eabb37421f59495b000909c06737d3f74ea9d338597887e\\files\\src\\PoolTools\\Runtime\\ObjectPool.cs",
+          "sha256": "50e92f9da671646979e3e0eb84d621c80af622097f702820c2c4407f87f878f9",
+          "sizeBytes": 1227
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+          "bytes": 502,
+          "sha256": "215adb8ba61f1cf72e7839cb2e16af834bfe1b28d8aef0d694d8e459d189e9ac"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\global-events-recovery\\d7b6ed192a16bb2e2eabb37421f59495b000909c06737d3f74ea9d338597887e\\files\\Directory.Build.props",
+          "sha256": "215adb8ba61f1cf72e7839cb2e16af834bfe1b28d8aef0d694d8e459d189e9ac",
+          "sizeBytes": 502
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_global_events_recovery.py",
+          "bytes": 20748,
+          "sha256": "61b9d62ca6d4addc3bd99f15d7576c426936859ba0a0135212b509f61112d703"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\global-events-recovery\\d7b6ed192a16bb2e2eabb37421f59495b000909c06737d3f74ea9d338597887e\\files\\tools\\inspect_global_events_recovery.py",
+          "sha256": "61b9d62ca6d4addc3bd99f15d7576c426936859ba0a0135212b509f61112d703",
+          "sizeBytes": 20748
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_global_events.py",
+          "bytes": 14510,
+          "sha256": "5f115431228bb9277770e2117c32038df14b4d1740201191fd31bb717926108e"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\global-events-recovery\\d7b6ed192a16bb2e2eabb37421f59495b000909c06737d3f74ea9d338597887e\\files\\tools\\inspect_global_events.py",
+          "sha256": "5f115431228bb9277770e2117c32038df14b4d1740201191fd31bb717926108e",
+          "sizeBytes": 14510
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\read_global_events_contracts.ps1",
+          "bytes": 3111,
+          "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\global-events-recovery\\d7b6ed192a16bb2e2eabb37421f59495b000909c06737d3f74ea9d338597887e\\files\\tools\\read_global_events_contracts.ps1",
+          "sha256": "c2520573e66abb8196cc88193559080cdc3a472d69e4c7deca67ba94c90600ad",
+          "sizeBytes": 3111
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\global-events\\final\\managed-verification.log",
+          "bytes": 36,
+          "sha256": "d8cf1ee914e234e3c2129b144102e42a98379d46f462016f94effb76acb5a532"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\global-events-recovery\\d7b6ed192a16bb2e2eabb37421f59495b000909c06737d3f74ea9d338597887e\\files\\out\\global-events\\final\\managed-verification.log",
+          "sha256": "d8cf1ee914e234e3c2129b144102e42a98379d46f462016f94effb76acb5a532",
+          "sizeBytes": 36
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\global-events\\final\\managed-build.log",
+          "bytes": 518,
+          "sha256": "26af4fc08e5c66b032652d244ab1cdd8eec6bc10dd957419d7cda125716e588f"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\global-events-recovery\\d7b6ed192a16bb2e2eabb37421f59495b000909c06737d3f74ea9d338597887e\\files\\out\\global-events\\final\\managed-build.log",
+          "sha256": "26af4fc08e5c66b032652d244ab1cdd8eec6bc10dd957419d7cda125716e588f",
+          "sizeBytes": 518
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\global-events\\final\\GlobalEvents.dll",
+          "bytes": 12800,
+          "sha256": "aa70a99626a7cdc4a8850875b743eaa797135eb590602a093367ecddeffb598a"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\global-events-recovery\\d7b6ed192a16bb2e2eabb37421f59495b000909c06737d3f74ea9d338597887e\\files\\out\\global-events\\final\\GlobalEvents.dll",
+          "sha256": "aa70a99626a7cdc4a8850875b743eaa797135eb590602a093367ecddeffb598a",
+          "sizeBytes": 12800
+        }
+      },
+      {
+        "original": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\global-events\\final\\managed-contracts.json",
+          "bytes": 179688,
+          "sha256": "68590540604d28e12647281b5434c7a44e318554291f9fcf1d35016ec804d8f7"
+        },
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\global-events-recovery\\d7b6ed192a16bb2e2eabb37421f59495b000909c06737d3f74ea9d338597887e\\files\\out\\global-events\\final\\managed-contracts.json",
+          "sha256": "68590540604d28e12647281b5434c7a44e318554291f9fcf1d35016ec804d8f7",
+          "sizeBytes": 179688
+        }
+      }
+    ],
+    "scope": "Historical report and source identities are retained; the new current proof rebuilds formatted source. No original/native runtime execution is introduced.",
+    "validation": {
+      "coverageAndNativeMethodSemanticsUnchanged": true,
+      "compiledDeclarationAndBodyIlRecordsUnchanged": true,
+      "formattedSourceRebuiltAndBehavioralChecksPassed": true,
+      "sourceInputsDescribeCurrentFormattedFiles": true
+    }
+  }
+}

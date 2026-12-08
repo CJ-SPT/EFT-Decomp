@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000221")]
 public enum DebugBotTactic
 {
-	[Token(Token = "0x4000A37")]
-	none,
-	[Token(Token = "0x4000A38")]
-	ambush,
-	[Token(Token = "0x4000A39")]
-	attack
+    [Token(Token = "0x4000A37")]
+    none,
+
+    [Token(Token = "0x4000A38")]
+    ambush,
+
+    [Token(Token = "0x4000A39")]
+    attack,
 }

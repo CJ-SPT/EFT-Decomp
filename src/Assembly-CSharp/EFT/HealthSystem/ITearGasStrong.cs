@@ -9,6 +9,6 @@ namespace EFT.HealthSystem;
 [Token(Token = "0x2002CC8")]
 public interface ITearGasStrong : ITearGas, IHealthEffect, IEffectTriggersUIPanel
 {
-	[Token(Token = "0x601159B")]
-	bool TryTriggerCough();
+    [Token(Token = "0x601159B")]
+    bool TryTriggerCough();
 }

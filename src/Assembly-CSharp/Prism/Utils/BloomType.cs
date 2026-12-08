@@ -9,8 +9,9 @@ namespace Prism.Utils;
 [Token(Token = "0x20012ED")]
 public enum BloomType
 {
-	[Token(Token = "0x400726C")]
-	Simple,
-	[Token(Token = "0x400726D")]
-	HDR
+    [Token(Token = "0x400726C")]
+    Simple,
+
+    [Token(Token = "0x400726D")]
+    HDR,
 }

@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.HealthSystem;
 
 [Token(Token = "0x2002CB1")]
-public interface IDisorientation : IHealthEffect
-{
-}
+public interface IDisorientation : IHealthEffect { }

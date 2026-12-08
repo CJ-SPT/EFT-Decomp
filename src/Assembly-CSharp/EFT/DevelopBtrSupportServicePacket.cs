@@ -9,7 +9,7 @@ namespace EFT;
 [Token(Token = "0x2001AE0")]
 public struct DevelopBtrSupportServicePacket
 {
-	[Token(Token = "0x4009D3A")]
-	[FieldOffset(Offset = "0x0")]
-	public int btrSupportValue;
+    [Token(Token = "0x4009D3A")]
+    [FieldOffset(Offset = "0x0")]
+    public int btrSupportValue;
 }

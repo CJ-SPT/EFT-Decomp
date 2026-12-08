@@ -9,17 +9,17 @@ namespace EFT.Utilities;
 [Token(Token = "0x200279F")]
 public interface IRaidCounter
 {
-	[Token(Token = "0x17002421")]
-	int CurrentRaidNum
-	{
-		[Token(Token = "0x600F7DA")]
-		get;
-	}
+    [Token(Token = "0x17002421")]
+    int CurrentRaidNum
+    {
+        [Token(Token = "0x600F7DA")]
+        get;
+    }
 
-	[Token(Token = "0x17002422")]
-	int CurrentTotalRaidNum
-	{
-		[Token(Token = "0x600F7DB")]
-		get;
-	}
+    [Token(Token = "0x17002422")]
+    int CurrentTotalRaidNum
+    {
+        [Token(Token = "0x600F7DB")]
+        get;
+    }
 }

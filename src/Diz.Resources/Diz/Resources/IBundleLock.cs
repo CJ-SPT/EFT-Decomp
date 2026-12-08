@@ -9,16 +9,16 @@ namespace Diz.Resources;
 [Token(Token = "0x2000005")]
 public interface IBundleLock
 {
-	[Token(Token = "0x17000003")]
-	bool IsLocked
-	{
-		[Token(Token = "0x6000005")]
-		get;
-	}
+    [Token(Token = "0x17000003")]
+    bool IsLocked
+    {
+        [Token(Token = "0x6000005")]
+        get;
+    }
 
-	[Token(Token = "0x6000006")]
-	void Lock();
+    [Token(Token = "0x6000006")]
+    void Lock();
 
-	[Token(Token = "0x6000007")]
-	void Unlock();
+    [Token(Token = "0x6000007")]
+    void Unlock();
 }

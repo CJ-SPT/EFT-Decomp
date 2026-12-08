@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000522")]
 public enum EBotMoverState
 {
-	[Token(Token = "0x4001C6A")]
-	Default = 1,
-	[Token(Token = "0x4001C6B")]
-	NearDoor
+    [Token(Token = "0x4001C6A")]
+    Default = 1,
+
+    [Token(Token = "0x4001C6B")]
+    NearDoor,
 }

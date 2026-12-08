@@ -11,16 +11,19 @@ namespace EFT.Dialogs;
 [JsonConverter(typeof(EnumConverter<EDialogEntryPoint>))]
 public enum EDialogEntryPoint
 {
-	[Token(Token = "0x4010A11")]
-	[JsonEnumName("InLobby")]
-	InLobby,
-	[Token(Token = "0x4010A12")]
-	[JsonEnumName("InRaid")]
-	InRaid,
-	[Token(Token = "0x4010A13")]
-	[JsonEnumName("ViaRadio")]
-	ViaRadio,
-	[Token(Token = "0x4010A14")]
-	[JsonEnumName("ViaNotebook")]
-	ViaNotebook
+    [Token(Token = "0x4010A11")]
+    [JsonEnumName("InLobby")]
+    InLobby,
+
+    [Token(Token = "0x4010A12")]
+    [JsonEnumName("InRaid")]
+    InRaid,
+
+    [Token(Token = "0x4010A13")]
+    [JsonEnumName("ViaRadio")]
+    ViaRadio,
+
+    [Token(Token = "0x4010A14")]
+    [JsonEnumName("ViaNotebook")]
+    ViaNotebook,
 }

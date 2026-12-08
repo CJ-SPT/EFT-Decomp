@@ -9,18 +9,24 @@ namespace GPUInstancer;
 [Token(Token = "0x2001339")]
 public enum GPUIPlatform
 {
-	[Token(Token = "0x400761F")]
-	Default,
-	[Token(Token = "0x4007620")]
-	OpenGLCore,
-	[Token(Token = "0x4007621")]
-	Metal,
-	[Token(Token = "0x4007622")]
-	GLES31,
-	[Token(Token = "0x4007623")]
-	Vulkan,
-	[Token(Token = "0x4007624")]
-	PS4,
-	[Token(Token = "0x4007625")]
-	XBoxOne
+    [Token(Token = "0x400761F")]
+    Default,
+
+    [Token(Token = "0x4007620")]
+    OpenGLCore,
+
+    [Token(Token = "0x4007621")]
+    Metal,
+
+    [Token(Token = "0x4007622")]
+    GLES31,
+
+    [Token(Token = "0x4007623")]
+    Vulkan,
+
+    [Token(Token = "0x4007624")]
+    PS4,
+
+    [Token(Token = "0x4007625")]
+    XBoxOne,
 }

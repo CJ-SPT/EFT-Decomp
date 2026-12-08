@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000264")]
 public enum EAiLootPointType
 {
-	[Token(Token = "0x4000C5E")]
-	Empty,
-	[Token(Token = "0x4000C5F")]
-	Container,
-	[Token(Token = "0x4000C60")]
-	Item
+    [Token(Token = "0x4000C5E")]
+    Empty,
+
+    [Token(Token = "0x4000C5F")]
+    Container,
+
+    [Token(Token = "0x4000C60")]
+    Item,
 }

@@ -9,6 +9,6 @@ namespace EFT.Hideout;
 [Token(Token = "0x200254B")]
 public interface IEnergyDependentBehaviour
 {
-	[Token(Token = "0x600EA0F")]
-	void EnergyGenerationChanged(bool isOn);
+    [Token(Token = "0x600EA0F")]
+    void EnergyGenerationChanged(bool isOn);
 }

@@ -9,12 +9,15 @@ namespace EFT;
 [Token(Token = "0x200186F")]
 public enum EGameType
 {
-	[Token(Token = "0x400918A")]
-	Offline,
-	[Token(Token = "0x400918B")]
-	Online,
-	[Token(Token = "0x400918C")]
-	Hideout,
-	[Token(Token = "0x400918D")]
-	Narrate
+    [Token(Token = "0x400918A")]
+    Offline,
+
+    [Token(Token = "0x400918B")]
+    Online,
+
+    [Token(Token = "0x400918C")]
+    Hideout,
+
+    [Token(Token = "0x400918D")]
+    Narrate,
 }

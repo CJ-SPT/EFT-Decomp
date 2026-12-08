@@ -7,14 +7,18 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000B24")]
 public enum EDisplayMode
 {
-	[Token(Token = "0x400431A")]
-	Hide,
-	[Token(Token = "0x400431B")]
-	Show,
-	[Token(Token = "0x400431C")]
-	ShowWhenSelected,
-	[Token(Token = "0x400431D")]
-	SelectedWithConnections,
-	[Token(Token = "0x400431E")]
-	ShowWithIntersects
+    [Token(Token = "0x400431A")]
+    Hide,
+
+    [Token(Token = "0x400431B")]
+    Show,
+
+    [Token(Token = "0x400431C")]
+    ShowWhenSelected,
+
+    [Token(Token = "0x400431D")]
+    SelectedWithConnections,
+
+    [Token(Token = "0x400431E")]
+    ShowWithIntersects,
 }

@@ -7,12 +7,15 @@ using Il2CppDummyDll;
 [Token(Token = "0x20000AB")]
 public enum TOD_AmbientType
 {
-	[Token(Token = "0x4000371")]
-	None,
-	[Token(Token = "0x4000372")]
-	Color,
-	[Token(Token = "0x4000373")]
-	Gradient,
-	[Token(Token = "0x4000374")]
-	Spherical
+    [Token(Token = "0x4000371")]
+    None,
+
+    [Token(Token = "0x4000372")]
+    Color,
+
+    [Token(Token = "0x4000373")]
+    Gradient,
+
+    [Token(Token = "0x4000374")]
+    Spherical,
 }

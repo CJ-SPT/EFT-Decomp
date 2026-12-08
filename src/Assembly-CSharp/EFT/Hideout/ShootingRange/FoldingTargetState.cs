@@ -9,10 +9,12 @@ namespace EFT.Hideout.ShootingRange;
 [Token(Token = "0x2002717")]
 public enum FoldingTargetState
 {
-	[Token(Token = "0x400DABE")]
-	None,
-	[Token(Token = "0x400DABF")]
-	Fold,
-	[Token(Token = "0x400DAC0")]
-	Unfold
+    [Token(Token = "0x400DABE")]
+    None,
+
+    [Token(Token = "0x400DABF")]
+    Fold,
+
+    [Token(Token = "0x400DAC0")]
+    Unfold,
 }

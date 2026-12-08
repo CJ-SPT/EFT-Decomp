@@ -9,8 +9,9 @@ namespace ChartAndGraph;
 [Token(Token = "0x200165E")]
 public enum ChartDivisionAligment
 {
-	[Token(Token = "0x400862D")]
-	Standard = 1,
-	[Token(Token = "0x400862E")]
-	Opposite
+    [Token(Token = "0x400862D")]
+    Standard = 1,
+
+    [Token(Token = "0x400862E")]
+    Opposite,
 }

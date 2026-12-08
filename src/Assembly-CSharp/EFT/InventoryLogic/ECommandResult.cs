@@ -9,10 +9,12 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x20030D2")]
 public enum ECommandResult
 {
-	[Token(Token = "0x400FF33")]
-	None,
-	[Token(Token = "0x400FF34")]
-	Success,
-	[Token(Token = "0x400FF35")]
-	Failure
+    [Token(Token = "0x400FF33")]
+    None,
+
+    [Token(Token = "0x400FF34")]
+    Success,
+
+    [Token(Token = "0x400FF35")]
+    Failure,
 }

@@ -9,12 +9,15 @@ namespace EFT;
 [Token(Token = "0x2000005")]
 public enum EOperationStatus
 {
-	[Token(Token = "0x4000006")]
-	None,
-	[Token(Token = "0x4000007")]
-	Started,
-	[Token(Token = "0x4000008")]
-	Succeeded,
-	[Token(Token = "0x4000009")]
-	Failed
+    [Token(Token = "0x4000006")]
+    None,
+
+    [Token(Token = "0x4000007")]
+    Started,
+
+    [Token(Token = "0x4000008")]
+    Succeeded,
+
+    [Token(Token = "0x4000009")]
+    Failed,
 }

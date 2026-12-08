@@ -9,12 +9,15 @@ namespace EFT.Communications;
 [Token(Token = "0x20023AA")]
 public enum ENotificationRequirements
 {
-	[Token(Token = "0x400CC50")]
-	None,
-	[Token(Token = "0x400CC51")]
-	ReturnToMainMenu,
-	[Token(Token = "0x400CC52")]
-	ReloadProfile,
-	[Token(Token = "0x400CC53")]
-	UnloadHideout
+    [Token(Token = "0x400CC50")]
+    None,
+
+    [Token(Token = "0x400CC51")]
+    ReturnToMainMenu,
+
+    [Token(Token = "0x400CC52")]
+    ReloadProfile,
+
+    [Token(Token = "0x400CC53")]
+    UnloadHideout,
 }

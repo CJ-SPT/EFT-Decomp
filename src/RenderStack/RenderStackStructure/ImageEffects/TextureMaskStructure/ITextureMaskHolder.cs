@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace RenderStackStructure.ImageEffects.TextureMaskStructure;
 
 [Token(Token = "0x200004D")]
-public interface ITextureMaskHolder
-{
-}
+public interface ITextureMaskHolder { }

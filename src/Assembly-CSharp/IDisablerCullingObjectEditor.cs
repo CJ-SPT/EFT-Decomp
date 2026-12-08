@@ -9,18 +9,18 @@ using UnityEngine;
 [Token(Token = "0x2000ED4")]
 public interface IDisablerCullingObjectEditor
 {
-	[Token(Token = "0x60064C4")]
-	void ResetComponentsToDefaults();
+    [Token(Token = "0x60064C4")]
+    void ResetComponentsToDefaults();
 
-	[Token(Token = "0x60064C5")]
-	void SortComponentsToTurnOff();
+    [Token(Token = "0x60064C5")]
+    void SortComponentsToTurnOff();
 
-	[Token(Token = "0x60064C6")]
-	void EditorSetComponentsToTurnOff(Component[] components);
+    [Token(Token = "0x60064C6")]
+    void EditorSetComponentsToTurnOff(Component[] components);
 
-	[Token(Token = "0x60064C7")]
-	T[] GetComponentsInChildren<T>(bool includeInactive);
+    [Token(Token = "0x60064C7")]
+    T[] GetComponentsInChildren<T>(bool includeInactive);
 
-	[Token(Token = "0x60064C8")]
-	Component[] GetComponentsInChildren(Type t, bool includeInactive);
+    [Token(Token = "0x60064C8")]
+    Component[] GetComponentsInChildren(Type t, bool includeInactive);
 }

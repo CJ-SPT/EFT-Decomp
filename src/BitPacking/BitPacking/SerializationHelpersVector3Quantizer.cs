@@ -11,10 +11,10 @@ namespace BitPacking;
 [Token(Token = "0x2000029")]
 public static class SerializationHelpersVector3Quantizer
 {
-	[Token(Token = "0x600015C")]
-	[Address(RVA = "0x2610790", Offset = "0x260F190", VA = "0x182610790")]
-	public static void Serialize(this IBitStream stream, ref Vector3 value, Vector3Quantizer settings)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600015C token=0x600015C RVA=0x2610790");
-	}
+    [Token(Token = "0x600015C")]
+    [Address(RVA = "0x2610790", Offset = "0x260F190", VA = "0x182610790")]
+    public static void Serialize(this IBitStream stream, ref Vector3 value, Vector3Quantizer settings)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600015C token=0x600015C RVA=0x2610790");
+    }
 }

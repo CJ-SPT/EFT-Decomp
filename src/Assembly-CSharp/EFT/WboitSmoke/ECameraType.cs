@@ -9,8 +9,9 @@ namespace EFT.WboitSmoke;
 [Token(Token = "0x2002212")]
 internal enum ECameraType
 {
-	[Token(Token = "0x400C3D3")]
-	FPS,
-	[Token(Token = "0x400C3D4")]
-	Optic
+    [Token(Token = "0x400C3D3")]
+    FPS,
+
+    [Token(Token = "0x400C3D4")]
+    Optic,
 }

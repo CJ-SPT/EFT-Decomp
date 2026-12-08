@@ -9,10 +9,12 @@ namespace EFT.UI.Screens;
 [Token(Token = "0x2003DBD")]
 public enum EStateSwitcher
 {
-	[Token(Token = "0x4013EF4")]
-	LastState,
-	[Token(Token = "0x4013EF5")]
-	Enabled,
-	[Token(Token = "0x4013EF6")]
-	Disabled
+    [Token(Token = "0x4013EF4")]
+    LastState,
+
+    [Token(Token = "0x4013EF5")]
+    Enabled,
+
+    [Token(Token = "0x4013EF6")]
+    Disabled,
 }

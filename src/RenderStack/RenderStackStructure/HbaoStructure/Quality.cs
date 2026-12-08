@@ -9,14 +9,18 @@ namespace RenderStackStructure.HbaoStructure;
 [Token(Token = "0x200026D")]
 public enum Quality
 {
-	[Token(Token = "0x400107E")]
-	Lowest,
-	[Token(Token = "0x400107F")]
-	Low,
-	[Token(Token = "0x4001080")]
-	Medium,
-	[Token(Token = "0x4001081")]
-	High,
-	[Token(Token = "0x4001082")]
-	Highest
+    [Token(Token = "0x400107E")]
+    Lowest,
+
+    [Token(Token = "0x400107F")]
+    Low,
+
+    [Token(Token = "0x4001080")]
+    Medium,
+
+    [Token(Token = "0x4001081")]
+    High,
+
+    [Token(Token = "0x4001082")]
+    Highest,
 }

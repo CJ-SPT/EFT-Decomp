@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x20008EA")]
 public enum EStateType : byte
 {
-	[Token(Token = "0x4003460")]
-	None,
-	[Token(Token = "0x4003461")]
-	In,
-	[Token(Token = "0x4003462")]
-	Out
+    [Token(Token = "0x4003460")]
+    None,
+
+    [Token(Token = "0x4003461")]
+    In,
+
+    [Token(Token = "0x4003462")]
+    Out,
 }

@@ -9,18 +9,18 @@
   "sourceFiles": [
     {
       "path": "src/Assembly-CSharp/EFT/InventoryLogic/AmmoTemplate.cs",
-      "sha256": "446c9efbc30070c606f03aa8f489b0d7ebb8b5ebfaa77c4dda7c7b0419f8ae00",
-      "sizeBytes": 26290
+      "sha256": "d6180859f70c08197c7027125fb2901e27e39d9c4cbb9f82d08a92c2b17f70e7",
+      "sizeBytes": 28252
     },
     {
       "path": "src/Assembly-CSharp/EFT/InventoryLogic/Item.cs",
-      "sha256": "e3fc46e8a2f3f745d7eebefdfdea5a7b52455066e2fbacc75787c8c1a4407778",
-      "sizeBytes": 50412
+      "sha256": "397e52f16c41ff4a709b1ea0bd089be376b2a42534a00b125354bee5dd34d9e9",
+      "sizeBytes": 54714
     },
     {
       "path": "src/Assembly-CSharp/IntVec2.cs",
-      "sha256": "32b7856678b5e7161ad72913355d15b1b9ba602972437172e91c7b9e66f759d1",
-      "sizeBytes": 6284
+      "sha256": "0d6e4959312d205f8441e770345c0b22d8a0b953d94844e20d348571f8a2813b",
+      "sizeBytes": 7359
     }
   ],
   "sourceBaselines": [
@@ -284,9 +284,12 @@
       "configuration": "Release",
       "command": "dotnet run --project tools/verify-simple-methods/VerifySimpleMethods.csproj --configuration Release -- \"E:\\SPT 5.0.x\\Development\\GameAssembly\"",
       "marker": "MAIN_SIMPLE_METHODS_OK methods=20 cases=67 checks=128",
+      "methods": 20,
+      "cases": 67,
+      "checks": 128,
       "exitCode": 0,
       "log": {
-        "path": "out/simple-method-promotion/verification/managed-release-current.log",
+        "path": "out/format-proof-refresh/post-format/simple-release.log",
         "sha256": "1a1b0cdede3251ceb27456d2461b747c7b2798fe6f56625e1ca116847a5f935f",
         "sizeBytes": 55
       }
@@ -299,7 +302,7 @@
     "marker": "INVENTORY_METHODS_OK methods=15 cases=809 checks=2192",
     "exitCode": 0,
     "log": {
-      "path": "out/inventory-methods/verification/managed-release.log",
+      "path": "out/format-proof-refresh/post-format/inventory-release.log",
       "sha256": "6f0c3c24031ec10d2a9fc8e3dd41fc1d9f1c7a50fd98b615bf9e38352cc78d7a",
       "sizeBytes": 55
     },
@@ -324,35 +327,36 @@
     "unityOrNativePlayerRun": false
   },
   "limitations": [
-    "Only 35 Main method bodies will be reviewed after this batch; these five types and the assembly remain partial.",
+    "This report verifies the fifteen original inventory bodies. Later IntVec2 recovery adds thirteen arithmetic/geometry methods; affected types and Main remain partial. Current shared Main totals are maintained by the source/member manifests.",
     "Focused verification compiles extracted real method statements with minimal dependency scaffolding; unrecovered constructors/setters and unrelated classes are not executable implementations.",
-    "Native proof is static. System.Math metadata/class initialization in AmmoFactor is not reproduced as explicit game C# logic; observed arithmetic and integer overflow behavior are preserved."
+    "Native proof is static. System.Math metadata/class initialization in AmmoFactor is not reproduced as explicit game C# logic; observed arithmetic and integer overflow behavior are preserved.",
+    "Current source formatting is bound to the explicit CSharpier journal and archived prior proof; selected reviewed statement tokens remain unchanged."
   ],
   "contractSourceFiles": [
     {
       "path": "src/Assembly-CSharp/EFT/InventoryLogic/ItemTemplate.cs",
-      "sha256": "cfc5665f40b04103ed74708c1113adfe4917dc6fa96fe4d6322984f88fe25fd0",
-      "sizeBytes": 21378
+      "sha256": "6dc8bb0cb1edf2a30452d997be02773a0009546ddb9d088777ed1aac8df336fc",
+      "sizeBytes": 22788
     },
     {
       "path": "src/Assembly-CSharp/ItemRotation.cs",
-      "sha256": "28ea6f7a65b880cb7ae6d2092337b18b1f55de1e1c96faa5e4f161c0464cb517",
+      "sha256": "709ed31eb27680cddd9a7c82ecdd3013cdc5b82e041ec20f0c6c01deae2b9f37",
       "sizeBytes": 423
     }
   ],
   "currentCodeStatus": {
     "path": "src/Assembly-CSharp/.source-status.json",
     "role": "mixed",
-    "reviewedMemberCount": 35,
-    "unrecoveredExplicitBodies": 99025,
+    "reviewedMemberCount": 7870,
+    "unrecoveredExplicitBodies": 91190,
     "preservedDeclarations": 4946,
-    "protectedFiles": [
+    "protectedFileCount": 1937,
+    "sourceFilesCoveredByThisProof": [
       "EFT/InventoryLogic/AmmoTemplate.cs",
       "EFT/InventoryLogic/Item.cs",
-      "EFT/InventoryLogic/ItemTemplate.cs",
-      "EFT/InventoryLogic/Weapon.cs",
       "IntVec2.cs"
-    ]
+    ],
+    "wholeAssemblyReimplemented": false
   },
   "declarationAndUnselectedTextVerification": {
     "status": "passed",
@@ -371,33 +375,302 @@
     },
     {
       "path": "tools/verify-inventory-methods/Prepare.py",
-      "sha256": "4a8c70584adc623c9285caff52f28658a38b37582b5ca854f10f73676dc0b6c3",
-      "sizeBytes": 6229
+      "sha256": "5c753efa40682932536b797bc0785a69af42ad951a3b6a1217983d71eb443e1e",
+      "sizeBytes": 5813
     },
     {
       "path": "tools/verify-inventory-methods/Program.cs",
-      "sha256": "9c75cdbf1c47fa189bf05aa468c4e623ac6742bdc0e50cc8650b15ff69c76aa8",
-      "sizeBytes": 11415
+      "sha256": "e79280f18be41469263e4d44c39ca7f32509690fdb17f2c3a4ee1cf2f5830e6f",
+      "sizeBytes": 13659
     },
     {
       "path": "Directory.Build.props",
-      "sha256": "215adb8ba61f1cf72e7839cb2e16af834bfe1b28d8aef0d694d8e459d189e9ac",
-      "sizeBytes": 502
+      "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66",
+      "sizeBytes": 543
+    },
+    {
+      "path": "tools/recovery_source_checks.py",
+      "sha256": "12db162c582eef9d3016f4c78500fd3c14537acef18a2a66417cf7f982c05bb6",
+      "sizeBytes": 2394
+    },
+    {
+      "path": "tools/test_recovery_source_checks.py",
+      "sha256": "89899f1698feade90717ebe9ecba42ce70e7c16b1b208fbcfe770e00aed988dc",
+      "sizeBytes": 3206
+    },
+    {
+      "path": ".editorconfig",
+      "sha256": "be467f1258397bfb1ca89b346c6b3bb3acfe2883b9aef18d342ff6977c644f5f",
+      "sizeBytes": 6881
+    },
+    {
+      "path": "dotnet-tools.json",
+      "sha256": "e8e7496adb3ab89e4466e0928ff98913d798bd0d53368f5ce50520289873a67a",
+      "sizeBytes": 333
+    },
+    {
+      "path": ".csharpierignore",
+      "sha256": "08699c05d41976a76a8ad3c1e551d441826a2c9b452c3be0ce450152cf847768",
+      "sizeBytes": 234
     }
   ],
   "isolatedVerifierAssembly": {
     "path": "out/managed/VerifyInventoryMethods/Release/net9.0/GameAssembly.InventoryMethods.Verification.dll",
-    "sha256": "3ef54b0bcb7093ad749c7c74a6c65a15c166f21b2cafa56ddbdc6ebb478d953a",
+    "sha256": "cee6326c4b2d717174ff78e24257a067cbfdd492d625fd7236d13ac2c422aee1",
     "sizeBytes": 17408
   },
   "extractedActualBodies": {
     "path": "out/inventory-methods/verification/RecoveredBodies.g.cs",
-    "sha256": "ab261d043dc1d4ba75451eaf39a53f850e42456968443c4c1cec685c45b3c081",
-    "sizeBytes": 3925
+    "sha256": "928e80ffa9a204a5c8a73865d13e8c7546d441c135128cee57079abb449b7844",
+    "sizeBytes": 2279
   },
   "extractedBodyHashes": {
     "path": "out/inventory-methods/verification/extracted-bodies.json",
     "sha256": "6e5f773c428989bf9609d7eded9dcaf40079192702d0fe83176522157e389006",
     "sizeBytes": 2570
-  }
+  },
+  "sourceRevisionHistory": [
+    {
+      "reason": "Thirteen IntVec2 arithmetic/geometry/equality bodies added; the prior fifteen bodies remain unchanged.",
+      "baselineGitCommit": "dffe115d8b506b0e679226dc22c6d382060250a7",
+      "previousReport": {
+        "path": "out/intvec2-methods/history/inventory-methods-promotion-before-intvec2.json",
+        "sha256": "0f603f969f1141b2b2d636c91ac72fe63b878e1803efdc0b99168a91bce1ae44",
+        "sizeBytes": 16277
+      },
+      "previousSourceFiles": [
+        {
+          "path": "src/Assembly-CSharp/EFT/InventoryLogic/AmmoTemplate.cs",
+          "sha256": "446c9efbc30070c606f03aa8f489b0d7ebb8b5ebfaa77c4dda7c7b0419f8ae00",
+          "sizeBytes": 26290
+        },
+        {
+          "path": "src/Assembly-CSharp/EFT/InventoryLogic/Item.cs",
+          "sha256": "e3fc46e8a2f3f745d7eebefdfdea5a7b52455066e2fbacc75787c8c1a4407778",
+          "sizeBytes": 50412
+        },
+        {
+          "path": "src/Assembly-CSharp/IntVec2.cs",
+          "sha256": "32b7856678b5e7161ad72913355d15b1b9ba602972437172e91c7b9e66f759d1",
+          "sizeBytes": 6284
+        }
+      ],
+      "previousVerification": {
+        "status": "passed",
+        "configuration": "Release",
+        "command": "dotnet run --project tools/verify-inventory-methods/VerifyInventoryMethods.csproj --configuration Release",
+        "marker": "INVENTORY_METHODS_OK methods=15 cases=809 checks=2192",
+        "exitCode": 0,
+        "log": {
+          "path": "out/inventory-methods/verification/managed-release.log",
+          "sha256": "6f0c3c24031ec10d2a9fc8e3dd41fc1d9f1c7a50fd98b615bf9e38352cc78d7a",
+          "sizeBytes": 55
+        },
+        "methods": 15,
+        "cases": 809,
+        "checks": 2192,
+        "kind": "Current promoted statements extracted from original source files after hash, Token/Address and field-contract checks; compiled and executed with minimal dependency scaffolding, without compiling Main.",
+        "coverage": [
+          "Virtual-call ordering and override dispatch, including stack mutation during Weight.",
+          "Signed stack count fallback, single precision limits, negative zero and field NaN payload preservation.",
+          "Width before Height; all nonzero rotation values swap, including unnamed enum values.",
+          "Full discard truth table, short-circuit getter order and exception propagation.",
+          "Nullable/reference/Boolean backing getter identity.",
+          "Ammo accuracy positive/nonpositive branches, signed int32 addition/negation overflow, 512 deterministic random values and boundary values; separate armor field and nonmutation."
+        ],
+        "scaffolding": "Only dependency shapes and overrides are scaffolding. Each of the fifteen tested bodies is extracted from its actual promoted source. The unrecovered original constructors/setters and whole declaring classes are not compiled."
+      }
+    }
+  ],
+  "formatRevisionHistory": [
+    {
+      "reason": "CSharpier formatting and formatting-tolerant verification adapters; original native bytes and reviewed statement tokens remain unchanged.",
+      "formatterVersion": "1.4.2",
+      "formatterSyntaxTreeValidationEnabled": true,
+      "formatJournal": {
+        "path": "out/formatting/20261208-075712-4a54265e/formatting.json",
+        "sha256": "eecddbb13838c90b5053d509f2f162aaa30501cf93148260286bb06032a7a5bd",
+        "sizeBytes": 4482494
+      },
+      "preFormatArchive": {
+        "path": "out/format-proof-refresh/pre-format/journal.json",
+        "sha256": "ae4ebfe0513f8db579ab30f1879d520800c0497e584ec9bc0fe8d2a7442ad96c",
+        "sizeBytes": 5324
+      },
+      "previousReport": {
+        "path": "evidence/inventory-methods-promotion.json",
+        "sha256": "e34650c7849b950c6791cd08abd817ee1166febdc7ed7fcc3786b46cb161e0b2",
+        "sizeBytes": 19378
+      },
+      "previousReportSnapshot": {
+        "path": "out/format-proof-refresh/pre-format/reports/inventory-methods-promotion.json",
+        "sha256": "e34650c7849b950c6791cd08abd817ee1166febdc7ed7fcc3786b46cb161e0b2",
+        "sizeBytes": 19378
+      },
+      "previousSourceFiles": [
+        {
+          "path": "src/Assembly-CSharp/EFT/InventoryLogic/AmmoTemplate.cs",
+          "sha256": "446c9efbc30070c606f03aa8f489b0d7ebb8b5ebfaa77c4dda7c7b0419f8ae00",
+          "sizeBytes": 26290
+        },
+        {
+          "path": "src/Assembly-CSharp/EFT/InventoryLogic/Item.cs",
+          "sha256": "e3fc46e8a2f3f745d7eebefdfdea5a7b52455066e2fbacc75787c8c1a4407778",
+          "sizeBytes": 50412
+        },
+        {
+          "path": "src/Assembly-CSharp/IntVec2.cs",
+          "sha256": "470589335382c5c125d811474e73695500fbc75f57c6523718b7ca42ca7d62c4",
+          "sizeBytes": 6894
+        }
+      ],
+      "previousContractSourceFiles": [
+        {
+          "path": "src/Assembly-CSharp/EFT/InventoryLogic/ItemTemplate.cs",
+          "sha256": "cfc5665f40b04103ed74708c1113adfe4917dc6fa96fe4d6322984f88fe25fd0",
+          "sizeBytes": 21378
+        },
+        {
+          "path": "src/Assembly-CSharp/ItemRotation.cs",
+          "sha256": "28ea6f7a65b880cb7ae6d2092337b18b1f55de1e1c96faa5e4f161c0464cb517",
+          "sizeBytes": 423
+        }
+      ],
+      "previousVerification": {
+        "status": "passed",
+        "configuration": "Release",
+        "command": "dotnet run --project tools/verify-inventory-methods/VerifyInventoryMethods.csproj --configuration Release",
+        "marker": "INVENTORY_METHODS_OK methods=15 cases=809 checks=2192",
+        "exitCode": 0,
+        "log": {
+          "path": "out/inventory-methods/verification/managed-release-intvec2.log",
+          "sha256": "6f0c3c24031ec10d2a9fc8e3dd41fc1d9f1c7a50fd98b615bf9e38352cc78d7a",
+          "sizeBytes": 55
+        },
+        "methods": 15,
+        "cases": 809,
+        "checks": 2192,
+        "kind": "Current promoted statements extracted from original source files after hash, Token/Address and field-contract checks; compiled and executed with minimal dependency scaffolding, without compiling Main.",
+        "coverage": [
+          "Virtual-call ordering and override dispatch, including stack mutation during Weight.",
+          "Signed stack count fallback, single precision limits, negative zero and field NaN payload preservation.",
+          "Width before Height; all nonzero rotation values swap, including unnamed enum values.",
+          "Full discard truth table, short-circuit getter order and exception propagation.",
+          "Nullable/reference/Boolean backing getter identity.",
+          "Ammo accuracy positive/nonpositive branches, signed int32 addition/negation overflow, 512 deterministic random values and boundary values; separate armor field and nonmutation."
+        ],
+        "scaffolding": "Only dependency shapes and overrides are scaffolding. Each of the fifteen tested bodies is extracted from its actual promoted source. The unrecovered original constructors/setters and whole declaring classes are not compiled."
+      },
+      "previousVerificationInputs": [
+        {
+          "path": "tools/verify-inventory-methods/VerifyInventoryMethods.csproj",
+          "sha256": "d86abd11b40faf88429ded8c36cee7bcc81e5b5ace582a760933c22e63ced2ba",
+          "sizeBytes": 624
+        },
+        {
+          "path": "tools/verify-inventory-methods/Prepare.py",
+          "sha256": "4a8c70584adc623c9285caff52f28658a38b37582b5ca854f10f73676dc0b6c3",
+          "sizeBytes": 6229
+        },
+        {
+          "path": "tools/verify-inventory-methods/Program.cs",
+          "sha256": "9c75cdbf1c47fa189bf05aa468c4e623ac6742bdc0e50cc8650b15ff69c76aa8",
+          "sizeBytes": 11415
+        },
+        {
+          "path": "Directory.Build.props",
+          "sha256": "215adb8ba61f1cf72e7839cb2e16af834bfe1b28d8aef0d694d8e459d189e9ac",
+          "sizeBytes": 502
+        }
+      ],
+      "previousVerifierAssembly": {
+        "path": "out/managed/VerifyInventoryMethods/Release/net9.0/GameAssembly.InventoryMethods.Verification.dll",
+        "sha256": "619c4beb8cdbeaff7b0ee39eaa779e4a184bdb04a3f21077550c092c6264859e",
+        "sizeBytes": 17408
+      },
+      "previousExtractedBodies": {
+        "path": "out/inventory-methods/verification/RecoveredBodies.g.cs",
+        "sha256": "ab261d043dc1d4ba75451eaf39a53f850e42456968443c4c1cec685c45b3c081",
+        "sizeBytes": 3925
+      },
+      "sourceBeforeAfterBindings": [
+        {
+          "path": "src/Assembly-CSharp/EFT/InventoryLogic/AmmoTemplate.cs",
+          "beforeSha256": "446c9efbc30070c606f03aa8f489b0d7ebb8b5ebfaa77c4dda7c7b0419f8ae00",
+          "afterSha256": "d6180859f70c08197c7027125fb2901e27e39d9c4cbb9f82d08a92c2b17f70e7",
+          "verification": "CSharpier C# syntax-tree validation enabled"
+        },
+        {
+          "path": "src/Assembly-CSharp/EFT/InventoryLogic/Item.cs",
+          "beforeSha256": "e3fc46e8a2f3f745d7eebefdfdea5a7b52455066e2fbacc75787c8c1a4407778",
+          "afterSha256": "397e52f16c41ff4a709b1ea0bd089be376b2a42534a00b125354bee5dd34d9e9",
+          "verification": "CSharpier C# syntax-tree validation enabled"
+        },
+        {
+          "path": "src/Assembly-CSharp/IntVec2.cs",
+          "beforeSha256": "470589335382c5c125d811474e73695500fbc75f57c6523718b7ca42ca7d62c4",
+          "afterSha256": "0d6e4959312d205f8441e770345c0b22d8a0b953d94844e20d348571f8a2813b",
+          "verification": "CSharpier C# syntax-tree validation enabled"
+        },
+        {
+          "path": "src/Assembly-CSharp/EFT/InventoryLogic/ItemTemplate.cs",
+          "beforeSha256": "cfc5665f40b04103ed74708c1113adfe4917dc6fa96fe4d6322984f88fe25fd0",
+          "afterSha256": "6dc8bb0cb1edf2a30452d997be02773a0009546ddb9d088777ed1aac8df336fc",
+          "verification": "CSharpier C# syntax-tree validation enabled"
+        },
+        {
+          "path": "src/Assembly-CSharp/ItemRotation.cs",
+          "beforeSha256": "28ea6f7a65b880cb7ae6d2092337b18b1f55de1e1c96faa5e4f161c0464cb517",
+          "afterSha256": "709ed31eb27680cddd9a7c82ecdd3013cdc5b82e041ec20f0c6c01deae2b9f37",
+          "verification": "CSharpier C# syntax-tree validation enabled"
+        }
+      ],
+      "adapterChanges": {
+        "files": [
+          {
+            "path": "tools/recovery_source_checks.py",
+            "sha256": "12db162c582eef9d3016f4c78500fd3c14537acef18a2a66417cf7f982c05bb6",
+            "sizeBytes": 2394
+          },
+          {
+            "path": "tools/test_recovery_source_checks.py",
+            "sha256": "89899f1698feade90717ebe9ecba42ce70e7c16b1b208fbcfe770e00aed988dc",
+            "sizeBytes": 3206
+          },
+          {
+            "path": "tools/verify-simple-methods/Prepare.py",
+            "sha256": "880e6dc792e8d5074b4dec93991734f02815e375e08bd4cb2b517b40db4f9b1a",
+            "sizeBytes": 3233
+          },
+          {
+            "path": "tools/verify-inventory-methods/Prepare.py",
+            "sha256": "5c753efa40682932536b797bc0785a69af42ad951a3b6a1217983d71eb443e1e",
+            "sizeBytes": 5813
+          },
+          {
+            "path": "tools/verify-intvec2/Prepare.py",
+            "sha256": "f54b0977283299b03984554b2c55d8247b0156bbc0c2d04edf144ef11f85b00d",
+            "sizeBytes": 3084
+          }
+        ],
+        "scope": "Current reviewed bodies contain no string or character literals. Compare exact lexical tokens while ignoring whitespace; preserve unique original Token/Address/FieldOffset and provenance guards. ItemRotation accepts a trailing comma while checking exact member order, tokens and implicit values."
+      },
+      "historicalBaselineScope": "Existing sourceBaselines describe their original promotion transition. Their hashes and historical verification records are retained, not rewritten as formatting results.",
+      "postFormatVerification": {
+        "status": "passed",
+        "configuration": "Release",
+        "command": "dotnet run --project tools/verify-inventory-methods/VerifyInventoryMethods.csproj --configuration Release",
+        "marker": "INVENTORY_METHODS_OK methods=15 cases=809 checks=2192",
+        "methods": 15,
+        "cases": 809,
+        "checks": 2192,
+        "exitCode": 0,
+        "log": {
+          "path": "out/format-proof-refresh/post-format/inventory-release.log",
+          "sha256": "6f0c3c24031ec10d2a9fc8e3dd41fc1d9f1c7a50fd98b615bf9e38352cc78d7a",
+          "sizeBytes": 55
+        }
+      }
+    }
+  ]
 }

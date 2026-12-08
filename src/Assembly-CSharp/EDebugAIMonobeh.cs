@@ -7,6 +7,6 @@ using Il2CppDummyDll;
 [Token(Token = "0x200028B")]
 public enum EDebugAIMonobeh
 {
-	[Token(Token = "0x4000D1A")]
-	navGraphPoint
+    [Token(Token = "0x4000D1A")]
+    navGraphPoint,
 }

@@ -9,14 +9,18 @@ namespace EFT;
 [Token(Token = "0x2001CDF")]
 public enum ESkillClass
 {
-	[Token(Token = "0x400A983")]
-	Physical,
-	[Token(Token = "0x400A984")]
-	Combat,
-	[Token(Token = "0x400A985")]
-	Special,
-	[Token(Token = "0x400A986")]
-	Practical,
-	[Token(Token = "0x400A987")]
-	Mental
+    [Token(Token = "0x400A983")]
+    Physical,
+
+    [Token(Token = "0x400A984")]
+    Combat,
+
+    [Token(Token = "0x400A985")]
+    Special,
+
+    [Token(Token = "0x400A986")]
+    Practical,
+
+    [Token(Token = "0x400A987")]
+    Mental,
 }

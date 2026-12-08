@@ -9,14 +9,18 @@ namespace EFT;
 [Token(Token = "0x2001C33")]
 public enum EProfileStatus
 {
-	[Token(Token = "0x400A4DE")]
-	Free,
-	[Token(Token = "0x400A4DF")]
-	MatchWait,
-	[Token(Token = "0x400A4E0")]
-	Busy,
-	[Token(Token = "0x400A4E1")]
-	Leaving,
-	[Token(Token = "0x400A4E2")]
-	Transfer
+    [Token(Token = "0x400A4DE")]
+    Free,
+
+    [Token(Token = "0x400A4DF")]
+    MatchWait,
+
+    [Token(Token = "0x400A4E0")]
+    Busy,
+
+    [Token(Token = "0x400A4E1")]
+    Leaving,
+
+    [Token(Token = "0x400A4E2")]
+    Transfer,
 }

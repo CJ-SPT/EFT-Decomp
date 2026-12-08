@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.InventoryLogic;
 
 [Token(Token = "0x20030A8")]
-public interface ISyncOperationResult : ISyncOperation, IRollable, IOperationResult
-{
-}
+public interface ISyncOperationResult : ISyncOperation, IRollable, IOperationResult { }

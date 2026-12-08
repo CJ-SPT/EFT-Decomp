@@ -9,10 +9,12 @@ namespace RenderStackStructure.Grayscale;
 [Token(Token = "0x200027D")]
 public enum GrayscaleQuality
 {
-	[Token(Token = "0x40010FB")]
-	Good,
-	[Token(Token = "0x40010FC")]
-	Bad,
-	[Token(Token = "0x40010FD")]
-	Nice
+    [Token(Token = "0x40010FB")]
+    Good,
+
+    [Token(Token = "0x40010FC")]
+    Bad,
+
+    [Token(Token = "0x40010FD")]
+    Nice,
 }

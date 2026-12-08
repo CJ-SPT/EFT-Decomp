@@ -9,6 +9,6 @@ namespace EFT.Hideout;
 [Token(Token = "0x200256C")]
 public interface IProduceView
 {
-	[Token(Token = "0x600EB7D")]
-	void UpdateView();
+    [Token(Token = "0x600EB7D")]
+    void UpdateView();
 }

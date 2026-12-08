@@ -8,17 +8,17 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000292")]
 public interface IMiddleGraphPoint : IMiddleGraphPointIncome, IAICorePointLink
 {
-	[Token(Token = "0x170003E0")]
-	int CorePointId
-	{
-		[Token(Token = "0x6000EF8")]
-		get;
-	}
+    [Token(Token = "0x170003E0")]
+    int CorePointId
+    {
+        [Token(Token = "0x6000EF8")]
+        get;
+    }
 
-	[Token(Token = "0x170003E1")]
-	IReadOnlyList<MiddleGraphWay> OutgoingWays
-	{
-		[Token(Token = "0x6000EF9")]
-		get;
-	}
+    [Token(Token = "0x170003E1")]
+    IReadOnlyList<MiddleGraphWay> OutgoingWays
+    {
+        [Token(Token = "0x6000EF9")]
+        get;
+    }
 }

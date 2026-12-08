@@ -13,10 +13,10 @@ namespace System.Runtime.CompilerServices;
 [Embedded]
 internal sealed class IsUnmanagedAttribute : Attribute
 {
-	[Token(Token = "0x6000292")]
-	[Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
-	public IsUnmanagedAttribute()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000292 token=0x6000292 RVA=0x6C2000");
-	}
+    [Token(Token = "0x6000292")]
+    [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
+    public IsUnmanagedAttribute()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000292 token=0x6000292 RVA=0x6C2000");
+    }
 }

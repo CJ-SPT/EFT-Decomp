@@ -15,35 +15,35 @@ namespace Audio.AmbientSubsystem.AmbientSplineEmitter;
 [BurstCompile]
 internal struct ClearJob : IJobParallelFor
 {
-	[Token(Token = "0x400719A")]
-	[FieldOffset(Offset = "0x0")]
-	[WriteOnly]
-	public NativeArray<Vector3> calculatedClosestPoints;
+    [Token(Token = "0x400719A")]
+    [FieldOffset(Offset = "0x0")]
+    [WriteOnly]
+    public NativeArray<Vector3> calculatedClosestPoints;
 
-	[Token(Token = "0x400719B")]
-	[FieldOffset(Offset = "0x10")]
-	[WriteOnly]
-	public NativeArray<double> calculatedSqrDistances;
+    [Token(Token = "0x400719B")]
+    [FieldOffset(Offset = "0x10")]
+    [WriteOnly]
+    public NativeArray<double> calculatedSqrDistances;
 
-	[Token(Token = "0x400719C")]
-	[FieldOffset(Offset = "0x20")]
-	[WriteOnly]
-	public NativeArray<Vector3> segmentDirections;
+    [Token(Token = "0x400719C")]
+    [FieldOffset(Offset = "0x20")]
+    [WriteOnly]
+    public NativeArray<Vector3> segmentDirections;
 
-	[Token(Token = "0x400719D")]
-	[FieldOffset(Offset = "0x30")]
-	[WriteOnly]
-	public NativeArray<double> segmentWeights;
+    [Token(Token = "0x400719D")]
+    [FieldOffset(Offset = "0x30")]
+    [WriteOnly]
+    public NativeArray<double> segmentWeights;
 
-	[Token(Token = "0x400719E")]
-	[FieldOffset(Offset = "0x40")]
-	[WriteOnly]
-	public NativeArray<bool> segmentInRange;
+    [Token(Token = "0x400719E")]
+    [FieldOffset(Offset = "0x40")]
+    [WriteOnly]
+    public NativeArray<bool> segmentInRange;
 
-	[Token(Token = "0x60079E8")]
-	[Address(RVA = "0x2261C10", Offset = "0x2260610", VA = "0x182261C10", Slot = "4")]
-	public void Execute(int index)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060079E8 token=0x60079E8 RVA=0x2261C10");
-	}
+    [Token(Token = "0x60079E8")]
+    [Address(RVA = "0x2261C10", Offset = "0x2260610", VA = "0x182261C10", Slot = "4")]
+    public void Execute(int index)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060079E8 token=0x60079E8 RVA=0x2261C10");
+    }
 }

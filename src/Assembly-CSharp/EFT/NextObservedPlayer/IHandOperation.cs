@@ -9,17 +9,17 @@ namespace EFT.NextObservedPlayer;
 [Token(Token = "0x2002A59")]
 public interface IHandOperation : IHandOperationLifeCircle
 {
-	[Token(Token = "0x17002801")]
-	bool CanFastForward
-	{
-		[Token(Token = "0x601087E")]
-		get;
-	}
+    [Token(Token = "0x17002801")]
+    bool CanFastForward
+    {
+        [Token(Token = "0x601087E")]
+        get;
+    }
 
-	[Token(Token = "0x17002802")]
-	HandsOperationAnimatorCallbacks Callbacks
-	{
-		[Token(Token = "0x601087F")]
-		get;
-	}
+    [Token(Token = "0x17002802")]
+    HandsOperationAnimatorCallbacks Callbacks
+    {
+        [Token(Token = "0x601087F")]
+        get;
+    }
 }

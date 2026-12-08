@@ -10,18 +10,18 @@ namespace Comfort.Communication.Core;
 [RemoteProcedure]
 public interface IRemoteCommunicator
 {
-	[Token(Token = "0x600037A")]
-	void Validate(CommunicatorDefinition definition);
+    [Token(Token = "0x600037A")]
+    void Validate(CommunicatorDefinition definition);
 
-	[Token(Token = "0x600037B")]
-	void Register(CommunicationId id, bool unreliable);
+    [Token(Token = "0x600037B")]
+    void Register(CommunicationId id, bool unreliable);
 
-	[Token(Token = "0x600037C")]
-	void Register(CommunicationId[] reliableIds, CommunicationId[] unreliableIds);
+    [Token(Token = "0x600037C")]
+    void Register(CommunicationId[] reliableIds, CommunicationId[] unreliableIds);
 
-	[Token(Token = "0x600037D")]
-	void Unregister(CommunicationId id);
+    [Token(Token = "0x600037D")]
+    void Unregister(CommunicationId id);
 
-	[Token(Token = "0x600037E")]
-	void Unregister(CommunicationId[] ids);
+    [Token(Token = "0x600037E")]
+    void Unregister(CommunicationId[] ids);
 }

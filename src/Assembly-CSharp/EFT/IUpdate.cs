@@ -9,6 +9,6 @@ namespace EFT;
 [Token(Token = "0x200209B")]
 public interface IUpdate
 {
-	[Token(Token = "0x600D2B6")]
-	void Update(float deltaTime);
+    [Token(Token = "0x600D2B6")]
+    void Update(float deltaTime);
 }

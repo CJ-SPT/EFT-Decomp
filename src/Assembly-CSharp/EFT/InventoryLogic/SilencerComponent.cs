@@ -10,10 +10,10 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002DB4")]
 public class SilencerComponent : ItemComponent
 {
-	[Token(Token = "0x6011A2A")]
-	[Address(RVA = "0x700780", Offset = "0x6FF180", VA = "0x180700780")]
-	public SilencerComponent(Item item)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06011A2A token=0x6011A2A RVA=0x700780");
-	}
+    [Token(Token = "0x6011A2A")]
+    [Address(RVA = "0x700780", Offset = "0x6FF180", VA = "0x180700780")]
+    public SilencerComponent(Item item)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06011A2A token=0x6011A2A RVA=0x700780");
+    }
 }

@@ -9,6 +9,6 @@ namespace EFT.NetworkPackets;
 [Token(Token = "0x2000004")]
 public static class SerializationConstants
 {
-	[Token(Token = "0x4000002")]
-	public const int MAX_FRAME_INDEX = 2097151;
+    [Token(Token = "0x4000002")]
+    public const int MAX_FRAME_INDEX = 2097151;
 }

@@ -13,29 +13,26 @@ namespace RenderStackStructure;
 [Token(Token = "0x200001A")]
 public abstract class AntialiasingSettings : ScriptableObject
 {
-	[Token(Token = "0x40000A5")]
-	[FieldOffset(Offset = "0x18")]
-	[SerializeField]
-	private CameraPurpose _cameraPurpose;
+    [Token(Token = "0x40000A5")]
+    [FieldOffset(Offset = "0x18")]
+    [SerializeField]
+    private CameraPurpose _cameraPurpose;
 
-	[Token(Token = "0x17000023")]
-	public CameraPurpose CameraPurpose
-	{
-		[Token(Token = "0x600006C")]
-		[Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600006C token=0x600006C RVA=0x765DD0");
-		}
-	}
+    [Token(Token = "0x17000023")]
+    public CameraPurpose CameraPurpose
+    {
+        [Token(Token = "0x600006C")]
+        [Address(RVA = "0x765DD0", Offset = "0x7647D0", VA = "0x180765DD0")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600006C token=0x600006C RVA=0x765DD0"); }
+    }
 
-	[Token(Token = "0x600006D")]
-	public abstract IAntialiasing Create(FeatureContext context);
+    [Token(Token = "0x600006D")]
+    public abstract IAntialiasing Create(FeatureContext context);
 
-	[Token(Token = "0x600006E")]
-	[Address(RVA = "0x9624C0", Offset = "0x960EC0", VA = "0x1809624C0")]
-	protected AntialiasingSettings()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600006E token=0x600006E RVA=0x9624C0");
-	}
+    [Token(Token = "0x600006E")]
+    [Address(RVA = "0x9624C0", Offset = "0x960EC0", VA = "0x1809624C0")]
+    protected AntialiasingSettings()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600006E token=0x600006E RVA=0x9624C0");
+    }
 }

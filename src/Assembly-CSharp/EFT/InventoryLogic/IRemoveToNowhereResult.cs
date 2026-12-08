@@ -9,10 +9,10 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2003089")]
 public interface IRemoveToNowhereResult : IItemOperationResult, IOperationResult, IRollable, ISyncOperation
 {
-	[Token(Token = "0x17002F82")]
-	ItemsCount ItemsCount
-	{
-		[Token(Token = "0x60128A7")]
-		get;
-	}
+    [Token(Token = "0x17002F82")]
+    ItemsCount ItemsCount
+    {
+        [Token(Token = "0x60128A7")]
+        get;
+    }
 }

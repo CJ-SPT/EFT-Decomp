@@ -10,13 +10,13 @@ namespace Comfort.Common;
 [Token(Token = "0x2000009")]
 public interface IDestroyable
 {
-	[Token(Token = "0x17000007")]
-	bool Destroyed
-	{
-		[Token(Token = "0x6000041")]
-		get;
-	}
+    [Token(Token = "0x17000007")]
+    bool Destroyed
+    {
+        [Token(Token = "0x6000041")]
+        get;
+    }
 
-	[Token(Token = "0x14000001")]
-	event Action DestroyedEvent;
+    [Token(Token = "0x14000001")]
+    event Action DestroyedEvent;
 }

@@ -9,6 +9,6 @@ namespace EFT;
 [Token(Token = "0x2001F08")]
 public interface IVolumeControl
 {
-	[Token(Token = "0x600C829")]
-	void SetBaseVolume(float volume);
+    [Token(Token = "0x600C829")]
+    void SetBaseVolume(float volume);
 }

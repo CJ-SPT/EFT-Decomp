@@ -9,10 +9,12 @@ namespace EFT;
 [Token(Token = "0x2001C19")]
 public enum ESideType
 {
-	[Token(Token = "0x400A433")]
-	Pmc,
-	[Token(Token = "0x400A434")]
-	Savage,
-	[Token(Token = "0x400A435")]
-	Random
+    [Token(Token = "0x400A433")]
+    Pmc,
+
+    [Token(Token = "0x400A434")]
+    Savage,
+
+    [Token(Token = "0x400A435")]
+    Random,
 }

@@ -14,83 +14,71 @@ namespace ImageEffects.ColorCorrectionLutStructure;
 [CreateAssetMenu(menuName = "RenderStack/Image Effects/Color Correction LUT")]
 public class ColorCorrectionLutProfile : ImageEffectProfile<ColorCorrectionLut>
 {
-	[Token(Token = "0x400000B")]
-	[FieldOffset(Offset = "0x28")]
-	[SerializeField]
-	private Shader _shader;
+    [Token(Token = "0x400000B")]
+    [FieldOffset(Offset = "0x28")]
+    [SerializeField]
+    private Shader _shader;
 
-	[Token(Token = "0x400000C")]
-	[FieldOffset(Offset = "0x30")]
-	[SerializeField]
-	private Texture2D _twoDLookupTex;
+    [Token(Token = "0x400000C")]
+    [FieldOffset(Offset = "0x30")]
+    [SerializeField]
+    private Texture2D _twoDLookupTex;
 
-	[Token(Token = "0x400000D")]
-	[FieldOffset(Offset = "0x38")]
-	[SerializeField]
-	[Range(0f, 1f)]
-	private float _lutLerpAmount;
+    [Token(Token = "0x400000D")]
+    [FieldOffset(Offset = "0x38")]
+    [SerializeField]
+    [Range(0f, 1f)]
+    private float _lutLerpAmount;
 
-	[Token(Token = "0x400000E")]
-	[FieldOffset(Offset = "0x3C")]
-	[SerializeField]
-	[Min(0f)]
-	private float _gammaCorrection;
+    [Token(Token = "0x400000E")]
+    [FieldOffset(Offset = "0x3C")]
+    [SerializeField]
+    [Min(0f)]
+    private float _gammaCorrection;
 
-	[Token(Token = "0x17000003")]
-	public Shader Shader
-	{
-		[Token(Token = "0x600000D")]
-		[Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600000D token=0x600000D RVA=0x7246A0");
-		}
-	}
+    [Token(Token = "0x17000003")]
+    public Shader Shader
+    {
+        [Token(Token = "0x600000D")]
+        [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600000D token=0x600000D RVA=0x7246A0"); }
+    }
 
-	[Token(Token = "0x17000004")]
-	public Texture2D TwoDLookupTex
-	{
-		[Token(Token = "0x600000E")]
-		[Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600000E token=0x600000E RVA=0x78C440");
-		}
-	}
+    [Token(Token = "0x17000004")]
+    public Texture2D TwoDLookupTex
+    {
+        [Token(Token = "0x600000E")]
+        [Address(RVA = "0x78C440", Offset = "0x78AE40", VA = "0x18078C440")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600000E token=0x600000E RVA=0x78C440"); }
+    }
 
-	[Token(Token = "0x17000005")]
-	public float LutLerpAmount
-	{
-		[Token(Token = "0x600000F")]
-		[Address(RVA = "0x715F00", Offset = "0x714900", VA = "0x180715F00")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600000F token=0x600000F RVA=0x715F00");
-		}
-	}
+    [Token(Token = "0x17000005")]
+    public float LutLerpAmount
+    {
+        [Token(Token = "0x600000F")]
+        [Address(RVA = "0x715F00", Offset = "0x714900", VA = "0x180715F00")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600000F token=0x600000F RVA=0x715F00"); }
+    }
 
-	[Token(Token = "0x17000006")]
-	public float GammaCorrection
-	{
-		[Token(Token = "0x6000010")]
-		[Address(RVA = "0x715F20", Offset = "0x714920", VA = "0x180715F20")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000010 token=0x6000010 RVA=0x715F20");
-		}
-	}
+    [Token(Token = "0x17000006")]
+    public float GammaCorrection
+    {
+        [Token(Token = "0x6000010")]
+        [Address(RVA = "0x715F20", Offset = "0x714920", VA = "0x180715F20")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000010 token=0x6000010 RVA=0x715F20"); }
+    }
 
-	[Token(Token = "0x6000011")]
-	[Address(RVA = "0x49EE500", Offset = "0x49ECF00", VA = "0x1849EE500", Slot = "6")]
-	protected override ColorCorrectionLut CreateInternal(ImageEffectContext context)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000011 token=0x6000011 RVA=0x49EE500");
-	}
+    [Token(Token = "0x6000011")]
+    [Address(RVA = "0x49EE500", Offset = "0x49ECF00", VA = "0x1849EE500", Slot = "6")]
+    protected override ColorCorrectionLut CreateInternal(ImageEffectContext context)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000011 token=0x6000011 RVA=0x49EE500");
+    }
 
-	[Token(Token = "0x6000012")]
-	[Address(RVA = "0x49EE560", Offset = "0x49ECF60", VA = "0x1849EE560")]
-	public ColorCorrectionLutProfile()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000012 token=0x6000012 RVA=0x49EE560");
-	}
+    [Token(Token = "0x6000012")]
+    [Address(RVA = "0x49EE560", Offset = "0x49ECF60", VA = "0x1849EE560")]
+    public ColorCorrectionLutProfile()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000012 token=0x6000012 RVA=0x49EE560");
+    }
 }

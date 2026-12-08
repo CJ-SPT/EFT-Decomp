@@ -10,9 +10,9 @@ namespace EFT.UI;
 [Token(Token = "0x2003B40")]
 public interface ITabController
 {
-	[Token(Token = "0x60168A8")]
-	void Show();
+    [Token(Token = "0x60168A8")]
+    void Show();
 
-	[Token(Token = "0x60168A9")]
-	Task<bool> TryHide();
+    [Token(Token = "0x60168A9")]
+    Task<bool> TryHide();
 }

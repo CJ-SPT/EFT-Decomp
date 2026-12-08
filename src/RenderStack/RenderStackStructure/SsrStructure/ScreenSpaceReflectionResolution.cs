@@ -9,10 +9,12 @@ namespace RenderStackStructure.SsrStructure;
 [Token(Token = "0x200015D")]
 public enum ScreenSpaceReflectionResolution
 {
-	[Token(Token = "0x4000AAC")]
-	Downsampled,
-	[Token(Token = "0x4000AAD")]
-	FullSize,
-	[Token(Token = "0x4000AAE")]
-	Supersampled
+    [Token(Token = "0x4000AAC")]
+    Downsampled,
+
+    [Token(Token = "0x4000AAD")]
+    FullSize,
+
+    [Token(Token = "0x4000AAE")]
+    Supersampled,
 }

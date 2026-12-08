@@ -9,18 +9,24 @@ namespace EFT.ActiveHeadphones;
 [Token(Token = "0x2002483")]
 public enum EHeadphonesTemplateRole
 {
-	[Token(Token = "0x400CECC")]
-	Default,
-	[Token(Token = "0x400CECD")]
-	LowMute,
-	[Token(Token = "0x400CECE")]
-	StrongMute,
-	[Token(Token = "0x400CECF")]
-	Spectator,
-	[Token(Token = "0x400CED0")]
-	FromInventory,
-	[Token(Token = "0x400CED1")]
-	Fallback,
-	[Token(Token = "0x400CED2")]
-	FullMute
+    [Token(Token = "0x400CECC")]
+    Default,
+
+    [Token(Token = "0x400CECD")]
+    LowMute,
+
+    [Token(Token = "0x400CECE")]
+    StrongMute,
+
+    [Token(Token = "0x400CECF")]
+    Spectator,
+
+    [Token(Token = "0x400CED0")]
+    FromInventory,
+
+    [Token(Token = "0x400CED1")]
+    Fallback,
+
+    [Token(Token = "0x400CED2")]
+    FullMute,
 }

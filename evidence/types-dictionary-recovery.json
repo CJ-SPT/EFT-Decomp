@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "assembly": "NewAssembly",
-  "scope": "TypesDictionary<T> only; DataProvider and the remainder of NewAssembly remain unresolved.",
+  "scope": "TypesDictionary<T> independent source/type verification; DataProvider coverage is recorded separately in evidence/data-provider-recovery.json.",
   "evidenceKind": "Offline original native/metadata inspection and reconstructed managed execution; no original methods executed.",
   "binary": {
     "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
@@ -558,8 +558,8 @@
   },
   "source": {
     "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\TypesDictionary.cs",
-    "sha256": "e6cbd0731abb8810ce5063151428172cea795acbaf9d93321f26fcdf3aca5525",
-    "sizeBytes": 2733
+    "sha256": "e9f028b3a68beccacb8b0f57653cea060f03fd0951977c84b374d281bc7d2a07",
+    "sizeBytes": 2955
   },
   "compiledTypeContract": "flags, parent, interfaces, class generic constraints, field, property, method signatures and flags matched",
   "contractEvidence": {
@@ -576,15 +576,15 @@
     },
     "assembly": {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyTypesDictionary\\Release\\net9.0\\GameAssembly.TypesDictionary.Verification.dll",
-      "sha256": "e30944683806a3ff8a480b4034343e6c2cd5f954274ebec5d66b67faec7fb43d",
+      "sha256": "9274d5275716c76604ad3fb58fd187a4e6cb98a331d437d375dbf509e1bfab2d",
       "sizeBytes": 17920
     }
   },
   "sourceInputs": [
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\TypesDictionary.cs",
-      "sha256": "e6cbd0731abb8810ce5063151428172cea795acbaf9d93321f26fcdf3aca5525",
-      "sizeBytes": 2733
+      "sha256": "e9f028b3a68beccacb8b0f57653cea060f03fd0951977c84b374d281bc7d2a07",
+      "sizeBytes": 2955
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-types-dictionary\\VerifyTypesDictionary.csproj",
@@ -593,13 +593,13 @@
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-types-dictionary\\Program.cs",
-      "sha256": "c27893aeb816ec077c17955c46e80b0e3c189a9d4998e45e764d11e130831824",
-      "sizeBytes": 9570
+      "sha256": "9f7d674be233f4719cbfad55425e0175059f376b66e29ce104308171ca49cbaf",
+      "sizeBytes": 9787
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify_types_dictionary_recovery.py",
-      "sha256": "1a5115ba0f6687c859b7e575ada9c457e84303407658f8626772988997b409a2",
-      "sizeBytes": 7539
+      "sha256": "4c4d8997bac44f7b21cb87635e3d482bc4cc6b9609285c5b54371f0ca21bc498",
+      "sizeBytes": 7606
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_types_dictionary.py",
@@ -608,14 +608,170 @@
     },
     {
       "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
-      "sha256": "215adb8ba61f1cf72e7839cb2e16af834bfe1b28d8aef0d694d8e459d189e9ac",
-      "sizeBytes": 502
+      "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66",
+      "sizeBytes": 543
     }
   ],
   "limitations": [
     "Native instructions are statically reviewed; the installed game's runtime behavior is not executed.",
     "Generic reference and fully shared native bodies are paired by registration. SDK dictionary and cast behavior implement the corresponding managed operations.",
-    "The verifier compiles the actual selected source type in isolation; it does not execute unresolved DataProvider methods.",
+    "The verifier compiles the actual selected source type in isolation; full NewAssembly/DataProvider verification is recorded separately.",
     "The annotation helper is a derived metadata-only DLL reference; its framework scope normalization is independently verified by the reference preparer audit."
-  ]
+  ],
+  "formatRevision": {
+    "kind": "format-only-current-proof-refresh",
+    "journal": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\formatting\\20261208-075712-4a54265e\\formatting.json",
+      "sha256": "eecddbb13838c90b5053d509f2f162aaa30501cf93148260286bb06032a7a5bd",
+      "sizeBytes": 4482494
+    },
+    "previousReport": {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\types-dictionary-recovery\\ec2f2f2cbb9f06b7becd4b961939a818a25cfe11960d047efc6ae11c60162c2f\\report.json",
+      "sha256": "ec2f2f2cbb9f06b7becd4b961939a818a25cfe11960d047efc6ae11c60162c2f",
+      "sizeBytes": 20238
+    },
+    "sourceInputChanges": [
+      {
+        "path": "src/NewAssembly/TypesDictionary.cs",
+        "beforeSha256": "e6cbd0731abb8810ce5063151428172cea795acbaf9d93321f26fcdf3aca5525",
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\TypesDictionary.cs",
+          "sha256": "e9f028b3a68beccacb8b0f57653cea060f03fd0951977c84b374d281bc7d2a07",
+          "sizeBytes": 2955
+        },
+        "formatVerification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "tools/verify-types-dictionary/Program.cs",
+        "beforeSha256": "c27893aeb816ec077c17955c46e80b0e3c189a9d4998e45e764d11e130831824",
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-types-dictionary\\Program.cs",
+          "sha256": "9f7d674be233f4719cbfad55425e0175059f376b66e29ce104308171ca49cbaf",
+          "sizeBytes": 9787
+        },
+        "formatVerification": "CSharpier C# syntax-tree validation enabled"
+      },
+      {
+        "path": "Directory.Build.props",
+        "beforeSha256": "215adb8ba61f1cf72e7839cb2e16af834bfe1b28d8aef0d694d8e459d189e9ac",
+        "after": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+          "sha256": "bdc30342d7fac89e4033bceed8ffe83c484352fa3a7f4278d40fd2b810550e66",
+          "sizeBytes": 543
+        },
+        "formatVerification": "XML element/attribute/text scope matched"
+      }
+    ],
+    "archivedInputsAndOutputs": [
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\registration-feasibility.json",
+        "recordedSha256": "57d34abe93209b6654abae2fbfd5c4804dadf968c9c3191e3953dd099ffd11cc",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\types-dictionary-recovery\\ec2f2f2cbb9f06b7becd4b961939a818a25cfe11960d047efc6ae11c60162c2f\\files\\evidence\\registration-feasibility.json",
+          "sha256": "57d34abe93209b6654abae2fbfd5c4804dadf968c9c3191e3953dd099ffd11cc",
+          "sizeBytes": 63458
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\types-dictionary\\native-evidence.json",
+        "recordedSha256": "76d56cc78a25fa0107891e63eefd06e1e0534cb6bd7c713c9b0a36e2539f1a0d",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\types-dictionary-recovery\\ec2f2f2cbb9f06b7becd4b961939a818a25cfe11960d047efc6ae11c60162c2f\\files\\out\\types-dictionary\\native-evidence.json",
+          "sha256": "76d56cc78a25fa0107891e63eefd06e1e0534cb6bd7c713c9b0a36e2539f1a0d",
+          "sizeBytes": 1985817
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\NewAssembly\\TypesDictionary.cs",
+        "recordedSha256": "e6cbd0731abb8810ce5063151428172cea795acbaf9d93321f26fcdf3aca5525",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\types-dictionary-recovery\\ec2f2f2cbb9f06b7becd4b961939a818a25cfe11960d047efc6ae11c60162c2f\\files\\src\\NewAssembly\\TypesDictionary.cs",
+          "sha256": "e6cbd0731abb8810ce5063151428172cea795acbaf9d93321f26fcdf3aca5525",
+          "sizeBytes": 2733
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\types-dictionary\\validation\\contracts.json",
+        "recordedSha256": "e7a7e99cc71e49bfea99b5f975bdfdb8dd5fceadbb52944d58afdc94b8b76e00",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\types-dictionary-recovery\\ec2f2f2cbb9f06b7becd4b961939a818a25cfe11960d047efc6ae11c60162c2f\\files\\out\\types-dictionary\\validation\\contracts.json",
+          "sha256": "e7a7e99cc71e49bfea99b5f975bdfdb8dd5fceadbb52944d58afdc94b8b76e00",
+          "sizeBytes": 87218
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\types-dictionary\\validation\\managed.log",
+        "recordedSha256": "a333443c19c91de270cf2283bc1c5c5030240680fc8c326d147678c4f2554542",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\types-dictionary-recovery\\ec2f2f2cbb9f06b7becd4b961939a818a25cfe11960d047efc6ae11c60162c2f\\files\\out\\types-dictionary\\validation\\managed.log",
+          "sha256": "a333443c19c91de270cf2283bc1c5c5030240680fc8c326d147678c4f2554542",
+          "sizeBytes": 42
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\managed\\VerifyTypesDictionary\\Release\\net9.0\\GameAssembly.TypesDictionary.Verification.dll",
+        "recordedSha256": "e30944683806a3ff8a480b4034343e6c2cd5f954274ebec5d66b67faec7fb43d",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\types-dictionary-recovery\\ec2f2f2cbb9f06b7becd4b961939a818a25cfe11960d047efc6ae11c60162c2f\\files\\out\\managed\\VerifyTypesDictionary\\Release\\net9.0\\GameAssembly.TypesDictionary.Verification.dll",
+          "sha256": "e30944683806a3ff8a480b4034343e6c2cd5f954274ebec5d66b67faec7fb43d",
+          "sizeBytes": 17920
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-types-dictionary\\VerifyTypesDictionary.csproj",
+        "recordedSha256": "48de393c6952503ed0d99e2456d9370ced6eb51c135206fc19ab897d26d1ac9a",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\types-dictionary-recovery\\ec2f2f2cbb9f06b7becd4b961939a818a25cfe11960d047efc6ae11c60162c2f\\files\\tools\\verify-types-dictionary\\VerifyTypesDictionary.csproj",
+          "sha256": "48de393c6952503ed0d99e2456d9370ced6eb51c135206fc19ab897d26d1ac9a",
+          "sizeBytes": 1036
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-types-dictionary\\Program.cs",
+        "recordedSha256": "c27893aeb816ec077c17955c46e80b0e3c189a9d4998e45e764d11e130831824",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\types-dictionary-recovery\\ec2f2f2cbb9f06b7becd4b961939a818a25cfe11960d047efc6ae11c60162c2f\\files\\tools\\verify-types-dictionary\\Program.cs",
+          "sha256": "c27893aeb816ec077c17955c46e80b0e3c189a9d4998e45e764d11e130831824",
+          "sizeBytes": 9570
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify_types_dictionary_recovery.py",
+        "recordedSha256": "1a5115ba0f6687c859b7e575ada9c457e84303407658f8626772988997b409a2",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\types-dictionary-recovery\\ec2f2f2cbb9f06b7becd4b961939a818a25cfe11960d047efc6ae11c60162c2f\\files\\tools\\verify_types_dictionary_recovery.py",
+          "sha256": "1a5115ba0f6687c859b7e575ada9c457e84303407658f8626772988997b409a2",
+          "sizeBytes": 7539
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_types_dictionary.py",
+        "recordedSha256": "b58b4d4b93314130b04fe273febaa6b515b41ab30b6a1360ad32cb57db0a8fa0",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\types-dictionary-recovery\\ec2f2f2cbb9f06b7becd4b961939a818a25cfe11960d047efc6ae11c60162c2f\\files\\tools\\inspect_types_dictionary.py",
+          "sha256": "b58b4d4b93314130b04fe273febaa6b515b41ab30b6a1360ad32cb57db0a8fa0",
+          "sizeBytes": 6915
+        }
+      },
+      {
+        "originalPath": "E:\\SPT 5.0.x\\Development\\GameAssembly\\Directory.Build.props",
+        "recordedSha256": "215adb8ba61f1cf72e7839cb2e16af834bfe1b28d8aef0d694d8e459d189e9ac",
+        "snapshot": {
+          "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\recovery-history\\types-dictionary-recovery\\ec2f2f2cbb9f06b7becd4b961939a818a25cfe11960d047efc6ae11c60162c2f\\files\\Directory.Build.props",
+          "sha256": "215adb8ba61f1cf72e7839cb2e16af834bfe1b28d8aef0d694d8e459d189e9ac",
+          "sizeBytes": 502
+        }
+      }
+    ],
+    "unavailablePriorMutableOutputs": [],
+    "historicalRetentionComplete": true,
+    "validation": {
+      "formatterSyntaxTreeValidationPassed": true,
+      "preformatReferencedSourcesRetainedWhereJournalMatched": true,
+      "currentManagedChecksPassed": true,
+      "currentSourceInputsRefreshed": true,
+      "originalNativeEvidenceUnmodified": true
+    },
+    "limitation": "Missing mutable old outputs are not reconstructed or claimed retained. Historical report/source snapshots plus fresh current managed and contract checks establish current state."
+  }
 }

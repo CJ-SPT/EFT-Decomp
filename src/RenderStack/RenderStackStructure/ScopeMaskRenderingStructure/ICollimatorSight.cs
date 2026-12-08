@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace RenderStackStructure.ScopeMaskRenderingStructure;
 
 [Token(Token = "0x2000167")]
-public interface ICollimatorSight : IOpticSight
-{
-}
+public interface ICollimatorSight : IOpticSight { }

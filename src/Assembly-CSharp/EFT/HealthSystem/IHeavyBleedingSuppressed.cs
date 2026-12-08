@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.HealthSystem;
 
 [Token(Token = "0x2002C5B")]
-public interface IHeavyBleedingSuppressed : ISuppressedEffect
-{
-}
+public interface IHeavyBleedingSuppressed : ISuppressedEffect { }

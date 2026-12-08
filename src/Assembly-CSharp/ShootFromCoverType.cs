@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x20001C7")]
 public enum ShootFromCoverType
 {
-	[Token(Token = "0x40008DF")]
-	ToPlayer,
-	[Token(Token = "0x40008E0")]
-	ToPoint
+    [Token(Token = "0x40008DF")]
+    ToPlayer,
+
+    [Token(Token = "0x40008E0")]
+    ToPoint,
 }

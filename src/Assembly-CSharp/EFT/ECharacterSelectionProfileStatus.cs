@@ -11,19 +11,23 @@ namespace EFT;
 [JsonConverter(typeof(EnumConverter<ECharacterSelectionProfileStatus>))]
 public enum ECharacterSelectionProfileStatus
 {
-	[Token(Token = "0x400C2EF")]
-	[JsonEnumName("locked")]
-	Locked,
-	[Token(Token = "0x400C2F0")]
-	[JsonEnumName("empty")]
-	Empty,
-	[Token(Token = "0x400C2F1")]
-	[JsonEnumName("available")]
-	Available,
-	[Token(Token = "0x400C2F2")]
-	[JsonEnumName("in_raid")]
-	InRaid,
-	[Token(Token = "0x400C2F3")]
-	[JsonEnumName("available_for_purchase")]
-	AvailableForPurchase
+    [Token(Token = "0x400C2EF")]
+    [JsonEnumName("locked")]
+    Locked,
+
+    [Token(Token = "0x400C2F0")]
+    [JsonEnumName("empty")]
+    Empty,
+
+    [Token(Token = "0x400C2F1")]
+    [JsonEnumName("available")]
+    Available,
+
+    [Token(Token = "0x400C2F2")]
+    [JsonEnumName("in_raid")]
+    InRaid,
+
+    [Token(Token = "0x400C2F3")]
+    [JsonEnumName("available_for_purchase")]
+    AvailableForPurchase,
 }

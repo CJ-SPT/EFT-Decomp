@@ -7,10 +7,10 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000991")]
 public interface IStaticLoot
 {
-	[Token(Token = "0x17000AFC")]
-	string Id
-	{
-		[Token(Token = "0x6004519")]
-		get;
-	}
+    [Token(Token = "0x17000AFC")]
+    string Id
+    {
+        [Token(Token = "0x6004519")]
+        get;
+    }
 }

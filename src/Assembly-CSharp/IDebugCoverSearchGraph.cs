@@ -9,17 +9,17 @@ using UnityEngine;
 [Token(Token = "0x2000126")]
 internal interface IDebugCoverSearchGraph
 {
-	[Token(Token = "0x17000200")]
-	List<GroupPointSearchData> Checked
-	{
-		[Token(Token = "0x600078B")]
-		get;
-	}
+    [Token(Token = "0x17000200")]
+    List<GroupPointSearchData> Checked
+    {
+        [Token(Token = "0x600078B")]
+        get;
+    }
 
-	[Token(Token = "0x17000201")]
-	Vector3 PositionStart
-	{
-		[Token(Token = "0x600078C")]
-		get;
-	}
+    [Token(Token = "0x17000201")]
+    Vector3 PositionStart
+    {
+        [Token(Token = "0x600078C")]
+        get;
+    }
 }

@@ -9,12 +9,15 @@ namespace EFT.Settings.Graphics;
 [Token(Token = "0x2002294")]
 public enum EAntialiasingMode
 {
-	[Token(Token = "0x400C6E1")]
-	None,
-	[Token(Token = "0x400C6E2")]
-	FXAA,
-	[Token(Token = "0x400C6E3")]
-	TAA_Low,
-	[Token(Token = "0x400C6E4")]
-	TAA_High
+    [Token(Token = "0x400C6E1")]
+    None,
+
+    [Token(Token = "0x400C6E2")]
+    FXAA,
+
+    [Token(Token = "0x400C6E3")]
+    TAA_Low,
+
+    [Token(Token = "0x400C6E4")]
+    TAA_High,
 }

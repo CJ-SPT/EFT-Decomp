@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.HealthSystem;
 
 [Token(Token = "0x2002CB6")]
-public interface IPainKiller : IHealthEffect, IStackableFromDifferentTemplates, IDesirable, IInitializable
-{
-}
+public interface IPainKiller : IHealthEffect, IStackableFromDifferentTemplates, IDesirable, IInitializable { }

@@ -10,10 +10,10 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002F08")]
 public class OpticScopeTemplate : SightModTemplate
 {
-	[Token(Token = "0x60120E8")]
-	[Address(RVA = "0x1099E60", Offset = "0x1098860", VA = "0x181099E60")]
-	public OpticScopeTemplate()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060120E8 token=0x60120E8 RVA=0x1099E60");
-	}
+    [Token(Token = "0x60120E8")]
+    [Address(RVA = "0x1099E60", Offset = "0x1098860", VA = "0x181099E60")]
+    public OpticScopeTemplate()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060120E8 token=0x60120E8 RVA=0x1099E60");
+    }
 }

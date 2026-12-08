@@ -10,16 +10,16 @@ namespace Audio.Weapons;
 [Token(Token = "0x20010D1")]
 public interface IAudioFireModeSelector
 {
-	[Token(Token = "0x170010E0")]
-	EEmitterFireMode CurrentFireMode
-	{
-		[Token(Token = "0x6006EE8")]
-		get;
-	}
+    [Token(Token = "0x170010E0")]
+    EEmitterFireMode CurrentFireMode
+    {
+        [Token(Token = "0x6006EE8")]
+        get;
+    }
 
-	[Token(Token = "0x1400012E")]
-	event Action<EEmitterFireMode> FireModeChanged;
+    [Token(Token = "0x1400012E")]
+    event Action<EEmitterFireMode> FireModeChanged;
 
-	[Token(Token = "0x6006EEB")]
-	void SetFireMode(EEmitterFireMode fireMode);
+    [Token(Token = "0x6006EEB")]
+    void SetFireMode(EEmitterFireMode fireMode);
 }

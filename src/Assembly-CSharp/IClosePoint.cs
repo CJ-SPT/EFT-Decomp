@@ -7,6 +7,6 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000152")]
 public interface IClosePoint : IPositionPoint
 {
-	[Token(Token = "0x60008AA")]
-	bool IsSameMeaning(IClosePoint p1, float sDist, out IClosePoint worst);
+    [Token(Token = "0x60008AA")]
+    bool IsSameMeaning(IClosePoint p1, float sDist, out IClosePoint worst);
 }

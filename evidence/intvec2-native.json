@@ -1,0 +1,2276 @@
+{
+  "schemaVersion": 1,
+  "scope": "Thirteen additional original main-game IntVec2 bodies; static native-to-managed reconstruction.",
+  "binary": {
+    "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
+    "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3",
+    "sizeBytes": 129803232
+  },
+  "metadata": {
+    "path": "E:\\SPT 5.0.x\\EscapeFromTarkov_Data\\il2cpp_data\\Metadata\\global-metadata.dat",
+    "sha256": "13b12f17cb3297142ff8956c3e709125167cbfbe2094fc555ed0b586e65bd5d0",
+    "sizeBytes": 26858220
+  },
+  "registration": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\registration-feasibility.json",
+    "sha256": "57d34abe93209b6654abae2fbfd5c4804dadf968c9c3191e3953dd099ffd11cc",
+    "sizeBytes": 63458
+  },
+  "tool": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_intvec2_methods.py",
+    "sha256": "a35f12f7bf98e4cc4ddcd02041af080e888e3a67a25601c1f8099c5c333bdfdd",
+    "sizeBytes": 14090
+  },
+  "type": {
+    "typeDefinitionIndex": 2185,
+    "name": "IntVec2",
+    "originalToken": "0x0200088A",
+    "bitfield": 3089,
+    "nativeSize": 8,
+    "boxedInstanceSize": 24,
+    "sizeEntryFileOffset": 95966584,
+    "fields": [
+      {
+        "name": "X",
+        "originalToken": "0x04003187",
+        "type": {
+          "index": 56097,
+          "kind": "I4",
+          "attrs": "0x0006",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 17452,
+          "name": "Int32",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        },
+        "registeredBoxedOffset": 16,
+        "unboxedOffset": 0,
+        "fieldOffsetEntryFileOffset": 95269168
+      },
+      {
+        "name": "Y",
+        "originalToken": "0x04003188",
+        "type": {
+          "index": 56097,
+          "kind": "I4",
+          "attrs": "0x0006",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 17452,
+          "name": "Int32",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        },
+        "registeredBoxedOffset": 20,
+        "unboxedOffset": 4,
+        "fieldOffsetEntryFileOffset": 95269172
+      }
+    ]
+  },
+  "methods": [
+    {
+      "originalToken": "0x06003C75",
+      "dummyToken": "0x06003C75",
+      "methodIndex": 15476,
+      "declaringType": "IntVec2",
+      "declaringTypeDefinitionIndex": 2185,
+      "method": "Distance",
+      "methodFlags": 150,
+      "returnType": {
+        "index": 66583,
+        "kind": "R4",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17500,
+        "name": "Single",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [
+        {
+          "name": "a",
+          "type": {
+            "index": 56182,
+            "kind": "VALUETYPE",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 2185,
+            "name": "IntVec2",
+            "namespace": "",
+            "image": "Assembly-CSharp.dll"
+          }
+        },
+        {
+          "name": "b",
+          "type": {
+            "index": 56182,
+            "kind": "VALUETYPE",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 2185,
+            "name": "IntVec2",
+            "namespace": "",
+            "image": "Assembly-CSharp.dll"
+          }
+        }
+      ],
+      "sourceFile": "IntVec2.cs",
+      "body": "int x = unchecked(a.X - b.X);\nint y = unchecked(a.Y - b.Y);\nreturn (float)Math.Sqrt(unchecked(x * x + y * y));",
+      "interpretation": "Subtract each signed int32 component, square and add in wrapping int32, then convert that signed result to double, take sqrt, narrow to single. Negative wrapped sums enter the CRT sqrt path; they do not become widened positive distances.",
+      "native": {
+        "rva": "0x1CCB380",
+        "va": "0x181CCB380",
+        "fileOffset": 30186880,
+        "length": 163,
+        "bytesHex": "48895c2408574883ec308bf90f297424202bfa488bd948c1ea2048c1eb202bda803df8f19105007518488d0d78bb6205e8db0c93fef0830c2400c605def1910501488b0d60bb62050fafdb0fafff03df83b9e400000000660f6ef3f30fe6f67505e8fa9491fe0f57c0660f2ec67718660f51c6660f5ac0488b5c24400f287424204883c4305fc30f28c6e8ddae9dfe488b5c24400f28742420f20f5ac04883c4305fc3",
+        "sha256": "93d45b92cbdf00ad9e544616c0e4e1a0c51fb6e762eeb8693a5a1e4f0d79666b",
+        "methodPointerSlot": 15476,
+        "methodPointerFileOffset": 118082160,
+        "boundary": "Exact PE unwind function extent",
+        "instructions": [
+          {
+            "address": "0x181CCB380",
+            "length": 5,
+            "text": "mov [rsp+8],rbx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB385",
+            "length": 1,
+            "text": "push rdi",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB386",
+            "length": 4,
+            "text": "sub rsp,30h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB38A",
+            "length": 2,
+            "text": "mov edi,ecx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB38C",
+            "length": 5,
+            "text": "movaps [rsp+20h],xmm6",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB391",
+            "length": 2,
+            "text": "sub edi,edx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB393",
+            "length": 3,
+            "text": "mov rbx,rcx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB396",
+            "length": 4,
+            "text": "shr rdx,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB39A",
+            "length": 4,
+            "text": "shr rbx,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB39E",
+            "length": 2,
+            "text": "sub ebx,edx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB3A0",
+            "length": 7,
+            "text": "cmp byte ptr [1875EA59Fh],0",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB3A7",
+            "length": 2,
+            "text": "jne short 0000000181CCB3C1h",
+            "flow": "ConditionalBranch",
+            "target": "0x181CCB3C1"
+          },
+          {
+            "address": "0x181CCB3A9",
+            "length": 7,
+            "text": "lea rcx,[1872F6F28h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB3B0",
+            "length": 5,
+            "text": "call 00000001805FC090h",
+            "flow": "Call",
+            "target": "0x1805FC090"
+          },
+          {
+            "address": "0x181CCB3B5",
+            "length": 5,
+            "text": "lock or dword ptr [rsp],0",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB3BA",
+            "length": 7,
+            "text": "mov byte ptr [1875EA59Fh],1",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB3C1",
+            "length": 7,
+            "text": "mov rcx,[1872F6F28h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB3C8",
+            "length": 3,
+            "text": "imul ebx,ebx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB3CB",
+            "length": 3,
+            "text": "imul edi,edi",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB3CE",
+            "length": 2,
+            "text": "add ebx,edi",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB3D0",
+            "length": 7,
+            "text": "cmp dword ptr [rcx+0E4h],0",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB3D7",
+            "length": 4,
+            "text": "movd xmm6,ebx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB3DB",
+            "length": 4,
+            "text": "cvtdq2pd xmm6,xmm6",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB3DF",
+            "length": 2,
+            "text": "jne short 0000000181CCB3E6h",
+            "flow": "ConditionalBranch",
+            "target": "0x181CCB3E6"
+          },
+          {
+            "address": "0x181CCB3E1",
+            "length": 5,
+            "text": "call 00000001805E48E0h",
+            "flow": "Call",
+            "target": "0x1805E48E0"
+          },
+          {
+            "address": "0x181CCB3E6",
+            "length": 3,
+            "text": "xorps xmm0,xmm0",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB3E9",
+            "length": 4,
+            "text": "ucomisd xmm0,xmm6",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB3ED",
+            "length": 2,
+            "text": "ja short 0000000181CCB407h",
+            "flow": "ConditionalBranch",
+            "target": "0x181CCB407"
+          },
+          {
+            "address": "0x181CCB3EF",
+            "length": 4,
+            "text": "sqrtpd xmm0,xmm6",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB3F3",
+            "length": 4,
+            "text": "cvtpd2ps xmm0,xmm0",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB3F7",
+            "length": 5,
+            "text": "mov rbx,[rsp+40h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB3FC",
+            "length": 5,
+            "text": "movaps xmm6,[rsp+20h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB401",
+            "length": 4,
+            "text": "add rsp,30h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB405",
+            "length": 1,
+            "text": "pop rdi",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB406",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          },
+          {
+            "address": "0x181CCB407",
+            "length": 3,
+            "text": "movaps xmm0,xmm6",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB40A",
+            "length": 5,
+            "text": "call 00000001806A62ECh",
+            "flow": "Call",
+            "target": "0x1806A62EC"
+          },
+          {
+            "address": "0x181CCB40F",
+            "length": 5,
+            "text": "mov rbx,[rsp+40h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB414",
+            "length": 5,
+            "text": "movaps xmm6,[rsp+20h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB419",
+            "length": 4,
+            "text": "cvtsd2ss xmm0,xmm0",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB41D",
+            "length": 4,
+            "text": "add rsp,30h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB421",
+            "length": 1,
+            "text": "pop rdi",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB422",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      }
+    },
+    {
+      "originalToken": "0x06003C76",
+      "dummyToken": "0x06003C76",
+      "methodIndex": 15477,
+      "declaringType": "IntVec2",
+      "declaringTypeDefinitionIndex": 2185,
+      "method": "op_Addition",
+      "methodFlags": 2198,
+      "returnType": {
+        "index": 56182,
+        "kind": "VALUETYPE",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 2185,
+        "name": "IntVec2",
+        "namespace": "",
+        "image": "Assembly-CSharp.dll"
+      },
+      "parameters": [
+        {
+          "name": "a",
+          "type": {
+            "index": 56182,
+            "kind": "VALUETYPE",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 2185,
+            "name": "IntVec2",
+            "namespace": "",
+            "image": "Assembly-CSharp.dll"
+          }
+        },
+        {
+          "name": "b",
+          "type": {
+            "index": 56182,
+            "kind": "VALUETYPE",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 2185,
+            "name": "IntVec2",
+            "namespace": "",
+            "image": "Assembly-CSharp.dll"
+          }
+        }
+      ],
+      "sourceFile": "IntVec2.cs",
+      "body": "return new IntVec2(unchecked(a.X + b.X), unchecked(a.Y + b.Y));",
+      "interpretation": "Componentwise wrapping int32 addition; return low/high halves as X/Y.",
+      "native": {
+        "rva": "0x1CCB430",
+        "va": "0x181CCB430",
+        "fileOffset": 30187056,
+        "length": 27,
+        "bytesHex": "8d040a48c1e92048c1ea2003ca89442408894c240c488b442408c3",
+        "sha256": "30c5284de71e51f884e46326cd3055176e6f15ac4f0d1201759438f71377803c",
+        "methodPointerSlot": 15477,
+        "methodPointerFileOffset": 118082168,
+        "boundary": "Exact reviewed leaf extent through the last reachable RET; every conditional target remains in the body; no calls",
+        "instructions": [
+          {
+            "address": "0x181CCB430",
+            "length": 3,
+            "text": "lea eax,[rdx+rcx]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB433",
+            "length": 4,
+            "text": "shr rcx,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB437",
+            "length": 4,
+            "text": "shr rdx,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB43B",
+            "length": 2,
+            "text": "add ecx,edx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB43D",
+            "length": 4,
+            "text": "mov [rsp+8],eax",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB441",
+            "length": 4,
+            "text": "mov [rsp+0Ch],ecx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB445",
+            "length": 5,
+            "text": "mov rax,[rsp+8]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB44A",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      }
+    },
+    {
+      "originalToken": "0x06003C77",
+      "dummyToken": "0x06003C77",
+      "methodIndex": 15478,
+      "declaringType": "IntVec2",
+      "declaringTypeDefinitionIndex": 2185,
+      "method": "op_Subtraction",
+      "methodFlags": 2198,
+      "returnType": {
+        "index": 56182,
+        "kind": "VALUETYPE",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 2185,
+        "name": "IntVec2",
+        "namespace": "",
+        "image": "Assembly-CSharp.dll"
+      },
+      "parameters": [
+        {
+          "name": "a",
+          "type": {
+            "index": 56182,
+            "kind": "VALUETYPE",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 2185,
+            "name": "IntVec2",
+            "namespace": "",
+            "image": "Assembly-CSharp.dll"
+          }
+        },
+        {
+          "name": "b",
+          "type": {
+            "index": 56182,
+            "kind": "VALUETYPE",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 2185,
+            "name": "IntVec2",
+            "namespace": "",
+            "image": "Assembly-CSharp.dll"
+          }
+        }
+      ],
+      "sourceFile": "IntVec2.cs",
+      "body": "return new IntVec2(unchecked(a.X - b.X), unchecked(a.Y - b.Y));",
+      "interpretation": "Componentwise wrapping int32 subtraction.",
+      "native": {
+        "rva": "0x1CCB450",
+        "va": "0x181CCB450",
+        "fileOffset": 30187088,
+        "length": 28,
+        "bytesHex": "8bc148c1e9202bc248c1ea202bca89442408894c240c488b442408c3",
+        "sha256": "acbd947b7d460d3687b3a8eaa6743a29b7093febdc54d52b6adcbfea2597eefe",
+        "methodPointerSlot": 15478,
+        "methodPointerFileOffset": 118082176,
+        "boundary": "Exact reviewed leaf extent through the last reachable RET; every conditional target remains in the body; no calls",
+        "instructions": [
+          {
+            "address": "0x181CCB450",
+            "length": 2,
+            "text": "mov eax,ecx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB452",
+            "length": 4,
+            "text": "shr rcx,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB456",
+            "length": 2,
+            "text": "sub eax,edx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB458",
+            "length": 4,
+            "text": "shr rdx,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB45C",
+            "length": 2,
+            "text": "sub ecx,edx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB45E",
+            "length": 4,
+            "text": "mov [rsp+8],eax",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB462",
+            "length": 4,
+            "text": "mov [rsp+0Ch],ecx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB466",
+            "length": 5,
+            "text": "mov rax,[rsp+8]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB46B",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      }
+    },
+    {
+      "originalToken": "0x06003C78",
+      "dummyToken": "0x06003C78",
+      "methodIndex": 15479,
+      "declaringType": "IntVec2",
+      "declaringTypeDefinitionIndex": 2185,
+      "method": "op_UnaryNegation",
+      "methodFlags": 2198,
+      "returnType": {
+        "index": 56182,
+        "kind": "VALUETYPE",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 2185,
+        "name": "IntVec2",
+        "namespace": "",
+        "image": "Assembly-CSharp.dll"
+      },
+      "parameters": [
+        {
+          "name": "a",
+          "type": {
+            "index": 56182,
+            "kind": "VALUETYPE",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 2185,
+            "name": "IntVec2",
+            "namespace": "",
+            "image": "Assembly-CSharp.dll"
+          }
+        }
+      ],
+      "sourceFile": "IntVec2.cs",
+      "body": "return new IntVec2(unchecked(-a.X), unchecked(-a.Y));",
+      "interpretation": "Componentwise NEG; int.MinValue remains int.MinValue.",
+      "native": {
+        "rva": "0x1CCB470",
+        "va": "0x181CCB470",
+        "fileOffset": 30187120,
+        "length": 24,
+        "bytesHex": "8bc148c1e920f7d8f7d9894c240c89442408488b442408c3",
+        "sha256": "1b8c64a021b3255b1c15dfa6adef3f5cc4ac4151a81be9b64431d6c3280e86c4",
+        "methodPointerSlot": 15479,
+        "methodPointerFileOffset": 118082184,
+        "boundary": "Exact reviewed leaf extent through the last reachable RET; every conditional target remains in the body; no calls",
+        "instructions": [
+          {
+            "address": "0x181CCB470",
+            "length": 2,
+            "text": "mov eax,ecx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB472",
+            "length": 4,
+            "text": "shr rcx,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB476",
+            "length": 2,
+            "text": "neg eax",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB478",
+            "length": 2,
+            "text": "neg ecx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB47A",
+            "length": 4,
+            "text": "mov [rsp+0Ch],ecx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB47E",
+            "length": 4,
+            "text": "mov [rsp+8],eax",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB482",
+            "length": 5,
+            "text": "mov rax,[rsp+8]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB487",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      }
+    },
+    {
+      "originalToken": "0x06003C7A",
+      "dummyToken": "0x06003C7A",
+      "methodIndex": 15481,
+      "declaringType": "IntVec2",
+      "declaringTypeDefinitionIndex": 2185,
+      "method": "op_Multiply",
+      "methodFlags": 2198,
+      "returnType": {
+        "index": 56182,
+        "kind": "VALUETYPE",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 2185,
+        "name": "IntVec2",
+        "namespace": "",
+        "image": "Assembly-CSharp.dll"
+      },
+      "parameters": [
+        {
+          "name": "a",
+          "type": {
+            "index": 56182,
+            "kind": "VALUETYPE",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 2185,
+            "name": "IntVec2",
+            "namespace": "",
+            "image": "Assembly-CSharp.dll"
+          }
+        },
+        {
+          "name": "d",
+          "type": {
+            "index": 56092,
+            "kind": "I4",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17452,
+            "name": "Int32",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          }
+        }
+      ],
+      "sourceFile": "IntVec2.cs",
+      "body": "return new IntVec2(unchecked(a.X * d), unchecked(a.Y * d));",
+      "interpretation": "IMUL truncates each component/scalar product to its low32 bits.",
+      "native": {
+        "rva": "0x1CCB4C0",
+        "va": "0x181CCB4C0",
+        "fileOffset": 30187200,
+        "length": 26,
+        "bytesHex": "8bc148c1e9200fafc20fafca89442408894c240c488b442408c3",
+        "sha256": "f6c5e772cf4d39d4d9968c49a6f1fabc352ee16dbb725f31ba56cfbf8251bf07",
+        "methodPointerSlot": 15481,
+        "methodPointerFileOffset": 118082200,
+        "boundary": "Exact reviewed leaf extent through the last reachable RET; every conditional target remains in the body; no calls",
+        "instructions": [
+          {
+            "address": "0x181CCB4C0",
+            "length": 2,
+            "text": "mov eax,ecx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB4C2",
+            "length": 4,
+            "text": "shr rcx,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB4C6",
+            "length": 3,
+            "text": "imul eax,edx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB4C9",
+            "length": 3,
+            "text": "imul ecx,edx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB4CC",
+            "length": 4,
+            "text": "mov [rsp+8],eax",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB4D0",
+            "length": 4,
+            "text": "mov [rsp+0Ch],ecx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB4D4",
+            "length": 5,
+            "text": "mov rax,[rsp+8]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB4D9",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      }
+    },
+    {
+      "originalToken": "0x06003C7C",
+      "dummyToken": "0x06003C7C",
+      "methodIndex": 15483,
+      "declaringType": "IntVec2",
+      "declaringTypeDefinitionIndex": 2185,
+      "method": "op_Multiply",
+      "methodFlags": 2198,
+      "returnType": {
+        "index": 56182,
+        "kind": "VALUETYPE",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 2185,
+        "name": "IntVec2",
+        "namespace": "",
+        "image": "Assembly-CSharp.dll"
+      },
+      "parameters": [
+        {
+          "name": "d",
+          "type": {
+            "index": 56092,
+            "kind": "I4",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17452,
+            "name": "Int32",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          }
+        },
+        {
+          "name": "a",
+          "type": {
+            "index": 56182,
+            "kind": "VALUETYPE",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 2185,
+            "name": "IntVec2",
+            "namespace": "",
+            "image": "Assembly-CSharp.dll"
+          }
+        }
+      ],
+      "sourceFile": "IntVec2.cs",
+      "body": "return new IntVec2(unchecked(d * a.X), unchecked(d * a.Y));",
+      "interpretation": "Same wrapping multiplication with reversed public operand order; independently token-bound native body.",
+      "native": {
+        "rva": "0x1CCB510",
+        "va": "0x181CCB510",
+        "fileOffset": 30187280,
+        "length": 26,
+        "bytesHex": "8bc248c1ea200fafc10fafd18944241089542414488b442410c3",
+        "sha256": "007c79c8137bc9e43459de65e00f1a2963ec5101d6eb0625c56f25eb9e5c5ae7",
+        "methodPointerSlot": 15483,
+        "methodPointerFileOffset": 118082216,
+        "boundary": "Exact reviewed leaf extent through the last reachable RET; every conditional target remains in the body; no calls",
+        "instructions": [
+          {
+            "address": "0x181CCB510",
+            "length": 2,
+            "text": "mov eax,edx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB512",
+            "length": 4,
+            "text": "shr rdx,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB516",
+            "length": 3,
+            "text": "imul eax,ecx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB519",
+            "length": 3,
+            "text": "imul edx,ecx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB51C",
+            "length": 4,
+            "text": "mov [rsp+10h],eax",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB520",
+            "length": 4,
+            "text": "mov [rsp+14h],edx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB524",
+            "length": 5,
+            "text": "mov rax,[rsp+10h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB529",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      }
+    },
+    {
+      "originalToken": "0x06003C7D",
+      "dummyToken": "0x06003C7D",
+      "methodIndex": 15484,
+      "declaringType": "IntVec2",
+      "declaringTypeDefinitionIndex": 2185,
+      "method": "op_Multiply",
+      "methodFlags": 2198,
+      "returnType": {
+        "index": 56182,
+        "kind": "VALUETYPE",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 2185,
+        "name": "IntVec2",
+        "namespace": "",
+        "image": "Assembly-CSharp.dll"
+      },
+      "parameters": [
+        {
+          "name": "a",
+          "type": {
+            "index": 56182,
+            "kind": "VALUETYPE",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 2185,
+            "name": "IntVec2",
+            "namespace": "",
+            "image": "Assembly-CSharp.dll"
+          }
+        },
+        {
+          "name": "b",
+          "type": {
+            "index": 56182,
+            "kind": "VALUETYPE",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 2185,
+            "name": "IntVec2",
+            "namespace": "",
+            "image": "Assembly-CSharp.dll"
+          }
+        }
+      ],
+      "sourceFile": "IntVec2.cs",
+      "body": "return new IntVec2(unchecked(a.X * b.X), unchecked(a.Y * b.Y));",
+      "interpretation": "Two independent signed component products, retaining their low32 bits.",
+      "native": {
+        "rva": "0x1CCB530",
+        "va": "0x181CCB530",
+        "fileOffset": 30187312,
+        "length": 30,
+        "bytesHex": "8bc248c1ea200fafc148c1e9200fafca89442408894c240c488b442408c3",
+        "sha256": "dda815007c8121042da48d1f0e8be1b232066c0a54c83f94d9e2bd07831dd070",
+        "methodPointerSlot": 15484,
+        "methodPointerFileOffset": 118082224,
+        "boundary": "Exact reviewed leaf extent through the last reachable RET; every conditional target remains in the body; no calls",
+        "instructions": [
+          {
+            "address": "0x181CCB530",
+            "length": 2,
+            "text": "mov eax,edx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB532",
+            "length": 4,
+            "text": "shr rdx,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB536",
+            "length": 3,
+            "text": "imul eax,ecx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB539",
+            "length": 4,
+            "text": "shr rcx,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB53D",
+            "length": 3,
+            "text": "imul ecx,edx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB540",
+            "length": 4,
+            "text": "mov [rsp+8],eax",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB544",
+            "length": 4,
+            "text": "mov [rsp+0Ch],ecx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB548",
+            "length": 5,
+            "text": "mov rax,[rsp+8]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB54D",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      }
+    },
+    {
+      "originalToken": "0x06003C7F",
+      "dummyToken": "0x06003C7F",
+      "methodIndex": 15486,
+      "declaringType": "IntVec2",
+      "declaringTypeDefinitionIndex": 2185,
+      "method": "op_Division",
+      "methodFlags": 2198,
+      "returnType": {
+        "index": 56182,
+        "kind": "VALUETYPE",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 2185,
+        "name": "IntVec2",
+        "namespace": "",
+        "image": "Assembly-CSharp.dll"
+      },
+      "parameters": [
+        {
+          "name": "a",
+          "type": {
+            "index": 56182,
+            "kind": "VALUETYPE",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 2185,
+            "name": "IntVec2",
+            "namespace": "",
+            "image": "Assembly-CSharp.dll"
+          }
+        },
+        {
+          "name": "d",
+          "type": {
+            "index": 56092,
+            "kind": "I4",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 17452,
+            "name": "Int32",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          }
+        }
+      ],
+      "sourceFile": "IntVec2.cs",
+      "body": "return new IntVec2(a.X / d, a.Y / d);",
+      "interpretation": "CDQ/IDIV for X first, then Y; truncate signed quotients toward zero. Zero denominator and int.MinValue/-1 are native divide-fault conditions. Managed exception classes are verified only for the reconstructed C#.",
+      "native": {
+        "rva": "0x1CCB580",
+        "va": "0x181CCB580",
+        "fileOffset": 30187392,
+        "length": 33,
+        "bytesHex": "448bc28bc19948c1e92041f7f8894424088bc19941f7f88944240c488b442408c3",
+        "sha256": "e19dc043b533300e3b8bb319caa57f148c19f1d6b69222954e88ea49841ce844",
+        "methodPointerSlot": 15486,
+        "methodPointerFileOffset": 118082240,
+        "boundary": "Exact reviewed leaf extent through the last reachable RET; every conditional target remains in the body; no calls",
+        "instructions": [
+          {
+            "address": "0x181CCB580",
+            "length": 3,
+            "text": "mov r8d,edx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB583",
+            "length": 2,
+            "text": "mov eax,ecx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB585",
+            "length": 1,
+            "text": "cdq",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB586",
+            "length": 4,
+            "text": "shr rcx,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB58A",
+            "length": 3,
+            "text": "idiv r8d",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB58D",
+            "length": 4,
+            "text": "mov [rsp+8],eax",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB591",
+            "length": 2,
+            "text": "mov eax,ecx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB593",
+            "length": 1,
+            "text": "cdq",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB594",
+            "length": 3,
+            "text": "idiv r8d",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB597",
+            "length": 4,
+            "text": "mov [rsp+0Ch],eax",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB59B",
+            "length": 5,
+            "text": "mov rax,[rsp+8]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB5A0",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      }
+    },
+    {
+      "originalToken": "0x06003C80",
+      "dummyToken": "0x06003C80",
+      "methodIndex": 15487,
+      "declaringType": "IntVec2",
+      "declaringTypeDefinitionIndex": 2185,
+      "method": "op_Equality",
+      "methodFlags": 2198,
+      "returnType": {
+        "index": 41695,
+        "kind": "BOOLEAN",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17388,
+        "name": "Boolean",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [
+        {
+          "name": "lhs",
+          "type": {
+            "index": 56182,
+            "kind": "VALUETYPE",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 2185,
+            "name": "IntVec2",
+            "namespace": "",
+            "image": "Assembly-CSharp.dll"
+          }
+        },
+        {
+          "name": "rhs",
+          "type": {
+            "index": 56182,
+            "kind": "VALUETYPE",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 2185,
+            "name": "IntVec2",
+            "namespace": "",
+            "image": "Assembly-CSharp.dll"
+          }
+        }
+      ],
+      "sourceFile": "IntVec2.cs",
+      "body": "return lhs.X == rhs.X && lhs.Y == rhs.Y;",
+      "interpretation": "Branch on X mismatch; compare Y only when X matches.",
+      "native": {
+        "rva": "0xC34850",
+        "va": "0x180C34850",
+        "fileOffset": 12792400,
+        "length": 21,
+        "bytesHex": "3bca740332c0c348c1e92048c1ea203bca0f94c0c3",
+        "sha256": "99bbdfd9414a9b20c97d650bbe2a7cd3391dd0c3c120e81346c05887cec30fef",
+        "methodPointerSlot": 15487,
+        "methodPointerFileOffset": 118082248,
+        "boundary": "Exact reviewed leaf extent through the last reachable RET; every conditional target remains in the body; no calls",
+        "instructions": [
+          {
+            "address": "0x180C34850",
+            "length": 2,
+            "text": "cmp ecx,edx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x180C34852",
+            "length": 2,
+            "text": "je short 0000000180C34857h",
+            "flow": "ConditionalBranch",
+            "target": "0x180C34857"
+          },
+          {
+            "address": "0x180C34854",
+            "length": 2,
+            "text": "xor al,al",
+            "flow": "Next"
+          },
+          {
+            "address": "0x180C34856",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          },
+          {
+            "address": "0x180C34857",
+            "length": 4,
+            "text": "shr rcx,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x180C3485B",
+            "length": 4,
+            "text": "shr rdx,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x180C3485F",
+            "length": 2,
+            "text": "cmp ecx,edx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x180C34861",
+            "length": 3,
+            "text": "sete al",
+            "flow": "Next"
+          },
+          {
+            "address": "0x180C34864",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      }
+    },
+    {
+      "originalToken": "0x06003C81",
+      "dummyToken": "0x06003C81",
+      "methodIndex": 15488,
+      "declaringType": "IntVec2",
+      "declaringTypeDefinitionIndex": 2185,
+      "method": "op_Inequality",
+      "methodFlags": 2198,
+      "returnType": {
+        "index": 41695,
+        "kind": "BOOLEAN",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17388,
+        "name": "Boolean",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [
+        {
+          "name": "lhs",
+          "type": {
+            "index": 56182,
+            "kind": "VALUETYPE",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 2185,
+            "name": "IntVec2",
+            "namespace": "",
+            "image": "Assembly-CSharp.dll"
+          }
+        },
+        {
+          "name": "rhs",
+          "type": {
+            "index": 56182,
+            "kind": "VALUETYPE",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": true,
+            "typeDefinitionIndex": 2185,
+            "name": "IntVec2",
+            "namespace": "",
+            "image": "Assembly-CSharp.dll"
+          }
+        }
+      ],
+      "sourceFile": "IntVec2.cs",
+      "body": "return lhs.X != rhs.X || lhs.Y != rhs.Y;",
+      "interpretation": "Return true on X mismatch; otherwise return Y inequality.",
+      "native": {
+        "rva": "0x1CCB5B0",
+        "va": "0x181CCB5B0",
+        "fileOffset": 30187440,
+        "length": 21,
+        "bytesHex": "3bca7403b001c348c1e92048c1ea203bca0f95c0c3",
+        "sha256": "3f752ea0a715eb6ed206a771f721699b5bafbe6ca6f744b8e062f30a3b76f807",
+        "methodPointerSlot": 15488,
+        "methodPointerFileOffset": 118082256,
+        "boundary": "Exact reviewed leaf extent through the last reachable RET; every conditional target remains in the body; no calls",
+        "instructions": [
+          {
+            "address": "0x181CCB5B0",
+            "length": 2,
+            "text": "cmp ecx,edx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB5B2",
+            "length": 2,
+            "text": "je short 0000000181CCB5B7h",
+            "flow": "ConditionalBranch",
+            "target": "0x181CCB5B7"
+          },
+          {
+            "address": "0x181CCB5B4",
+            "length": 2,
+            "text": "mov al,1",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB5B6",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          },
+          {
+            "address": "0x181CCB5B7",
+            "length": 4,
+            "text": "shr rcx,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB5BB",
+            "length": 4,
+            "text": "shr rdx,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB5BF",
+            "length": 2,
+            "text": "cmp ecx,edx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB5C1",
+            "length": 3,
+            "text": "setne al",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB5C4",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      }
+    },
+    {
+      "originalToken": "0x06003C82",
+      "dummyToken": "0x06003C82",
+      "methodIndex": 15489,
+      "declaringType": "IntVec2",
+      "declaringTypeDefinitionIndex": 2185,
+      "method": "get_Length",
+      "methodFlags": 2182,
+      "returnType": {
+        "index": 66583,
+        "kind": "R4",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17500,
+        "name": "Single",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "sourceFile": "IntVec2.cs",
+      "body": "return (float)Math.Sqrt(unchecked(X * X + Y * Y));",
+      "interpretation": "Read X/Y from the unboxed receiver, IMUL both and ADD in int32 before signed double conversion and sqrt. Overflow is intentionally retained.",
+      "native": {
+        "rva": "0x1CCB5D0",
+        "va": "0x181CCB5D0",
+        "fileOffset": 30187472,
+        "length": 140,
+        "bytesHex": "40534883ec30803dc2ef910500488bd90f297424207518488d0d3ab96205e89d0a93fef0830c2400c605a0ef9105018b0b8b43040fafc90fafc003c8660f6ef1488b0d11b96205f30fe6f683b9e4000000007505e8b79291fe0f57c0660f2ec67713660f51c6660f5ac00f287424204883c4305bc30f28c6e89fac9dfe0f28742420f20f5ac04883c4305bc3",
+        "sha256": "5afff71ce087f6b047633cb1d77f584c0ef85ae8053499ca62cc4b01411fb28d",
+        "methodPointerSlot": 15489,
+        "methodPointerFileOffset": 118082264,
+        "boundary": "Exact PE unwind function extent",
+        "instructions": [
+          {
+            "address": "0x181CCB5D0",
+            "length": 2,
+            "text": "push rbx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB5D2",
+            "length": 4,
+            "text": "sub rsp,30h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB5D6",
+            "length": 7,
+            "text": "cmp byte ptr [1875EA59Fh],0",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB5DD",
+            "length": 3,
+            "text": "mov rbx,rcx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB5E0",
+            "length": 5,
+            "text": "movaps [rsp+20h],xmm6",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB5E5",
+            "length": 2,
+            "text": "jne short 0000000181CCB5FFh",
+            "flow": "ConditionalBranch",
+            "target": "0x181CCB5FF"
+          },
+          {
+            "address": "0x181CCB5E7",
+            "length": 7,
+            "text": "lea rcx,[1872F6F28h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB5EE",
+            "length": 5,
+            "text": "call 00000001805FC090h",
+            "flow": "Call",
+            "target": "0x1805FC090"
+          },
+          {
+            "address": "0x181CCB5F3",
+            "length": 5,
+            "text": "lock or dword ptr [rsp],0",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB5F8",
+            "length": 7,
+            "text": "mov byte ptr [1875EA59Fh],1",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB5FF",
+            "length": 2,
+            "text": "mov ecx,[rbx]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB601",
+            "length": 3,
+            "text": "mov eax,[rbx+4]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB604",
+            "length": 3,
+            "text": "imul ecx,ecx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB607",
+            "length": 3,
+            "text": "imul eax,eax",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB60A",
+            "length": 2,
+            "text": "add ecx,eax",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB60C",
+            "length": 4,
+            "text": "movd xmm6,ecx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB610",
+            "length": 7,
+            "text": "mov rcx,[1872F6F28h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB617",
+            "length": 4,
+            "text": "cvtdq2pd xmm6,xmm6",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB61B",
+            "length": 7,
+            "text": "cmp dword ptr [rcx+0E4h],0",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB622",
+            "length": 2,
+            "text": "jne short 0000000181CCB629h",
+            "flow": "ConditionalBranch",
+            "target": "0x181CCB629"
+          },
+          {
+            "address": "0x181CCB624",
+            "length": 5,
+            "text": "call 00000001805E48E0h",
+            "flow": "Call",
+            "target": "0x1805E48E0"
+          },
+          {
+            "address": "0x181CCB629",
+            "length": 3,
+            "text": "xorps xmm0,xmm0",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB62C",
+            "length": 4,
+            "text": "ucomisd xmm0,xmm6",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB630",
+            "length": 2,
+            "text": "ja short 0000000181CCB645h",
+            "flow": "ConditionalBranch",
+            "target": "0x181CCB645"
+          },
+          {
+            "address": "0x181CCB632",
+            "length": 4,
+            "text": "sqrtpd xmm0,xmm6",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB636",
+            "length": 4,
+            "text": "cvtpd2ps xmm0,xmm0",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB63A",
+            "length": 5,
+            "text": "movaps xmm6,[rsp+20h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB63F",
+            "length": 4,
+            "text": "add rsp,30h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB643",
+            "length": 1,
+            "text": "pop rbx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB644",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          },
+          {
+            "address": "0x181CCB645",
+            "length": 3,
+            "text": "movaps xmm0,xmm6",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB648",
+            "length": 5,
+            "text": "call 00000001806A62ECh",
+            "flow": "Call",
+            "target": "0x1806A62EC"
+          },
+          {
+            "address": "0x181CCB64D",
+            "length": 5,
+            "text": "movaps xmm6,[rsp+20h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB652",
+            "length": 4,
+            "text": "cvtsd2ss xmm0,xmm0",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB656",
+            "length": 4,
+            "text": "add rsp,30h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB65A",
+            "length": 1,
+            "text": "pop rbx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB65B",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      }
+    },
+    {
+      "originalToken": "0x06003C84",
+      "dummyToken": "0x06003C84",
+      "methodIndex": 15491,
+      "declaringType": "IntVec2",
+      "declaringTypeDefinitionIndex": 2185,
+      "method": "Equals",
+      "methodFlags": 198,
+      "returnType": {
+        "index": 41695,
+        "kind": "BOOLEAN",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17388,
+        "name": "Boolean",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [
+        {
+          "name": "other",
+          "type": {
+            "index": 60673,
+            "kind": "OBJECT",
+            "attrs": "0x0000",
+            "byref": false,
+            "valuetype": false,
+            "typeDefinitionIndex": 17654,
+            "name": "Object",
+            "namespace": "System",
+            "image": "mscorlib.dll"
+          }
+        }
+      ],
+      "sourceFile": "IntVec2.cs",
+      "body": "return other is IntVec2 value && X == value.X && Y == value.Y;",
+      "interpretation": "Null/wrong boxed class returns false. Exact IntVec2 class is checked before unboxing and component comparisons; X mismatch returns false without comparing Y.",
+      "native": {
+        "rva": "0x1CCB660",
+        "va": "0x181CCB660",
+        "fileOffset": 30187616,
+        "length": 139,
+        "bytesHex": "48895c2408574883ec20803d2fef910500488bda488bf97518488d0d909d5c05e80b0a93fef0830c2400c6050fef9105014885db743f488b15739d5c0533c0483913480f44c34885c0742a488b0b488b424048394140752a488b43103907751548c1e8203947040f94c0488b5c24304883c4205fc3488b5c243032c04883c4205fc3488bcbe8d69690fecc",
+        "sha256": "287a84121d55b3e3afd67de8c0bac463764df8dd3c58d6243d60eee06ccaaf94",
+        "methodPointerSlot": 15491,
+        "methodPointerFileOffset": 118082280,
+        "boundary": "Exact PE unwind function extent",
+        "instructions": [
+          {
+            "address": "0x181CCB660",
+            "length": 5,
+            "text": "mov [rsp+8],rbx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB665",
+            "length": 1,
+            "text": "push rdi",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB666",
+            "length": 4,
+            "text": "sub rsp,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB66A",
+            "length": 7,
+            "text": "cmp byte ptr [1875EA5A0h],0",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB671",
+            "length": 3,
+            "text": "mov rbx,rdx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB674",
+            "length": 3,
+            "text": "mov rdi,rcx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB677",
+            "length": 2,
+            "text": "jne short 0000000181CCB691h",
+            "flow": "ConditionalBranch",
+            "target": "0x181CCB691"
+          },
+          {
+            "address": "0x181CCB679",
+            "length": 7,
+            "text": "lea rcx,[187295410h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB680",
+            "length": 5,
+            "text": "call 00000001805FC090h",
+            "flow": "Call",
+            "target": "0x1805FC090"
+          },
+          {
+            "address": "0x181CCB685",
+            "length": 5,
+            "text": "lock or dword ptr [rsp],0",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB68A",
+            "length": 7,
+            "text": "mov byte ptr [1875EA5A0h],1",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB691",
+            "length": 3,
+            "text": "test rbx,rbx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB694",
+            "length": 2,
+            "text": "je short 0000000181CCB6D5h",
+            "flow": "ConditionalBranch",
+            "target": "0x181CCB6D5"
+          },
+          {
+            "address": "0x181CCB696",
+            "length": 7,
+            "text": "mov rdx,[187295410h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB69D",
+            "length": 2,
+            "text": "xor eax,eax",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB69F",
+            "length": 3,
+            "text": "cmp [rbx],rdx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB6A2",
+            "length": 4,
+            "text": "cmove rax,rbx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB6A6",
+            "length": 3,
+            "text": "test rax,rax",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB6A9",
+            "length": 2,
+            "text": "je short 0000000181CCB6D5h",
+            "flow": "ConditionalBranch",
+            "target": "0x181CCB6D5"
+          },
+          {
+            "address": "0x181CCB6AB",
+            "length": 3,
+            "text": "mov rcx,[rbx]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB6AE",
+            "length": 4,
+            "text": "mov rax,[rdx+40h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB6B2",
+            "length": 4,
+            "text": "cmp [rcx+40h],rax",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB6B6",
+            "length": 2,
+            "text": "jne short 0000000181CCB6E2h",
+            "flow": "ConditionalBranch",
+            "target": "0x181CCB6E2"
+          },
+          {
+            "address": "0x181CCB6B8",
+            "length": 4,
+            "text": "mov rax,[rbx+10h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB6BC",
+            "length": 2,
+            "text": "cmp [rdi],eax",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB6BE",
+            "length": 2,
+            "text": "jne short 0000000181CCB6D5h",
+            "flow": "ConditionalBranch",
+            "target": "0x181CCB6D5"
+          },
+          {
+            "address": "0x181CCB6C0",
+            "length": 4,
+            "text": "shr rax,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB6C4",
+            "length": 3,
+            "text": "cmp [rdi+4],eax",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB6C7",
+            "length": 3,
+            "text": "sete al",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB6CA",
+            "length": 5,
+            "text": "mov rbx,[rsp+30h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB6CF",
+            "length": 4,
+            "text": "add rsp,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB6D3",
+            "length": 1,
+            "text": "pop rdi",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB6D4",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          },
+          {
+            "address": "0x181CCB6D5",
+            "length": 5,
+            "text": "mov rbx,[rsp+30h]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB6DA",
+            "length": 2,
+            "text": "xor al,al",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB6DC",
+            "length": 4,
+            "text": "add rsp,20h",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB6E0",
+            "length": 1,
+            "text": "pop rdi",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB6E1",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          },
+          {
+            "address": "0x181CCB6E2",
+            "length": 3,
+            "text": "mov rcx,rbx",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB6E5",
+            "length": 5,
+            "text": "call 00000001805D4DC0h",
+            "flow": "Call",
+            "target": "0x1805D4DC0"
+          },
+          {
+            "address": "0x181CCB6EA",
+            "length": 1,
+            "text": "int 3",
+            "flow": "Interrupt"
+          }
+        ]
+      }
+    },
+    {
+      "originalToken": "0x06003C85",
+      "dummyToken": "0x06003C85",
+      "methodIndex": 15492,
+      "declaringType": "IntVec2",
+      "declaringTypeDefinitionIndex": 2185,
+      "method": "GetHashCode",
+      "methodFlags": 198,
+      "returnType": {
+        "index": 56092,
+        "kind": "I4",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 17452,
+        "name": "Int32",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      },
+      "parameters": [],
+      "sourceFile": "IntVec2.cs",
+      "body": "return X ^ (Y << 2);",
+      "interpretation": "Load Y, shift its low32 bits left by2, XOR with X, return int32.",
+      "native": {
+        "rva": "0x1CCB6F0",
+        "va": "0x181CCB6F0",
+        "fileOffset": 30187760,
+        "length": 9,
+        "bytesHex": "8b4104c1e0023301c3",
+        "sha256": "753466ff61fc2cdf914de8db728c8c61a32581f46825e89ad7a53585497f3caf",
+        "methodPointerSlot": 15492,
+        "methodPointerFileOffset": 118082288,
+        "boundary": "Exact reviewed leaf extent through the last reachable RET; every conditional target remains in the body; no calls",
+        "instructions": [
+          {
+            "address": "0x181CCB6F0",
+            "length": 3,
+            "text": "mov eax,[rcx+4]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB6F3",
+            "length": 3,
+            "text": "shl eax,2",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB6F6",
+            "length": 2,
+            "text": "xor eax,[rcx]",
+            "flow": "Next"
+          },
+          {
+            "address": "0x181CCB6F8",
+            "length": 1,
+            "text": "ret",
+            "flow": "Return"
+          }
+        ]
+      }
+    }
+  ],
+  "nativeClassUsages": [
+    {
+      "va": "0x1872F6F28",
+      "fileOffset": 120537384,
+      "rawEncodedUsage": "0x2001CB09",
+      "type": {
+        "index": 58756,
+        "kind": "CLASS",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": false,
+        "typeDefinitionIndex": 17463,
+        "name": "Math",
+        "namespace": "System",
+        "image": "mscorlib.dll"
+      }
+    },
+    {
+      "va": "0x187295410",
+      "fileOffset": 120137232,
+      "rawEncodedUsage": "0x2001B6ED",
+      "type": {
+        "index": 56182,
+        "kind": "VALUETYPE",
+        "attrs": "0x0000",
+        "byref": false,
+        "valuetype": true,
+        "typeDefinitionIndex": 2185,
+        "name": "IntVec2",
+        "namespace": "",
+        "image": "Assembly-CSharp.dll"
+      }
+    }
+  ],
+  "negativeSqrtHelper": {
+    "canonicalMethodIndex": 106305,
+    "canonicalOriginalToken": "0x060008FC",
+    "canonicalMethodPointerFileOffset": 122747640,
+    "canonicalVA": "0x1847B8040",
+    "canonicalFileOffset": 75196992,
+    "canonicalBytesHex": "0f57c9660f2ec87705f20f51c0c3e999e2eefb",
+    "canonicalSha256": "14b904867f1b5d85eb30125cc8479b29382961d2fe2873aac9835334c486d0e7",
+    "negativeHelperVA": "0x1806A62EC",
+    "negativeHelperFileOffset": 6969068,
+    "negativeHelperLength": 201,
+    "negativeHelperSha256": "232e1e297d7b635d23f3b74f39aff8f288efe4bc42e643083954fe494b8457ce",
+    "errorNameLiteralVA": "0x185AC47DC",
+    "errorNameLiteral": "sqrt",
+    "canonicalImage": "mscorlib.dll",
+    "canonicalDeclaringType": "System.Math",
+    "canonicalMethod": "Sqrt",
+    "canonicalReturnType": {
+      "index": 47161,
+      "kind": "R8",
+      "attrs": "0x0000",
+      "byref": false,
+      "valuetype": true,
+      "typeDefinitionIndex": 17402,
+      "name": "Double",
+      "namespace": "System",
+      "image": "mscorlib.dll"
+    },
+    "canonicalParameters": [
+      {
+        "name": "d",
+        "type": {
+          "index": 47161,
+          "kind": "R8",
+          "attrs": "0x0000",
+          "byref": false,
+          "valuetype": true,
+          "typeDefinitionIndex": 17402,
+          "name": "Double",
+          "namespace": "System",
+          "image": "mscorlib.dll"
+        }
+      }
+    ],
+    "canonicalInstructions": [
+      {
+        "address": "0x1847B8040",
+        "text": "xorps xmm1,xmm1"
+      },
+      {
+        "address": "0x1847B8043",
+        "text": "ucomisd xmm1,xmm0"
+      },
+      {
+        "address": "0x1847B8047",
+        "text": "ja short 00000001847B804Eh"
+      },
+      {
+        "address": "0x1847B8049",
+        "text": "sqrtsd xmm0,xmm0"
+      },
+      {
+        "address": "0x1847B804D",
+        "text": "ret"
+      },
+      {
+        "address": "0x1847B804E",
+        "text": "jmp near ptr 00000001806A62ECh"
+      }
+    ]
+  },
+  "decoderOutput": {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\intvec2-methods\\native\\decoded-instructions.json",
+    "sha256": "5e588b31567e511df2d511b5a84f45bd005280a78bc4ce1a1f1fcbdfe3f2c3a6",
+    "sizeBytes": 46082
+  },
+  "sourceInputs": [
+    {
+      "path": "F:\\Unity\\Editor\\6000.5.7f1\\Editor\\Data\\il2cpp\\libil2cpp\\il2cpp-blob.h",
+      "sha256": "173bbdfa15b389ef4ac6375a476c68115abd338a390ca2b357982f01234a638d",
+      "sizeBytes": 2359
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\BepInEx\\core\\Iced.dll",
+      "sha256": "f058c01321b4cdfc9b9151879e88e59571c8d0ba176fbcf95bc936a8f3d073ed",
+      "sizeBytes": 1896448
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\out\\intvec2-methods\\native\\decode_iced.ps1",
+      "sha256": "f740aba099b8c49f30711310ac36da125afad2518d746917b065acac4aa2ffc5",
+      "sizeBytes": 1724
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_registration.py",
+      "sha256": "51764729135a1c3a272e3adbee81d0c9243bee5fc9015e0d1a9da842e0b6fd6c",
+      "sizeBytes": 18592
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_metadata107.py",
+      "sha256": "e78f11bfc91f0953bf21d9eef02ee29e75f1415884fee910b35a2dbcc964249d",
+      "sizeBytes": 23121
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_type_contracts.py",
+      "sha256": "e86caec0a280c492feab04ecee6153c995bc03673e0d7118d7f79d13c6eb7235",
+      "sizeBytes": 37495
+    },
+    {
+      "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_runtime_startup.py",
+      "sha256": "b43b645c2ff40f529ff0d3248c02236fa17fc43d31aff6a694b714fc305f1e93",
+      "sizeBytes": 22186
+    }
+  ],
+  "deferred": [
+    {
+      "originalToken": "0x06003C79",
+      "reason": "Float product narrowing: out-of-range/NaN CVTTSS2SI behavior differs across managed runtime versions."
+    },
+    {
+      "originalToken": "0x06003C7B",
+      "reason": "Same float narrowing boundary."
+    },
+    {
+      "originalToken": "0x06003C7E",
+      "reason": "Float division/narrowing boundary, including zero and NaN."
+    },
+    {
+      "originalToken": "0x06003C86",
+      "reason": "Formatting and current-culture helper chain not included in this batch."
+    },
+    {
+      "originalToken": "0x06003C87",
+      "reason": "Formatted integer/string helper chain not included in this batch."
+    },
+    {
+      "originalToken": "0x06003C88",
+      "reason": "Unity Vector2 conversion not required for this integer/geometry batch."
+    }
+  ],
+  "limitations": [
+    "No original game/native method was executed; original execution behavior is inferred from bounded instructions.",
+    "Ordinary round-to-nearest floating point and masked FP exceptions are assumed; alternate native MXCSR settings are outside this source contract.",
+    "System.Math/IntVec2 metadata initialization and IL2CPP boxed-type machinery are represented by normal managed C# type/math behavior, not emitted as explicit runtime scaffolding.",
+    "Native IDIV faults for denominator zero and int.MinValue/-1 are observed statically. Exact original Windows/IL2CPP exception translation is unobserved; tests report the reconstructed managed exception classes only.",
+    "The original IntVec2 constructor is separately reviewed in evidence/inventory-methods-native.json; six other original methods remain explicitly unrecovered."
+  ]
+}

@@ -9,12 +9,12 @@ using UnityEngine;
 [Token(Token = "0x20003D8")]
 public interface IBossAskingForSuppress
 {
-	[Token(Token = "0x6001A88")]
-	bool WantSuppress();
+    [Token(Token = "0x6001A88")]
+    bool WantSuppress();
 
-	[Token(Token = "0x6001A89")]
-	void SetWantSuppress();
+    [Token(Token = "0x6001A89")]
+    void SetWantSuppress();
 
-	[Token(Token = "0x6001A8A")]
-	void ReportEnemy(IPlayer enemy, Vector3 enemypos, EEnemyPartVisibleType visibleType);
+    [Token(Token = "0x6001A8A")]
+    void ReportEnemy(IPlayer enemy, Vector3 enemypos, EEnemyPartVisibleType visibleType);
 }

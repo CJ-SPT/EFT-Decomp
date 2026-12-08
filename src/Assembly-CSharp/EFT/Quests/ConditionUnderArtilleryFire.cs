@@ -12,10 +12,10 @@ namespace EFT.Quests;
 [Obfuscation(Exclude = true)]
 public class ConditionUnderArtilleryFire : Condition
 {
-	[Token(Token = "0x60190B6")]
-	[Address(RVA = "0x19D0F40", Offset = "0x19CF940", VA = "0x1819D0F40")]
-	public ConditionUnderArtilleryFire()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060190B6 token=0x60190B6 RVA=0x19D0F40");
-	}
+    [Token(Token = "0x60190B6")]
+    [Address(RVA = "0x19D0F40", Offset = "0x19CF940", VA = "0x1819D0F40")]
+    public ConditionUnderArtilleryFire()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060190B6 token=0x60190B6 RVA=0x19D0F40");
+    }
 }

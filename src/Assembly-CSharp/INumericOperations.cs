@@ -7,9 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000CEE")]
 public interface INumericOperations<T>
 {
-	[Token(Token = "0x6005901")]
-	T Add(T x, T y);
+    [Token(Token = "0x6005901")]
+    T Add(T x, T y);
 
-	[Token(Token = "0x6005902")]
-	T Divide(T x, int divisor);
+    [Token(Token = "0x6005902")]
+    T Divide(T x, int divisor);
 }

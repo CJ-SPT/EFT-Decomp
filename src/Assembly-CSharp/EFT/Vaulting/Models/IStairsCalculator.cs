@@ -9,6 +9,6 @@ namespace EFT.Vaulting.Models;
 [Token(Token = "0x20028AB")]
 public interface IStairsCalculator
 {
-	[Token(Token = "0x600FF90")]
-	bool IsStairsCondition();
+    [Token(Token = "0x600FF90")]
+    bool IsStairsCondition();
 }

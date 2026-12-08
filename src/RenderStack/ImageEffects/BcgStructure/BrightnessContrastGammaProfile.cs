@@ -14,135 +14,114 @@ namespace ImageEffects.BcgStructure;
 [CreateAssetMenu(menuName = "RenderStack/Image Effects/Brightness Contrast Gamma")]
 public class BrightnessContrastGammaProfile : ImageEffectProfile<BrightnessContrastGamma>
 {
-	[Token(Token = "0x400002C")]
-	[FieldOffset(Offset = "0x28")]
-	[SerializeField]
-	private Shader _shader;
+    [Token(Token = "0x400002C")]
+    [FieldOffset(Offset = "0x28")]
+    [SerializeField]
+    private Shader _shader;
 
-	[Token(Token = "0x400002D")]
-	[FieldOffset(Offset = "0x30")]
-	[SerializeField]
-	[Range(-100f, 100f)]
-	private float _brightness;
+    [Token(Token = "0x400002D")]
+    [FieldOffset(Offset = "0x30")]
+    [SerializeField]
+    [Range(-100f, 100f)]
+    private float _brightness;
 
-	[Token(Token = "0x400002E")]
-	[FieldOffset(Offset = "0x34")]
-	[SerializeField]
-	[Range(-100f, 100f)]
-	private float _contrast;
+    [Token(Token = "0x400002E")]
+    [FieldOffset(Offset = "0x34")]
+    [SerializeField]
+    [Range(-100f, 100f)]
+    private float _contrast;
 
-	[Token(Token = "0x400002F")]
-	[FieldOffset(Offset = "0x38")]
-	[SerializeField]
-	[Range(0f, 1f)]
-	private float _redCoeff;
+    [Token(Token = "0x400002F")]
+    [FieldOffset(Offset = "0x38")]
+    [SerializeField]
+    [Range(0f, 1f)]
+    private float _redCoeff;
 
-	[Token(Token = "0x4000030")]
-	[FieldOffset(Offset = "0x3C")]
-	[SerializeField]
-	[Range(0f, 1f)]
-	private float _greenCoeff;
+    [Token(Token = "0x4000030")]
+    [FieldOffset(Offset = "0x3C")]
+    [SerializeField]
+    [Range(0f, 1f)]
+    private float _greenCoeff;
 
-	[Token(Token = "0x4000031")]
-	[FieldOffset(Offset = "0x40")]
-	[SerializeField]
-	[Range(0f, 1f)]
-	private float _blueCoeff;
+    [Token(Token = "0x4000031")]
+    [FieldOffset(Offset = "0x40")]
+    [SerializeField]
+    [Range(0f, 1f)]
+    private float _blueCoeff;
 
-	[Token(Token = "0x4000032")]
-	[FieldOffset(Offset = "0x44")]
-	[SerializeField]
-	[Range(0.1f, 9.9f)]
-	private float _gamma;
+    [Token(Token = "0x4000032")]
+    [FieldOffset(Offset = "0x44")]
+    [SerializeField]
+    [Range(0.1f, 9.9f)]
+    private float _gamma;
 
-	[Token(Token = "0x17000011")]
-	public Shader Shader
-	{
-		[Token(Token = "0x6000030")]
-		[Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000030 token=0x6000030 RVA=0x7246A0");
-		}
-	}
+    [Token(Token = "0x17000011")]
+    public Shader Shader
+    {
+        [Token(Token = "0x6000030")]
+        [Address(RVA = "0x7246A0", Offset = "0x7230A0", VA = "0x1807246A0")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000030 token=0x6000030 RVA=0x7246A0"); }
+    }
 
-	[Token(Token = "0x17000012")]
-	public float Brightness
-	{
-		[Token(Token = "0x6000031")]
-		[Address(RVA = "0x8AF510", Offset = "0x8ADF10", VA = "0x1808AF510")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000031 token=0x6000031 RVA=0x8AF510");
-		}
-	}
+    [Token(Token = "0x17000012")]
+    public float Brightness
+    {
+        [Token(Token = "0x6000031")]
+        [Address(RVA = "0x8AF510", Offset = "0x8ADF10", VA = "0x1808AF510")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000031 token=0x6000031 RVA=0x8AF510"); }
+    }
 
-	[Token(Token = "0x17000013")]
-	public float Contrast
-	{
-		[Token(Token = "0x6000032")]
-		[Address(RVA = "0xCE5970", Offset = "0xCE4370", VA = "0x180CE5970")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000032 token=0x6000032 RVA=0xCE5970");
-		}
-	}
+    [Token(Token = "0x17000013")]
+    public float Contrast
+    {
+        [Token(Token = "0x6000032")]
+        [Address(RVA = "0xCE5970", Offset = "0xCE4370", VA = "0x180CE5970")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000032 token=0x6000032 RVA=0xCE5970"); }
+    }
 
-	[Token(Token = "0x17000014")]
-	public float RedCoeff
-	{
-		[Token(Token = "0x6000033")]
-		[Address(RVA = "0x715F00", Offset = "0x714900", VA = "0x180715F00")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000033 token=0x6000033 RVA=0x715F00");
-		}
-	}
+    [Token(Token = "0x17000014")]
+    public float RedCoeff
+    {
+        [Token(Token = "0x6000033")]
+        [Address(RVA = "0x715F00", Offset = "0x714900", VA = "0x180715F00")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000033 token=0x6000033 RVA=0x715F00"); }
+    }
 
-	[Token(Token = "0x17000015")]
-	public float GreenCoeff
-	{
-		[Token(Token = "0x6000034")]
-		[Address(RVA = "0x715F20", Offset = "0x714920", VA = "0x180715F20")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000034 token=0x6000034 RVA=0x715F20");
-		}
-	}
+    [Token(Token = "0x17000015")]
+    public float GreenCoeff
+    {
+        [Token(Token = "0x6000034")]
+        [Address(RVA = "0x715F20", Offset = "0x714920", VA = "0x180715F20")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000034 token=0x6000034 RVA=0x715F20"); }
+    }
 
-	[Token(Token = "0x17000016")]
-	public float BlueCoeff
-	{
-		[Token(Token = "0x6000035")]
-		[Address(RVA = "0x715F40", Offset = "0x714940", VA = "0x180715F40")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000035 token=0x6000035 RVA=0x715F40");
-		}
-	}
+    [Token(Token = "0x17000016")]
+    public float BlueCoeff
+    {
+        [Token(Token = "0x6000035")]
+        [Address(RVA = "0x715F40", Offset = "0x714940", VA = "0x180715F40")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000035 token=0x6000035 RVA=0x715F40"); }
+    }
 
-	[Token(Token = "0x17000017")]
-	public float Gamma
-	{
-		[Token(Token = "0x6000036")]
-		[Address(RVA = "0xE16DA0", Offset = "0xE157A0", VA = "0x180E16DA0")]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000036 token=0x6000036 RVA=0xE16DA0");
-		}
-	}
+    [Token(Token = "0x17000017")]
+    public float Gamma
+    {
+        [Token(Token = "0x6000036")]
+        [Address(RVA = "0xE16DA0", Offset = "0xE157A0", VA = "0x180E16DA0")]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000036 token=0x6000036 RVA=0xE16DA0"); }
+    }
 
-	[Token(Token = "0x6000037")]
-	[Address(RVA = "0x49F0670", Offset = "0x49EF070", VA = "0x1849F0670", Slot = "6")]
-	protected override BrightnessContrastGamma CreateInternal(ImageEffectContext context)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000037 token=0x6000037 RVA=0x49F0670");
-	}
+    [Token(Token = "0x6000037")]
+    [Address(RVA = "0x49F0670", Offset = "0x49EF070", VA = "0x1849F0670", Slot = "6")]
+    protected override BrightnessContrastGamma CreateInternal(ImageEffectContext context)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000037 token=0x6000037 RVA=0x49F0670");
+    }
 
-	[Token(Token = "0x6000038")]
-	[Address(RVA = "0x49F06E0", Offset = "0x49EF0E0", VA = "0x1849F06E0")]
-	public BrightnessContrastGammaProfile()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000038 token=0x6000038 RVA=0x49F06E0");
-	}
+    [Token(Token = "0x6000038")]
+    [Address(RVA = "0x49F06E0", Offset = "0x49EF0E0", VA = "0x1849F06E0")]
+    public BrightnessContrastGammaProfile()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000038 token=0x6000038 RVA=0x49F06E0");
+    }
 }

@@ -9,10 +9,10 @@ namespace EFT.HealthSystem;
 [Token(Token = "0x2002CCD")]
 public interface IStimulator : IHealthEffect, IInitializable, IDesirable, IStackableFromDifferentTemplates
 {
-	[Token(Token = "0x17002AAB")]
-	IStimulatorBuff[] ActiveBuffs
-	{
-		[Token(Token = "0x60115A0")]
-		get;
-	}
+    [Token(Token = "0x17002AAB")]
+    IStimulatorBuff[] ActiveBuffs
+    {
+        [Token(Token = "0x60115A0")]
+        get;
+    }
 }

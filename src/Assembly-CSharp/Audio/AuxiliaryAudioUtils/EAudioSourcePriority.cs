@@ -9,12 +9,15 @@ namespace Audio.AuxiliaryAudioUtils;
 [Token(Token = "0x200121A")]
 public enum EAudioSourcePriority : byte
 {
-	[Token(Token = "0x4006EF2")]
-	OutOfRange,
-	[Token(Token = "0x4006EF3")]
-	Low,
-	[Token(Token = "0x4006EF4")]
-	Medium,
-	[Token(Token = "0x4006EF5")]
-	High
+    [Token(Token = "0x4006EF2")]
+    OutOfRange,
+
+    [Token(Token = "0x4006EF3")]
+    Low,
+
+    [Token(Token = "0x4006EF4")]
+    Medium,
+
+    [Token(Token = "0x4006EF5")]
+    High,
 }

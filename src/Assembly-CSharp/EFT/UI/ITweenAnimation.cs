@@ -8,14 +8,15 @@ using Il2CppDummyDll;
 namespace EFT.UI;
 
 [Token(Token = "0x2003733")]
-public interface ITweenAnimation<in T> where T : Enum
+public interface ITweenAnimation<in T>
+    where T : Enum
 {
-	[Token(Token = "0x6015272")]
-	void TransitionToState(T state);
+    [Token(Token = "0x6015272")]
+    void TransitionToState(T state);
 
-	[Token(Token = "0x6015273")]
-	void SetState(T state);
+    [Token(Token = "0x6015273")]
+    void SetState(T state);
 
-	[Token(Token = "0x6015274")]
-	void Stop();
+    [Token(Token = "0x6015274")]
+    void Stop();
 }

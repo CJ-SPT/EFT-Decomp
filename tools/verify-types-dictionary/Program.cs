@@ -6,11 +6,19 @@ using System.Reflection;
 internal static class Program
 {
     private static int checks;
+
     private interface IValue { }
+
     private class Base : IValue { }
+
     private sealed class Derived : Base { }
+
     private sealed class Other : IValue { }
-    private struct Value : IValue { public int Number; }
+
+    private struct Value : IValue
+    {
+        public int Number;
+    }
 
     private static void Main()
     {
@@ -132,17 +140,26 @@ internal static class Program
         Type type = typeof(TypesDictionary<>);
         Check(type.IsPublic && !type.IsSealed && type.BaseType == typeof(object), "Original public, unsealed generic class.");
         Type argument = type.GetGenericArguments()[0];
-        Check(argument.GenericParameterAttributes == GenericParameterAttributes.None && argument.GetGenericParameterConstraints().Length == 0,
-            "T has no class/value-type or interface constraint.");
-        var fields = type.GetFields(BindingFlags.DeclaredOnly | BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance | BindingFlags.Static);
-        Check(fields.Length == 1 && fields[0].Name == "_permanentData" && fields[0].IsPrivate && fields[0].IsInitOnly, "Original single readonly dictionary field.");
+        Check(
+            argument.GenericParameterAttributes == GenericParameterAttributes.None && argument.GetGenericParameterConstraints().Length == 0,
+            "T has no class/value-type or interface constraint."
+        );
+        var fields = type.GetFields(
+            BindingFlags.DeclaredOnly | BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance | BindingFlags.Static
+        );
+        Check(
+            fields.Length == 1 && fields[0].Name == "_permanentData" && fields[0].IsPrivate && fields[0].IsInitOnly,
+            "Original single readonly dictionary field."
+        );
         var methods = type.GetMethods(BindingFlags.Public | BindingFlags.Instance | BindingFlags.DeclaredOnly);
         Check(methods.Length == 9 && type.GetConstructors().Length == 1, "Original nine instance methods/accessors and one constructor.");
         foreach (var method in methods.Where(method => method.IsGenericMethodDefinition))
         {
             Type generic = method.GetGenericArguments().Single();
-            Check(generic.Name == "GT" && generic.GenericParameterAttributes == GenericParameterAttributes.None,
-                "Original unconstrained GT parameter flags.");
+            Check(
+                generic.Name == "GT" && generic.GenericParameterAttributes == GenericParameterAttributes.None,
+                "Original unconstrained GT parameter flags."
+            );
             Check(generic.GetGenericParameterConstraints().SequenceEqual(new[] { argument }), "Each GT retains the GT:T constraint.");
         }
     }
@@ -150,13 +167,22 @@ internal static class Program
     private static void Check(bool condition, string message)
     {
         checks++;
-        if (!condition) throw new InvalidOperationException(message);
+        if (!condition)
+            throw new InvalidOperationException(message);
     }
 
-    private static void Throws<T>(Action action, string message) where T : Exception
+    private static void Throws<T>(Action action, string message)
+        where T : Exception
     {
-        try { action(); }
-        catch (T) { checks++; return; }
+        try
+        {
+            action();
+        }
+        catch (T)
+        {
+            checks++;
+            return;
+        }
         throw new InvalidOperationException(message);
     }
 }

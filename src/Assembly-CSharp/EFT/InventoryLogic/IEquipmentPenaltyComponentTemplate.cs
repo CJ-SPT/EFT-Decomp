@@ -9,24 +9,24 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002D62")]
 public interface IEquipmentPenaltyComponentTemplate
 {
-	[Token(Token = "0x17002B3A")]
-	float SpeedPenaltyPercent
-	{
-		[Token(Token = "0x60118D1")]
-		get;
-	}
+    [Token(Token = "0x17002B3A")]
+    float SpeedPenaltyPercent
+    {
+        [Token(Token = "0x60118D1")]
+        get;
+    }
 
-	[Token(Token = "0x17002B3B")]
-	float MousePenalty
-	{
-		[Token(Token = "0x60118D2")]
-		get;
-	}
+    [Token(Token = "0x17002B3B")]
+    float MousePenalty
+    {
+        [Token(Token = "0x60118D2")]
+        get;
+    }
 
-	[Token(Token = "0x17002B3C")]
-	float WeaponErgonomicPenalty
-	{
-		[Token(Token = "0x60118D3")]
-		get;
-	}
+    [Token(Token = "0x17002B3C")]
+    float WeaponErgonomicPenalty
+    {
+        [Token(Token = "0x60118D3")]
+        get;
+    }
 }

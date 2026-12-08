@@ -9,10 +9,10 @@ using UnityEngine;
 [Token(Token = "0x2000785")]
 public class MoveObjectsToAdditionalPhysSceneMarker : MonoBehaviour
 {
-	[Token(Token = "0x6003630")]
-	[Address(RVA = "0x6C3700", Offset = "0x6C2100", VA = "0x1806C3700")]
-	public MoveObjectsToAdditionalPhysSceneMarker()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06003630 token=0x6003630 RVA=0x6C3700");
-	}
+    [Token(Token = "0x6003630")]
+    [Address(RVA = "0x6C3700", Offset = "0x6C2100", VA = "0x1806C3700")]
+    public MoveObjectsToAdditionalPhysSceneMarker()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06003630 token=0x6003630 RVA=0x6C3700");
+    }
 }

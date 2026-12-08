@@ -8,15 +8,15 @@ import hashlib
 import json
 from pathlib import Path
 import re
-import textwrap
+import sys
 
 ROOT=Path(__file__).resolve().parents[2]
+sys.path.insert(0,str(ROOT/'tools'))
+from recovery_source_checks import FIELD_OFFSET,code_tokens,extract_body,token_attribute
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
-def attribute(text,token):
- matches=[m for m in re.finditer(r'\[Token\(Token\s*=\s*"(0x[0-9A-Fa-f]+)"\)\]',text)if int(m[1],16)==int(token,16)]
- if len(matches)!=1:raise ValueError('Token absent or ambiguous: '+token)
- return matches[0]
-def normalized(body):return '\n'.join(line.strip()for line in body.strip().splitlines()if line.strip())
+def attribute(text,token):return token_attribute(text,token)
+
+def normalized(body):return code_tokens(body)
 
 def main():
  promotion=json.loads((ROOT/'evidence/inventory-methods-promotion.json').read_text());np=ROOT/promotion['nativeEvidence']['path']
@@ -26,29 +26,23 @@ def main():
   if digest(ROOT/f['path'])!=f['sha256']:raise ValueError('Current source hash differs: '+f['path'])
  bodies={};statements={}
  for record in promotion['methods']:
-  token=record['originalToken'];n=reviewed[token];source=ROOT/'src/Assembly-CSharp'/record['sourceFile'];text=source.read_text();a=attribute(text,token)
-  opening=text.index('{',a.end());header=text[a.end():opening];addresses=re.findall(r'\[Address\(RVA\s*=\s*"(0x[0-9A-Fa-f]+)"',header)
-  if len(addresses)!=1 or int(addresses[0],16)!=int(n['native']['rva'],16):raise ValueError('Token/Address association differs: '+token)
-  if '[Token('in header:raise ValueError('Unexpected next member before selected body')
-  depth=1;cursor=opening+1
-  while depth:
-   if text[cursor]=='{':depth+=1
-   elif text[cursor]=='}':depth-=1
-   cursor+=1
-  body=textwrap.dedent(text[opening+1:cursor-1]).strip();lines=body.splitlines()
-  if lines[:2]!=['// Reimplemented token='+token+' nativeRVA='+n['native']['rva']+'.','// Evidence: evidence/inventory-methods-native.json.']:raise ValueError('Provenance comments differ: '+token)
-  statement='\n'.join(lines[2:]).strip()
+  token=record['originalToken'];n=reviewed[token];source=ROOT/'src/Assembly-CSharp'/record['sourceFile'];text=source.read_text()
+  statement,_=extract_body(text,token,n['native']['rva'],'evidence/inventory-methods-native.json')
   if normalized(statement)!=normalized(n['body'])or normalized(statement)!=normalized(record['body']):raise ValueError('Current statements differ from native-reviewed proposal: '+token)
-  bodies[token]=body;statements[token]=statement
+  bodies[token]=statement;statements[token]=statement
  for f in native['fields']:
   owner=f['declaringType'];file='IntVec2.cs'if owner=='IntVec2'else owner.replace('.','/')+'.cs';text=(ROOT/'src/Assembly-CSharp'/file).read_text();a=attribute(text,f['originalToken']);declaration=text[a.end():].split(';',1)[0]
-  offsets=re.findall(r'\[FieldOffset\(Offset\s*=\s*"(0x[0-9A-Fa-f]+)"',declaration)
+  offsets=FIELD_OFFSET.findall(declaration)
   if len(offsets)!=1 or int(offsets[0],16)!=f['nativeInstanceOffset']:raise ValueError('Field native offset association differs: '+f['originalToken'])
   if not re.search(r'\b'+re.escape(f['sourceName'])+r'\s*$',declaration):raise ValueError('Field source name differs: '+f['originalToken'])
   expected_type={'I4':'int','R4':'float','BOOLEAN':'bool','CLASS':'ItemTemplate','GENERICINST':'int?'}[f['type']['kind']]
-  if not re.search(r'\b'+re.escape(expected_type)+r'\s+'+re.escape(f['sourceName'])+r'\s*$',declaration):raise ValueError('Field source type differs: '+f['originalToken'])
+  type_pattern=r'int\s*\?'if expected_type=='int?'else re.escape(expected_type)
+  if not re.search(r'\b'+type_pattern+r'\s+'+re.escape(f['sourceName'])+r'\s*$',declaration):raise ValueError('Field source type differs: '+f['originalToken'])
  rotation=(ROOT/'src/Assembly-CSharp/ItemRotation.cs').read_text()
- if not re.search(r'\bHorizontal\s*,\s*\[Token\([^\]]+\)\]\s*Vertical\s*\}',rotation):raise ValueError('Rotation source no longer has the reviewed implicit 0/1 literals')
+ enum_body=re.search(r'\bpublic\s+enum\s+ItemRotation\s*\{(?P<members>[^{}]*)\}',rotation)
+ token_pattern=r'\[\s*Token\s*\(\s*Token\s*=\s*"(0x[0-9A-Fa-f]+)"\s*\)\s*\]'
+ members=re.fullmatch(r'\s*'+token_pattern+r'\s*Horizontal\s*,\s*'+token_pattern+r'\s*Vertical\s*,?\s*',enum_body['members'])if enum_body else None
+ if not members or tuple(int(x,16)for x in members.groups())!=(0x0400318A,0x0400318B):raise ValueError('Rotation source no longer has the reviewed field tokens and implicit 0/1 literals')
  if {r['name']:r['value']for r in native['itemRotationLiterals']}!={'Horizontal':0,'Vertical':1}:raise ValueError('Native rotation literals changed')
  def get(token):return bodies[f'0x{token:08X}']
  lines=['// Actual promoted statements extracted from current source. Other shapes are test scaffolding.','using System;','public enum ItemRotation { Horizontal = 0, Vertical = 1 }','public struct IntVec2 { public int X, Y; public IntVec2(int x, int y) {',get(0x06003C83),'} }','public class ItemTemplate { public float Weight; public int Width, Height; public bool NotShownInSlot; }','public class Item {','public int StackObjectsCount; private readonly int? DiscardLimit__BackingField; private readonly ItemTemplate Template__BackingField; private bool SpawnedInSession__BackingField;','public Item(ItemTemplate template = null, int? limit = null, bool spawned = false) { Template__BackingField=template; DiscardLimit__BackingField=limit; SpawnedInSession__BackingField=spawned; }','public virtual bool Undiscardable => false;','public float InspectWeight() => Weight;']

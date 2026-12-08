@@ -7,14 +7,18 @@ using Il2CppDummyDll;
 [Token(Token = "0x20005FF")]
 public enum StateWarnPlayer
 {
-	[Token(Token = "0x40020A5")]
-	goTo,
-	[Token(Token = "0x40020A6")]
-	say1,
-	[Token(Token = "0x40020A7")]
-	wait,
-	[Token(Token = "0x40020A8")]
-	shoot,
-	[Token(Token = "0x40020A9")]
-	stay
+    [Token(Token = "0x40020A5")]
+    goTo,
+
+    [Token(Token = "0x40020A6")]
+    say1,
+
+    [Token(Token = "0x40020A7")]
+    wait,
+
+    [Token(Token = "0x40020A8")]
+    shoot,
+
+    [Token(Token = "0x40020A9")]
+    stay,
 }

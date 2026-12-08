@@ -9,6 +9,6 @@ namespace EFT.InventoryLogic.Operations;
 [Token(Token = "0x2003118")]
 public interface IServerDependentOperation
 {
-	[Token(Token = "0x6012B8D")]
-	void Terminate();
+    [Token(Token = "0x6012B8D")]
+    void Terminate();
 }

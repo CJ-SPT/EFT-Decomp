@@ -9,6 +9,6 @@ namespace Interpolation;
 [Token(Token = "0x2000006")]
 public interface IInterpolationStrategy<TValue>
 {
-	[Token(Token = "0x600001B")]
-	TValue Interpolate(in TimeBound startTimeInfo, in TimeBound endTimeInfo, in TValue startValue, in TValue endValue, float relativeTime);
+    [Token(Token = "0x600001B")]
+    TValue Interpolate(in TimeBound startTimeInfo, in TimeBound endTimeInfo, in TValue startValue, in TValue endValue, float relativeTime);
 }

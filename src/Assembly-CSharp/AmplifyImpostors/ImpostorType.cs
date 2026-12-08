@@ -9,10 +9,12 @@ namespace AmplifyImpostors;
 [Token(Token = "0x20042F5")]
 public enum ImpostorType
 {
-	[Token(Token = "0x4015A06")]
-	Spherical,
-	[Token(Token = "0x4015A07")]
-	Octahedron,
-	[Token(Token = "0x4015A08")]
-	HemiOctahedron
+    [Token(Token = "0x4015A06")]
+    Spherical,
+
+    [Token(Token = "0x4015A07")]
+    Octahedron,
+
+    [Token(Token = "0x4015A08")]
+    HemiOctahedron,
 }

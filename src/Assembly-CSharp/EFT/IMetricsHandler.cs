@@ -9,6 +9,6 @@ namespace EFT;
 [Token(Token = "0x20017E0")]
 public interface IMetricsHandler
 {
-	[Token(Token = "0x6009973")]
-	void UpdateMetric(object key, object value);
+    [Token(Token = "0x6009973")]
+    void UpdateMetric(object key, object value);
 }

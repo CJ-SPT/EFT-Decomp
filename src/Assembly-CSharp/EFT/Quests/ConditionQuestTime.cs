@@ -12,10 +12,10 @@ namespace EFT.Quests;
 [Obfuscation(Exclude = true)]
 public sealed class ConditionQuestTime : Condition
 {
-	[Token(Token = "0x601909C")]
-	[Address(RVA = "0x19D0F40", Offset = "0x19CF940", VA = "0x1819D0F40")]
-	public ConditionQuestTime()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0601909C token=0x601909C RVA=0x19D0F40");
-	}
+    [Token(Token = "0x601909C")]
+    [Address(RVA = "0x19D0F40", Offset = "0x19CF940", VA = "0x1819D0F40")]
+    public ConditionQuestTime()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0601909C token=0x601909C RVA=0x19D0F40");
+    }
 }

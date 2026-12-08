@@ -8,12 +8,11 @@
     <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
     <LangVersion>11</LangVersion>
-    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <EnableDefaultNoneItems>false</EnableDefaultNoneItems>
     <ImplicitUsings>disable</ImplicitUsings>
     <Nullable>disable</Nullable>
     <IsPackable>false</IsPackable>
-    <Description>Managed game source; unresolved bodies are explicitly marked. Excluded from default build until reviewed.</Description>
+    <Description>Reconstructed NewAssembly data-provider and type-dictionary contracts and concrete bodies; external APIs remain DLL dependencies.</Description>
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="**/*.cs" Exclude="bin/**;obj/**;_ExplicitMembers/**" />

@@ -10,15 +10,18 @@ namespace RenderStackStructure.ImpostorsStructure;
 [Token(Token = "0x20001CC")]
 public enum ImpostorFrameAspect
 {
-	[Token(Token = "0x4000DBF")]
-	Auto = 0,
-	[Token(Token = "0x4000DC0")]
-	[InspectorName("1:1")]
-	Square = 1,
-	[Token(Token = "0x4000DC1")]
-	[InspectorName("1:2")]
-	Tall2 = 2,
-	[Token(Token = "0x4000DC2")]
-	[InspectorName("1:4")]
-	Tall4 = 4
+    [Token(Token = "0x4000DBF")]
+    Auto = 0,
+
+    [Token(Token = "0x4000DC0")]
+    [InspectorName("1:1")]
+    Square = 1,
+
+    [Token(Token = "0x4000DC1")]
+    [InspectorName("1:2")]
+    Tall2 = 2,
+
+    [Token(Token = "0x4000DC2")]
+    [InspectorName("1:4")]
+    Tall4 = 4,
 }

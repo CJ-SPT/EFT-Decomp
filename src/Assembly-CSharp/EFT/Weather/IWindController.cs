@@ -10,6 +10,6 @@ namespace EFT.Weather;
 [Token(Token = "0x200274B")]
 public interface IWindController
 {
-	[Token(Token = "0x600F547")]
-	void SetWind(TreeWind.Settings[] windSettings);
+    [Token(Token = "0x600F547")]
+    void SetWind(TreeWind.Settings[] windSettings);
 }

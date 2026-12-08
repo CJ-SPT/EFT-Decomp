@@ -7,12 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000AC8")]
 public interface IStopQueue
 {
-	[Token(Token = "0x6004BC6")]
-	void Enqueue(PooledBetterSourceHandle poolHandle, uint generation);
+    [Token(Token = "0x6004BC6")]
+    void Enqueue(PooledBetterSourceHandle poolHandle, uint generation);
 
-	[Token(Token = "0x6004BC7")]
-	int Process(int maxStops);
+    [Token(Token = "0x6004BC7")]
+    int Process(int maxStops);
 
-	[Token(Token = "0x6004BC8")]
-	void Clear();
+    [Token(Token = "0x6004BC8")]
+    void Clear();
 }

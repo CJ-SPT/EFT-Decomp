@@ -7,10 +7,10 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000DEF")]
 public interface IUltimateBloomSettings
 {
-	[Token(Token = "0x17000E5C")]
-	bool IsEnabled
-	{
-		[Token(Token = "0x6005ED8")]
-		get;
-	}
+    [Token(Token = "0x17000E5C")]
+    bool IsEnabled
+    {
+        [Token(Token = "0x6005ED8")]
+        get;
+    }
 }

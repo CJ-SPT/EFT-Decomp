@@ -9,10 +9,12 @@ namespace AmplifyImpostors;
 [Token(Token = "0x20042FE")]
 public enum PresetPipeline
 {
-	[Token(Token = "0x4015A3B")]
-	Legacy,
-	[Token(Token = "0x4015A3C")]
-	Lightweight,
-	[Token(Token = "0x4015A3D")]
-	HighDefinition
+    [Token(Token = "0x4015A3B")]
+    Legacy,
+
+    [Token(Token = "0x4015A3C")]
+    Lightweight,
+
+    [Token(Token = "0x4015A3D")]
+    HighDefinition,
 }

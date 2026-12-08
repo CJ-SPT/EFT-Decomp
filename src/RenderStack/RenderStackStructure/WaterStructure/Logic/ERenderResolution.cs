@@ -9,12 +9,15 @@ namespace RenderStackStructure.WaterStructure.Logic;
 [Token(Token = "0x2000114")]
 public enum ERenderResolution
 {
-	[Token(Token = "0x40008B1")]
-	Full = 1,
-	[Token(Token = "0x40008B2")]
-	Half = 2,
-	[Token(Token = "0x40008B3")]
-	Quarter = 4,
-	[Token(Token = "0x40008B4")]
-	Eighth = 8
+    [Token(Token = "0x40008B1")]
+    Full = 1,
+
+    [Token(Token = "0x40008B2")]
+    Half = 2,
+
+    [Token(Token = "0x40008B3")]
+    Quarter = 4,
+
+    [Token(Token = "0x40008B4")]
+    Eighth = 8,
 }

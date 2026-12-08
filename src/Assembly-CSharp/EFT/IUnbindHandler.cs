@@ -10,6 +10,6 @@ namespace EFT;
 [Token(Token = "0x200191B")]
 public interface IUnbindHandler : IItemRelatedView
 {
-	[Token(Token = "0x6009F56")]
-	void OnUnbindItem(UnbindItemEventArgs args);
+    [Token(Token = "0x6009F56")]
+    void OnUnbindItem(UnbindItemEventArgs args);
 }

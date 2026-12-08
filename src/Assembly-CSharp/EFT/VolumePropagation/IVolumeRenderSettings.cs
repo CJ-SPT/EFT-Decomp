@@ -10,10 +10,10 @@ namespace EFT.VolumePropagation;
 [Token(Token = "0x2002774")]
 public interface IVolumeRenderSettings
 {
-	[Token(Token = "0x170023E0")]
-	IndirectParticlesProfile Profile
-	{
-		[Token(Token = "0x600F6BC")]
-		get;
-	}
+    [Token(Token = "0x170023E0")]
+    IndirectParticlesProfile Profile
+    {
+        [Token(Token = "0x600F6BC")]
+        get;
+    }
 }

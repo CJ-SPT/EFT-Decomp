@@ -9,7 +9,7 @@ namespace EFT;
 [Token(Token = "0x2001AEE")]
 public struct DevelopSetActiveLighthouseTraderZoneDebugPacket
 {
-	[Token(Token = "0x4009D47")]
-	[FieldOffset(Offset = "0x0")]
-	public bool Active;
+    [Token(Token = "0x4009D47")]
+    [FieldOffset(Offset = "0x0")]
+    public bool Active;
 }

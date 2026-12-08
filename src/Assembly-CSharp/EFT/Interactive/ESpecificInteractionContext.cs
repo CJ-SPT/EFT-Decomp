@@ -9,8 +9,9 @@ namespace EFT.Interactive;
 [Token(Token = "0x200354F")]
 public enum ESpecificInteractionContext
 {
-	[Token(Token = "0x40110E1")]
-	None,
-	[Token(Token = "0x40110E2")]
-	LighthouseKeeperDoor
+    [Token(Token = "0x40110E1")]
+    None,
+
+    [Token(Token = "0x40110E2")]
+    LighthouseKeeperDoor,
 }

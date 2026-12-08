@@ -9,8 +9,9 @@ namespace CommonAssets.Scripts.Cutscenes;
 [Token(Token = "0x20015CA")]
 public enum CutsceneActionPlatformType
 {
-	[Token(Token = "0x4008327")]
-	server,
-	[Token(Token = "0x4008328")]
-	client
+    [Token(Token = "0x4008327")]
+    server,
+
+    [Token(Token = "0x4008328")]
+    client,
 }

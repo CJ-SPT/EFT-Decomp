@@ -7,14 +7,18 @@ using Il2CppDummyDll;
 [Token(Token = "0x200012B")]
 public enum DirectionCalculationType
 {
-	[Token(Token = "0x4000702")]
-	Raycast = 1,
-	[Token(Token = "0x4000703")]
-	SimpleNormals,
-	[Token(Token = "0x4000704")]
-	TryBothRaycastFirst,
-	[Token(Token = "0x4000705")]
-	TryBothNormalsFirst,
-	[Token(Token = "0x4000706")]
-	TryBothAndChooseBest
+    [Token(Token = "0x4000702")]
+    Raycast = 1,
+
+    [Token(Token = "0x4000703")]
+    SimpleNormals,
+
+    [Token(Token = "0x4000704")]
+    TryBothRaycastFirst,
+
+    [Token(Token = "0x4000705")]
+    TryBothNormalsFirst,
+
+    [Token(Token = "0x4000706")]
+    TryBothAndChooseBest,
 }

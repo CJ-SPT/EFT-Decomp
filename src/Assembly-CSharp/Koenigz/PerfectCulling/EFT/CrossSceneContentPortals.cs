@@ -12,10 +12,10 @@ namespace Koenigz.PerfectCulling.EFT;
 [DisallowMultipleComponent]
 public sealed class CrossSceneContentPortals : PerfectCullingCrossSceneContent
 {
-	[Token(Token = "0x6007ABA")]
-	[Address(RVA = "0x226BA10", Offset = "0x226A410", VA = "0x18226BA10")]
-	public CrossSceneContentPortals()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06007ABA token=0x6007ABA RVA=0x226BA10");
-	}
+    [Token(Token = "0x6007ABA")]
+    [Address(RVA = "0x226BA10", Offset = "0x226A410", VA = "0x18226BA10")]
+    public CrossSceneContentPortals()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06007ABA token=0x6007ABA RVA=0x226BA10");
+    }
 }

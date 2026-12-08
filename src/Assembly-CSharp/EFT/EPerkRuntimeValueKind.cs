@@ -9,8 +9,9 @@ namespace EFT;
 [Token(Token = "0x2001BA1")]
 public enum EPerkRuntimeValueKind : byte
 {
-	[Token(Token = "0x400A0BC")]
-	Numeric,
-	[Token(Token = "0x400A0BD")]
-	Boolean
+    [Token(Token = "0x400A0BC")]
+    Numeric,
+
+    [Token(Token = "0x400A0BD")]
+    Boolean,
 }

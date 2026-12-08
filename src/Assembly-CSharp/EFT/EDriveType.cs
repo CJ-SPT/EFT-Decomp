@@ -9,10 +9,12 @@ namespace EFT;
 [Token(Token = "0x2001D54")]
 public enum EDriveType
 {
-	[Token(Token = "0x400ABD0")]
-	Unknown,
-	[Token(Token = "0x400ABD1")]
-	SSD,
-	[Token(Token = "0x400ABD2")]
-	HDD
+    [Token(Token = "0x400ABD0")]
+    Unknown,
+
+    [Token(Token = "0x400ABD1")]
+    SSD,
+
+    [Token(Token = "0x400ABD2")]
+    HDD,
 }

@@ -11,10 +11,12 @@ namespace Audio.SpatialSystem;
 [Flags]
 public enum ERequestBand : byte
 {
-	[Token(Token = "0x4006B3F")]
-	None = 0,
-	[Token(Token = "0x4006B40")]
-	LowPass = 1,
-	[Token(Token = "0x4006B41")]
-	HighPass = 2
+    [Token(Token = "0x4006B3F")]
+    None = 0,
+
+    [Token(Token = "0x4006B40")]
+    LowPass = 1,
+
+    [Token(Token = "0x4006B41")]
+    HighPass = 2,
 }

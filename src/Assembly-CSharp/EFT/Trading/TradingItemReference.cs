@@ -13,18 +13,18 @@ namespace EFT.Trading;
 [Token(Token = "0x200242D")]
 public struct TradingItemReference
 {
-	[Token(Token = "0x400CD23")]
-	[FieldOffset(Offset = "0x0")]
-	[JsonProperty("Item")]
-	public Item Item;
+    [Token(Token = "0x400CD23")]
+    [FieldOffset(Offset = "0x0")]
+    [JsonProperty("Item")]
+    public Item Item;
 
-	[Token(Token = "0x400CD24")]
-	[FieldOffset(Offset = "0x8")]
-	[JsonProperty("Count")]
-	public int Count;
+    [Token(Token = "0x400CD24")]
+    [FieldOffset(Offset = "0x8")]
+    [JsonProperty("Count")]
+    public int Count;
 
-	[Token(Token = "0x400CD25")]
-	[FieldOffset(Offset = "0xC")]
-	[JsonProperty("SchemeId")]
-	public int SchemeId;
+    [Token(Token = "0x400CD25")]
+    [FieldOffset(Offset = "0xC")]
+    [JsonProperty("SchemeId")]
+    public int SchemeId;
 }

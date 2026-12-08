@@ -9,7 +9,7 @@ namespace EFT.NetworkPackets;
 [Token(Token = "0x2000025")]
 public struct SwitchRenderersPacket
 {
-	[Token(Token = "0x40000B6")]
-	[FieldOffset(Offset = "0x0")]
-	public bool Value;
+    [Token(Token = "0x40000B6")]
+    [FieldOffset(Offset = "0x0")]
+    public bool Value;
 }

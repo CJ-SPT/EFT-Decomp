@@ -9,14 +9,18 @@ namespace EFT;
 [Token(Token = "0x20018E8")]
 public enum EEventState
 {
-	[Token(Token = "0x40093B4")]
-	NotStarted,
-	[Token(Token = "0x40093B5")]
-	Started,
-	[Token(Token = "0x40093B6")]
-	SummonStart,
-	[Token(Token = "0x40093B7")]
-	SummonSuccess,
-	[Token(Token = "0x40093B8")]
-	SummonFailed
+    [Token(Token = "0x40093B4")]
+    NotStarted,
+
+    [Token(Token = "0x40093B5")]
+    Started,
+
+    [Token(Token = "0x40093B6")]
+    SummonStart,
+
+    [Token(Token = "0x40093B7")]
+    SummonSuccess,
+
+    [Token(Token = "0x40093B8")]
+    SummonFailed,
 }

@@ -12,10 +12,10 @@ namespace EFT.Impostors;
 [Obsolete("needs to be removed from scenes")]
 public sealed class ImpostorsRenderer : MonoBehaviour
 {
-	[Token(Token = "0x600F4BE")]
-	[Address(RVA = "0x6C3700", Offset = "0x6C2100", VA = "0x1806C3700")]
-	public ImpostorsRenderer()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600F4BE token=0x600F4BE RVA=0x6C3700");
-	}
+    [Token(Token = "0x600F4BE")]
+    [Address(RVA = "0x6C3700", Offset = "0x6C2100", VA = "0x1806C3700")]
+    public ImpostorsRenderer()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600F4BE token=0x600F4BE RVA=0x6C3700");
+    }
 }

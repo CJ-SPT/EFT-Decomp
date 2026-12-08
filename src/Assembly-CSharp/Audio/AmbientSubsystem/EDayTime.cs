@@ -9,10 +9,12 @@ namespace Audio.AmbientSubsystem;
 [Token(Token = "0x200126D")]
 public enum EDayTime : byte
 {
-	[Token(Token = "0x400701B")]
-	None,
-	[Token(Token = "0x400701C")]
-	Day,
-	[Token(Token = "0x400701D")]
-	Night
+    [Token(Token = "0x400701B")]
+    None,
+
+    [Token(Token = "0x400701C")]
+    Day,
+
+    [Token(Token = "0x400701D")]
+    Night,
 }

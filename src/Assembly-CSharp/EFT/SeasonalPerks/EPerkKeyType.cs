@@ -11,10 +11,11 @@ namespace EFT.SeasonalPerks;
 [JsonConverter(typeof(EnumConverter<EPerkKeyType>))]
 public enum EPerkKeyType : byte
 {
-	[Token(Token = "0x400E45F")]
-	[JsonEnumName("mechanical")]
-	Mechanical,
-	[Token(Token = "0x400E460")]
-	[JsonEnumName("electronic")]
-	Electronic
+    [Token(Token = "0x400E45F")]
+    [JsonEnumName("mechanical")]
+    Mechanical,
+
+    [Token(Token = "0x400E460")]
+    [JsonEnumName("electronic")]
+    Electronic,
 }

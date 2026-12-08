@@ -9,8 +9,9 @@ using UnityEngine;
 namespace Audio.AmbientSubsystem.Data;
 
 [Token(Token = "0x20012A8")]
-public interface ISeasonSoundStorage<in T> where T : Enum
+public interface ISeasonSoundStorage<in T>
+    where T : Enum
 {
-	[Token(Token = "0x60079BD")]
-	bool TryGetClip(ESeasonStatus seasonStatus, T type, EnvironmentType environment, out AudioClip clip);
+    [Token(Token = "0x60079BD")]
+    bool TryGetClip(ESeasonStatus seasonStatus, T type, EnvironmentType environment, out AudioClip clip);
 }

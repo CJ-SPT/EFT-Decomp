@@ -9,8 +9,9 @@ namespace EFT.WboitSmoke;
 [Token(Token = "0x2002213")]
 public enum EParticleRenderScale
 {
-	[Token(Token = "0x400C3D6")]
-	Third = 33,
-	[Token(Token = "0x400C3D7")]
-	Quarter = 25
+    [Token(Token = "0x400C3D6")]
+    Third = 33,
+
+    [Token(Token = "0x400C3D7")]
+    Quarter = 25,
 }

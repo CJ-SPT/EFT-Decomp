@@ -9,12 +9,15 @@ namespace PlayerIcons;
 [Token(Token = "0x2001003")]
 public enum MeshType
 {
-	[Token(Token = "0x40063B2")]
-	Helmet,
-	[Token(Token = "0x40063B3")]
-	Face,
-	[Token(Token = "0x40063B4")]
-	Body,
-	[Token(Token = "0x40063B5")]
-	Weapon
+    [Token(Token = "0x40063B2")]
+    Helmet,
+
+    [Token(Token = "0x40063B3")]
+    Face,
+
+    [Token(Token = "0x40063B4")]
+    Body,
+
+    [Token(Token = "0x40063B5")]
+    Weapon,
 }

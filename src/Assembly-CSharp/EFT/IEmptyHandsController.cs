@@ -10,13 +10,13 @@ namespace EFT;
 [Token(Token = "0x2001B07")]
 public interface IEmptyHandsController : IHandsController, ICompassController
 {
-	[Token(Token = "0x17001AA8")]
-	new EmptyHands Item
-	{
-		[Token(Token = "0x600B180")]
-		get;
-	}
+    [Token(Token = "0x17001AA8")]
+    new EmptyHands Item
+    {
+        [Token(Token = "0x600B180")]
+        get;
+    }
 
-	[Token(Token = "0x600B181")]
-	void ExamineWeapon();
+    [Token(Token = "0x600B181")]
+    void ExamineWeapon();
 }

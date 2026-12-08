@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.HealthSystem;
 
 [Token(Token = "0x2002CAF")]
-public interface IBodyTemperature : IHealthEffect, IDesirable
-{
-}
+public interface IBodyTemperature : IHealthEffect, IDesirable { }

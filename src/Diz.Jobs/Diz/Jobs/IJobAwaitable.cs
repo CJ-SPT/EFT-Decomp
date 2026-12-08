@@ -9,6 +9,6 @@ namespace Diz.Jobs;
 [Token(Token = "0x200000F")]
 public interface IJobAwaitable
 {
-	[Token(Token = "0x600002B")]
-	IJobAwaiter GetAwaiter();
+    [Token(Token = "0x600002B")]
+    IJobAwaiter GetAwaiter();
 }

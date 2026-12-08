@@ -11,16 +11,16 @@ namespace Diz.Binding;
 [Token(Token = "0x2000011")]
 public interface IBindableIndexed<TIndex, TValue>
 {
-	[Token(Token = "0x1700000C")]
-	IEnumerable<KeyValuePair<TIndex, TValue>> Items
-	{
-		[Token(Token = "0x600008A")]
-		get;
-	}
+    [Token(Token = "0x1700000C")]
+    IEnumerable<KeyValuePair<TIndex, TValue>> Items
+    {
+        [Token(Token = "0x600008A")]
+        get;
+    }
 
-	[Token(Token = "0x14000018")]
-	event Action<TIndex, TValue> ItemAdded;
+    [Token(Token = "0x14000018")]
+    event Action<TIndex, TValue> ItemAdded;
 
-	[Token(Token = "0x14000019")]
-	event Action<TIndex> ItemRemoved;
+    [Token(Token = "0x14000019")]
+    event Action<TIndex> ItemRemoved;
 }

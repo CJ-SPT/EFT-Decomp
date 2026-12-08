@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 namespace Bsg.GameSettings;
 
 [Token(Token = "0x2000017")]
-public interface ISettingsGroupFactory<TGroup> where TGroup : SettingsGroup<TGroup>
+public interface ISettingsGroupFactory<TGroup>
+    where TGroup : SettingsGroup<TGroup>
 {
-	[Token(Token = "0x600007A")]
-	TGroup SettingsGroupFactory();
+    [Token(Token = "0x600007A")]
+    TGroup SettingsGroupFactory();
 }

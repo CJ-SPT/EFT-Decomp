@@ -9,8 +9,9 @@ namespace RenderStackStructure.ImageEffects.UltimateBloomStructure;
 [Token(Token = "0x2000039")]
 public enum SamplingMode
 {
-	[Token(Token = "0x400013D")]
-	Fixed,
-	[Token(Token = "0x400013E")]
-	HeightRelative
+    [Token(Token = "0x400013D")]
+    Fixed,
+
+    [Token(Token = "0x400013E")]
+    HeightRelative,
 }

@@ -10,10 +10,10 @@ namespace EFT.HandBook;
 [Token(Token = "0x20031ED")]
 public static class HandbookExtensions
 {
-	[Token(Token = "0x6012EE6")]
-	[Address(RVA = "0x11C6E10", Offset = "0x11C5810", VA = "0x1811C6E10")]
-	public static string[] GetCategory(this HandbookNode node)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06012EE6 token=0x6012EE6 RVA=0x11C6E10");
-	}
+    [Token(Token = "0x6012EE6")]
+    [Address(RVA = "0x11C6E10", Offset = "0x11C5810", VA = "0x1811C6E10")]
+    public static string[] GetCategory(this HandbookNode node)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06012EE6 token=0x6012EE6 RVA=0x11C6E10");
+    }
 }

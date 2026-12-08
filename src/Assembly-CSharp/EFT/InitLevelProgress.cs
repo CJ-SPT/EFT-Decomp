@@ -9,11 +9,11 @@ namespace EFT;
 [Token(Token = "0x2001735")]
 public struct InitLevelProgress
 {
-	[Token(Token = "0x4008AD1")]
-	[FieldOffset(Offset = "0x0")]
-	public float Progress;
+    [Token(Token = "0x4008AD1")]
+    [FieldOffset(Offset = "0x0")]
+    public float Progress;
 
-	[Token(Token = "0x4008AD2")]
-	[FieldOffset(Offset = "0x4")]
-	public InitLevelStage Stage;
+    [Token(Token = "0x4008AD2")]
+    [FieldOffset(Offset = "0x4")]
+    public InitLevelStage Stage;
 }

@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000B5B")]
 public enum EAutoFoldableSightMode
 {
-	[Token(Token = "0x400441A")]
-	On,
-	[Token(Token = "0x400441B")]
-	Off
+    [Token(Token = "0x400441A")]
+    On,
+
+    [Token(Token = "0x400441B")]
+    Off,
 }

@@ -12,10 +12,10 @@ namespace Audio.AmbientSubsystem.Data;
 [Token(Token = "0x20012B5")]
 public class WindBySpeed : SerializableEnumDictionary<EWindSpeed, EnvironmentSoundContainer>
 {
-	[Token(Token = "0x60079D7")]
-	[Address(RVA = "0x225F910", Offset = "0x225E310", VA = "0x18225F910")]
-	public WindBySpeed()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060079D7 token=0x60079D7 RVA=0x225F910");
-	}
+    [Token(Token = "0x60079D7")]
+    [Address(RVA = "0x225F910", Offset = "0x225E310", VA = "0x18225F910")]
+    public WindBySpeed()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060079D7 token=0x60079D7 RVA=0x225F910");
+    }
 }

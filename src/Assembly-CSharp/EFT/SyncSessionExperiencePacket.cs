@@ -9,7 +9,7 @@ namespace EFT;
 [Token(Token = "0x2001CB2")]
 public struct SyncSessionExperiencePacket
 {
-	[Token(Token = "0x400A78D")]
-	[FieldOffset(Offset = "0x0")]
-	public int Experience;
+    [Token(Token = "0x400A78D")]
+    [FieldOffset(Offset = "0x0")]
+    public int Experience;
 }

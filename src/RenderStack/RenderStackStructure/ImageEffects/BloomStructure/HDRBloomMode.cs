@@ -9,8 +9,9 @@ namespace RenderStackStructure.ImageEffects.BloomStructure;
 [Token(Token = "0x20000C7")]
 public enum HDRBloomMode
 {
-	[Token(Token = "0x400060E")]
-	On = 1,
-	[Token(Token = "0x400060F")]
-	Off
+    [Token(Token = "0x400060E")]
+    On = 1,
+
+    [Token(Token = "0x400060F")]
+    Off,
 }

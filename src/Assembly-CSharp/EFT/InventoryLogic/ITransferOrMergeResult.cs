@@ -9,10 +9,10 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x200308D")]
 public interface ITransferOrMergeResult : IItemOperationResult, IOperationResult, IRollable
 {
-	[Token(Token = "0x17002F8C")]
-	Item TargetItem
-	{
-		[Token(Token = "0x60128B2")]
-		get;
-	}
+    [Token(Token = "0x17002F8C")]
+    Item TargetItem
+    {
+        [Token(Token = "0x60128B2")]
+        get;
+    }
 }

@@ -9,6 +9,6 @@ namespace EFT.WeaponMounting.Debug.View.Pages;
 [Token(Token = "0x200283A")]
 public interface IMountingPage
 {
-	[Token(Token = "0x600FBA8")]
-	void Update();
+    [Token(Token = "0x600FBA8")]
+    void Update();
 }

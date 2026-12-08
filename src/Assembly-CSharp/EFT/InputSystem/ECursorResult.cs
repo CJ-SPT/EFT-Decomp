@@ -9,10 +9,12 @@ namespace EFT.InputSystem;
 [Token(Token = "0x200233F")]
 public enum ECursorResult
 {
-	[Token(Token = "0x400CA77")]
-	Ignore,
-	[Token(Token = "0x400CA78")]
-	LockCursor,
-	[Token(Token = "0x400CA79")]
-	ShowCursor
+    [Token(Token = "0x400CA77")]
+    Ignore,
+
+    [Token(Token = "0x400CA78")]
+    LockCursor,
+
+    [Token(Token = "0x400CA79")]
+    ShowCursor,
 }

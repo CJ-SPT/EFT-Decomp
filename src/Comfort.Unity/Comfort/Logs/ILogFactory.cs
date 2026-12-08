@@ -10,9 +10,9 @@ namespace Comfort.Logs;
 [Token(Token = "0x200004F")]
 public interface ILogFactory
 {
-	[Token(Token = "0x6000190")]
-	ILog CreateLog(Type type);
+    [Token(Token = "0x6000190")]
+    ILog CreateLog(Type type);
 
-	[Token(Token = "0x6000191")]
-	ILog CreateLog(string name);
+    [Token(Token = "0x6000191")]
+    ILog CreateLog(string name);
 }

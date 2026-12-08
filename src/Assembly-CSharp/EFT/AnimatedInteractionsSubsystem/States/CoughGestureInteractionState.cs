@@ -10,10 +10,10 @@ namespace EFT.AnimatedInteractionsSubsystem.States;
 [Token(Token = "0x200290A")]
 public class CoughGestureInteractionState : BaseGestureInteractionState
 {
-	[Token(Token = "0x601012C")]
-	[Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
-	public CoughGestureInteractionState()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0601012C token=0x601012C RVA=0x6C2000");
-	}
+    [Token(Token = "0x601012C")]
+    [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
+    public CoughGestureInteractionState()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0601012C token=0x601012C RVA=0x6C2000");
+    }
 }

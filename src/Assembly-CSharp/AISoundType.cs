@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x20005DC")]
 public enum AISoundType
 {
-	[Token(Token = "0x4001FF1")]
-	step,
-	[Token(Token = "0x4001FF2")]
-	silencedGun,
-	[Token(Token = "0x4001FF3")]
-	gun
+    [Token(Token = "0x4001FF1")]
+    step,
+
+    [Token(Token = "0x4001FF2")]
+    silencedGun,
+
+    [Token(Token = "0x4001FF3")]
+    gun,
 }

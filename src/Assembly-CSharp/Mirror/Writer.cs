@@ -10,7 +10,7 @@ namespace Mirror;
 [Token(Token = "0x20013B0")]
 public static class Writer<T>
 {
-	[Token(Token = "0x40078AC")]
-	[FieldOffset(Offset = "0x0")]
-	public static Action<NetworkWriter, T> write;
+    [Token(Token = "0x40078AC")]
+    [FieldOffset(Offset = "0x0")]
+    public static Action<NetworkWriter, T> write;
 }

@@ -7,11 +7,11 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000251")]
 public struct AICorePointPathStruct
 {
-	[Token(Token = "0x4000BF7")]
-	[FieldOffset(Offset = "0x0")]
-	public AICorePoint ComeFrom;
+    [Token(Token = "0x4000BF7")]
+    [FieldOffset(Offset = "0x0")]
+    public AICorePoint ComeFrom;
 
-	[Token(Token = "0x4000BF8")]
-	[FieldOffset(Offset = "0x8")]
-	public float Cost;
+    [Token(Token = "0x4000BF8")]
+    [FieldOffset(Offset = "0x8")]
+    public float Cost;
 }

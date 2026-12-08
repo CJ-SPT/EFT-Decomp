@@ -9,8 +9,9 @@ namespace EFT.UI;
 [Token(Token = "0x2003CF1")]
 public enum EExpansionsTooltipState
 {
-	[Token(Token = "0x4013AE6")]
-	Active,
-	[Token(Token = "0x4013AE7")]
-	Inactive
+    [Token(Token = "0x4013AE6")]
+    Active,
+
+    [Token(Token = "0x4013AE7")]
+    Inactive,
 }

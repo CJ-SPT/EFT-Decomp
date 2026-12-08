@@ -9,6 +9,6 @@ using UnityEngine.Rendering;
 [Token(Token = "0x2000DC1")]
 public interface IRenderer
 {
-	[Token(Token = "0x6005DFB")]
-	void Draw(CommandBuffer buffer, Plane[] frustrumPlanes, Camera camera);
+    [Token(Token = "0x6005DFB")]
+    void Draw(CommandBuffer buffer, Plane[] frustrumPlanes, Camera camera);
 }

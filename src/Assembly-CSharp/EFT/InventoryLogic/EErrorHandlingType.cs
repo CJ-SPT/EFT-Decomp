@@ -9,10 +9,12 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002DE0")]
 public enum EErrorHandlingType
 {
-	[Token(Token = "0x400F5C1")]
-	Ignore,
-	[Token(Token = "0x400F5C2")]
-	Log,
-	[Token(Token = "0x400F5C3")]
-	Throw
+    [Token(Token = "0x400F5C1")]
+    Ignore,
+
+    [Token(Token = "0x400F5C2")]
+    Log,
+
+    [Token(Token = "0x400F5C3")]
+    Throw,
 }

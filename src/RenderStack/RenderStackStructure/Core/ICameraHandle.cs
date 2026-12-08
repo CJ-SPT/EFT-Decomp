@@ -10,9 +10,9 @@ namespace RenderStackStructure.Core;
 [Token(Token = "0x20003A8")]
 public interface ICameraHandle
 {
-	[Token(Token = "0x60018A7")]
-	void RemoveCommandBuffer(CameraEvent cameraEvent, CommandBuffer buffer);
+    [Token(Token = "0x60018A7")]
+    void RemoveCommandBuffer(CameraEvent cameraEvent, CommandBuffer buffer);
 
-	[Token(Token = "0x60018A8")]
-	void AddCommandBuffer(CameraEvent cameraEvent, CommandBuffer containerBuffer);
+    [Token(Token = "0x60018A8")]
+    void AddCommandBuffer(CameraEvent cameraEvent, CommandBuffer containerBuffer);
 }

@@ -12,9 +12,10 @@ namespace JsonType;
 [JsonConverter(typeof(EnumConverter<ELinkedPlatform>))]
 public enum ELinkedPlatform
 {
-	[Token(Token = "0x4007AC8")]
-	Unknown,
-	[Token(Token = "0x4007AC9")]
-	[JsonEnumName("steam")]
-	Steam
+    [Token(Token = "0x4007AC8")]
+    Unknown,
+
+    [Token(Token = "0x4007AC9")]
+    [JsonEnumName("steam")]
+    Steam,
 }

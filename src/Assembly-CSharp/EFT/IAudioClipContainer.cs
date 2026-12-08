@@ -10,19 +10,19 @@ namespace EFT;
 [Token(Token = "0x2001F05")]
 public interface IAudioClipContainer
 {
-	[Token(Token = "0x17001D2E")]
-	bool IsValid
-	{
-		[Token(Token = "0x600C819")]
-		get;
-	}
+    [Token(Token = "0x17001D2E")]
+    bool IsValid
+    {
+        [Token(Token = "0x600C819")]
+        get;
+    }
 
-	[Token(Token = "0x600C81A")]
-	AudioClip GetClip();
+    [Token(Token = "0x600C81A")]
+    AudioClip GetClip();
 
-	[Token(Token = "0x600C81B")]
-	float GetVolume();
+    [Token(Token = "0x600C81B")]
+    float GetVolume();
 
-	[Token(Token = "0x600C81C")]
-	int GetMaxDistance();
+    [Token(Token = "0x600C81C")]
+    int GetMaxDistance();
 }

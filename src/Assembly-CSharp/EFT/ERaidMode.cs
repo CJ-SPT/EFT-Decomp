@@ -9,12 +9,15 @@ namespace EFT;
 [Token(Token = "0x2001C31")]
 public enum ERaidMode
 {
-	[Token(Token = "0x400A4D2")]
-	Online,
-	[Token(Token = "0x400A4D3")]
-	Local,
-	[Token(Token = "0x400A4D4")]
-	Coop,
-	[Token(Token = "0x400A4D5")]
-	Narrate
+    [Token(Token = "0x400A4D2")]
+    Online,
+
+    [Token(Token = "0x400A4D3")]
+    Local,
+
+    [Token(Token = "0x400A4D4")]
+    Coop,
+
+    [Token(Token = "0x400A4D5")]
+    Narrate,
 }

@@ -9,14 +9,18 @@ namespace EFT;
 [Token(Token = "0x2001BA9")]
 public enum EPlayerBtrState
 {
-	[Token(Token = "0x400A0D9")]
-	Outside,
-	[Token(Token = "0x400A0DA")]
-	Approach,
-	[Token(Token = "0x400A0DB")]
-	GoIn,
-	[Token(Token = "0x400A0DC")]
-	Inside,
-	[Token(Token = "0x400A0DD")]
-	GoOut
+    [Token(Token = "0x400A0D9")]
+    Outside,
+
+    [Token(Token = "0x400A0DA")]
+    Approach,
+
+    [Token(Token = "0x400A0DB")]
+    GoIn,
+
+    [Token(Token = "0x400A0DC")]
+    Inside,
+
+    [Token(Token = "0x400A0DD")]
+    GoOut,
 }

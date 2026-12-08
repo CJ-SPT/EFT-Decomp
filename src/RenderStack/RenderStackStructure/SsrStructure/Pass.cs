@@ -9,12 +9,15 @@ namespace RenderStackStructure.SsrStructure;
 [Token(Token = "0x200015B")]
 public enum Pass
 {
-	[Token(Token = "0x4000AA2")]
-	Test,
-	[Token(Token = "0x4000AA3")]
-	Resolve,
-	[Token(Token = "0x4000AA4")]
-	Reproject,
-	[Token(Token = "0x4000AA5")]
-	Composite
+    [Token(Token = "0x4000AA2")]
+    Test,
+
+    [Token(Token = "0x4000AA3")]
+    Resolve,
+
+    [Token(Token = "0x4000AA4")]
+    Reproject,
+
+    [Token(Token = "0x4000AA5")]
+    Composite,
 }

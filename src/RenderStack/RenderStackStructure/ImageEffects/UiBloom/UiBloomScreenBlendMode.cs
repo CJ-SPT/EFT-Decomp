@@ -9,8 +9,9 @@ namespace RenderStackStructure.ImageEffects.UiBloom;
 [Token(Token = "0x2000046")]
 public enum UiBloomScreenBlendMode
 {
-	[Token(Token = "0x40001F0")]
-	Screen,
-	[Token(Token = "0x40001F1")]
-	Add
+    [Token(Token = "0x40001F0")]
+    Screen,
+
+    [Token(Token = "0x40001F1")]
+    Add,
 }

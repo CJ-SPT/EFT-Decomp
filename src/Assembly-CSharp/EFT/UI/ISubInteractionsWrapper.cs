@@ -10,6 +10,7 @@ namespace EFT.UI;
 [Token(Token = "0x20038AD")]
 public interface ISubInteractionsWrapper
 {
-	[Token(Token = "0x6015B12")]
-	void SetSubInteractions<T>(ContextInteractions<T> contextInteractions) where T : struct, Enum;
+    [Token(Token = "0x6015B12")]
+    void SetSubInteractions<T>(ContextInteractions<T> contextInteractions)
+        where T : struct, Enum;
 }

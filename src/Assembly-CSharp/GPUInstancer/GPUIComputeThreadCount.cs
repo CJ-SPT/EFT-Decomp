@@ -9,14 +9,18 @@ namespace GPUInstancer;
 [Token(Token = "0x200133B")]
 public enum GPUIComputeThreadCount
 {
-	[Token(Token = "0x400762B")]
-	x64,
-	[Token(Token = "0x400762C")]
-	x128,
-	[Token(Token = "0x400762D")]
-	x256,
-	[Token(Token = "0x400762E")]
-	x512,
-	[Token(Token = "0x400762F")]
-	x1024
+    [Token(Token = "0x400762B")]
+    x64,
+
+    [Token(Token = "0x400762C")]
+    x128,
+
+    [Token(Token = "0x400762D")]
+    x256,
+
+    [Token(Token = "0x400762E")]
+    x512,
+
+    [Token(Token = "0x400762F")]
+    x1024,
 }

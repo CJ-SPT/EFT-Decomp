@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x200012F")]
 public enum ESearchCoverEngine
 {
-	[Token(Token = "0x4000723")]
-	navGraphSimple,
-	[Token(Token = "0x4000724")]
-	navGraphRad,
-	[Token(Token = "0x4000725")]
-	radius
+    [Token(Token = "0x4000723")]
+    navGraphSimple,
+
+    [Token(Token = "0x4000724")]
+    navGraphRad,
+
+    [Token(Token = "0x4000725")]
+    radius,
 }

@@ -10,6 +10,6 @@ namespace FastAnimatorSystem;
 [Token(Token = "0x20013F0")]
 public interface IFastStateConverter
 {
-	[Token(Token = "0x600814E")]
-	FastStateBehavior Create(StateMachineBehaviour behaviour, AbstractState state);
+    [Token(Token = "0x600814E")]
+    FastStateBehavior Create(StateMachineBehaviour behaviour, AbstractState state);
 }

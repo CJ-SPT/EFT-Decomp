@@ -9,10 +9,12 @@ namespace EFT.UI.BattleTimer;
 [Token(Token = "0x2003E16")]
 public enum EMainTimerState
 {
-	[Token(Token = "0x40140EE")]
-	FindEp,
-	[Token(Token = "0x40140EF")]
-	StayInEpInside,
-	[Token(Token = "0x40140F0")]
-	StayInEpOutside
+    [Token(Token = "0x40140EE")]
+    FindEp,
+
+    [Token(Token = "0x40140EF")]
+    StayInEpInside,
+
+    [Token(Token = "0x40140F0")]
+    StayInEpOutside,
 }

@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT;
 
 [Token(Token = "0x2001AEA")]
-public struct DevelopResetDiscardLimitsPacket
-{
-}
+public struct DevelopResetDiscardLimitsPacket { }

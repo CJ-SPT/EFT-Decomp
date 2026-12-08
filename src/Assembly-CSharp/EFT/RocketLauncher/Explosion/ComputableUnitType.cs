@@ -9,8 +9,9 @@ namespace EFT.RocketLauncher.Explosion;
 [Token(Token = "0x200415D")]
 public enum ComputableUnitType
 {
-	[Token(Token = "0x4015429")]
-	Cube,
-	[Token(Token = "0x401542A")]
-	Sphere
+    [Token(Token = "0x4015429")]
+    Cube,
+
+    [Token(Token = "0x401542A")]
+    Sphere,
 }

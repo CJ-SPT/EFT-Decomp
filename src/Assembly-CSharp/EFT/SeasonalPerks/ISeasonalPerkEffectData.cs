@@ -11,6 +11,6 @@ namespace EFT.SeasonalPerks;
 [JsonConverter(typeof(SeasonalPerkEffectJsonConverter))]
 public interface ISeasonalPerkEffectData
 {
-	[Token(Token = "0x60101B0")]
-	ISeasonalPerkEffect CreateEffect(ISeasonalPerk parent, SeasonalPerkEffectParametersData effectParameters);
+    [Token(Token = "0x60101B0")]
+    ISeasonalPerkEffect CreateEffect(ISeasonalPerk parent, SeasonalPerkEffectParametersData effectParameters);
 }

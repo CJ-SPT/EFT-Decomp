@@ -9,8 +9,9 @@ namespace RenderStackStructure.ImageEffects.UltimateBloomStructure;
 [Token(Token = "0x2000035")]
 public enum BloomIntensityManagement
 {
-	[Token(Token = "0x4000125")]
-	FilmicCurve,
-	[Token(Token = "0x4000126")]
-	Threshold
+    [Token(Token = "0x4000125")]
+    FilmicCurve,
+
+    [Token(Token = "0x4000126")]
+    Threshold,
 }

@@ -9,10 +9,12 @@ namespace Arena.UI;
 [Token(Token = "0x20016AC")]
 public enum EToggleState
 {
-	[Token(Token = "0x400878C")]
-	Selected,
-	[Token(Token = "0x400878D")]
-	Deselected,
-	[Token(Token = "0x400878E")]
-	Hovered
+    [Token(Token = "0x400878C")]
+    Selected,
+
+    [Token(Token = "0x400878D")]
+    Deselected,
+
+    [Token(Token = "0x400878E")]
+    Hovered,
 }

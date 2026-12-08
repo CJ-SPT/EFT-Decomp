@@ -9,9 +9,9 @@ namespace CommonAssets.Scripts.Audio.RadioSystem;
 [Token(Token = "0x2001617")]
 public interface IRadioBroadcastController
 {
-	[Token(Token = "0x6008E0E")]
-	void StartBroadcast();
+    [Token(Token = "0x6008E0E")]
+    void StartBroadcast();
 
-	[Token(Token = "0x6008E0F")]
-	void StopBroadcast();
+    [Token(Token = "0x6008E0F")]
+    void StopBroadcast();
 }

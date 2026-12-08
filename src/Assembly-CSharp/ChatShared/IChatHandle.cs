@@ -13,12 +13,12 @@ namespace ChatShared;
 [Obfuscation(Exclude = true)]
 public interface IChatHandle
 {
-	[Token(Token = "0x6006D85")]
-	void Send(string text);
+    [Token(Token = "0x6006D85")]
+    void Send(string text);
 
-	[Token(Token = "0x6006D86")]
-	void Replay(string text, string replayMessageId);
+    [Token(Token = "0x6006D86")]
+    void Replay(string text, string replayMessageId);
 
-	[Token(Token = "0x6006D87")]
-	void Close(Action callback);
+    [Token(Token = "0x6006D87")]
+    void Close(Action callback);
 }

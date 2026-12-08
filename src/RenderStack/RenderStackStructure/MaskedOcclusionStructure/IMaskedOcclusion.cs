@@ -10,10 +10,10 @@ namespace RenderStackStructure.MaskedOcclusionStructure;
 [Token(Token = "0x20001B7")]
 public interface IMaskedOcclusion : IFeature
 {
-	[Token(Token = "0x17000535")]
-	VolumeValue<MaskedOcclusionSettings> VolumeValue
-	{
-		[Token(Token = "0x6000C53")]
-		get;
-	}
+    [Token(Token = "0x17000535")]
+    VolumeValue<MaskedOcclusionSettings> VolumeValue
+    {
+        [Token(Token = "0x6000C53")]
+        get;
+    }
 }

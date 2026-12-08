@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace RenderStackStructure.WaterStructure;
 
 [Token(Token = "0x20000FB")]
-public interface IWaterSettings
-{
-}
+public interface IWaterSettings { }

@@ -10,9 +10,9 @@ namespace Audio.AudioCulling;
 [Token(Token = "0x200122D")]
 public interface IAudioCullingController : IDisposable
 {
-	[Token(Token = "0x60076FC")]
-	void Register(IAudioCullingObject cullingObject);
+    [Token(Token = "0x60076FC")]
+    void Register(IAudioCullingObject cullingObject);
 
-	[Token(Token = "0x60076FD")]
-	void Unregister(IAudioCullingObject cullingObject);
+    [Token(Token = "0x60076FD")]
+    void Unregister(IAudioCullingObject cullingObject);
 }

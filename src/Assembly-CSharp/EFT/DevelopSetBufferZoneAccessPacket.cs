@@ -9,7 +9,7 @@ namespace EFT;
 [Token(Token = "0x2001AEB")]
 public struct DevelopSetBufferZoneAccessPacket
 {
-	[Token(Token = "0x4009D45")]
-	[FieldOffset(Offset = "0x0")]
-	public int AccessLevel;
+    [Token(Token = "0x4009D45")]
+    [FieldOffset(Offset = "0x0")]
+    public int AccessLevel;
 }

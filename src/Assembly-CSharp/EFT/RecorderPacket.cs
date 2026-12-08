@@ -9,11 +9,11 @@ namespace EFT;
 [Token(Token = "0x2001B4A")]
 public struct RecorderPacket
 {
-	[Token(Token = "0x4009EFB")]
-	[FieldOffset(Offset = "0x0")]
-	public bool Insert;
+    [Token(Token = "0x4009EFB")]
+    [FieldOffset(Offset = "0x0")]
+    public bool Insert;
 
-	[Token(Token = "0x4009EFC")]
-	[FieldOffset(Offset = "0x1")]
-	public bool Eject;
+    [Token(Token = "0x4009EFC")]
+    [FieldOffset(Offset = "0x1")]
+    public bool Eject;
 }

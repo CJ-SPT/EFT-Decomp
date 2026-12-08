@@ -9,6 +9,6 @@ namespace EFT.Vaulting;
 [Token(Token = "0x2002858")]
 public interface IVaultingGameplayRestrictions
 {
-	[Token(Token = "0x600FC6C")]
-	bool CanVaulting();
+    [Token(Token = "0x600FC6C")]
+    bool CanVaulting();
 }

@@ -9,10 +9,12 @@ namespace EFT.Settings.Graphics;
 [Token(Token = "0x2002298")]
 public enum EHBAOShowMode
 {
-	[Token(Token = "0x400C6F9")]
-	Unknown,
-	[Token(Token = "0x400C6FA")]
-	HideOffValue,
-	[Token(Token = "0x400C6FB")]
-	ShowOffValue
+    [Token(Token = "0x400C6F9")]
+    Unknown,
+
+    [Token(Token = "0x400C6FA")]
+    HideOffValue,
+
+    [Token(Token = "0x400C6FB")]
+    ShowOffValue,
 }

@@ -5,8 +5,9 @@
 using Il2CppDummyDll;
 
 [Token(Token = "0x2000AD7")]
-public interface IPooledBetterSourceFactory<out T> where T : BetterSource
+public interface IPooledBetterSourceFactory<out T>
+    where T : BetterSource
 {
-	[Token(Token = "0x6004C53")]
-	T InstantiateNewSource(bool spatialization = false);
+    [Token(Token = "0x6004C53")]
+    T InstantiateNewSource(bool spatialization = false);
 }

@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <AssemblyName>GameAssembly.DataProvider.Verification</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/NewAssembly/NewAssembly.csproj" />
+    <Reference Include="Mono.Cecil">
+      <HintPath>../../../../SPT_Runtime/Mono.Cecil.dll</HintPath>
+    </Reference>
+    <Reference Include="BitPacking">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/BitPacking.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Il2CppDummyDll">
+      <HintPath>../../../../IL2CPP Dump/DummyDll/Il2CppDummyDll.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>

@@ -10,11 +10,11 @@ namespace JsonType;
 [Token(Token = "0x200142C")]
 public struct TransformSync
 {
-	[Token(Token = "0x4007AB8")]
-	[FieldOffset(Offset = "0x0")]
-	public Vector3 Position;
+    [Token(Token = "0x4007AB8")]
+    [FieldOffset(Offset = "0x0")]
+    public Vector3 Position;
 
-	[Token(Token = "0x4007AB9")]
-	[FieldOffset(Offset = "0xC")]
-	public Quaternion Rotation;
+    [Token(Token = "0x4007AB9")]
+    [FieldOffset(Offset = "0xC")]
+    public Quaternion Rotation;
 }

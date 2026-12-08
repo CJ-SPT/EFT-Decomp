@@ -9,10 +9,11 @@ namespace EFT.Quests;
 [Token(Token = "0x200418F")]
 public enum ELogicalCompareMethod
 {
-	[Token(Token = "0x401549C")]
-	[JsonEnumName("and")]
-	And,
-	[Token(Token = "0x401549D")]
-	[JsonEnumName("or")]
-	Or
+    [Token(Token = "0x401549C")]
+    [JsonEnumName("and")]
+    And,
+
+    [Token(Token = "0x401549D")]
+    [JsonEnumName("or")]
+    Or,
 }

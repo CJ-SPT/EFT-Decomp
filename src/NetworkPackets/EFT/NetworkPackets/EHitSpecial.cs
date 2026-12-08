@@ -9,12 +9,15 @@ namespace EFT.NetworkPackets;
 [Token(Token = "0x200000E")]
 public enum EHitSpecial
 {
-	[Token(Token = "0x400004B")]
-	None,
-	[Token(Token = "0x400004C")]
-	Ricochet,
-	[Token(Token = "0x400004D")]
-	Helmet,
-	[Token(Token = "0x400004E")]
-	Visor
+    [Token(Token = "0x400004B")]
+    None,
+
+    [Token(Token = "0x400004C")]
+    Ricochet,
+
+    [Token(Token = "0x400004D")]
+    Helmet,
+
+    [Token(Token = "0x400004E")]
+    Visor,
 }

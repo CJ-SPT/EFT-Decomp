@@ -12,27 +12,24 @@ namespace EFT.Console.Core;
 [AttributeUsage(AttributeTargets.Class | AttributeTargets.Struct)]
 public sealed class ConsoleGroupAttribute : Attribute
 {
-	[Token(Token = "0x4000012")]
-	[FieldOffset(Offset = "0x10")]
-	[CompilerGenerated]
-	private readonly string Name__BackingField;
+    [Token(Token = "0x4000012")]
+    [FieldOffset(Offset = "0x10")]
+    [CompilerGenerated]
+    private readonly string Name__BackingField;
 
-	[Token(Token = "0x1700000A")]
-	public string Name
-	{
-		[Token(Token = "0x6000018")]
-		[Address(RVA = "0x747140", Offset = "0x745B40", VA = "0x180747140")]
-		[CompilerGenerated]
-		get
-		{
-			throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000018 token=0x6000018 RVA=0x747140");
-		}
-	}
+    [Token(Token = "0x1700000A")]
+    public string Name
+    {
+        [Token(Token = "0x6000018")]
+        [Address(RVA = "0x747140", Offset = "0x745B40", VA = "0x180747140")]
+        [CompilerGenerated]
+        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000018 token=0x6000018 RVA=0x747140"); }
+    }
 
-	[Token(Token = "0x6000019")]
-	[Address(RVA = "0x700780", Offset = "0x6FF180", VA = "0x180700780")]
-	public ConsoleGroupAttribute(string name)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000019 token=0x6000019 RVA=0x700780");
-	}
+    [Token(Token = "0x6000019")]
+    [Address(RVA = "0x700780", Offset = "0x6FF180", VA = "0x180700780")]
+    public ConsoleGroupAttribute(string name)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000019 token=0x6000019 RVA=0x700780");
+    }
 }

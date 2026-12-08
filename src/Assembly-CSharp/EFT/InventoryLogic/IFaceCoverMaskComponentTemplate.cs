@@ -9,17 +9,17 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002D68")]
 public interface IFaceCoverMaskComponentTemplate
 {
-	[Token(Token = "0x17002B51")]
-	FaceCoverMaskComponent.EFaceCoverMask Mask
-	{
-		[Token(Token = "0x60118FE")]
-		get;
-	}
+    [Token(Token = "0x17002B51")]
+    FaceCoverMaskComponent.EFaceCoverMask Mask
+    {
+        [Token(Token = "0x60118FE")]
+        get;
+    }
 
-	[Token(Token = "0x17002B52")]
-	float MaskSize
-	{
-		[Token(Token = "0x60118FF")]
-		get;
-	}
+    [Token(Token = "0x17002B52")]
+    float MaskSize
+    {
+        [Token(Token = "0x60118FF")]
+        get;
+    }
 }

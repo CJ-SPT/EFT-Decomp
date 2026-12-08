@@ -10,10 +10,10 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002FA7")]
 public class Smg : Weapon
 {
-	[Token(Token = "0x6012341")]
-	[Address(RVA = "0x11031C0", Offset = "0x1101BC0", VA = "0x1811031C0")]
-	public Smg(string id, SmgTemplate template)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06012341 token=0x6012341 RVA=0x11031C0");
-	}
+    [Token(Token = "0x6012341")]
+    [Address(RVA = "0x11031C0", Offset = "0x1101BC0", VA = "0x1811031C0")]
+    public Smg(string id, SmgTemplate template)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06012341 token=0x6012341 RVA=0x11031C0");
+    }
 }

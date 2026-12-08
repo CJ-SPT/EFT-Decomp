@@ -22,7 +22,9 @@ internal static class Program
         Require(helper.Namespace == "System.Buffers", "Original namespace");
         Require(helper.Assembly.GetName().Name == "bsg.system.buffers", "Original assembly name");
         Require(helper.Assembly.GetName().Version == new Version(0, 0, 0, 0), "Original assembly version");
-        var methods = helper.GetMethods(System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Static | System.Reflection.BindingFlags.DeclaredOnly);
+        var methods = helper.GetMethods(
+            System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Static | System.Reflection.BindingFlags.DeclaredOnly
+        );
         Require(methods.Length == 2, "Exactly two helper overloads");
         foreach (var method in methods)
         {
@@ -95,9 +97,13 @@ internal static class Program
             Require(pool.Trace[i] == expected[i], "Trace event " + i + ": " + pool.Trace[i]);
     }
 
-    private static void Throws<T>(Action action, string parameter = null) where T : Exception
+    private static void Throws<T>(Action action, string parameter = null)
+        where T : Exception
     {
-        try { action(); }
+        try
+        {
+            action();
+        }
         catch (T error)
         {
             _checks++;
@@ -111,7 +117,8 @@ internal static class Program
     private static void Require(bool condition, string message)
     {
         _checks++;
-        if (!condition) throw new InvalidOperationException(message);
+        if (!condition)
+            throw new InvalidOperationException(message);
     }
 
     private sealed class ProbeException : Exception { }
@@ -130,8 +137,10 @@ internal static class Program
         public override T[] Rent(int minimumLength)
         {
             Trace.Add("rent:" + minimumLength);
-            if (minimumLength < 0) throw new ArgumentOutOfRangeException(nameof(minimumLength));
-            if (_rentCalls++ == FailRentAt) throw new ProbeException();
+            if (minimumLength < 0)
+                throw new ArgumentOutOfRangeException(nameof(minimumLength));
+            if (_rentCalls++ == FailRentAt)
+                throw new ProbeException();
             var array = new T[minimumLength];
             _all.Add(array);
             Outstanding.Add(array);
@@ -143,8 +152,10 @@ internal static class Program
         {
             int index = _all.IndexOf(array);
             Trace.Add("return:" + index + ":" + clearArray);
-            if (_returnCalls++ == FailReturnAt) throw new ProbeException();
-            if (!Outstanding.Remove(array)) throw new InvalidOperationException("Unknown or duplicate return");
+            if (_returnCalls++ == FailReturnAt)
+                throw new ProbeException();
+            if (!Outstanding.Remove(array))
+                throw new InvalidOperationException("Unknown or duplicate return");
         }
     }
 
@@ -152,7 +163,9 @@ internal static class Program
     {
         internal bool ReturnedNull;
         internal bool ClearArray;
+
         public override byte[] Rent(int minimumLength) => null;
+
         public override void Return(byte[] array, bool clearArray = false)
         {
             ReturnedNull = array == null;

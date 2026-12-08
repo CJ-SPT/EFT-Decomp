@@ -10,6 +10,6 @@ namespace EFT;
 [Token(Token = "0x200191C")]
 public interface ISetInHandsHandler : IItemRelatedView
 {
-	[Token(Token = "0x6009F57")]
-	void OnSetInHands(SetInHandsEventArgs args);
+    [Token(Token = "0x6009F57")]
+    void OnSetInHands(SetInHandsEventArgs args);
 }

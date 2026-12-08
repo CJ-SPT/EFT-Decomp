@@ -9,6 +9,6 @@ namespace Audio;
 [Token(Token = "0x20010A6")]
 public interface IAudioEngineResetListener
 {
-	[Token(Token = "0x6006E6E")]
-	void OnAudioEngineReset(double dspOffset);
+    [Token(Token = "0x6006E6E")]
+    void OnAudioEngineReset(double dspOffset);
 }

@@ -9,8 +9,9 @@ namespace CommonAssets.Scripts.Game.LabyrinthEvent;
 [Token(Token = "0x2001580")]
 public enum ETrapType
 {
-	[Token(Token = "0x4008243")]
-	TrapDoor,
-	[Token(Token = "0x4008244")]
-	BarbedWire
+    [Token(Token = "0x4008243")]
+    TrapDoor,
+
+    [Token(Token = "0x4008244")]
+    BarbedWire,
 }

@@ -11,12 +11,23 @@ namespace EFT;
 [Token(Token = "0x200218C")]
 public interface ICustomAudioSettingsFactory
 {
-	[Token(Token = "0x600D8BA")]
-	IPlayerCustomAudioSettings CreateClientPlayerSettings(BetterAudio betterAudio, IPlayer player);
+    [Token(Token = "0x600D8BA")]
+    IPlayerCustomAudioSettings CreateClientPlayerSettings(BetterAudio betterAudio, IPlayer player);
 
-	[Token(Token = "0x600D8BB")]
-	IPlayerCustomAudioSettings CreateObservedAiPlayerSettings(WildSpawnType wildSpawnType, BetterAudio betterAudio, SpatialAudioSystem spatialSystem, IPlayer player, ClientAudioWeaponSettings.WeaponPlaybackSettings weaponSettings);
+    [Token(Token = "0x600D8BB")]
+    IPlayerCustomAudioSettings CreateObservedAiPlayerSettings(
+        WildSpawnType wildSpawnType,
+        BetterAudio betterAudio,
+        SpatialAudioSystem spatialSystem,
+        IPlayer player,
+        ClientAudioWeaponSettings.WeaponPlaybackSettings weaponSettings
+    );
 
-	[Token(Token = "0x600D8BC")]
-	IPlayerCustomAudioSettings CreateObservedPlayerSettings(BetterAudio betterAudio, SpatialAudioSystem spatialSystem, IPlayer player, ClientAudioWeaponSettings.WeaponPlaybackSettings weaponSettings);
+    [Token(Token = "0x600D8BC")]
+    IPlayerCustomAudioSettings CreateObservedPlayerSettings(
+        BetterAudio betterAudio,
+        SpatialAudioSystem spatialSystem,
+        IPlayer player,
+        ClientAudioWeaponSettings.WeaponPlaybackSettings weaponSettings
+    );
 }

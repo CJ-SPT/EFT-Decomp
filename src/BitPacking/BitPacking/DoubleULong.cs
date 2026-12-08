@@ -11,11 +11,11 @@ namespace BitPacking;
 [Token(Token = "0x2000015")]
 public struct DoubleULong
 {
-	[Token(Token = "0x400010F")]
-	[Il2CppDummyDll.FieldOffset(Offset = "0x0")]
-	public double Double;
+    [Token(Token = "0x400010F")]
+    [Il2CppDummyDll.FieldOffset(Offset = "0x0")]
+    public double Double;
 
-	[Token(Token = "0x4000110")]
-	[Il2CppDummyDll.FieldOffset(Offset = "0x0")]
-	public ulong Ulong;
+    [Token(Token = "0x4000110")]
+    [Il2CppDummyDll.FieldOffset(Offset = "0x0")]
+    public ulong Ulong;
 }

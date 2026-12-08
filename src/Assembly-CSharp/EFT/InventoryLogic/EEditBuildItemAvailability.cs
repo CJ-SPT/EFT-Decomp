@@ -9,10 +9,12 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x20030FF")]
 public enum EEditBuildItemAvailability
 {
-	[Token(Token = "0x400FFD0")]
-	NotAvailable,
-	[Token(Token = "0x400FFD1")]
-	InInventory,
-	[Token(Token = "0x400FFD2")]
-	AvailableFromMerchants
+    [Token(Token = "0x400FFD0")]
+    NotAvailable,
+
+    [Token(Token = "0x400FFD1")]
+    InInventory,
+
+    [Token(Token = "0x400FFD2")]
+    AvailableFromMerchants,
 }

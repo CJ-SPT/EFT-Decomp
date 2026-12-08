@@ -9,10 +9,12 @@ namespace EFT;
 [Token(Token = "0x2001C8D")]
 public enum EObserverItemState
 {
-	[Token(Token = "0x400A715")]
-	NonExistent,
-	[Token(Token = "0x400A716")]
-	Unknown,
-	[Token(Token = "0x400A717")]
-	Known
+    [Token(Token = "0x400A715")]
+    NonExistent,
+
+    [Token(Token = "0x400A716")]
+    Unknown,
+
+    [Token(Token = "0x400A717")]
+    Known,
 }

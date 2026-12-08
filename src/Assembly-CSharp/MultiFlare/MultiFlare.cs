@@ -12,10 +12,10 @@ namespace MultiFlare;
 [Obsolete]
 public class MultiFlare : MonoBehaviour
 {
-	[Token(Token = "0x60067EE")]
-	[Address(RVA = "0x6C3700", Offset = "0x6C2100", VA = "0x1806C3700")]
-	public MultiFlare()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060067EE token=0x60067EE RVA=0x6C3700");
-	}
+    [Token(Token = "0x60067EE")]
+    [Address(RVA = "0x6C3700", Offset = "0x6C2100", VA = "0x1806C3700")]
+    public MultiFlare()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060067EE token=0x60067EE RVA=0x6C3700");
+    }
 }

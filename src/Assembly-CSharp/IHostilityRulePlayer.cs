@@ -7,13 +7,13 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000654")]
 public interface IHostilityRulePlayer
 {
-	[Token(Token = "0x17000828")]
-	string Name
-	{
-		[Token(Token = "0x6003045")]
-		get;
-	}
+    [Token(Token = "0x17000828")]
+    string Name
+    {
+        [Token(Token = "0x6003045")]
+        get;
+    }
 
-	[Token(Token = "0x6003046")]
-	BotHostilityStatus EvaluateHostility(BotGroupInnerHostilityData botGroupInnerHostilityData, PlayerHostilityData playerHostilityData);
+    [Token(Token = "0x6003046")]
+    BotHostilityStatus EvaluateHostility(BotGroupInnerHostilityData botGroupInnerHostilityData, PlayerHostilityData playerHostilityData);
 }

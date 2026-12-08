@@ -8,6 +8,6 @@ using UnityEngine;
 [Token(Token = "0x2000DD8")]
 public interface IMuzzleParticlePivot
 {
-	[Token(Token = "0x6005E4D")]
-	void Play(EMuzzleParticlePivot pivot, Transform transform);
+    [Token(Token = "0x6005E4D")]
+    void Play(EMuzzleParticlePivot pivot, Transform transform);
 }

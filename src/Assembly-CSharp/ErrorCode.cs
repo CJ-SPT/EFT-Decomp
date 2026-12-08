@@ -7,14 +7,18 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000AAC")]
 public enum ErrorCode
 {
-	[Token(Token = "0x400404F")]
-	InitOperationError,
-	[Token(Token = "0x4004050")]
-	SceneLoadFailed,
-	[Token(Token = "0x4004051")]
-	LoginShowOperationFailed,
-	[Token(Token = "0x4004052")]
-	ItemFactoryCreateOperationFailed,
-	[Token(Token = "0x4004053")]
-	ReconnectLocationNullError
+    [Token(Token = "0x400404F")]
+    InitOperationError,
+
+    [Token(Token = "0x4004050")]
+    SceneLoadFailed,
+
+    [Token(Token = "0x4004051")]
+    LoginShowOperationFailed,
+
+    [Token(Token = "0x4004052")]
+    ItemFactoryCreateOperationFailed,
+
+    [Token(Token = "0x4004053")]
+    ReconnectLocationNullError,
 }

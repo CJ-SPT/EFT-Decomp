@@ -9,6 +9,6 @@ namespace EFT.ClientItems.ClientSpecItems;
 [Token(Token = "0x2002307")]
 public interface IRecodableDevice
 {
-	[Token(Token = "0x600E023")]
-	void SetActive(bool value);
+    [Token(Token = "0x600E023")]
+    void SetActive(bool value);
 }

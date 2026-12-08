@@ -9,8 +9,9 @@ namespace EFT.UI;
 [Token(Token = "0x200398B")]
 public enum EMenuPlaylistMode
 {
-	[Token(Token = "0x4012899")]
-	Replace,
-	[Token(Token = "0x401289A")]
-	Mix
+    [Token(Token = "0x4012899")]
+    Replace,
+
+    [Token(Token = "0x401289A")]
+    Mix,
 }

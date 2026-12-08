@@ -9,9 +9,9 @@ namespace Comfort.Net;
 [Token(Token = "0x2000014")]
 public interface IConnector
 {
-	[Token(Token = "0x6000052")]
-	void Reconnect();
+    [Token(Token = "0x6000052")]
+    void Reconnect();
 
-	[Token(Token = "0x6000053")]
-	void Destroy();
+    [Token(Token = "0x6000053")]
+    void Destroy();
 }

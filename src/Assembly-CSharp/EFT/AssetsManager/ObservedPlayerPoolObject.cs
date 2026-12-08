@@ -12,10 +12,10 @@ namespace EFT.AssetsManager;
 [DisallowMultipleComponent]
 public class ObservedPlayerPoolObject : PlayerPoolObject
 {
-	[Token(Token = "0x6018D04")]
-	[Address(RVA = "0x19B5520", Offset = "0x19B3F20", VA = "0x1819B5520")]
-	public ObservedPlayerPoolObject()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06018D04 token=0x6018D04 RVA=0x19B5520");
-	}
+    [Token(Token = "0x6018D04")]
+    [Address(RVA = "0x19B5520", Offset = "0x19B3F20", VA = "0x1819B5520")]
+    public ObservedPlayerPoolObject()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06018D04 token=0x6018D04 RVA=0x19B5520");
+    }
 }

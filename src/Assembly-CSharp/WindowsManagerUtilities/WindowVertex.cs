@@ -12,15 +12,15 @@ namespace WindowsManagerUtilities;
 [Token(Token = "0x2000F2A")]
 internal struct WindowVertex
 {
-	[Token(Token = "0x4005EA6")]
-	[FieldOffset(Offset = "0x0")]
-	public Vector3 vertex;
+    [Token(Token = "0x4005EA6")]
+    [FieldOffset(Offset = "0x0")]
+    public Vector3 vertex;
 
-	[Token(Token = "0x4005EA7")]
-	[FieldOffset(Offset = "0xC")]
-	public Vector3 normal;
+    [Token(Token = "0x4005EA7")]
+    [FieldOffset(Offset = "0xC")]
+    public Vector3 normal;
 
-	[Token(Token = "0x4005EA8")]
-	[FieldOffset(Offset = "0x18")]
-	public Vector2 uv;
+    [Token(Token = "0x4005EA8")]
+    [FieldOffset(Offset = "0x18")]
+    public Vector2 uv;
 }

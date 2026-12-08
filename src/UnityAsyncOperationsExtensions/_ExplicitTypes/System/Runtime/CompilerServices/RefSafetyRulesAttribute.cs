@@ -14,14 +14,14 @@ namespace System.Runtime.CompilerServices;
 [AttributeUsage(AttributeTargets.Module, AllowMultiple = false, Inherited = false)]
 internal sealed class RefSafetyRulesAttribute : Attribute
 {
-	[Token(Token = "0x4000001")]
-	[FieldOffset(Offset = "0x10")]
-	public readonly int Version;
+    [Token(Token = "0x4000001")]
+    [FieldOffset(Offset = "0x10")]
+    public readonly int Version;
 
-	[Token(Token = "0x6000002")]
-	[Address(RVA = "0x6C2010", Offset = "0x6C0A10", VA = "0x1806C2010")]
-	public RefSafetyRulesAttribute(int P_0)
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000002 token=0x6000002 RVA=0x6C2010");
-	}
+    [Token(Token = "0x6000002")]
+    [Address(RVA = "0x6C2010", Offset = "0x6C0A10", VA = "0x1806C2010")]
+    public RefSafetyRulesAttribute(int P_0)
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000002 token=0x6000002 RVA=0x6C2010");
+    }
 }

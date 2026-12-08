@@ -29,5 +29,5 @@ public enum EBodyPartColliderType : int
     PelvisBack = 23,
     RightSideChestDown = 24,
     LeftSideChestDown = 25,
-    RibcageLow = 26
+    RibcageLow = 26,
 }

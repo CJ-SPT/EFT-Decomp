@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x20002B9")]
 public enum AttackFromCoverType
 {
-	[Token(Token = "0x4000DFD")]
-	shoot,
-	[Token(Token = "0x4000DFE")]
-	grenade
+    [Token(Token = "0x4000DFD")]
+    shoot,
+
+    [Token(Token = "0x4000DFE")]
+    grenade,
 }

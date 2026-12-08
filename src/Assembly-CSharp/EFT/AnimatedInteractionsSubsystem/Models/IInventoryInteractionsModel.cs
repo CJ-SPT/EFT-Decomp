@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.AnimatedInteractionsSubsystem.Models;
 
 [Token(Token = "0x20028E9")]
-public interface IInventoryInteractionsModel
-{
-}
+public interface IInventoryInteractionsModel { }

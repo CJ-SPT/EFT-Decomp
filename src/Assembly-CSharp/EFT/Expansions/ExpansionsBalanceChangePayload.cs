@@ -11,15 +11,15 @@ namespace EFT.Expansions;
 [Token(Token = "0x2002360")]
 public sealed class ExpansionsBalanceChangePayload
 {
-	[Token(Token = "0x400CAE7")]
-	[FieldOffset(Offset = "0x10")]
-	[JsonProperty("balance")]
-	public int Balance;
+    [Token(Token = "0x400CAE7")]
+    [FieldOffset(Offset = "0x10")]
+    [JsonProperty("balance")]
+    public int Balance;
 
-	[Token(Token = "0x600E198")]
-	[Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
-	public ExpansionsBalanceChangePayload()
-	{
-		throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600E198 token=0x600E198 RVA=0x6C2000");
-	}
+    [Token(Token = "0x600E198")]
+    [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
+    public ExpansionsBalanceChangePayload()
+    {
+        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600E198 token=0x600E198 RVA=0x6C2000");
+    }
 }

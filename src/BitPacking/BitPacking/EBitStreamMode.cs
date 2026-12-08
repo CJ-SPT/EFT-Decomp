@@ -9,8 +9,9 @@ namespace BitPacking;
 [Token(Token = "0x200001E")]
 public enum EBitStreamMode
 {
-	[Token(Token = "0x4000123")]
-	Reading,
-	[Token(Token = "0x4000124")]
-	Writing
+    [Token(Token = "0x4000123")]
+    Reading,
+
+    [Token(Token = "0x4000124")]
+    Writing,
 }

@@ -9,10 +9,12 @@ namespace EFT.UI.Seasons;
 [Token(Token = "0x2003FB5")]
 public enum EBattlePassExchangeMode
 {
-	[Token(Token = "0x4014AB2")]
-	NotSet,
-	[Token(Token = "0x4014AB3")]
-	Document,
-	[Token(Token = "0x4014AB4")]
-	Item
+    [Token(Token = "0x4014AB2")]
+    NotSet,
+
+    [Token(Token = "0x4014AB3")]
+    Document,
+
+    [Token(Token = "0x4014AB4")]
+    Item,
 }

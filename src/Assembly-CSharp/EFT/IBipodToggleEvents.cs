@@ -11,6 +11,6 @@ namespace EFT;
 [Token(Token = "0x2001BBB")]
 public interface IBipodToggleEvents
 {
-	[Token(Token = "0x140001E3")]
-	event Action<IAnimatorEventParameter> OnBipodToggleEvent;
+    [Token(Token = "0x140001E3")]
+    event Action<IAnimatorEventParameter> OnBipodToggleEvent;
 }

@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.UI;
 
 [Token(Token = "0x2003732")]
-public interface IButtonAnimation : ITweenAnimation<EButtonAnimationState>
-{
-}
+public interface IButtonAnimation : ITweenAnimation<EButtonAnimationState> { }

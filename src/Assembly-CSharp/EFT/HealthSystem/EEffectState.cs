@@ -9,16 +9,21 @@ namespace EFT.HealthSystem;
 [Token(Token = "0x2002C85")]
 public enum EEffectState
 {
-	[Token(Token = "0x400F23A")]
-	None,
-	[Token(Token = "0x400F23B")]
-	Added,
-	[Token(Token = "0x400F23C")]
-	Started,
-	[Token(Token = "0x400F23D")]
-	Residued,
-	[Token(Token = "0x400F23E")]
-	Removed,
-	[Token(Token = "0x400F23F")]
-	Paused
+    [Token(Token = "0x400F23A")]
+    None,
+
+    [Token(Token = "0x400F23B")]
+    Added,
+
+    [Token(Token = "0x400F23C")]
+    Started,
+
+    [Token(Token = "0x400F23D")]
+    Residued,
+
+    [Token(Token = "0x400F23E")]
+    Removed,
+
+    [Token(Token = "0x400F23F")]
+    Paused,
 }

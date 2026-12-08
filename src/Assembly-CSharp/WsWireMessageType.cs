@@ -7,12 +7,15 @@ using Il2CppDummyDll;
 [Token(Token = "0x200074E")]
 public enum WsWireMessageType : byte
 {
-	[Token(Token = "0x4002B6D")]
-	Notification,
-	[Token(Token = "0x4002B6E")]
-	Confirm,
-	[Token(Token = "0x4002B6F")]
-	Request,
-	[Token(Token = "0x4002B70")]
-	Response
+    [Token(Token = "0x4002B6D")]
+    Notification,
+
+    [Token(Token = "0x4002B6E")]
+    Confirm,
+
+    [Token(Token = "0x4002B6F")]
+    Request,
+
+    [Token(Token = "0x4002B70")]
+    Response,
 }

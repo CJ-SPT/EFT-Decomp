@@ -10,6 +10,6 @@ namespace EFT;
 [Token(Token = "0x2001AB4")]
 public interface ISyncOperation : IRollable
 {
-	[Token(Token = "0x600AF03")]
-	OperationResult Execute();
+    [Token(Token = "0x600AF03")]
+    OperationResult Execute();
 }

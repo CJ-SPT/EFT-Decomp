@@ -9,12 +9,15 @@ namespace EFT.InventoryLogic;
 [Token(Token = "0x2002D95")]
 public enum MapMarkerType
 {
-	[Token(Token = "0x400F520")]
-	Loot,
-	[Token(Token = "0x400F521")]
-	LockedStuff,
-	[Token(Token = "0x400F522")]
-	Important,
-	[Token(Token = "0x400F523")]
-	Other
+    [Token(Token = "0x400F520")]
+    Loot,
+
+    [Token(Token = "0x400F521")]
+    LockedStuff,
+
+    [Token(Token = "0x400F522")]
+    Important,
+
+    [Token(Token = "0x400F523")]
+    Other,
 }

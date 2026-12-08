@@ -9,12 +9,15 @@ namespace EFT;
 [Token(Token = "0x2001FF5")]
 public enum EChatMemberSide
 {
-	[Token(Token = "0x400BA01")]
-	Usec = 1,
-	[Token(Token = "0x400BA02")]
-	Bear = 2,
-	[Token(Token = "0x400BA03")]
-	Savage = 4,
-	[Token(Token = "0x400BA04")]
-	Trader = 8
+    [Token(Token = "0x400BA01")]
+    Usec = 1,
+
+    [Token(Token = "0x400BA02")]
+    Bear = 2,
+
+    [Token(Token = "0x400BA03")]
+    Savage = 4,
+
+    [Token(Token = "0x400BA04")]
+    Trader = 8,
 }

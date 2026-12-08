@@ -7,6 +7,4 @@ using Il2CppDummyDll;
 namespace EFT.HealthSystem;
 
 [Token(Token = "0x2002CC5")]
-public interface IPerkTimedRatesEffect : IHealthEffect, IStackable, IInitializable
-{
-}
+public interface IPerkTimedRatesEffect : IHealthEffect, IStackable, IInitializable { }

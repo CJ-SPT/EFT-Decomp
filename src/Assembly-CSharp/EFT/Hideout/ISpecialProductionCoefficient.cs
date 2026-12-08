@@ -9,6 +9,6 @@ namespace EFT.Hideout;
 [Token(Token = "0x2002562")]
 public interface ISpecialProductionCoefficient
 {
-	[Token(Token = "0x600EAB7")]
-	float GetProductionCoefficient(bool isEnergyOn);
+    [Token(Token = "0x600EAB7")]
+    float GetProductionCoefficient(bool isEnergyOn);
 }

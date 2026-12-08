@@ -7,9 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x2000B0C")]
 public interface ISequenceEndSync
 {
-	[Token(Token = "0x6004E1F")]
-	void ReportSequenceEnd(double dspEndTime, AudioEventType eventType);
+    [Token(Token = "0x6004E1F")]
+    void ReportSequenceEnd(double dspEndTime, AudioEventType eventType);
 
-	[Token(Token = "0x6004E20")]
-	void ReportSequenceBusyUntil(double dspEndTime, AudioEventType eventType);
+    [Token(Token = "0x6004E20")]
+    void ReportSequenceBusyUntil(double dspEndTime, AudioEventType eventType);
 }

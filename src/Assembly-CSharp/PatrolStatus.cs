@@ -7,10 +7,12 @@ using Il2CppDummyDll;
 [Token(Token = "0x200057E")]
 public enum PatrolStatus
 {
-	[Token(Token = "0x4001E19")]
-	go,
-	[Token(Token = "0x4001E1A")]
-	pause,
-	[Token(Token = "0x4001E1B")]
-	stay
+    [Token(Token = "0x4001E19")]
+    go,
+
+    [Token(Token = "0x4001E1A")]
+    pause,
+
+    [Token(Token = "0x4001E1B")]
+    stay,
 }

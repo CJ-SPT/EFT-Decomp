@@ -9,10 +9,12 @@ namespace UnityStandardAssets.ImageEffects;
 [Token(Token = "0x2000024")]
 public enum LensflareStyle34
 {
-	[Token(Token = "0x40000CB")]
-	Ghosting,
-	[Token(Token = "0x40000CC")]
-	Anamorphic,
-	[Token(Token = "0x40000CD")]
-	Combined
+    [Token(Token = "0x40000CB")]
+    Ghosting,
+
+    [Token(Token = "0x40000CC")]
+    Anamorphic,
+
+    [Token(Token = "0x40000CD")]
+    Combined,
 }

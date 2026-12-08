@@ -7,8 +7,9 @@ using Il2CppDummyDll;
 [Token(Token = "0x20000CE")]
 public enum ChartLabelAlignment
 {
-	[Token(Token = "0x40004B3")]
-	Top,
-	[Token(Token = "0x40004B4")]
-	Base
+    [Token(Token = "0x40004B3")]
+    Top,
+
+    [Token(Token = "0x40004B4")]
+    Base,
 }
