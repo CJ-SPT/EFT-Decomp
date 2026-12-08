@@ -1,12 +1,14 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+// NATIVE-BACKED GAME SOURCE. Vignette, sharpen and chromatic filters; original reviewed leaves retained.
+// Evidence: evidence/renderstack-lens-filters-recovery.json; evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
 using System.Runtime.CompilerServices;
 using Il2CppDummyDll;
 using RenderStackStructure.Core;
+using RenderStackStructure.Utils;
 using UnityEngine;
+using UnityEngine.Rendering;
 
 namespace RenderStackStructure.ImageEffects.FastVignetteStructure;
 
@@ -15,7 +17,7 @@ public class FastVignette : IImageEffect
 {
     [Token(Token = "0x400042D")]
     [FieldOffset(Offset = "0x0")]
-    private static readonly int DataId;
+    private static readonly int DataId = Shader.PropertyToID("_Data");
 
     [Token(Token = "0x400042E")]
     [FieldOffset(Offset = "0x10")]
@@ -88,11 +90,21 @@ public class FastVignette : IImageEffect
         [Token(Token = "0x600039A")]
         [Address(RVA = "0xFCDC30", Offset = "0xFCC630", VA = "0x180FCDC30")]
         [CompilerGenerated]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600039A token=0x600039A RVA=0xFCDC30"); }
+        get
+        {
+            // Reimplemented token=0x0600039A; native variants in evidence/renderstack-lens-filters-native.json.
+            // Evidence: evidence/renderstack-lens-filters-recovery.json.
+            return Center__BackingField;
+        }
         [Token(Token = "0x600039B")]
         [Address(RVA = "0xEBD8D0", Offset = "0xEBC2D0", VA = "0x180EBD8D0")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600039B token=0x600039B RVA=0xEBD8D0"); }
+        set
+        {
+            // Reimplemented token=0x0600039B; native variants in evidence/renderstack-lens-filters-native.json.
+            // Evidence: evidence/renderstack-lens-filters-recovery.json.
+            Center__BackingField = value;
+        }
     }
 
     [Token(Token = "0x1700018D")]
@@ -179,34 +191,53 @@ public class FastVignette : IImageEffect
         [Token(Token = "0x60003A3")]
         [Address(RVA = "0x7397B0", Offset = "0x7381B0", VA = "0x1807397B0")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003A3 token=0x60003A3 RVA=0x7397B0"); }
+        set
+        {
+            // Reimplemented token=0x060003A3; native variants in evidence/renderstack-lens-filters-native.json.
+            // Evidence: evidence/renderstack-lens-filters-recovery.json.
+            Flicker__BackingField = value;
+        }
     }
 
     [Token(Token = "0x60003A4")]
     [Address(RVA = "0x4A21EF0", Offset = "0x4A208F0", VA = "0x184A21EF0")]
     public FastVignette(FastVignetteProfile profile)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003A4 token=0x60003A4 RVA=0x4A21EF0");
+        // Reimplemented token=0x060003A4; native variants in evidence/renderstack-lens-filters-native.json.
+        // Evidence: evidence/renderstack-lens-filters-recovery.json.
+        IsEnabled = profile.IsEnabled;
+        _profile = profile;
+        _material = new Material(_profile.Shader);
+        Center = profile.Center;
+        Sharpness = profile.Sharpness;
+        Darkness = profile.Darkness;
+        Desaturate = profile.Desaturate;
+        Flicker = profile.Flicker;
     }
 
     [Token(Token = "0x60003A5")]
     [Address(RVA = "0x4A220D0", Offset = "0x4A20AD0", VA = "0x184A220D0", Slot = "7")]
     public void Dispose()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003A5 token=0x60003A5 RVA=0x4A220D0");
+        // Reimplemented token=0x060003A5; native variants in evidence/renderstack-lens-filters-native.json.
+        // Evidence: evidence/renderstack-lens-filters-recovery.json.
+        RenderStackUtils.SafeDestroy(_material);
     }
 
     [Token(Token = "0x60003A6")]
     [Address(RVA = "0x4A22130", Offset = "0x4A20B30", VA = "0x184A22130", Slot = "6")]
     public RenderResult Render(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003A6 token=0x60003A6 RVA=0x4A22130");
+        // Reimplemented token=0x060003A6; native variants in evidence/renderstack-lens-filters-native.json.
+        // Evidence: evidence/renderstack-lens-filters-recovery.json.
+        if (!IsEnabled)
+        {
+            return RenderResult.Skip;
+        }
+        _material.SetVector(DataId, new Vector4(Center.x, Center.y, Sharpness * 0.01f, Darkness * 0.02f));
+        context.CommandBuffer.Blit(context.Source, new RenderTargetIdentifier(context.Destination), _material, Desaturate ? 1 : 0);
+        return RenderResult.Execute;
     }
 
-    [Token(Token = "0x60003A7")]
-    [Address(RVA = "0x4A222E0", Offset = "0x4A20CE0", VA = "0x184A222E0")]
-    static FastVignette()
-    {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003A7 token=0x60003A7 RVA=0x4A222E0");
-    }
+    // Original initializer token=0x060003A7 nativeRVA=0x4A222E0; field initializers preserve BeforeFieldInit.
 }

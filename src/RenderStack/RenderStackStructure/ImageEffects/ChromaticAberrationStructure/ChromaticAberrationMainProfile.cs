@@ -1,5 +1,5 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+// NATIVE-BACKED GAME SOURCE. Vignette, sharpen and chromatic filters; original reviewed leaves retained.
+// Evidence: evidence/renderstack-lens-filters-recovery.json; evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -23,18 +23,18 @@ public class ChromaticAberrationMainProfile : ImageEffectProfile<ChromaticAberra
     [FieldOffset(Offset = "0x30")]
     [SerializeField]
     [Range(0f, 0.03f)]
-    private float _shift;
+    private float _shift = 0.01f;
 
     [Token(Token = "0x40005E2")]
     [FieldOffset(Offset = "0x34")]
     [SerializeField]
-    private float _width;
+    private float _width = 0.01f;
 
     [Token(Token = "0x40005E3")]
     [FieldOffset(Offset = "0x38")]
     [SerializeField]
     [Range(1f, 6f)]
-    private int _aniso;
+    private int _aniso = 3;
 
     [Token(Token = "0x40005E4")]
     [FieldOffset(Offset = "0x3C")]
@@ -110,13 +110,16 @@ public class ChromaticAberrationMainProfile : ImageEffectProfile<ChromaticAberra
     [Address(RVA = "0x4AA8280", Offset = "0x4AA6C80", VA = "0x184AA8280", Slot = "6")]
     protected override ChromaticAberrationMain CreateInternal(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000533 token=0x6000533 RVA=0x4AA8280");
+        // Reimplemented token=0x06000533; native variants in evidence/renderstack-lens-filters-native.json.
+        // Evidence: evidence/renderstack-lens-filters-recovery.json.
+        return new ChromaticAberrationMain(this);
     }
 
     [Token(Token = "0x6000534")]
     [Address(RVA = "0x4AA82E0", Offset = "0x4AA6CE0", VA = "0x184AA82E0")]
     public ChromaticAberrationMainProfile()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000534 token=0x6000534 RVA=0x4AA82E0");
+        // Reimplemented token=0x06000534; native variants in evidence/renderstack-lens-filters-native.json.
+        // Evidence: evidence/renderstack-lens-filters-recovery.json.
     }
 }

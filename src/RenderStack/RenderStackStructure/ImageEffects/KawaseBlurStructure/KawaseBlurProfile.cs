@@ -1,6 +1,6 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
-// Original Token/Address/FieldOffset attributes are retained for navigation.
+// NATIVE-BACKED GAME SOURCE. Blur-chain behavior; original reviewed leaves retained.
+// Evidence: evidence/renderstack-blur-chain-recovery.json; evidence/renderstack-blur-chain-native.json.
+// Original Token/Address/FieldOffset attributes remain navigation identities.
 
 using System;
 using Il2CppDummyDll;
@@ -23,25 +23,25 @@ public class KawaseBlurProfile : ImageEffectProfile<KawaseBlur>
     [FieldOffset(Offset = "0x30")]
     [SerializeField]
     [Range(0f, 1f)]
-    private float _intensity;
+    private float _intensity = 1f;
 
     [Token(Token = "0x400033B")]
     [FieldOffset(Offset = "0x34")]
     [SerializeField]
     [Range(0f, 4f)]
-    private float _radius;
+    private float _radius = 1f;
 
     [Token(Token = "0x400033C")]
     [FieldOffset(Offset = "0x38")]
     [SerializeField]
     [Range(1f, 8f)]
-    private int _iterations;
+    private int _iterations = 4;
 
     [Token(Token = "0x400033D")]
     [FieldOffset(Offset = "0x3C")]
     [SerializeField]
     [Range(1f, 4f)]
-    private int _downsample;
+    private int _downsample = 2;
 
     [Token(Token = "0x17000127")]
     public Shader Shader
@@ -112,13 +112,16 @@ public class KawaseBlurProfile : ImageEffectProfile<KawaseBlur>
     [Address(RVA = "0x4A186A0", Offset = "0x4A170A0", VA = "0x184A186A0", Slot = "6")]
     protected override KawaseBlur CreateInternal(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002C8 token=0x60002C8 RVA=0x4A186A0");
+        // Reimplemented token=0x060002C8; native variants in evidence/renderstack-blur-chain-native.json.
+        // Evidence: evidence/renderstack-blur-chain-recovery.json.
+        return new KawaseBlur(this);
     }
 
     [Token(Token = "0x60002C9")]
     [Address(RVA = "0x4A18810", Offset = "0x4A17210", VA = "0x184A18810")]
     public KawaseBlurProfile()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002C9 token=0x60002C9 RVA=0x4A18810");
+        // Reimplemented token=0x060002C9; native variants in evidence/renderstack-blur-chain-native.json.
+        // Evidence: evidence/renderstack-blur-chain-recovery.json.
     }
 }

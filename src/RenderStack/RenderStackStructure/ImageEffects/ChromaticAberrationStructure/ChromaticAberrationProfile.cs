@@ -1,5 +1,5 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+// NATIVE-BACKED GAME SOURCE. Vignette, sharpen and chromatic filters; original reviewed leaves retained.
+// Evidence: evidence/renderstack-lens-filters-recovery.json; evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -23,13 +23,13 @@ public class ChromaticAberrationProfile : ImageEffectProfile<ChromaticAberration
     [FieldOffset(Offset = "0x30")]
     [SerializeField]
     [Range(0f, 0.03f)]
-    private float _shift;
+    private float _shift = 0.01f;
 
     [Token(Token = "0x40005EB")]
     [FieldOffset(Offset = "0x34")]
     [SerializeField]
     [Range(1f, 6f)]
-    private int _aniso;
+    private int _aniso = 3;
 
     [Token(Token = "0x40005EC")]
     [FieldOffset(Offset = "0x38")]
@@ -92,13 +92,16 @@ public class ChromaticAberrationProfile : ImageEffectProfile<ChromaticAberration
     [Address(RVA = "0x4AA83B0", Offset = "0x4AA6DB0", VA = "0x184AA83B0", Slot = "6")]
     protected override ChromaticAberration CreateInternal(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600053B token=0x600053B RVA=0x4AA83B0");
+        // Reimplemented token=0x0600053B; native variants in evidence/renderstack-lens-filters-native.json.
+        // Evidence: evidence/renderstack-lens-filters-recovery.json.
+        return new ChromaticAberration(context, this);
     }
 
     [Token(Token = "0x600053C")]
     [Address(RVA = "0x4AA8420", Offset = "0x4AA6E20", VA = "0x184AA8420")]
     public ChromaticAberrationProfile()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600053C token=0x600053C RVA=0x4AA8420");
+        // Reimplemented token=0x0600053C; native variants in evidence/renderstack-lens-filters-native.json.
+        // Evidence: evidence/renderstack-lens-filters-recovery.json.
     }
 }

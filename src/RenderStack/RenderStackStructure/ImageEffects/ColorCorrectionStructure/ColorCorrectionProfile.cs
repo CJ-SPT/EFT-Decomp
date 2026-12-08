@@ -1,5 +1,5 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+// REIMPLEMENTED GAME SOURCE. Native-backed color grading; prior reviewed leaves retained.
+// Evidence: evidence/renderstack-color-grading-recovery.json; evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -30,17 +30,17 @@ public class ColorCorrectionProfile : ImageEffectProfile<ColorCorrection>
     [FieldOffset(Offset = "0x38")]
     [Header("Curves")]
     [SerializeField]
-    private AnimationCurve _redChannel;
+    private AnimationCurve _redChannel = AnimationCurve.Linear(0f, 0f, 1f, 1f);
 
     [Token(Token = "0x40005A2")]
     [FieldOffset(Offset = "0x40")]
     [SerializeField]
-    private AnimationCurve _greenChannel;
+    private AnimationCurve _greenChannel = AnimationCurve.Linear(0f, 0f, 1f, 1f);
 
     [Token(Token = "0x40005A3")]
     [FieldOffset(Offset = "0x48")]
     [SerializeField]
-    private AnimationCurve _blueChannel;
+    private AnimationCurve _blueChannel = AnimationCurve.Linear(0f, 0f, 1f, 1f);
 
     [Token(Token = "0x40005A4")]
     [FieldOffset(Offset = "0x50")]
@@ -53,7 +53,7 @@ public class ColorCorrectionProfile : ImageEffectProfile<ColorCorrection>
     [FieldOffset(Offset = "0x58")]
     [Header("Adjustments")]
     [SerializeField]
-    private bool _enableAdjustments;
+    private bool _enableAdjustments = true;
 
     [Token(Token = "0x40005A6")]
     [FieldOffset(Offset = "0x5C")]
@@ -65,19 +65,19 @@ public class ColorCorrectionProfile : ImageEffectProfile<ColorCorrection>
     [FieldOffset(Offset = "0x60")]
     [SerializeField]
     [Range(0f, 2f)]
-    private float _contrast;
+    private float _contrast = 1f;
 
     [Token(Token = "0x40005A8")]
     [FieldOffset(Offset = "0x64")]
     [SerializeField]
     [Range(0.1f, 5f)]
-    private float _gamma;
+    private float _gamma = 1f;
 
     [Token(Token = "0x40005A9")]
     [FieldOffset(Offset = "0x68")]
     [SerializeField]
     [Range(0f, 2f)]
-    private float _saturation;
+    private float _saturation = 1f;
 
     [Token(Token = "0x40005AA")]
     [FieldOffset(Offset = "0x6C")]
@@ -103,7 +103,7 @@ public class ColorCorrectionProfile : ImageEffectProfile<ColorCorrection>
     [FieldOffset(Offset = "0x78")]
     [SerializeField]
     [ColorUsage(false, true)]
-    private Color _colorFilter;
+    private Color _colorFilter = Color.white;
 
     [Token(Token = "0x40005AE")]
     [FieldOffset(Offset = "0x88")]
@@ -322,7 +322,12 @@ public class ColorCorrectionProfile : ImageEffectProfile<ColorCorrection>
     {
         [Token(Token = "0x6000503")]
         [Address(RVA = "0x2057BE0", Offset = "0x20565E0", VA = "0x182057BE0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000503 token=0x6000503 RVA=0x2057BE0"); }
+        get
+        {
+            // Reimplemented token=0x06000503; native variants in evidence/renderstack-color-grading-native.json.
+            // Evidence: evidence/renderstack-color-grading-recovery.json.
+            return _colorFilter;
+        }
     }
 
     [Token(Token = "0x1700022B")]
@@ -330,7 +335,12 @@ public class ColorCorrectionProfile : ImageEffectProfile<ColorCorrection>
     {
         [Token(Token = "0x6000504")]
         [Address(RVA = "0x2057C00", Offset = "0x2056600", VA = "0x182057C00")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000504 token=0x6000504 RVA=0x2057C00"); }
+        get
+        {
+            // Reimplemented token=0x06000504; native variants in evidence/renderstack-color-grading-native.json.
+            // Evidence: evidence/renderstack-color-grading-recovery.json.
+            return _lift;
+        }
     }
 
     [Token(Token = "0x1700022C")]
@@ -338,7 +348,12 @@ public class ColorCorrectionProfile : ImageEffectProfile<ColorCorrection>
     {
         [Token(Token = "0x6000505")]
         [Address(RVA = "0x21E9CF0", Offset = "0x21E86F0", VA = "0x1821E9CF0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000505 token=0x6000505 RVA=0x21E9CF0"); }
+        get
+        {
+            // Reimplemented token=0x06000505; native variants in evidence/renderstack-color-grading-native.json.
+            // Evidence: evidence/renderstack-color-grading-recovery.json.
+            return _gammaWheel;
+        }
     }
 
     [Token(Token = "0x1700022D")]
@@ -346,20 +361,28 @@ public class ColorCorrectionProfile : ImageEffectProfile<ColorCorrection>
     {
         [Token(Token = "0x6000506")]
         [Address(RVA = "0x2879620", Offset = "0x2878020", VA = "0x182879620")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000506 token=0x6000506 RVA=0x2879620"); }
+        get
+        {
+            // Reimplemented token=0x06000506; native variants in evidence/renderstack-color-grading-native.json.
+            // Evidence: evidence/renderstack-color-grading-recovery.json.
+            return _gain;
+        }
     }
 
     [Token(Token = "0x6000507")]
     [Address(RVA = "0x4AA6090", Offset = "0x4AA4A90", VA = "0x184AA6090", Slot = "6")]
     protected override ColorCorrection CreateInternal(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000507 token=0x6000507 RVA=0x4AA6090");
+        // Reimplemented token=0x06000507; native variants in evidence/renderstack-color-grading-native.json.
+        // Evidence: evidence/renderstack-color-grading-recovery.json.
+        return new ColorCorrection(context, this);
     }
 
     [Token(Token = "0x6000508")]
     [Address(RVA = "0x4AA6100", Offset = "0x4AA4B00", VA = "0x184AA6100")]
     public ColorCorrectionProfile()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000508 token=0x6000508 RVA=0x4AA6100");
+        // Reimplemented token=0x06000508; native variants in evidence/renderstack-color-grading-native.json.
+        // Evidence: evidence/renderstack-color-grading-recovery.json.
     }
 }

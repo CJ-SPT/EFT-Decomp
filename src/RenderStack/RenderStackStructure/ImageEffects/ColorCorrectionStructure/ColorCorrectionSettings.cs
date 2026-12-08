@@ -1,5 +1,5 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// REIMPLEMENTED GAME SOURCE. Native-backed color grading; prior reviewed leaves retained.
+// Evidence: evidence/renderstack-color-grading-recovery.json; evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -117,20 +117,58 @@ public struct ColorCorrectionSettings : IEquatable<ColorCorrectionSettings>
     [Address(RVA = "0x4AA62D0", Offset = "0x4AA4CD0", VA = "0x184AA62D0", Slot = "4")]
     public bool Equals(ColorCorrectionSettings other)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000509 token=0x6000509 RVA=0x4AA62D0");
+        // Reimplemented token=0x06000509; native variants in evidence/renderstack-color-grading-native.json.
+        // Evidence: evidence/renderstack-color-grading-recovery.json.
+        return Enabled == other.Enabled
+            && Mode == other.Mode
+            && ReferenceEquals(Lut, other.Lut)
+            && Curves.Equals(other.Curves)
+            && Brightness.Equals(other.Brightness)
+            && Contrast.Equals(other.Contrast)
+            && Gamma.Equals(other.Gamma)
+            && Saturation.Equals(other.Saturation)
+            && Temperature.Equals(other.Temperature)
+            && Tint.Equals(other.Tint)
+            && HueShift.Equals(other.HueShift)
+            && ColorFilter.Equals(other.ColorFilter)
+            && Lift.Equals(other.Lift)
+            && GammaWheel.Equals(other.GammaWheel)
+            && Gain.Equals(other.Gain);
     }
 
     [Token(Token = "0x600050A")]
     [Address(RVA = "0x4AA6730", Offset = "0x4AA5130", VA = "0x184AA6730")]
     public static void Normalize(ref ColorCorrectionSettings value)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600050A token=0x600050A RVA=0x4AA6730");
+        // Reimplemented token=0x0600050A; native variants in evidence/renderstack-color-grading-native.json.
+        // Evidence: evidence/renderstack-color-grading-recovery.json.
+        if (value.Mode == ECorrectionMode.Lut2D && !value.Lut)
+        {
+            throw new InvalidOperationException("Color correction LUT is missing");
+        }
+        value.Brightness = Mathf.Clamp(value.Brightness, MinBrightness, MaxBrightness);
+        value.Contrast = Mathf.Clamp(value.Contrast, 0f, MaxContrast);
+        value.Gamma = Mathf.Clamp(value.Gamma, MinGamma, MaxGamma);
+        value.Saturation = Mathf.Clamp(value.Saturation, 0f, MaxSaturation);
+        value.Temperature = Mathf.Clamp(value.Temperature, MinTemperature, MaxTemperature);
+        value.Tint = Mathf.Clamp(value.Tint, MinTint, MaxTint);
+        value.HueShift = Mathf.Clamp(value.HueShift, MinHueShift, MaxHueShift);
+        value.Lift = ClampWheel(value.Lift);
+        value.GammaWheel = ClampWheel(value.GammaWheel);
+        value.Gain = ClampWheel(value.Gain);
     }
 
     [Token(Token = "0x600050B")]
     [Address(RVA = "0x4AA6AF0", Offset = "0x4AA54F0", VA = "0x184AA6AF0")]
     private static Vector4 ClampWheel(Vector4 value)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600050B token=0x600050B RVA=0x4AA6AF0");
+        // Reimplemented token=0x0600050B; native variants in evidence/renderstack-color-grading-native.json.
+        // Evidence: evidence/renderstack-color-grading-recovery.json.
+        return new Vector4(
+            Mathf.Clamp(value.x, MinWheel, MaxWheel),
+            Mathf.Clamp(value.y, MinWheel, MaxWheel),
+            Mathf.Clamp(value.z, MinWheel, MaxWheel),
+            Mathf.Clamp(value.w, MinWheel, MaxWheel)
+        );
     }
 }

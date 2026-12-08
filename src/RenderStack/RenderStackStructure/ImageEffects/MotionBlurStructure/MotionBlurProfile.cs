@@ -1,6 +1,6 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
-// Original Token/Address/FieldOffset attributes are retained for navigation.
+// NATIVE-BACKED GAME SOURCE. Blur-chain behavior; original reviewed leaves retained.
+// Evidence: evidence/renderstack-blur-chain-recovery.json; evidence/renderstack-blur-chain-native.json.
+// Original Token/Address/FieldOffset attributes remain navigation identities.
 
 using System;
 using Il2CppDummyDll;
@@ -23,7 +23,7 @@ public class MotionBlurProfile : ImageEffectProfile<MotionBlur>
     [FieldOffset(Offset = "0x30")]
     [SerializeField]
     [Range(0f, 0.92f)]
-    private float _blurAmount;
+    private float _blurAmount = 0.8f;
 
     [Token(Token = "0x17000120")]
     public Shader Shader
@@ -55,13 +55,16 @@ public class MotionBlurProfile : ImageEffectProfile<MotionBlur>
     [Address(RVA = "0x4A17970", Offset = "0x4A16370", VA = "0x184A17970", Slot = "6")]
     protected override MotionBlur CreateInternal(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002B0 token=0x60002B0 RVA=0x4A17970");
+        // Reimplemented token=0x060002B0; native variants in evidence/renderstack-blur-chain-native.json.
+        // Evidence: evidence/renderstack-blur-chain-recovery.json.
+        return new MotionBlur(context, this);
     }
 
     [Token(Token = "0x60002B1")]
     [Address(RVA = "0x4A179E0", Offset = "0x4A163E0", VA = "0x184A179E0")]
     public MotionBlurProfile()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002B1 token=0x60002B1 RVA=0x4A179E0");
+        // Reimplemented token=0x060002B1; native variants in evidence/renderstack-blur-chain-native.json.
+        // Evidence: evidence/renderstack-blur-chain-recovery.json.
     }
 }

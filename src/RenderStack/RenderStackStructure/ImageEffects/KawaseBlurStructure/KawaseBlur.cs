@@ -1,11 +1,12 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
-// Original Token/Address/FieldOffset attributes are retained for navigation.
+// NATIVE-BACKED GAME SOURCE. Blur-chain behavior; original reviewed leaves retained.
+// Evidence: evidence/renderstack-blur-chain-recovery.json; evidence/renderstack-blur-chain-native.json.
+// Original Token/Address/FieldOffset attributes remain navigation identities.
 
 using System;
 using System.Runtime.CompilerServices;
 using Il2CppDummyDll;
 using RenderStackStructure.Core;
+using RenderStackStructure.Utils;
 using UnityEngine;
 using UnityEngine.Rendering;
 
@@ -16,15 +17,15 @@ public class KawaseBlur : IImageEffect
 {
     [Token(Token = "0x4000330")]
     [FieldOffset(Offset = "0x0")]
-    private static readonly int StepId;
+    private static readonly int StepId = Shader.PropertyToID("_KawaseStep");
 
     [Token(Token = "0x4000331")]
     [FieldOffset(Offset = "0x4")]
-    private static readonly int BlurredTexId;
+    private static readonly int BlurredTexId = Shader.PropertyToID("_KawaseBlurredTex");
 
     [Token(Token = "0x4000332")]
     [FieldOffset(Offset = "0x8")]
-    private static readonly int IntensityId;
+    private static readonly int IntensityId = Shader.PropertyToID("_KawaseIntensity");
 
     [Token(Token = "0x4000333")]
     [FieldOffset(Offset = "0x10")]
@@ -87,7 +88,12 @@ public class KawaseBlur : IImageEffect
         }
         [Token(Token = "0x60002B7")]
         [Address(RVA = "0x4A17A90", Offset = "0x4A16490", VA = "0x184A17A90")]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002B7 token=0x60002B7 RVA=0x4A17A90"); }
+        set
+        {
+            // Reimplemented token=0x060002B7; native variants in evidence/renderstack-blur-chain-native.json.
+            // Evidence: evidence/renderstack-blur-chain-recovery.json.
+            _intensity = Mathf.Clamp01(value);
+        }
     }
 
     [Token(Token = "0x17000124")]
@@ -103,7 +109,12 @@ public class KawaseBlur : IImageEffect
         }
         [Token(Token = "0x60002B9")]
         [Address(RVA = "0x4A17AB0", Offset = "0x4A164B0", VA = "0x184A17AB0")]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002B9 token=0x60002B9 RVA=0x4A17AB0"); }
+        set
+        {
+            // Reimplemented token=0x060002B9; native variants in evidence/renderstack-blur-chain-native.json.
+            // Evidence: evidence/renderstack-blur-chain-recovery.json.
+            _radius = Mathf.Clamp(value, 0f, 4f);
+        }
     }
 
     [Token(Token = "0x17000125")]
@@ -119,7 +130,12 @@ public class KawaseBlur : IImageEffect
         }
         [Token(Token = "0x60002BB")]
         [Address(RVA = "0x4A17AD0", Offset = "0x4A164D0", VA = "0x184A17AD0")]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002BB token=0x60002BB RVA=0x4A17AD0"); }
+        set
+        {
+            // Reimplemented token=0x060002BB; native variants in evidence/renderstack-blur-chain-native.json.
+            // Evidence: evidence/renderstack-blur-chain-recovery.json.
+            _iterations = Mathf.Clamp(value, 1, 8);
+        }
     }
 
     [Token(Token = "0x17000126")]
@@ -135,41 +151,95 @@ public class KawaseBlur : IImageEffect
         }
         [Token(Token = "0x60002BD")]
         [Address(RVA = "0x4A17AF0", Offset = "0x4A164F0", VA = "0x184A17AF0")]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002BD token=0x60002BD RVA=0x4A17AF0"); }
+        set
+        {
+            // Reimplemented token=0x060002BD; native variants in evidence/renderstack-blur-chain-native.json.
+            // Evidence: evidence/renderstack-blur-chain-recovery.json.
+            _downsample = Mathf.Clamp(value, 1, 4);
+        }
     }
 
     [Token(Token = "0x60002BE")]
     [Address(RVA = "0x4A17B10", Offset = "0x4A16510", VA = "0x184A17B10")]
     public KawaseBlur(KawaseBlurProfile profile)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002BE token=0x60002BE RVA=0x4A17B10");
+        // Reimplemented token=0x060002BE; native variants in evidence/renderstack-blur-chain-native.json.
+        // Evidence: evidence/renderstack-blur-chain-recovery.json.
+        IsEnabled = profile.IsEnabled;
+        Intensity = profile.Intensity;
+        Radius = profile.Radius;
+        Iterations = profile.Iterations;
+        Downsample = profile.Downsample;
+        _material = new Material(profile.Shader);
     }
 
     [Token(Token = "0x60002BF")]
     [Address(RVA = "0x4A17C60", Offset = "0x4A16660", VA = "0x184A17C60", Slot = "6")]
     public RenderResult Render(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002BF token=0x60002BF RVA=0x4A17C60");
+        // Reimplemented token=0x060002BF; native variants in evidence/renderstack-blur-chain-native.json.
+        // Evidence: evidence/renderstack-blur-chain-recovery.json.
+        if (!IsEnabled || !_material || _intensity <= 0f || _radius <= 0f)
+        {
+            return RenderResult.Skip;
+        }
+        RenderTextureDescriptor descriptor = context.GetActiveTargetDescriptor();
+        int width = Mathf.Max(1, descriptor.width / _downsample);
+        int height = Mathf.Max(1, descriptor.height / _downsample);
+        descriptor.width = width;
+        descriptor.height = height;
+        descriptor.depthBufferBits = 0;
+        CommandBuffer cmd = context.CommandBuffer;
+        int first = context.TargetPool.Get();
+        cmd.GetTemporaryRT(first, descriptor, FilterMode.Bilinear);
+        SetStep(cmd, 0, width, height);
+        cmd.Blit(context.Source, first, _material, 0);
+        int initialIterations = _iterations;
+        int current = first;
+        int second = 0;
+        if (initialIterations > 1)
+        {
+            second = context.TargetPool.Get();
+            cmd.GetTemporaryRT(second, descriptor, FilterMode.Bilinear);
+            int other = second;
+            for (int i = 1; i < _iterations; i++)
+            {
+                SetStep(cmd, i, width, height);
+                cmd.Blit(current, other, _material, 0);
+                int previous = current;
+                current = other;
+                other = previous;
+            }
+        }
+        cmd.SetGlobalTexture(BlurredTexId, current);
+        cmd.SetGlobalFloat(IntensityId, _intensity);
+        cmd.Blit(context.Source, context.Destination, _material, 1);
+        cmd.ReleaseTemporaryRT(first);
+        if (initialIterations > 1)
+        {
+            cmd.ReleaseTemporaryRT(second);
+        }
+        return RenderResult.Execute;
     }
 
     [Token(Token = "0x60002C0")]
     [Address(RVA = "0x4A18440", Offset = "0x4A16E40", VA = "0x184A18440")]
     private void SetStep(CommandBuffer cmd, int iteration, int width, int height)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002C0 token=0x60002C0 RVA=0x4A18440");
+        // Reimplemented token=0x060002C0; native variants in evidence/renderstack-blur-chain-native.json.
+        // Evidence: evidence/renderstack-blur-chain-recovery.json.
+        float step = (iteration + 0.5f) * _radius;
+        cmd.SetGlobalVector(StepId, new Vector4(step / width, step / height, 0f, 0f));
     }
 
     [Token(Token = "0x60002C1")]
     [Address(RVA = "0x4A18580", Offset = "0x4A16F80", VA = "0x184A18580", Slot = "7")]
     public void Dispose()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002C1 token=0x60002C1 RVA=0x4A18580");
+        // Reimplemented token=0x060002C1; native variants in evidence/renderstack-blur-chain-native.json.
+        // Evidence: evidence/renderstack-blur-chain-recovery.json.
+        RenderStackUtils.SafeDestroy(_material);
     }
 
-    [Token(Token = "0x60002C2")]
-    [Address(RVA = "0x4A185E0", Offset = "0x4A16FE0", VA = "0x184A185E0")]
-    static KawaseBlur()
-    {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002C2 token=0x60002C2 RVA=0x4A185E0");
-    }
+    // Original initializer token=0x060002C2 nativeRVA=0x4A185E0; field initializers preserve BeforeFieldInit.
 }

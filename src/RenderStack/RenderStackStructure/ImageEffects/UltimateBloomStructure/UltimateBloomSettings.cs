@@ -1,6 +1,6 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
-// Original Token/Address/FieldOffset attributes are retained for navigation.
+// NATIVE-BACKED GAME SOURCE. Ultimate Bloom; original reviewed leaves retained.
+// Evidence: evidence/renderstack-ultimate-bloom-recovery.json; evidence/renderstack-ultimate-bloom-native.json.
+// Original Token/Address/FieldOffset attributes remain navigation identities.
 
 using System;
 using Il2CppDummyDll;
@@ -55,13 +55,35 @@ public struct UltimateBloomSettings : IEquatable<UltimateBloomSettings>
     [Address(RVA = "0x4A05E00", Offset = "0x4A04800", VA = "0x184A05E00", Slot = "4")]
     public bool Equals(UltimateBloomSettings other)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600015E token=0x600015E RVA=0x4A05E00");
+        // Reimplemented token=0x0600015E; native variants in evidence/renderstack-ultimate-bloom-native.json.
+        // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+        return Enabled == other.Enabled
+            && Intensity.Equals(other.Intensity)
+            && Threshold.Equals(other.Threshold)
+            && Tint.Equals(other.Tint)
+            && AnamorphicEnabled == other.AnamorphicEnabled
+            && AnamorphicIntensity.Equals(other.AnamorphicIntensity)
+            && Direction == other.Direction
+            && Stretch.Equals(other.Stretch)
+            && DirtIntensity.Equals(other.DirtIntensity)
+            && DirtLightIntensity.Equals(other.DirtLightIntensity);
     }
 
     [Token(Token = "0x600015F")]
     [Address(RVA = "0x4A06030", Offset = "0x4A04A30", VA = "0x184A06030")]
     public static void Normalize(ref UltimateBloomSettings value)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600015F token=0x600015F RVA=0x4A06030");
+        // Reimplemented token=0x0600015F; native variants in evidence/renderstack-ultimate-bloom-native.json.
+        // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+        value.Intensity = Mathf.Max(0f, value.Intensity);
+        value.Threshold = Mathf.Max(0f, value.Threshold);
+        value.Tint.r = Mathf.Max(0f, value.Tint.r);
+        value.Tint.g = Mathf.Max(0f, value.Tint.g);
+        value.Tint.b = Mathf.Max(0f, value.Tint.b);
+        value.Tint.a = 1f;
+        value.AnamorphicIntensity = Mathf.Max(0f, value.AnamorphicIntensity);
+        value.Stretch = Mathf.Max(0f, value.Stretch);
+        value.DirtIntensity = Mathf.Max(value.DirtIntensity, 0f);
+        value.DirtLightIntensity = Mathf.Max(value.DirtLightIntensity, 0f);
     }
 }

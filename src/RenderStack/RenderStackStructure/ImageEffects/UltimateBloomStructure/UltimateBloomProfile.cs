@@ -1,6 +1,6 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
-// Original Token/Address/FieldOffset attributes are retained for navigation.
+// NATIVE-BACKED GAME SOURCE. Ultimate Bloom; original reviewed leaves retained.
+// Evidence: evidence/renderstack-ultimate-bloom-recovery.json; evidence/renderstack-ultimate-bloom-native.json.
+// Original Token/Address/FieldOffset attributes remain navigation identities.
 
 using System;
 using Il2CppDummyDll;
@@ -52,11 +52,11 @@ public class UltimateBloomProfile : ImageEffectProfile<UltimateBloom>
 
     [Token(Token = "0x400018E")]
     [FieldOffset(Offset = "0x68")]
-    public float m_SamplingMinHeight;
+    public float m_SamplingMinHeight = 400f;
 
     [Token(Token = "0x400018F")]
     [FieldOffset(Offset = "0x70")]
-    public float[] m_ResSamplingPixelCount;
+    public float[] m_ResSamplingPixelCount = new float[6];
 
     [Token(Token = "0x4000190")]
     [FieldOffset(Offset = "0x78")]
@@ -72,15 +72,15 @@ public class UltimateBloomProfile : ImageEffectProfile<UltimateBloom>
 
     [Token(Token = "0x4000193")]
     [FieldOffset(Offset = "0x84")]
-    public float m_BloomIntensity;
+    public float m_BloomIntensity = 1f;
 
     [Token(Token = "0x4000194")]
     [FieldOffset(Offset = "0x88")]
-    public float m_BloomThreshhold;
+    public float m_BloomThreshhold = 0.5f;
 
     [Token(Token = "0x4000195")]
     [FieldOffset(Offset = "0x8C")]
-    public Color m_BloomThreshholdColor;
+    public Color m_BloomThreshholdColor = Color.white;
 
     [Token(Token = "0x4000196")]
     [FieldOffset(Offset = "0xA0")]
@@ -90,7 +90,7 @@ public class UltimateBloomProfile : ImageEffectProfile<UltimateBloom>
     [Token(Token = "0x4000197")]
     [FieldOffset(Offset = "0xA8")]
     [Min(0f)]
-    public float DirtIntensity;
+    public float DirtIntensity = 1f;
 
     [Token(Token = "0x4000198")]
     [FieldOffset(Offset = "0xAC")]
@@ -99,7 +99,7 @@ public class UltimateBloomProfile : ImageEffectProfile<UltimateBloom>
 
     [Token(Token = "0x4000199")]
     [FieldOffset(Offset = "0xB0")]
-    public int m_DownscaleCount;
+    public int m_DownscaleCount = 5;
 
     [Token(Token = "0x400019A")]
     [FieldOffset(Offset = "0xB4")]
@@ -107,19 +107,19 @@ public class UltimateBloomProfile : ImageEffectProfile<UltimateBloom>
 
     [Token(Token = "0x400019B")]
     [FieldOffset(Offset = "0xB8")]
-    public float[] m_BloomIntensities;
+    public float[] m_BloomIntensities = CreateScaleValues(1f);
 
     [Token(Token = "0x400019C")]
     [FieldOffset(Offset = "0xC0")]
-    public Color[] m_BloomColors;
+    public Color[] m_BloomColors = CreateScaleValues(Color.white);
 
     [Token(Token = "0x400019D")]
     [FieldOffset(Offset = "0xC8")]
-    public bool[] m_BloomUsages;
+    public bool[] m_BloomUsages = CreateScaleValues(true);
 
     [Token(Token = "0x400019E")]
     [FieldOffset(Offset = "0xD0")]
-    public DeluxeFilmicCurve m_BloomCurve;
+    public DeluxeFilmicCurve m_BloomCurve = new DeluxeFilmicCurve();
 
     [Token(Token = "0x400019F")]
     [FieldOffset(Offset = "0xD8")]
@@ -127,31 +127,31 @@ public class UltimateBloomProfile : ImageEffectProfile<UltimateBloom>
 
     [Token(Token = "0x40001A0")]
     [FieldOffset(Offset = "0xDC")]
-    public float m_AnamorphicFlareIntensity;
+    public float m_AnamorphicFlareIntensity = 1f;
 
     [Token(Token = "0x40001A1")]
     [FieldOffset(Offset = "0xE0")]
-    public int m_AnamorphicDownscaleCount;
+    public int m_AnamorphicDownscaleCount = 3;
 
     [Token(Token = "0x40001A2")]
     [FieldOffset(Offset = "0xE4")]
-    public int m_AnamorphicBlurPass;
+    public int m_AnamorphicBlurPass = 2;
 
     [Token(Token = "0x40001A3")]
     [FieldOffset(Offset = "0xE8")]
-    public float[] m_AnamorphicBloomIntensities;
+    public float[] m_AnamorphicBloomIntensities = CreateScaleValues(1f);
 
     [Token(Token = "0x40001A4")]
     [FieldOffset(Offset = "0xF0")]
-    public Color[] m_AnamorphicBloomColors;
+    public Color[] m_AnamorphicBloomColors = CreateScaleValues(Color.white);
 
     [Token(Token = "0x40001A5")]
     [FieldOffset(Offset = "0xF8")]
-    public bool[] m_AnamorphicBloomUsages;
+    public bool[] m_AnamorphicBloomUsages = CreateScaleValues(true);
 
     [Token(Token = "0x40001A6")]
     [FieldOffset(Offset = "0x100")]
-    public bool m_AnamorphicSmallVerticalBlur;
+    public bool m_AnamorphicSmallVerticalBlur = true;
 
     [Token(Token = "0x40001A7")]
     [FieldOffset(Offset = "0x104")]
@@ -159,7 +159,7 @@ public class UltimateBloomProfile : ImageEffectProfile<UltimateBloom>
 
     [Token(Token = "0x40001A8")]
     [FieldOffset(Offset = "0x108")]
-    public float m_AnamorphicScale;
+    public float m_AnamorphicScale = 3f;
 
     [Token(Token = "0x40001A9")]
     [FieldOffset(Offset = "0x10C")]
@@ -167,7 +167,7 @@ public class UltimateBloomProfile : ImageEffectProfile<UltimateBloom>
 
     [Token(Token = "0x40001AA")]
     [FieldOffset(Offset = "0x110")]
-    public bool m_TemporalStableDownsampling;
+    public bool m_TemporalStableDownsampling = true;
 
     [Token(Token = "0x40001AB")]
     [FieldOffset(Offset = "0x111")]
@@ -185,19 +185,29 @@ public class UltimateBloomProfile : ImageEffectProfile<UltimateBloom>
     [Address(RVA = "0x4A05880", Offset = "0x4A04280", VA = "0x184A05880", Slot = "6")]
     protected override UltimateBloom CreateInternal(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600015B token=0x600015B RVA=0x4A05880");
+        // Reimplemented token=0x0600015B; native variants in evidence/renderstack-ultimate-bloom-native.json.
+        // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+        return new UltimateBloom(context, this);
     }
 
     [Token(Token = "0x600015C")]
     private static T[] CreateScaleValues<T>(T value)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600015C token=0x600015C RVA=unavailable");
+        // Reimplemented token=0x0600015C; native variants in evidence/renderstack-ultimate-bloom-native.json.
+        // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+        T[] values = new T[ScaleCount];
+        for (int i = 0; i < values.Length; i++)
+        {
+            values[i] = value;
+        }
+        return values;
     }
 
     [Token(Token = "0x600015D")]
     [Address(RVA = "0x4A058F0", Offset = "0x4A042F0", VA = "0x184A058F0")]
     public UltimateBloomProfile()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600015D token=0x600015D RVA=0x4A058F0");
+        // Reimplemented token=0x0600015D; native variants in evidence/renderstack-ultimate-bloom-native.json.
+        // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
     }
 }

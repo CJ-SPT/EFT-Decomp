@@ -1,5 +1,5 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+// NATIVE-BACKED GAME SOURCE. Vignette, sharpen and chromatic filters; original reviewed leaves retained.
+// Evidence: evidence/renderstack-lens-filters-recovery.json; evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -96,20 +96,28 @@ public class VignetteProfile : ImageEffectProfile<Vignette>
     {
         [Token(Token = "0x6000100")]
         [Address(RVA = "0x3E9A000", Offset = "0x3E98A00", VA = "0x183E9A000")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000100 token=0x6000100 RVA=0x3E9A000"); }
+        get
+        {
+            // Reimplemented token=0x06000100; native variants in evidence/renderstack-lens-filters-native.json.
+            // Evidence: evidence/renderstack-lens-filters-recovery.json.
+            return _color;
+        }
     }
 
     [Token(Token = "0x6000101")]
     [Address(RVA = "0x49FEFB0", Offset = "0x49FD9B0", VA = "0x1849FEFB0", Slot = "6")]
     protected override Vignette CreateInternal(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000101 token=0x6000101 RVA=0x49FEFB0");
+        // Reimplemented token=0x06000101; native variants in evidence/renderstack-lens-filters-native.json.
+        // Evidence: evidence/renderstack-lens-filters-recovery.json.
+        return new Vignette(context, this);
     }
 
     [Token(Token = "0x6000102")]
     [Address(RVA = "0x49FF020", Offset = "0x49FDA20", VA = "0x1849FF020")]
     public VignetteProfile()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000102 token=0x6000102 RVA=0x49FF020");
+        // Reimplemented token=0x06000102; native variants in evidence/renderstack-lens-filters-native.json.
+        // Evidence: evidence/renderstack-lens-filters-recovery.json.
     }
 }

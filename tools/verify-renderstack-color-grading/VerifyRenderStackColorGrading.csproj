@@ -1,0 +1,75 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <AssemblyName>GameAssembly.RenderStackColorGrading.Verification</AssemblyName>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <NoWarn>$(NoWarn);CS0649</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Il2CppDummyDll">
+      <HintPath>../../out/animation-reference-inputs/Il2CppDummyDll.dll</HintPath>
+      <OriginalHintPath>../../../../IL2CPP Dump/DummyDll/Il2CppDummyDll.dll</OriginalHintPath>
+      <ReferenceProvenance>../../out/animation-reference-inputs/reference-provenance.json</ReferenceProvenance>
+    </Reference>
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/ImageEffects/ColorCorrectionStructure/ColorCorrection.cs"
+      Link="Recovered/ColorCorrection.cs"
+    />
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/ImageEffects/ColorCorrectionStructure/ColorCorrectionProfile.cs"
+      Link="Recovered/ColorCorrectionProfile.cs"
+    />
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/ImageEffects/ColorCorrectionStructure/ColorCorrectionMath.cs"
+      Link="Recovered/ColorCorrectionMath.cs"
+    />
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/ImageEffects/ColorCorrectionStructure/ColorCorrectionHelper.cs"
+      Link="Recovered/ColorCorrectionHelper.cs"
+    />
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/ImageEffects/ColorCorrectionStructure/ColorCorrectionSettings.cs"
+      Link="Recovered/ColorCorrectionSettings.cs"
+    />
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/ImageEffects/ColorCorrectionStructure/ColorCorrectionWheelAttribute.cs"
+      Link="Recovered/ColorCorrectionWheelAttribute.cs"
+    />
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/ImageEffects/ColorCorrectionStructure/ECorrectionMode.cs"
+      Link="Recovered/ECorrectionMode.cs"
+    />
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/ImageEffects/ColorCorrectionStructure/RgbCurves.cs"
+      Link="Recovered/RgbCurves.cs"
+    />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/VolumeValue.cs" Link="Recovered/VolumeValue.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/IImageEffect.cs" Link="Recovered/IImageEffect.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Core/RenderResult.cs" Link="Recovered/RenderResult.cs" />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Data/ImageEffectProfile.cs" Link="Recovered/ImageEffectProfile.cs" />
+    <Compile
+      Include="../../src/RenderStack/RenderStackStructure/Data/ImageEffectProfileBase.cs"
+      Link="Recovered/ImageEffectProfileBase.cs"
+    />
+    <Compile Include="../../src/RenderStack/RenderStackStructure/Utils/RenderStackUtils.cs" Link="Recovered/RenderStackUtils.cs" />
+    <Compile Include="../../out/renderstack-color-grading/fixtures/DerivedFixtures.cs" Link="External/DerivedFixtures.cs" />
+    <Compile Include="../../out/renderstack-color-grading/fixtures/DerivedCameraFixtures.cs" Link="External/DerivedCameraFixtures.cs" />
+    <Compile
+      Include="../../out/renderstack-color-grading/fixtures/DerivedRenderUtilsFixtures.cs"
+      Link="External/DerivedRenderUtilsFixtures.cs"
+    />
+    <Compile
+      Include="../../out/renderstack-color-grading/fixtures/DerivedColorBoundaryFixtures.cs"
+      Link="External/DerivedColorBoundaryFixtures.cs"
+    />
+    <Compile Include="Fixtures.cs" />
+    <Compile Include="Program.cs" />
+  </ItemGroup>
+  <Target Name="PrepareExternalFixtures" BeforeTargets="BeforeBuild">
+    <Exec Command="python &quot;$(MSBuildProjectDirectory)/Prepare.py&quot;" />
+  </Target>
+  <Target Name="PrepareAnnotationReference" BeforeTargets="ResolveAssemblyReferences">
+    <Exec Command="pwsh -NoProfile -File &quot;$(MSBuildProjectDirectory)/../Prepare-AnimationReferences.ps1&quot;" />
+  </Target>
+</Project>

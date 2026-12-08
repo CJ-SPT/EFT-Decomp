@@ -1,12 +1,14 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+// NATIVE-BACKED GAME SOURCE. Vignette, sharpen and chromatic filters; original reviewed leaves retained.
+// Evidence: evidence/renderstack-lens-filters-recovery.json; evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
 using System.Runtime.CompilerServices;
 using Il2CppDummyDll;
 using RenderStackStructure.Core;
+using RenderStackStructure.Utils;
 using UnityEngine;
+using UnityEngine.Rendering;
 
 namespace RenderStackStructure.ImageEffects.ChromaticAberrationStructure;
 
@@ -24,11 +26,11 @@ public class ChromaticAberrationMain : IImageEffect
 
     [Token(Token = "0x40005DA")]
     [FieldOffset(Offset = "0x0")]
-    private static readonly int ShiftId;
+    private static readonly int ShiftId = Shader.PropertyToID("_Shift");
 
     [Token(Token = "0x40005DB")]
     [FieldOffset(Offset = "0x4")]
-    private static readonly int WidthId;
+    private static readonly int WidthId = Shader.PropertyToID("_Width");
 
     [Token(Token = "0x40005DC")]
     [FieldOffset(Offset = "0x10")]
@@ -61,10 +63,22 @@ public class ChromaticAberrationMain : IImageEffect
     {
         [Token(Token = "0x600051F")]
         [Address(RVA = "0x4AA7640", Offset = "0x4AA6040", VA = "0x184AA7640", Slot = "4")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600051F token=0x600051F RVA=0x4AA7640"); }
+        get
+        {
+            // Reimplemented token=0x0600051F; native variants in evidence/renderstack-lens-filters-native.json.
+            // Evidence: evidence/renderstack-lens-filters-recovery.json.
+            return _value.Current.Enabled;
+        }
         [Token(Token = "0x6000520")]
         [Address(RVA = "0x4AA7690", Offset = "0x4AA6090", VA = "0x184AA7690", Slot = "5")]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000520 token=0x6000520 RVA=0x4AA7690"); }
+        set
+        {
+            // Reimplemented token=0x06000520; native variants in evidence/renderstack-lens-filters-native.json.
+            // Evidence: evidence/renderstack-lens-filters-recovery.json.
+            ChromaticAberrationMainSettings baseline = _value.Baseline;
+            baseline.Enabled = value;
+            _value.Baseline = baseline;
+        }
     }
 
     [Token(Token = "0x17000238")]
@@ -95,10 +109,22 @@ public class ChromaticAberrationMain : IImageEffect
     {
         [Token(Token = "0x6000523")]
         [Address(RVA = "0x4AA7720", Offset = "0x4AA6120", VA = "0x184AA7720")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000523 token=0x6000523 RVA=0x4AA7720"); }
+        get
+        {
+            // Reimplemented token=0x06000523; native variants in evidence/renderstack-lens-filters-native.json.
+            // Evidence: evidence/renderstack-lens-filters-recovery.json.
+            return _value.Current.Shift;
+        }
         [Token(Token = "0x6000524")]
         [Address(RVA = "0x4AA7770", Offset = "0x4AA6170", VA = "0x184AA7770")]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000524 token=0x6000524 RVA=0x4AA7770"); }
+        set
+        {
+            // Reimplemented token=0x06000524; native variants in evidence/renderstack-lens-filters-native.json.
+            // Evidence: evidence/renderstack-lens-filters-recovery.json.
+            ChromaticAberrationMainSettings baseline = _value.Baseline;
+            baseline.Shift = value;
+            _value.Baseline = baseline;
+        }
     }
 
     [Token(Token = "0x1700023A")]
@@ -106,10 +132,22 @@ public class ChromaticAberrationMain : IImageEffect
     {
         [Token(Token = "0x6000525")]
         [Address(RVA = "0x4AA7810", Offset = "0x4AA6210", VA = "0x184AA7810")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000525 token=0x6000525 RVA=0x4AA7810"); }
+        get
+        {
+            // Reimplemented token=0x06000525; native variants in evidence/renderstack-lens-filters-native.json.
+            // Evidence: evidence/renderstack-lens-filters-recovery.json.
+            return _value.Current.Width;
+        }
         [Token(Token = "0x6000526")]
         [Address(RVA = "0x4AA7860", Offset = "0x4AA6260", VA = "0x184AA7860")]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000526 token=0x6000526 RVA=0x4AA7860"); }
+        set
+        {
+            // Reimplemented token=0x06000526; native variants in evidence/renderstack-lens-filters-native.json.
+            // Evidence: evidence/renderstack-lens-filters-recovery.json.
+            ChromaticAberrationMainSettings baseline = _value.Baseline;
+            baseline.Width = value;
+            _value.Baseline = baseline;
+        }
     }
 
     [Token(Token = "0x1700023B")]
@@ -117,10 +155,22 @@ public class ChromaticAberrationMain : IImageEffect
     {
         [Token(Token = "0x6000527")]
         [Address(RVA = "0x4AA7900", Offset = "0x4AA6300", VA = "0x184AA7900")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000527 token=0x6000527 RVA=0x4AA7900"); }
+        get
+        {
+            // Reimplemented token=0x06000527; native variants in evidence/renderstack-lens-filters-native.json.
+            // Evidence: evidence/renderstack-lens-filters-recovery.json.
+            return _value.Current.Simple;
+        }
         [Token(Token = "0x6000528")]
         [Address(RVA = "0x4AA7950", Offset = "0x4AA6350", VA = "0x184AA7950")]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000528 token=0x6000528 RVA=0x4AA7950"); }
+        set
+        {
+            // Reimplemented token=0x06000528; native variants in evidence/renderstack-lens-filters-native.json.
+            // Evidence: evidence/renderstack-lens-filters-recovery.json.
+            ChromaticAberrationMainSettings baseline = _value.Baseline;
+            baseline.Simple = value;
+            _value.Baseline = baseline;
+        }
     }
 
     [Token(Token = "0x1700023C")]
@@ -140,27 +190,52 @@ public class ChromaticAberrationMain : IImageEffect
     [Address(RVA = "0x4AA79E0", Offset = "0x4AA63E0", VA = "0x184AA79E0")]
     public ChromaticAberrationMain(ChromaticAberrationMainProfile profile)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600052A token=0x600052A RVA=0x4AA79E0");
+        // Reimplemented token=0x0600052A; native variants in evidence/renderstack-lens-filters-native.json.
+        // Evidence: evidence/renderstack-lens-filters-recovery.json.
+        ChromaticAberrationMainSettings initial = new ChromaticAberrationMainSettings
+        {
+            Enabled = profile.IsEnabled,
+            Shift = profile.Shift,
+            Width = profile.Width,
+            Simple = profile.Simple,
+        };
+        _value = new VolumeValue<ChromaticAberrationMainSettings>(
+            initial,
+            _003C_003EO._003C0_003E__Normalize ??= new VolumeValue<ChromaticAberrationMainSettings>.Normalizer(
+                ChromaticAberrationMainSettings.Normalize
+            )
+        );
+        _material = new Material(profile.Shader);
+        Aniso = profile.Aniso;
     }
 
     [Token(Token = "0x600052B")]
     [Address(RVA = "0x4AA7E70", Offset = "0x4AA6870", VA = "0x184AA7E70", Slot = "7")]
     public void Dispose()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600052B token=0x600052B RVA=0x4AA7E70");
+        // Reimplemented token=0x0600052B; native variants in evidence/renderstack-lens-filters-native.json.
+        // Evidence: evidence/renderstack-lens-filters-recovery.json.
+        _value.Dispose();
+        RenderStackUtils.SafeDestroy(_material);
     }
 
     [Token(Token = "0x600052C")]
     [Address(RVA = "0x4AA7FA0", Offset = "0x4AA69A0", VA = "0x184AA7FA0", Slot = "6")]
     public RenderResult Render(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600052C token=0x600052C RVA=0x4AA7FA0");
+        // Reimplemented token=0x0600052C; native variants in evidence/renderstack-lens-filters-native.json.
+        // Evidence: evidence/renderstack-lens-filters-recovery.json.
+        RenderTexture source = context.Source;
+        RenderTexture destination = context.Destination;
+        ChromaticAberrationMainSettings current = _value.Current;
+        _material.SetFloat(WidthId, current.Width);
+        float shift = current.Shift;
+        _material.SetVector(ShiftId, new Vector4(1f - shift, 1f + shift, 1f - shift * 0.5f, 1f + shift * 0.5f));
+        source.anisoLevel = Aniso;
+        source.filterMode = FilterMode.Bilinear;
+        context.CommandBuffer.Blit(source, new RenderTargetIdentifier(destination), _material, current.Simple ? 0 : 1);
+        return RenderResult.Execute;
     }
 
-    [Token(Token = "0x600052D")]
-    [Address(RVA = "0x4AA81F0", Offset = "0x4AA6BF0", VA = "0x184AA81F0")]
-    static ChromaticAberrationMain()
-    {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600052D token=0x600052D RVA=0x4AA81F0");
-    }
+    // Original initializer token=0x0600052D nativeRVA=0x4AA81F0; field initializers preserve BeforeFieldInit.
 }

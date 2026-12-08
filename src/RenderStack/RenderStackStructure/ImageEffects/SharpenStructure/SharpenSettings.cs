@@ -1,9 +1,10 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
+// NATIVE-BACKED GAME SOURCE. Vignette, sharpen and chromatic filters; original reviewed leaves retained.
+// Evidence: evidence/renderstack-lens-filters-recovery.json; evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
 using Il2CppDummyDll;
+using UnityEngine;
 
 namespace RenderStackStructure.ImageEffects.SharpenStructure;
 
@@ -29,20 +30,29 @@ public struct SharpenSettings : IEquatable<SharpenSettings>
     [Address(RVA = "0x49EE5B0", Offset = "0x49ECFB0", VA = "0x1849EE5B0", Slot = "4")]
     public bool Equals(SharpenSettings other)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001DA token=0x60001DA RVA=0x49EE5B0");
+        // Reimplemented token=0x060001DA; native variants in evidence/renderstack-lens-filters-native.json.
+        // Evidence: evidence/renderstack-lens-filters-recovery.json.
+        return Enabled == other.Enabled && Strength.Equals(other.Strength) && Clamp.Equals(other.Clamp);
     }
 
     [Token(Token = "0x60001DB")]
     [Address(RVA = "0x4A0DD20", Offset = "0x4A0C720", VA = "0x184A0DD20")]
     public SharpenSettings(bool enabled, float strength, float clamp)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001DB token=0x60001DB RVA=0x4A0DD20");
+        // Reimplemented token=0x060001DB; native variants in evidence/renderstack-lens-filters-native.json.
+        // Evidence: evidence/renderstack-lens-filters-recovery.json.
+        Enabled = enabled;
+        Strength = strength;
+        Clamp = clamp;
     }
 
     [Token(Token = "0x60001DC")]
     [Address(RVA = "0x4A0DD30", Offset = "0x4A0C730", VA = "0x184A0DD30")]
     public static void Normalize(ref SharpenSettings value)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001DC token=0x60001DC RVA=0x4A0DD30");
+        // Reimplemented token=0x060001DC; native variants in evidence/renderstack-lens-filters-native.json.
+        // Evidence: evidence/renderstack-lens-filters-recovery.json.
+        value.Strength = Mathf.Clamp(value.Strength, 0f, MaxStrength);
+        value.Clamp = Mathf.Clamp01(value.Clamp);
     }
 }

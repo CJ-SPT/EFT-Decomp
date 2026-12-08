@@ -1,5 +1,5 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+// NATIVE-BACKED GAME SOURCE. Vignette, sharpen and chromatic filters; original reviewed leaves retained.
+// Evidence: evidence/renderstack-lens-filters-recovery.json; evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -22,24 +22,24 @@ public class FastVignetteProfile : ImageEffectProfile<FastVignette>
     [Token(Token = "0x4000438")]
     [FieldOffset(Offset = "0x30")]
     [SerializeField]
-    private AnimationCurve _flicker;
+    private AnimationCurve _flicker = AnimationCurve.EaseInOut(0f, 0f, 1f, 1f);
 
     [Token(Token = "0x4000439")]
     [FieldOffset(Offset = "0x38")]
     [SerializeField]
-    private Vector2 _center;
+    private Vector2 _center = new Vector2(0.5f, 0.5f);
 
     [Token(Token = "0x400043A")]
     [FieldOffset(Offset = "0x40")]
     [SerializeField]
     [Range(-100f, 100f)]
-    public float _sharpness;
+    public float _sharpness = 10f;
 
     [Token(Token = "0x400043B")]
     [FieldOffset(Offset = "0x44")]
     [SerializeField]
     [Range(0f, 100f)]
-    public float _darkness;
+    public float _darkness = 30f;
 
     [Token(Token = "0x400043C")]
     [FieldOffset(Offset = "0x48")]
@@ -77,7 +77,12 @@ public class FastVignetteProfile : ImageEffectProfile<FastVignette>
     {
         [Token(Token = "0x60003AA")]
         [Address(RVA = "0xE83410", Offset = "0xE81E10", VA = "0x180E83410")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003AA token=0x60003AA RVA=0xE83410"); }
+        get
+        {
+            // Reimplemented token=0x060003AA; native variants in evidence/renderstack-lens-filters-native.json.
+            // Evidence: evidence/renderstack-lens-filters-recovery.json.
+            return _center;
+        }
     }
 
     [Token(Token = "0x17000194")]
@@ -123,13 +128,16 @@ public class FastVignetteProfile : ImageEffectProfile<FastVignette>
     [Address(RVA = "0x4A22340", Offset = "0x4A20D40", VA = "0x184A22340", Slot = "6")]
     protected override FastVignette CreateInternal(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003AE token=0x60003AE RVA=0x4A22340");
+        // Reimplemented token=0x060003AE; native variants in evidence/renderstack-lens-filters-native.json.
+        // Evidence: evidence/renderstack-lens-filters-recovery.json.
+        return new FastVignette(this);
     }
 
     [Token(Token = "0x60003AF")]
     [Address(RVA = "0x4A22540", Offset = "0x4A20F40", VA = "0x184A22540")]
     public FastVignetteProfile()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003AF token=0x60003AF RVA=0x4A22540");
+        // Reimplemented token=0x060003AF; native variants in evidence/renderstack-lens-filters-native.json.
+        // Evidence: evidence/renderstack-lens-filters-recovery.json.
     }
 }

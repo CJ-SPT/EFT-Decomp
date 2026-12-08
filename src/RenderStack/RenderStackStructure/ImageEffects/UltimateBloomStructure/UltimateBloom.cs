@@ -1,12 +1,13 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
-// Original Token/Address/FieldOffset attributes are retained for navigation.
+// NATIVE-BACKED GAME SOURCE. Ultimate Bloom; original reviewed leaves retained.
+// Evidence: evidence/renderstack-ultimate-bloom-recovery.json; evidence/renderstack-ultimate-bloom-native.json.
+// Original Token/Address/FieldOffset attributes remain navigation identities.
 
 using System;
 using System.Collections.Generic;
 using System.Runtime.CompilerServices;
 using Il2CppDummyDll;
 using RenderStackStructure.Core;
+using RenderStackStructure.Utils;
 using UnityEngine;
 using UnityEngine.Rendering;
 
@@ -46,7 +47,14 @@ public class UltimateBloom : IImageEffect
         [Address(RVA = "0x4A05810", Offset = "0x4A04210", VA = "0x184A05810")]
         public RTHandle(int id, int width, int height, int depth, RenderTextureFormat format)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600015A token=0x600015A RVA=0x4A05810");
+            // Reimplemented token=0x0600015A; native variants in evidence/renderstack-ultimate-bloom-native.json.
+            // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+            Id = id;
+            Width = width;
+            Height = height;
+            Depth = depth;
+            Format = format;
+            Target = new RenderTargetIdentifier(id);
         }
     }
 
@@ -61,79 +69,79 @@ public class UltimateBloom : IImageEffect
 
     [Token(Token = "0x4000145")]
     [FieldOffset(Offset = "0x0")]
-    private static readonly int MaskTexId;
+    private static readonly int MaskTexId = Shader.PropertyToID("_MaskTex");
 
     [Token(Token = "0x4000146")]
     [FieldOffset(Offset = "0x4")]
-    private static readonly int IntensityId;
+    private static readonly int IntensityId = Shader.PropertyToID("_Intensity");
 
     [Token(Token = "0x4000147")]
     [FieldOffset(Offset = "0x8")]
-    private static readonly int FlareIntensityId;
+    private static readonly int FlareIntensityId = Shader.PropertyToID("_FlareIntensity");
 
     [Token(Token = "0x4000148")]
     [FieldOffset(Offset = "0xC")]
-    private static readonly int ColorBufferId;
+    private static readonly int ColorBufferId = Shader.PropertyToID("_ColorBuffer");
 
     [Token(Token = "0x4000149")]
     [FieldOffset(Offset = "0x10")]
-    private static readonly int FlareTextureId;
+    private static readonly int FlareTextureId = Shader.PropertyToID("_FlareTexture");
 
     [Token(Token = "0x400014A")]
     [FieldOffset(Offset = "0x14")]
-    private static readonly int AdditiveTextureId;
+    private static readonly int AdditiveTextureId = Shader.PropertyToID("_AdditiveTexture");
 
     [Token(Token = "0x400014B")]
     [FieldOffset(Offset = "0x18")]
-    private static readonly int BrightTextureId;
+    private static readonly int BrightTextureId = Shader.PropertyToID("_brightTexture");
 
     [Token(Token = "0x400014C")]
     [FieldOffset(Offset = "0x1C")]
-    private static readonly int DirtIntensityId;
+    private static readonly int DirtIntensityId = Shader.PropertyToID("_DirtIntensity");
 
     [Token(Token = "0x400014D")]
     [FieldOffset(Offset = "0x20")]
-    private static readonly int DirtLightIntensityId;
+    private static readonly int DirtLightIntensityId = Shader.PropertyToID("_DirtLightIntensity");
 
     [Token(Token = "0x400014E")]
     [FieldOffset(Offset = "0x24")]
-    private static readonly int ScreenMaxIntensityId;
+    private static readonly int ScreenMaxIntensityId = Shader.PropertyToID("_ScreenMaxIntensity");
 
     [Token(Token = "0x400014F")]
     [FieldOffset(Offset = "0x28")]
-    private static readonly int CurveExposureId;
+    private static readonly int CurveExposureId = Shader.PropertyToID("_CurveExposure");
 
     [Token(Token = "0x4000150")]
     [FieldOffset(Offset = "0x2C")]
-    private static readonly int KId;
+    private static readonly int KId = Shader.PropertyToID("_K");
 
     [Token(Token = "0x4000151")]
     [FieldOffset(Offset = "0x30")]
-    private static readonly int CrossoverId;
+    private static readonly int CrossoverId = Shader.PropertyToID("_Crossover");
 
     [Token(Token = "0x4000152")]
     [FieldOffset(Offset = "0x34")]
-    private static readonly int ToeId;
+    private static readonly int ToeId = Shader.PropertyToID("_Toe");
 
     [Token(Token = "0x4000153")]
     [FieldOffset(Offset = "0x38")]
-    private static readonly int ShoulderId;
+    private static readonly int ShoulderId = Shader.PropertyToID("_Shoulder");
 
     [Token(Token = "0x4000154")]
     [FieldOffset(Offset = "0x3C")]
-    private static readonly int MaxValueId;
+    private static readonly int MaxValueId = Shader.PropertyToID("_MaxValue");
 
     [Token(Token = "0x4000155")]
     [FieldOffset(Offset = "0x40")]
-    private static readonly int ThreshholdId;
+    private static readonly int ThreshholdId = Shader.PropertyToID("_Threshhold");
 
     [Token(Token = "0x4000156")]
     [FieldOffset(Offset = "0x44")]
-    private static readonly int OffsetInfosId;
+    private static readonly int OffsetInfosId = Shader.PropertyToID("_OffsetInfos");
 
     [Token(Token = "0x4000157")]
     [FieldOffset(Offset = "0x48")]
-    private static readonly int TintId;
+    private static readonly int TintId = Shader.PropertyToID("_Tint");
 
     [Token(Token = "0x4000158")]
     [FieldOffset(Offset = "0x10")]
@@ -145,7 +153,7 @@ public class UltimateBloom : IImageEffect
 
     [Token(Token = "0x400015A")]
     [FieldOffset(Offset = "0x20")]
-    private readonly List<RTHandle> _temporaryRts;
+    private readonly List<RTHandle> _temporaryRts = new List<RTHandle>();
 
     [Token(Token = "0x400015B")]
     [FieldOffset(Offset = "0x28")]
@@ -153,7 +161,7 @@ public class UltimateBloom : IImageEffect
 
     [Token(Token = "0x400015C")]
     [FieldOffset(Offset = "0x2C")]
-    private int _mLastDownscaleCount;
+    private int _mLastDownscaleCount = 5;
 
     [Token(Token = "0x400015D")]
     [FieldOffset(Offset = "0x30")]
@@ -327,10 +335,22 @@ public class UltimateBloom : IImageEffect
     {
         [Token(Token = "0x6000114")]
         [Address(RVA = "0x49FFA30", Offset = "0x49FE430", VA = "0x1849FFA30", Slot = "4")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000114 token=0x6000114 RVA=0x49FFA30"); }
+        get
+        {
+            // Reimplemented token=0x06000114; native variants in evidence/renderstack-ultimate-bloom-native.json.
+            // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+            return _value.Current.Enabled;
+        }
         [Token(Token = "0x6000115")]
         [Address(RVA = "0x49FFA80", Offset = "0x49FE480", VA = "0x1849FFA80", Slot = "5")]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000115 token=0x6000115 RVA=0x49FFA80"); }
+        set
+        {
+            // Reimplemented token=0x06000115; native variants in evidence/renderstack-ultimate-bloom-native.json.
+            // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+            UltimateBloomSettings baseline = _value.Baseline;
+            baseline.Enabled = value;
+            _value.Baseline = baseline;
+        }
     }
 
     [Token(Token = "0x1700006B")]
@@ -371,7 +391,12 @@ public class UltimateBloom : IImageEffect
         [Token(Token = "0x6000119")]
         [Address(RVA = "0x722A40", Offset = "0x721440", VA = "0x180722A40")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000119 token=0x6000119 RVA=0x722A40"); }
+        set
+        {
+            // Reimplemented token=0x06000119; native variants in evidence/renderstack-ultimate-bloom-native.json.
+            // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+            this.m_ResSamplingPixelCount__BackingField = value;
+        }
     }
 
     [Token(Token = "0x1700006D")]
@@ -504,7 +529,12 @@ public class UltimateBloom : IImageEffect
         [Token(Token = "0x6000125")]
         [Address(RVA = "0x722BD0", Offset = "0x7215D0", VA = "0x180722BD0")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000125 token=0x6000125 RVA=0x722BD0"); }
+        set
+        {
+            // Reimplemented token=0x06000125; native variants in evidence/renderstack-ultimate-bloom-native.json.
+            // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+            this.m_BloomIntensities__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000073")]
@@ -522,7 +552,12 @@ public class UltimateBloom : IImageEffect
         [Token(Token = "0x6000127")]
         [Address(RVA = "0x722C40", Offset = "0x721640", VA = "0x180722C40")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000127 token=0x6000127 RVA=0x722C40"); }
+        set
+        {
+            // Reimplemented token=0x06000127; native variants in evidence/renderstack-ultimate-bloom-native.json.
+            // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+            this.m_BloomColors__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000074")]
@@ -540,7 +575,12 @@ public class UltimateBloom : IImageEffect
         [Token(Token = "0x6000129")]
         [Address(RVA = "0x722CB0", Offset = "0x7216B0", VA = "0x180722CB0")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000129 token=0x6000129 RVA=0x722CB0"); }
+        set
+        {
+            // Reimplemented token=0x06000129; native variants in evidence/renderstack-ultimate-bloom-native.json.
+            // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+            this.m_BloomUsages__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000075")]
@@ -558,7 +598,12 @@ public class UltimateBloom : IImageEffect
         [Token(Token = "0x600012B")]
         [Address(RVA = "0x722D20", Offset = "0x721720", VA = "0x180722D20")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600012B token=0x600012B RVA=0x722D20"); }
+        set
+        {
+            // Reimplemented token=0x0600012B; native variants in evidence/renderstack-ultimate-bloom-native.json.
+            // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+            this.m_BloomCurve__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000076")]
@@ -622,7 +667,12 @@ public class UltimateBloom : IImageEffect
         [Token(Token = "0x6000131")]
         [Address(RVA = "0x722DF0", Offset = "0x7217F0", VA = "0x180722DF0")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000131 token=0x6000131 RVA=0x722DF0"); }
+        set
+        {
+            // Reimplemented token=0x06000131; native variants in evidence/renderstack-ultimate-bloom-native.json.
+            // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+            this.m_AnamorphicBloomIntensities__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17000079")]
@@ -640,7 +690,12 @@ public class UltimateBloom : IImageEffect
         [Token(Token = "0x6000133")]
         [Address(RVA = "0x722E60", Offset = "0x721860", VA = "0x180722E60")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000133 token=0x6000133 RVA=0x722E60"); }
+        set
+        {
+            // Reimplemented token=0x06000133; native variants in evidence/renderstack-ultimate-bloom-native.json.
+            // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+            this.m_AnamorphicBloomColors__BackingField = value;
+        }
     }
 
     [Token(Token = "0x1700007A")]
@@ -658,7 +713,12 @@ public class UltimateBloom : IImageEffect
         [Token(Token = "0x6000135")]
         [Address(RVA = "0x722ED0", Offset = "0x7218D0", VA = "0x180722ED0")]
         [CompilerGenerated]
-        set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000135 token=0x6000135 RVA=0x722ED0"); }
+        set
+        {
+            // Reimplemented token=0x06000135; native variants in evidence/renderstack-ultimate-bloom-native.json.
+            // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+            this.m_AnamorphicBloomUsages__BackingField = value;
+        }
     }
 
     [Token(Token = "0x1700007B")]
@@ -803,119 +863,411 @@ public class UltimateBloom : IImageEffect
     [Address(RVA = "0x49FF250", Offset = "0x49FDC50", VA = "0x1849FF250")]
     private RTHandle GetTemporaryRT(int width, int height, int depth, RenderTextureFormat format)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000110 token=0x6000110 RVA=0x49FF250");
+        // Reimplemented token=0x06000110; native variants in evidence/renderstack-ultimate-bloom-native.json.
+        // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+        width = Mathf.Max(1, width);
+        height = Mathf.Max(1, height);
+        if (_temporaryRtIndex == _temporaryRts.Count)
+        {
+            int id = Shader.PropertyToID(string.Format("_UltimateBloom_Temporary{0}", _temporaryRtIndex));
+            _temporaryRts.Add(new RTHandle(id, width, height, depth, format));
+        }
+        RTHandle result = _temporaryRts[_temporaryRtIndex];
+        if (result.Width != width || result.Height != height || result.Depth != depth || result.Format != format)
+        {
+            result = new RTHandle(result.Id, width, height, depth, format);
+            _temporaryRts[_temporaryRtIndex] = result;
+        }
+        _temporaryRtIndex = unchecked(_temporaryRtIndex + 1);
+        _commandBuffer.GetTemporaryRT(
+            result.Id,
+            width,
+            height,
+            depth,
+            FilterMode.Bilinear,
+            format,
+            RenderTextureReadWrite.Default,
+            1,
+            false
+        );
+        return result;
     }
 
     [Token(Token = "0x6000111")]
     [Address(RVA = "0x49FF5D0", Offset = "0x49FDFD0", VA = "0x1849FF5D0")]
     private void ReleaseTemporaryRTs()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000111 token=0x6000111 RVA=0x49FF5D0");
+        // Reimplemented token=0x06000111; native variants in evidence/renderstack-ultimate-bloom-native.json.
+        // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+        for (int i = _temporaryRtIndex - 1; i >= 0; i--)
+        {
+            _commandBuffer.ReleaseTemporaryRT(_temporaryRts[i].Id);
+        }
     }
 
     [Token(Token = "0x6000112")]
     [Address(RVA = "0x49FF700", Offset = "0x49FE100", VA = "0x1849FF700")]
     private void SetGlobalTexture(int nameId, RTHandle texture)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000112 token=0x6000112 RVA=0x49FF700");
+        // Reimplemented token=0x06000112; native variants in evidence/renderstack-ultimate-bloom-native.json.
+        // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+        CommandBuffer command = _commandBuffer;
+        RenderTargetIdentifier target = texture != null ? texture.Target : Texture2D.blackTexture;
+        command.SetGlobalTexture(nameId, target, RenderTextureSubElement.Default);
     }
 
     [Token(Token = "0x6000113")]
     [Address(RVA = "0x49FF890", Offset = "0x49FE290", VA = "0x1849FF890")]
     private void SetGlobalTexture(int nameId, Texture texture)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000113 token=0x6000113 RVA=0x49FF890");
+        // Reimplemented token=0x06000113; native variants in evidence/renderstack-ultimate-bloom-native.json.
+        // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+        CommandBuffer command = _commandBuffer;
+        command.SetGlobalTexture(nameId, texture ? texture : Texture2D.blackTexture, RenderTextureSubElement.Default);
     }
 
     [Token(Token = "0x6000142")]
     [Address(RVA = "0x49FFB40", Offset = "0x49FE540", VA = "0x1849FFB40")]
     public UltimateBloom(ImageEffectContext context, UltimateBloomProfile profile)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000142 token=0x6000142 RVA=0x49FFB40");
+        // Reimplemented token=0x06000142; native variants in evidence/renderstack-ultimate-bloom-native.json.
+        // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+        _profile = profile;
+        UltimateBloomSettings initial = new UltimateBloomSettings
+        {
+            Enabled = profile.IsEnabled,
+            Intensity = profile.m_BloomIntensity,
+            Threshold = profile.m_BloomThreshhold,
+            Tint = profile.m_BloomThreshholdColor,
+            AnamorphicEnabled = profile.m_UseAnamorphicFlare,
+            AnamorphicIntensity = profile.m_AnamorphicFlareIntensity,
+            Direction = profile.m_AnamorphicDirection,
+            Stretch = profile.m_AnamorphicScale,
+            DirtIntensity = profile.DirtIntensity,
+            DirtLightIntensity = profile.DirtLightIntensity,
+        };
+        _value = new VolumeValue<UltimateBloomSettings>(
+            initial,
+            _003C_003EO._003C0_003E__Normalize ??= new VolumeValue<UltimateBloomSettings>.Normalizer(UltimateBloomSettings.Normalize)
+        );
+        m_SamplingMinHeight = profile.m_SamplingMinHeight;
+        m_ResSamplingPixelCount = profile.m_ResSamplingPixelCount;
+        m_SamplingMode = profile.m_SamplingMode;
+        m_BlendMode = profile.m_BlendMode;
+        m_ScreenMaxIntensity = profile.m_ScreenMaxIntensity;
+        m_DownscaleCount = profile.m_DownscaleCount;
+        m_IntensityManagement = profile.m_IntensityManagement;
+        m_BloomIntensities = profile.m_BloomIntensities;
+        m_BloomColors = profile.m_BloomColors;
+        m_BloomUsages = profile.m_BloomUsages;
+        m_BloomCurve = profile.m_BloomCurve;
+        m_AnamorphicDownscaleCount = profile.m_AnamorphicDownscaleCount;
+        m_AnamorphicBlurPass = profile.m_AnamorphicBlurPass;
+        m_AnamorphicBloomIntensities = profile.m_AnamorphicBloomIntensities;
+        m_AnamorphicBloomColors = profile.m_AnamorphicBloomColors;
+        m_AnamorphicBloomUsages = profile.m_AnamorphicBloomUsages;
+        m_AnamorphicSmallVerticalBlur = profile.m_AnamorphicSmallVerticalBlur;
+        m_UpsamplingQuality = profile.m_UpsamplingQuality;
+        m_TemporalStableDownsampling = profile.m_TemporalStableDownsampling;
+        m_DirectDownSample = profile.m_DirectDownSample;
+        m_DirectUpsample = profile.m_DirectUpsample;
+        m_InvertImage = profile.m_InvertImage;
     }
 
     [Token(Token = "0x6000143")]
     [Address(RVA = "0x4A00440", Offset = "0x49FEE40", VA = "0x184A00440", Slot = "7")]
     public void Dispose()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000143 token=0x6000143 RVA=0x4A00440");
+        // Reimplemented token=0x06000143; native variants in evidence/renderstack-ultimate-bloom-native.json.
+        // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+        _value.Dispose();
+        CleanResources();
     }
 
     [Token(Token = "0x6000144")]
     [Address(RVA = "0x4A00540", Offset = "0x49FEF40", VA = "0x184A00540", Slot = "6")]
     public RenderResult Render(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000144 token=0x6000144 RVA=0x4A00540");
+        // Reimplemented token=0x06000144; native variants in evidence/renderstack-ultimate-bloom-native.json.
+        // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+        _commandBuffer = context.CommandBuffer;
+        return OnRenderImageInternal(context.Source, context.Destination, context);
     }
 
     [Token(Token = "0x6000145")]
     [Address(RVA = "0x4A005D0", Offset = "0x49FEFD0", VA = "0x184A005D0")]
     private void CreateMaterials()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000145 token=0x6000145 RVA=0x4A005D0");
+        // Reimplemented token=0x06000145; native variants in evidence/renderstack-ultimate-bloom-native.json.
+        // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+        if (m_BloomIntensities == null || m_BloomIntensities.Length < 8)
+        {
+            m_BloomIntensities = new float[8];
+            for (int i = 0; i < 8; i++)
+                m_BloomIntensities[i] = 1f;
+        }
+        if (m_BloomColors == null || m_BloomColors.Length < 8)
+        {
+            m_BloomColors = new Color[8];
+            for (int i = 0; i < 8; i++)
+                m_BloomColors[i] = Color.white;
+        }
+        if (m_BloomUsages == null || m_BloomUsages.Length < 8)
+        {
+            m_BloomUsages = new bool[8];
+            for (int i = 0; i < 8; i++)
+                m_BloomUsages[i] = true;
+        }
+        if (m_AnamorphicBloomIntensities == null || m_AnamorphicBloomIntensities.Length < 8)
+        {
+            m_AnamorphicBloomIntensities = new float[8];
+            for (int i = 0; i < 8; i++)
+                m_AnamorphicBloomIntensities[i] = 1f;
+        }
+        if (m_AnamorphicBloomColors == null || m_AnamorphicBloomColors.Length < 8)
+        {
+            m_AnamorphicBloomColors = new Color[8];
+            for (int i = 0; i < 8; i++)
+                m_AnamorphicBloomColors[i] = Color.white;
+        }
+        if (m_AnamorphicBloomUsages == null || m_AnamorphicBloomUsages.Length < 8)
+        {
+            m_AnamorphicBloomUsages = new bool[8];
+            for (int i = 0; i < 8; i++)
+                m_AnamorphicBloomUsages[i] = true;
+        }
+        if (!_mSamplingMaterial)
+        {
+            _mDownSamples = new RTHandle[GetNeededDownsamples()];
+            _mUpSamples = new RTHandle[m_DownscaleCount];
+            _mAnamorphicUpscales = new RTHandle[m_AnamorphicDownscaleCount];
+            _mSamplingMaterial = CreateMaterial(_profile.SamplingShader);
+        }
+        if (!_mBrightpassMaterial)
+            _mBrightpassMaterial = CreateMaterial(_profile.BrightpassShader);
+        if (!_mCombineMaterial)
+            _mCombineMaterial = CreateMaterial(_profile.CombineShader);
     }
 
     [Token(Token = "0x6000146")]
     [Address(RVA = "0x4A01020", Offset = "0x49FFA20", VA = "0x184A01020")]
     private void CleanResources()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000146 token=0x6000146 RVA=0x4A01020");
+        // Reimplemented token=0x06000146; native variants in evidence/renderstack-ultimate-bloom-native.json.
+        // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+        RenderStackUtils.SafeDestroy(_mSamplingMaterial);
+        _mSamplingMaterial = null;
+        RenderStackUtils.SafeDestroy(_mCombineMaterial);
+        _mCombineMaterial = null;
+        RenderStackUtils.SafeDestroy(_mBrightpassMaterial);
+        _mBrightpassMaterial = null;
     }
 
     [Token(Token = "0x6000147")]
     [Address(RVA = "0x4A01190", Offset = "0x49FFB90", VA = "0x184A01190")]
     private int GetNeededDownsamples()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000147 token=0x6000147 RVA=0x4A01190");
+        // Reimplemented token=0x06000147; native variants in evidence/renderstack-ultimate-bloom-native.json.
+        // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+        UltimateBloomSettings current = _value.Current;
+        return Mathf.Max(0, Mathf.Max(m_DownscaleCount, current.AnamorphicEnabled ? m_AnamorphicDownscaleCount : 0));
     }
 
     [Token(Token = "0x6000148")]
     [Address(RVA = "0x4A01230", Offset = "0x49FFC30", VA = "0x184A01230")]
     private void ComputeBufferOptimization()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000148 token=0x6000148 RVA=0x4A01230");
+        // Reimplemented token=0x06000148; native variants in evidence/renderstack-ultimate-bloom-native.json.
+        // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+        UltimateBloomSettings current = _value.Current;
+        if (_mBufferUsage == null)
+        {
+            _mBufferUsage = new bool[_mDownSamples.Length];
+        }
+        if (_mBufferUsage.Length != _mDownSamples.Length)
+        {
+            _mBufferUsage = new bool[_mDownSamples.Length];
+        }
+        for (int i = 0; i < _mBufferUsage.Length; i++)
+        {
+            _mBufferUsage[i] = false;
+        }
+        for (int i = 0; i < _mBufferUsage.Length; i++)
+        {
+            _mBufferUsage[i] = m_BloomUsages[i] || _mBufferUsage[i];
+        }
+        if (current.AnamorphicEnabled)
+        {
+            for (int i = 0; i < _mBufferUsage.Length; i++)
+            {
+                _mBufferUsage[i] = m_AnamorphicBloomUsages[i] || _mBufferUsage[i];
+            }
+        }
     }
 
     [Token(Token = "0x6000149")]
     [Address(RVA = "0x4A01540", Offset = "0x49FFF40", VA = "0x184A01540")]
     private BlurSampleCount GetUpsamplingSize()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000149 token=0x6000149 RVA=0x4A01540");
+        // Reimplemented token=0x06000149; native variants in evidence/renderstack-ultimate-bloom-native.json.
+        // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+        int index;
+        if (m_SamplingMode == SamplingMode.Fixed)
+        {
+            switch (m_UpsamplingQuality)
+            {
+                case BloomSamplingQuality.VerySmallKernel:
+                    return BlurSampleCount.Nine;
+                case BloomSamplingQuality.SmallKernel:
+                    return BlurSampleCount.Thirteen;
+                case BloomSamplingQuality.MediumKernel:
+                    return BlurSampleCount.Seventeen;
+                case BloomSamplingQuality.LargeKernel:
+                    return BlurSampleCount.TwentyThree;
+                case BloomSamplingQuality.LargerKernel:
+                    return BlurSampleCount.TwentySeven;
+                default:
+                    return BlurSampleCount.ThrirtyOne;
+            }
+        }
+        float height = Screen.height;
+        index = 0;
+        float distance = float.MaxValue;
+        for (int i = 0; i < m_ResSamplingPixelCount.Length; i++)
+        {
+            float candidate = Mathf.Abs(height - m_ResSamplingPixelCount[i]);
+            if (candidate < distance)
+            {
+                distance = candidate;
+                index = i;
+            }
+        }
+        switch (index)
+        {
+            case 0:
+                return BlurSampleCount.Nine;
+            case 1:
+                return BlurSampleCount.Thirteen;
+            case 2:
+                return BlurSampleCount.Seventeen;
+            case 3:
+                return BlurSampleCount.TwentyThree;
+            case 4:
+                return BlurSampleCount.TwentySeven;
+            default:
+                return BlurSampleCount.ThrirtyOne;
+        }
     }
 
     [Token(Token = "0x600014A")]
     [Address(RVA = "0x4A01710", Offset = "0x4A00110", VA = "0x184A01710")]
     private void ComputeResolutionRelativeData()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600014A token=0x600014A RVA=0x4A01710");
+        // Reimplemented token=0x0600014A; native variants in evidence/renderstack-ultimate-bloom-native.json.
+        // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+        float height = m_SamplingMinHeight;
+        float sampleCount = 9f;
+        for (int i = 0; i < m_ResSamplingPixelCount.Length; i++)
+        {
+            m_ResSamplingPixelCount[i] = height;
+            float next = sampleCount + 4f;
+            height *= next / sampleCount;
+            sampleCount = next;
+        }
     }
 
     [Token(Token = "0x600014B")]
     [Address(RVA = "0x4A017A0", Offset = "0x4A001A0", VA = "0x184A017A0")]
     private void BlitOrCopy(RenderTexture source, RTHandle destination)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600014B token=0x600014B RVA=0x4A017A0");
+        // Reimplemented token=0x0600014B; native variants in evidence/renderstack-ultimate-bloom-native.json.
+        // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+        _commandBuffer.Blit(source, destination.Target);
     }
 
     [Token(Token = "0x600014C")]
     [Address(RVA = "0x4A017F0", Offset = "0x4A001F0", VA = "0x184A017F0")]
     private RenderResult OnRenderImageInternal(RenderTexture source, RenderTexture destination, ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600014C token=0x600014C RVA=0x4A017F0");
+        // Reimplemented token=0x0600014C; native variants in evidence/renderstack-ultimate-bloom-native.json.
+        // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+        UltimateBloomSettings current = _value.Current;
+        _temporaryRtIndex = 0;
+        _mFormat = context.Destination.format;
+        if (_mDownSamples != null && _mDownSamples.Length != GetNeededDownsamples())
+            CleanResources();
+        if (_mLastDownscaleCount != m_DownscaleCount || _mLastAnamorphicDownscaleCount != m_AnamorphicDownscaleCount)
+            CleanResources();
+        _mLastDownscaleCount = m_DownscaleCount;
+        _mLastAnamorphicDownscaleCount = m_AnamorphicDownscaleCount;
+        CreateMaterials();
+        if (m_DirectDownSample || m_DirectUpsample)
+            ComputeBufferOptimization();
+        if (m_SamplingMode == SamplingMode.HeightRelative)
+            ComputeResolutionRelativeData();
+        RTHandle bright = GetTemporaryRT(source.width, source.height, 0, _mFormat);
+        if (m_IntensityManagement != BloomIntensityManagement.Threshold)
+        {
+            m_BloomCurve.UpdateCoefficients();
+            BlitOrCopy(source, bright);
+        }
+        else
+        {
+            BrightPass(
+                source,
+                bright,
+                new Vector4(
+                    current.Tint.r * current.Threshold,
+                    current.Tint.g * current.Threshold,
+                    current.Tint.b * current.Threshold,
+                    current.Tint.a * current.Threshold
+                )
+            );
+        }
+        CachedDownsample(bright, _mDownSamples, m_IntensityManagement != BloomIntensityManagement.Threshold ? m_BloomCurve : null, true);
+        BlurSampleCount upsampling = GetUpsamplingSize();
+        CachedUpsample(_mDownSamples, _mUpSamples, source.width, source.height, upsampling);
+        RTHandle flare = null;
+        if (current.AnamorphicEnabled)
+            flare = RenderStripe(_mDownSamples, upsampling, source.width, source.height, FlareStripeType.Anamorphic);
+        _mCombineMaterial.SetFloat(IntensityId, current.Intensity);
+        _mCombineMaterial.SetFloat(FlareIntensityId, 0.25f);
+        SetGlobalTexture(ColorBufferId, source);
+        SetGlobalTexture(FlareTextureId, flare);
+        SetGlobalTexture(AdditiveTextureId, _profile.DirtTexture ? _profile.DirtTexture : Texture2D.whiteTexture);
+        SetGlobalTexture(BrightTextureId, bright);
+        _mCombineMaterial.SetFloat(DirtIntensityId, current.DirtIntensity);
+        _mCombineMaterial.SetFloat(DirtLightIntensityId, current.DirtLightIntensity);
+        if (m_BlendMode == BlendMode.SCREEN)
+            _mCombineMaterial.SetFloat(ScreenMaxIntensityId, m_ScreenMaxIntensity);
+        if (_mLastBloomUpsample == null)
+        {
+            _commandBuffer.Blit(source, destination);
+        }
+        else
+        {
+            _commandBuffer.Blit(_mLastBloomUpsample.Target, destination, _mCombineMaterial, m_InvertImage ? 1 : 0);
+        }
+        ReleaseTemporaryRTs();
+        return RenderResult.Execute;
     }
 
     [Token(Token = "0x600014D")]
     [Address(RVA = "0x4A017A0", Offset = "0x4A001A0", VA = "0x184A017A0")]
     private void DoBlit(Texture source, RTHandle destination)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600014D token=0x600014D RVA=0x4A017A0");
+        // Reimplemented token=0x0600014D; native variants in evidence/renderstack-ultimate-bloom-native.json.
+        // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+        _commandBuffer.Blit(source, destination.Target);
     }
 
     [Token(Token = "0x600014E")]
     [Address(RVA = "0x4A023E0", Offset = "0x4A00DE0", VA = "0x184A023E0")]
     private void DoBlit(RTHandle source, RTHandle destination)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600014E token=0x600014E RVA=0x4A023E0");
+        // Reimplemented token=0x0600014E; native variants in evidence/renderstack-ultimate-bloom-native.json.
+        // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+        _commandBuffer.Blit(source.Target, destination.Target);
     }
 
     [Token(Token = "0x600014F")]
@@ -928,7 +1280,175 @@ public class UltimateBloom : IImageEffect
         FlareStripeType type
     )
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600014F token=0x600014F RVA=0x4A02460");
+        // Reimplemented token=0x0600014F; native variants in evidence/renderstack-ultimate-bloom-native.json.
+        // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+        UltimateBloomSettings current = _value.Current;
+        bool smallVerticalBlur = m_AnamorphicSmallVerticalBlur;
+        float passes = m_AnamorphicBlurPass;
+        RTHandle[] targets = _mAnamorphicUpscales;
+        bool[] usages = m_AnamorphicBloomUsages;
+        float[] intensities = m_AnamorphicBloomIntensities;
+        Color[] colors = m_AnamorphicBloomColors;
+        float horizontalAxis = 1f;
+        float verticalAxis = 0f;
+        if (current.Direction == AnamorphicDirection.Vertical)
+        {
+            horizontalAxis = 0f;
+            verticalAxis = 1f;
+        }
+        for (int i = 0; i < targets.Length; i++)
+            targets[i] = null;
+        RTHandle previous = null;
+        for (int i = targets.Length - 1; i >= 0; i--)
+        {
+            if (sources[i] == null && m_DirectUpsample)
+                continue;
+            if (!usages[i] && m_DirectUpsample)
+                continue;
+            float heightPower = Mathf.Pow(2f, i);
+            int heightScale = heightPower >= -2147483648f && heightPower < 2147483648f ? (int)heightPower : int.MinValue;
+            int height = sourceHeight / heightScale;
+            float widthPower = Mathf.Pow(2f, i);
+            int widthScale = widthPower >= -2147483648f && widthPower < 2147483648f ? (int)widthPower : int.MinValue;
+            RTHandle destination = GetTemporaryRT(sourceWidth / widthScale, height, 0, _mFormat);
+            targets[i] = destination;
+            float horizontalPixel = 1f / destination.Width;
+            float verticalPixel = 1f / destination.Height;
+            RTHandle input = sources[i];
+            if (usages[i])
+            {
+                if (smallVerticalBlur && previous != null)
+                {
+                    RTHandle temporary = GetTemporaryRT(destination.Width, destination.Height, 0, _mFormat);
+                    GaussianBlur1(
+                        previous,
+                        temporary,
+                        current.Direction == AnamorphicDirection.Vertical ? horizontalPixel : 0f,
+                        current.Direction == AnamorphicDirection.Horizontal ? verticalPixel : 0f,
+                        null,
+                        BlurSampleCount.FourSimple,
+                        Color.white,
+                        1f
+                    );
+                    previous = temporary;
+                }
+                if (passes == 1f)
+                {
+                    if (type == FlareStripeType.Anamorphic)
+                        GaussianBlur1(
+                            input,
+                            destination,
+                            current.Stretch * horizontalPixel * horizontalAxis,
+                            current.Stretch * verticalPixel * verticalAxis,
+                            previous,
+                            upsamplingCount,
+                            colors[i],
+                            current.AnamorphicIntensity * intensities[i]
+                        );
+                    else
+                        GaussianBlur2(
+                            input,
+                            destination,
+                            current.Stretch * horizontalPixel * horizontalAxis,
+                            current.Stretch * verticalPixel * verticalAxis,
+                            previous,
+                            upsamplingCount,
+                            colors[i],
+                            current.AnamorphicIntensity * intensities[i]
+                        );
+                }
+                else
+                {
+                    RTHandle temporary = GetTemporaryRT(destination.Width, destination.Height, 0, _mFormat);
+                    bool temporaryHasResult = false;
+                    for (int pass = 0; pass < passes; pass++)
+                    {
+                        RTHandle additive = pass == passes - 1f ? previous : null;
+                        RTHandle passSource;
+                        RTHandle passDestination;
+                        float scale;
+                        if (pass == 0)
+                        {
+                            passSource = input;
+                            passDestination = temporary;
+                            scale = 1f;
+                        }
+                        else
+                        {
+                            horizontalPixel = 1f / destination.Width;
+                            verticalPixel = 1f / destination.Height;
+                            if (pass % 2 == 0)
+                            {
+                                passSource = destination;
+                                passDestination = temporary;
+                                temporaryHasResult = true;
+                            }
+                            else
+                            {
+                                passSource = temporary;
+                                passDestination = destination;
+                                temporaryHasResult = false;
+                            }
+                            scale = 1.5f;
+                        }
+                        if (type == FlareStripeType.Anamorphic)
+                            GaussianBlur1(
+                                passSource,
+                                passDestination,
+                                current.Stretch * horizontalPixel * horizontalAxis * scale,
+                                current.Stretch * verticalPixel * verticalAxis * scale,
+                                additive,
+                                upsamplingCount,
+                                colors[i],
+                                current.AnamorphicIntensity * intensities[i]
+                            );
+                        else
+                            GaussianBlur2(
+                                passSource,
+                                passDestination,
+                                current.Stretch * horizontalPixel * horizontalAxis * scale,
+                                current.Stretch * verticalPixel * verticalAxis * scale,
+                                additive,
+                                upsamplingCount,
+                                colors[i],
+                                current.AnamorphicIntensity * intensities[i]
+                            );
+                    }
+                    if (temporaryHasResult)
+                        DoBlit(temporary, destination);
+                }
+            }
+            else if (previous == null)
+            {
+                Texture black = Texture2D.blackTexture;
+                _commandBuffer.Blit(black, destination.Target);
+            }
+            else if (!smallVerticalBlur)
+            {
+                DoBlit(previous, destination);
+            }
+            else
+            {
+                GaussianBlur1(
+                    previous,
+                    destination,
+                    current.Direction == AnamorphicDirection.Vertical ? horizontalPixel : 0f,
+                    current.Direction == AnamorphicDirection.Horizontal ? verticalPixel : 0f,
+                    null,
+                    BlurSampleCount.FourSimple,
+                    Color.white,
+                    1f
+                );
+            }
+            previous = targets[i];
+        }
+        RTHandle result = null;
+        for (int i = 0; i < targets.Length; i++)
+        {
+            if (targets[i] != null && result == null)
+                result = targets[i];
+        }
+        return result;
     }
 
     [Token(Token = "0x6000150")]
@@ -941,21 +1461,123 @@ public class UltimateBloom : IImageEffect
         BlurSampleCount upsamplingCount
     )
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000150 token=0x6000150 RVA=0x4A03140");
+        // Reimplemented token=0x06000150; native variants in evidence/renderstack-ultimate-bloom-native.json.
+        // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+        RTHandle previous = null;
+        for (int i = 0; i < _mUpSamples.Length; i++)
+            _mUpSamples[i] = null;
+        for (int i = destinations.Length - 1; i >= 0; i--)
+        {
+            if (m_BloomUsages[i] || !m_DirectUpsample)
+            {
+                RTHandle[] targets = _mUpSamples;
+                float heightPower = Mathf.Pow(2f, i);
+                int heightScale = heightPower >= -2147483648f && heightPower < 2147483648f ? (int)heightPower : int.MinValue;
+                int height = originalHeight / heightScale;
+                float widthPower = Mathf.Pow(2f, i);
+                int widthScale = widthPower >= -2147483648f && widthPower < 2147483648f ? (int)widthPower : int.MinValue;
+                targets[i] = GetTemporaryRT(originalWidth / widthScale, height, 0, _mFormat);
+            }
+            if (!m_BloomUsages[i])
+            {
+                if (i >= m_DownscaleCount - 1)
+                {
+                    if (_mUpSamples[i] != null)
+                        _commandBuffer.Blit(Texture2D.blackTexture, _mUpSamples[i].Target);
+                }
+                else if (!m_DirectUpsample && previous != null && _mUpSamples[i] != null)
+                {
+                    RenderSimple(previous, _mUpSamples[i], 1f / _mUpSamples[i].Width, 1f / _mUpSamples[i].Height, SimpleSampleCount.Four);
+                }
+            }
+            else
+            {
+                RTHandle dimensions = sources[i];
+                float horizontal = 1f / dimensions.Width;
+                float vertical = 1f / dimensions.Height;
+                GaussianBlurSeparate(
+                    _mDownSamples[i],
+                    _mUpSamples[i],
+                    horizontal,
+                    vertical,
+                    previous,
+                    upsamplingCount,
+                    m_BloomColors[i],
+                    m_BloomIntensities[i]
+                );
+            }
+            if (m_BloomUsages[i] || !m_DirectUpsample)
+                previous = _mUpSamples[i];
+        }
+        _mLastBloomUpsample = previous;
     }
 
     [Token(Token = "0x6000151")]
     [Address(RVA = "0x4A03670", Offset = "0x4A02070", VA = "0x184A03670")]
     private void CachedDownsample(RTHandle source, RTHandle[] destinations, DeluxeFilmicCurve intensityCurve, bool hdr)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000151 token=0x6000151 RVA=0x4A03670");
+        // Reimplemented token=0x06000151; native variants in evidence/renderstack-ultimate-bloom-native.json.
+        // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+        for (int i = 0; i < destinations.Length; i++)
+            destinations[i] = null;
+        RTHandle previous = source;
+        bool curveApplied = false;
+        for (int i = 0; i < destinations.Length; i++)
+        {
+            if (m_DirectDownSample && !_mBufferUsage[i])
+                continue;
+            float heightPower = Mathf.Pow(2f, i + 1);
+            int heightScale = heightPower >= -2147483648f && heightPower < 2147483648f ? (int)heightPower : int.MinValue;
+            int height = source.Height / heightScale;
+            float widthPower = Mathf.Pow(2f, i + 1);
+            int widthScale = widthPower >= -2147483648f && widthPower < 2147483648f ? (int)widthPower : int.MinValue;
+            destinations[i] = GetTemporaryRT(source.Width / widthScale, height, 0, _mFormat);
+            RTHandle destination = destinations[i];
+            float horizontal = 1f / previous.Width;
+            float vertical = 1f / previous.Height;
+            if (intensityCurve != null && !curveApplied)
+            {
+                intensityCurve.StoreK();
+                _mSamplingMaterial.SetFloat(CurveExposureId, intensityCurve.GetExposure());
+                _mSamplingMaterial.SetFloat(KId, intensityCurve.m_k);
+                _mSamplingMaterial.SetFloat(CrossoverId, intensityCurve.m_CrossOverPoint);
+                _mSamplingMaterial.SetVector(ToeId, intensityCurve.m_ToeCoef);
+                _mSamplingMaterial.SetVector(ShoulderId, intensityCurve.m_ShoulderCoef);
+                _mSamplingMaterial.SetFloat(MaxValueId, hdr ? 2f : 1f);
+                horizontal = 1f / previous.Width;
+                vertical = 1f / previous.Height;
+                RenderSimple(
+                    previous,
+                    destination,
+                    horizontal,
+                    vertical,
+                    m_TemporalStableDownsampling ? SimpleSampleCount.ThirteenTemporalCurve : SimpleSampleCount.FourCurve
+                );
+                curveApplied = true;
+            }
+            else
+            {
+                RenderSimple(
+                    previous,
+                    destination,
+                    horizontal,
+                    vertical,
+                    m_TemporalStableDownsampling ? SimpleSampleCount.ThirteenTemporal : SimpleSampleCount.Four
+                );
+            }
+            previous = destinations[i];
+        }
     }
 
     [Token(Token = "0x6000152")]
     [Address(RVA = "0x4A03EC0", Offset = "0x4A028C0", VA = "0x184A03EC0")]
     private void BrightPass(RenderTexture source, RTHandle destination, Vector4 treshold)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000152 token=0x6000152 RVA=0x4A03EC0");
+        // Reimplemented token=0x06000152; native variants in evidence/renderstack-ultimate-bloom-native.json.
+        // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+        _mBrightpassMaterial.SetTexture(MaskTexId, Texture2D.whiteTexture);
+        _commandBuffer.SetGlobalVector(ThreshholdId, treshold);
+        _commandBuffer.Blit(source, destination.Target, _mBrightpassMaterial, 0);
     }
 
     [Token(Token = "0x6000153")]
@@ -968,7 +1590,27 @@ public class UltimateBloom : IImageEffect
         SimpleSampleCount sampleCount
     )
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000153 token=0x6000153 RVA=0x4A04050");
+        // Reimplemented token=0x06000153; native variants in evidence/renderstack-ultimate-bloom-native.json.
+        // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+        _commandBuffer.SetGlobalVector(OffsetInfosId, new Vector4(horizontalBlur, verticalBlur, 0f, 0f));
+        switch (sampleCount)
+        {
+            case SimpleSampleCount.Four:
+                _commandBuffer.Blit(source.Target, destination.Target, _mSamplingMaterial, 0);
+                break;
+            case SimpleSampleCount.Nine:
+                _commandBuffer.Blit(source.Target, destination.Target, _mSamplingMaterial, 1);
+                break;
+            case SimpleSampleCount.FourCurve:
+                _commandBuffer.Blit(source.Target, destination.Target, _mSamplingMaterial, 5);
+                break;
+            case SimpleSampleCount.ThirteenTemporal:
+                _commandBuffer.Blit(source.Target, destination.Target, _mSamplingMaterial, 11);
+                break;
+            case SimpleSampleCount.ThirteenTemporalCurve:
+                _commandBuffer.Blit(source.Target, destination.Target, _mSamplingMaterial, 12);
+                break;
+        }
     }
 
     [Token(Token = "0x6000154")]
@@ -984,7 +1626,14 @@ public class UltimateBloom : IImageEffect
         float intensity
     )
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000154 token=0x6000154 RVA=0x4A04360");
+        // Reimplemented token=0x06000154; native variants in evidence/renderstack-ultimate-bloom-native.json.
+        // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+        int pass = GetPassFromSamples(sampleCount);
+        SetGlobalTexture(AdditiveTextureId, additiveTexture);
+        _commandBuffer.SetGlobalVector(OffsetInfosId, new Vector4(horizontalBlur, verticalBlur, 0f, 0f));
+        _commandBuffer.SetGlobalVector(TintId, new Vector4(tint.r, tint.g, tint.b, tint.a));
+        _commandBuffer.SetGlobalFloat(IntensityId, intensity);
+        _commandBuffer.Blit(source.Target, destination.Target, _mSamplingMaterial, pass);
     }
 
     [Token(Token = "0x6000155")]
@@ -1000,7 +1649,20 @@ public class UltimateBloom : IImageEffect
         float intensity
     )
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000155 token=0x6000155 RVA=0x4A046F0");
+        // Reimplemented token=0x06000155; native variants in evidence/renderstack-ultimate-bloom-native.json.
+        // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+        RTHandle temporary = GetTemporaryRT(destination.Width, destination.Height, destination.Depth, destination.Format);
+        int pass = GetPassFromSamples(sampleCount);
+        SetGlobalTexture(AdditiveTextureId, additiveTexture);
+        _commandBuffer.SetGlobalVector(OffsetInfosId, new Vector4(horizontalBlur, verticalBlur, 0f, 0f));
+        _commandBuffer.SetGlobalVector(TintId, new Vector4(tint.r, tint.g, tint.b, tint.a));
+        _commandBuffer.SetGlobalFloat(IntensityId, intensity);
+        _commandBuffer.Blit(source.Target, temporary.Target, _mSamplingMaterial, pass);
+        SetGlobalTexture(AdditiveTextureId, temporary);
+        _commandBuffer.SetGlobalVector(OffsetInfosId, new Vector4(-horizontalBlur, verticalBlur, 0f, 0f));
+        _commandBuffer.SetGlobalVector(TintId, new Vector4(tint.r, tint.g, tint.b, tint.a));
+        _commandBuffer.SetGlobalFloat(IntensityId, intensity);
+        _commandBuffer.Blit(source.Target, destination.Target, _mSamplingMaterial, pass);
     }
 
     [Token(Token = "0x6000156")]
@@ -1016,27 +1678,57 @@ public class UltimateBloom : IImageEffect
         float intensity
     )
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000156 token=0x6000156 RVA=0x4A04D40");
+        // Reimplemented token=0x06000156; native variants in evidence/renderstack-ultimate-bloom-native.json.
+        // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+        RTHandle temporary = GetTemporaryRT(destination.Width, destination.Height, destination.Depth, destination.Format);
+        int pass = GetPassFromSamples(sampleCount);
+        SetGlobalTexture(AdditiveTextureId, Texture2D.blackTexture);
+        _commandBuffer.SetGlobalVector(OffsetInfosId, new Vector4(0f, verticalBlur, 0f, 0f));
+        _commandBuffer.SetGlobalVector(TintId, new Vector4(tint.r, tint.g, tint.b, tint.a));
+        _commandBuffer.SetGlobalFloat(IntensityId, intensity);
+        _commandBuffer.Blit(source.Target, temporary.Target, _mSamplingMaterial, pass);
+        SetGlobalTexture(AdditiveTextureId, additiveTexture);
+        _commandBuffer.SetGlobalVector(OffsetInfosId, new Vector4(horizontalBlur, 0f, 1f / destination.Width, 1f / destination.Height));
+        _commandBuffer.SetGlobalVector(TintId, new Vector4(1f, 1f, 1f, 1f));
+        _commandBuffer.SetGlobalFloat(IntensityId, 1f);
+        _commandBuffer.Blit(temporary.Target, destination.Target, _mSamplingMaterial, pass);
     }
 
     [Token(Token = "0x6000157")]
     [Address(RVA = "0x4A05380", Offset = "0x4A03D80", VA = "0x184A05380")]
     private static int GetPassFromSamples(BlurSampleCount sampleCount)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000157 token=0x6000157 RVA=0x4A05380");
+        // Reimplemented token=0x06000157; native variants in evidence/renderstack-ultimate-bloom-native.json.
+        // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+        switch (sampleCount)
+        {
+            case BlurSampleCount.Nine:
+                return 4;
+            case BlurSampleCount.Seventeen:
+                return 3;
+            case BlurSampleCount.NineCurve:
+                return 6;
+            case BlurSampleCount.FourSimple:
+                return 7;
+            case BlurSampleCount.Thirteen:
+                return 8;
+            case BlurSampleCount.TwentyThree:
+                return 9;
+            case BlurSampleCount.TwentySeven:
+                return 10;
+            default:
+                return 2;
+        }
     }
 
     [Token(Token = "0x6000158")]
     [Address(RVA = "0x4A053D0", Offset = "0x4A03DD0", VA = "0x184A053D0")]
     private static Material CreateMaterial(Shader shader)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000158 token=0x6000158 RVA=0x4A053D0");
+        // Reimplemented token=0x06000158; native variants in evidence/renderstack-ultimate-bloom-native.json.
+        // Evidence: evidence/renderstack-ultimate-bloom-recovery.json.
+        return new Material(shader) { hideFlags = HideFlags.HideAndDontSave };
     }
 
-    [Token(Token = "0x6000159")]
-    [Address(RVA = "0x4A05450", Offset = "0x4A03E50", VA = "0x184A05450")]
-    static UltimateBloom()
-    {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x06000159 token=0x6000159 RVA=0x4A05450");
-    }
+    // Original initializer token=0x06000159 nativeRVA=0x4A05450; field initializers preserve BeforeFieldInit.
 }

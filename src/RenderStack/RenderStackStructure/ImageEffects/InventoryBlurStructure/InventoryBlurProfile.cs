@@ -1,6 +1,6 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
-// Original Token/Address/FieldOffset attributes are retained for navigation.
+// NATIVE-BACKED GAME SOURCE. Blur-chain behavior; original reviewed leaves retained.
+// Evidence: evidence/renderstack-blur-chain-recovery.json; evidence/renderstack-blur-chain-native.json.
+// Original Token/Address/FieldOffset attributes remain navigation identities.
 
 using System;
 using Il2CppDummyDll;
@@ -41,18 +41,18 @@ public class InventoryBlurProfile : ImageEffectProfile<InventoryBlur>
     [Token(Token = "0x4000346")]
     [FieldOffset(Offset = "0x30")]
     [SerializeField]
-    private Dimensions _upsampleTexDimension;
+    private Dimensions _upsampleTexDimension = Dimensions._512;
 
     [Token(Token = "0x4000347")]
     [FieldOffset(Offset = "0x34")]
     [SerializeField]
-    private Dimensions _downsampleTexDimension;
+    private Dimensions _downsampleTexDimension = Dimensions._256;
 
     [Token(Token = "0x4000348")]
     [FieldOffset(Offset = "0x38")]
     [SerializeField]
     [Range(1f, 8f)]
-    private int _blurCount;
+    private int _blurCount = 4;
 
     [Token(Token = "0x1700012D")]
     public Material Material
@@ -110,13 +110,16 @@ public class InventoryBlurProfile : ImageEffectProfile<InventoryBlur>
     [Address(RVA = "0x4A19510", Offset = "0x4A17F10", VA = "0x184A19510", Slot = "6")]
     protected override InventoryBlur CreateInternal(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002D8 token=0x60002D8 RVA=0x4A19510");
+        // Reimplemented token=0x060002D8; native variants in evidence/renderstack-blur-chain-native.json.
+        // Evidence: evidence/renderstack-blur-chain-recovery.json.
+        return new InventoryBlur(this);
     }
 
     [Token(Token = "0x60002D9")]
     [Address(RVA = "0x4A195C0", Offset = "0x4A17FC0", VA = "0x184A195C0")]
     public InventoryBlurProfile()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002D9 token=0x60002D9 RVA=0x4A195C0");
+        // Reimplemented token=0x060002D9; native variants in evidence/renderstack-blur-chain-native.json.
+        // Evidence: evidence/renderstack-blur-chain-recovery.json.
     }
 }

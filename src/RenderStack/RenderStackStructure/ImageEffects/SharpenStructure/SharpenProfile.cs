@@ -1,5 +1,5 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
+// NATIVE-BACKED GAME SOURCE. Vignette, sharpen and chromatic filters; original reviewed leaves retained.
+// Evidence: evidence/renderstack-lens-filters-recovery.json; evidence/renderstack-leaf-accessors-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
@@ -23,13 +23,13 @@ public class SharpenProfile : ImageEffectProfile<Sharpen>
     [FieldOffset(Offset = "0x30")]
     [SerializeField]
     [Range(0f, 5f)]
-    private float _strength;
+    private float _strength = 0.6f;
 
     [Token(Token = "0x400024F")]
     [FieldOffset(Offset = "0x34")]
     [SerializeField]
     [Range(0f, 1f)]
-    private float _clamp;
+    private float _clamp = 0.05f;
 
     [Token(Token = "0x170000C1")]
     public Shader Shader
@@ -74,13 +74,16 @@ public class SharpenProfile : ImageEffectProfile<Sharpen>
     [Address(RVA = "0x4A0DC60", Offset = "0x4A0C660", VA = "0x184A0DC60", Slot = "6")]
     protected override Sharpen CreateInternal(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001D8 token=0x60001D8 RVA=0x4A0DC60");
+        // Reimplemented token=0x060001D8; native variants in evidence/renderstack-lens-filters-native.json.
+        // Evidence: evidence/renderstack-lens-filters-recovery.json.
+        return new Sharpen(context, this);
     }
 
     [Token(Token = "0x60001D9")]
     [Address(RVA = "0x4A0DCD0", Offset = "0x4A0C6D0", VA = "0x184A0DCD0")]
     public SharpenProfile()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060001D9 token=0x60001D9 RVA=0x4A0DCD0");
+        // Reimplemented token=0x060001D9; native variants in evidence/renderstack-lens-filters-native.json.
+        // Evidence: evidence/renderstack-lens-filters-recovery.json.
     }
 }

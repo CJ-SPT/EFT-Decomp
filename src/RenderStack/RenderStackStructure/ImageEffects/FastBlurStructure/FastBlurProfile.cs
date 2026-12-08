@@ -1,6 +1,6 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/renderstack-leaf-accessors-recovery.json.
-// Original Token/Address/FieldOffset attributes are retained for navigation.
+// NATIVE-BACKED GAME SOURCE. Blur-chain behavior; original reviewed leaves retained.
+// Evidence: evidence/renderstack-blur-chain-recovery.json; evidence/renderstack-blur-chain-native.json.
+// Original Token/Address/FieldOffset attributes remain navigation identities.
 
 using System;
 using Il2CppDummyDll;
@@ -28,24 +28,24 @@ public class FastBlurProfile : ImageEffectProfile<FastBlur>
     [Token(Token = "0x4000452")]
     [FieldOffset(Offset = "0x38")]
     [SerializeField]
-    private Dimensions _upsampleTexDimension;
+    private Dimensions _upsampleTexDimension = Dimensions._512;
 
     [Token(Token = "0x4000453")]
     [FieldOffset(Offset = "0x3C")]
     [SerializeField]
-    private Dimensions _downsampleTexDimension;
+    private Dimensions _downsampleTexDimension = Dimensions._256;
 
     [Token(Token = "0x4000454")]
     [FieldOffset(Offset = "0x40")]
     [SerializeField]
     [Range(1f, 8f)]
-    private int _blurCount;
+    private int _blurCount = 4;
 
     [Token(Token = "0x4000455")]
     [FieldOffset(Offset = "0x44")]
     [Header("Hit")]
     [SerializeField]
-    private float _hitTime;
+    private float _hitTime = 0.5f;
 
     [Token(Token = "0x4000456")]
     [FieldOffset(Offset = "0x48")]
@@ -56,7 +56,7 @@ public class FastBlurProfile : ImageEffectProfile<FastBlur>
     [FieldOffset(Offset = "0x50")]
     [Header("Death")]
     [SerializeField]
-    private float _deathTime;
+    private float _deathTime = 1.5f;
 
     [Token(Token = "0x4000458")]
     [FieldOffset(Offset = "0x58")]
@@ -184,13 +184,16 @@ public class FastBlurProfile : ImageEffectProfile<FastBlur>
     [Address(RVA = "0x4A23590", Offset = "0x4A21F90", VA = "0x184A23590", Slot = "6")]
     protected override FastBlur CreateInternal(ImageEffectContext context)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003C4 token=0x60003C4 RVA=0x4A23590");
+        // Reimplemented token=0x060003C4; native variants in evidence/renderstack-blur-chain-native.json.
+        // Evidence: evidence/renderstack-blur-chain-recovery.json.
+        return new FastBlur(this);
     }
 
     [Token(Token = "0x60003C5")]
     [Address(RVA = "0x4A23720", Offset = "0x4A22120", VA = "0x184A23720")]
     public FastBlurProfile()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060003C5 token=0x60003C5 RVA=0x4A23720");
+        // Reimplemented token=0x060003C5; native variants in evidence/renderstack-blur-chain-native.json.
+        // Evidence: evidence/renderstack-blur-chain-recovery.json.
     }
 }

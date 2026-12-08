@@ -1,9 +1,10 @@
-// UNRECOVERED SOURCE DECLARATION. Generated from IL2CPP DummyDll metadata.
-// Concrete managed bodies throw UNRECOVERED exceptions; gameplay logic is not recovered.
-// Original Token/Address/FieldOffset attributes are retained for navigation.
+// NATIVE-BACKED GAME SOURCE. Blur-chain behavior; original reviewed leaves retained.
+// Evidence: evidence/renderstack-blur-chain-recovery.json; evidence/renderstack-blur-chain-native.json.
+// Original Token/Address/FieldOffset attributes remain navigation identities.
 
 using System;
 using Il2CppDummyDll;
+using UnityEngine;
 
 namespace RenderStackStructure.ImageEffects.MotionBlurStructure;
 
@@ -25,13 +26,17 @@ public struct MotionBlurSettings : IEquatable<MotionBlurSettings>
     [Address(RVA = "0x4A17A30", Offset = "0x4A16430", VA = "0x184A17A30", Slot = "4")]
     public bool Equals(MotionBlurSettings other)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002B2 token=0x60002B2 RVA=0x4A17A30");
+        // Reimplemented token=0x060002B2; native variants in evidence/renderstack-blur-chain-native.json.
+        // Evidence: evidence/renderstack-blur-chain-recovery.json.
+        return Enabled == other.Enabled && Amount.Equals(other.Amount);
     }
 
     [Token(Token = "0x60002B3")]
     [Address(RVA = "0x4A17A70", Offset = "0x4A16470", VA = "0x184A17A70")]
     public static void Normalize(ref MotionBlurSettings value)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x060002B3 token=0x60002B3 RVA=0x4A17A70");
+        // Reimplemented token=0x060002B3; native variants in evidence/renderstack-blur-chain-native.json.
+        // Evidence: evidence/renderstack-blur-chain-recovery.json.
+        value.Amount = Mathf.Clamp(value.Amount, 0f, MaxAmount);
     }
 }
