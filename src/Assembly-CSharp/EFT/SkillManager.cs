@@ -33,7 +33,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             // Reimplemented token=0x0600BDFD nativeRVA=0x9252D0.
             // Evidence: evidence/skillmanager-recovery.json.
-            this.GrenadeAnimatorSpeed = 1f;
+            GrenadeAnimatorSpeed = 1f;
         }
     }
 
@@ -94,9 +94,9 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             // Reimplemented token=0x0600BDFE nativeRVA=0x9252E0.
             // Evidence: evidence/skillmanager-recovery.json.
-            this.ReloadSpeed = 1f;
-            this.FixSpeed = 1f;
-            this.SwapSpeed = 1f;
+            ReloadSpeed = 1f;
+            FixSpeed = 1f;
+            SwapSpeed = 1f;
         }
     }
 
@@ -230,7 +230,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             {
                 // Reimplemented token=0x0600BE0D nativeRVA=0x925A30.
                 // Evidence: evidence/skillmanager-recovery.json.
-                this._003C_003E4__this.Value = level * this.factor;
+                _003C_003E4__this.Value = level * factor;
             }
         }
 
@@ -260,7 +260,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             {
                 // Reimplemented token=0x0600BE0F nativeRVA=0x925A30.
                 // Evidence: evidence/skillmanager-recovery.json.
-                this._003C_003E4__this.Value = level * this.factor;
+                _003C_003E4__this.Value = level * factor;
             }
         }
 
@@ -290,7 +290,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             {
                 // Reimplemented token=0x0600BE11 nativeRVA=0x925A60.
                 // Evidence: evidence/skillmanager-recovery.json.
-                this._003C_003E4__this.Value = this.rule(level);
+                _003C_003E4__this.Value = rule(level);
             }
         }
 
@@ -320,7 +320,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             {
                 // Reimplemented token=0x0600BE13 nativeRVA=0x925AA0.
                 // Evidence: evidence/skillmanager-recovery.json.
-                this._003C_003E4__this.Value = this.absolute;
+                _003C_003E4__this.Value = absolute;
             }
         }
 
@@ -336,7 +336,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             get
             { // Reimplemented token=0x0600BE02 nativeRVA=0x925300.
                 // Evidence: evidence/skillmanager-recovery.json.
-                return this.Value;
+                return Value;
             }
         }
 
@@ -355,7 +355,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             // Reimplemented token=0x0600BE04 nativeRVA=0x925350.
             // Evidence: evidence/skillmanager-recovery.json.
-            this.Value = val;
+            Value = val;
             return this;
         }
 
@@ -366,7 +366,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             // Reimplemented token=0x0600BE05 nativeRVA=0x925360.
             // Evidence: evidence/skillmanager-recovery.json.
             var display = new _003C_003Ec__DisplayClass5_0 { _003C_003E4__this = this, factor = factor };
-            this.BaseRuleFunc = display._003CPerLevel_003Eb__0;
+            BaseRuleFunc = display._003CPerLevel_003Eb__0;
             return this;
         }
 
@@ -377,7 +377,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             // Reimplemented token=0x0600BE06 nativeRVA=0x9254D0.
             // Evidence: evidence/skillmanager-recovery.json.
             var display = new _003C_003Ec__DisplayClass6_0 { _003C_003E4__this = this, factor = factor / 50f };
-            this.BaseRuleFunc = display._003CMax_003Eb__0;
+            BaseRuleFunc = display._003CMax_003Eb__0;
             return this;
         }
 
@@ -388,7 +388,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             // Reimplemented token=0x0600BE07 nativeRVA=0x925640.
             // Evidence: evidence/skillmanager-recovery.json.
             var display = new _003C_003Ec__DisplayClass7_0 { _003C_003E4__this = this, rule = rule };
-            this.BaseRuleFunc = display._003CCustom_003Eb__0;
+            BaseRuleFunc = display._003CCustom_003Eb__0;
             return this;
         }
 
@@ -399,7 +399,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             // Reimplemented token=0x0600BE08 nativeRVA=0x925820.
             // Evidence: evidence/skillmanager-recovery.json.
             var display = new _003C_003Ec__DisplayClass8_0 { _003C_003E4__this = this, absolute = absolute };
-            this.EliteRuleFunc = display._003CElite_003Eb__0;
+            EliteRuleFunc = display._003CElite_003Eb__0;
             return this;
         }
 
@@ -447,13 +447,13 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             add
             { // Reimplemented token=0x0600BE14 nativeRVA=0x925AC0.
                 // Evidence: evidence/skillmanager-recovery.json.
-                Action<bool> current = this.m_OnResult;
+                Action<bool> current = m_OnResult;
                 Action<bool> snapshot;
                 do
                 {
                     snapshot = current;
                     Action<bool> updated = (Action<bool>)Delegate.Combine(snapshot, value);
-                    current = Interlocked.CompareExchange(ref this.m_OnResult, updated, snapshot);
+                    current = Interlocked.CompareExchange(ref m_OnResult, updated, snapshot);
                 } while (!ReferenceEquals(current, snapshot));
             }
             [Token(Token = "0x600BE15")]
@@ -462,13 +462,13 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             remove
             { // Reimplemented token=0x0600BE15 nativeRVA=0x925BD0.
                 // Evidence: evidence/skillmanager-recovery.json.
-                Action<bool> current = this.m_OnResult;
+                Action<bool> current = m_OnResult;
                 Action<bool> snapshot;
                 do
                 {
                     snapshot = current;
                     Action<bool> updated = (Action<bool>)Delegate.Remove(snapshot, value);
-                    current = Interlocked.CompareExchange(ref this.m_OnResult, updated, snapshot);
+                    current = Interlocked.CompareExchange(ref m_OnResult, updated, snapshot);
                 } while (!ReferenceEquals(current, snapshot));
             }
         }
@@ -479,12 +479,12 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             // Reimplemented token=0x0600BE16 nativeRVA=0x925CE0.
             // Evidence: evidence/skillmanager-recovery.json.
-            if (!(this.Value > 0f))
+            if (!(Value > 0f))
             {
                 return false;
             }
-            bool result = this.Value >= UnityEngine.Random.Range(0f, 1f);
-            this.m_OnResult?.Invoke(result);
+            bool result = Value >= UnityEngine.Random.Range(0f, 1f);
+            m_OnResult?.Invoke(result);
             return result;
         }
 
@@ -494,12 +494,12 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             // Reimplemented token=0x0600BE17 nativeRVA=0x925D90.
             // Evidence: evidence/skillmanager-recovery.json.
-            if (!(this.Value > 0f))
+            if (!(Value > 0f))
             {
                 return false;
             }
-            bool result = this.Value >= precomputed;
-            this.m_OnResult?.Invoke(result);
+            bool result = Value >= precomputed;
+            m_OnResult?.Invoke(result);
             return result;
         }
 
@@ -521,7 +521,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             // Reimplemented token=0x0600BE19 nativeRVA=0x925DE0.
             // Evidence: evidence/skillmanager-recovery.json.
-            val = (1f + this.Value) * val;
+            val = (1f + Value) * val;
         }
 
         [Token(Token = "0x600BE1A")]
@@ -530,7 +530,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             // Reimplemented token=0x0600BE1A nativeRVA=0x925E00.
             // Evidence: evidence/skillmanager-recovery.json.
-            return (1f + this.Value) * val;
+            return (1f + Value) * val;
         }
 
         [Token(Token = "0x600BE1B")]
@@ -551,7 +551,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             // Reimplemented token=0x0600BE1C nativeRVA=0x925E20.
             // Evidence: evidence/skillmanager-recovery.json.
-            val = (1f - this.Value) * val;
+            val = (1f - Value) * val;
         }
 
         [Token(Token = "0x600BE1D")]
@@ -560,7 +560,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             // Reimplemented token=0x0600BE1D nativeRVA=0x925E40.
             // Evidence: evidence/skillmanager-recovery.json.
-            return (1f - this.Value) * val;
+            return (1f - Value) * val;
         }
 
         [Token(Token = "0x600BE1E")]
@@ -587,7 +587,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             get
             { // Reimplemented token=0x0600BE1F nativeRVA=0x925E60.
                 // Evidence: evidence/skillmanager-recovery.json.
-                return this.Value;
+                return Value;
             }
         }
 
@@ -597,8 +597,8 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             // Reimplemented token=0x0600BE20 nativeRVA=0x925E90.
             // Evidence: evidence/skillmanager-recovery.json.
-            this.BaseRuleFunc = this._003C_002Ector_003Eb__3_0;
-            this.EliteRuleFunc = this._003C_002Ector_003Eb__3_1;
+            BaseRuleFunc = _003C_002Ector_003Eb__3_0;
+            EliteRuleFunc = _003C_002Ector_003Eb__3_1;
         }
 
         [Token(Token = "0x600BE21")]
@@ -617,7 +617,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             // Reimplemented token=0x0600BE22 nativeRVA=0x926010.
             // Evidence: evidence/skillmanager-recovery.json.
-            this.Value = false;
+            Value = false;
         }
 
         [Token(Token = "0x600BE23")]
@@ -627,7 +627,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             // Reimplemented token=0x0600BE23 nativeRVA=0x7C5DA0.
             // Evidence: evidence/skillmanager-recovery.json.
-            this.Value = true;
+            Value = true;
         }
     }
 
@@ -659,8 +659,8 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             {
                 // Reimplemented token=0x0600BE2A nativeRVA=0x358BA60.
                 // Evidence: evidence/skillmanager-recovery.json.
-                this._003C_003E4__this.Value = this.rule(level);
-                return this._003C_003E4__this.Value;
+                _003C_003E4__this.Value = rule(level);
+                return _003C_003E4__this.Value;
             }
         }
 
@@ -688,8 +688,8 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             {
                 // Reimplemented token=0x0600BE2C nativeRVA=0x358F300.
                 // Evidence: evidence/skillmanager-recovery.json.
-                this._003C_003E4__this.Value = this.rule();
-                return this._003C_003E4__this.Value;
+                _003C_003E4__this.Value = rule();
+                return _003C_003E4__this.Value;
             }
         }
 
@@ -712,7 +712,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             get
             { // Reimplemented token=0x0600BE24 nativeRVA=0x38F9F60.
                 // Evidence: evidence/skillmanager-recovery.json.
-                return this.Value;
+                return Value;
             }
         }
 
@@ -730,7 +730,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             // Reimplemented token=0x0600BE26 nativeRVA=0x3ECBDE0.
             // Evidence: evidence/skillmanager-recovery.json.
             var display = new _003C_003Ec__DisplayClass6_0 { _003C_003E4__this = this, rule = rule };
-            this.BaseRuleFunc = display._003CBaseRule_003Eb__0;
+            BaseRuleFunc = display._003CBaseRule_003Eb__0;
             return this;
         }
 
@@ -740,7 +740,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             // Reimplemented token=0x0600BE27 nativeRVA=0x3ECBFC0.
             // Evidence: evidence/skillmanager-recovery.json.
             var display = new _003C_003Ec__DisplayClass7_0 { _003C_003E4__this = this, rule = rule };
-            this.EliteRuleFunc = display._003CEliteRule_003Eb__0;
+            EliteRuleFunc = display._003CEliteRule_003Eb__0;
             return this;
         }
 
@@ -777,7 +777,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             {
                 // Reimplemented token=0x0600BE36 nativeRVA=0x926590.
                 // Evidence: evidence/skillmanager-recovery.json.
-                Debug.Log(string.Format(this.log, f));
+                Debug.Log(string.Format(log, f));
             }
         }
 
@@ -807,13 +807,13 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             add
             { // Reimplemented token=0x0600BE2D nativeRVA=0x926020.
                 // Evidence: evidence/skillmanager-recovery.json.
-                Action<SkillAction, float> current = this.m_ExternalEvent;
+                Action<SkillAction, float> current = m_ExternalEvent;
                 Action<SkillAction, float> snapshot;
                 do
                 {
                     snapshot = current;
                     Action<SkillAction, float> updated = (Action<SkillAction, float>)Delegate.Combine(snapshot, value);
-                    current = Interlocked.CompareExchange(ref this.m_ExternalEvent, updated, snapshot);
+                    current = Interlocked.CompareExchange(ref m_ExternalEvent, updated, snapshot);
                 } while (!ReferenceEquals(current, snapshot));
             }
             [Token(Token = "0x600BE2E")]
@@ -822,13 +822,13 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             remove
             { // Reimplemented token=0x0600BE2E nativeRVA=0x926130.
                 // Evidence: evidence/skillmanager-recovery.json.
-                Action<SkillAction, float> current = this.m_ExternalEvent;
+                Action<SkillAction, float> current = m_ExternalEvent;
                 Action<SkillAction, float> snapshot;
                 do
                 {
                     snapshot = current;
                     Action<SkillAction, float> updated = (Action<SkillAction, float>)Delegate.Remove(snapshot, value);
-                    current = Interlocked.CompareExchange(ref this.m_ExternalEvent, updated, snapshot);
+                    current = Interlocked.CompareExchange(ref m_ExternalEvent, updated, snapshot);
                 } while (!ReferenceEquals(current, snapshot));
             }
         }
@@ -839,18 +839,18 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             // Reimplemented token=0x0600BE2F nativeRVA=0x926240.
             // Evidence: evidence/skillmanager-recovery.json.
-            if (this.StartTime > 0f)
+            if (StartTime > 0f)
             {
                 float time = Time.time;
-                if (this.m_ExternalEvent != null)
+                if (m_ExternalEvent != null)
                 {
-                    this.m_ExternalEvent.Invoke(this, (time - this.StartTime) * this.FactorValue);
+                    m_ExternalEvent.Invoke(this, (time - StartTime) * FactorValue);
                 }
-                this.StartTime = 0f;
+                StartTime = 0f;
             }
             else
             {
-                this.m_ExternalEvent?.Invoke(this, val * this.FactorValue);
+                m_ExternalEvent?.Invoke(this, val * FactorValue);
             }
         }
 
@@ -861,7 +861,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             // Reimplemented token=0x0600BE30 nativeRVA=0x9262F0.
             // Evidence: evidence/skillmanager-recovery.json.
             var display = new _003C_003Ec__DisplayClass7_0 { log = log };
-            this.ExternalEvent += display._003CLog_003Eb__0;
+            ExternalEvent += display._003CLog_003Eb__0;
             return this;
         }
 
@@ -871,7 +871,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             // Reimplemented token=0x0600BE31 nativeRVA=0x926400.
             // Evidence: evidence/skillmanager-recovery.json.
-            this.StartTime = Time.time;
+            StartTime = Time.time;
         }
 
         [Token(Token = "0x600BE32")]
@@ -880,7 +880,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             // Reimplemented token=0x0600BE32 nativeRVA=0x926460.
             // Evidence: evidence/skillmanager-recovery.json.
-            this.m_ExternalEvent?.Invoke(this, val * this.FactorValue);
+            m_ExternalEvent?.Invoke(this, val * FactorValue);
         }
 
         [Token(Token = "0x600BE33")]
@@ -890,7 +890,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             // Reimplemented token=0x0600BE33 nativeRVA=0x926490.
             // Evidence: evidence/skillmanager-recovery.json.
             GlobalConfiguration.GlobalSkillsSettings settings = Singleton<GlobalConfiguration>.Instance.SkillsSettings;
-            this.FactorValue = (nonWeaponSkill ? settings.SkillProgressRate : settings.WeaponSkillProgressRate) * fac;
+            FactorValue = (nonWeaponSkill ? settings.SkillProgressRate : settings.WeaponSkillProgressRate) * fac;
             return this;
         }
 
@@ -900,7 +900,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             // Reimplemented token=0x0600BE34 nativeRVA=0x926580.
             // Evidence: evidence/skillmanager-recovery.json.
-            this.FactorValue = 1f;
+            FactorValue = 1f;
         }
     }
 
@@ -931,9 +931,9 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             {
                 // Reimplemented token=0x0600BE3E nativeRVA=0x3586100.
                 // Evidence: evidence/skillmanager-recovery.json.
-                if (this.condition(filter1))
+                if (condition(filter1))
                 {
-                    this._003C_003E4__this.InvokeExternal(val);
+                    _003C_003E4__this.InvokeExternal(val);
                 }
             }
         }
@@ -951,13 +951,13 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             add
             { // Reimplemented token=0x0600BE37 nativeRVA=0x3741FB0.
                 // Evidence: evidence/skillmanager-recovery.json.
-                Action<float, TFilter> current = this.m_InnerEvent;
+                Action<float, TFilter> current = m_InnerEvent;
                 Action<float, TFilter> snapshot;
                 do
                 {
                     snapshot = current;
                     Action<float, TFilter> updated = (Action<float, TFilter>)Delegate.Combine(snapshot, value);
-                    current = Interlocked.CompareExchange(ref this.m_InnerEvent, updated, snapshot);
+                    current = Interlocked.CompareExchange(ref m_InnerEvent, updated, snapshot);
                 } while (!ReferenceEquals(current, snapshot));
             }
             [Token(Token = "0x600BE38")]
@@ -965,13 +965,13 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             remove
             { // Reimplemented token=0x0600BE38 nativeRVA=0x37420C0.
                 // Evidence: evidence/skillmanager-recovery.json.
-                Action<float, TFilter> current = this.m_InnerEvent;
+                Action<float, TFilter> current = m_InnerEvent;
                 Action<float, TFilter> snapshot;
                 do
                 {
                     snapshot = current;
                     Action<float, TFilter> updated = (Action<float, TFilter>)Delegate.Remove(snapshot, value);
-                    current = Interlocked.CompareExchange(ref this.m_InnerEvent, updated, snapshot);
+                    current = Interlocked.CompareExchange(ref m_InnerEvent, updated, snapshot);
                 } while (!ReferenceEquals(current, snapshot));
             }
         }
@@ -998,15 +998,15 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             // Reimplemented token=0x0600BE3B nativeRVA=0x390D1F0.
             // Evidence: evidence/skillmanager-recovery.json.
             float value;
-            if (this.StartTime != 0f)
+            if (StartTime != 0f)
             {
-                value = Time.time - this.StartTime;
+                value = Time.time - StartTime;
             }
             else
             {
-                value = val * this.FactorValue;
+                value = val * FactorValue;
             }
-            this.m_InnerEvent?.Invoke(value, filter);
+            m_InnerEvent?.Invoke(value, filter);
         }
 
         [Token(Token = "0x600BE3C")]
@@ -1045,11 +1045,11 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             {
                 // Reimplemented token=0x0600BE46 nativeRVA=0x3586230.
                 // Evidence: evidence/skillmanager-recovery.json.
-                float factor = this.condition(filter1);
-                this._003C_003E4__this.FactorValue = Singleton<GlobalConfiguration>.Instance.SkillsSettings.SkillProgressRate;
+                float factor = condition(filter1);
+                _003C_003E4__this.FactorValue = Singleton<GlobalConfiguration>.Instance.SkillsSettings.SkillProgressRate;
                 if (factor > 0f)
                 {
-                    this._003C_003E4__this.InvokeExternal(factor * val);
+                    _003C_003E4__this.InvokeExternal(factor * val);
                 }
             }
         }
@@ -1067,13 +1067,13 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             add
             { // Reimplemented token=0x0600BE40 nativeRVA=0x3741FB0.
                 // Evidence: evidence/skillmanager-recovery.json.
-                Action<float, TFilter> current = this.m_InnerEvent;
+                Action<float, TFilter> current = m_InnerEvent;
                 Action<float, TFilter> snapshot;
                 do
                 {
                     snapshot = current;
                     Action<float, TFilter> updated = (Action<float, TFilter>)Delegate.Combine(snapshot, value);
-                    current = Interlocked.CompareExchange(ref this.m_InnerEvent, updated, snapshot);
+                    current = Interlocked.CompareExchange(ref m_InnerEvent, updated, snapshot);
                 } while (!ReferenceEquals(current, snapshot));
             }
             [Token(Token = "0x600BE41")]
@@ -1081,13 +1081,13 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             remove
             { // Reimplemented token=0x0600BE41 nativeRVA=0x37420C0.
                 // Evidence: evidence/skillmanager-recovery.json.
-                Action<float, TFilter> current = this.m_InnerEvent;
+                Action<float, TFilter> current = m_InnerEvent;
                 Action<float, TFilter> snapshot;
                 do
                 {
                     snapshot = current;
                     Action<float, TFilter> updated = (Action<float, TFilter>)Delegate.Remove(snapshot, value);
-                    current = Interlocked.CompareExchange(ref this.m_InnerEvent, updated, snapshot);
+                    current = Interlocked.CompareExchange(ref m_InnerEvent, updated, snapshot);
                 } while (!ReferenceEquals(current, snapshot));
             }
         }
@@ -1097,7 +1097,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             // Reimplemented token=0x0600BE3F nativeRVA=0x390D9F0.
             // Evidence: evidence/skillmanager-recovery.json.
-            this.FactorValue = Singleton<GlobalConfiguration>.Instance.SkillsSettings.SkillProgressRate;
+            FactorValue = Singleton<GlobalConfiguration>.Instance.SkillsSettings.SkillProgressRate;
         }
 
         [Token(Token = "0x600BE42")]
@@ -1114,14 +1114,14 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             // Reimplemented token=0x0600BE43 nativeRVA=0x390DF00.
             // Evidence: evidence/skillmanager-recovery.json.
-            if (this.m_InnerEvent != null)
+            if (m_InnerEvent != null)
             {
                 float value = val;
-                if (this.StartTime > 0f)
+                if (StartTime > 0f)
                 {
-                    value = Time.time - this.StartTime;
+                    value = Time.time - StartTime;
                 }
-                this.m_InnerEvent.Invoke(value, filter);
+                m_InnerEvent.Invoke(value, filter);
             }
         }
 
@@ -1430,7 +1430,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             {
                 return 0f;
             }
-            GlobalConfiguration.GlobalSkillsSettings settings = this._003C_003E4__this.Settings;
+            GlobalConfiguration.GlobalSkillsSettings settings = _003C_003E4__this.Settings;
             return (1f + settings.Endurance.GainPerFatigueStack * movement.Fatigue) * settings.Endurance.SprintAction;
         }
 
@@ -1444,7 +1444,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             {
                 return 0f;
             }
-            GlobalConfiguration.GlobalSkillsSettings settings = this._003C_003E4__this.Settings;
+            GlobalConfiguration.GlobalSkillsSettings settings = _003C_003E4__this.Settings;
             return (1f + settings.Endurance.GainPerFatigueStack * movement.Fatigue) * settings.Endurance.MovementAction;
         }
 
@@ -1458,7 +1458,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             {
                 return 0f;
             }
-            GlobalConfiguration.GlobalSkillsSettings settings = this._003C_003E4__this.Settings;
+            GlobalConfiguration.GlobalSkillsSettings settings = _003C_003E4__this.Settings;
             return (settings.Strength.SprintActionMax - settings.Strength.SprintActionMin) * Mathf.Clamp01(movement.Overweight)
                 + settings.Strength.SprintActionMin;
         }
@@ -1473,7 +1473,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             {
                 return 0f;
             }
-            GlobalConfiguration.GlobalSkillsSettings settings = this._003C_003E4__this.Settings;
+            GlobalConfiguration.GlobalSkillsSettings settings = _003C_003E4__this.Settings;
             return (settings.Strength.MovementActionMax - settings.Strength.MovementActionMin) * Mathf.Clamp01(movement.Overweight)
                 + settings.Strength.MovementActionMin;
         }
@@ -1488,7 +1488,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             {
                 return 0f;
             }
-            GlobalConfiguration.GlobalSkillsSettings settings = this._003C_003E4__this.Settings;
+            GlobalConfiguration.GlobalSkillsSettings settings = _003C_003E4__this.Settings;
             return (settings.Strength.PushUpMax - settings.Strength.PushUpMin) * Mathf.Clamp01(movement.Overweight)
                 + settings.Strength.PushUpMin;
         }
@@ -1499,7 +1499,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             // Reimplemented token=0x0600BE61 nativeRVA=0x926D00.
             // Evidence: evidence/skillmanager-recovery.json.
-            return Array.IndexOf(this.skillsRelatedToHealth, skill.Id) >= 0;
+            return Array.IndexOf(skillsRelatedToHealth, skill.Id) >= 0;
         }
     }
 
@@ -1529,10 +1529,10 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             // Reimplemented token=0x0600BE63 nativeRVA=0x926DE0.
             // Evidence: evidence/skillmanager-recovery.json.
-            float result = this.pointsRate.PointsGained / this.pointsRate.ResourceSpent;
+            float result = pointsRate.PointsGained / pointsRate.ResourceSpent;
             if (tuple.Item2)
             {
-                GlobalConfiguration.HideoutManagement.PointsRate rate = this._003C_003E4__this.Settings.HideoutManagement.SkillPointsRate[
+                GlobalConfiguration.HideoutManagement.PointsRate rate = _003C_003E4__this.Settings.HideoutManagement.SkillPointsRate[
                     EAreaType.SolarPower
                 ];
                 result += rate.PointsGained / rate.ResourceSpent;
@@ -1563,7 +1563,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             // Reimplemented token=0x0600BE65 nativeRVA=0x926EB0.
             // Evidence: evidence/skillmanager-recovery.json.
-            return x.Id == this.mastering.Id;
+            return x.Id == mastering.Id;
         }
     }
 
@@ -1593,7 +1593,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             // Reimplemented token=0x0600BE67 nativeRVA=0x926F20.
             // Evidence: evidence/skillmanager-recovery.json.
-            this._003C_003E4__this.m_OnSkillLevelChanged?.Invoke(this.skill);
+            _003C_003E4__this.m_OnSkillLevelChanged?.Invoke(skill);
         }
 
         [Token(Token = "0x600BE68")]
@@ -1602,7 +1602,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             // Reimplemented token=0x0600BE68 nativeRVA=0x926F60.
             // Evidence: evidence/skillmanager-recovery.json.
-            this._003C_003E4__this.m_OnSkillExperienceChanged?.Invoke(this.skill);
+            _003C_003E4__this.m_OnSkillExperienceChanged?.Invoke(skill);
         }
     }
 
@@ -1628,7 +1628,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             // Reimplemented token=0x0600BE6A nativeRVA=0x926FA0.
             // Evidence: evidence/skillmanager-recovery.json.
-            return x.Id == this.weaponTemplateId;
+            return x.Id == weaponTemplateId;
         }
     }
 
@@ -1666,7 +1666,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             {
                 return false;
             }
-            return MasteringGroup(x.Template.StringId) == this.group;
+            return MasteringGroup(x.Template.StringId) == group;
         }
 
         [Token(Token = "0x600BE6D")]
@@ -1675,7 +1675,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             // Reimplemented token=0x0600BE6D nativeRVA=0x927100.
             // Evidence: evidence/skillmanager-recovery.json.
-            this._003C_003E4__this.m_WeaponMastered?.Invoke(this.newMastering);
+            _003C_003E4__this.m_WeaponMastered?.Invoke(newMastering);
         }
 
         [Token(Token = "0x600BE6E")]
@@ -1684,7 +1684,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             // Reimplemented token=0x0600BE6E nativeRVA=0x927140.
             // Evidence: evidence/skillmanager-recovery.json.
-            this._003C_003E4__this.m_OnMasteringExperienceChanged?.Invoke(this.newMastering);
+            _003C_003E4__this.m_OnMasteringExperienceChanged?.Invoke(newMastering);
         }
     }
 
@@ -1710,7 +1710,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             // Reimplemented token=0x0600BE70 nativeRVA=0x927180.
             // Evidence: evidence/skillmanager-recovery.json.
-            return x.Value.MasteringGroup.Templates.Contains(this.templateId);
+            return x.Value.MasteringGroup.Templates.Contains(templateId);
         }
     }
 
@@ -1736,7 +1736,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             // Reimplemented token=0x0600BE72 nativeRVA=0x927200.
             // Evidence: evidence/skillmanager-recovery.json.
-            return x.Id == this.newSkillInfo.Id;
+            return x.Id == newSkillInfo.Id;
         }
     }
 
@@ -2713,7 +2713,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         get
         { // Reimplemented token=0x0600BDC8 nativeRVA=0x916510.
             // Evidence: evidence/skillmanager-recovery.json.
-            return this.SearchDouble.Value;
+            return SearchDouble.Value;
         }
     }
 
@@ -2725,7 +2725,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         get
         { // Reimplemented token=0x0600BDC9 nativeRVA=0x916530.
             // Evidence: evidence/skillmanager-recovery.json.
-            return this.AttentionExamine.Value;
+            return AttentionExamine.Value;
         }
     }
 
@@ -2737,7 +2737,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         get
         { // Reimplemented token=0x0600BDCA nativeRVA=0x916550.
             // Evidence: evidence/skillmanager-recovery.json.
-            return this.AttentionEliteLuckySearch.Value;
+            return AttentionEliteLuckySearch.Value;
         }
     }
 
@@ -2749,7 +2749,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         get
         { // Reimplemented token=0x0600BDCB nativeRVA=0x916570.
             // Evidence: evidence/skillmanager-recovery.json.
-            return this.AttentionLootSpeed.Value;
+            return AttentionLootSpeed.Value;
         }
     }
 
@@ -2761,7 +2761,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         get
         { // Reimplemented token=0x0600BDCC nativeRVA=0x916590.
             // Evidence: evidence/skillmanager-recovery.json.
-            return this.SearchBuffSpeed.Value;
+            return SearchBuffSpeed.Value;
         }
     }
 
@@ -2773,7 +2773,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         get
         { // Reimplemented token=0x0600BDCD nativeRVA=0x9165B0.
             // Evidence: evidence/skillmanager-recovery.json.
-            return this.TroubleFixingExamineMalfElite.Value;
+            return TroubleFixingExamineMalfElite.Value;
         }
     }
 
@@ -2785,7 +2785,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         get
         { // Reimplemented token=0x0600BDCE nativeRVA=0x9165D0.
             // Evidence: evidence/skillmanager-recovery.json.
-            return this.MagDrillsInstantCheck.Value;
+            return MagDrillsInstantCheck.Value;
         }
     }
 
@@ -2797,7 +2797,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         get
         { // Reimplemented token=0x0600BDCF nativeRVA=0x9165F0.
             // Evidence: evidence/skillmanager-recovery.json.
-            return this.MagDrills.Level;
+            return MagDrills.Level;
         }
     }
 
@@ -2809,7 +2809,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         get
         { // Reimplemented token=0x0600BDD6 nativeRVA=0x91E350.
             // Evidence: evidence/skillmanager-recovery.json.
-            return 1f + this.StrengthBuffLiftWeightInc.Value;
+            return 1f + StrengthBuffLiftWeightInc.Value;
         }
     }
 
@@ -2823,7 +2823,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             // Reimplemented token=0x0600BDE6 nativeRVA=0x923170.
             // Evidence: evidence/leaf-accessors-recovery.json.
-            return this.BonusController__BackingField;
+            return BonusController__BackingField;
         }
         [Token(Token = "0x600BDE7")]
         [Address(RVA = "0x923180", Offset = "0x921B80", VA = "0x180923180")]
@@ -2831,7 +2831,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         private set
         { // Reimplemented token=0x0600BDE7 nativeRVA=0x923180.
             // Evidence: evidence/skillmanager-recovery.json.
-            this.BonusController__BackingField = value;
+            BonusController__BackingField = value;
         }
     }
 
@@ -2845,7 +2845,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             // Reimplemented token=0x0600BDE8 nativeRVA=0x9231E0.
             // Evidence: evidence/leaf-accessors-recovery.json.
-            return this.Perks__BackingField;
+            return Perks__BackingField;
         }
         [Token(Token = "0x600BDE9")]
         [Address(RVA = "0x9231F0", Offset = "0x921BF0", VA = "0x1809231F0")]
@@ -2853,7 +2853,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         private set
         { // Reimplemented token=0x0600BDE9 nativeRVA=0x9231F0.
             // Evidence: evidence/skillmanager-recovery.json.
-            this.Perks__BackingField = value;
+            Perks__BackingField = value;
         }
     }
 
@@ -2879,13 +2879,13 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         add
         { // Reimplemented token=0x0600BDD7 nativeRVA=0x91E380.
             // Evidence: evidence/skillmanager-recovery.json.
-            Action<BaseSkill> current = this.m_OnSkillLevelChanged;
+            Action<BaseSkill> current = m_OnSkillLevelChanged;
             Action<BaseSkill> snapshot;
             do
             {
                 snapshot = current;
                 Action<BaseSkill> updated = (Action<BaseSkill>)Delegate.Combine(snapshot, value);
-                current = Interlocked.CompareExchange(ref this.m_OnSkillLevelChanged, updated, snapshot);
+                current = Interlocked.CompareExchange(ref m_OnSkillLevelChanged, updated, snapshot);
             } while (!ReferenceEquals(current, snapshot));
         }
         [Token(Token = "0x600BDD8")]
@@ -2894,13 +2894,13 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         remove
         { // Reimplemented token=0x0600BDD8 nativeRVA=0x91E4A0.
             // Evidence: evidence/skillmanager-recovery.json.
-            Action<BaseSkill> current = this.m_OnSkillLevelChanged;
+            Action<BaseSkill> current = m_OnSkillLevelChanged;
             Action<BaseSkill> snapshot;
             do
             {
                 snapshot = current;
                 Action<BaseSkill> updated = (Action<BaseSkill>)Delegate.Remove(snapshot, value);
-                current = Interlocked.CompareExchange(ref this.m_OnSkillLevelChanged, updated, snapshot);
+                current = Interlocked.CompareExchange(ref m_OnSkillLevelChanged, updated, snapshot);
             } while (!ReferenceEquals(current, snapshot));
         }
     }
@@ -2914,13 +2914,13 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         add
         { // Reimplemented token=0x0600BDD9 nativeRVA=0x91E5C0.
             // Evidence: evidence/skillmanager-recovery.json.
-            Action<Mastering> current = this.m_WeaponMastered;
+            Action<Mastering> current = m_WeaponMastered;
             Action<Mastering> snapshot;
             do
             {
                 snapshot = current;
                 Action<Mastering> updated = (Action<Mastering>)Delegate.Combine(snapshot, value);
-                current = Interlocked.CompareExchange(ref this.m_WeaponMastered, updated, snapshot);
+                current = Interlocked.CompareExchange(ref m_WeaponMastered, updated, snapshot);
             } while (!ReferenceEquals(current, snapshot));
         }
         [Token(Token = "0x600BDDA")]
@@ -2929,13 +2929,13 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         remove
         { // Reimplemented token=0x0600BDDA nativeRVA=0x91E6E0.
             // Evidence: evidence/skillmanager-recovery.json.
-            Action<Mastering> current = this.m_WeaponMastered;
+            Action<Mastering> current = m_WeaponMastered;
             Action<Mastering> snapshot;
             do
             {
                 snapshot = current;
                 Action<Mastering> updated = (Action<Mastering>)Delegate.Remove(snapshot, value);
-                current = Interlocked.CompareExchange(ref this.m_WeaponMastered, updated, snapshot);
+                current = Interlocked.CompareExchange(ref m_WeaponMastered, updated, snapshot);
             } while (!ReferenceEquals(current, snapshot));
         }
     }
@@ -2949,13 +2949,13 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         add
         { // Reimplemented token=0x0600BDDB nativeRVA=0x91E800.
             // Evidence: evidence/skillmanager-recovery.json.
-            Action<BaseSkill> current = this.m_OnSkillExperienceChanged;
+            Action<BaseSkill> current = m_OnSkillExperienceChanged;
             Action<BaseSkill> snapshot;
             do
             {
                 snapshot = current;
                 Action<BaseSkill> updated = (Action<BaseSkill>)Delegate.Combine(snapshot, value);
-                current = Interlocked.CompareExchange(ref this.m_OnSkillExperienceChanged, updated, snapshot);
+                current = Interlocked.CompareExchange(ref m_OnSkillExperienceChanged, updated, snapshot);
             } while (!ReferenceEquals(current, snapshot));
         }
         [Token(Token = "0x600BDDC")]
@@ -2964,13 +2964,13 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         remove
         { // Reimplemented token=0x0600BDDC nativeRVA=0x91E920.
             // Evidence: evidence/skillmanager-recovery.json.
-            Action<BaseSkill> current = this.m_OnSkillExperienceChanged;
+            Action<BaseSkill> current = m_OnSkillExperienceChanged;
             Action<BaseSkill> snapshot;
             do
             {
                 snapshot = current;
                 Action<BaseSkill> updated = (Action<BaseSkill>)Delegate.Remove(snapshot, value);
-                current = Interlocked.CompareExchange(ref this.m_OnSkillExperienceChanged, updated, snapshot);
+                current = Interlocked.CompareExchange(ref m_OnSkillExperienceChanged, updated, snapshot);
             } while (!ReferenceEquals(current, snapshot));
         }
     }
@@ -2984,13 +2984,13 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         add
         { // Reimplemented token=0x0600BDDD nativeRVA=0x91EA40.
             // Evidence: evidence/skillmanager-recovery.json.
-            Action<Mastering> current = this.m_OnMasteringExperienceChanged;
+            Action<Mastering> current = m_OnMasteringExperienceChanged;
             Action<Mastering> snapshot;
             do
             {
                 snapshot = current;
                 Action<Mastering> updated = (Action<Mastering>)Delegate.Combine(snapshot, value);
-                current = Interlocked.CompareExchange(ref this.m_OnMasteringExperienceChanged, updated, snapshot);
+                current = Interlocked.CompareExchange(ref m_OnMasteringExperienceChanged, updated, snapshot);
             } while (!ReferenceEquals(current, snapshot));
         }
         [Token(Token = "0x600BDDE")]
@@ -2999,13 +2999,13 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         remove
         { // Reimplemented token=0x0600BDDE nativeRVA=0x91EB60.
             // Evidence: evidence/skillmanager-recovery.json.
-            Action<Mastering> current = this.m_OnMasteringExperienceChanged;
+            Action<Mastering> current = m_OnMasteringExperienceChanged;
             Action<Mastering> snapshot;
             do
             {
                 snapshot = current;
                 Action<Mastering> updated = (Action<Mastering>)Delegate.Remove(snapshot, value);
-                current = Interlocked.CompareExchange(ref this.m_OnMasteringExperienceChanged, updated, snapshot);
+                current = Interlocked.CompareExchange(ref m_OnMasteringExperienceChanged, updated, snapshot);
             } while (!ReferenceEquals(current, snapshot));
         }
     }
@@ -3019,13 +3019,13 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         add
         { // Reimplemented token=0x0600BDDF nativeRVA=0x91EC80.
             // Evidence: evidence/skillmanager-recovery.json.
-            Action<Mastering> current = this.m_NewWeaponMastered;
+            Action<Mastering> current = m_NewWeaponMastered;
             Action<Mastering> snapshot;
             do
             {
                 snapshot = current;
                 Action<Mastering> updated = (Action<Mastering>)Delegate.Combine(snapshot, value);
-                current = Interlocked.CompareExchange(ref this.m_NewWeaponMastered, updated, snapshot);
+                current = Interlocked.CompareExchange(ref m_NewWeaponMastered, updated, snapshot);
             } while (!ReferenceEquals(current, snapshot));
         }
         [Token(Token = "0x600BDE0")]
@@ -3034,13 +3034,13 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         remove
         { // Reimplemented token=0x0600BDE0 nativeRVA=0x91EDA0.
             // Evidence: evidence/skillmanager-recovery.json.
-            Action<Mastering> current = this.m_NewWeaponMastered;
+            Action<Mastering> current = m_NewWeaponMastered;
             Action<Mastering> snapshot;
             do
             {
                 snapshot = current;
                 Action<Mastering> updated = (Action<Mastering>)Delegate.Remove(snapshot, value);
-                current = Interlocked.CompareExchange(ref this.m_NewWeaponMastered, updated, snapshot);
+                current = Interlocked.CompareExchange(ref m_NewWeaponMastered, updated, snapshot);
             } while (!ReferenceEquals(current, snapshot));
         }
     }
@@ -3051,8 +3051,8 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
     {
         // Reimplemented token=0x0600BDC2 nativeRVA=0x9136B0.
         // Evidence: evidence/skillmanager-completion.json.
-        Type weaponType = this.GetBuffsWeaponType(weapon.GetType());
-        float recoilControl = this.RecoilControlImprove.Value;
+        Type weaponType = GetBuffsWeaponType(weapon.GetType());
+        float recoilControl = RecoilControlImprove.Value;
         float reload = 0f;
         float swap = 0f;
         float recoil = 0f;
@@ -3062,14 +3062,14 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         float mountingErgonomics = 0f;
         float bipodErgonomics = 0f;
 
-        if (!this.WeaponBuffs.ContainsKey(weaponType))
+        if (!WeaponBuffs.ContainsKey(weaponType))
         {
             Debug.Log(weaponType + "<color=yellow> has no buffs</color>");
         }
         else
         {
-            Dictionary<EBuffId, FloatBuff> buffs = this.WeaponBuffs[weaponType];
-            reload = buffs[EBuffId.WeaponReloadBuff].Value + this.BotReloadSpeed.Value;
+            Dictionary<EBuffId, FloatBuff> buffs = WeaponBuffs[weaponType];
+            reload = buffs[EBuffId.WeaponReloadBuff].Value + BotReloadSpeed.Value;
             swap = buffs[EBuffId.WeaponSwapBuff].Value;
             recoil = buffs[EBuffId.WeaponRecoilBuff].Value;
             ergonomics = buffs[EBuffId.WeaponErgonomicsBuff].Value;
@@ -3079,19 +3079,19 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             bipodErgonomics = buffs[EBuffId.BipodErgonomicsGainPerLevel].Value;
         }
 
-        bool drawElite = this.WeaponBoolenBuffs.ContainsKey(weaponType) && this.WeaponBoolenBuffs[weaponType][EBuffId.DrawElite].Value;
-        int masteringLevel = this.GetMastering(weapon.Template.StringId)?.Level ?? 0;
+        bool drawElite = WeaponBoolenBuffs.ContainsKey(weaponType) && WeaponBoolenBuffs[weaponType][EBuffId.DrawElite].Value;
+        int masteringLevel = GetMastering(weapon.Template.StringId)?.Level ?? 0;
         return new WeaponBuffsInfo
         {
             DeltaErgonomics = ergonomics,
             ReloadSpeed = 1f + reload,
             RecoilSupression = new Vector2(recoil, recoilControl),
             SwapSpeed = 1f + swap,
-            FixSpeed = 1f + this.TroubleFixing.Value,
+            FixSpeed = 1f + TroubleFixing.Value,
             Maxed = maxed,
             AimMovementSpeed = masteringLevel * 0.05f,
-            AimSpeed = this.DrawSpeed.Value,
-            StiffDraw = drawElite | this.DrawElite.Value,
+            AimSpeed = DrawSpeed.Value,
+            StiffDraw = drawElite | DrawElite.Value,
             DoubleActionRecoilReduce = doubleActionRecoil,
             MountingBonusErgo = mountingErgonomics,
             BipodBonusErgo = bipodErgonomics,
@@ -3106,7 +3106,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         // Evidence: evidence/skillmanager-recovery.json.
         for (Type type = weaponType; type != null; type = type.BaseType)
         {
-            if (this.WeaponBuffs.ContainsKey(type))
+            if (WeaponBuffs.ContainsKey(type))
             {
                 return type;
             }
@@ -3127,8 +3127,8 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             grenadeType = typeof(Grenade);
         }
 
-        object speedBuff = this.Throwing.Buffs[3].ValueObj;
-        float maxSpeed = this.Settings.Throwing.MaxThrowSpeed;
+        object speedBuff = Throwing.Buffs[3].ValueObj;
+        float maxSpeed = Settings.Throwing.MaxThrowSpeed;
         float bonus = Mathf.Min(Mathf.Min((float)speedBuff, maxSpeed), 2f);
         return new GrenadeBuffsInfo { GrenadeAnimatorSpeed = isAI ? 1f + bonus : 1f };
     }
@@ -3141,7 +3141,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         // Evidence: evidence/skillmanager-completion.json.
         FloatBuff reload = new FloatBuff { Id = EBuffId.WeaponReloadBuff }.PerLevel(0.004f);
         FloatBuff swap = new FloatBuff { Id = EBuffId.WeaponSwapBuff }.PerLevel(0.008f);
-        FloatBuff recoil = new FloatBuff { Id = EBuffId.WeaponRecoilBuff }.PerLevel(this.Settings.WeaponSkillRecoilBonusPerLevel);
+        FloatBuff recoil = new FloatBuff { Id = EBuffId.WeaponRecoilBuff }.PerLevel(Settings.WeaponSkillRecoilBonusPerLevel);
         FloatBuff ergonomics = new FloatBuff { Id = EBuffId.WeaponErgonomicsBuff }.PerLevel(0.002f);
         FloatBuff doubleActionRecoil = new FloatBuff { Id = EBuffId.WeaponDoubleActionRecoilReduceBuff, HidenForPlayers = true }.PerLevel(
             0.01f
@@ -3152,14 +3152,14 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             .Default(1f);
         var drawElite = new BooleanBuff { Id = EBuffId.DrawElite, BuffType = EBuffType.Elite };
         FloatBuff mounting = new FloatBuff { Id = EBuffId.MountingErgonomicsGainPerLevel, HidenForPlayers = true }.PerLevel(
-            this.Settings.MountingErgonomicsBonusPerLevel
+            Settings.MountingErgonomicsBonusPerLevel
         );
         FloatBuff bipod = new FloatBuff { Id = EBuffId.BipodErgonomicsGainPerLevel, HidenForPlayers = true }.PerLevel(
-            this.Settings.BipodErgonomicsBonusPerLevel
+            Settings.BipodErgonomicsBonusPerLevel
         );
 
-        this.WeaponBoolenBuffs.Add(ofType, new Dictionary<EBuffId, BooleanBuff> { { EBuffId.DrawElite, drawElite } });
-        this.WeaponBuffs.Add(
+        WeaponBoolenBuffs.Add(ofType, new Dictionary<EBuffId, BooleanBuff> { { EBuffId.DrawElite, drawElite } });
+        WeaponBuffs.Add(
             ofType,
             new Dictionary<EBuffId, FloatBuff>
             {
@@ -3182,11 +3182,11 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
     {
         // Reimplemented token=0x0600BDC6 nativeRVA=0x9149B0.
         // Evidence: evidence/skillmanager-recovery.json.
-        if (this.ThrowingEliteBuff.Value)
+        if (ThrowingEliteBuff.Value)
         {
             return 0f;
         }
-        return raw - raw * this.ThrowingEnergyExpenses.Value;
+        return raw - raw * ThrowingEnergyExpenses.Value;
     }
 
     [Token(Token = "0x600BDC7")]
@@ -3197,67 +3197,67 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         // Evidence: evidence/skillmanager-completion.json.
         float[][] factors =
         {
-            this.Settings.Pistol.ArrayValues(),
-            this.Settings.Shotgun.ArrayValues(),
-            this.Settings.Assault.ArrayValues(),
-            this.Settings.Sniper.ArrayValues(),
-            this.Settings.DMR.ArrayValues(),
-            this.Settings.Revolver.ArrayValues(),
+            Settings.Pistol.ArrayValues(),
+            Settings.Shotgun.ArrayValues(),
+            Settings.Assault.ArrayValues(),
+            Settings.Sniper.ArrayValues(),
+            Settings.DMR.ArrayValues(),
+            Settings.Revolver.ArrayValues(),
         };
 
-        this.Pistol = new WeaponSkill(this, ESkillId.Pistol, typeof(InventoryLogic.Pistol), factors[0]);
-        this.Revolver = new WeaponSkill(this, ESkillId.Revolver, typeof(InventoryLogic.Revolver), factors[5]);
-        this.SMG = new WeaponSkill(this, ESkillId.SMG, typeof(Smg), factors[2]);
-        this.Assault = new WeaponSkill(this, ESkillId.Assault, typeof(BaseAssault), factors[2]);
-        this.Shotgun = new WeaponSkill(this, ESkillId.Shotgun, typeof(InventoryLogic.Shotgun), factors[1]);
-        this.Sniper = new WeaponSkill(this, ESkillId.Sniper, typeof(SniperRifle), factors[3]);
-        this.LMG = new WeaponSkill(this, ESkillId.LMG, typeof(MachineGun), factors[2]);
+        Pistol = new WeaponSkill(this, ESkillId.Pistol, typeof(Pistol), factors[0]);
+        Revolver = new WeaponSkill(this, ESkillId.Revolver, typeof(Revolver), factors[5]);
+        SMG = new WeaponSkill(this, ESkillId.SMG, typeof(Smg), factors[2]);
+        Assault = new WeaponSkill(this, ESkillId.Assault, typeof(BaseAssault), factors[2]);
+        Shotgun = new WeaponSkill(this, ESkillId.Shotgun, typeof(Shotgun), factors[1]);
+        Sniper = new WeaponSkill(this, ESkillId.Sniper, typeof(SniperRifle), factors[3]);
+        LMG = new WeaponSkill(this, ESkillId.LMG, typeof(MachineGun), factors[2]);
         // The native type arguments for HMG and AttachedLauncher are System.Int32 and System.Single.
-        this.HMG = new WeaponSkill(this, ESkillId.HMG, typeof(int), factors[2]);
-        this.Launcher = new WeaponSkill(this, ESkillId.Launcher, typeof(InventoryLogic.Launcher), factors[0]);
-        this.AttachedLauncher = new WeaponSkill(this, ESkillId.AttachedLauncher, typeof(float), factors[0]);
-        this.Melee = new WeaponSkill(this, ESkillId.Melee, typeof(Knife), factors[0]);
-        this.DMR = new WeaponSkill(this, ESkillId.DMR, typeof(MarksmanRifle), factors[4]);
+        HMG = new WeaponSkill(this, ESkillId.HMG, typeof(int), factors[2]);
+        Launcher = new WeaponSkill(this, ESkillId.Launcher, typeof(Launcher), factors[0]);
+        AttachedLauncher = new WeaponSkill(this, ESkillId.AttachedLauncher, typeof(float), factors[0]);
+        Melee = new WeaponSkill(this, ESkillId.Melee, typeof(Knife), factors[0]);
+        DMR = new WeaponSkill(this, ESkillId.DMR, typeof(MarksmanRifle), factors[4]);
 
-        this.Throwing = new Skill(
+        Throwing = new Skill(
             this,
             ESkillId.Throwing,
             ESkillClass.Combat,
-            new[] { this.ThrowAction.Factor(this.Settings.Throwing.ThrowAction) },
+            new[] { ThrowAction.Factor(Settings.Throwing.ThrowAction) },
             new Buff[]
             {
-                this.ThrowingStrengthBuff.PerLevel(0.005f),
-                this.ThrowingEnergyExpenses.PerLevel(0.01f),
-                this.ThrowingEliteBuff,
-                this.ThrowingSpeedBuff.PerLevel(this.Settings.Throwing.AdditiveThrowSpeedPerLevel),
+                ThrowingStrengthBuff.PerLevel(0.005f),
+                ThrowingEnergyExpenses.PerLevel(0.01f),
+                ThrowingEliteBuff,
+                ThrowingSpeedBuff.PerLevel(Settings.Throwing.AdditiveThrowSpeedPerLevel),
             }
         );
-        this.RecoilControl = new Skill(
+        RecoilControl = new Skill(
             this,
             ESkillId.RecoilControl,
             ESkillClass.Combat,
             Array.Empty<SkillAction>(),
-            new Buff[] { this.RecoilControlImprove.PerLevel(this.Settings.RecoilControl.RecoilBonusPerLevel) }
+            new Buff[] { RecoilControlImprove.PerLevel(Settings.RecoilControl.RecoilBonusPerLevel) }
         );
-        this.AimDrills = new Skill(
+        AimDrills = new Skill(
             this,
             ESkillId.AimDrills,
             ESkillClass.Combat,
-            new[] { this.WeaponShotAction.Where(this._003CCreateCombat_003Eb__110_0).Factor(this.Settings.AimDrills.WeaponShotAction) },
-            new Buff[] { this.DrawSpeed.Max(0.5f), this.DrawElite, this.DrawTremor, this.AimingVolumeReduction.Max(0.5f) }
+            new[] { WeaponShotAction.Where(_003CCreateCombat_003Eb__110_0).Factor(Settings.AimDrills.WeaponShotAction) },
+            new Buff[] { DrawSpeed.Max(0.5f), DrawElite, DrawTremor, AimingVolumeReduction.Max(0.5f) }
         );
-        this.TroubleShooting = new Skill(
+        TroubleShooting = new Skill(
             this,
             ESkillId.TroubleShooting,
             ESkillClass.Combat,
-            new[] { this.WeaponFixAction.Factor(this.Settings.TroubleShooting.SkillPointsPerMalfFix) },
+            new[] { WeaponFixAction.Factor(Settings.TroubleShooting.SkillPointsPerMalfFix) },
             new Buff[]
             {
-                this.TroubleFixing.PerLevel(this.Settings.TroubleShooting.MalfRepairSpeedBonusPerLevel),
-                this.TroubleFixingExamineMalfElite,
-                this.TroubleFixingDurElite,
-                this.TroubleFixingMagElite,
-                this.TroubleFixingAmmoElite,
+                TroubleFixing.PerLevel(Settings.TroubleShooting.MalfRepairSpeedBonusPerLevel),
+                TroubleFixingExamineMalfElite,
+                TroubleFixingDurElite,
+                TroubleFixingMagElite,
+                TroubleFixingAmmoElite,
             }
         );
     }
@@ -3268,100 +3268,93 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
     {
         // Reimplemented token=0x0600BDD0 nativeRVA=0x916640.
         // Evidence: evidence/skillmanager-completion.json.
-        this.Perception = new Skill(
+        Perception = new Skill(
             this,
             ESkillId.Perception,
             ESkillClass.Mental,
-            new SkillAction[] { this.OnlineAction.Factor(2.5f), this.UniqueLoot.Factor(0.334f) },
-            new Buff[] { this.PerceptionLootDot.PerLevel(0.02f), this.PerceptionEliteNoIdea }
+            new[] { OnlineAction.Factor(2.5f), UniqueLoot.Factor(0.334f) },
+            new Buff[] { PerceptionLootDot.PerLevel(0.02f), PerceptionEliteNoIdea }
         );
 
         var intellectActions = new List<SkillAction>
         {
-            this.ExamineAction.Factor(this.Settings.Intellect.ExamineAction),
-            this
-                .SkillProgress.Where(_003C_003Ec._003C_003E9__133_5 ??= _003C_003Ec._003C_003E9._003CCreateMental_003Eb__133_5)
-                .Factor(this.Settings.Intellect.SkillProgress),
-            this.RepairAction.Factor(this.Settings.Intellect.RepairAction),
+            ExamineAction.Factor(Settings.Intellect.ExamineAction),
+            SkillProgress.Where(_003C_003Ec._003C_003E9__133_5 ??= _003C_003Ec._003C_003E9._003CCreateMental_003Eb__133_5)
+                .Factor(Settings.Intellect.SkillProgress),
+            RepairAction.Factor(Settings.Intellect.RepairAction),
         };
-        GlobalConfiguration.Crafting crafting = this.Settings.Crafting;
+        GlobalConfiguration.Crafting crafting = Settings.Crafting;
         if (crafting.CraftingPointsToIntelligence > 0f)
         {
-            SkillAction craftingProgress = this
-                .SkillProgress.Where(_003C_003Ec._003C_003E9__133_6 ??= _003C_003Ec._003C_003E9._003CCreateMental_003Eb__133_6)
+            SkillAction craftingProgress = SkillProgress.Where(_003C_003Ec._003C_003E9__133_6 ??= _003C_003Ec._003C_003E9._003CCreateMental_003Eb__133_6)
                 .Factor(1f / crafting.CraftingPointsToIntelligence);
             craftingProgress.SimpleCalculation = true;
             intellectActions.Add(craftingProgress);
         }
-        this.Intellect = new Skill(
+        Intellect = new Skill(
             this,
             ESkillId.Intellect,
             ESkillClass.Mental,
             intellectActions.ToArray(),
             new Buff[]
             {
-                this.IntellectEliteAmmoCounter,
-                this.IntellectEliteContainerScope,
-                this.IntellectEliteNaturalLearner,
-                this.IntellectLearningSpeed.PerLevel(0.02f),
-                this.IntellectWeaponMaintance.PerLevel(0.02f),
-                this.IntellectRepairPointsCostReduction.PerLevel(this.Settings.Intellect.RepairPointsCostReduction),
+                IntellectEliteAmmoCounter,
+                IntellectEliteContainerScope,
+                IntellectEliteNaturalLearner,
+                IntellectLearningSpeed.PerLevel(0.02f),
+                IntellectWeaponMaintance.PerLevel(0.02f),
+                IntellectRepairPointsCostReduction.PerLevel(Settings.Intellect.RepairPointsCostReduction),
             }
         );
 
-        this.Attention = new Skill(
+        Attention = new Skill(
             this,
             ESkillId.Attention,
             ESkillClass.Mental,
-            new SkillAction[]
+            new[]
             {
-                this.ExamineWithInstruction.Factor(this.Settings.Attention.ExamineWithInstruction),
-                this
-                    .FindAction.Where(_003C_003Ec._003C_003E9__133_0 ??= _003C_003Ec._003C_003E9._003CCreateMental_003Eb__133_0)
-                    .Factor(this.Settings.Attention.FindActionTrue),
-                this
-                    .FindAction.Where(_003C_003Ec._003C_003E9__133_1 ??= _003C_003Ec._003C_003E9._003CCreateMental_003Eb__133_1)
-                    .Factor(this.Settings.Attention.FindActionFalse),
+                ExamineWithInstruction.Factor(Settings.Attention.ExamineWithInstruction),
+                FindAction.Where(_003C_003Ec._003C_003E9__133_0 ??= _003C_003Ec._003C_003E9._003CCreateMental_003Eb__133_0)
+                    .Factor(Settings.Attention.FindActionTrue),
+                FindAction.Where(_003C_003Ec._003C_003E9__133_1 ??= _003C_003Ec._003C_003E9._003CCreateMental_003Eb__133_1)
+                    .Factor(Settings.Attention.FindActionFalse),
             },
             new Buff[]
             {
-                this.AttentionEliteExtraLootExp,
-                this.AttentionEliteLuckySearch.Elite(0.5f).PerLevel(0f),
-                this.AttentionLootSpeed.PerLevel(0.02f),
-                this.AttentionExamine.PerLevel(0.02f),
+                AttentionEliteExtraLootExp,
+                AttentionEliteLuckySearch.Elite(0.5f).PerLevel(0f),
+                AttentionLootSpeed.PerLevel(0.02f),
+                AttentionExamine.PerLevel(0.02f),
             }
         );
 
-        this.Charisma = new Skill(
+        Charisma = new Skill(
             this,
             ESkillId.Charisma,
             ESkillClass.Mental,
-            new SkillAction[]
+            new[]
             {
-                this
-                    .SkillProgress.Where(_003C_003Ec._003C_003E9__133_2 ??= _003C_003Ec._003C_003E9._003CCreateMental_003Eb__133_2)
-                    .Factor(this.Settings.Charisma.SkillProgressInt),
-                this
-                    .SkillProgress.Where(_003C_003Ec._003C_003E9__133_3 ??= _003C_003Ec._003C_003E9._003CCreateMental_003Eb__133_3)
-                    .Factor(this.Settings.Charisma.SkillProgressAtn),
-                this
-                    .SkillProgress.Where(_003C_003Ec._003C_003E9__133_4 ??= _003C_003Ec._003C_003E9._003CCreateMental_003Eb__133_4)
-                    .Factor(this.Settings.Charisma.SkillProgressPer),
+                SkillProgress.Where(_003C_003Ec._003C_003E9__133_2 ??= _003C_003Ec._003C_003E9._003CCreateMental_003Eb__133_2)
+                    .Factor(Settings.Charisma.SkillProgressInt),
+                SkillProgress.Where(_003C_003Ec._003C_003E9__133_3 ??= _003C_003Ec._003C_003E9._003CCreateMental_003Eb__133_3)
+                    .Factor(Settings.Charisma.SkillProgressAtn),
+                SkillProgress.Where(_003C_003Ec._003C_003E9__133_4 ??= _003C_003Ec._003C_003E9._003CCreateMental_003Eb__133_4)
+                    .Factor(Settings.Charisma.SkillProgressPer),
             },
             new Buff[]
             {
-                this.CharismaDailyQuestsRerollDiscount.PerLevel(
-                    this.Settings.Charisma.BonusSettings.LevelBonusSettings.RepeatableQuestChangeDiscount
+                CharismaDailyQuestsRerollDiscount.PerLevel(
+                    Settings.Charisma.BonusSettings.LevelBonusSettings.RepeatableQuestChangeDiscount
                 ),
-                this.CharismaHealingDiscount.PerLevel(this.Settings.Charisma.BonusSettings.LevelBonusSettings.HealthRestoreDiscount),
-                this.CharismaInsuranceDiscount.PerLevel(this.Settings.Charisma.BonusSettings.LevelBonusSettings.InsuranceDiscount),
-                this.CharismaExfiltrationDiscount.PerLevel(this.Settings.Charisma.BonusSettings.LevelBonusSettings.PaidExitDiscount),
-                this.CharismaEliteScavCaseDiscount.Elite(this.Settings.Charisma.BonusSettings.EliteBonusSettings.ScavCaseDiscount),
-                this.CharismaEliteFenceRepPenaltyReduction.Elite(
-                    this.Settings.Charisma.BonusSettings.EliteBonusSettings.FenceStandingLossDiscount
+                CharismaHealingDiscount.PerLevel(Settings.Charisma.BonusSettings.LevelBonusSettings.HealthRestoreDiscount),
+                CharismaInsuranceDiscount.PerLevel(Settings.Charisma.BonusSettings.LevelBonusSettings.InsuranceDiscount),
+                CharismaExfiltrationDiscount.PerLevel(Settings.Charisma.BonusSettings.LevelBonusSettings.PaidExitDiscount),
+                CharismaEliteScavCaseDiscount.Elite(Settings.Charisma.BonusSettings.EliteBonusSettings.ScavCaseDiscount),
+                CharismaEliteFenceRepPenaltyReduction.Elite(
+                    Settings.Charisma.BonusSettings.EliteBonusSettings.FenceStandingLossDiscount
                 ),
-                this.CharismaEliteAdditionalDailyQuests.Elite(
-                    this.Settings.Charisma.BonusSettings.EliteBonusSettings.RepeatableQuestExtraCount
+                CharismaEliteAdditionalDailyQuests.Elite(
+                    Settings.Charisma.BonusSettings.EliteBonusSettings.RepeatableQuestExtraCount
                 ),
             }
         );
@@ -3374,143 +3367,140 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         // Reimplemented token=0x0600BDD1 nativeRVA=0x9182E0.
         // Evidence: evidence/skillmanager-completion.json.
         var display = new _003C_003Ec__DisplayClass140_0 { _003C_003E4__this = this };
-        this.Endurance = new Skill(
+        Endurance = new Skill(
             this,
             ESkillId.Endurance,
             ESkillClass.Physical,
-            new SkillAction[]
+            new[]
             {
-                this.SprintAction.Factor(display._003CCreatePhysical_003Eb__0),
-                this.MovementAction.Factor(display._003CCreatePhysical_003Eb__1),
+                SprintAction.Factor(display._003CCreatePhysical_003Eb__0),
+                MovementAction.Factor(display._003CCreatePhysical_003Eb__1),
             },
             new Buff[]
             {
-                this.EnduranceBuffEnduranceInc.Max(0.5f).Elite(0.7f),
-                this.EnduranceHands.PerLevel(0f).Elite(0.5f),
-                this.EnduranceBuffJumpCostRed.Max(0.3f),
-                this.EnduranceBuffBreathTimeInc.Max(1f),
-                this.EnduranceBuffRestoration.Max(0.5f).Elite(0.75f),
-                this.EnduranceBreathElite.PerLevel(0f).Elite(1f),
+                EnduranceBuffEnduranceInc.Max(0.5f).Elite(0.7f),
+                EnduranceHands.PerLevel(0f).Elite(0.5f),
+                EnduranceBuffJumpCostRed.Max(0.3f),
+                EnduranceBuffBreathTimeInc.Max(1f),
+                EnduranceBuffRestoration.Max(0.5f).Elite(0.75f),
+                EnduranceBreathElite.PerLevel(0f).Elite(1f),
             }
         );
 
-        this.Strength = new Skill(
+        Strength = new Skill(
             this,
             ESkillId.Strength,
             ESkillClass.Physical,
-            new SkillAction[]
+            new[]
             {
-                this.SprintAction.Factor(display._003CCreatePhysical_003Eb__2),
-                this.MovementAction.Factor(display._003CCreatePhysical_003Eb__3),
-                this.PushUp.Factor(display._003CCreatePhysical_003Eb__4),
-                this.FistfightAction.Factor(0.2f),
-                this.ThrowAction.Factor(0.2f),
+                SprintAction.Factor(display._003CCreatePhysical_003Eb__2),
+                MovementAction.Factor(display._003CCreatePhysical_003Eb__3),
+                PushUp.Factor(display._003CCreatePhysical_003Eb__4),
+                FistfightAction.Factor(0.2f),
+                ThrowAction.Factor(0.2f),
             },
             new Buff[]
             {
-                this.StrengthBuffJumpHeightInc.Max(0.2f),
-                this.StrengthBuffLiftWeightInc.Max(0.3f),
-                this.StrengthBuffMeleePowerInc.Max(0.3f),
-                this.StrengthBuffSprintSpeedInc.Max(0.2f),
-                this.StrengthBuffThrowDistanceInc.Max(0.2f),
-                this.StrengthBuffAimFatigue.Max(0.2f),
-                this.StrengthBuffElite,
-                this.StrengthBuffMeleeCrits.PerLevel(0f).Elite(0.5f),
+                StrengthBuffJumpHeightInc.Max(0.2f),
+                StrengthBuffLiftWeightInc.Max(0.3f),
+                StrengthBuffMeleePowerInc.Max(0.3f),
+                StrengthBuffSprintSpeedInc.Max(0.2f),
+                StrengthBuffThrowDistanceInc.Max(0.2f),
+                StrengthBuffAimFatigue.Max(0.2f),
+                StrengthBuffElite,
+                StrengthBuffMeleeCrits.PerLevel(0f).Elite(0.5f),
             }
         );
 
-        this.Vitality = new Skill(
+        Vitality = new Skill(
             this,
             ESkillId.Vitality,
             ESkillClass.Physical,
-            new SkillAction[]
+            new[]
             {
-                this.DamageTakenAction.Factor(this.Settings.Vitality.DamageTakenAction),
-                this
-                    .HealthNegativeEffect.Where(_003C_003Ec._003C_003E9__140_5 ??= _003C_003Ec._003C_003E9._003CCreatePhysical_003Eb__140_5)
-                    .Factor(this.Settings.Vitality.HealthNegativeEffect),
+                DamageTakenAction.Factor(Settings.Vitality.DamageTakenAction),
+                HealthNegativeEffect.Where(_003C_003Ec._003C_003E9__140_5 ??= _003C_003Ec._003C_003E9._003CCreatePhysical_003Eb__140_5)
+                    .Factor(Settings.Vitality.HealthNegativeEffect),
             },
             new Buff[]
             {
-                this.VitalityBuffBleedChanceRed.PerLevel(0.012f),
-                this.VitalityBuffSurviobilityInc.PerLevel(0.004f),
-                this.VitalityBuffRegeneration,
-                this.VitalityBuffBleedStop,
+                VitalityBuffBleedChanceRed.PerLevel(0.012f),
+                VitalityBuffSurviobilityInc.PerLevel(0.004f),
+                VitalityBuffRegeneration,
+                VitalityBuffBleedStop,
             }
         );
 
         display.skillsRelatedToHealth = new[] { ESkillId.Strength, ESkillId.Endurance, ESkillId.Vitality };
-        this.Health = new Skill(
+        Health = new Skill(
             this,
             ESkillId.Health,
             ESkillClass.Physical,
-            new SkillAction[] { this.SkillProgress.Where(display._003CCreatePhysical_003Eb__6).Factor(this.Settings.Health.SkillProgress) },
+            new[] { SkillProgress.Where(display._003CCreatePhysical_003Eb__6).Factor(Settings.Health.SkillProgress) },
             new Buff[]
             {
-                this.HealthBreakChanceRed.PerLevel(0.012f),
-                this.HealthEnergy.PerLevel(0.006f),
-                this.HealthHydration.PerLevel(0.006f),
-                this.HealthEliteAbsorbDamage,
+                HealthBreakChanceRed.PerLevel(0.012f),
+                HealthEnergy.PerLevel(0.006f),
+                HealthHydration.PerLevel(0.006f),
+                HealthEliteAbsorbDamage,
             }
         );
 
-        SkillAction hydration = this.HydrationChanged.Where(
+        SkillAction hydration = HydrationChanged.Where(
             _003C_003Ec._003C_003E9__140_7 ??= _003C_003Ec._003C_003E9._003CCreatePhysical_003Eb__140_7
         );
-        SkillAction energy = this.EnergyChanged.Where(
+        SkillAction energy = EnergyChanged.Where(
             _003C_003Ec._003C_003E9__140_8 ??= _003C_003Ec._003C_003E9._003CCreatePhysical_003Eb__140_8
         );
-        this.Metabolism = new Skill(
+        Metabolism = new Skill(
             this,
             ESkillId.Metabolism,
             ESkillClass.Physical,
-            new SkillAction[]
+            new[]
             {
-                hydration.Factor(this.Settings.Metabolism.HydrationRecoveryRate),
-                energy.Factor(this.Settings.Metabolism.EnergyRecoveryRate),
+                hydration.Factor(Settings.Metabolism.HydrationRecoveryRate),
+                energy.Factor(Settings.Metabolism.EnergyRecoveryRate),
             },
             new Buff[]
             {
-                this.MetabolismEliteBuffNoDyhydration,
-                this.MetabolismRatioPlus.PerLevel(0.01f),
-                this.MetabolismMiscDebuffTime.PerLevel(0.01f),
+                MetabolismEliteBuffNoDyhydration,
+                MetabolismRatioPlus.PerLevel(0.01f),
+                MetabolismMiscDebuffTime.PerLevel(0.01f),
             }
         );
 
-        this.StressResistance = new Skill(
+        StressResistance = new Skill(
             this,
             ESkillId.StressResistance,
             ESkillClass.Physical,
-            new SkillAction[]
+            new[]
             {
-                this
-                    .HealthNegativeEffect.Where(_003C_003Ec._003C_003E9__140_9 ??= _003C_003Ec._003C_003E9._003CCreatePhysical_003Eb__140_9)
-                    .Factor(this.Settings.StressResistance.HealthNegativeEffect),
-                this.LowHPDuration.Factor(this.Settings.StressResistance.LowHPDuration),
+                HealthNegativeEffect.Where(_003C_003Ec._003C_003E9__140_9 ??= _003C_003Ec._003C_003E9._003CCreatePhysical_003Eb__140_9)
+                    .Factor(Settings.StressResistance.HealthNegativeEffect),
+                LowHPDuration.Factor(Settings.StressResistance.LowHPDuration),
             },
-            new Buff[] { this.StressPain.PerLevel(0.01f), this.StressTremor.PerLevel(0.012f), this.StressBerserk }
+            new Buff[] { StressPain.PerLevel(0.01f), StressTremor.PerLevel(0.012f), StressBerserk }
         );
 
-        this.Immunity = new Skill(
+        Immunity = new Skill(
             this,
             ESkillId.Immunity,
             ESkillClass.Physical,
-            new SkillAction[]
+            new[]
             {
-                this
-                    .HealthNegativeEffect.Where(
+                HealthNegativeEffect.Where(
                         _003C_003Ec._003C_003E9__140_10 ??= _003C_003Ec._003C_003E9._003CCreatePhysical_003Eb__140_10
                     )
-                    .Factor(this.Settings.Immunity.HealthNegativeEffect),
-                this.StimulatorNegativeBuff.Factor(this.Settings.Immunity.StimulatorNegativeBuff),
+                    .Factor(Settings.Immunity.HealthNegativeEffect),
+                StimulatorNegativeBuff.Factor(Settings.Immunity.StimulatorNegativeBuff),
             },
             new Buff[]
             {
-                this.ImmunityMiscEffects.PerLevel(0.01f),
-                this.ImmunityPoisonBuff.PerLevel(0.01f),
-                this.ImmunityPainKiller.PerLevel(0.006f),
-                this.ImmunityAvoidPoisonChance.Default(0f).Elite(0.9f),
-                this.ImmunityAvoidMiscEffectsChance.Default(0f).Elite(0.9f),
+                ImmunityMiscEffects.PerLevel(0.01f),
+                ImmunityPoisonBuff.PerLevel(0.01f),
+                ImmunityPainKiller.PerLevel(0.006f),
+                ImmunityAvoidPoisonChance.Default(0f).Elite(0.9f),
+                ImmunityAvoidMiscEffectsChance.Default(0f).Elite(0.9f),
             }
         );
     }
@@ -3521,110 +3511,107 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
     {
         // Reimplemented token=0x0600BDD2 nativeRVA=0x91A670.
         // Evidence: evidence/skillmanager-completion.json.
-        SkillAction craftTimer = this.HideoutCraftTimerAction.Factor(this._003CCreatePractical_003Eb__188_0);
-        GlobalConfiguration.Crafting crafting = this.Settings.Crafting;
-        this.Crafting = new ClientAuthorizedSkill(
+        SkillAction craftTimer = HideoutCraftTimerAction.Factor(_003CCreatePractical_003Eb__188_0);
+        GlobalConfiguration.Crafting crafting = Settings.Crafting;
+        Crafting = new ClientAuthorizedSkill(
             this,
             ESkillId.Crafting,
             ESkillClass.Practical,
-            new SkillAction[]
+            new[]
             {
                 craftTimer,
-                this.UniqueCrafting.Factor(crafting.PointsPerUniqueCraftCycle / crafting.UniqueCraftsPerCycle),
+                UniqueCrafting.Factor(crafting.PointsPerUniqueCraftCycle / crafting.UniqueCraftsPerCycle),
             },
             new Buff[]
             {
-                this.SingleCraftTimeReduce.PerLevel(this.Settings.Crafting.CraftTimeReductionPerLevel / 100f),
-                this.ContinueCraftTimeReduce.PerLevel(this.Settings.Crafting.ProductionTimeReductionPerLevel / 100f),
-                this.EliteCrafting,
+                SingleCraftTimeReduce.PerLevel(Settings.Crafting.CraftTimeReductionPerLevel / 100f),
+                ContinueCraftTimeReduce.PerLevel(Settings.Crafting.ProductionTimeReductionPerLevel / 100f),
+                EliteCrafting,
             }
         );
 
         var hideoutActions = new List<SkillAction>
         {
-            this.HideoutCompleteCraftAction.Factor(this.Settings.HideoutManagement.SkillPointsPerCraft),
-            this.HideoutZoneUpgradeAction.Factor(this.Settings.HideoutManagement.SkillPointsPerAreaUpgrade),
+            HideoutCompleteCraftAction.Factor(Settings.HideoutManagement.SkillPointsPerCraft),
+            HideoutZoneUpgradeAction.Factor(Settings.HideoutManagement.SkillPointsPerAreaUpgrade),
         };
-        foreach (var (area, pointsRate) in this.Settings.HideoutManagement.SkillPointsRate)
+        foreach (var (area, pointsRate) in Settings.HideoutManagement.SkillPointsRate)
         {
             var display = new _003C_003Ec__DisplayClass188_0 { _003C_003E4__this = this, pointsRate = pointsRate };
             var consumption = new SkillDependency<(float, bool)>();
             // Factor subscribes a derived action. Both collections retain the original dependency.
             consumption.Factor(display._003CCreatePractical_003Eb__7);
-            this.ConsumptionActions.Add(area, consumption);
+            ConsumptionActions.Add(area, consumption);
             hideoutActions.Add(consumption);
         }
-        this.HideoutManagement = new ClientAuthorizedSkill(
+        HideoutManagement = new ClientAuthorizedSkill(
             this,
             ESkillId.HideoutManagement,
             ESkillClass.Practical,
             hideoutActions.ToArray(),
             new Buff[]
             {
-                this.HideoutExtraSlots,
-                this.ZoneBonusBoost.PerLevel((float)this.Settings.HideoutManagement.SkillBoostPercent),
-                this.HideoutResourceConsumption.PerLevel(this.Settings.HideoutManagement.ConsumptionReductionPerLevel / 100f),
+                HideoutExtraSlots,
+                ZoneBonusBoost.PerLevel((float)Settings.HideoutManagement.SkillBoostPercent),
+                HideoutResourceConsumption.PerLevel(Settings.HideoutManagement.ConsumptionReductionPerLevel / 100f),
             }
         );
 
-        this.CovertMovement = new Skill(
+        CovertMovement = new Skill(
             this,
             ESkillId.CovertMovement,
             ESkillClass.Practical,
-            new SkillAction[] { this.MovementAction.Factor(this._003CCreatePractical_003Eb__188_1) },
+            new[] { MovementAction.Factor(_003CCreatePractical_003Eb__188_1) },
             new Buff[]
             {
-                this.CovertMovementSoftSurfaceReduction.PerLevel(0.012f),
-                this.CovertMovementHardSurfaceReduction.PerLevel(0.006f).Elite(0.6f),
-                this.CovertMovementElite,
-                this.CovertMovementSpeed.Custom(
+                CovertMovementSoftSurfaceReduction.PerLevel(0.012f),
+                CovertMovementHardSurfaceReduction.PerLevel(0.006f).Elite(0.6f),
+                CovertMovementElite,
+                CovertMovementSpeed.Custom(
                     _003C_003Ec._003C_003E9__188_2 ??= _003C_003Ec._003C_003E9._003CCreatePractical_003Eb__188_2
                 ),
-                this.CovertMovementEquipment.PerLevel(0.012f),
+                CovertMovementEquipment.PerLevel(0.012f),
             }
         );
 
-        this.Surgery = new Skill(
+        Surgery = new Skill(
             this,
             ESkillId.Surgery,
             ESkillClass.Practical,
-            new SkillAction[]
+            new[]
             {
-                this.SurgeryAction.Factor(this.Settings.Surgery.SurgeryAction),
-                this
-                    .SkillProgress.Where(_003C_003Ec._003C_003E9__188_3 ??= _003C_003Ec._003C_003E9._003CCreatePractical_003Eb__188_3)
-                    .Factor(this.Settings.Surgery.SkillProgress),
+                SurgeryAction.Factor(Settings.Surgery.SurgeryAction),
+                SkillProgress.Where(_003C_003Ec._003C_003E9__188_3 ??= _003C_003Ec._003C_003E9._003CCreatePractical_003Eb__188_3)
+                    .Factor(Settings.Surgery.SkillProgress),
             },
-            new Buff[] { this.SurgerySpeed.Max(0.2f).Elite(0.4f), this.SurgeryReducePenalty.PerLevel(0.01f).Elite(1f) }
+            new Buff[] { SurgerySpeed.Max(0.2f).Elite(0.4f), SurgeryReducePenalty.PerLevel(0.01f).Elite(1f) }
         );
 
-        this.Search = new Skill(
+        Search = new Skill(
             this,
             ESkillId.Search,
             ESkillClass.Practical,
-            new SkillAction[]
+            new[]
             {
-                this.SearchAction.Factor(this.Settings.Search.SearchAction),
-                this
-                    .FindAction.Where(_003C_003Ec._003C_003E9__188_4 ??= _003C_003Ec._003C_003E9._003CCreatePractical_003Eb__188_4)
-                    .Factor(this.Settings.Search.FindAction),
+                SearchAction.Factor(Settings.Search.SearchAction),
+                FindAction.Where(_003C_003Ec._003C_003E9__188_4 ??= _003C_003Ec._003C_003E9._003CCreatePractical_003Eb__188_4)
+                    .Factor(Settings.Search.FindAction),
             },
-            new Buff[] { this.SearchDouble, this.SearchBuffSpeed.PerLevel(0.01f) }
+            new Buff[] { SearchDouble, SearchBuffSpeed.PerLevel(0.01f) }
         );
 
-        this.Sniping = new Skill(
+        Sniping = new Skill(
             this,
             ESkillId.Sniping,
             ESkillClass.Practical,
-            new SkillAction[]
+            new[]
             {
-                this
-                    .KillAction.Where(_003C_003Ec._003C_003E9__188_5 ??= _003C_003Ec._003C_003E9._003CCreatePractical_003Eb__188_5)
+                KillAction.Where(_003C_003Ec._003C_003E9__188_5 ??= _003C_003Ec._003C_003E9._003CCreatePractical_003Eb__188_5)
                     .Factor(1f),
             },
             Array.Empty<Buff>()
         );
-        this.ProneMovement = new Skill(
+        ProneMovement = new Skill(
             this,
             ESkillId.ProneMovement,
             ESkillClass.Practical,
@@ -3632,87 +3619,87 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             Array.Empty<Buff>()
         );
 
-        this.LightVests = new Skill(
+        LightVests = new Skill(
             this,
             ESkillId.LightVests,
             ESkillClass.Practical,
-            new SkillAction[] { this.LightArmorDamageTakenAction.Factor(0.05f) },
+            new[] { LightArmorDamageTakenAction.Factor(0.05f) },
             new Buff[]
             {
-                this.LightVestMoveSpeedPenaltyReduction.PerLevel(this.Settings.LightVests.MoveSpeedPenaltyReductionLVestsReducePerLevel),
-                this.LightVestMeleeWeaponDamageReduction.PerLevel(this.Settings.LightVests.MeleeDamageLVestsReducePerLevel),
-                this.LightVestRepairDegradationReduction.PerLevel(this.Settings.LightVests.WearAmountRepairLVestsReducePerLevel),
-                this.LightVestBleedingProtection,
-                this.LightVestDeteriorationChanceOnRepairReduce,
+                LightVestMoveSpeedPenaltyReduction.PerLevel(Settings.LightVests.MoveSpeedPenaltyReductionLVestsReducePerLevel),
+                LightVestMeleeWeaponDamageReduction.PerLevel(Settings.LightVests.MeleeDamageLVestsReducePerLevel),
+                LightVestRepairDegradationReduction.PerLevel(Settings.LightVests.WearAmountRepairLVestsReducePerLevel),
+                LightVestBleedingProtection,
+                LightVestDeteriorationChanceOnRepairReduce,
             }
         );
-        this.HeavyVests = new Skill(
+        HeavyVests = new Skill(
             this,
             ESkillId.HeavyVests,
             ESkillClass.Practical,
-            new SkillAction[] { this.HeavyArmorDamageTakenAction.Factor(0.025f) },
+            new[] { HeavyArmorDamageTakenAction.Factor(0.025f) },
             new Buff[]
             {
-                this.HeavyVestMoveSpeedPenaltyReduction.PerLevel(this.Settings.HeavyVests.MoveSpeedPenaltyReductionHVestsReducePerLevel),
-                this.HeavyVestBluntThroughputDamageReduction.PerLevel(this.Settings.HeavyVests.BluntThroughputDamageHVestsReducePerLevel),
-                this.HeavyVestRepairDegradationReduction.PerLevel(this.Settings.HeavyVests.WearAmountRepairHVestsReducePerLevel),
-                this.HeavyVestNoBodyDamageDeflectChance,
-                this.HeavyVestDeteriorationChanceOnRepairReduce,
+                HeavyVestMoveSpeedPenaltyReduction.PerLevel(Settings.HeavyVests.MoveSpeedPenaltyReductionHVestsReducePerLevel),
+                HeavyVestBluntThroughputDamageReduction.PerLevel(Settings.HeavyVests.BluntThroughputDamageHVestsReducePerLevel),
+                HeavyVestRepairDegradationReduction.PerLevel(Settings.HeavyVests.WearAmountRepairHVestsReducePerLevel),
+                HeavyVestNoBodyDamageDeflectChance,
+                HeavyVestDeteriorationChanceOnRepairReduce,
             }
         );
 
-        this.WeaponModding = new Skill(
+        WeaponModding = new Skill(
             this,
             ESkillId.WeaponModding,
             ESkillClass.Practical,
             Array.Empty<SkillAction>(),
             Array.Empty<Buff>()
         );
-        this.AdvancedModding = new Skill(
+        AdvancedModding = new Skill(
             this,
             ESkillId.AdvancedModding,
             ESkillClass.Practical,
             Array.Empty<SkillAction>(),
             Array.Empty<Buff>()
         );
-        this.Lockpicking = new Skill(this, ESkillId.Lockpicking, ESkillClass.Practical, Array.Empty<SkillAction>(), Array.Empty<Buff>());
-        this.WeaponTreatment = new ClientAuthorizedSkill(
+        Lockpicking = new Skill(this, ESkillId.Lockpicking, ESkillClass.Practical, Array.Empty<SkillAction>(), Array.Empty<Buff>());
+        WeaponTreatment = new ClientAuthorizedSkill(
             this,
             ESkillId.WeaponTreatment,
             ESkillClass.Practical,
-            new SkillAction[] { this.WeaponRepairedAction.Factor(this.Settings.WeaponTreatment.SkillPointsPerRepair) },
+            new[] { WeaponRepairedAction.Factor(Settings.WeaponTreatment.SkillPointsPerRepair) },
             new Buff[]
             {
-                this.WeaponDurabilityLosOnShotReduce.PerLevel(this.Settings.WeaponTreatment.DurabilityLossReducePerLevel),
-                this.WearAmountRepairGunsReducePerLevel.PerLevel(this.Settings.WeaponTreatment.WearAmountRepairGunsReducePerLevel),
-                this.WearChanceRepairGunsReduceEliteLevel,
+                WeaponDurabilityLosOnShotReduce.PerLevel(Settings.WeaponTreatment.DurabilityLossReducePerLevel),
+                WearAmountRepairGunsReducePerLevel.PerLevel(Settings.WeaponTreatment.WearAmountRepairGunsReducePerLevel),
+                WearChanceRepairGunsReduceEliteLevel,
             }
         );
 
-        this.MagDrills = new Skill(
+        MagDrills = new Skill(
             this,
             ESkillId.MagDrills,
             ESkillClass.Practical,
-            new SkillAction[]
+            new[]
             {
-                this.RaidLoadedAmmoAction.Factor(this.Settings.MagDrills.RaidLoadedAmmoAction),
-                this.RaidUnloadedAmmoAction.Factor(this.Settings.MagDrills.RaidUnloadedAmmoAction),
-                this.MagazineCheckAction.Factor(this.Settings.MagDrills.MagazineCheckAction),
+                RaidLoadedAmmoAction.Factor(Settings.MagDrills.RaidLoadedAmmoAction),
+                RaidUnloadedAmmoAction.Factor(Settings.MagDrills.RaidUnloadedAmmoAction),
+                MagazineCheckAction.Factor(Settings.MagDrills.MagazineCheckAction),
             },
             new Buff[]
             {
-                this.MagDrillsLoadSpeed.PerLevel(0.6f),
-                this.MagDrillsUnloadSpeed.PerLevel(0.6f),
-                this.MagDrillsInventoryCheckSpeed.PerLevel(0.8f),
-                this.MagDrillsInventoryCheckAccuracy.Custom(
+                MagDrillsLoadSpeed.PerLevel(0.6f),
+                MagDrillsUnloadSpeed.PerLevel(0.6f),
+                MagDrillsInventoryCheckSpeed.PerLevel(0.8f),
+                MagDrillsInventoryCheckAccuracy.Custom(
                     _003C_003Ec._003C_003E9__188_6 ??= _003C_003Ec._003C_003E9._003CCreatePractical_003Eb__188_6
                 ),
-                this.MagDrillsInstantCheck,
-                this.MagDrillsLoadProgression,
+                MagDrillsInstantCheck,
+                MagDrillsLoadProgression,
             }
         );
-        this.Freetrading = new Skill(this, ESkillId.Freetrading, ESkillClass.Practical, Array.Empty<SkillAction>(), Array.Empty<Buff>());
-        this.Barter = new Skill(this, ESkillId.Barter, ESkillClass.Practical, Array.Empty<SkillAction>(), Array.Empty<Buff>());
+        Freetrading = new Skill(this, ESkillId.Freetrading, ESkillClass.Practical, Array.Empty<SkillAction>(), Array.Empty<Buff>());
+        Barter = new Skill(this, ESkillId.Barter, ESkillClass.Practical, Array.Empty<SkillAction>(), Array.Empty<Buff>());
     }
 
     [Token(Token = "0x600BDD3")]
@@ -3721,24 +3708,24 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
     {
         // Reimplemented token=0x0600BDD3 nativeRVA=0x91D220.
         // Evidence: evidence/skillmanager-completion.json.
-        this.BearAssaultoperations = new Skill(
+        BearAssaultoperations = new Skill(
             this,
             ESkillId.BearAssaultoperations,
             ESkillClass.Special,
             Array.Empty<SkillAction>(),
             Array.Empty<Buff>()
         );
-        this.BearAuthority = new Skill(this, ESkillId.BearAuthority, ESkillClass.Special, Array.Empty<SkillAction>(), Array.Empty<Buff>());
-        this.BearAksystems = new Skill(this, ESkillId.BearAksystems, ESkillClass.Special, Array.Empty<SkillAction>(), Array.Empty<Buff>());
-        this.BearHeavycaliber = new Skill(
+        BearAuthority = new Skill(this, ESkillId.BearAuthority, ESkillClass.Special, Array.Empty<SkillAction>(), Array.Empty<Buff>());
+        BearAksystems = new Skill(this, ESkillId.BearAksystems, ESkillClass.Special, Array.Empty<SkillAction>(), Array.Empty<Buff>());
+        BearHeavycaliber = new Skill(
             this,
             ESkillId.BearHeavycaliber,
             ESkillClass.Special,
             Array.Empty<SkillAction>(),
             Array.Empty<Buff>()
         );
-        this.BearRawpower = new Skill(this, ESkillId.BearRawpower, ESkillClass.Special, Array.Empty<SkillAction>(), Array.Empty<Buff>());
-        return new[] { this.BearAssaultoperations, this.BearAuthority, this.BearAksystems, this.BearHeavycaliber, this.BearRawpower };
+        BearRawpower = new Skill(this, ESkillId.BearRawpower, ESkillClass.Special, Array.Empty<SkillAction>(), Array.Empty<Buff>());
+        return new[] { BearAssaultoperations, BearAuthority, BearAksystems, BearHeavycaliber, BearRawpower };
     }
 
     [Token(Token = "0x600BDD4")]
@@ -3747,30 +3734,30 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
     {
         // Reimplemented token=0x0600BDD4 nativeRVA=0x91D930.
         // Evidence: evidence/skillmanager-completion.json.
-        this.UsecArsystems = new Skill(this, ESkillId.UsecArsystems, ESkillClass.Special, Array.Empty<SkillAction>(), Array.Empty<Buff>());
-        this.UsecDeepweaponmodding = new Skill(
+        UsecArsystems = new Skill(this, ESkillId.UsecArsystems, ESkillClass.Special, Array.Empty<SkillAction>(), Array.Empty<Buff>());
+        UsecDeepweaponmodding = new Skill(
             this,
             ESkillId.UsecDeepweaponmodding,
             ESkillClass.Special,
             Array.Empty<SkillAction>(),
             Array.Empty<Buff>()
         );
-        this.UsecLongrangeoptics = new Skill(
+        UsecLongrangeoptics = new Skill(
             this,
             ESkillId.UsecLongrangeoptics,
             ESkillClass.Special,
             Array.Empty<SkillAction>(),
             Array.Empty<Buff>()
         );
-        this.UsecNegotiations = new Skill(
+        UsecNegotiations = new Skill(
             this,
             ESkillId.UsecNegotiations,
             ESkillClass.Special,
             Array.Empty<SkillAction>(),
             Array.Empty<Buff>()
         );
-        this.UsecTactics = new Skill(this, ESkillId.UsecTactics, ESkillClass.Special, Array.Empty<SkillAction>(), Array.Empty<Buff>());
-        return new[] { this.UsecArsystems, this.UsecDeepweaponmodding, this.UsecLongrangeoptics, this.UsecNegotiations, this.UsecTactics };
+        UsecTactics = new Skill(this, ESkillId.UsecTactics, ESkillClass.Special, Array.Empty<SkillAction>(), Array.Empty<Buff>());
+        return new[] { UsecArsystems, UsecDeepweaponmodding, UsecLongrangeoptics, UsecNegotiations, UsecTactics };
     }
 
     [Token(Token = "0x600BDD5")]
@@ -3779,19 +3766,19 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
     {
         // Reimplemented token=0x0600BDD5 nativeRVA=0x91E040.
         // Evidence: evidence/skillmanager-completion.json.
-        this.BotReload = new Skill(
+        BotReload = new Skill(
             this,
             ESkillId.BotReload,
             ESkillClass.Special,
             Array.Empty<SkillAction>(),
-            new Buff[] { this.BotReloadSpeed.PerLevel(0.1f) }
+            new Buff[] { BotReloadSpeed.PerLevel(0.1f) }
         );
-        this.BotSoundGoef = new Skill(
+        BotSoundGoef = new Skill(
             this,
             ESkillId.BotSound,
             ESkillClass.Special,
             Array.Empty<SkillAction>(),
-            new Buff[] { this.BotSoundCoef.PerLevel(0.02f) }
+            new Buff[] { BotSoundCoef.PerLevel(0.02f) }
         );
     }
 
@@ -3804,7 +3791,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         // Evidence: evidence/skillmanager-completion.json.
         foreach (SkillsDescriptor.SkillInfoDescriptor info in descriptor.Common.EmptyIfNull())
         {
-            this.GetSkill(info.Id)?.UpdateFromInfo(info);
+            GetSkill(info.Id)?.UpdateFromInfo(info);
         }
 
         GlobalConfiguration.MasteringGroup[] groups = Singleton<GlobalConfiguration>.Instance.Mastering;
@@ -3812,7 +3799,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             var display = new _003C_003Ec__DisplayClass245_0 { mastering = mastering };
             GlobalConfiguration.MasteringGroup group = groups.FirstOrDefault(display._003C_002Ector_003Eb__0);
-            this.MasterNewWeapon(group, mastering.Progress, mastering.KillCount);
+            MasterNewWeapon(group, mastering.Progress, mastering.KillCount);
         }
     }
 
@@ -3822,288 +3809,288 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
     {
         // Reimplemented token=0x0600BDE2 nativeRVA=0x91F4D0.
         // Evidence: evidence/skillmanager-completion.json.
-        this.WeaponBuffs = new Dictionary<Type, Dictionary<EBuffId, FloatBuff>>();
-        this.WeaponBoolenBuffs = new Dictionary<Type, Dictionary<EBuffId, BooleanBuff>>();
+        WeaponBuffs = new Dictionary<Type, Dictionary<EBuffId, FloatBuff>>();
+        WeaponBoolenBuffs = new Dictionary<Type, Dictionary<EBuffId, BooleanBuff>>();
 
-        this.EnduranceBuffEnduranceInc = new FloatBuff { Id = EBuffId.EnduranceBuffEnduranceInc, BuffType = EBuffType.Switching };
-        this.EnduranceHands = new FloatBuff { Id = EBuffId.EnduranceHands, BuffType = EBuffType.Elite };
-        this.EnduranceBuffJumpCostRed = new FloatBuff { Id = EBuffId.EnduranceBuffJumpCostRed };
-        this.EnduranceBuffBreathTimeInc = new FloatBuff { Id = EBuffId.EnduranceBuffBreathTimeInc };
-        this.EnduranceBuffRestoration = new FloatBuff { Id = EBuffId.EnduranceBuffRestorationTimeRed, BuffType = EBuffType.Plebian };
-        this.EnduranceBreathElite = new FloatBuff { Id = EBuffId.EnduranceBreathElite, BuffType = EBuffType.Elite };
+        EnduranceBuffEnduranceInc = new FloatBuff { Id = EBuffId.EnduranceBuffEnduranceInc, BuffType = EBuffType.Switching };
+        EnduranceHands = new FloatBuff { Id = EBuffId.EnduranceHands, BuffType = EBuffType.Elite };
+        EnduranceBuffJumpCostRed = new FloatBuff { Id = EBuffId.EnduranceBuffJumpCostRed };
+        EnduranceBuffBreathTimeInc = new FloatBuff { Id = EBuffId.EnduranceBuffBreathTimeInc };
+        EnduranceBuffRestoration = new FloatBuff { Id = EBuffId.EnduranceBuffRestorationTimeRed, BuffType = EBuffType.Plebian };
+        EnduranceBreathElite = new FloatBuff { Id = EBuffId.EnduranceBreathElite, BuffType = EBuffType.Elite };
 
-        this.StrengthBuffLiftWeightInc = new FloatBuff { Id = EBuffId.StrengthBuffLiftWeightInc };
-        this.StrengthBuffSprintSpeedInc = new FloatBuff { Id = EBuffId.StrengthBuffSprintSpeedInc };
-        this.StrengthBuffJumpHeightInc = new FloatBuff { Id = EBuffId.StrengthBuffJumpHeightInc };
-        this.StrengthBuffAimFatigue = new FloatBuff { Id = EBuffId.StrengthBuffAim };
-        this.StrengthBuffThrowDistanceInc = new FloatBuff { Id = EBuffId.StrengthBuffThrowDistanceInc };
-        this.StrengthBuffMeleePowerInc = new FloatBuff { Id = EBuffId.StrengthBuffMeleePowerInc };
-        this.StrengthBuffElite = new BooleanBuff { Id = EBuffId.StrengthBuffElite, BuffType = EBuffType.Elite };
-        this.StrengthBuffMeleeCrits = new FloatBuff { Id = EBuffId.StrengthBuffMeleeCrits, BuffType = EBuffType.Elite };
+        StrengthBuffLiftWeightInc = new FloatBuff { Id = EBuffId.StrengthBuffLiftWeightInc };
+        StrengthBuffSprintSpeedInc = new FloatBuff { Id = EBuffId.StrengthBuffSprintSpeedInc };
+        StrengthBuffJumpHeightInc = new FloatBuff { Id = EBuffId.StrengthBuffJumpHeightInc };
+        StrengthBuffAimFatigue = new FloatBuff { Id = EBuffId.StrengthBuffAim };
+        StrengthBuffThrowDistanceInc = new FloatBuff { Id = EBuffId.StrengthBuffThrowDistanceInc };
+        StrengthBuffMeleePowerInc = new FloatBuff { Id = EBuffId.StrengthBuffMeleePowerInc };
+        StrengthBuffElite = new BooleanBuff { Id = EBuffId.StrengthBuffElite, BuffType = EBuffType.Elite };
+        StrengthBuffMeleeCrits = new FloatBuff { Id = EBuffId.StrengthBuffMeleeCrits, BuffType = EBuffType.Elite };
 
-        this.VitalityBuffBleedChanceRed = new FloatBuff { Id = EBuffId.VitalityBuffBleedChanceRed };
-        this.VitalityBuffSurviobilityInc = new FloatBuff { Id = EBuffId.VitalityBuffSurviobilityInc };
-        this.VitalityBuffRegeneration = new BooleanBuff { Id = EBuffId.VitalityBuffRegeneration, BuffType = EBuffType.Elite };
-        this.VitalityBuffBleedStop = new BooleanBuff { Id = EBuffId.VitalityBuffBleedStop, BuffType = EBuffType.Elite };
+        VitalityBuffBleedChanceRed = new FloatBuff { Id = EBuffId.VitalityBuffBleedChanceRed };
+        VitalityBuffSurviobilityInc = new FloatBuff { Id = EBuffId.VitalityBuffSurviobilityInc };
+        VitalityBuffRegeneration = new BooleanBuff { Id = EBuffId.VitalityBuffRegeneration, BuffType = EBuffType.Elite };
+        VitalityBuffBleedStop = new BooleanBuff { Id = EBuffId.VitalityBuffBleedStop, BuffType = EBuffType.Elite };
 
-        this.HealthBreakChanceRed = new FloatBuff { Id = EBuffId.HealthBreakChanceRed };
-        this.HealthOfflineRegenerationInc = new FloatBuff { Id = EBuffId.HealthOfflineRegenerationInc };
-        this.HealthEnergy = new FloatBuff { Id = EBuffId.HealthEnergy };
-        this.HealthHydration = new FloatBuff { Id = EBuffId.HealthHydration };
-        this.HealthEliteAbsorbDamage = new BooleanBuff { Id = EBuffId.HealthEliteAbsorbDamage, BuffType = EBuffType.Elite };
-        this.HealthElitePosion = new FloatBuff { Id = EBuffId.HealthElitePosion, BuffType = EBuffType.Elite };
+        HealthBreakChanceRed = new FloatBuff { Id = EBuffId.HealthBreakChanceRed };
+        HealthOfflineRegenerationInc = new FloatBuff { Id = EBuffId.HealthOfflineRegenerationInc };
+        HealthEnergy = new FloatBuff { Id = EBuffId.HealthEnergy };
+        HealthHydration = new FloatBuff { Id = EBuffId.HealthHydration };
+        HealthEliteAbsorbDamage = new BooleanBuff { Id = EBuffId.HealthEliteAbsorbDamage, BuffType = EBuffType.Elite };
+        HealthElitePosion = new FloatBuff { Id = EBuffId.HealthElitePosion, BuffType = EBuffType.Elite };
 
-        this.StressPain = new FloatBuff { Id = EBuffId.StressPainChance };
-        this.StressTremor = new FloatBuff { Id = EBuffId.StressTremor };
-        this.StressBerserk = new BooleanBuff { Id = EBuffId.StressBerserk, BuffType = EBuffType.Elite };
+        StressPain = new FloatBuff { Id = EBuffId.StressPainChance };
+        StressTremor = new FloatBuff { Id = EBuffId.StressTremor };
+        StressBerserk = new BooleanBuff { Id = EBuffId.StressBerserk, BuffType = EBuffType.Elite };
 
-        this.MetabolismRatioPlus = new GainBuff { Id = EBuffId.MetabolismRatioPlus };
-        this.MetabolismPoisonTime = new FloatBuff { Id = EBuffId.MetabolismPoisonTime };
-        this.MetabolismMiscDebuffTime = new LossBuff { Id = EBuffId.MetabolismMiscDebuffTime };
-        this.MetabolismEliteBuffNoDyhydration = new BooleanBuff
+        MetabolismRatioPlus = new GainBuff { Id = EBuffId.MetabolismRatioPlus };
+        MetabolismPoisonTime = new FloatBuff { Id = EBuffId.MetabolismPoisonTime };
+        MetabolismMiscDebuffTime = new LossBuff { Id = EBuffId.MetabolismMiscDebuffTime };
+        MetabolismEliteBuffNoDyhydration = new BooleanBuff
         {
             Id = EBuffId.MetabolismEliteBuffNoDyhydration,
             BuffType = EBuffType.Elite,
         };
 
-        this.PerceptionHearing = new FloatBuff { Id = EBuffId.PerceptionHearing };
-        this.PerceptionLootDot = new FloatBuff { Id = EBuffId.PerceptionLootDot };
-        this.PerceptionEliteNoIdea = new BooleanBuff { Id = EBuffId.PerceptionmEliteNoIdea, BuffType = EBuffType.Elite };
+        PerceptionHearing = new FloatBuff { Id = EBuffId.PerceptionHearing };
+        PerceptionLootDot = new FloatBuff { Id = EBuffId.PerceptionLootDot };
+        PerceptionEliteNoIdea = new BooleanBuff { Id = EBuffId.PerceptionmEliteNoIdea, BuffType = EBuffType.Elite };
 
-        this.IntellectLearningSpeed = new FloatBuff { Id = EBuffId.IntellectLearningSpeed };
-        this.IntellectWeaponMaintance = new FloatBuff { Id = EBuffId.IntellectWeaponMaintance };
-        this.IntellectEliteNaturalLearner = new BooleanBuff { Id = EBuffId.IntellectEliteNaturalLearner, BuffType = EBuffType.Elite };
-        this.IntellectEliteAmmoCounter = new BooleanBuff { Id = EBuffId.IntellectEliteAmmoCounter, BuffType = EBuffType.Elite };
-        this.IntellectEliteContainerScope = new BooleanBuff { Id = EBuffId.IntellectEliteContainerScope, BuffType = EBuffType.Elite };
-        this.IntellectRepairPointsCostReduction = new FloatBuff { Id = EBuffId.IntellectRepairPointsCostReduction };
+        IntellectLearningSpeed = new FloatBuff { Id = EBuffId.IntellectLearningSpeed };
+        IntellectWeaponMaintance = new FloatBuff { Id = EBuffId.IntellectWeaponMaintance };
+        IntellectEliteNaturalLearner = new BooleanBuff { Id = EBuffId.IntellectEliteNaturalLearner, BuffType = EBuffType.Elite };
+        IntellectEliteAmmoCounter = new BooleanBuff { Id = EBuffId.IntellectEliteAmmoCounter, BuffType = EBuffType.Elite };
+        IntellectEliteContainerScope = new BooleanBuff { Id = EBuffId.IntellectEliteContainerScope, BuffType = EBuffType.Elite };
+        IntellectRepairPointsCostReduction = new FloatBuff { Id = EBuffId.IntellectRepairPointsCostReduction };
 
-        this.AttentionLootSpeed = new FloatBuff { Id = EBuffId.AttentionLootSpeed };
-        this.AttentionExamine = new FloatBuff { Id = EBuffId.AttentionRareLoot };
-        this.AttentionEliteLuckySearch = new FloatBuff { Id = EBuffId.AttentionEliteLuckySearch, BuffType = EBuffType.Elite };
-        this.AttentionEliteExtraLootExp = new BooleanBuff { Id = EBuffId.AttentionEliteExtraLootExp, BuffType = EBuffType.Elite };
+        AttentionLootSpeed = new FloatBuff { Id = EBuffId.AttentionLootSpeed };
+        AttentionExamine = new FloatBuff { Id = EBuffId.AttentionRareLoot };
+        AttentionEliteLuckySearch = new FloatBuff { Id = EBuffId.AttentionEliteLuckySearch, BuffType = EBuffType.Elite };
+        AttentionEliteExtraLootExp = new BooleanBuff { Id = EBuffId.AttentionEliteExtraLootExp, BuffType = EBuffType.Elite };
 
-        this.MagDrillsLoadSpeed = new FloatBuff { Id = EBuffId.MagDrillsLoadSpeed };
-        this.MagDrillsUnloadSpeed = new FloatBuff { Id = EBuffId.MagDrillsUnloadSpeed };
-        this.MagDrillsInventoryCheckSpeed = new FloatBuff { Id = EBuffId.MagDrillsInventoryCheckSpeed };
-        this.MagDrillsInventoryCheckAccuracy = new FloatBuff { Id = EBuffId.MagDrillsInventoryCheckAccuracy };
-        this.MagDrillsInstantCheck = new BooleanBuff { Id = EBuffId.MagDrillsInstantCheck, BuffType = EBuffType.Elite };
-        this.MagDrillsLoadProgression = new BooleanBuff { Id = EBuffId.MagDrillsLoadProgression, BuffType = EBuffType.Elite };
+        MagDrillsLoadSpeed = new FloatBuff { Id = EBuffId.MagDrillsLoadSpeed };
+        MagDrillsUnloadSpeed = new FloatBuff { Id = EBuffId.MagDrillsUnloadSpeed };
+        MagDrillsInventoryCheckSpeed = new FloatBuff { Id = EBuffId.MagDrillsInventoryCheckSpeed };
+        MagDrillsInventoryCheckAccuracy = new FloatBuff { Id = EBuffId.MagDrillsInventoryCheckAccuracy };
+        MagDrillsInstantCheck = new BooleanBuff { Id = EBuffId.MagDrillsInstantCheck, BuffType = EBuffType.Elite };
+        MagDrillsLoadProgression = new BooleanBuff { Id = EBuffId.MagDrillsLoadProgression, BuffType = EBuffType.Elite };
 
-        this.CharismaBuff1 = new FloatBuff { Id = EBuffId.CharismaBuff1 };
-        this.CharismaBuff2 = new FloatBuff { Id = EBuffId.CharismaBuff2 };
-        this.CharismaDailyQuestsRerollDiscount = new FloatBuff { Id = EBuffId.CharismaDailyQuestsRerollDiscount };
-        this.CharismaHealingDiscount = new FloatBuff { Id = EBuffId.CharismaHealingDiscount };
-        this.CharismaInsuranceDiscount = new FloatBuff { Id = EBuffId.CharismaInsuranceDiscount };
-        this.CharismaExfiltrationDiscount = new FloatBuff { Id = EBuffId.CharismaExfiltrationDiscount };
-        this.CharismaEliteScavCaseDiscount = new FloatBuff { Id = EBuffId.CharismaScavCaseDiscount, BuffType = EBuffType.Elite };
-        this.CharismaEliteFenceRepPenaltyReduction = new FloatBuff
+        CharismaBuff1 = new FloatBuff { Id = EBuffId.CharismaBuff1 };
+        CharismaBuff2 = new FloatBuff { Id = EBuffId.CharismaBuff2 };
+        CharismaDailyQuestsRerollDiscount = new FloatBuff { Id = EBuffId.CharismaDailyQuestsRerollDiscount };
+        CharismaHealingDiscount = new FloatBuff { Id = EBuffId.CharismaHealingDiscount };
+        CharismaInsuranceDiscount = new FloatBuff { Id = EBuffId.CharismaInsuranceDiscount };
+        CharismaExfiltrationDiscount = new FloatBuff { Id = EBuffId.CharismaExfiltrationDiscount };
+        CharismaEliteScavCaseDiscount = new FloatBuff { Id = EBuffId.CharismaScavCaseDiscount, BuffType = EBuffType.Elite };
+        CharismaEliteFenceRepPenaltyReduction = new FloatBuff
         {
             Id = EBuffId.CharismaFenceRepPenaltyReduction,
             BuffType = EBuffType.Elite,
         };
-        this.CharismaEliteAdditionalDailyQuests = new FloatBuff { Id = EBuffId.CharismaAdditionalDailyQuests, BuffType = EBuffType.Elite };
-        this.CharismaEliteBuff1 = new BooleanBuff { Id = EBuffId.CharismaEliteBuff1, BuffType = EBuffType.Elite };
-        this.CharismaEliteBuff2 = new FloatBuff { Id = EBuffId.CharismaEliteBuff2, BuffType = EBuffType.Elite };
+        CharismaEliteAdditionalDailyQuests = new FloatBuff { Id = EBuffId.CharismaAdditionalDailyQuests, BuffType = EBuffType.Elite };
+        CharismaEliteBuff1 = new BooleanBuff { Id = EBuffId.CharismaEliteBuff1, BuffType = EBuffType.Elite };
+        CharismaEliteBuff2 = new FloatBuff { Id = EBuffId.CharismaEliteBuff2, BuffType = EBuffType.Elite };
 
-        this.ImmunityMiscEffects = new LossBuff { Id = EBuffId.ImmunityMiscEffects };
-        this.ImmunityPoisonBuff = new LossBuff { Id = EBuffId.ImmunityPoisonBuff };
-        this.ImmunityPainKiller = new GainBuff { Id = EBuffId.ImmunityPainKiller };
-        this.ImmunityAvoidPoisonChance = new ProbabilityBuff { Id = EBuffId.ImmunityPoisonChance, BuffType = EBuffType.Elite };
-        this.ImmunityAvoidMiscEffectsChance = new ProbabilityBuff { Id = EBuffId.ImmunityMiscEffectsChance, BuffType = EBuffType.Elite };
+        ImmunityMiscEffects = new LossBuff { Id = EBuffId.ImmunityMiscEffects };
+        ImmunityPoisonBuff = new LossBuff { Id = EBuffId.ImmunityPoisonBuff };
+        ImmunityPainKiller = new GainBuff { Id = EBuffId.ImmunityPainKiller };
+        ImmunityAvoidPoisonChance = new ProbabilityBuff { Id = EBuffId.ImmunityPoisonChance, BuffType = EBuffType.Elite };
+        ImmunityAvoidMiscEffectsChance = new ProbabilityBuff { Id = EBuffId.ImmunityMiscEffectsChance, BuffType = EBuffType.Elite };
 
-        this.AimMasterSpeed = new FloatBuff { Id = EBuffId.AimMasterSpeed };
-        this.AimMasterWiggle = new FloatBuff { Id = EBuffId.AimMasterWiggle };
-        this.AimMasterElite = new BooleanBuff { BuffType = EBuffType.Elite, Id = EBuffId.AimMasterElite };
-        this.RecoilControlImprove = new FloatBuff { Id = EBuffId.RecoilControlImprove };
-        this.RecoilControlElite = new FloatBuff { Id = EBuffId.RecoilControlElite, BuffType = EBuffType.Elite };
+        AimMasterSpeed = new FloatBuff { Id = EBuffId.AimMasterSpeed };
+        AimMasterWiggle = new FloatBuff { Id = EBuffId.AimMasterWiggle };
+        AimMasterElite = new BooleanBuff { BuffType = EBuffType.Elite, Id = EBuffId.AimMasterElite };
+        RecoilControlImprove = new FloatBuff { Id = EBuffId.RecoilControlImprove };
+        RecoilControlElite = new FloatBuff { Id = EBuffId.RecoilControlElite, BuffType = EBuffType.Elite };
 
-        this.TroubleFixing = new FloatBuff { Id = EBuffId.TroubleFixing };
-        this.TroubleFixingDurElite = new BooleanBuff { Id = EBuffId.TroubleFixingDurElite, BuffType = EBuffType.Elite };
-        this.TroubleFixingMagElite = new BooleanBuff { Id = EBuffId.TroubleFixingMagElite, BuffType = EBuffType.Elite };
-        this.TroubleFixingAmmoElite = new BooleanBuff { Id = EBuffId.TroubleFixingAmmoElite, BuffType = EBuffType.Elite };
-        this.TroubleFixingExamineMalfElite = new BooleanBuff { Id = EBuffId.TroubleFixingExamineMalfElite, BuffType = EBuffType.Elite };
+        TroubleFixing = new FloatBuff { Id = EBuffId.TroubleFixing };
+        TroubleFixingDurElite = new BooleanBuff { Id = EBuffId.TroubleFixingDurElite, BuffType = EBuffType.Elite };
+        TroubleFixingMagElite = new BooleanBuff { Id = EBuffId.TroubleFixingMagElite, BuffType = EBuffType.Elite };
+        TroubleFixingAmmoElite = new BooleanBuff { Id = EBuffId.TroubleFixingAmmoElite, BuffType = EBuffType.Elite };
+        TroubleFixingExamineMalfElite = new BooleanBuff { Id = EBuffId.TroubleFixingExamineMalfElite, BuffType = EBuffType.Elite };
 
-        this.ThrowingStrengthBuff = new FloatBuff { Id = EBuffId.ThrowingStrengthBuff };
-        this.ThrowingEnergyExpenses = new FloatBuff { Id = EBuffId.ThrowingEnergyExpenses };
-        this.ThrowingSpeedBuff = new FloatBuff { Id = EBuffId.ThrowingSpeedBuff };
-        this.ThrowingEliteBuff = new BooleanBuff { BuffType = EBuffType.Elite, Id = EBuffId.ThrowingWeaponsBuffElite };
+        ThrowingStrengthBuff = new FloatBuff { Id = EBuffId.ThrowingStrengthBuff };
+        ThrowingEnergyExpenses = new FloatBuff { Id = EBuffId.ThrowingEnergyExpenses };
+        ThrowingSpeedBuff = new FloatBuff { Id = EBuffId.ThrowingSpeedBuff };
+        ThrowingEliteBuff = new BooleanBuff { BuffType = EBuffType.Elite, Id = EBuffId.ThrowingWeaponsBuffElite };
 
-        this.DrawSpeed = new FloatBuff { Id = EBuffId.DrawSpeed };
-        this.AimingVolumeReduction = new FloatBuff { Id = EBuffId.DrawSound };
-        this.DrawElite = new BooleanBuff { Id = EBuffId.DrawElite, BuffType = EBuffType.Elite };
-        this.DrawTremor = new BooleanBuff { Id = EBuffId.DrawTremor, BuffType = EBuffType.Elite };
+        DrawSpeed = new FloatBuff { Id = EBuffId.DrawSpeed };
+        AimingVolumeReduction = new FloatBuff { Id = EBuffId.DrawSound };
+        DrawElite = new BooleanBuff { Id = EBuffId.DrawElite, BuffType = EBuffType.Elite };
+        DrawTremor = new BooleanBuff { Id = EBuffId.DrawTremor, BuffType = EBuffType.Elite };
 
-        this.CovertMovementSoftSurfaceReduction = new FloatBuff { Id = EBuffId.CovertMovementSoundVolume };
-        this.CovertMovementEquipment = new FloatBuff { Id = EBuffId.CovertMovementEquipment };
-        this.CovertMovementSpeed = new FloatBuff { Id = EBuffId.CovertMovementSpeed };
-        this.CovertMovementElite = new BooleanBuff { Id = EBuffId.CovertMovementElite, BuffType = EBuffType.Elite };
-        this.CovertMovementHardSurfaceReduction = new FloatBuff { Id = EBuffId.CovertMovementLoud, BuffType = EBuffType.Plebian };
+        CovertMovementSoftSurfaceReduction = new FloatBuff { Id = EBuffId.CovertMovementSoundVolume };
+        CovertMovementEquipment = new FloatBuff { Id = EBuffId.CovertMovementEquipment };
+        CovertMovementSpeed = new FloatBuff { Id = EBuffId.CovertMovementSpeed };
+        CovertMovementElite = new BooleanBuff { Id = EBuffId.CovertMovementElite, BuffType = EBuffType.Elite };
+        CovertMovementHardSurfaceReduction = new FloatBuff { Id = EBuffId.CovertMovementLoud, BuffType = EBuffType.Plebian };
 
-        this.ProneMovementSpeed = new FloatBuff { Id = EBuffId.ProneMovementSpeed };
-        this.ProneMovementVolume = new FloatBuff { BuffType = EBuffType.Switching, Id = EBuffId.ProneMovementVolume };
-        this.ProneMovementEliteSprint = new BooleanBuff { BuffType = EBuffType.Elite, Id = EBuffId.ProneMovementElite };
+        ProneMovementSpeed = new FloatBuff { Id = EBuffId.ProneMovementSpeed };
+        ProneMovementVolume = new FloatBuff { BuffType = EBuffType.Switching, Id = EBuffId.ProneMovementVolume };
+        ProneMovementEliteSprint = new BooleanBuff { BuffType = EBuffType.Elite, Id = EBuffId.ProneMovementElite };
 
-        this.SearchBuffSpeed = new FloatBuff { BuffType = EBuffType.Plebian, Id = EBuffId.SearchSpeed };
-        this.SearchDouble = new BooleanBuff { BuffType = EBuffType.Elite, Id = EBuffId.SearchDouble };
-        this.SurgeryReducePenalty = new FloatBuff { BuffType = EBuffType.Switching, Id = EBuffId.SurgeryReducePenalty };
-        this.SurgerySpeed = new FloatBuff { BuffType = EBuffType.Switching, Id = EBuffId.SurgerySpeed };
+        SearchBuffSpeed = new FloatBuff { BuffType = EBuffType.Plebian, Id = EBuffId.SearchSpeed };
+        SearchDouble = new BooleanBuff { BuffType = EBuffType.Elite, Id = EBuffId.SearchDouble };
+        SurgeryReducePenalty = new FloatBuff { BuffType = EBuffType.Switching, Id = EBuffId.SurgeryReducePenalty };
+        SurgerySpeed = new FloatBuff { BuffType = EBuffType.Switching, Id = EBuffId.SurgerySpeed };
 
-        this.HideoutResourceConsumption = new FloatBuff { Id = EBuffId.HideoutResourceConsumption };
-        this.ZoneBonusBoost = new FloatBuff { Id = EBuffId.HideoutZoneBonusBoost };
-        this.HideoutExtraSlots = new BooleanBuff { BuffType = EBuffType.Elite, Id = EBuffId.HideoutExtraSlots };
-        this.SingleCraftTimeReduce = new FloatBuff { Id = EBuffId.CraftingSingleTimeReduce };
-        this.ContinueCraftTimeReduce = new FloatBuff { Id = EBuffId.CraftingContinueTimeReduce };
-        this.EliteCrafting = new BooleanBuff { BuffType = EBuffType.Elite, Id = EBuffId.CraftingElite };
+        HideoutResourceConsumption = new FloatBuff { Id = EBuffId.HideoutResourceConsumption };
+        ZoneBonusBoost = new FloatBuff { Id = EBuffId.HideoutZoneBonusBoost };
+        HideoutExtraSlots = new BooleanBuff { BuffType = EBuffType.Elite, Id = EBuffId.HideoutExtraSlots };
+        SingleCraftTimeReduce = new FloatBuff { Id = EBuffId.CraftingSingleTimeReduce };
+        ContinueCraftTimeReduce = new FloatBuff { Id = EBuffId.CraftingContinueTimeReduce };
+        EliteCrafting = new BooleanBuff { BuffType = EBuffType.Elite, Id = EBuffId.CraftingElite };
 
-        this.WeaponDurabilityLosOnShotReduce = new FloatBuff { Id = EBuffId.WeaponDurabilityLossOnShotReduce };
-        this.WearAmountRepairGunsReducePerLevel = new FloatBuff { Id = EBuffId.WearAmountRepairGunsReducePerLevel };
-        this.WearChanceRepairGunsReduceEliteLevel = new BooleanBuff
+        WeaponDurabilityLosOnShotReduce = new FloatBuff { Id = EBuffId.WeaponDurabilityLossOnShotReduce };
+        WearAmountRepairGunsReducePerLevel = new FloatBuff { Id = EBuffId.WearAmountRepairGunsReducePerLevel };
+        WearChanceRepairGunsReduceEliteLevel = new BooleanBuff
         {
             BuffType = EBuffType.Elite,
             Id = EBuffId.WearChanceRepairGunsReduceEliteLevel,
         };
 
-        this.LightVestMoveSpeedPenaltyReduction = new FloatBuff { Id = EBuffId.LightVestMoveSpeedPenaltyReduction };
-        this.LightVestMeleeWeaponDamageReduction = new FloatBuff { Id = EBuffId.LightVestMeleeWeaponDamageReduction };
-        this.LightVestRepairDegradationReduction = new FloatBuff { Id = EBuffId.LightVestRepairDegradationReduction };
-        this.LightVestBleedingProtection = new BooleanBuff { BuffType = EBuffType.Elite, Id = EBuffId.LightVestBleedingProtection };
-        this.LightVestDeteriorationChanceOnRepairReduce = new BooleanBuff
+        LightVestMoveSpeedPenaltyReduction = new FloatBuff { Id = EBuffId.LightVestMoveSpeedPenaltyReduction };
+        LightVestMeleeWeaponDamageReduction = new FloatBuff { Id = EBuffId.LightVestMeleeWeaponDamageReduction };
+        LightVestRepairDegradationReduction = new FloatBuff { Id = EBuffId.LightVestRepairDegradationReduction };
+        LightVestBleedingProtection = new BooleanBuff { BuffType = EBuffType.Elite, Id = EBuffId.LightVestBleedingProtection };
+        LightVestDeteriorationChanceOnRepairReduce = new BooleanBuff
         {
             BuffType = EBuffType.Elite,
             Id = EBuffId.LightVestDeteriorationChanceOnRepairReduce,
         };
 
-        this.HeavyVestMoveSpeedPenaltyReduction = new FloatBuff { Id = EBuffId.HeavyVestMoveSpeedPenaltyReduction };
-        this.HeavyVestBluntThroughputDamageReduction = new FloatBuff { Id = EBuffId.HeavyVestBluntThroughputDamageReduction };
-        this.HeavyVestRepairDegradationReduction = new FloatBuff { Id = EBuffId.HeavyVestRepairDegradationReduction };
-        this.HeavyVestNoBodyDamageDeflectChance = new BooleanBuff
+        HeavyVestMoveSpeedPenaltyReduction = new FloatBuff { Id = EBuffId.HeavyVestMoveSpeedPenaltyReduction };
+        HeavyVestBluntThroughputDamageReduction = new FloatBuff { Id = EBuffId.HeavyVestBluntThroughputDamageReduction };
+        HeavyVestRepairDegradationReduction = new FloatBuff { Id = EBuffId.HeavyVestRepairDegradationReduction };
+        HeavyVestNoBodyDamageDeflectChance = new BooleanBuff
         {
             BuffType = EBuffType.Elite,
             Id = EBuffId.HeavyVestNoBodyDamageDeflectChance,
         };
-        this.HeavyVestDeteriorationChanceOnRepairReduce = new BooleanBuff
+        HeavyVestDeteriorationChanceOnRepairReduce = new BooleanBuff
         {
             BuffType = EBuffType.Elite,
             Id = EBuffId.HeavyVestDeteriorationChanceOnRepairReduce,
         };
 
-        this.BotReloadSpeed = new FloatBuff();
-        this.BotSoundCoef = new FloatBuff();
+        BotReloadSpeed = new FloatBuff();
+        BotSoundCoef = new FloatBuff();
 
-        this._unsubscribers = new List<Action>();
-        this.Mastering = new Dictionary<string, Mastering>();
-        this.WeaponSkills = new Dictionary<Type, WeaponSkill>();
+        _unsubscribers = new List<Action>();
+        Mastering = new Dictionary<string, Mastering>();
+        WeaponSkills = new Dictionary<Type, WeaponSkill>();
 
-        this.NoExpenseAimSkillTimer = new Player.BetterValueBlender();
-        this.FastAimTimer = new Player.BetterValueBlender();
+        NoExpenseAimSkillTimer = new Player.BetterValueBlender();
+        FastAimTimer = new Player.BetterValueBlender();
 
-        this.SprintAction = new SkillDependency<MovementParams>();
-        this.PushUp = new SkillDependency<MovementParams>();
-        this.ProneAction = new SkillAction();
-        this.MovementAction = new SkillDependency<MovementParams>();
-        this.JumpAction = new SkillAction<float>();
+        SprintAction = new SkillDependency<MovementParams>();
+        PushUp = new SkillDependency<MovementParams>();
+        ProneAction = new SkillAction();
+        MovementAction = new SkillDependency<MovementParams>();
+        JumpAction = new SkillAction<float>();
 
-        this.WeaponReloadAction = new SkillAction<Item>();
-        this.WeaponShotAction = new SkillAction<Item>();
-        this.WeaponChamberAction = new SkillAction<Item>();
-        this.WeaponFixAction = new SkillAction();
-        this.WeaponDrawAction = new SkillAction();
-        this.WeaponAimAction = new SkillAction();
-        this.ShotAfterAim = new SkillAction<float>();
-        this.RecoilAction = new SkillAction();
-        this.FistfightAction = new SkillAction();
-        this.ThrowAction = new SkillAction();
+        WeaponReloadAction = new SkillAction<Item>();
+        WeaponShotAction = new SkillAction<Item>();
+        WeaponChamberAction = new SkillAction<Item>();
+        WeaponFixAction = new SkillAction();
+        WeaponDrawAction = new SkillAction();
+        WeaponAimAction = new SkillAction();
+        ShotAfterAim = new SkillAction<float>();
+        RecoilAction = new SkillAction();
+        FistfightAction = new SkillAction();
+        ThrowAction = new SkillAction();
 
-        this.HoldBreathAction = new SkillAction();
-        this.DamageTakenAction = new SkillAction();
-        this.HealthNegativeEffect = new SkillAction<IHealthEffect>();
-        this.LowHPDuration = new SkillAction();
-        this.OnlineAction = new SkillAction();
+        HoldBreathAction = new SkillAction();
+        DamageTakenAction = new SkillAction();
+        HealthNegativeEffect = new SkillAction<IHealthEffect>();
+        LowHPDuration = new SkillAction();
+        OnlineAction = new SkillAction();
 
-        this.UniqueLoot = new SkillAction();
-        this.ExamineAction = new SkillAction();
-        this.ExamineWithInstruction = new SkillAction();
-        this.LockpickAction = new SkillAction<bool>();
-        this.RepairAction = new SkillAction();
-        this.FindAction = new SkillAction<bool>();
-        this.TradeAction = new SkillAction<int>();
-        this.SearchAction = new SkillAction();
-        this.RaidLoadedAmmoAction = new SkillAction();
-        this.RaidUnloadedAmmoAction = new SkillAction();
-        this.MagazineCheckAction = new SkillAction();
+        UniqueLoot = new SkillAction();
+        ExamineAction = new SkillAction();
+        ExamineWithInstruction = new SkillAction();
+        LockpickAction = new SkillAction<bool>();
+        RepairAction = new SkillAction();
+        FindAction = new SkillAction<bool>();
+        TradeAction = new SkillAction<int>();
+        SearchAction = new SkillAction();
+        RaidLoadedAmmoAction = new SkillAction();
+        RaidUnloadedAmmoAction = new SkillAction();
+        MagazineCheckAction = new SkillAction();
 
-        this.AnySkillUp = new SkillAction<Skill>();
-        this.SkillProgress = new SkillAction<Skill>();
-        this.HydrationChanged = new SkillAction<float>();
-        this.EnergyChanged = new SkillAction<float>();
-        this.KillAction = new SkillAction<ShotParams>();
-        this.SurgeryAction = new SkillAction();
+        AnySkillUp = new SkillAction<Skill>();
+        SkillProgress = new SkillAction<Skill>();
+        HydrationChanged = new SkillAction<float>();
+        EnergyChanged = new SkillAction<float>();
+        KillAction = new SkillAction<ShotParams>();
+        SurgeryAction = new SkillAction();
 
-        this.HideoutCraftTimerAction = new SkillDependency<float>();
-        this.HideoutCompleteCraftAction = new SkillAction();
-        this.HideoutZoneUpgradeAction = new SkillAction<float>();
-        this.UniqueCrafting = new SkillAction();
-        this.StimulatorNegativeBuff = new SkillAction();
-        this.Exhaustion = new SkillAction();
-        this.Dehydration = new SkillAction();
-        this.WeaponRepairedAction = new SkillAction();
-        this.LightArmorDamageTakenAction = new SkillAction();
-        this.HeavyArmorDamageTakenAction = new SkillAction();
-        this.ConsumptionActions = new Dictionary<EAreaType, SkillDependency<(float, bool)>>();
+        HideoutCraftTimerAction = new SkillDependency<float>();
+        HideoutCompleteCraftAction = new SkillAction();
+        HideoutZoneUpgradeAction = new SkillAction<float>();
+        UniqueCrafting = new SkillAction();
+        StimulatorNegativeBuff = new SkillAction();
+        Exhaustion = new SkillAction();
+        Dehydration = new SkillAction();
+        WeaponRepairedAction = new SkillAction();
+        LightArmorDamageTakenAction = new SkillAction();
+        HeavyArmorDamageTakenAction = new SkillAction();
+        ConsumptionActions = new Dictionary<EAreaType, SkillDependency<(float, bool)>>();
 
-        this.CreatePhysical();
-        this.CreateMental();
-        this.CreatePractical();
-        this.CreateCombat();
-        this.BotSkillset();
+        CreatePhysical();
+        CreateMental();
+        CreatePractical();
+        CreateCombat();
+        BotSkillset();
 
-        this.DisplayList = new Skill[]
+        DisplayList = new[]
         {
-            this.Endurance,
-            this.Strength,
-            this.Vitality,
-            this.Health,
-            this.StressResistance,
-            this.Metabolism,
-            this.Immunity,
-            this.Perception,
-            this.Intellect,
-            this.Attention,
-            this.Charisma,
-            this.Pistol,
-            this.Revolver,
-            this.SMG,
-            this.Assault,
-            this.Shotgun,
-            this.Sniper,
-            this.LMG,
-            this.HMG,
-            this.Launcher,
-            this.AttachedLauncher,
-            this.Throwing,
-            this.Melee,
-            this.DMR,
-            this.AimDrills,
-            this.TroubleShooting,
-            this.Surgery,
-            this.CovertMovement,
-            this.Search,
-            this.MagDrills,
-            this.LightVests,
-            this.HeavyVests,
-            this.WeaponTreatment,
-            this.Crafting,
-            this.HideoutManagement,
+            Endurance,
+            Strength,
+            Vitality,
+            Health,
+            StressResistance,
+            Metabolism,
+            Immunity,
+            Perception,
+            Intellect,
+            Attention,
+            Charisma,
+            Pistol,
+            Revolver,
+            SMG,
+            Assault,
+            Shotgun,
+            Sniper,
+            LMG,
+            HMG,
+            Launcher,
+            AttachedLauncher,
+            Throwing,
+            Melee,
+            DMR,
+            AimDrills,
+            TroubleShooting,
+            Surgery,
+            CovertMovement,
+            Search,
+            MagDrills,
+            LightVests,
+            HeavyVests,
+            WeaponTreatment,
+            Crafting,
+            HideoutManagement,
         };
-        this.Skills = new[] { this.BotReload, this.BotSoundGoef }.Concat(this.DisplayList).ToArray();
+        Skills = new[] { BotReload, BotSoundGoef }.Concat(DisplayList).ToArray();
 
-        foreach (Skill skill in this.Skills)
+        foreach (Skill skill in Skills)
         {
             var display = new _003C_003Ec__DisplayClass246_0 { _003C_003E4__this = this, skill = skill };
-            this._unsubscribers.Add(skill.SkillLevelChanged.Subscribe(display._003C_002Ector_003Eb__0));
-            this._unsubscribers.Add(skill.SkillExperienceChanged.Subscribe(display._003C_002Ector_003Eb__1));
+            _unsubscribers.Add(skill.SkillLevelChanged.Subscribe(display._003C_002Ector_003Eb__0));
+            _unsubscribers.Add(skill.SkillExperienceChanged.Subscribe(display._003C_002Ector_003Eb__1));
         }
-        this.CreateWeaponSkillsDict();
+        CreateWeaponSkillsDict();
     }
 
     [Token(Token = "0x600BDE3")]
@@ -4112,8 +4099,8 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
     {
         // Reimplemented token=0x0600BDE3 nativeRVA=0x922C90.
         // Evidence: evidence/skillmanager-recovery.json.
-        this.BonusController = bonusController;
-        this.Perks = perkManager;
+        BonusController = bonusController;
+        Perks = perkManager;
     }
 
     [Token(Token = "0x600BDE4")]
@@ -4122,11 +4109,11 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
     {
         // Reimplemented token=0x0600BDE4 nativeRVA=0x922D50.
         // Evidence: evidence/skillmanager-recovery.json.
-        foreach (Skill skill in this.Skills)
+        foreach (Skill skill in Skills)
         {
             skill.Unsubscribe();
         }
-        foreach (var (_, mastering) in this.Mastering)
+        foreach (var (_, mastering) in Mastering)
         {
             mastering.Unsubscribe();
         }
@@ -4163,9 +4150,9 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             return;
         }
         GlobalConfiguration.MasteringGroup group = MasteringGroup(item.Template.StringId);
-        if (group != null && !this.Mastering.ContainsKey(group.Id))
+        if (group != null && !Mastering.ContainsKey(group.Id))
         {
-            this.MasterNewWeapon(group);
+            MasterNewWeapon(group);
         }
     }
 
@@ -4189,10 +4176,10 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
     {
         // Reimplemented token=0x0600BDED nativeRVA=0x923590.
         // Evidence: evidence/skillmanager-recovery.json.
-        double discount = this.CharismaInsuranceDiscount.Value;
-        int level = Math.Min(this.Charisma.Level, 50);
+        double discount = CharismaInsuranceDiscount.Value;
+        int level = Math.Min(Charisma.Level, 50);
         double loyalty = traderInfo.LoyaltyLevel;
-        double traderDiscount = this.Settings.Charisma.BonusSettings.LevelBonusSettings.InsuranceTraderDiscount;
+        double traderDiscount = Settings.Charisma.BonusSettings.LevelBonusSettings.InsuranceTraderDiscount;
         return 1.0 - ((loyalty - 1.0) * level / 3.0 * traderDiscount + discount);
     }
 
@@ -4202,20 +4189,20 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
     {
         // Reimplemented token=0x0600BDEE nativeRVA=0x923720.
         // Evidence: evidence/skillmanager-recovery.json.
-        if (this.Skills == null)
+        if (Skills == null)
         {
             return;
         }
         Mastering mastering;
-        if (this.Mastering.ContainsKey(weaponTemplateId))
+        if (Mastering.ContainsKey(weaponTemplateId))
         {
-            mastering = this.Mastering[weaponTemplateId];
+            mastering = Mastering[weaponTemplateId];
         }
         else
         {
             var display = new _003C_003Ec__DisplayClass311_0 { weaponTemplateId = weaponTemplateId };
             var group = Singleton<GlobalConfiguration>.Instance.Mastering.FirstOrDefault(display._003CChangeMasteringLevel_003Eb__0);
-            mastering = this.MasterNewWeapon(group, value);
+            mastering = MasterNewWeapon(group, value);
         }
         mastering.SetCurrent(value, silent);
     }
@@ -4233,12 +4220,12 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         }
 
         var display = new _003C_003Ec__DisplayClass312_0 { group = group, _003C_003E4__this = this };
-        SkillAction action = this.WeaponShotAction.Where(display._003CMasterNewWeapon_003Eb__2).Factor(1f, nonWeaponSkill: false);
+        SkillAction action = WeaponShotAction.Where(display._003CMasterNewWeapon_003Eb__2).Factor(1f, nonWeaponSkill: false);
         display.newMastering = new Mastering(group, new[] { action }) { Current = progress, KillCount = killCount };
-        this._unsubscribers.Add(display.newMastering.SkillLevelChanged.Subscribe(display._003CMasterNewWeapon_003Eb__0));
-        this._unsubscribers.Add(display.newMastering.SkillExperienceChanged.Subscribe(display._003CMasterNewWeapon_003Eb__1));
-        this.Mastering.Add(group.Id, display.newMastering);
-        this.m_NewWeaponMastered?.Invoke(display.newMastering);
+        _unsubscribers.Add(display.newMastering.SkillLevelChanged.Subscribe(display._003CMasterNewWeapon_003Eb__0));
+        _unsubscribers.Add(display.newMastering.SkillExperienceChanged.Subscribe(display._003CMasterNewWeapon_003Eb__1));
+        Mastering.Add(group.Id, display.newMastering);
+        m_NewWeaponMastered?.Invoke(display.newMastering);
         return display.newMastering;
     }
 
@@ -4248,7 +4235,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
     {
         // Reimplemented token=0x0600BDF0 nativeRVA=0x923EF0.
         // Evidence: evidence/skillmanager-recovery.json.
-        foreach (Skill candidate in this.Skills)
+        foreach (Skill candidate in Skills)
         {
             if (candidate.Id.Equals(skillId))
             {
@@ -4266,7 +4253,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
     {
         // Reimplemented token=0x0600BDF1 nativeRVA=0x924050.
         // Evidence: evidence/skillmanager-completion.json.
-        foreach (Skill skill in this.Skills)
+        foreach (Skill skill in Skills)
         {
             if (skill is not WeaponSkill weaponSkill)
             {
@@ -4275,11 +4262,11 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
 
             Type type = weaponSkill.Id switch
             {
-                ESkillId.Pistol => typeof(InventoryLogic.Pistol),
-                ESkillId.Revolver => typeof(InventoryLogic.Revolver),
+                ESkillId.Pistol => typeof(Pistol),
+                ESkillId.Revolver => typeof(Revolver),
                 ESkillId.SMG => typeof(Smg),
                 ESkillId.Assault => typeof(AssaultRifle),
-                ESkillId.Shotgun => typeof(InventoryLogic.Shotgun),
+                ESkillId.Shotgun => typeof(Shotgun),
                 ESkillId.Sniper => typeof(SniperRifle),
                 ESkillId.LMG => typeof(MachineGun),
                 ESkillId.DMR => typeof(MarksmanRifle),
@@ -4287,7 +4274,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             };
             if (type != null)
             {
-                this.WeaponSkills.Add(type, weaponSkill);
+                WeaponSkills.Add(type, weaponSkill);
             }
         }
     }
@@ -4300,7 +4287,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         // Evidence: evidence/skillmanager-recovery.json.
         for (Type type = weapon.GetType(); type != null; type = type.BaseType)
         {
-            if (this.WeaponSkills.TryGetValue(type, out WeaponSkill skill))
+            if (WeaponSkills.TryGetValue(type, out WeaponSkill skill))
             {
                 return skill;
             }
@@ -4314,7 +4301,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
     {
         // Reimplemented token=0x0600BDF3 nativeRVA=0x924410.
         // Evidence: evidence/skillmanager-recovery.json.
-        foreach (Skill skill in this.Skills)
+        foreach (Skill skill in Skills)
         {
             if (skill.Id == skillId)
             {
@@ -4332,7 +4319,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         // Reimplemented token=0x0600BDF4 nativeRVA=0x924470.
         // Evidence: evidence/skillmanager-recovery.json.
         var display = new _003C_003Ec__DisplayClass317_0 { templateId = templateId };
-        return this.Mastering.FirstOrDefault(display._003CGetMastering_003Eb__0).Value;
+        return Mastering.FirstOrDefault(display._003CGetMastering_003Eb__0).Value;
     }
 
     [Token(Token = "0x600BDF5")]
@@ -4342,7 +4329,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
     {
         // Reimplemented token=0x0600BDF5 nativeRVA=0x9245B0.
         // Evidence: evidence/skillmanager-recovery.json.
-        this.Mastering.TryGetValue(groupId, out Mastering mastering);
+        Mastering.TryGetValue(groupId, out Mastering mastering);
         return mastering;
     }
 
@@ -4352,16 +4339,16 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
     {
         // Reimplemented token=0x0600BDF6 nativeRVA=0x924620.
         // Evidence: evidence/skillmanager-recovery.json.
-        foreach (Action unsubscribe in this._unsubscribers)
+        foreach (Action unsubscribe in _unsubscribers)
         {
             unsubscribe();
         }
-        this._unsubscribers.Clear();
-        for (int i = 0; i < this.Skills.Length; i++)
+        _unsubscribers.Clear();
+        for (int i = 0; i < Skills.Length; i++)
         {
-            this.Skills[i].Unsubscribe();
+            Skills[i].Unsubscribe();
         }
-        foreach (var entry in this.Mastering)
+        foreach (var entry in Mastering)
         {
             entry.Value.Unsubscribe();
         }
@@ -4376,11 +4363,11 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         foreach (Skill newSkillInfo in skillManager.Skills)
         {
             var display = new _003C_003Ec__DisplayClass320_0 { newSkillInfo = newSkillInfo };
-            this.Skills.FirstOrDefault(display._003CApplyChanges_003Eb__0)?.UpdateFromAnother(newSkillInfo);
+            Skills.FirstOrDefault(display._003CApplyChanges_003Eb__0)?.UpdateFromAnother(newSkillInfo);
         }
         foreach (var (id, incoming) in skillManager.Mastering)
         {
-            if (this.Mastering.TryGetValue(id, out Mastering mastering))
+            if (Mastering.TryGetValue(id, out Mastering mastering))
             {
                 mastering.UpdateFromAnother(incoming);
             }
@@ -4393,11 +4380,11 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
     {
         // Reimplemented token=0x0600BDF8 nativeRVA=0x9250E0.
         // Evidence: evidence/skillmanager-recovery.json.
-        if (this.Skills == null)
+        if (Skills == null)
         {
             return;
         }
-        foreach (Skill skill in this.Skills)
+        foreach (Skill skill in Skills)
         {
             skill.RefreshPerkDependentState();
         }
@@ -4410,7 +4397,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         // Reimplemented token=0x0600BDF9 nativeRVA=0x925160.
         // Evidence: evidence/skillmanager-recovery.json.
         GlobalConfiguration.MasteringGroup group = MasteringGroup(weaponTemplateId);
-        return group == null ? 0 : this.GetMasteringGroup(group.Id)?.KillCount ?? 0;
+        return group == null ? 0 : GetMasteringGroup(group.Id)?.KillCount ?? 0;
     }
 
     [Token(Token = "0x600BDFA")]
@@ -4420,7 +4407,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
     {
         // Reimplemented token=0x0600BDFA nativeRVA=0x9251A0.
         // Evidence: evidence/skillmanager-recovery.json.
-        return this.FastAimTimer.Value > 0f && this.FastAimTimer.Target == 0f;
+        return FastAimTimer.Value > 0f && FastAimTimer.Target == 0f;
     }
 
     [Token(Token = "0x600BDFB")]
@@ -4430,7 +4417,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
     {
         // Reimplemented token=0x0600BDFB nativeRVA=0x925220.
         // Evidence: evidence/skillmanager-recovery.json.
-        GlobalConfiguration.GlobalSkillsSettings settings = this.Settings;
+        GlobalConfiguration.GlobalSkillsSettings settings = Settings;
         return settings.Crafting.PointsPerCraftingCycle / (settings.Crafting.CraftingCycleHours * 60f * 60f) * craftTime;
     }
 
@@ -4443,7 +4430,7 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         // Evidence: evidence/skillmanager-recovery.json.
         if (movement.Noise < 1f)
         {
-            return this.Settings.CovertMovement.MovementAction;
+            return Settings.CovertMovement.MovementAction;
         }
         return 0f;
     }
