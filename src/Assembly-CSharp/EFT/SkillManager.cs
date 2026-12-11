@@ -1,11 +1,13 @@
 // MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/leaf-accessors-recovery.json.
+// Evidence: evidence/leaf-accessors-recovery.json; evidence/skillmanager-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using System.Runtime.CompilerServices;
 using System.Runtime.InteropServices;
+using System.Threading;
 using EFT.HealthSystem;
 using EFT.InventoryLogic;
 using Il2CppDummyDll;
@@ -28,7 +30,9 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         [Address(RVA = "0x9252D0", Offset = "0x923CD0", VA = "0x1809252D0")]
         public GrenadeBuffsInfo()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDFD token=0x600BDFD RVA=0x9252D0");
+            // Reimplemented token=0x0600BDFD nativeRVA=0x9252D0.
+            // Evidence: evidence/skillmanager-recovery.json.
+            this.GrenadeAnimatorSpeed = 1f;
         }
     }
 
@@ -87,7 +91,11 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         [Address(RVA = "0x9252E0", Offset = "0x923CE0", VA = "0x1809252E0")]
         public WeaponBuffsInfo()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDFE token=0x600BDFE RVA=0x9252E0");
+            // Reimplemented token=0x0600BDFE nativeRVA=0x9252E0.
+            // Evidence: evidence/skillmanager-recovery.json.
+            this.ReloadSpeed = 1f;
+            this.FixSpeed = 1f;
+            this.SwapSpeed = 1f;
         }
     }
 
@@ -142,7 +150,8 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
         public ShotParams()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDFF token=0x600BDFF RVA=0x6C2000");
+            // Reimplemented token=0x0600BDFF nativeRVA=0x6C2000.
+            // Evidence: evidence/skillmanager-recovery.json.
         }
     }
 
@@ -186,7 +195,8 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
         protected Buff()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE01 token=0x600BE01 RVA=0x6C2000");
+            // Reimplemented token=0x0600BE01 nativeRVA=0x6C2000.
+            // Evidence: evidence/skillmanager-recovery.json.
         }
     }
 
@@ -209,14 +219,17 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
             public _003C_003Ec__DisplayClass5_0()
             {
-                throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE0C token=0x600BE0C RVA=0x6C2000");
+                // Reimplemented token=0x0600BE0C nativeRVA=0x6C2000.
+                // Evidence: evidence/skillmanager-recovery.json.
             }
 
             [Token(Token = "0x600BE0D")]
             [Address(RVA = "0x925A30", Offset = "0x924430", VA = "0x180925A30")]
             internal void _003CPerLevel_003Eb__0(int level)
             {
-                throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE0D token=0x600BE0D RVA=0x925A30");
+                // Reimplemented token=0x0600BE0D nativeRVA=0x925A30.
+                // Evidence: evidence/skillmanager-recovery.json.
+                this._003C_003E4__this.Value = level * this.factor;
             }
         }
 
@@ -236,14 +249,17 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
             public _003C_003Ec__DisplayClass6_0()
             {
-                throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE0E token=0x600BE0E RVA=0x6C2000");
+                // Reimplemented token=0x0600BE0E nativeRVA=0x6C2000.
+                // Evidence: evidence/skillmanager-recovery.json.
             }
 
             [Token(Token = "0x600BE0F")]
             [Address(RVA = "0x925A30", Offset = "0x924430", VA = "0x180925A30")]
             internal void _003CMax_003Eb__0(int level)
             {
-                throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE0F token=0x600BE0F RVA=0x925A30");
+                // Reimplemented token=0x0600BE0F nativeRVA=0x925A30.
+                // Evidence: evidence/skillmanager-recovery.json.
+                this._003C_003E4__this.Value = level * this.factor;
             }
         }
 
@@ -263,14 +279,17 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
             public _003C_003Ec__DisplayClass7_0()
             {
-                throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE10 token=0x600BE10 RVA=0x6C2000");
+                // Reimplemented token=0x0600BE10 nativeRVA=0x6C2000.
+                // Evidence: evidence/skillmanager-recovery.json.
             }
 
             [Token(Token = "0x600BE11")]
             [Address(RVA = "0x925A60", Offset = "0x924460", VA = "0x180925A60")]
             internal void _003CCustom_003Eb__0(int level)
             {
-                throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE11 token=0x600BE11 RVA=0x925A60");
+                // Reimplemented token=0x0600BE11 nativeRVA=0x925A60.
+                // Evidence: evidence/skillmanager-recovery.json.
+                this._003C_003E4__this.Value = this.rule(level);
             }
         }
 
@@ -290,14 +309,17 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
             public _003C_003Ec__DisplayClass8_0()
             {
-                throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE12 token=0x600BE12 RVA=0x6C2000");
+                // Reimplemented token=0x0600BE12 nativeRVA=0x6C2000.
+                // Evidence: evidence/skillmanager-recovery.json.
             }
 
             [Token(Token = "0x600BE13")]
             [Address(RVA = "0x925AA0", Offset = "0x9244A0", VA = "0x180925AA0")]
             internal void _003CElite_003Eb__0()
             {
-                throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE13 token=0x600BE13 RVA=0x925AA0");
+                // Reimplemented token=0x0600BE13 nativeRVA=0x925AA0.
+                // Evidence: evidence/skillmanager-recovery.json.
+                this._003C_003E4__this.Value = this.absolute;
             }
         }
 
@@ -310,70 +332,100 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             [Token(Token = "0x600BE02")]
             [Address(RVA = "0x925300", Offset = "0x923D00", VA = "0x180925300", Slot = "4")]
-            get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE02 token=0x600BE02 RVA=0x925300"); }
+            get
+            { // Reimplemented token=0x0600BE02 nativeRVA=0x925300.
+                // Evidence: evidence/skillmanager-recovery.json.
+                return this.Value;
+            }
         }
 
         [Token(Token = "0x600BE03")]
         [Address(RVA = "0x925330", Offset = "0x923D30", VA = "0x180925330")]
         public static implicit operator float(FloatBuff buff)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE03 token=0x600BE03 RVA=0x925330");
+            // Reimplemented token=0x0600BE03 nativeRVA=0x925330.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return buff.Value;
         }
 
         [Token(Token = "0x600BE04")]
         [Address(RVA = "0x925350", Offset = "0x923D50", VA = "0x180925350", Slot = "5")]
         public virtual FloatBuff Default(float val)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE04 token=0x600BE04 RVA=0x925350");
+            // Reimplemented token=0x0600BE04 nativeRVA=0x925350.
+            // Evidence: evidence/skillmanager-recovery.json.
+            this.Value = val;
+            return this;
         }
 
         [Token(Token = "0x600BE05")]
         [Address(RVA = "0x925360", Offset = "0x923D60", VA = "0x180925360")]
         public FloatBuff PerLevel(float factor)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE05 token=0x600BE05 RVA=0x925360");
+            // Reimplemented token=0x0600BE05 nativeRVA=0x925360.
+            // Evidence: evidence/skillmanager-recovery.json.
+            var display = new _003C_003Ec__DisplayClass5_0 { _003C_003E4__this = this, factor = factor };
+            this.BaseRuleFunc = display._003CPerLevel_003Eb__0;
+            return this;
         }
 
         [Token(Token = "0x600BE06")]
         [Address(RVA = "0x9254D0", Offset = "0x923ED0", VA = "0x1809254D0")]
         public FloatBuff Max(float factor)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE06 token=0x600BE06 RVA=0x9254D0");
+            // Reimplemented token=0x0600BE06 nativeRVA=0x9254D0.
+            // Evidence: evidence/skillmanager-recovery.json.
+            var display = new _003C_003Ec__DisplayClass6_0 { _003C_003E4__this = this, factor = factor / 50f };
+            this.BaseRuleFunc = display._003CMax_003Eb__0;
+            return this;
         }
 
         [Token(Token = "0x600BE07")]
         [Address(RVA = "0x925640", Offset = "0x924040", VA = "0x180925640")]
         public FloatBuff Custom(Func<int, float> rule)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE07 token=0x600BE07 RVA=0x925640");
+            // Reimplemented token=0x0600BE07 nativeRVA=0x925640.
+            // Evidence: evidence/skillmanager-recovery.json.
+            var display = new _003C_003Ec__DisplayClass7_0 { _003C_003E4__this = this, rule = rule };
+            this.BaseRuleFunc = display._003CCustom_003Eb__0;
+            return this;
         }
 
         [Token(Token = "0x600BE08")]
         [Address(RVA = "0x925820", Offset = "0x924220", VA = "0x180925820")]
         public FloatBuff Elite(float absolute)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE08 token=0x600BE08 RVA=0x925820");
+            // Reimplemented token=0x0600BE08 nativeRVA=0x925820.
+            // Evidence: evidence/skillmanager-recovery.json.
+            var display = new _003C_003Ec__DisplayClass8_0 { _003C_003E4__this = this, absolute = absolute };
+            this.EliteRuleFunc = display._003CElite_003Eb__0;
+            return this;
         }
 
         [Token(Token = "0x600BE09")]
         [Address(RVA = "0x925990", Offset = "0x924390", VA = "0x180925990", Slot = "6")]
         public virtual void Apply(ref float val)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE09 token=0x600BE09 RVA=0x925990");
+            // Reimplemented token=0x0600BE09 nativeRVA=0x925990.
+            // Evidence: evidence/skillmanager-recovery.json.
+            throw new NotImplementedException("FloatBuff shall be applied manually");
         }
 
         [Token(Token = "0x600BE0A")]
         [Address(RVA = "0x9259E0", Offset = "0x9243E0", VA = "0x1809259E0", Slot = "7")]
         public virtual float Apply(float val)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE0A token=0x600BE0A RVA=0x9259E0");
+            // Reimplemented token=0x0600BE0A nativeRVA=0x9259E0.
+            // Evidence: evidence/skillmanager-recovery.json.
+            throw new NotImplementedException("FloatBuff shall be applied manually");
         }
 
         [Token(Token = "0x600BE0B")]
         [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
         public FloatBuff()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE0B token=0x600BE0B RVA=0x6C2000");
+            // Reimplemented token=0x0600BE0B nativeRVA=0x6C2000.
+            // Evidence: evidence/skillmanager-recovery.json.
         }
     }
 
@@ -391,32 +443,71 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             [Token(Token = "0x600BE14")]
             [Address(RVA = "0x925AC0", Offset = "0x9244C0", VA = "0x180925AC0")]
             [CompilerGenerated]
-            add { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE14 token=0x600BE14 RVA=0x925AC0"); }
+            add
+            { // Reimplemented token=0x0600BE14 nativeRVA=0x925AC0.
+                // Evidence: evidence/skillmanager-recovery.json.
+                Action<bool> current = this.m_OnResult;
+                Action<bool> snapshot;
+                do
+                {
+                    snapshot = current;
+                    Action<bool> updated = (Action<bool>)Delegate.Combine(snapshot, value);
+                    current = Interlocked.CompareExchange(ref this.m_OnResult, updated, snapshot);
+                } while (!ReferenceEquals(current, snapshot));
+            }
             [Token(Token = "0x600BE15")]
             [Address(RVA = "0x925BD0", Offset = "0x9245D0", VA = "0x180925BD0")]
             [CompilerGenerated]
-            remove { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE15 token=0x600BE15 RVA=0x925BD0"); }
+            remove
+            { // Reimplemented token=0x0600BE15 nativeRVA=0x925BD0.
+                // Evidence: evidence/skillmanager-recovery.json.
+                Action<bool> current = this.m_OnResult;
+                Action<bool> snapshot;
+                do
+                {
+                    snapshot = current;
+                    Action<bool> updated = (Action<bool>)Delegate.Remove(snapshot, value);
+                    current = Interlocked.CompareExchange(ref this.m_OnResult, updated, snapshot);
+                } while (!ReferenceEquals(current, snapshot));
+            }
         }
 
         [Token(Token = "0x600BE16")]
         [Address(RVA = "0x925CE0", Offset = "0x9246E0", VA = "0x180925CE0")]
         public bool Roll()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE16 token=0x600BE16 RVA=0x925CE0");
+            // Reimplemented token=0x0600BE16 nativeRVA=0x925CE0.
+            // Evidence: evidence/skillmanager-recovery.json.
+            if (!(this.Value > 0f))
+            {
+                return false;
+            }
+            bool result = this.Value >= UnityEngine.Random.Range(0f, 1f);
+            this.m_OnResult?.Invoke(result);
+            return result;
         }
 
         [Token(Token = "0x600BE17")]
         [Address(RVA = "0x925D90", Offset = "0x924790", VA = "0x180925D90")]
         public bool Roll(float precomputed)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE17 token=0x600BE17 RVA=0x925D90");
+            // Reimplemented token=0x0600BE17 nativeRVA=0x925D90.
+            // Evidence: evidence/skillmanager-recovery.json.
+            if (!(this.Value > 0f))
+            {
+                return false;
+            }
+            bool result = this.Value >= precomputed;
+            this.m_OnResult?.Invoke(result);
+            return result;
         }
 
         [Token(Token = "0x600BE18")]
         [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
         public ProbabilityBuff()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE18 token=0x600BE18 RVA=0x6C2000");
+            // Reimplemented token=0x0600BE18 nativeRVA=0x6C2000.
+            // Evidence: evidence/skillmanager-recovery.json.
         }
     }
 
@@ -427,21 +518,26 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         [Address(RVA = "0x925DE0", Offset = "0x9247E0", VA = "0x180925DE0", Slot = "6")]
         public override void Apply(ref float val)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE19 token=0x600BE19 RVA=0x925DE0");
+            // Reimplemented token=0x0600BE19 nativeRVA=0x925DE0.
+            // Evidence: evidence/skillmanager-recovery.json.
+            val = (1f + this.Value) * val;
         }
 
         [Token(Token = "0x600BE1A")]
         [Address(RVA = "0x925E00", Offset = "0x924800", VA = "0x180925E00", Slot = "7")]
         public override float Apply(float val)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE1A token=0x600BE1A RVA=0x925E00");
+            // Reimplemented token=0x0600BE1A nativeRVA=0x925E00.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return (1f + this.Value) * val;
         }
 
         [Token(Token = "0x600BE1B")]
         [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
         public GainBuff()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE1B token=0x600BE1B RVA=0x6C2000");
+            // Reimplemented token=0x0600BE1B nativeRVA=0x6C2000.
+            // Evidence: evidence/skillmanager-recovery.json.
         }
     }
 
@@ -452,21 +548,26 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         [Address(RVA = "0x925E20", Offset = "0x924820", VA = "0x180925E20", Slot = "6")]
         public override void Apply(ref float val)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE1C token=0x600BE1C RVA=0x925E20");
+            // Reimplemented token=0x0600BE1C nativeRVA=0x925E20.
+            // Evidence: evidence/skillmanager-recovery.json.
+            val = (1f - this.Value) * val;
         }
 
         [Token(Token = "0x600BE1D")]
         [Address(RVA = "0x925E40", Offset = "0x924840", VA = "0x180925E40", Slot = "7")]
         public override float Apply(float val)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE1D token=0x600BE1D RVA=0x925E40");
+            // Reimplemented token=0x0600BE1D nativeRVA=0x925E40.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return (1f - this.Value) * val;
         }
 
         [Token(Token = "0x600BE1E")]
         [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
         public LossBuff()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE1E token=0x600BE1E RVA=0x6C2000");
+            // Reimplemented token=0x0600BE1E nativeRVA=0x6C2000.
+            // Evidence: evidence/skillmanager-recovery.json.
         }
     }
 
@@ -482,21 +583,30 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             [Token(Token = "0x600BE1F")]
             [Address(RVA = "0x925E60", Offset = "0x924860", VA = "0x180925E60", Slot = "4")]
-            get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE1F token=0x600BE1F RVA=0x925E60"); }
+            get
+            { // Reimplemented token=0x0600BE1F nativeRVA=0x925E60.
+                // Evidence: evidence/skillmanager-recovery.json.
+                return this.Value;
+            }
         }
 
         [Token(Token = "0x600BE20")]
         [Address(RVA = "0x925E90", Offset = "0x924890", VA = "0x180925E90")]
         public BooleanBuff()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE20 token=0x600BE20 RVA=0x925E90");
+            // Reimplemented token=0x0600BE20 nativeRVA=0x925E90.
+            // Evidence: evidence/skillmanager-recovery.json.
+            this.BaseRuleFunc = this._003C_002Ector_003Eb__3_0;
+            this.EliteRuleFunc = this._003C_002Ector_003Eb__3_1;
         }
 
         [Token(Token = "0x600BE21")]
         [Address(RVA = "0x925FF0", Offset = "0x9249F0", VA = "0x180925FF0")]
         public static implicit operator bool(BooleanBuff buff)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE21 token=0x600BE21 RVA=0x925FF0");
+            // Reimplemented token=0x0600BE21 nativeRVA=0x925FF0.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return buff.Value;
         }
 
         [Token(Token = "0x600BE22")]
@@ -504,7 +614,9 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         [CompilerGenerated]
         private void _003C_002Ector_003Eb__3_0(int level)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE22 token=0x600BE22 RVA=0x926010");
+            // Reimplemented token=0x0600BE22 nativeRVA=0x926010.
+            // Evidence: evidence/skillmanager-recovery.json.
+            this.Value = false;
         }
 
         [Token(Token = "0x600BE23")]
@@ -512,7 +624,9 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         [CompilerGenerated]
         private void _003C_002Ector_003Eb__3_1()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE23 token=0x600BE23 RVA=0x7C5DA0");
+            // Reimplemented token=0x0600BE23 nativeRVA=0x7C5DA0.
+            // Evidence: evidence/skillmanager-recovery.json.
+            this.Value = true;
         }
     }
 
@@ -535,13 +649,17 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             [Token(Token = "0x600BE29")]
             public _003C_003Ec__DisplayClass6_0()
             {
-                throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE29 token=0x600BE29 RVA=unavailable");
+                // Reimplemented token=0x0600BE29 nativeRVA=0x6C2000.
+                // Evidence: evidence/skillmanager-recovery.json.
             }
 
             [Token(Token = "0x600BE2A")]
             internal T _003CBaseRule_003Eb__0(int level)
             {
-                throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE2A token=0x600BE2A RVA=unavailable");
+                // Reimplemented token=0x0600BE2A nativeRVA=0x358BA60.
+                // Evidence: evidence/skillmanager-recovery.json.
+                this._003C_003E4__this.Value = this.rule(level);
+                return this._003C_003E4__this.Value;
             }
         }
 
@@ -560,13 +678,17 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             [Token(Token = "0x600BE2B")]
             public _003C_003Ec__DisplayClass7_0()
             {
-                throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE2B token=0x600BE2B RVA=unavailable");
+                // Reimplemented token=0x0600BE2B nativeRVA=0x6C2000.
+                // Evidence: evidence/skillmanager-recovery.json.
             }
 
             [Token(Token = "0x600BE2C")]
             internal T _003CEliteRule_003Eb__0()
             {
-                throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE2C token=0x600BE2C RVA=unavailable");
+                // Reimplemented token=0x0600BE2C nativeRVA=0x358F300.
+                // Evidence: evidence/skillmanager-recovery.json.
+                this._003C_003E4__this.Value = this.rule();
+                return this._003C_003E4__this.Value;
             }
         }
 
@@ -586,31 +708,46 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         public override object ValueObj
         {
             [Token(Token = "0x600BE24")]
-            get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE24 token=0x600BE24 RVA=unavailable"); }
+            get
+            { // Reimplemented token=0x0600BE24 nativeRVA=0x38F9F60.
+                // Evidence: evidence/skillmanager-recovery.json.
+                return this.Value;
+            }
         }
 
         [Token(Token = "0x600BE25")]
         public static implicit operator T(Buff<T> buff)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE25 token=0x600BE25 RVA=unavailable");
+            // Reimplemented token=0x0600BE25 nativeRVA=0x373DDD0.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return buff.Value;
         }
 
         [Token(Token = "0x600BE26")]
         public Buff<T> BaseRule(Func<int, T> rule)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE26 token=0x600BE26 RVA=unavailable");
+            // Reimplemented token=0x0600BE26 nativeRVA=0x3ECBDE0.
+            // Evidence: evidence/skillmanager-recovery.json.
+            var display = new _003C_003Ec__DisplayClass6_0 { _003C_003E4__this = this, rule = rule };
+            this.BaseRuleFunc = display._003CBaseRule_003Eb__0;
+            return this;
         }
 
         [Token(Token = "0x600BE27")]
         public Buff<T> EliteRule(Func<T> rule)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE27 token=0x600BE27 RVA=unavailable");
+            // Reimplemented token=0x0600BE27 nativeRVA=0x3ECBFC0.
+            // Evidence: evidence/skillmanager-recovery.json.
+            var display = new _003C_003Ec__DisplayClass7_0 { _003C_003E4__this = this, rule = rule };
+            this.EliteRuleFunc = display._003CEliteRule_003Eb__0;
+            return this;
         }
 
         [Token(Token = "0x600BE28")]
         public Buff()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE28 token=0x600BE28 RVA=unavailable");
+            // Reimplemented token=0x0600BE28 nativeRVA=0x6C2000.
+            // Evidence: evidence/skillmanager-recovery.json.
         }
     }
 
@@ -629,14 +766,17 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
             public _003C_003Ec__DisplayClass7_0()
             {
-                throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE35 token=0x600BE35 RVA=0x6C2000");
+                // Reimplemented token=0x0600BE35 nativeRVA=0x6C2000.
+                // Evidence: evidence/skillmanager-recovery.json.
             }
 
             [Token(Token = "0x600BE36")]
             [Address(RVA = "0x926590", Offset = "0x924F90", VA = "0x180926590")]
             internal void _003CLog_003Eb__0(SkillAction _, float f)
             {
-                throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE36 token=0x600BE36 RVA=0x926590");
+                // Reimplemented token=0x0600BE36 nativeRVA=0x926590.
+                // Evidence: evidence/skillmanager-recovery.json.
+                Debug.Log(string.Format(this.log, f));
             }
         }
 
@@ -663,39 +803,83 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             [Token(Token = "0x600BE2D")]
             [Address(RVA = "0x926020", Offset = "0x924A20", VA = "0x180926020")]
             [CompilerGenerated]
-            add { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE2D token=0x600BE2D RVA=0x926020"); }
+            add
+            { // Reimplemented token=0x0600BE2D nativeRVA=0x926020.
+                // Evidence: evidence/skillmanager-recovery.json.
+                Action<SkillAction, float> current = this.m_ExternalEvent;
+                Action<SkillAction, float> snapshot;
+                do
+                {
+                    snapshot = current;
+                    Action<SkillAction, float> updated = (Action<SkillAction, float>)Delegate.Combine(snapshot, value);
+                    current = Interlocked.CompareExchange(ref this.m_ExternalEvent, updated, snapshot);
+                } while (!ReferenceEquals(current, snapshot));
+            }
             [Token(Token = "0x600BE2E")]
             [Address(RVA = "0x926130", Offset = "0x924B30", VA = "0x180926130")]
             [CompilerGenerated]
-            remove { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE2E token=0x600BE2E RVA=0x926130"); }
+            remove
+            { // Reimplemented token=0x0600BE2E nativeRVA=0x926130.
+                // Evidence: evidence/skillmanager-recovery.json.
+                Action<SkillAction, float> current = this.m_ExternalEvent;
+                Action<SkillAction, float> snapshot;
+                do
+                {
+                    snapshot = current;
+                    Action<SkillAction, float> updated = (Action<SkillAction, float>)Delegate.Remove(snapshot, value);
+                    current = Interlocked.CompareExchange(ref this.m_ExternalEvent, updated, snapshot);
+                } while (!ReferenceEquals(current, snapshot));
+            }
         }
 
         [Token(Token = "0x600BE2F")]
         [Address(RVA = "0x926240", Offset = "0x924C40", VA = "0x180926240", Slot = "4")]
         public virtual void Complete(float val = 1f)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE2F token=0x600BE2F RVA=0x926240");
+            // Reimplemented token=0x0600BE2F nativeRVA=0x926240.
+            // Evidence: evidence/skillmanager-recovery.json.
+            if (this.StartTime > 0f)
+            {
+                float time = Time.time;
+                if (this.m_ExternalEvent != null)
+                {
+                    this.m_ExternalEvent.Invoke(this, (time - this.StartTime) * this.FactorValue);
+                }
+                this.StartTime = 0f;
+            }
+            else
+            {
+                this.m_ExternalEvent?.Invoke(this, val * this.FactorValue);
+            }
         }
 
         [Token(Token = "0x600BE30")]
         [Address(RVA = "0x9262F0", Offset = "0x924CF0", VA = "0x1809262F0")]
         public SkillAction Log(string log)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE30 token=0x600BE30 RVA=0x9262F0");
+            // Reimplemented token=0x0600BE30 nativeRVA=0x9262F0.
+            // Evidence: evidence/skillmanager-recovery.json.
+            var display = new _003C_003Ec__DisplayClass7_0 { log = log };
+            this.ExternalEvent += display._003CLog_003Eb__0;
+            return this;
         }
 
         [Token(Token = "0x600BE31")]
         [Address(RVA = "0x926400", Offset = "0x924E00", VA = "0x180926400", Slot = "5")]
         public virtual void Begin()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE31 token=0x600BE31 RVA=0x926400");
+            // Reimplemented token=0x0600BE31 nativeRVA=0x926400.
+            // Evidence: evidence/skillmanager-recovery.json.
+            this.StartTime = Time.time;
         }
 
         [Token(Token = "0x600BE32")]
         [Address(RVA = "0x926460", Offset = "0x924E60", VA = "0x180926460")]
         protected void InvokeExternal(float val)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE32 token=0x600BE32 RVA=0x926460");
+            // Reimplemented token=0x0600BE32 nativeRVA=0x926460.
+            // Evidence: evidence/skillmanager-recovery.json.
+            this.m_ExternalEvent?.Invoke(this, val * this.FactorValue);
         }
 
         [Token(Token = "0x600BE33")]
@@ -709,7 +893,9 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         [Address(RVA = "0x926580", Offset = "0x924F80", VA = "0x180926580")]
         public SkillAction()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE34 token=0x600BE34 RVA=0x926580");
+            // Reimplemented token=0x0600BE34 nativeRVA=0x926580.
+            // Evidence: evidence/skillmanager-recovery.json.
+            this.FactorValue = 1f;
         }
     }
 
@@ -731,13 +917,19 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             [Token(Token = "0x600BE3D")]
             public _003C_003Ec__DisplayClass4_0()
             {
-                throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE3D token=0x600BE3D RVA=unavailable");
+                // Reimplemented token=0x0600BE3D nativeRVA=0x6C2000.
+                // Evidence: evidence/skillmanager-recovery.json.
             }
 
             [Token(Token = "0x600BE3E")]
             internal void _003C_002Ector_003Eb__0(float val, TFilter filter1)
             {
-                throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE3E token=0x600BE3E RVA=unavailable");
+                // Reimplemented token=0x0600BE3E nativeRVA=0x3586100.
+                // Evidence: evidence/skillmanager-recovery.json.
+                if (this.condition(filter1))
+                {
+                    this._003C_003E4__this.InvokeExternal(val);
+                }
             }
         }
 
@@ -751,34 +943,73 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             [Token(Token = "0x600BE37")]
             [CompilerGenerated]
-            add { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE37 token=0x600BE37 RVA=unavailable"); }
+            add
+            { // Reimplemented token=0x0600BE37 nativeRVA=0x3741FB0.
+                // Evidence: evidence/skillmanager-recovery.json.
+                Action<float, TFilter> current = this.m_InnerEvent;
+                Action<float, TFilter> snapshot;
+                do
+                {
+                    snapshot = current;
+                    Action<float, TFilter> updated = (Action<float, TFilter>)Delegate.Combine(snapshot, value);
+                    current = Interlocked.CompareExchange(ref this.m_InnerEvent, updated, snapshot);
+                } while (!ReferenceEquals(current, snapshot));
+            }
             [Token(Token = "0x600BE38")]
             [CompilerGenerated]
-            remove { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE38 token=0x600BE38 RVA=unavailable"); }
+            remove
+            { // Reimplemented token=0x0600BE38 nativeRVA=0x37420C0.
+                // Evidence: evidence/skillmanager-recovery.json.
+                Action<float, TFilter> current = this.m_InnerEvent;
+                Action<float, TFilter> snapshot;
+                do
+                {
+                    snapshot = current;
+                    Action<float, TFilter> updated = (Action<float, TFilter>)Delegate.Remove(snapshot, value);
+                    current = Interlocked.CompareExchange(ref this.m_InnerEvent, updated, snapshot);
+                } while (!ReferenceEquals(current, snapshot));
+            }
         }
 
         [Token(Token = "0x600BE39")]
         public SkillAction()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE39 token=0x600BE39 RVA=unavailable");
+            // Reimplemented token=0x0600BE39 nativeRVA=0x926580.
+            // Evidence: evidence/skillmanager-recovery.json.
         }
 
         [Token(Token = "0x600BE3A")]
         private SkillAction(SkillAction<TFilter> action, Func<TFilter, bool> condition)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE3A token=0x600BE3A RVA=unavailable");
+            // Reimplemented token=0x0600BE3A nativeRVA=0x390D050.
+            // Evidence: evidence/skillmanager-recovery.json.
+            var display = new _003C_003Ec__DisplayClass4_0 { condition = condition, _003C_003E4__this = this };
+            action.InnerEvent += display._003C_002Ector_003Eb__0;
         }
 
         [Token(Token = "0x600BE3B")]
         public void Complete(TFilter filter, float val = 1f)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE3B token=0x600BE3B RVA=unavailable");
+            // Reimplemented token=0x0600BE3B nativeRVA=0x390D1F0.
+            // Evidence: evidence/skillmanager-recovery.json.
+            float value;
+            if (this.StartTime != 0f)
+            {
+                value = Time.time - this.StartTime;
+            }
+            else
+            {
+                value = val * this.FactorValue;
+            }
+            this.m_InnerEvent?.Invoke(value, filter);
         }
 
         [Token(Token = "0x600BE3C")]
         public SkillAction Where(Func<TFilter, bool> condition)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE3C token=0x600BE3C RVA=unavailable");
+            // Reimplemented token=0x0600BE3C nativeRVA=0x390D3E0.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return new SkillAction<TFilter>(this, condition);
         }
     }
 
@@ -800,7 +1031,8 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
             [Token(Token = "0x600BE45")]
             public _003C_003Ec__DisplayClass4_0()
             {
-                throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE45 token=0x600BE45 RVA=unavailable");
+                // Reimplemented token=0x0600BE45 nativeRVA=0x6C2000.
+                // Evidence: evidence/skillmanager-recovery.json.
             }
 
             [Token(Token = "0x600BE46")]
@@ -820,10 +1052,32 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         {
             [Token(Token = "0x600BE40")]
             [CompilerGenerated]
-            add { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE40 token=0x600BE40 RVA=unavailable"); }
+            add
+            { // Reimplemented token=0x0600BE40 nativeRVA=0x3741FB0.
+                // Evidence: evidence/skillmanager-recovery.json.
+                Action<float, TFilter> current = this.m_InnerEvent;
+                Action<float, TFilter> snapshot;
+                do
+                {
+                    snapshot = current;
+                    Action<float, TFilter> updated = (Action<float, TFilter>)Delegate.Combine(snapshot, value);
+                    current = Interlocked.CompareExchange(ref this.m_InnerEvent, updated, snapshot);
+                } while (!ReferenceEquals(current, snapshot));
+            }
             [Token(Token = "0x600BE41")]
             [CompilerGenerated]
-            remove { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE41 token=0x600BE41 RVA=unavailable"); }
+            remove
+            { // Reimplemented token=0x0600BE41 nativeRVA=0x37420C0.
+                // Evidence: evidence/skillmanager-recovery.json.
+                Action<float, TFilter> current = this.m_InnerEvent;
+                Action<float, TFilter> snapshot;
+                do
+                {
+                    snapshot = current;
+                    Action<float, TFilter> updated = (Action<float, TFilter>)Delegate.Remove(snapshot, value);
+                    current = Interlocked.CompareExchange(ref this.m_InnerEvent, updated, snapshot);
+                } while (!ReferenceEquals(current, snapshot));
+            }
         }
 
         [Token(Token = "0x600BE3F")]
@@ -835,19 +1089,34 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         [Token(Token = "0x600BE42")]
         private SkillDependency(SkillDependency<TFilter> action, Func<TFilter, float> condition)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE42 token=0x600BE42 RVA=unavailable");
+            // Reimplemented token=0x0600BE42 nativeRVA=0x390D050.
+            // Evidence: evidence/skillmanager-recovery.json.
+            var display = new _003C_003Ec__DisplayClass4_0 { condition = condition, _003C_003E4__this = this };
+            action.InnerEvent += display._003C_002Ector_003Eb__0;
         }
 
         [Token(Token = "0x600BE43")]
         public void Complete(TFilter filter, float val = 1f)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE43 token=0x600BE43 RVA=unavailable");
+            // Reimplemented token=0x0600BE43 nativeRVA=0x390DF00.
+            // Evidence: evidence/skillmanager-recovery.json.
+            if (this.m_InnerEvent != null)
+            {
+                float value = val;
+                if (this.StartTime > 0f)
+                {
+                    value = Time.time - this.StartTime;
+                }
+                this.m_InnerEvent.Invoke(value, filter);
+            }
         }
 
         [Token(Token = "0x600BE44")]
         public SkillAction Factor(Func<TFilter, float> condition)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE44 token=0x600BE44 RVA=unavailable");
+            // Reimplemented token=0x0600BE44 nativeRVA=0x390D3E0.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return new SkillDependency<TFilter>(this, condition);
         }
     }
 
@@ -936,70 +1205,89 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         [Address(RVA = "0x926660", Offset = "0x925060", VA = "0x180926660")]
         static _003C_003Ec()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE47 token=0x600BE47 RVA=0x926660");
+            // Reimplemented token=0x0600BE47 nativeRVA=0x926660.
+            // Evidence: evidence/skillmanager-recovery.json.
+            _003C_003E9 = new _003C_003Ec();
         }
 
         [Token(Token = "0x600BE48")]
         [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
         public _003C_003Ec()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE48 token=0x600BE48 RVA=0x6C2000");
+            // Reimplemented token=0x0600BE48 nativeRVA=0x6C2000.
+            // Evidence: evidence/skillmanager-recovery.json.
         }
 
         [Token(Token = "0x600BE49")]
         [Address(RVA = "0x6C37D0", Offset = "0x6C21D0", VA = "0x1806C37D0")]
         internal float _003CGetWeaponBuffs_003Eb__73_0(int _)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE49 token=0x600BE49 RVA=0x6C37D0");
+            // Reimplemented token=0x0600BE49 nativeRVA=0x6C37D0.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return 1f;
         }
 
         [Token(Token = "0x600BE4A")]
         [Address(RVA = "0x926700", Offset = "0x925100", VA = "0x180926700")]
         internal bool _003CCreateMental_003Eb__133_5(Skill skill)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE4A token=0x600BE4A RVA=0x926700");
+            // Reimplemented token=0x0600BE4A nativeRVA=0x926700.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return skill.Id == ESkillId.Lockpicking;
         }
 
         [Token(Token = "0x600BE4B")]
         [Address(RVA = "0x926720", Offset = "0x925120", VA = "0x180926720")]
         internal bool _003CCreateMental_003Eb__133_6(Skill skill)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE4B token=0x600BE4B RVA=0x926720");
+            // Reimplemented token=0x0600BE4B nativeRVA=0x926720.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return skill.Id == ESkillId.Crafting;
         }
 
         [Token(Token = "0x600BE4C")]
         [Address(RVA = "0x7E4820", Offset = "0x7E3220", VA = "0x1807E4820")]
         internal bool _003CCreateMental_003Eb__133_0(bool x)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE4C token=0x600BE4C RVA=0x7E4820");
+            // Reimplemented token=0x0600BE4C nativeRVA=0x7E4820.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return x;
         }
 
         [Token(Token = "0x600BE4D")]
         [Address(RVA = "0x926740", Offset = "0x925140", VA = "0x180926740")]
         internal bool _003CCreateMental_003Eb__133_1(bool x)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE4D token=0x600BE4D RVA=0x926740");
+            // Reimplemented token=0x0600BE4D nativeRVA=0x926740.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return !x;
         }
 
         [Token(Token = "0x600BE4E")]
         [Address(RVA = "0x926750", Offset = "0x925150", VA = "0x180926750")]
         internal bool _003CCreateMental_003Eb__133_2(Skill skill)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE4E token=0x600BE4E RVA=0x926750");
+            // Reimplemented token=0x0600BE4E nativeRVA=0x926750.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return skill.Id == ESkillId.Intellect;
         }
 
         [Token(Token = "0x600BE4F")]
         [Address(RVA = "0x926770", Offset = "0x925170", VA = "0x180926770")]
         internal bool _003CCreateMental_003Eb__133_3(Skill skill)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE4F token=0x600BE4F RVA=0x926770");
+            // Reimplemented token=0x0600BE4F nativeRVA=0x926770.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return skill.Id == ESkillId.Attention;
         }
 
         [Token(Token = "0x600BE50")]
         [Address(RVA = "0x926790", Offset = "0x925190", VA = "0x180926790")]
         internal bool _003CCreateMental_003Eb__133_4(Skill skill)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE50 token=0x600BE50 RVA=0x926790");
+            // Reimplemented token=0x0600BE50 nativeRVA=0x926790.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return skill.Id == ESkillId.Perception;
         }
 
         [Token(Token = "0x600BE51")]
@@ -1013,14 +1301,18 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         [Address(RVA = "0x926800", Offset = "0x925200", VA = "0x180926800")]
         internal bool _003CCreatePhysical_003Eb__140_7(float x)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE52 token=0x600BE52 RVA=0x926800");
+            // Reimplemented token=0x0600BE52 nativeRVA=0x926800.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return x > 0f;
         }
 
         [Token(Token = "0x600BE53")]
         [Address(RVA = "0x926800", Offset = "0x925200", VA = "0x180926800")]
         internal bool _003CCreatePhysical_003Eb__140_8(float x)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE53 token=0x600BE53 RVA=0x926800");
+            // Reimplemented token=0x0600BE53 nativeRVA=0x926800.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return x > 0f;
         }
 
         [Token(Token = "0x600BE54")]
@@ -1041,35 +1333,50 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         [Address(RVA = "0x9268B0", Offset = "0x9252B0", VA = "0x1809268B0")]
         internal float _003CCreatePractical_003Eb__188_2(int i)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE56 token=0x600BE56 RVA=0x9268B0");
+            // Reimplemented token=0x0600BE56 nativeRVA=0x9268B0.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return i * 0.01f + 1f;
         }
 
         [Token(Token = "0x600BE57")]
         [Address(RVA = "0x9268D0", Offset = "0x9252D0", VA = "0x1809268D0")]
         internal bool _003CCreatePractical_003Eb__188_3(Skill x)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE57 token=0x600BE57 RVA=0x9268D0");
+            // Reimplemented token=0x0600BE57 nativeRVA=0x9268D0.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return x.Id == ESkillId.FieldMedicine || x.Id == ESkillId.FirstAid;
         }
 
         [Token(Token = "0x600BE58")]
         [Address(RVA = "0x7E4820", Offset = "0x7E3220", VA = "0x1807E4820")]
         internal bool _003CCreatePractical_003Eb__188_4(bool x)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE58 token=0x600BE58 RVA=0x7E4820");
+            // Reimplemented token=0x0600BE58 nativeRVA=0x7E4820.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return x;
         }
 
         [Token(Token = "0x600BE59")]
         [Address(RVA = "0x926900", Offset = "0x925300", VA = "0x180926900")]
         internal bool _003CCreatePractical_003Eb__188_5(ShotParams p)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE59 token=0x600BE59 RVA=0x926900");
+            // Reimplemented token=0x0600BE59 nativeRVA=0x926900.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return p.Distance >= 70f && p.HoldBreath && p.BodyPart == EBodyPart.Head;
         }
 
         [Token(Token = "0x600BE5A")]
         [Address(RVA = "0x926940", Offset = "0x925340", VA = "0x180926940")]
         internal float _003CCreatePractical_003Eb__188_6(int i)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE5A token=0x600BE5A RVA=0x926940");
+            // Reimplemented token=0x0600BE5A nativeRVA=0x926940.
+            // Evidence: evidence/skillmanager-recovery.json.
+            float value = i / 10f;
+            if (value <= 0f)
+            {
+                return 0f;
+            }
+            return Mathf.Min(2f, value);
         }
     }
 
@@ -1089,49 +1396,90 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
         public _003C_003Ec__DisplayClass140_0()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE5B token=0x600BE5B RVA=0x6C2000");
+            // Reimplemented token=0x0600BE5B nativeRVA=0x6C2000.
+            // Evidence: evidence/skillmanager-recovery.json.
         }
 
         [Token(Token = "0x600BE5C")]
         [Address(RVA = "0x926970", Offset = "0x925370", VA = "0x180926970")]
         internal float _003CCreatePhysical_003Eb__0(MovementParams movement)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE5C token=0x600BE5C RVA=0x926970");
+            // Reimplemented token=0x0600BE5C nativeRVA=0x926970.
+            // Evidence: evidence/skillmanager-recovery.json.
+            if (movement.Overweight > 0f)
+            {
+                return 0f;
+            }
+            GlobalConfiguration.GlobalSkillsSettings settings = this._003C_003E4__this.Settings;
+            return (1f + settings.Endurance.GainPerFatigueStack * movement.Fatigue) * settings.Endurance.SprintAction;
         }
 
         [Token(Token = "0x600BE5D")]
         [Address(RVA = "0x926A00", Offset = "0x925400", VA = "0x180926A00")]
         internal float _003CCreatePhysical_003Eb__1(MovementParams movement)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE5D token=0x600BE5D RVA=0x926A00");
+            // Reimplemented token=0x0600BE5D nativeRVA=0x926A00.
+            // Evidence: evidence/skillmanager-recovery.json.
+            if (movement.Overweight > 0f)
+            {
+                return 0f;
+            }
+            GlobalConfiguration.GlobalSkillsSettings settings = this._003C_003E4__this.Settings;
+            return (1f + settings.Endurance.GainPerFatigueStack * movement.Fatigue) * settings.Endurance.MovementAction;
         }
 
         [Token(Token = "0x600BE5E")]
         [Address(RVA = "0x926A90", Offset = "0x925490", VA = "0x180926A90")]
         internal float _003CCreatePhysical_003Eb__2(MovementParams movement)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE5E token=0x600BE5E RVA=0x926A90");
+            // Reimplemented token=0x0600BE5E nativeRVA=0x926A90.
+            // Evidence: evidence/skillmanager-recovery.json.
+            if (!(movement.Overweight > 0f))
+            {
+                return 0f;
+            }
+            GlobalConfiguration.GlobalSkillsSettings settings = this._003C_003E4__this.Settings;
+            return (settings.Strength.SprintActionMax - settings.Strength.SprintActionMin) * Mathf.Clamp01(movement.Overweight)
+                + settings.Strength.SprintActionMin;
         }
 
         [Token(Token = "0x600BE5F")]
         [Address(RVA = "0x926B60", Offset = "0x925560", VA = "0x180926B60")]
         internal float _003CCreatePhysical_003Eb__3(MovementParams movement)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE5F token=0x600BE5F RVA=0x926B60");
+            // Reimplemented token=0x0600BE5F nativeRVA=0x926B60.
+            // Evidence: evidence/skillmanager-recovery.json.
+            if (!(movement.Overweight > 0f))
+            {
+                return 0f;
+            }
+            GlobalConfiguration.GlobalSkillsSettings settings = this._003C_003E4__this.Settings;
+            return (settings.Strength.MovementActionMax - settings.Strength.MovementActionMin) * Mathf.Clamp01(movement.Overweight)
+                + settings.Strength.MovementActionMin;
         }
 
         [Token(Token = "0x600BE60")]
         [Address(RVA = "0x926C30", Offset = "0x925630", VA = "0x180926C30")]
         internal float _003CCreatePhysical_003Eb__4(MovementParams movement)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE60 token=0x600BE60 RVA=0x926C30");
+            // Reimplemented token=0x0600BE60 nativeRVA=0x926C30.
+            // Evidence: evidence/skillmanager-recovery.json.
+            if (!(movement.Overweight > 0f))
+            {
+                return 0f;
+            }
+            GlobalConfiguration.GlobalSkillsSettings settings = this._003C_003E4__this.Settings;
+            return (settings.Strength.PushUpMax - settings.Strength.PushUpMin) * Mathf.Clamp01(movement.Overweight)
+                + settings.Strength.PushUpMin;
         }
 
         [Token(Token = "0x600BE61")]
         [Address(RVA = "0x926D00", Offset = "0x925700", VA = "0x180926D00")]
         internal bool _003CCreatePhysical_003Eb__6(Skill skill)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE61 token=0x600BE61 RVA=0x926D00");
+            // Reimplemented token=0x0600BE61 nativeRVA=0x926D00.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return Array.IndexOf(this.skillsRelatedToHealth, skill.Id) >= 0;
         }
     }
 
@@ -1151,14 +1499,25 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
         public _003C_003Ec__DisplayClass188_0()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE62 token=0x600BE62 RVA=0x6C2000");
+            // Reimplemented token=0x0600BE62 nativeRVA=0x6C2000.
+            // Evidence: evidence/skillmanager-recovery.json.
         }
 
         [Token(Token = "0x600BE63")]
         [Address(RVA = "0x926DE0", Offset = "0x9257E0", VA = "0x180926DE0")]
         internal float _003CCreatePractical_003Eb__7((float, bool) tuple)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE63 token=0x600BE63 RVA=0x926DE0");
+            // Reimplemented token=0x0600BE63 nativeRVA=0x926DE0.
+            // Evidence: evidence/skillmanager-recovery.json.
+            float result = this.pointsRate.PointsGained / this.pointsRate.ResourceSpent;
+            if (tuple.Item2)
+            {
+                GlobalConfiguration.HideoutManagement.PointsRate rate = this._003C_003E4__this.Settings.HideoutManagement.SkillPointsRate[
+                    EAreaType.SolarPower
+                ];
+                result += rate.PointsGained / rate.ResourceSpent;
+            }
+            return result;
         }
     }
 
@@ -1174,14 +1533,17 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
         public _003C_003Ec__DisplayClass245_0()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE64 token=0x600BE64 RVA=0x6C2000");
+            // Reimplemented token=0x0600BE64 nativeRVA=0x6C2000.
+            // Evidence: evidence/skillmanager-recovery.json.
         }
 
         [Token(Token = "0x600BE65")]
         [Address(RVA = "0x926EB0", Offset = "0x9258B0", VA = "0x180926EB0")]
         internal bool _003C_002Ector_003Eb__0(GlobalConfiguration.MasteringGroup x)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE65 token=0x600BE65 RVA=0x926EB0");
+            // Reimplemented token=0x0600BE65 nativeRVA=0x926EB0.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return x.Id == this.mastering.Id;
         }
     }
 
@@ -1201,21 +1563,26 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
         public _003C_003Ec__DisplayClass246_0()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE66 token=0x600BE66 RVA=0x6C2000");
+            // Reimplemented token=0x0600BE66 nativeRVA=0x6C2000.
+            // Evidence: evidence/skillmanager-recovery.json.
         }
 
         [Token(Token = "0x600BE67")]
         [Address(RVA = "0x926F20", Offset = "0x925920", VA = "0x180926F20")]
         internal void _003C_002Ector_003Eb__0()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE67 token=0x600BE67 RVA=0x926F20");
+            // Reimplemented token=0x0600BE67 nativeRVA=0x926F20.
+            // Evidence: evidence/skillmanager-recovery.json.
+            this._003C_003E4__this.m_OnSkillLevelChanged?.Invoke(this.skill);
         }
 
         [Token(Token = "0x600BE68")]
         [Address(RVA = "0x926F60", Offset = "0x925960", VA = "0x180926F60")]
         internal void _003C_002Ector_003Eb__1()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE68 token=0x600BE68 RVA=0x926F60");
+            // Reimplemented token=0x0600BE68 nativeRVA=0x926F60.
+            // Evidence: evidence/skillmanager-recovery.json.
+            this._003C_003E4__this.m_OnSkillExperienceChanged?.Invoke(this.skill);
         }
     }
 
@@ -1231,14 +1598,17 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
         public _003C_003Ec__DisplayClass311_0()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE69 token=0x600BE69 RVA=0x6C2000");
+            // Reimplemented token=0x0600BE69 nativeRVA=0x6C2000.
+            // Evidence: evidence/skillmanager-recovery.json.
         }
 
         [Token(Token = "0x600BE6A")]
         [Address(RVA = "0x926FA0", Offset = "0x9259A0", VA = "0x180926FA0")]
         internal bool _003CChangeMasteringLevel_003Eb__0(GlobalConfiguration.MasteringGroup x)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE6A token=0x600BE6A RVA=0x926FA0");
+            // Reimplemented token=0x0600BE6A nativeRVA=0x926FA0.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return x.Id == this.weaponTemplateId;
         }
     }
 
@@ -1262,28 +1632,39 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
         public _003C_003Ec__DisplayClass312_0()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE6B token=0x600BE6B RVA=0x6C2000");
+            // Reimplemented token=0x0600BE6B nativeRVA=0x6C2000.
+            // Evidence: evidence/skillmanager-recovery.json.
         }
 
         [Token(Token = "0x600BE6C")]
         [Address(RVA = "0x927000", Offset = "0x925A00", VA = "0x180927000")]
         internal bool _003CMasterNewWeapon_003Eb__2(Item x)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE6C token=0x600BE6C RVA=0x927000");
+            // Reimplemented token=0x0600BE6C nativeRVA=0x927000.
+            // Evidence: evidence/skillmanager-recovery.json.
+            if (x == null)
+            {
+                return false;
+            }
+            return MasteringGroup(x.Template.StringId) == this.group;
         }
 
         [Token(Token = "0x600BE6D")]
         [Address(RVA = "0x927100", Offset = "0x925B00", VA = "0x180927100")]
         internal void _003CMasterNewWeapon_003Eb__0()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE6D token=0x600BE6D RVA=0x927100");
+            // Reimplemented token=0x0600BE6D nativeRVA=0x927100.
+            // Evidence: evidence/skillmanager-recovery.json.
+            this._003C_003E4__this.m_WeaponMastered?.Invoke(this.newMastering);
         }
 
         [Token(Token = "0x600BE6E")]
         [Address(RVA = "0x927140", Offset = "0x925B40", VA = "0x180927140")]
         internal void _003CMasterNewWeapon_003Eb__1()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE6E token=0x600BE6E RVA=0x927140");
+            // Reimplemented token=0x0600BE6E nativeRVA=0x927140.
+            // Evidence: evidence/skillmanager-recovery.json.
+            this._003C_003E4__this.m_OnMasteringExperienceChanged?.Invoke(this.newMastering);
         }
     }
 
@@ -1299,14 +1680,17 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
         public _003C_003Ec__DisplayClass317_0()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE6F token=0x600BE6F RVA=0x6C2000");
+            // Reimplemented token=0x0600BE6F nativeRVA=0x6C2000.
+            // Evidence: evidence/skillmanager-recovery.json.
         }
 
         [Token(Token = "0x600BE70")]
         [Address(RVA = "0x927180", Offset = "0x925B80", VA = "0x180927180")]
         internal bool _003CGetMastering_003Eb__0(KeyValuePair<string, Mastering> x)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE70 token=0x600BE70 RVA=0x927180");
+            // Reimplemented token=0x0600BE70 nativeRVA=0x927180.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return x.Value.MasteringGroup.Templates.Contains(this.templateId);
         }
     }
 
@@ -1322,14 +1706,17 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000")]
         public _003C_003Ec__DisplayClass320_0()
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE71 token=0x600BE71 RVA=0x6C2000");
+            // Reimplemented token=0x0600BE71 nativeRVA=0x6C2000.
+            // Evidence: evidence/skillmanager-recovery.json.
         }
 
         [Token(Token = "0x600BE72")]
         [Address(RVA = "0x927200", Offset = "0x925C00", VA = "0x180927200")]
         internal bool _003CApplyChanges_003Eb__0(Skill x)
         {
-            throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BE72 token=0x600BE72 RVA=0x927200");
+            // Reimplemented token=0x0600BE72 nativeRVA=0x927200.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return x.Id == this.newSkillInfo.Id;
         }
     }
 
@@ -2303,7 +2690,11 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
     {
         [Token(Token = "0x600BDC8")]
         [Address(RVA = "0x916510", Offset = "0x914F10", VA = "0x180916510", Slot = "4")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDC8 token=0x600BDC8 RVA=0x916510"); }
+        get
+        { // Reimplemented token=0x0600BDC8 nativeRVA=0x916510.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return this.SearchDouble.Value;
+        }
     }
 
     [Token(Token = "0x17001C77")]
@@ -2311,7 +2702,11 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
     {
         [Token(Token = "0x600BDC9")]
         [Address(RVA = "0x916530", Offset = "0x914F30", VA = "0x180916530", Slot = "5")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDC9 token=0x600BDC9 RVA=0x916530"); }
+        get
+        { // Reimplemented token=0x0600BDC9 nativeRVA=0x916530.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return this.AttentionExamine.Value;
+        }
     }
 
     [Token(Token = "0x17001C78")]
@@ -2319,7 +2714,11 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
     {
         [Token(Token = "0x600BDCA")]
         [Address(RVA = "0x916550", Offset = "0x914F50", VA = "0x180916550", Slot = "6")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDCA token=0x600BDCA RVA=0x916550"); }
+        get
+        { // Reimplemented token=0x0600BDCA nativeRVA=0x916550.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return this.AttentionEliteLuckySearch.Value;
+        }
     }
 
     [Token(Token = "0x17001C79")]
@@ -2327,7 +2726,11 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
     {
         [Token(Token = "0x600BDCB")]
         [Address(RVA = "0x916570", Offset = "0x914F70", VA = "0x180916570", Slot = "7")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDCB token=0x600BDCB RVA=0x916570"); }
+        get
+        { // Reimplemented token=0x0600BDCB nativeRVA=0x916570.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return this.AttentionLootSpeed.Value;
+        }
     }
 
     [Token(Token = "0x17001C7A")]
@@ -2335,7 +2738,11 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
     {
         [Token(Token = "0x600BDCC")]
         [Address(RVA = "0x916590", Offset = "0x914F90", VA = "0x180916590", Slot = "8")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDCC token=0x600BDCC RVA=0x916590"); }
+        get
+        { // Reimplemented token=0x0600BDCC nativeRVA=0x916590.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return this.SearchBuffSpeed.Value;
+        }
     }
 
     [Token(Token = "0x17001C7B")]
@@ -2343,7 +2750,11 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
     {
         [Token(Token = "0x600BDCD")]
         [Address(RVA = "0x9165B0", Offset = "0x914FB0", VA = "0x1809165B0", Slot = "9")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDCD token=0x600BDCD RVA=0x9165B0"); }
+        get
+        { // Reimplemented token=0x0600BDCD nativeRVA=0x9165B0.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return this.TroubleFixingExamineMalfElite.Value;
+        }
     }
 
     [Token(Token = "0x17001C7C")]
@@ -2351,7 +2762,11 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
     {
         [Token(Token = "0x600BDCE")]
         [Address(RVA = "0x9165D0", Offset = "0x914FD0", VA = "0x1809165D0", Slot = "10")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDCE token=0x600BDCE RVA=0x9165D0"); }
+        get
+        { // Reimplemented token=0x0600BDCE nativeRVA=0x9165D0.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return this.MagDrillsInstantCheck.Value;
+        }
     }
 
     [Token(Token = "0x17001C7D")]
@@ -2359,7 +2774,11 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
     {
         [Token(Token = "0x600BDCF")]
         [Address(RVA = "0x9165F0", Offset = "0x914FF0", VA = "0x1809165F0", Slot = "11")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDCF token=0x600BDCF RVA=0x9165F0"); }
+        get
+        { // Reimplemented token=0x0600BDCF nativeRVA=0x9165F0.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return this.MagDrills.GetLevelForValue(this.MagDrills.ClampCurrent(this.MagDrills.Current));
+        }
     }
 
     [Token(Token = "0x17001C7E")]
@@ -2367,7 +2786,11 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
     {
         [Token(Token = "0x600BDD6")]
         [Address(RVA = "0x91E350", Offset = "0x91CD50", VA = "0x18091E350")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDD6 token=0x600BDD6 RVA=0x91E350"); }
+        get
+        { // Reimplemented token=0x0600BDD6 nativeRVA=0x91E350.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return 1f + this.StrengthBuffLiftWeightInc.Value;
+        }
     }
 
     [Token(Token = "0x17001C7F")]
@@ -2385,7 +2808,11 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         [Token(Token = "0x600BDE7")]
         [Address(RVA = "0x923180", Offset = "0x921B80", VA = "0x180923180")]
         [CompilerGenerated]
-        private set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDE7 token=0x600BDE7 RVA=0x923180"); }
+        private set
+        { // Reimplemented token=0x0600BDE7 nativeRVA=0x923180.
+            // Evidence: evidence/skillmanager-recovery.json.
+            this.BonusController__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17001C80")]
@@ -2403,7 +2830,11 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         [Token(Token = "0x600BDE9")]
         [Address(RVA = "0x9231F0", Offset = "0x921BF0", VA = "0x1809231F0")]
         [CompilerGenerated]
-        private set { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDE9 token=0x600BDE9 RVA=0x9231F0"); }
+        private set
+        { // Reimplemented token=0x0600BDE9 nativeRVA=0x9231F0.
+            // Evidence: evidence/skillmanager-recovery.json.
+            this.Perks__BackingField = value;
+        }
     }
 
     [Token(Token = "0x17001C81")]
@@ -2420,11 +2851,33 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         [Token(Token = "0x600BDD7")]
         [Address(RVA = "0x91E380", Offset = "0x91CD80", VA = "0x18091E380")]
         [CompilerGenerated]
-        add { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDD7 token=0x600BDD7 RVA=0x91E380"); }
+        add
+        { // Reimplemented token=0x0600BDD7 nativeRVA=0x91E380.
+            // Evidence: evidence/skillmanager-recovery.json.
+            Action<BaseSkill> current = this.m_OnSkillLevelChanged;
+            Action<BaseSkill> snapshot;
+            do
+            {
+                snapshot = current;
+                Action<BaseSkill> updated = (Action<BaseSkill>)Delegate.Combine(snapshot, value);
+                current = Interlocked.CompareExchange(ref this.m_OnSkillLevelChanged, updated, snapshot);
+            } while (!ReferenceEquals(current, snapshot));
+        }
         [Token(Token = "0x600BDD8")]
         [Address(RVA = "0x91E4A0", Offset = "0x91CEA0", VA = "0x18091E4A0")]
         [CompilerGenerated]
-        remove { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDD8 token=0x600BDD8 RVA=0x91E4A0"); }
+        remove
+        { // Reimplemented token=0x0600BDD8 nativeRVA=0x91E4A0.
+            // Evidence: evidence/skillmanager-recovery.json.
+            Action<BaseSkill> current = this.m_OnSkillLevelChanged;
+            Action<BaseSkill> snapshot;
+            do
+            {
+                snapshot = current;
+                Action<BaseSkill> updated = (Action<BaseSkill>)Delegate.Remove(snapshot, value);
+                current = Interlocked.CompareExchange(ref this.m_OnSkillLevelChanged, updated, snapshot);
+            } while (!ReferenceEquals(current, snapshot));
+        }
     }
 
     [Token(Token = "0x14000233")]
@@ -2433,11 +2886,33 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         [Token(Token = "0x600BDD9")]
         [Address(RVA = "0x91E5C0", Offset = "0x91CFC0", VA = "0x18091E5C0")]
         [CompilerGenerated]
-        add { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDD9 token=0x600BDD9 RVA=0x91E5C0"); }
+        add
+        { // Reimplemented token=0x0600BDD9 nativeRVA=0x91E5C0.
+            // Evidence: evidence/skillmanager-recovery.json.
+            Action<Mastering> current = this.m_WeaponMastered;
+            Action<Mastering> snapshot;
+            do
+            {
+                snapshot = current;
+                Action<Mastering> updated = (Action<Mastering>)Delegate.Combine(snapshot, value);
+                current = Interlocked.CompareExchange(ref this.m_WeaponMastered, updated, snapshot);
+            } while (!ReferenceEquals(current, snapshot));
+        }
         [Token(Token = "0x600BDDA")]
         [Address(RVA = "0x91E6E0", Offset = "0x91D0E0", VA = "0x18091E6E0")]
         [CompilerGenerated]
-        remove { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDDA token=0x600BDDA RVA=0x91E6E0"); }
+        remove
+        { // Reimplemented token=0x0600BDDA nativeRVA=0x91E6E0.
+            // Evidence: evidence/skillmanager-recovery.json.
+            Action<Mastering> current = this.m_WeaponMastered;
+            Action<Mastering> snapshot;
+            do
+            {
+                snapshot = current;
+                Action<Mastering> updated = (Action<Mastering>)Delegate.Remove(snapshot, value);
+                current = Interlocked.CompareExchange(ref this.m_WeaponMastered, updated, snapshot);
+            } while (!ReferenceEquals(current, snapshot));
+        }
     }
 
     [Token(Token = "0x14000234")]
@@ -2446,11 +2921,33 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         [Token(Token = "0x600BDDB")]
         [Address(RVA = "0x91E800", Offset = "0x91D200", VA = "0x18091E800")]
         [CompilerGenerated]
-        add { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDDB token=0x600BDDB RVA=0x91E800"); }
+        add
+        { // Reimplemented token=0x0600BDDB nativeRVA=0x91E800.
+            // Evidence: evidence/skillmanager-recovery.json.
+            Action<BaseSkill> current = this.m_OnSkillExperienceChanged;
+            Action<BaseSkill> snapshot;
+            do
+            {
+                snapshot = current;
+                Action<BaseSkill> updated = (Action<BaseSkill>)Delegate.Combine(snapshot, value);
+                current = Interlocked.CompareExchange(ref this.m_OnSkillExperienceChanged, updated, snapshot);
+            } while (!ReferenceEquals(current, snapshot));
+        }
         [Token(Token = "0x600BDDC")]
         [Address(RVA = "0x91E920", Offset = "0x91D320", VA = "0x18091E920")]
         [CompilerGenerated]
-        remove { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDDC token=0x600BDDC RVA=0x91E920"); }
+        remove
+        { // Reimplemented token=0x0600BDDC nativeRVA=0x91E920.
+            // Evidence: evidence/skillmanager-recovery.json.
+            Action<BaseSkill> current = this.m_OnSkillExperienceChanged;
+            Action<BaseSkill> snapshot;
+            do
+            {
+                snapshot = current;
+                Action<BaseSkill> updated = (Action<BaseSkill>)Delegate.Remove(snapshot, value);
+                current = Interlocked.CompareExchange(ref this.m_OnSkillExperienceChanged, updated, snapshot);
+            } while (!ReferenceEquals(current, snapshot));
+        }
     }
 
     [Token(Token = "0x14000235")]
@@ -2459,11 +2956,33 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         [Token(Token = "0x600BDDD")]
         [Address(RVA = "0x91EA40", Offset = "0x91D440", VA = "0x18091EA40")]
         [CompilerGenerated]
-        add { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDDD token=0x600BDDD RVA=0x91EA40"); }
+        add
+        { // Reimplemented token=0x0600BDDD nativeRVA=0x91EA40.
+            // Evidence: evidence/skillmanager-recovery.json.
+            Action<Mastering> current = this.m_OnMasteringExperienceChanged;
+            Action<Mastering> snapshot;
+            do
+            {
+                snapshot = current;
+                Action<Mastering> updated = (Action<Mastering>)Delegate.Combine(snapshot, value);
+                current = Interlocked.CompareExchange(ref this.m_OnMasteringExperienceChanged, updated, snapshot);
+            } while (!ReferenceEquals(current, snapshot));
+        }
         [Token(Token = "0x600BDDE")]
         [Address(RVA = "0x91EB60", Offset = "0x91D560", VA = "0x18091EB60")]
         [CompilerGenerated]
-        remove { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDDE token=0x600BDDE RVA=0x91EB60"); }
+        remove
+        { // Reimplemented token=0x0600BDDE nativeRVA=0x91EB60.
+            // Evidence: evidence/skillmanager-recovery.json.
+            Action<Mastering> current = this.m_OnMasteringExperienceChanged;
+            Action<Mastering> snapshot;
+            do
+            {
+                snapshot = current;
+                Action<Mastering> updated = (Action<Mastering>)Delegate.Remove(snapshot, value);
+                current = Interlocked.CompareExchange(ref this.m_OnMasteringExperienceChanged, updated, snapshot);
+            } while (!ReferenceEquals(current, snapshot));
+        }
     }
 
     [Token(Token = "0x14000236")]
@@ -2472,11 +2991,33 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
         [Token(Token = "0x600BDDF")]
         [Address(RVA = "0x91EC80", Offset = "0x91D680", VA = "0x18091EC80")]
         [CompilerGenerated]
-        add { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDDF token=0x600BDDF RVA=0x91EC80"); }
+        add
+        { // Reimplemented token=0x0600BDDF nativeRVA=0x91EC80.
+            // Evidence: evidence/skillmanager-recovery.json.
+            Action<Mastering> current = this.m_NewWeaponMastered;
+            Action<Mastering> snapshot;
+            do
+            {
+                snapshot = current;
+                Action<Mastering> updated = (Action<Mastering>)Delegate.Combine(snapshot, value);
+                current = Interlocked.CompareExchange(ref this.m_NewWeaponMastered, updated, snapshot);
+            } while (!ReferenceEquals(current, snapshot));
+        }
         [Token(Token = "0x600BDE0")]
         [Address(RVA = "0x91EDA0", Offset = "0x91D7A0", VA = "0x18091EDA0")]
         [CompilerGenerated]
-        remove { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDE0 token=0x600BDE0 RVA=0x91EDA0"); }
+        remove
+        { // Reimplemented token=0x0600BDE0 nativeRVA=0x91EDA0.
+            // Evidence: evidence/skillmanager-recovery.json.
+            Action<Mastering> current = this.m_NewWeaponMastered;
+            Action<Mastering> snapshot;
+            do
+            {
+                snapshot = current;
+                Action<Mastering> updated = (Action<Mastering>)Delegate.Remove(snapshot, value);
+                current = Interlocked.CompareExchange(ref this.m_NewWeaponMastered, updated, snapshot);
+            } while (!ReferenceEquals(current, snapshot));
+        }
     }
 
     [Token(Token = "0x600BDC2")]
@@ -2710,7 +3251,9 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
     [CompilerGenerated]
     private bool _003CCreateCombat_003Eb__110_0(Item _)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDFA token=0x600BDFA RVA=0x9251A0");
+        // Reimplemented token=0x0600BDFA nativeRVA=0x9251A0.
+        // Evidence: evidence/skillmanager-recovery.json.
+        return this.FastAimTimer.Value > 0f && this.FastAimTimer.Target == 0f;
     }
 
     [Token(Token = "0x600BDFB")]
@@ -2718,7 +3261,10 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
     [CompilerGenerated]
     private float _003CCreatePractical_003Eb__188_0(float craftTime)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDFB token=0x600BDFB RVA=0x925220");
+        // Reimplemented token=0x0600BDFB nativeRVA=0x925220.
+        // Evidence: evidence/skillmanager-recovery.json.
+        GlobalConfiguration.GlobalSkillsSettings settings = this.Settings;
+        return settings.Crafting.PointsPerCraftingCycle / (settings.Crafting.CraftingCycleHours * 60f * 60f) * craftTime;
     }
 
     [Token(Token = "0x600BDFC")]
@@ -2726,6 +3272,12 @@ public sealed class SkillManager : IInventoryProfileSkillInfo
     [CompilerGenerated]
     private float _003CCreatePractical_003Eb__188_1(MovementParams movement)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDFC token=0x600BDFC RVA=0x925280");
+        // Reimplemented token=0x0600BDFC nativeRVA=0x925280.
+        // Evidence: evidence/skillmanager-recovery.json.
+        if (movement.Noise < 1f)
+        {
+            return this.Settings.CovertMovement.MovementAction;
+        }
+        return 0f;
     }
 }

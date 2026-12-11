@@ -236093,11 +236093,13 @@
     {
       "sourceFile": "EFT/SkillManager.cs",
       "beforeSha256": "a724cbc99131dd7b02f8af6fad219a70408fcd8c03b649852abfefb56e6bbd52",
-      "afterSha256": "0c4a02a902d0c18524960d80e659193f26e387aebfe29bd9c3bde73a20efb77b",
+      "afterSha256": "35846e7515eccfb9e5788d39dbd65e800f0844042e207584539f1fc1c71adda9",
       "reversedSourceExactlyMatchesBaseline": true,
       "recoveredBodies": 3,
       "bodyPromotionAfterSha256": "39595ff996d820168e21b731d664dbf9446b313c55ab809e320207ed3e143bb1",
-      "formattingOnlySyntaxValidation": true
+      "formattingOnlySyntaxValidation": true,
+      "originalRecoveryAfterSha256": "0c4a02a902d0c18524960d80e659193f26e387aebfe29bd9c3bde73a20efb77b",
+      "reversalScope": "Exact reversal describes the original promotion snapshot before formatting and later source recovery."
     },
     {
       "sourceFile": "EFT/Mastering.cs",
@@ -308375,5 +308377,19 @@
       "sha256": "9ba03e8aea57474f196a476cc19778e4ebd60b35c530208b6780b051a20c9525"
     },
     "bodyReversalScope": "Exact pre-format body-promotion snapshots; formatting follows as a separate syntax-validated stage."
-  }
+  },
+  "sourceRevisions": [
+    {
+      "kind": "later-source-recovery-rebind",
+      "previousProofSha256": "2fd1acbd2ef968d37da30230c416b9cb7a5cf2abd4fbebc7e3f11245edc01d5e",
+      "sourceFiles": [
+        {
+          "sourceFile": "EFT/SkillManager.cs",
+          "beforeSha256": "0c4a02a902d0c18524960d80e659193f26e387aebfe29bd9c3bde73a20efb77b",
+          "afterSha256": "35846e7515eccfb9e5788d39dbd65e800f0844042e207584539f1fc1c71adda9"
+        }
+      ],
+      "reason": "SkillManager Buff/SkillAction slice recovery expanded EFT/SkillManager.cs; the three published leaf statements in that file are unchanged and re-extracted by tools/verify-leaf-accessors/Prepare.py. Native pattern rebind was not rerun because the shipped global-metadata.dat on this machine is in its encrypted at-rest form; leaf native patterns/statements are byte-identical to the original promotion."
+    }
+  ]
 }
