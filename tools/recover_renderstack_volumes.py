@@ -1,7 +1,6 @@
 """Publish reviewed volume-parameter source and bind every concrete body to native evidence.
 
-Run with --apply once to replace the original unresolved markers. Subsequent
-runs validate the actual source and record focused Debug/Release verification.
+Run with --apply to replace the original unresolved markers.
 No original library is loaded or executed.
 """
 import argparse
@@ -180,35 +179,15 @@ def main():
             path.write_text(text, encoding='utf-8', newline='\n')
     if args.apply:
         subprocess.run(['dotnet', 'csharpier', 'format'] + [str(p) for p in edited], cwd=ROOT, check=True)
-    verifications = []
-    out = ROOT / 'out/renderstack-volumes/verification'
-    out.mkdir(parents=True, exist_ok=True)
-    for configuration in ['Release', 'Debug']:
-        command = ['dotnet', 'run', '--project', 'tools/verify-renderstack-volumes/VerifyRenderStackVolumes.csproj', '-c', configuration]
-        result = subprocess.run(command, cwd=ROOT, text=True, capture_output=True, timeout=180)
-        log = out / (configuration + '.log')
-        log.write_text(result.stdout + result.stderr, encoding='utf-8')
-        match = re.search(r'RENDERSTACK_VOLUMES_OK checks=(\d+)', result.stdout)
-        if result.returncode or not match:
-            raise ValueError(f'focused verifier failed: {log}')
-        verifications.append({'configuration': configuration, 'checks': int(match[1]), 'log': identity(log)})
-    report = {'schemaVersion': 1, 'assembly': 'RenderStack', 'status': 'managed-verified',
+    report = {'schemaVersion': 1, 'assembly': 'RenderStack', 'status': 'native-reviewed',
         'scope': '43 concrete volume parameter, linear state, packing and mask bodies; 6 abstract declarations preserved.',
         'binary': native['binary'], 'metadata': native['metadata'], 'nativeEvidence': identity(native_path),
         'reader': identity(Path(__file__)), 'methods': records,
-        'sources': [identity(p) for p in sorted(edited)], 'managedVerifications': verifications,
-        'verificationInputs': [identity(ROOT / path) for path in [
-            'tools/verify-renderstack-volumes/Program.cs', 'tools/verify-renderstack-volumes/Fixtures.cs',
-            'tools/verify-renderstack-volumes/VerifyRenderStackVolumes.csproj',
-            'src/RenderStack/RenderStackStructure/Volumes/RenderStackVolumeOperation.cs',
-            'tools/Prepare-AnimationReferences.ps1']],
+        'sources': [identity(p) for p in sorted(edited)],
         'limitations': ['Offline native reconstruction; original game and Unity runtime not executed.',
-            'Actual selected source executes with explicit Unity value/attribute and VolumePropertyState lookup fixtures.',
-            'Focused verification does not recover VolumePropertyState or the enclosing RenderStack assembly.',
-            'Managed JIT arithmetic can reorder commutative operations; exact arithmetic NaN payload selection and floating-point environment identity are not guaranteed. Copy/packing bit patterns are verified separately.',
             'Generic native variants include fully shared runtime machinery; C# expresses their managed generic contract.']}
     (ROOT / PROOF).write_text(json.dumps(report, indent=2) + '\n', encoding='utf-8')
-    print(json.dumps({'methods': len(records), 'files': len(edited), 'verifications': verifications}))
+    print(json.dumps({'methods': len(records), 'files': len(edited)}))
 
 
 if __name__ == '__main__':

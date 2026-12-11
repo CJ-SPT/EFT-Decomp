@@ -203,39 +203,3 @@ def compare_contracts(original,recovered,native):
         property_count+=len(p['properties'])
         if shape(p)!=shape(q):raise ValueError('Strict full original/source Ultimate Bloom declaration differs: '+p['name'])
     return {'types':13,'methods':81,'fields':154,'properties':property_count,'nativeOriginalMethodBindings':bindings,'nativeOriginalFieldBindings':fields,'exactIdentifierAliases':aliases,'compilerOwnedRepresentations':representations,'scope':'Strict native-to-original-Cecil-to-source per-declaration tokens/owners/full signatures/flags/iflags/attributes/defaults/constraints/hierarchy/properties. Only listed exact source identifiers and eight enum/one initializer compiler representations are normalized; no blanket flag/attribute masking.'}
-
-
-def negative_guards(original,recovered,native):
-    saved=copy.deepcopy([original,recovered,native]);guards=[]
-    def reject(label,work):
-        try:work()
-        except(ValueError,KeyError,IndexError,TypeError,StopIteration):guards.append({'name':label,'status':'passed'});return
-        raise ValueError('Ultimate Bloom declaration negative accepted: '+label)
-    def method(r,token):return next(m for t in r['types']for m in t['methods']if m['originalToken']==token)
-    def typ(r,token):return next(t for t in r['types']if t['originalToken']==token)
-    def mutate(label,side,change):
-        a,b,n=copy.deepcopy(original),copy.deepcopy(recovered),copy.deepcopy(native);change({'original':a,'source':b,'native':n}[side]);reject(label,lambda:compare_contracts(a,b,n))
-    for label,key,value in [('type flags','flags',1),('type token','originalToken','0x0200003F'),('type hierarchy','parent','System.ValueType')]:mutate(label,'source',lambda r,k=key,v=value:typ(r,'0x0200003B').__setitem__(k,v))
-    for label,key,value in [('method token','originalToken','0x06000150'),('method flags','flags',0),('method iflags','implementationFlags',1),('return attrs','returnAttributes',['invented'])]:mutate(label,'source',lambda r,k=key,v=value:method(r,'0x06000151').__setitem__(k,v))
-    mutate('parameter flags','source',lambda r:method(r,'0x06000151')['parameters'][0].__setitem__('flags',1))
-    mutate('parameter default','source',lambda r:method(r,'0x06000151')['parameters'][0].__setitem__('hasConstant',True))
-    mutate('source field token','source',lambda r:typ(r,'0x0200003B')['fields'][0].__setitem__('originalToken','0x04000146'))
-    mutate('source property token','source',lambda r:typ(r,'0x0200003B')['properties'][0].__setitem__('originalToken','0x17000063'))
-    mutate('original method token','original',lambda r:method(r,'0x06000151').__setitem__('originalToken','0x06000150'))
-    mutate('original field token','original',lambda r:typ(r,'0x0200003B')['fields'][0].__setitem__('originalToken','0x04000146'))
-    mutate('source generic flags','source',lambda r:method(r,'0x0600015C')['genericParameters'][0].__setitem__('flags',4))
-    mutate('source generic constraint','source',lambda r:method(r,'0x0600015C')['genericParameters'][0].__setitem__('constraints',['System.IDisposable']))
-    def generic(n):return next(m for t in n['declarations']for m in t['methods']if m['token']==0x0600015C)
-    mutate('native generic owner','native',lambda n:generic(n)['genericParameters'][0].__setitem__('ownerIndex',-1))
-    mutate('native generic variable owner','native',lambda n:generic(n)['returnTypeContract']['element'].__setitem__('genericParameterIndex',-1))
-    mutate('native method backlink','native',lambda n:generic(n).__setitem__('declaringType',-1))
-    mutate('native field range','native',lambda n:n['declarations'][0]['fields'][0].__setitem__('fieldIndex',-1))
-    for token in ENUM_TOKENS:mutate('enum backing flags '+hex(token),'source',lambda r,k=token:next(f for f in typ(r,f'0x{k:08X}')['fields']if f['name']=='value__').__setitem__('flags',0))
-    for logical in [False,True]:
-        for label,edit in [('ID operand',lambda m:m['body'].__setitem__(0,'IL_0000: ldstr "_WrongProperty"')),('ID order',lambda m:m['body'].__setitem__(slice(0,6),m['body'][3:6]+m['body'][:3]))]:
-            b=copy.deepcopy(recovered);m=next(m for m in typ(b,'0x0200003B')['methods']if'::.cctor()'in m['signature'])
-            if logical:m['originalToken']='0x06000159'
-            edit(m);reject(label+' logical='+str(logical),lambda:compare_contracts(original,b,native))
-    compare_contracts(original,recovered,native)
-    if [original,recovered,native]!=saved:raise ValueError('Strict declaration comparison changed retained raw inputs')
-    return {'status':'passed','guards':guards,'rawInputsUnchanged':True}

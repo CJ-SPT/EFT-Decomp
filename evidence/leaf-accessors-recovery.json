@@ -236084,16 +236084,18 @@
     {
       "sourceFile": "EFT/BaseSkill.cs",
       "beforeSha256": "6ede000b85b8e58c2b8e27ac6dea19e32e0202db140060c5006fde3954dd3865",
-      "afterSha256": "b05e6b6c45b43f20c39e86afd1eed496ceb4d54e402473dfbd47cf282255716a",
+      "afterSha256": "206fe9224d5cacd2a7d89172d597a4b9224d8f72c16e1099442ee9352dd7506e",
       "reversedSourceExactlyMatchesBaseline": true,
       "recoveredBodies": 5,
       "bodyPromotionAfterSha256": "d316bfaea8e765c1fc7d1049d86f91dc956fd85ad032809804ac0ce2bb381fd7",
-      "formattingOnlySyntaxValidation": true
+      "formattingOnlySyntaxValidation": true,
+      "originalRecoveryAfterSha256": "b05e6b6c45b43f20c39e86afd1eed496ceb4d54e402473dfbd47cf282255716a",
+      "reversalScope": "Exact reversal describes the original promotion snapshot before formatting and later source recovery."
     },
     {
       "sourceFile": "EFT/SkillManager.cs",
       "beforeSha256": "a724cbc99131dd7b02f8af6fad219a70408fcd8c03b649852abfefb56e6bbd52",
-      "afterSha256": "35846e7515eccfb9e5788d39dbd65e800f0844042e207584539f1fc1c71adda9",
+      "afterSha256": "b181464d2331f891e0dd535cef64b412e3837660a9a5773b09f26e4d8652a69f",
       "reversedSourceExactlyMatchesBaseline": true,
       "recoveredBodies": 3,
       "bodyPromotionAfterSha256": "39595ff996d820168e21b731d664dbf9446b313c55ab809e320207ed3e143bb1",
@@ -236104,11 +236106,13 @@
     {
       "sourceFile": "EFT/Mastering.cs",
       "beforeSha256": "fd1eef08f7cfa9c95a140daadafb7a99fc4e4bfe6eca465fafcd54b48bbd155f",
-      "afterSha256": "cc2d35e8178204cf866f9daa642f0c0d67cfa4d31441b5e3e0a2dcf2d4bcf15a",
+      "afterSha256": "fb910419055bef5e9dba2ac33544880d611e4f549bf335e6a0ddac89de431eb9",
       "reversedSourceExactlyMatchesBaseline": true,
       "recoveredBodies": 2,
       "bodyPromotionAfterSha256": "21b339e25e324c600ceda423135b88dc6c4ff5cb81e6b2c57612bd443b7bce75",
-      "formattingOnlySyntaxValidation": true
+      "formattingOnlySyntaxValidation": true,
+      "originalRecoveryAfterSha256": "cc2d35e8178204cf866f9daa642f0c0d67cfa4d31441b5e3e0a2dcf2d4bcf15a",
+      "reversalScope": "Exact reversal describes the original promotion snapshot before formatting and later source recovery."
     },
     {
       "sourceFile": "EFT/Skill.cs",
@@ -245737,8 +245741,8 @@
     "sourceInputs": [
       {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-leaf-accessors\\VerifyLeafAccessors.csproj",
-        "sha256": "50eaa00025e0cf9840d3865ea298821ae1c37f0daf139adc4d8c0004da9e109f",
-        "sizeBytes": 677
+        "sha256": "ae50b1ec5261583e7875abed7197265a1b4e6ae9faed9cacde5c9417906f78e2",
+        "sizeBytes": 958
       },
       {
         "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-leaf-accessors\\Program.cs",
@@ -308390,6 +308394,29 @@
         }
       ],
       "reason": "SkillManager Buff/SkillAction slice recovery expanded EFT/SkillManager.cs; the three published leaf statements in that file are unchanged and re-extracted by tools/verify-leaf-accessors/Prepare.py. Native pattern rebind was not rerun because the shipped global-metadata.dat on this machine is in its encrypted at-rest form; leaf native patterns/statements are byte-identical to the original promotion."
+    },
+    {
+      "kind": "later-source-recovery-rebind",
+      "previousProofSha256": "47ec53f4ad6238327385481f8fb70e01960521228cbed45a562a380be4db980d",
+      "sourceFiles": [
+        {
+          "sourceFile": "EFT/BaseSkill.cs",
+          "beforeSha256": "b05e6b6c45b43f20c39e86afd1eed496ceb4d54e402473dfbd47cf282255716a",
+          "afterSha256": "206fe9224d5cacd2a7d89172d597a4b9224d8f72c16e1099442ee9352dd7506e"
+        },
+        {
+          "sourceFile": "EFT/SkillManager.cs",
+          "beforeSha256": "35846e7515eccfb9e5788d39dbd65e800f0844042e207584539f1fc1c71adda9",
+          "afterSha256": "b181464d2331f891e0dd535cef64b412e3837660a9a5773b09f26e4d8652a69f"
+        },
+        {
+          "sourceFile": "EFT/Mastering.cs",
+          "beforeSha256": "cc2d35e8178204cf866f9daa642f0c0d67cfa4d31441b5e3e0a2dcf2d4bcf15a",
+          "afterSha256": "fb910419055bef5e9dba2ac33544880d611e4f549bf335e6a0ddac89de431eb9"
+        }
+      ],
+      "reason": "Skill progression and mastery recovery expanded three files. All ten leaf tokens, RVAs and statements match the previous source and are checked again by tools/verify-leaf-accessors/Prepare.py.",
+      "verifierChange": "Design-time loads can use existing generated fixtures. Real builds still extract and verify all leaf statements before compilation."
     }
   ]
 }

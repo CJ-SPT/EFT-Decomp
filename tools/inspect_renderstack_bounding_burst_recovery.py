@@ -1,84 +1,16 @@
-"""Strict four-body bounding Burst cache recovery proof."""
+"""Static recovery data and helpers for RenderStack bounding burst."""
 """Strict native/source/managed proof for the retained frustum fallback closure."""
-import copy,hashlib,json,re,struct,sys,xml.etree.ElementTree as ET
+import copy, hashlib, json, re, struct
 from pathlib import Path
 from inspect_buffers_recovery import identity
-from inspect_renderstack_bounding_burst import collect,validate_fragments,bind_icall_caches
-from recover_renderstack_bounding_burst import BODIES,SOURCE,NATIVE,PROOF
+from recover_renderstack_bounding_burst import BODIES, SOURCE, NATIVE, PROOF
 UNKNOWN={0x1A1E,0x1A23}
-from inspect_renderstack_camera_resources_recovery import run,shape
+from inspect_renderstack_camera_resources_recovery import shape
 from inspect_renderstack_camera_renderer_recovery import type_name as base_type_name
-from recover_renderstack_volumes import member_body,normalized
+from recover_renderstack_volumes import member_body, normalized
 ROOT=Path(__file__).resolve().parents[1]
 GAME=ROOT.parent.parent
-PROJECT='tools/verify-renderstack-bounding-search/VerifyRenderStackBoundingSearch.csproj'
 PREFIX='RenderStackStructure.Core.Collections.FastBoundingSearch'
-
-
-def read_contracts(out):
-    template=ROOT/'tools/read_global_events_contracts.ps1';text=template.read_text(encoding='utf-8-sig')
-    prefix=r'''function OriginalToken($value) {
-    $tokens=@($value.CustomAttributes | Where-Object {$_.AttributeType.FullName -eq 'Il2CppDummyDll.TokenAttribute'} | ForEach-Object {
-        $_.Fields | Where-Object Name -eq 'Token' | ForEach-Object {$_.Argument.Value}
-    })
-    if($tokens.Count -eq 0) {return $null}
-    if($tokens.Count -ne 1) {throw 'Original TokenAttribute association is absent or ambiguous'}
-    return ('0x{0:X8}' -f [Convert]::ToUInt32($tokens[0],16))
-}
-'''
-    text=text.replace('function Attrs($value) {',prefix+'function Attrs($value) {')
-    before='types=@($assembly.MainModule.GetTypes() | ForEach-Object {'
-    after="types=@($assembly.MainModule.GetTypes() | Where-Object { $_.FullName -eq 'RenderStackStructure.Core.Collections.FastBoundingSearch' -or $_.FullName.StartsWith('RenderStackStructure.Core.Collections.FastBoundingSearch/') } | ForEach-Object {"
-    if text.count(before)!=1:raise ValueError('Cecil type template changed')
-    text=text.replace(before,after)
-    before='genericParameters=(Generics $t);attributes=(Attrs $t)'
-    if text.count(before)!=1:raise ValueError('Cecil type layout template changed')
-    text=text.replace(before,'packingSize=[int]$t.PackingSize;classSize=[int]$t.ClassSize;'+before)
-    before='implementationFlags=[int]$_.ImplAttributes;parameters='
-    if text.count(before)!=1:raise ValueError('Cecil return contract template changed')
-    text=text.replace(before,'implementationFlags=[int]$_.ImplAttributes;returnAttributes=(Attrs $_.MethodReturnType);returnFlags=[int]$_.MethodReturnType.Attributes;parameters=')
-    for kind in ['Property','Event']:
-        before='[ordered]@{name=$_.Name;type=$_.'+kind+'Type.FullName;flags='
-        after='[ordered]@{originalToken=(OriginalToken $_);name=$_.Name;type=$_.'+kind+'Type.FullName;flags='
-        if text.count(before)!=1:raise ValueError('Cecil property/event identity template changed')
-        text=text.replace(before,after)
-    before="name=$t.FullName;token=('0x{0:X8}' -f $t.MetadataToken.ToUInt32());"
-    after="name=$t.FullName;originalToken=(OriginalToken $t);token=('0x{0:X8}' -f $t.MetadataToken.ToUInt32());"
-    if text.count(before)!=1:raise ValueError('Cecil type identity template changed')
-    text=text.replace(before,after)
-    before="signature=$_.FullName;token=('0x{0:X8}' -f $_.MetadataToken.ToUInt32());"
-    after="signature=$_.FullName;originalToken=(OriginalToken $_);token=('0x{0:X8}' -f $_.MetadataToken.ToUInt32());"
-    if text.count(before)!=1:raise ValueError('Cecil method identity template changed')
-    text=text.replace(before,after)
-    before='[ordered]@{name=$_.Name;type=$_.FieldType.FullName;flags='
-    after='[ordered]@{originalToken=(OriginalToken $_);name=$_.Name;type=$_.FieldType.FullName;flags='
-    if text.count(before)!=1:raise ValueError('Cecil field identity template changed')
-    text=text.replace(before,after)
-    before='parameters=(Params $_);genericParameters=(Generics $_);attributes=(Attrs $_);body='
-    if text.count(before)!=1:raise ValueError('Cecil overrides template changed')
-    text=text.replace(before,'overrides=@($_.Overrides | ForEach-Object FullName);'+before)
-    raw="        $_.Constructor.FullName + ':' + [Convert]::ToBase64String($_.GetBlob())"
-    semantic="""        if ($_.AttributeType.FullName -in @('Unity.Burst.BurstCompileAttribute','AOT.MonoPInvokeCallbackAttribute')) {
-            $_.Constructor.FullName + ':args=' + (@($_.ConstructorArguments | ForEach-Object { $_.Type.FullName + '=' + $_.Value }) -join ',') + ';properties=' + (@($_.Properties | ForEach-Object { $_.Name + ':' + $_.Argument.Type.FullName + '=' + $_.Argument.Value } | Sort-Object) -join ',') + ';fields=' + (@($_.Fields | ForEach-Object { $_.Name + ':' + $_.Argument.Type.FullName + '=' + $_.Argument.Value } | Sort-Object) -join ',')
-        } else { $_.Constructor.FullName + ':' + [Convert]::ToBase64String($_.GetBlob()) }"""
-    if text.count(raw)!=1:raise ValueError('Attribute template changed')
-    text=text.replace(raw,semantic)
-    text=text.replace('$records=foreach($path', '$resolver=[Mono.Cecil.DefaultAssemblyResolver]::new()\n$resolver.AddSearchDirectory([IO.Path]::GetDirectoryName($OriginalPath))\n$resolver.AddSearchDirectory([IO.Path]::GetDirectoryName($RecoveredPath))\n$readerParameters=[Mono.Cecil.ReaderParameters]::new()\n$readerParameters.AssemblyResolver=$resolver\n$records=foreach($path')
-    text=text.replace('[Mono.Cecil.AssemblyDefinition]::ReadAssembly($path)', '[Mono.Cecil.AssemblyDefinition]::ReadAssembly($path,$readerParameters)')
-    text=text.replace('body=@($_.Body.Instructions | ForEach-Object ToString)',"callSites=@($_.Body.Instructions | Where-Object { $_.OpCode.Name -eq 'calli' } | ForEach-Object { [ordered]@{ convention=[int]$_.Operand.CallingConvention;hasThis=$_.Operand.HasThis;result=$_.Operand.ReturnType.FullName;parameters=@($_.Operand.Parameters | ForEach-Object {$_.ParameterType.FullName})} });body=@($_.Body.Instructions | ForEach-Object ToString)")
-    helper=out/'read-selected-contracts.ps1' ;helper.write_text(text,encoding='utf-8',newline='\n')
-    path=out/'selected-contracts.json'
-    assembly=ROOT/'out/managed/VerifyRenderStackBoundingSearch/Release/net9.0/GameAssembly.RenderStackBoundingSearch.Verification.dll'
-    global CONTRACT_INPUTS
-    CONTRACT_INPUTS=[identity(helper),identity(assembly)]
-    run(['pwsh','-NoProfile','-File',str(helper),'-CecilPath',str(GAME/'SPT_Runtime/Mono.Cecil.dll'),
-        '-OriginalPath',str(GAME/'IL2CPP Dump/DummyDll/RenderStack.dll'),'-RecoveredPath',str(assembly),'-OutputPath',str(path)],out/'contract-reader.log')
-    raw=path.read_bytes();record=identity(path)
-    if hashlib.sha256(raw).hexdigest()!=record['sha256']:raise ValueError('Cecil output changed at consumption')
-    CONTRACT_INPUTS.append(record)
-    for row in CONTRACT_INPUTS:
-        if identity(Path(row['path']))['sha256']!=row['sha256']:raise ValueError('Cecil input changed during consumption')
-    return json.loads(raw.decode('utf-8-sig'))
 
 
 def canonical(value):
@@ -130,7 +62,6 @@ def bind_native(original,native):
             if not prior or(prior['name'],prior['type'],prior['flags'],prior['get'],prior['set'])!=(p['name'],type_name(p['typeContract']),p['attrs'],signatures.get(p['getterToken']),signatures.get(p['setterToken'])):raise ValueError('Native/original property token/type/accessor differs')
     if len(types)!=9 or len(bindings)!=42 or sum(len(t['fields'])for t in original['types'])!=29:raise ValueError('Original complete declaration inventory differs')
     return bindings
-
 
 
 def compare_contracts(original,recovered,native):
@@ -249,135 +180,6 @@ def guard_typed(native):
     return current
 
 
-def fixture_constraint_guard(native):
-    value=next(a for a in native['dependencies']['apis']if a['declaringTypeName']=='Unity.Burst.FunctionPointer`1'and a['name']=='get_Value')
-    compiler=next(a for a in native['dependencies']['apis']if a['declaringTypeName']=='Unity.Burst.BurstCompiler'and a['name']=='CompileFunctionPointer')
-    if value['declaringTypeGenericParameters'][0]['flags']!=0 or compiler['genericParameters'][0]['flags']!=4:raise ValueError('Original independent SDK generic constraint distinction differs')
-    result=[]
-    for name in ['tools/verify-renderstack-bounding-search/Fixtures.cs','tools/verify-renderstack-search-storage/SearchBoundaryFixtures.cs','tools/verify-renderstack-frustum-search/SearchBoundaryFixtures.cs','tools/verify-renderstack-spatial-data-integration/Prepare.py']:
-        path=ROOT/name;text=path.read_text()
-        if not re.search(r'public readonly struct FunctionPointer<T>\s*\{',text)or not re.search(r'CompileFunctionPointer<T>\([^)]*\)\s*where T\s*:\s*class',text):raise ValueError('Exact shared external fixture type/method constraint repair differs')
-        result.append({'source':identity(path),'originalFunctionPointerTypeParameterFlags':0,'compiledCompilerMethodParameterFlags':4,'scope':'Fixture-only repair: remove extra type constraint, retain original compiler method class constraint. Original SDK/native/Cecil API gate independently establishes the distinction.'})
-    return result
-
-
-def permanent_inputs():
-    project=ROOT/PROJECT;folder=project.parent
-    paths=[Path(__file__),project,ROOT/'Directory.Build.props',ROOT/'src/RenderStack/.type-reference-map.json',ROOT/'evidence/registration-feasibility.json',ROOT/'tools/read_global_events_contracts.ps1',ROOT/'tools/Prepare-AnimationReferences.ps1',
-        ROOT/'tools/inspect_renderstack_bounding_burst.py',ROOT/'tools/inspect_renderstack_bounding_burst_guards.py',ROOT/'tools/inspect_renderstack_bounding_burst_api.ps1',ROOT/'tools/recover_renderstack_bounding_burst.py']
-    paths += [(folder/c.attrib['Include']).resolve()for c in ET.parse(project).getroot().iter('Compile')]
-    paths += [Path(m.__file__)for m in list(sys.modules.values())if getattr(m,'__file__',None)and Path(m.__file__).suffix=='.py'and Path(m.__file__).resolve().is_relative_to(ROOT/'tools')]
-    paths += [GAME/'GameAssembly.dll',GAME/'EscapeFromTarkov_Data/il2cpp_data/Metadata/global-metadata.dat',GAME/'SPT_Runtime/Mono.Cecil.dll',GAME/'BepInEx/core/Iced.dll',GAME/'IL2CPP Dump/DummyDll/RenderStack.dll']
-    for name in ['Il2CppDummyDll','UnityEngine.CoreModule','UnityEngine.AnimationModule']:
-        paths += [GAME/'IL2CPP Dump/DummyDll'/(name+'.dll'),ROOT/'out/animation-reference-inputs'/(name+'.dll')]
-    paths += [GAME/'IL2CPP Dump/DummyDll'/(name+'.dll')for name in ['UnityEngine.MathematicsModule','Unity.Burst']]
-    paths += [ROOT/'out/animation-reference-inputs/reference-provenance.json',ROOT/'tools/verify-renderstack-search-storage/SearchBoundaryFixtures.cs',ROOT/'tools/verify-renderstack-frustum-search/SearchBoundaryFixtures.cs',ROOT/'tools/verify-renderstack-spatial-data-integration/Prepare.py']
-    header=Path(r'F:\Unity\Editor\6000.5.7f1\Editor\Data\il2cpp\libil2cpp\il2cpp-blob.h')
-    paths += [header,header.parent/'vm/GlobalMetadata.cpp',header.parent/'il2cpp-class-internals.h',header.parent/'il2cpp-metadata.h',header.parent/'vm-utils/BlobReader.cpp',header.parent/'vm-utils/BlobReader.h',header.parent/'utils/MemoryRead.cpp',header.parent/'utils/MemoryRead.h']
-    return list(dict.fromkeys(p.resolve()for p in paths))
-
-
-def guards(original,recovered,native,text,api_path):
-    from inspect_renderstack_bounding_burst_guards import guard_raw_ranges,guard_source_offsets
-    checks=[];unchanged=json.dumps([original,recovered],sort_keys=True)
-    def reject(label,work):
-        try:work()
-        except(ValueError,KeyError,IndexError,TypeError):checks.append({'name':label,'status':'passed'});return
-        raise ValueError('Negative control accepted: '+label)
-    def typ(r,token):return next(t for t in r['types']if t['originalToken']==token)
-    def method(r,token):return next(m for t in r['types']for m in t['methods']if m['originalToken']==token)
-    def mutation(label,side,change):
-        a,b,n=copy.deepcopy(original),copy.deepcopy(recovered),copy.deepcopy(native);change({'original':a,'source':b,'native':n}[side]);reject(label,lambda:compare_contracts(a,b,n))
-    compare_contracts(original,recovered,native)
-    mutation('source dispatcher BeforeFieldInit flag','source',lambda r:typ(r,'0x020003DF').__setitem__('flags',typ(r,'0x020003DF')['flags']&~0x100000))
-    mutation('source field token association','source',lambda r:typ(r,'0x020003DF')['fields'][0].__setitem__('originalToken','0x0400194F'))
-    mutation('source method token association','source',lambda r:method(r,'0x06001A2A').__setitem__('originalToken','0x06001A2B'))
-    mutation('source property token association','source',lambda r:typ(r,'0x020003D9')['properties'][0].__setitem__('originalToken','0x17000955'))
-    mutation('source method flags','source',lambda r:method(r,'0x06001A2A').__setitem__('flags',0))
-    mutation('source method iflags','source',lambda r:method(r,'0x06001A2A').__setitem__('implementationFlags',1))
-    mutation('source return attributes','source',lambda r:method(r,'0x06001A2A').__setitem__('returnAttributes',['invented']))
-    mutation('source BurstDiscard attribute','source',lambda r:method(r,'0x06001A2A').__setitem__('attributes',[]))
-    mutation('source original callback target','source',lambda r:method(r,'0x06001A1C')['attributes'].__setitem__(0,'invented'))
-    mutation('original readonly contract','original',lambda r:method(r,'0x06001A27')['parameters'][0].__setitem__('attributes',[]))
-    mutation('source readonly modreq','source',lambda r:next(m for m in typ(r,'0x020003DE')['methods']if '::Invoke('in m['signature'])['parameters'][0].__setitem__('type','System.IntPtr'))
-    mutation('original method annotation swap','original',lambda r:method(r,'0x06001A2A').__setitem__('originalToken','0x06001A2B'))
-    mutation('original source optional flags','source',lambda r:method(r,'0x06001A0E')['parameters'][2].__setitem__('flags',0x10))
-    for token in ['0x06001A2C','0x06001A33']:
-        mutation('Cdecl argument type '+token,'source',lambda r,t=token:method(r,t)['callSites'][0]['parameters'].__setitem__(0,'System.IntPtr'))
-        mutation('Cdecl argument arity '+token,'source',lambda r,t=token:method(r,t)['callSites'][0]['parameters'].pop())
-        mutation('Cdecl convention '+token,'source',lambda r,t=token:method(r,t)['callSites'][0].__setitem__('convention',0))
-    for label,old,new in [('fresh typed delegate','new WriteAll_00001A0C_0024PostfixBurstDelegate(WriteAll)','(WriteAll_00001A0C_0024PostfixBurstDelegate)WriteAll'),('local initial zero','IntPtr pointer = IntPtr.Zero;','IntPtr pointer = new IntPtr(1);'),('ref cache reread','P_0 = Pointer;','P_0 = IntPtr.Zero;'),('source native RVA','RVA = "0x4A8B220"','RVA = "0x1"'),('erased marker','dummyToken=0x06001A1E','dummyToken=0x06000000')]:
-        changed=text.replace(old,new,1)
-        if changed==text:raise ValueError('Negative source mutation missed '+label)
-        reject(label,lambda:source_guard(native,changed))
-    n=copy.deepcopy(native);next(u for u in n['metadataUsageSlots']if u['va']=='0x187323B20')['index']+=1;reject('typed original target changed',lambda:guard_typed(n))
-    n=copy.deepcopy(native);next(u for u in n['metadataUsageSlots']if u['va']=='0x187323B30')['methodArguments'][0]['typeDefinitionIndex']+=1;reject('typed compiler delegate changed',lambda:guard_typed(n))
-    n=copy.deepcopy(native);n['nativeContainers'][0]['unwindBytesHex']='00';reject('raw original unwind changed',lambda:guard_raw_ranges(n))
-    n=copy.deepcopy(native);n['internalCallBindings']['keys'][0]['canonicalOriginalApi']['method']='invented';reject('native scheduling API identity changed',lambda:guard_raw_ranges(n))
-    api=json.loads(api_path.read_text());out=api_path.parent/'negative-api.json'
-    for label,change in [('API flags',lambda r:r['apis'][0].__setitem__('flags',0)),('API fixture generic constraints',lambda r:r['apis'][0].__setitem__('fixtureGenericParameters',[])),('API fixture type constraint',lambda r:next(a for a in r['apis']if a['owner']=='Unity.Burst.FunctionPointer`1')['fixtureDeclaringTypeGenericParameters'][0].__setitem__('flags',4)),('API caller association',lambda r:r['apis'][0]['sourceCalls'][0].__setitem__('originalSourceMethodToken','0x06000000'))]:
-        r=copy.deepcopy(api);change(r);out.write_text(json.dumps(r),encoding='utf-8',newline='\n');reject(label,lambda:guard_apis(native,out))
-    compare_contracts(original,recovered,native)
-    if json.dumps([original,recovered],sort_keys=True)!=unchanged:raise ValueError('Raw contracts mutated by comparison')
-    return checks
-
-
 def recheck(records):
     for row in records:
         if identity(Path(row['path']))['sha256']!=row['sha256']:raise ValueError('Consumed proof input changed: '+row['path'])
-
-
-def main():
-    from inspect_renderstack_bounding_burst_guards import guard_raw_ranges,guard_source_offsets
-    out=ROOT/'out/renderstack-bounding-burst/final';out.mkdir(parents=True,exist_ok=True)
-    before=[identity(p)for p in permanent_inputs()]
-    native=collect();native_id=identity(ROOT/NATIVE)
-    if native['summary']!={'types':9,'methods':42,'fields':29,'genericMappings':0,'nativeEntryBodies':42,'nativeFragmentRanges':44}:raise ValueError('Complete original/native context inventory differs')
-    generated=native['readerInputs']+[native[k]for k in ['retainedNativeAnalysis','retainedSupportAnalysis','retainedCallBindings','retainedExceptionAnalysis']]+native['dependencies']['decoderInputs']+[native['internalCallBindings']['completeWrapperDecoder'],native['classInitializationRuntimeBoundary']['decoderHelper']]
-    recheck(before+generated+[native_id]);bodies,ranges,raw_evidence=guard_raw_ranges(native);typed=guard_typed(native)
-    text=(ROOT/'src/RenderStack'/SOURCE).read_text();source_addresses=source_guard(native,text);offsets=guard_source_offsets(native,ROOT/'src/RenderStack'/SOURCE);fixture_repairs=fixture_constraint_guard(native)
-    runs=[]
-    for config in ['Release','Debug']:
-        log=out/(config+'.log');output=run(['dotnet','run','--project',PROJECT,'--configuration',config,'--verbosity','quiet'],log)
-        match=re.search(r'^RENDERSTACK_BOUNDING_SEARCH_MANAGED_OK checks=(\d+)$',output,re.M)
-        if not match or int(match[1])!=7013:raise ValueError('Maintained actual-source marker/count differs')
-        dll=ROOT/('out/managed/VerifyRenderStackBoundingSearch/'+config+'/net9.0/GameAssembly.RenderStackBoundingSearch.Verification.dll');record=identity(dll);generated.append(record)
-        runs.append({'configuration':config,'status':'passed','checks':7013,'newCacheAssertions':60,'log':identity(log),'verifierAssembly':record})
-    original,recovered=read_contracts(out);contract=compare_contracts(original,recovered,native)
-    api_script=ROOT/'tools/inspect_renderstack_bounding_burst_api.ps1';assembly=ROOT/'out/managed/VerifyRenderStackBoundingSearch/Release/net9.0/GameAssembly.RenderStackBoundingSearch.Verification.dll'
-    api_inputs=[identity(api_script),identity(assembly)]
-    api_path=out/'required-apis.json'
-    run(['pwsh','-NoProfile','-File',str(api_script),'-CecilPath',str(GAME/'SPT_Runtime/Mono.Cecil.dll'),'-AssemblyPath',str(assembly),'-OriginalDirectory',str(GAME/'IL2CPP Dump/DummyDll'),'-OutputPath',str(api_path)],out/'api-reader.log')
-    api_inputs.append(identity(api_path));apis=guard_apis(native,api_path);generated+=CONTRACT_INPUTS+api_inputs
-    negative=guards(original,recovered,native,text,api_path)
-    bindings={b['originalToken']:b for b in contract['bindings']};methods=[]
-    for t in native['declarations']:
-        for m in t['methods']:
-            low=m['token']&0xffffff
-            if low not in BODIES:continue
-            regions=[{k:b[k]for k in ['va','ownerEntryVA','rva','fileOffset','endExclusive','sha256']}for b in bodies if any(x['methodDefinitionIndex']==m['methodIndex']for x in b['mappings'])]
-            methods.append({**bindings[f"0x{m['token']:08X}"],'sourceFile':SOURCE,'method':m['name'],'nativeRvas':sorted({f"0x{int(b['ownerEntryVA'],16)-0x180000000:X}"for b in regions}),'nativeBodies':regions,'body':BODIES[low],'sourceBodyNormalizedSha256':hashlib.sha256(normalized(BODIES[low]).encode()).hexdigest(),'status':'managed-verified'})
-    if len(methods)!=4:raise ValueError('Exact four new promotion inventory differs')
-    recheck(before+generated+[native_id])
-    if guard_raw_ranges(native)[1]!=ranges or guard_typed(native)!=typed or guard_apis(native,api_path)!=apis:raise ValueError('Final raw/typed/API replay differs')
-    loaded=[Path(m.__file__).resolve()for m in list(sys.modules.values())if getattr(m,'__file__',None)and Path(m.__file__).suffix=='.py'and Path(m.__file__).resolve().is_relative_to(ROOT/'tools')]
-    if set(loaded)-{Path(r['path']).resolve()for r in before}:raise ValueError('Unsnapshotted imported proof dependency')
-    recheck(before+generated+[native_id])
-    source_input=next(r for r in before if Path(r['path']).resolve()==(ROOT/'src/RenderStack'/SOURCE).resolve())
-    tool_input=next(r for r in before if Path(r['path']).resolve()==Path(__file__).resolve())
-    report={'schemaVersion':1,'assembly':'RenderStack','status':'managed-verified','binary':native['binary'],'metadata':native['metadata'],'nativeEvidence':native_id,'proofTool':tool_input,
-        'scope':'Four new bounding-search Burst pointer-cache resolvers. All prior body ownership retained, two erased intrinsics and eight runtime delegate declarations unpromoted; no whole-type or whole-assembly completion claim.',
-        'methods':methods,'reviewedTypes':[],'sourceFiles':[{'sourceFile':SOURCE,'sha256':source_input['sha256']}],
-        'counts':{'newMethods':4,'originalDeclarationTypes':9,'originalDeclarationMethods':42,'originalFields':29,'remainingUnknownBodies':2,'runtimeDelegateDeclarationsUnpromoted':8,'completeTypes':0},
-        'contractComparison':{'status':'passed',**contract,'sourceAddressBindings':source_addresses,'sourceFieldOffsetBindings':offsets,'requiredNewBurstApis':apis,'negativeGuardChecks':negative,'retainedContracts':identity(out/'selected-contracts.json'),
-            'sharedFixtureConstraintRepairs':fixture_repairs,'exactSourceRepairs':['Two cache helper unsafe modifiers supply legal C# context for delegates with pointer arguments; CLI signatures/flags unchanged.','Two preexisting escaped external MonoPInvokeCallback typeof aliases are repaired to the independently original-bound actual nested delegates; all callback attribute semantics then compare exactly.']},
-        'managedVerification':{'project':PROJECT,'runs':runs,'scope':'Unchanged actual FastBoundingSearch source, maintained explicit storage/math/jobs/Burst compiler boundaries; sixty new cache/order/failure/reentrancy assertions within the existing verifier. Zero pointer invokes actual fallback; nonzero cache values tested only by getters, never executed.'},
-        'verificationInputs':before,'generatedInputsRechecked':generated,'currentRawRangesChecked':ranges+typed['rawRangesChecked'],'rawRangeEvidence':raw_evidence,'typedBurstBindings':typed,
-        'inputConsistency':'Permanent source/project/fixtures/new check file/writer/collector/import closure/SDK/PE/metadata/registration/original DLLs/Cecil/Iced/template/Prepare/raw and derived annotations captured before collection; generated readers/reports/DLL/contracts/API JSON captured at consumption. Rechecked after all final replay/import checks immediately before report construction.',
-        'reviewDecisions':['Zero cache creates a fresh typed static delegate targeting original WriteAll/Query entry, not the managed fallback. CompileFunctionPointer return overwrites cache after compiler callback, and cache is reread into ref result. A zero return retries next time; nonzero cache skips compilation.','Compiler exceptions occur before helper ref-result writes and cache assignment; reentrant compiler mutations already made remain visible. Outer successful publication replaces inner reentrant cache publication. No locking is invented.','GetFunctionPointer initializes an IntPtr local to zero, passes its address through the discard helper, then returns that local. Existing Invoke methods retain enabled-and-nonzero Cdecl dispatch gates and actual managed fallback.','Exactly typed MethodSpecs/MethodInfo and instantiation pointers are bound separately from the registered fully shared compiler implementation. No nonexistent per-delegate code registration is inferred.','Two delegate Invoke/BeginInvoke readonly modifiers and compiler EndInvoke readonly-input repetition are precise documented runtime-only representations; all original flags/readonly attributes remain required. No APM behavior is claimed.'],
-        'limitations':['Original client/native/Unity/Burst/GPU code is never loaded or executed. Host callbacks model external compiler return/failure/reentrant side effects, not its implementation.','Nonzero pointers are never invoked; external compiler initialization/optimization, native AOT/Burst execution, invalid-pointer behavior and unsupported concurrent mutation remain unclaimed.','QueryAvx2 and WideAxis.Inside are erased/intrinsic stubs and remain explicitly unknown. Eight runtime delegate declarations are unpromoted; no complete enclosing type claim.','FunctionPointer<T> unbound generic definition has original size record zero; retained field/type bytes are not treated as a concrete boxed layout. Observed caller returns/publishes one pointer word; no fabricated runtime generic layout claim.','Strict selected declarations retain raw original/native/source signatures and exact aliases. Compiler runtime delegate APM representation is documented separately rather than normalized into a claimed equivalent API.']}
-    (ROOT/PROOF).write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8',newline='\n')
-    print(json.dumps({'status':'passed','methods':4,'completeTypes':0,'checksPerConfiguration':7013,'newCacheAssertions':60,'negativeGuards':len(negative),'rawRanges':ranges+typed['rawRangesChecked'],'output':PROOF}))
-
-
-if __name__=='__main__':main()

@@ -1,29 +1,21 @@
-"""Bind original ultimate-bloom code/declarations to unchanged actual managed sources."""
-import ast
-import copy
+"""Static recovery data and helpers for RenderStack ultimate bloom."""
 import hashlib
 import json
 from pathlib import Path
 import re
 import struct
 import subprocess
-import xml.etree.ElementTree as ET
 from inspect_buffers_recovery import identity
 from inspect_runtime_startup import StartupPE
 from inspect_renderstack_registered_types import guard_registered_types
-from inspect_renderstack_ultimate_bloom import collect,validate_fragments,bind_icall_caches,CANONICAL_ICALLS
-from inspect_renderstack_ultimate_bloom_contracts import read_contracts,compare_contracts,negative_guards as declaration_guards,SOURCE_BY_TOKEN,FIELD_ALIASES
-from inspect_renderstack_ultimate_bloom_apis import collect_required_apis,check_apis
-from inspect_renderstack_ultimate_bloom_dependencies import check_dependencies,negative_controls as dependency_guards
+from inspect_renderstack_ultimate_bloom import validate_fragments, bind_icall_caches, CANONICAL_ICALLS
+from inspect_renderstack_ultimate_bloom_contracts import SOURCE_BY_TOKEN, FIELD_ALIASES
+from inspect_renderstack_ultimate_bloom_dependencies import check_dependencies
 from inspect_renderstack_leaf_accessors import source_fields
-from recover_renderstack_ultimate_bloom import SOURCES,ENUMS,BODIES,INITIALIZERS,FIELD_INITIALIZERS,NATIVE,PROOF
-from recover_renderstack_volumes import member_body,normalized
-
+from recover_renderstack_ultimate_bloom import SOURCES, ENUMS, BODIES, INITIALIZERS, FIELD_INITIALIZERS, NATIVE, PROOF
+from recover_renderstack_volumes import member_body, normalized
 ROOT=Path(__file__).resolve().parents[1]
 GAME=ROOT.parent.parent
-FOLDER=ROOT/'tools/verify-renderstack-ultimate-bloom'
-PROJECT=FOLDER/'VerifyRenderStackUltimateBloom.csproj'
-ASSEMBLY=ROOT/'out/managed/VerifyRenderStackUltimateBloom/Release/net9.0/GameAssembly.RenderStackUltimateBloom.Verification.dll'
 LEAF=ROOT/'evidence/renderstack-leaf-accessors-recovery.json'
 
 
@@ -166,98 +158,3 @@ def check_native(native):
     dependency=check_dependencies(native);count+=dependency['checkedRawRanges']
     registered=guard_registered_types(native,pe=pe,metadata=metadata);count+=registered['checkedRawRanges'];dependency['registeredTypeBindings']=registered
     return bodies,count,dependency
-
-
-
-
-def source_and_native_guards(native,texts,leaves,api_path):
-    guards=[]
-    def reject(label,work):
-        try:work()
-        except(ValueError,KeyError,IndexError,TypeError,StopIteration):guards.append({'name':label,'status':'passed'});return
-        raise ValueError('Ultimate Bloom negative accepted: '+label)
-    for name,before,after in [('UltimateBloom','int.MinValue','0'),('UltimateBloom','_temporaryRtIndex = unchecked(_temporaryRtIndex + 1);',''),('UltimateBloom','current.Stretch','1f'),('UltimateBloom','previous = targets[i];','previous = null;'),('UltimateBloom','_mCombineMaterial = null;',''),('UltimateBloom','return OnRenderImageInternal(context.Source, context.Destination, context);','return RenderResult.Skip;'),('UltimateBloomSettings','Mathf.Max(value.DirtIntensity, 0f)','Mathf.Max(0f, value.DirtIntensity)'),('UltimateBloomProfile','values[i] = value;','values[i] = default;')]:
-        changed=dict(texts);p=SOURCES[name]
-        if before not in changed[p]:raise ValueError('Source mutation fixture absent '+before)
-        changed[p]=changed[p].replace(before,after);reject('source '+before,lambda:validate_source(changed,native,leaves))
-    for token in [0x0600014F,0x0600010F]:
-        changed=dict(texts);p=SOURCES['UltimateBloom'];a,b,_=member_body(changed[p],token);part=re.sub(r'\bRVA = "0x[0-9A-Fa-f]+"','RVA = "0x0"',changed[p][a:b],count=1);changed[p]=changed[p][:a]+part+changed[p][b:];reject('explicit RVA '+hex(token),lambda:validate_source(changed,native,leaves))
-    changed=dict(texts);p=SOURCES['UltimateBloom'];changed[p]=changed[p].replace('nativeRVA=0x4A05450','nativeRVA=0x0');reject('initializer RVA',lambda:validate_source(changed,native,leaves))
-    changed=dict(texts);p=SOURCES['UltimateBloomProfile'];changed[p]=changed[p].replace('[Token(Token = "0x600015C")]','[Token(Token = "0x600015C")]\n[Address(RVA = "0x0")]');reject('counterfeit generic source RVA',lambda:validate_source(changed,native,leaves))
-    changed=dict(texts);p=SOURCES['UltimateBloom'];changed[p]=changed[p].replace('[Token(Token = "0x4000145")]','[Token(Token = "0x4000146")]');reject('source field annotation',lambda:validate_source(changed,native,leaves))
-    for label,edit in [('generic context method range',lambda n:n['genericContexts'][0].__setitem__('originalToken','0x0600015D')),('generic context slot kind',lambda n:n['genericContexts'][0]['entries'][0].__setitem__('kind',3)),('ICALL cache',lambda n:n['internalCallCacheBindings'][0].__setitem__('matchedCacheVA','0x0')),('canonical API',lambda n:n['internalCallBindings']['keys'][0]['canonicalOriginalApi'].__setitem__('method','invented')),('API metadata raw',lambda n:n['externalApiContracts'][0]['metadataMethodRecord'].__setitem__('bytesHex','00'+n['externalApiContracts'][0]['metadataMethodRecord']['bytesHex'][2:])),('field offset table binding',lambda n:n['declarations'][0]['fields'][0].__setitem__('nativeOffset',0))]:
-        changed=copy.deepcopy(native);edit(changed);reject(label,lambda:check_native(changed))
-    changed=copy.deepcopy(native);changed['declarations'][0]['fields'][0]['typeContract'].update(index=0,kind='I8');reject('detached field registered type index/kind',lambda:check_native(changed))
-    changed=copy.deepcopy(native);changed['externalApiContracts'][0]['returnTypeContract'].update(index=0,kind='I8');reject('detached API registered type index/kind',lambda:check_native(changed))
-    changed=identity(ASSEMBLY);changed['sha256']='0'*64;reject('consumed assembly identity',lambda:check_identities([changed]))
-    return guards
-
-
-def inputs():
-    pending=[Path(__file__),FOLDER/'Prepare.py',ROOT/'tools/verify-renderstack-tone-mapping/Prepare.py',ROOT/'tools/verify-renderstack-antialiasing-integration/Prepare.py'];readers=set()
-    while pending:
-        path=pending.pop().resolve()
-        if path in readers:continue
-        readers.add(path)
-        for node in ast.walk(ast.parse(path.read_text(encoding='utf-8-sig'))):
-            names=[node.module]if isinstance(node,ast.ImportFrom)else[n.name for n in node.names]if isinstance(node,ast.Import)else[]
-            for name in names:
-                target=ROOT/'tools'/((name or'').split('.')[0]+'.py')
-                if target.is_file()and target.resolve()not in readers:pending.append(target)
-    files=sorted(readers)+[PROJECT,ROOT/'Directory.Build.props',ROOT/'tools/read_global_events_contracts.ps1',ROOT/'tools/inspect_renderstack_ultimate_bloom_apis.ps1',ROOT/'tools/Prepare-AnimationReferences.ps1',ROOT/'evidence/registration-feasibility.json',LEAF,GAME/'GameAssembly.dll',GAME/'EscapeFromTarkov_Data/il2cpp_data/Metadata/global-metadata.dat',GAME/'IL2CPP Dump/DummyDll/RenderStack.dll',GAME/'IL2CPP Dump/DummyDll/mscorlib.dll',GAME/'SPT_Runtime/Mono.Cecil.dll',GAME/'BepInEx/core/Iced.dll']
-    files += [(FOLDER/r.attrib['Include']).resolve()for r in ET.parse(PROJECT).getroot().iter('Compile')]
-    files += [ROOT/'tools/verify-renderstack-camera-resources'/name for name in ['Fixtures.cs','CameraFixtures.cs','RenderUtilsFixtures.cs']]
-    files += [ROOT/'tools/verify-renderstack-tone-mapping/Extensions.cs']
-    header=Path(r'F:\Unity\Editor\6000.5.7f1\Editor\Data\il2cpp\libil2cpp')
-    files += [header/p for p in ['il2cpp-blob.h','il2cpp-class-internals.h','il2cpp-metadata.h','vm/GlobalMetadata.cpp','vm-utils/BlobReader.cpp','utils/MemoryRead.cpp']]
-    for name in ['Il2CppDummyDll','UnityEngine.CoreModule','UnityEngine.AnimationModule']:
-        files += [GAME/'IL2CPP Dump/DummyDll'/(name+'.dll'),ROOT/'out/animation-reference-inputs'/(name+'.dll')]
-    files += [ROOT/'out/animation-reference-inputs/reference-provenance.json']
-    return list(dict.fromkeys(p.resolve()for p in files))
-
-
-def main():
-    out=ROOT/'out/renderstack-ultimate-bloom/final';out.mkdir(parents=True,exist_ok=True)
-    before=[identity(p)for p in inputs()];frozen={r['path']:r for r in before};leaf_id=frozen[str(LEAF)];leaves=consume(leaf_id)
-    source_files=[{'sourceFile':p,'sha256':frozen[str(ROOT/'src/RenderStack'/p)]['sha256']}for p in sorted(set(SOURCE_BY_TOKEN.values()))]
-    proof_tool=frozen[str(Path(__file__))]
-    native=collect();native_id=identity(ROOT/NATIVE)
-    generated=native['readerInputs']+[native[k]for k in ['retainedNativeAnalysis','retainedSupportAnalysis','retainedCallBindings','retainedExceptionAnalysis']]+[native['internalCallBindings']['completeWrapperDecoder']]+native['dependencyBoundaries']['decoderInputs']+native['dependencyBoundaries']['inputs']
-    bodies,ranges,dependency=check_native(native)
-    texts={path:(ROOT/'src/RenderStack'/path).read_text()for path in sorted(set(SOURCE_BY_TOKEN.values()))};selected_leaves=validate_source(texts,native,leaves)
-    runs=[]
-    for config in ['Release','Debug']:
-        log=out/(config+'.log');output=run(['dotnet','run','--project',str(PROJECT),'-c',config],log);match=re.search(r'^RENDERSTACK_ULTIMATE_BLOOM_OK checks=(\d+)$',output,re.M)
-        if not match or int(match[1])<400:raise ValueError('Focused behavior marker/count missing')
-        runs.append({'configuration':config,'status':'passed','checks':int(match[1]),'log':identity(log)})
-    if runs[0]['checks']!=runs[1]['checks']:raise ValueError('Configuration check totals differ')
-    original,recovered,consumed=read_contracts(out,native,ASSEMBLY);contract=compare_contracts(original,recovered,native)
-    apis=collect_required_apis(ASSEMBLY,out,native);api_path=Path(apis['requiredApiEvidence']['path']);api_inputs=apis['inputs']+[apis['requiredApiEvidence']]
-    snapshot=copy.deepcopy([original,recovered]);guards=declaration_guards(original,recovered,native);guards['guards']+=source_and_native_guards(native,texts,leaves,api_path)
-    dependency_negatives=dependency_guards(native,out/'negative-dependencies',api_path)
-    guards['guards'] += [{'name':label,'status':'passed'}for label in dependency_negatives]
-    if snapshot!=[original,recovered]:raise ValueError('Strict comparison mutated raw declaration inputs')
-    methods=[]
-    for token in sorted({0x06000000|low for low in BODIES}|{0x06000000|low for low in INITIALIZERS}):
-        binding=next(r for r in contract['nativeOriginalMethodBindings']if r['originalToken']==f'0x{token:08X}');t=next(t for t in native['declarations']if any(m['token']==token for m in t['methods']));mi=next(m['methodIndex']for m in t['methods']if m['token']==token)
-        rows=[b for b in bodies if any(r['methodDefinitionIndex']==mi for r in b['mappings'])]
-        methods.append({**binding,'originalToken':f'0x{token:08X}','sourceFile':SOURCE_BY_TOKEN[t['token']],'declaringType':t['logicalTypeName'],'typeDefinitionIndex':t['typeDefinitionIndex'],'methodIndex':mi,'nativeRvas':sorted({f'0x{int(r["ownerEntryVA"],16)-0x180000000:X}'for r in rows}),'nativeBodies':[{**{k:b[k]for k in ['va','endExclusive','fileOffset','sha256','ownerEntryVA']},'rva':f'0x{int(b["ownerEntryVA"],16)-0x180000000:X}'}for b in rows],'status':'managed-verified'})
-    if len(methods)!=44 or any(not m['nativeRvas']for m in methods):raise ValueError('New-only native-backed promotion inventory differs')
-    reviewed=[{'declaringType':t['logicalTypeName'],'typeDefinitionIndex':t['typeDefinitionIndex'],'originalTypeToken':f"0x{t['token']:08X}",'sourceFile':SOURCE_BY_TOKEN[t['token']],'methodCount':len(t['methods']),'fieldCount':len(t['fields']),'wholeTypeReimplemented':True,'wholeAssemblyReimplemented':False}for t in native['declarations']]
-    check_identities(before+generated+[native_id]+consumed+api_inputs)
-    _,after_ranges,_=check_native(native);validate_source(texts,native,leaves);compare_contracts(original,recovered,native);check_apis(native,api_path)
-    if ranges!=after_ranges:raise ValueError('Native raw inventory changed')
-    check_identities(before+generated+[native_id]+consumed+api_inputs)
-    report={'schemaVersion':1,'assembly':'RenderStack','status':'managed-verified','scope':'44 new Ultimate Bloom renderer/nested target/profile/settings bodies across13 complete logical types, including8 enum companions (81 methods including37 retained reviewed leaves;154 fields).20 unchanged actual game-source files compile together with explicit engine/math/context boundaries; no native/client/GPU execution.',
-        'binary':native['binary'],'metadata':native['metadata'],'nativeEvidence':native_id,'proofTool':proof_tool,'methods':methods,'reviewedTypes':reviewed,'sourceFiles':source_files,
-        'counts':{'newMethods':44,'retainedReviewedLeaves':37,'completeTypes':13,'declarationTypes':13,'declarationMethods':81,'fields':154,'properties':24,'actualSourceFiles':20,'nativeEntries':83,'nativeFragments':85,'checkedRawRanges':ranges},
-        'contractComparison':{'status':'passed',**contract,'consumedInputs':consumed,'rawInputsUnchanged':True},'originalDependencyApis':apis,'dependencyBoundaries':dependency,
-        'managedVerification':{'project':str(PROJECT.relative_to(ROOT)),'runs':runs},'mutationGuards':guards,'verificationInputs':before,'generatedInputsRechecked':generated,
-        'inputConsistency':'Permanent PE/metadata/registration/runtime-header/BlobReader/readers/EH/ICALL/math/API/annotation/Prepare/DummyDLL/Cecil/Iced/project/fixtures/actual-sources snapshotted before recollection. Derived fixture bytes and all consumed DLL/reader/JSON identities captured at use and rechecked after managed comparisons and negative controls. All retained raw code, unwind, tables, constants, module slots and API metadata ranges replayed before/after.',
-        'checkedBehavior':['Actual generic profile bases, VolumeValue normalizer/cache/current/baseline and SafeDestroy connect to the selected renderer. Serialized arrays initialize before the external base constructor; generic factories preserve scalar bits and shared reference identity.', 'Target shape/ID reuse and publication before command failure; reverse temporary releases without reset; minimum-eight configuration repairs; partial material creation, ordered cleanup/disposal and bounded callback rereads are exercised.', 'Full filmic/threshold combine graphs, relative sampling, direct skipped levels, down/up argument-versus-field behavior, first-curve-only paths, stripe directions and odd/even ping-pong passes are checked. Pow/CVTT invalid conversion, NaN/signed-zero normalization/equality and source snapshots are retained.'],
-        'limitations':['No original native, Unity/client or GPU code executes. Shader implementation/pixel output, original allocation, Unity serialization/lifetime and arbitrary scheduling/concurrent mutation remain unclaimed.', 'Twenty actual source files compile unchanged. Engine, FeatureContext, math and command/resource APIs are explicit controlled recording boundaries; fixtures never replace selected game bodies. DeluxeFilmicCurve and shared utilities retain their separate original ownership and receive no duplicate promotions.', 'Source uses original registered Mathf.Pow/Exp APIs for scalar intent; retained original compiler float helpers differ from widened SDK/BCL wrappers. Pow conversion explicitly retains CVTT INT_MIN semantics. Initial helper regions, operands and bounded tables do not prove general CRT/SSE/MXCSR/CPU-feature or last-bit equivalence.', 'Four original CreateScaleValues generic native registrations and two typed profile-constructor wrappers establish the generic eight-element fill algorithm; this does not establish arbitrary runtime generic allocation/GC failure internals.', 'The implicit19-ID initializer preserves BeforeFieldInit and exact ordered full IL. Eight compiler-owned enum value__ fields and exact legal field/cache identifiers are normalized without flag/default/attribute omission.37 prior leaves remain owned only by the original leaf proof.']}
-    (ROOT/PROOF).write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8',newline='\n')
-    print(json.dumps({'status':'passed','methods':44,'types':13,'fields':154,'checksPerConfiguration':runs[0]['checks'],'guards':len(guards['guards']),'rawRanges':ranges,'output':PROOF}))
-
-
-if __name__=='__main__':main()

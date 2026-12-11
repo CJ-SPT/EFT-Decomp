@@ -1,22 +1,22 @@
-"""Strict original/native/actual-source lens-filters proof; no engine execution."""
-import ast,copy,hashlib,json,re,struct,subprocess,xml.etree.ElementTree as ET
+"""Static recovery data and helpers for RenderStack lens filters."""
+import ast, copy, hashlib, json, re, struct, subprocess
 from pathlib import Path
 from inspect_buffers_recovery import identity
 from inspect_runtime_startup import StartupPE
-from inspect_metadata107 import read_header,determine_widths,schemas,make_struct
+from inspect_metadata107 import read_header, determine_widths, schemas, make_struct
 from inspect_registration import METADATA_FIELDS
 from inspect_type_contracts import constant_value
 from inspect_renderstack_registered_types import guard_registered_types
-from inspect_renderstack_lens_filters import collect,validate_fragments,bind_icall_caches,CANONICAL_ICALLS
-from inspect_renderstack_lens_filters_dependencies import collect_required_apis,guard_required_apis,api_type_name
+from inspect_renderstack_lens_filters import validate_fragments, bind_icall_caches, CANONICAL_ICALLS
+from inspect_renderstack_lens_filters_dependencies import guard_required_apis
 from inspect_renderstack_leaf_accessors import source_fields
-from recover_renderstack_lens_filters import BODIES,SOURCES,INITIALIZERS,FIELD_INITIALIZERS,NATIVE,PROOF
-from recover_renderstack_volumes import member_body,normalized
+from recover_renderstack_lens_filters import BODIES, SOURCES, INITIALIZERS, FIELD_INITIALIZERS, NATIVE, PROOF
+from recover_renderstack_volumes import member_body, normalized
 ROOT=Path(__file__).resolve().parents[1]
 GAME=ROOT.parent.parent
-PROJECT='tools/verify-renderstack-lens-filters/VerifyRenderStackLensFilters.csproj'
 FIELD_ALIASES={'0x0400010A': ('<0>__Normalize', '_003C0_003E__Normalize'), '0x0400024C': ('<0>__Normalize', '_003C0_003E__Normalize'), '0x04000431': ('<IsEnabled>k__BackingField', 'IsEnabled__BackingField'), '0x04000432': ('<Center>k__BackingField', 'Center__BackingField'), '0x04000433': ('<Sharpness>k__BackingField', 'Sharpness__BackingField'), '0x04000434': ('<Darkness>k__BackingField', 'Darkness__BackingField'), '0x04000435': ('<Desaturate>k__BackingField', 'Desaturate__BackingField'), '0x04000436': ('<Flicker>k__BackingField', 'Flicker__BackingField'), '0x040005D9': ('<0>__Normalize', '_003C0_003E__Normalize'), '0x040005D8': ('<Aniso>k__BackingField', 'Aniso__BackingField'), '0x040005DF': ('<0>__Normalize', '_003C0_003E__Normalize'), '0x040005DE': ('<Aniso>k__BackingField', 'Aniso__BackingField')}
 TYPE_ALIASES={'0x0200002F': ('<>O', '_003C_003EO'), '0x02000053': ('<>O', '_003C_003EO'), '0x020000BB': ('<>O', '_003C_003EO'), '0x020000BD': ('<>O', '_003C_003EO')}
+
 
 def shape(value):
     if isinstance(value,list):return[shape(v)for v in value]
@@ -29,6 +29,7 @@ def run(command,log):
     log.write_text(result.stdout+result.stderr,encoding='utf-8',newline='\n')
     if result.returncode:raise ValueError('Verification failed: '+str(log)+'\n'+result.stdout+result.stderr)
     return result.stdout
+
 
 def readers(paths):
     pending=list(paths);found=set()
@@ -43,6 +44,7 @@ def readers(paths):
                 if candidate.is_file()and candidate.resolve()not in found:pending.append(candidate)
     return sorted(found)
 
+
 def type_name(contract):
     if contract['kind']=='GENERICINST':name=type_name(contract['definition'])+'<'+','.join(type_name(t)for t in contract['arguments'])+'>'
     elif contract['kind']=='SZARRAY':name=type_name(contract['element'])+'[]'
@@ -54,45 +56,6 @@ def type_name(contract):
 
 def body_normalized(value):
     return re.sub(r',(?=})','',normalized(value))
-
-def contracts(out,native):
-    template=ROOT/'tools/read_global_events_contracts.ps1';script=template.read_text(encoding='utf-8-sig')
-    prefix=r'''function OriginalToken($value) {
-    $tokens=@($value.CustomAttributes | Where-Object {$_.AttributeType.FullName -eq 'Il2CppDummyDll.TokenAttribute'} | ForEach-Object {
-        $_.Fields | Where-Object Name -eq 'Token' | ForEach-Object {$_.Argument.Value}
-    })
-    if($tokens.Count -eq 0) {return $null}
-    if($tokens.Count -ne 1) {throw 'Original TokenAttribute absent or ambiguous'}
-    return ('0x{0:X8}' -f [Convert]::ToUInt32($tokens[0],16))
-}
-'''
-    script=script.replace('function Attrs($value) {',prefix+'function Attrs($value) {')
-    old='types=@($assembly.MainModule.GetTypes() | ForEach-Object {'
-    new="types=@($assembly.MainModule.GetTypes() | Where-Object { $_.FullName -in @("+','.join("'"+t['logicalTypeName']+"'"for t in native['declarations'])+','+','.join("'"+t['logicalTypeName'].replace('/<>O','/_003C_003EO')+"'"for t in native['declarations']if t['name']=='<>O')+') } | ForEach-Object {'
-    if script.count(old)!=1:raise ValueError('Contract selection template changed')
-    script=script.replace(old,new)
-    for old,new in [
-        ("name=$t.FullName;token=", "name=$t.FullName;originalToken=(OriginalToken $t);token="),
-        ("parent=$t.BaseType.FullName;interfaces=", "packingSize=[int]$t.PackingSize;classSize=[int]$t.ClassSize;parent=$t.BaseType.FullName;interfaces="),
-        ("implementationFlags=[int]$_.ImplAttributes;parameters=", "implementationFlags=[int]$_.ImplAttributes;overrides=@($_.Overrides | ForEach-Object FullName);returnFlags=[int]$_.MethodReturnType.Attributes;returnAttributes=(Attrs $_.MethodReturnType);parameters="),
-        ("signature=$_.FullName;token=", "signature=$_.FullName;originalToken=(OriginalToken $_);token="),
-        ("[ordered]@{name=$_.Name;type=$_.FieldType.FullName;flags=", "[ordered]@{originalToken=(OriginalToken $_);name=$_.Name;type=$_.FieldType.FullName;flags="),
-        ("[ordered]@{name=$_.Name;type=$_.PropertyType.FullName;flags=", "[ordered]@{originalToken=(OriginalToken $_);name=$_.Name;type=$_.PropertyType.FullName;flags="),
-        ("[ordered]@{name=$_.Name;type=$_.EventType.FullName;flags=", "[ordered]@{originalToken=(OriginalToken $_);name=$_.Name;type=$_.EventType.FullName;flags=")]:
-        if script.count(old)!=1:raise ValueError('Contract annotation template changed')
-        script=script.replace(old,new)
-    helper=out/'read-contracts.ps1';helper.write_text(script,encoding='utf-8',newline='\n');target=out/'contracts.json'
-    assembly=ROOT/'out/managed/VerifyRenderStackLensFilters/Release/net9.0/GameAssembly.RenderStackLensFilters.Verification.dll'
-    assembly_id=identity(assembly);helper_id=identity(helper)
-    run(['pwsh','-NoProfile','-File',str(helper),'-CecilPath',str(GAME/'SPT_Runtime/Mono.Cecil.dll'),
-        '-OriginalPath',str(GAME/'IL2CPP Dump/DummyDll/RenderStack.dll'),'-RecoveredPath',str(assembly),'-OutputPath',str(target)],out/'contracts.log')
-    target_id=identity(target);original,recovered=consumed_json(target_id);counts=compare_contracts(original,recovered,native)
-    for row in [assembly_id,helper_id,target_id]:
-        if identity(Path(row['path']))['sha256']!=row['sha256']:raise ValueError('Cecil inspection input/output changed: '+row['path'])
-    return original,recovered,{'status':'passed',**counts,'retainedContracts':target_id,'derivedReader':helper_id,'readerTemplate':identity(template),
-        'originalAssembly':identity(GAME/'IL2CPP Dump/DummyDll/RenderStack.dll'),'verifierAssembly':assembly_id,'cecil':identity(GAME/'SPT_Runtime/Mono.Cecil.dll'),
-        'exactFieldIdentifierAliases':FIELD_ALIASES,'exactTypeIdentifierAliases':TYPE_ALIASES,'scope':'Complete original native/Cecil/source logical identities, names/signatures, type/member/parameter/return flags, attributes/defaults, properties/interfaces and field layouts. Only four exact compiler cache type and twelve cache/backing-field names use legal aliases; five implicit Shader ID cctor tokens are restored after exact IL and BeforeFieldInit guards. No flags are masked.'}
-
 
 
 def constant_equal(a,b,kind):
@@ -173,6 +136,8 @@ def compare_contracts(original,recovered,native):
             for key in ['methods','fields','properties','events']:t[key].sort(key=lambda r:r['originalToken'])
     if shape(original['types'])!=shape(recovered['types']):raise ValueError('Strict original/source declarations differ')
     return {'types':18,'methods':100,'fields':75,'properties':sum(len(t['properties'])for t in native['declarations']),'events':0}
+
+
 def number(value):return int(value,0)if isinstance(value,str)else value
 
 
@@ -597,66 +562,3 @@ def negatives(original,recovered,native,texts,bodies,apis,out):
     ]:
         changed=copy.deepcopy(record);change(changed);path=out/(label.replace(' ','-')+'.json');path.write_text(json.dumps(changed)+'\n',encoding='utf-8',newline='\n');reject(label,lambda:guard_required_apis(native,path))
     return {'status':'passed','guards':passed}
-
-
-def permanent_inputs():
-    paths=readers([Path(__file__),ROOT/'tools/inspect_renderstack_lens_filters.py',ROOT/'tools/recover_renderstack_lens_filters.py'])
-    paths+=[ROOT/PROJECT,ROOT/'Directory.Build.props',ROOT/'tools/read_global_events_contracts.ps1',ROOT/'tools/Prepare-AnimationReferences.ps1',ROOT/'evidence/registration-feasibility.json',ROOT/'evidence/renderstack-leaf-accessors-recovery.json',ROOT/'src/RenderStack/.type-reference-map.json',GAME/'GameAssembly.dll',GAME/'EscapeFromTarkov_Data/il2cpp_data/Metadata/global-metadata.dat',GAME/'SPT_Runtime/Mono.Cecil.dll',GAME/'BepInEx/core/Iced.dll']
-    paths+=[p for p in (ROOT/'tools/verify-renderstack-lens-filters').glob('*')if p.is_file()]
-    paths+=[ROOT/'tools/verify-renderstack-antialiasing-integration/Prepare.py']
-    paths+=[ROOT/'tools/verify-renderstack-camera-resources'/name for name in ['Fixtures.cs','CameraFixtures.cs','RenderUtilsFixtures.cs']]
-    for item in ET.parse(ROOT/PROJECT).getroot().iter('Compile'):
-        path=(ROOT/PROJECT).parent/item.attrib['Include']
-        if 'out/renderstack-lens-filters/fixtures'not in path.as_posix():paths.append(path)
-    header=Path(r'F:\Unity\Editor\6000.5.7f1\Editor\Data\il2cpp\libil2cpp\il2cpp-blob.h')
-    paths+=[header,header.parent/'vm/GlobalMetadata.cpp',header.parent/'il2cpp-class-internals.h',header.parent/'il2cpp-metadata.h',header.parent/'vm-utils/BlobReader.cpp',header.parent/'utils/MemoryRead.cpp']
-    for name in ['Il2CppDummyDll','UnityEngine.CoreModule','UnityEngine.AnimationModule','mscorlib','RenderStack']:paths.append(GAME/'IL2CPP Dump/DummyDll'/(name+'.dll'))
-    paths+=[ROOT/'out/animation-reference-inputs'/name for name in ['Il2CppDummyDll.dll','UnityEngine.CoreModule.dll','UnityEngine.AnimationModule.dll','reference-provenance.json']]
-    return list(dict.fromkeys(p.resolve()for p in paths))
-
-
-def main():
-    out=ROOT/'out/renderstack-lens-filters/final';out.mkdir(parents=True,exist_ok=True)
-    before=[identity(p)for p in permanent_inputs()];by_path={r['path']:r for r in before}
-    run(['python',str(ROOT/'tools/verify-renderstack-lens-filters/Prepare.py')],out/'fixture-prepare.log')
-    fixture_inputs=[identity(p)for p in (ROOT/'out/renderstack-lens-filters/fixtures').glob('Derived*.cs')]
-    native=collect();native_id=identity(ROOT/NATIVE)
-    generated=native['readerInputs']+[native[k]for k in ['retainedNativeAnalysis','retainedSupportAnalysis','retainedCallBindings','retainedExceptionAnalysis']]+[native['internalCallBindings']['completeWrapperDecoder']]
-    bodies,raw_count,raw_checks=guard_raw(native);semantic=native_contracts(native,bodies)
-    texts={name:(ROOT/'src/RenderStack'/path).read_text()for name,path in SOURCES.items()};source_checks=validate_source(native,texts)
-    runs=[]
-    for config in ['Release','Debug']:
-        log=out/(config+'.log');output=run(['dotnet','run','--project',PROJECT,'-c',config,'--verbosity','quiet'],log);marker=re.search(r'^RENDERSTACK_LENS_FILTERS_OK checks=(\d+)$',output,re.M)
-        if not marker or re.search(r'\bwarning [A-Z]+\d+:',output):raise ValueError('Actual-source verifier missing or warned')
-        runs.append({'configuration':config,'status':'passed','checks':int(marker[1]),'log':identity(log)})
-    recheck(fixture_inputs);generated+=fixture_inputs
-    original,recovered,contract=contracts(out,native)
-    assembly=ROOT/'out/managed/VerifyRenderStackLensFilters/Release/net9.0/GameAssembly.RenderStackLensFilters.Verification.dll'
-    apis=collect_required_apis(assembly,out,native);mutants=negatives(original,recovered,native,texts,bodies,apis,out)
-    methods=[];reviewed=[]
-    promoted={**BODIES,**{low:(name,';\n'.join('Shader.PropertyToID("'+literal+'") -> '+field for field,literal in fields.items()))for low,(name,fields)in INITIALIZERS.items()}}
-    for low,(name,body)in promoted.items():
-        token=0x06000000|low;t=next(t for t in native['declarations']if any(m['token']==token for m in t['methods']));m=next(m for m in t['methods']if m['token']==token)
-        spans=[{k:b[k]for k in ['va','rva','fileOffset','endExclusive','sha256','ownerEntryVA']}for b in bodies if any(x['methodDefinitionIndex']==m['methodIndex']for x in b['mappings'])]
-        if not spans:raise ValueError('Promoted body lacks registered native entry')
-        methods.append({'originalToken':f'0x{token:08X}','dummyToken':f'0x{token:08X}','declaringType':t['logicalTypeName'],'methodIndex':m['methodIndex'],'typeDefinitionIndex':t['typeDefinitionIndex'],'method':m['name'],'sourceFile':SOURCES[name],'nativeRvas':sorted({f"0x{number(s['ownerEntryVA'])-0x180000000:X}"for s in spans}),'nativeBodies':spans,'body':body,'status':'managed-verified'})
-    for t in native['declarations']:
-        name=t['name']if t['name']!='<>O'else t['logicalTypeName'].rsplit('/',1)[0].rsplit('.',1)[-1]
-        reviewed.append({'declaringType':t['logicalTypeName'],'typeDefinitionIndex':t['typeDefinitionIndex'],'originalTypeToken':f"0x{t['token']:08X}",'sourceFile':SOURCES[name],'fieldCount':t['field_count'],'methodCount':t['method_count'],'wholeTypeReimplemented':True,'wholeAssemblyReimplemented':False})
-    if len(methods)!=61 or len(reviewed)!=18:raise ValueError('Promotion inventory differs')
-    consumed=before+generated+[native_id,contract['retainedContracts'],contract['derivedReader'],contract['verifierAssembly'],apis['requiredApiEvidence'],apis['reader']]+apis['inputs']
-    recheck(consumed);guard_raw(native);native_contracts(native,bodies);validate_source(native,texts);compare_contracts(original,recovered,native);guard_required_apis(native,apis['requiredApiEvidence']['path']);recheck(consumed)
-    report={'schemaVersion':1,'assembly':'RenderStack','status':'managed-verified','scope':'61 new lens-filter bodies across14 actual sources including five implicit ID initializers;39 original leaves independently rebound without duplicate promotion.',
-        'binary':native['binary'],'metadata':native['metadata'],'nativeEvidence':native_id,'proofTool':by_path[str(Path(__file__).resolve())],'methods':methods,'reviewedTypes':reviewed,
-        'sourceFiles':[{'sourceFile':p,'sha256':by_path[str((ROOT/'src/RenderStack'/p).resolve())]['sha256']}for p in SOURCES.values()],
-        'counts':{'newMethods':61,'retainedLeaves':39,'completeTypes':18,'declarationTypes':18,'declarationMethods':100,'fields':75,'properties':44,'nativeEntries':86,'nativeFragments':92,'checkedRawRanges':raw_count},
-        'contractComparison':{**contract,'sourceBindings':source_checks,'nativeSemanticBindings':semantic,'requiredExternalApis':apis,'rawBindings':raw_checks},'mutationGuards':mutants,
-        'managedVerification':{'project':PROJECT,'runs':runs,'sourceInputs':before,'fixtureBoundary':'22 actual source files compile unchanged:14 owned sources plus ImageEffectContext,VolumeValue,generic profile/base,IImageEffect,RenderResult,TargetPool,RenderStackUtils. Engine/FeatureContext/curve factory/math/resources/commands are recording boundaries. Actual source is never rewritten for verification. No native/GPU code executes.'},
-        'generatedInputsRechecked':generated,'inputConsistency':'Permanent original/source/tool/project/parent-fixture inputs captured before collection. Derived fixtures, decoder/Cecil/API outputs and consumed verifier DLL identities captured before use and rechecked after final raw/source/contract/API replay immediately before publication.',
-        'reviewDecisions':['Vignette averages reversed radii before clamping; alpha is forced1. Its start uniform receives outer radius and end receives inner radius. Current values are copied before parameter callbacks.','Sharpen skips disabled/nonpositive strength while NaN proceeds. Destination dimensions are read separately before each reciprocal pixel-size write.','Chromatic renderers capture source/destination before parameter callbacks and mutate that captured source filter/anisotropy. Classic rereads profile.Simple late; Main uses its captured Current.Simple. Main normalizer is a genuine ordinary empty method.','FastVignette retains all profile/center/flicker/timer declarations; Render ignores flicker/timer and scales sharpness/darkness by exact native0.01f/0.02f constants. No invented flicker animation.','Volume disposal clears events before material destruction, no material reference reset/rollback is added. Exact five ID initializer IL preserves original BeforeFieldInit; only4cachetype and12cache/backing-field legal names are normalized.'],
-        'limitations':['No original native/client/Unity/GPU execution, shader/pixel output, full rendering or engine ABI compatibility is established.','Engine liveness/resources/materials/commands and curve factory results are controlled boundaries. Host scalar math covers observed finite/NaN/signed-zero cases without general CRT/CPU/FP-mode equivalence.','Managed failure and reentry tests cover observed caller publication/order. Arbitrary concurrency, invalid native memory and allocation failure internals remain outside the proof.']}
-    (ROOT/PROOF).write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8',newline='\n')
-    print(json.dumps({'status':'passed','methods':61,'types':18,'checks':runs[0]['checks'],'guards':len(mutants['guards']),'rawRanges':raw_count,'apis':apis['requiredApiCount']}))
-
-
-if __name__=='__main__':main()

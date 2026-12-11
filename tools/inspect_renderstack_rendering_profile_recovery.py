@@ -1,4 +1,4 @@
-"""Rebind original rendering-profile/native identities and verify the actual C# source."""
+"""Static recovery data and helpers for RenderStack rendering profile."""
 import copy
 import hashlib
 import json
@@ -6,16 +6,13 @@ from pathlib import Path
 import re
 import struct
 import subprocess
-
 from inspect_buffers_recovery import identity
 from inspect_renderstack_leaf_accessors import source_fields
-from inspect_renderstack_rendering_profile import collect, validate_fragments, bind_icall_caches
-from inspect_renderstack_rendering_profile_source import BODIES, INITIALIZERS, SOURCES, NATIVE, PROOF, LEAVES
+from inspect_renderstack_rendering_profile import validate_fragments, bind_icall_caches
+from inspect_renderstack_rendering_profile_source import BODIES, INITIALIZERS, NATIVE, PROOF, LEAVES
 from recover_renderstack_volumes import member_body, normalized
-
 ROOT = Path(__file__).resolve().parents[1]
 GAME = ROOT.parent.parent
-PROJECT = 'tools/verify-renderstack-rendering-profile/VerifyRenderStackRenderingProfile.csproj'
 ALIASES = {}
 
 
@@ -152,57 +149,6 @@ def compare_contracts(original, recovered, native):
         raise ValueError('independent original/source declaration contracts differ')
 
 
-def contracts(out, native):
-    template = ROOT / 'tools/read_global_events_contracts.ps1'
-    text = template.read_text(encoding='utf-8-sig')
-    types = [t['namespace'] + '.' + t['name'] for t in native['declarations']]
-    before = 'types=@($assembly.MainModule.GetTypes() | ForEach-Object {'
-    after = "types=@($assembly.MainModule.GetTypes() | Where-Object { $_.FullName -in @(" + ','.join("'" + n + "'" for n in types) + ') } | ForEach-Object {'
-    if text.count(before) != 1:
-        raise ValueError('Cecil type selection template differs')
-    text = text.replace(before, after)
-    annotation = "($_.CustomAttributes | Where-Object { $_.AttributeType.FullName -eq 'Il2CppDummyDll.TokenAttribute' } | ForEach-Object { $_.Fields | Where-Object Name -eq 'Token' | ForEach-Object { $_.Argument.Value } })"
-    before = "signature=$_.FullName;token=('0x{0:X8}' -f $_.MetadataToken.ToUInt32());"
-    if text.count(before) != 1:
-        raise ValueError('Cecil method template differs')
-    text = text.replace(before, 'signature=$_.FullName;annotationToken=' + annotation + ";token=('0x{0:X8}' -f $_.MetadataToken.ToUInt32());")
-    before = "name=$t.FullName;token=('0x{0:X8}' -f $t.MetadataToken.ToUInt32());"
-    if text.count(before) != 1:
-        raise ValueError('Cecil type annotation template differs')
-    text = text.replace(before, 'name=$t.FullName;annotationToken=' + annotation.replace('$_.CustomAttributes', '$t.CustomAttributes') + ";token=('0x{0:X8}' -f $t.MetadataToken.ToUInt32());")
-    for category in ['Field', 'Property']:
-        before = '[ordered]@{name=$_.Name;type=$_.' + category + 'Type.FullName;flags='
-        if text.count(before) != 1:
-            raise ValueError('Cecil field/property annotation template differs')
-        text = text.replace(before, '[ordered]@{annotationToken=' + annotation + ';name=$_.Name;type=$_.' + category + 'Type.FullName;flags=')
-    before = 'implementationFlags=[int]$_.ImplAttributes;parameters='
-    if text.count(before) != 1:
-        raise ValueError('Cecil method return contract template differs')
-    text = text.replace(before, 'implementationFlags=[int]$_.ImplAttributes;returnFlags=[int]$_.MethodReturnType.Attributes;returnAttributes=(Attrs $_.MethodReturnType);parameters=')
-    before = 'genericParameters=(Generics $t);attributes=(Attrs $t)'
-    if text.count(before) != 1:
-        raise ValueError('Cecil layout template differs')
-    text = text.replace(before, 'packingSize=[int]$t.PackingSize;classSize=[int]$t.ClassSize;' + before)
-    helper = out / 'read-contracts.ps1'
-    helper.write_text(text, encoding='utf-8', newline='\n')
-    retained = out / 'contracts.json'
-    assembly = ROOT / 'out/managed/VerifyRenderStackRenderingProfile/Release/net9.0/GameAssembly.RenderStackRenderingProfile.Verification.dll'
-    run(['pwsh', '-NoProfile', '-File', str(helper), '-CecilPath', str(GAME / 'SPT_Runtime/Mono.Cecil.dll'),
-        '-OriginalPath', str(GAME / 'IL2CPP Dump/DummyDll/RenderStack.dll'), '-RecoveredPath', str(assembly), '-OutputPath', str(retained)], out / 'contracts.log')
-    original, recovered = json.loads(retained.read_text(encoding='utf-8-sig'))
-    check_ctor_order(recovered)
-    untouched = copy.deepcopy(original)
-    compare_contracts(original, recovered, native)
-    if len(original['types']) != 3 or sum(len(t['methods']) for t in original['types']) != 26 or sum(len(t['fields']) for t in original['types']) != 11:
-        raise ValueError('independent logical declaration counts differ')
-    return untouched, recovered, {'status': 'passed', 'types': 3, 'methods': 26, 'fields': 11,
-        'retainedContracts': identity(retained), 'derivedReader': identity(helper), 'template': identity(template),
-        'originalAssembly': identity(GAME / 'IL2CPP Dump/DummyDll/RenderStack.dll'), 'cecil': identity(GAME / 'SPT_Runtime/Mono.Cecil.dll'),
-        'verifierAssembly': identity(assembly), 'exactFieldNameAliases': ALIASES,
-        'scope': 'Independent complete logical type/base/interface/field/property/method contracts, return/parameter flags and attributes, defaults and constraints. Original per-declaration type/method/field/property TokenAttributes are bound to complete native owner/name/type/signature/flags/accessor identities; physical compiler tokens and method IL are excluded from shape. Every comparison uses fresh raw original/recovered copies.',
-        'normalization': 'No declaration aliases, missing token exceptions, flag/default masks or attribute omissions. Constructor IL order is independently checked against the original observed fields/base-call order.'}
-
-
 def validate_source(texts, native):
     for rid, (name, expected) in BODIES.items():
         _, start, end = member_body(texts[name], 0x06000000 | rid)
@@ -310,174 +256,3 @@ def check_native(native):
     if not api or not any(c['type'] == 'UnityEngine.ScriptableObject' and c['method'] == '.ctor' for c in api['candidates']):
         raise ValueError('original external ScriptableObject constructor identity differs')
     return binary, bodies, raw_count, constructor_bindings
-
-
-def guards(texts, native, binary, bodies, original, recovered):
-    results = []
-    def reject(label, action):
-        try:
-            action()
-        except (ValueError, KeyError, IndexError, TypeError):
-            results.append({'mutation': label, 'status': 'rejected'})
-            return
-        raise ValueError('guard accepted mutation: ' + label)
-    changed = dict(texts)
-    changed['Profile'] = changed['Profile'].replace('_features = new List<FeatureProfileBase>(features);', '_features.Clear();')
-    reject('replacement constructor/publication behavior', lambda: validate_source(changed, native))
-    changed = dict(texts)
-    changed['ImageEffectProfileBase'] = changed['ImageEffectProfileBase'].replace('_isEnabled = true;', '_isEnabled = false;')
-    reject('serialized enabled initializer', lambda: validate_source(changed, native))
-    changed = dict(texts)
-    changed['Profile'] = changed['Profile'].replace('0x400187C', 'SWAP').replace('0x400187D', '0x400187C').replace('SWAP', '0x400187D')
-    reject('source field token/identifier association', lambda: validate_source(changed, native))
-    changed = dict(texts)
-    changed['Profile'] = changed['Profile'].replace('Offset = "0x30"', 'Offset = "0x38"')
-    reject('source/native field offset', lambda: validate_source(changed, native))
-    changed = copy.deepcopy(recovered)
-    changed['types'][0]['flags'] ^= 0x100000
-    reject('BeforeFieldInit flags', lambda: compare_contracts(original, changed, native))
-    changed = copy.deepcopy(recovered)
-    changed['types'][0]['packingSize'] = 4
-    reject('original type layout contract', lambda: compare_contracts(original, changed, native))
-    def selected(record, name):
-        return next(t for t in record['types'] if t['name'].endswith('.' + name))
-    changed = copy.deepcopy(original)
-    methods = selected(changed, 'Profile')['methods']
-    methods[0]['annotationToken'], methods[1]['annotationToken'] = methods[1]['annotationToken'], methods[0]['annotationToken']
-    reject('independent original method annotations', lambda: compare_contracts(changed, recovered, native))
-    changed = copy.deepcopy(original)
-    fields = selected(changed, 'Profile')['fields']
-    fields[0]['annotationToken'], fields[1]['annotationToken'] = fields[1]['annotationToken'], fields[0]['annotationToken']
-    reject('independent original field annotations', lambda: compare_contracts(changed, recovered, native))
-    changed = copy.deepcopy(original)
-    props = selected(changed, 'Profile')['properties']
-    props[0]['annotationToken'], props[1]['annotationToken'] = props[1]['annotationToken'], props[0]['annotationToken']
-    reject('independent original property annotations', lambda: compare_contracts(changed, recovered, native))
-    changed = copy.deepcopy(original)
-    changed['types'][0]['annotationToken'], changed['types'][1]['annotationToken'] = changed['types'][1]['annotationToken'], changed['types'][0]['annotationToken']
-    reject('independent original type annotations', lambda: compare_contracts(changed, recovered, native))
-    changed = copy.deepcopy(native)
-    next(m for t in changed['declarations'] for m in t['methods'] if m['token'] == 0x0600187F)['parameters'][0]['typeContract']['attrs'] = '0x0010'
-    reject('native parameter flags', lambda: compare_contracts(original, recovered, changed))
-    changed = copy.deepcopy(native)
-    next(m for t in changed['declarations'] for m in t['methods'] if m['token'] == 0x06001872)['returnTypeContract']['arguments'][0]['name'] = 'CameraType'
-    reject('native return generic argument', lambda: compare_contracts(original, recovered, changed))
-    changed = copy.deepcopy(native)
-    next(p for t in changed['declarations'] for p in t['properties'] if p['token'] == 0x17000908)['getterToken'] = 0x06001873
-    reject('native property accessor association', lambda: compare_contracts(original, recovered, changed))
-    changed = copy.deepcopy(recovered)
-    next(m for m in selected(changed, 'Profile')['methods'] if '::AddFeature(' in m['signature'])['flags'] ^= 1
-    reject('method visibility flags', lambda: compare_contracts(original, changed, native))
-    changed = copy.deepcopy(recovered)
-    next(m for m in selected(changed, 'Profile')['methods'] if '::AddFeature(' in m['signature'])['implementationFlags'] ^= 1
-    reject('method implementation flags', lambda: compare_contracts(original, changed, native))
-    changed = copy.deepcopy(recovered)
-    next(m for m in selected(changed, 'Profile')['methods'] if '::AddFeature(' in m['signature'])['returnAttributes'].append('unexpected')
-    reject('return attributes', lambda: compare_contracts(original, changed, native))
-    changed = copy.deepcopy(recovered)
-    ctor = next(m for m in selected(changed, 'ImageEffectProfileBase')['methods'] if '::.ctor(' in m['signature'])
-    ctor['body'][1] = ctor['body'][1].replace('ldc.i4.1', 'ldc.i4.0')
-    reject('exact bool-before-base constructor IL', lambda: compare_contracts(original, changed, native))
-    changed = copy.deepcopy(recovered)
-    ctor = next(m for m in selected(changed, 'Profile')['methods'] if '::.ctor(' in m['signature'])
-    ctor['body'].insert(1, 'IL_0001: nop')
-    reject('no invented serialized-list constructor initialization', lambda: compare_contracts(original, changed, native))
-    changed = copy.deepcopy(bodies)
-    next(b for b in changed if len(b['instructions']) > 1)['instructions'].pop(0)
-    reject('native CFG entry truncation', lambda: validate_fragments(changed, {int(r['targetVA'], 16) for r in native['externalTailTransfers']}))
-    changed = copy.deepcopy(bodies[0])
-    changed['bytesHex'] = '00' + changed['bytesHex'][2:]
-    reject('native raw bytes', lambda: raw_range(binary, changed))
-    return {'status': 'passed', 'guards': results}
-
-
-def main():
-    out = ROOT / 'out/renderstack-rendering-profile/final'
-    out.mkdir(parents=True, exist_ok=True)
-    header = Path(r'F:\Unity\Editor\6000.5.7f1\Editor\Data\il2cpp\libil2cpp\il2cpp-blob.h')
-    tools = ['inspect_renderstack_rendering_profile.py', 'inspect_renderstack_rendering_profile_source.py',
-        'inspect_buffers_recovery.py', 'inspect_pool_tools_behavior.py', 'inspect_runtime_startup.py', 'inspect_type_contracts.py',
-        'inspect_metadata107.py', 'inspect_registration.py', 'inspect_renderstack_constant_buffer_dependencies.py',
-        'inspect_renderstack_camera_resources_dependencies.py', 'inspect_renderstack_camera_renderer_eh.py',
-        'inspect_renderstack_leaf_accessors.py', 'inspect_simple_methods.py', 'recover_renderstack_volumes.py',
-        'read_global_events_contracts.ps1', 'Prepare-AnimationReferences.ps1']
-    inputs = [Path(__file__), ROOT / 'Directory.Build.props', ROOT / 'src/RenderStack/.type-reference-map.json',
-        ROOT / 'evidence/registration-feasibility.json', GAME / 'GameAssembly.dll', GAME / 'EscapeFromTarkov_Data/il2cpp_data/Metadata/global-metadata.dat',
-        GAME / 'IL2CPP Dump/DummyDll/RenderStack.dll', GAME / 'SPT_Runtime/Mono.Cecil.dll', GAME / 'BepInEx/core/Iced.dll',
-        header, header.parent / 'vm/GlobalMetadata.cpp', header.parent / 'il2cpp-class-internals.h', header.parent / 'il2cpp-metadata.h']
-    inputs += [ROOT / 'tools' / name for name in tools]
-    inputs += [ROOT / 'src/RenderStack' / path for path in SOURCES.values()]
-    inputs += [p for p in (ROOT / 'tools/verify-renderstack-rendering-profile').glob('*') if p.is_file()]
-    inputs += [GAME / 'IL2CPP Dump/DummyDll' / (name + '.dll') for name in ['Il2CppDummyDll', 'UnityEngine.CoreModule', 'UnityEngine.AnimationModule']]
-    inputs += [ROOT / 'out/animation-reference-inputs' / (name + '.dll') for name in ['Il2CppDummyDll', 'UnityEngine.CoreModule', 'UnityEngine.AnimationModule']]
-    inputs += [ROOT / 'out/animation-reference-inputs/reference-provenance.json']
-    before = [identity(p) for p in dict.fromkeys(p.resolve() for p in inputs)]
-    native = collect()
-    native_identity = identity(ROOT / NATIVE)
-    if native['summary'] != {'types': 3, 'methods': 26, 'fields': 11, 'genericMappings': 0, 'nativeEntryBodies': 20, 'nativeFragmentRanges': 26}:
-        raise ValueError('selected original declaration/native entry inventory differs')
-    generated = [identity(Path(native[k]['path'])) for k in ['retainedNativeAnalysis', 'retainedSupportAnalysis', 'retainedCallBindings', 'retainedExceptionAnalysis']] + native['readerInputs']
-    binary, bodies, raw_count, list_bindings = check_native(native)
-    texts = {name: (ROOT / 'src/RenderStack' / path).read_text() for name, path in SOURCES.items()}
-    validate_source(texts, native)
-    runs = []
-    for config in ['Release', 'Debug']:
-        log = out / (config + '.log')
-        output = run(['dotnet', 'run', '--project', PROJECT, '-c', config], log)
-        marker = re.search(r'^RENDERSTACK_RENDERING_PROFILE_OK checks=(\d+)$', output, re.M)
-        if not marker or re.search(r'\bwarning [A-Z]+\d+:', output):
-            raise ValueError('focused actual-source verifier missing/warnings')
-        runs.append({'configuration': config, 'status': 'passed', 'checks': int(marker[1]), 'log': identity(log)})
-    original, recovered, contract = contracts(out, native)
-    negative = guards(texts, native, binary, bodies, original, recovered)
-    records = []
-    reviewed = []
-    for t in native['declarations']:
-        for m in t['methods']:
-            rid = m['token'] & 0xffffff
-            if rid not in BODIES:
-                continue
-            ranges = [{k: b[k] for k in ['va', 'rva', 'fileOffset', 'endExclusive', 'sha256', 'ownerEntryVA']} for b in bodies if any(x['methodDefinitionIndex'] == m['methodIndex'] for x in b['mappings'])]
-            if not ranges:
-                raise ValueError('new selected method has no original native entry')
-            token = f"0x{m['token']:08X}"
-            records.append({'originalToken': token, 'dummyToken': token, 'declaringType': t['namespace'] + '.' + t['name'], 'method': m['name'],
-                'typeDefinitionIndex': t['typeDefinitionIndex'], 'methodIndex': m['methodIndex'], 'sourceFile': SOURCES[t['name']],
-                'nativeRvas': sorted({r['rva'] for r in ranges}), 'nativeBodies': ranges, 'body': BODIES[rid][1], 'status': 'managed-verified'})
-        if t['name'] != 'ImageEffectProfileBase':
-            reviewed.append({'declaringType': t['namespace'] + '.' + t['name'], 'typeDefinitionIndex': t['typeDefinitionIndex'],
-                'originalTypeToken': f"0x{t['token']:08X}", 'sourceFile': SOURCES[t['name']], 'fieldCount': t['field_count'],
-                'methodCount': t['method_count'], 'wholeTypeReimplemented': True, 'wholeAssemblyReimplemented': False})
-    if len(records) != 16 or len(reviewed) != 2:
-        raise ValueError('coverage promotion counts differ')
-    for item in before + generated + [native_identity, contract['retainedContracts'], contract['derivedReader'], contract['verifierAssembly']]:
-        if identity(Path(item['path']))['sha256'] != item['sha256']:
-            raise ValueError('permanent/generated input changed during checks: ' + item['path'])
-    check_native(native)
-    report = {'schemaVersion': 1, 'assembly': 'RenderStack', 'status': 'managed-verified',
-        'scope': '16 new rendering-profile/list mutation/constructor methods, eight retained leaves, two complete concrete types. Abstract ImageEffectProfileBase has an independently compared complete declaration contract but its two abstract members remain unpromoted.',
-        'binary': native['binary'], 'metadata': native['metadata'], 'nativeEvidence': native_identity, 'proofTool': identity(Path(__file__)),
-        'methods': records, 'reviewedTypes': reviewed,
-        'sourceFiles': [{'sourceFile': path, 'sha256': identity(ROOT / 'src/RenderStack' / path)['sha256']} for path in SOURCES.values()],
-        'counts': {'newMethods': 16, 'retainedReviewedLeaves': 8, 'abstractDeclarations': 2, 'completeTypes': 2, 'declarationTypes': 3,
-            'declarationMethods': 26, 'fields': 11, 'nativeEntries': 20, 'nativeFragments': 26, 'genericMappings': 0, 'checkedRawRanges': raw_count},
-        'contractComparison': contract, 'mutationGuards': negative, 'originalClosedListConstructorBindings': list_bindings,
-        'managedVerification': {'project': PROJECT, 'runs': runs, 'sourceInputs': before,
-            'fixtureBoundary': 'Actual Profile, CameraOutputSettingsPair and ImageEffectProfileBase sources compile unchanged. ScriptableObject is an explicit recorded external constructor boundary; other profile/settings/context/effect types are controlled type boundaries. Host collection operations execute and expose caller publication/alias/failure order; no engine/client/native code executes.',
-            'scopedWarningSuppression': {'diagnostic': 'CS0649', 'reason': 'Six selected SerializeField fields have no original managed assignment; controlled deserialization reflection supplies values. Source fields/constructors remain unchanged.'}},
-        'generatedInputsRechecked': generated,
-        'inputConsistency': 'All permanent original PE/metadata/registration/header/readers/EH-wrapper helpers/DummyDll/Cecil/Iced/Prepare/annotation inputs plus selected sources/project/fixtures/publisher/proof are captured before native collection and rechecked after managed/contract/negative checks. Every retained code/helper range, field-offset table/registration pointer, module method slot and unwind bytes are rebound before and after verification.',
-        'reviewDecisions': ['Profile constructor delegates only to original external ScriptableObject constructor; seven serialized references remain null before serialization. Add/Remove do not initialize missing lists.',
-            'SetFeatures/SetEffects call the exact original closed List<T>(IEnumerable<T>) constructor before field publication. Both source aliases and reentrant callback publication on copy failure are retained; getters expose the original typed/non-generic list identity.',
-            'ImageEffectProfileBase writes enabled=true before original external ScriptableObject constructor. The source uses an instance field initializer and an empty protected ctor; exact emitted IL and original native three-instruction witness establish the order.',
-            'CameraOutputSettingsPair constructor is a native no-op apart from implicit Object base. Existing leaves, serialized field flags, attributes, defaults and abstract signatures are retained.'],
-        'limitations': ['No original native/client/Unity/GPU execution, runtime replacement or complete engine serialization/lifetime behavior is established.',
-            'Ordinary .NET List/IList and managed exception behavior supplies collection contracts. Source caller ordering and valid-buffer copy/equality callbacks are tested; original AOT collection internals, allocation failure details, malformed ICollection counts and arbitrary concurrent mutation are not claimed equivalent.',
-            'Feature, effect, settings and camera-context implementations are explicit external game boundaries in this focused verifier; their separate native proofs remain independent. The two abstract ImageEffectProfileBase members add no body/type promotion.',
-            'Physical original source layout and generated machine code are not reconstructed by logical declaration matching.']}
-    (ROOT / PROOF).write_text(json.dumps(report, indent=2) + '\n', encoding='utf-8', newline='\n')
-    print(json.dumps({'output': PROOF, 'newMethods': len(records), 'completeTypes': len(reviewed), 'checks': runs[0]['checks'], 'guards': len(negative['guards']), 'status': 'passed'}))
-
-
-if __name__ == '__main__':
-    main()

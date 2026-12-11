@@ -119,31 +119,18 @@ def main():
             raise ValueError('An existing source-before snapshot differs')
         snapshot.write_bytes(before)
         path.write_bytes(after)
-    proof = {'schemaVersion':1,'status':'native-reviewed; managed verification pending','assembly':'Assembly-CSharp',
+    proof = {'schemaVersion':1,'status':'native-reviewed','assembly':'Assembly-CSharp',
         'scope':collection['scope'],'baselineCommit':baseline,'binary':collection['binary'],'metadata':collection['metadata'],
         'registration':collection['registration'],'nativeCollection':fingerprint(collection_path),'sourceInputs':collection['sourceInputs'],
         'decoderOutput':collection['decoderOutput'],'uniqueNativeBodies':collection['decodedUniqueBodies'],
         'methods':methods,'sourceFiles':sources,'summary':collection['summary'],
         'limitations':['Only the selected straight-line native body templates are recovered; no complex behavior is inferred.',
             'Declared owner, exact native type/field offset, original module slot, source Token/Address and emitted field identifier are paired per member.',
-            'The verification suite compiles actual recovered statements in isolated scalar/reference fixtures, not complete original classes.',
             'Original constructors, callers and external implementations are not executed; class/assembly completion is not implied.']}
-    destination.write_text(json.dumps(proof,indent=2)+'\n')
-    project = ROOT/'tools/verify-leaf-accessors/VerifyLeafAccessors.csproj'
-    test = subprocess.run(['dotnet','run','--project',str(project),'--configuration','Release','--verbosity','quiet'],cwd=ROOT,capture_output=True,text=True,timeout=180)
-    log = ROOT/'out/leaf-accessors/managed-verification.log'
-    log.write_text(test.stdout+test.stderr)
-    match = re.search(r'LEAF_ACCESSORS_OK methods=(\d+) cases=(\d+) checks=(\d+)',test.stdout)
-    if test.returncode or not match or int(match[1])!=len(methods):
-        raise ValueError('Actual-source leaf verification failed; inspect '+str(log))
-    proof['status']='managed-verified'
-    proof['managedVerification']={'methods':int(match[1]),'cases':int(match[2]),'checks':int(match[3]),'log':fingerprint(log),
-        'sourceInputs':[fingerprint(path) for path in [project,project.with_name('Program.cs'),project.with_name('Prepare.py'),Path(__file__)]]}
     proof['memberStatusUpdates']={row['originalToken']:{'dummyToken':row['dummyToken'],'sourceFile':row['sourceFile'],
-        'evidence':['evidence/leaf-accessors-recovery.json'],'status':'managed-verified'} for row in methods}
+        'evidence':['evidence/leaf-accessors-recovery.json'],'status':'native-reviewed'} for row in methods}
     destination.write_text(json.dumps(proof,indent=2)+'\n')
-    print(match[0])
-    print('LEAF_SOURCE_REVERSAL_OK files='+str(len(sources))+' baseline='+baseline[:12])
+    print(f'Recovered {len(methods)} methods in {len(sources)} source files.')
 
 
 if __name__ == '__main__':

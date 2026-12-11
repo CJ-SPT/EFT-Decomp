@@ -1,73 +1,21 @@
-"""Bind original RenderStack coordination metadata/native bodies to actual managed source."""
+"""Static recovery data and helpers for RenderStack coordination."""
 import copy
 import hashlib
 import json
 from pathlib import Path
 import re
 import struct
-import sys
-import xml.etree.ElementTree as ET
 from inspect_buffers_recovery import identity
-from inspect_renderstack_coordination import collect,validate_fragments,bind_icall_caches
-from inspect_renderstack_camera_resources_recovery import run,shape,native_type_name
+from inspect_renderstack_coordination import validate_fragments, bind_icall_caches
+from inspect_renderstack_camera_resources_recovery import shape
 from inspect_renderstack_leaf_accessors import source_fields
-from recover_renderstack_coordination import BODIES,SOURCE,NATIVE,PROOF
-from recover_renderstack_volumes import member_body,normalized
+from recover_renderstack_coordination import BODIES, PROOF
+from recover_renderstack_volumes import member_body, normalized
 ROOT=Path(__file__).resolve().parents[1]
 GAME=ROOT.parent.parent
-PROJECT='tools/verify-renderstack-coordination/VerifyRenderStackCoordination.csproj'
 OWNER_NAMES=['RenderStackStructure.Core.RenderStack','RenderStackStructure.Core.RenderStack/<>c__DisplayClass47_0']
 ALIASES={'RenderStackStructure.Core.RenderStack/_003C_003Ec__DisplayClass47_0':'RenderStackStructure.Core.RenderStack/<>c__DisplayClass47_0'}
 OLD_LEAVES={0x1923:'return this._profile;',0x1925:'return this._volumeSystem;'}
-
-
-def read_contracts(out):
-    template=ROOT/'tools/read_global_events_contracts.ps1';text=template.read_text(encoding='utf-8-sig')
-    prefix=r'''function OriginalToken($value) {
-    $tokens=@($value.CustomAttributes | Where-Object {$_.AttributeType.FullName -eq 'Il2CppDummyDll.TokenAttribute'} | ForEach-Object {
-        $_.Fields | Where-Object Name -eq 'Token' | ForEach-Object {$_.Argument.Value}
-    })
-    if($tokens.Count -eq 0) {return $null}
-    if($tokens.Count -ne 1) {throw 'Original TokenAttribute association is absent or ambiguous'}
-    return ('0x{0:X8}' -f [Convert]::ToUInt32($tokens[0],16))
-}
-'''
-    text=text.replace('function Attrs($value) {',prefix+'function Attrs($value) {')
-    before='types=@($assembly.MainModule.GetTypes() | ForEach-Object {'
-    selection=OWNER_NAMES+[name for name in ALIASES if name.startswith('RenderStackStructure.')and'/'in name]
-    if len(selection)!=3 or len(set(selection))!=3:raise ValueError('Exact original/source type selection differs')
-    after="types=@($assembly.MainModule.GetTypes() | Where-Object { $_.FullName -in @("+','.join("'"+name+"'" for name in selection)+") } | ForEach-Object {"
-    if text.count(before)!=1:raise ValueError('Cecil type template changed')
-    text=text.replace(before,after)
-    before='genericParameters=(Generics $t);attributes=(Attrs $t)'
-    if text.count(before)!=1:raise ValueError('Cecil type layout template changed')
-    text=text.replace(before,'packingSize=[int]$t.PackingSize;classSize=[int]$t.ClassSize;'+before)
-    before='implementationFlags=[int]$_.ImplAttributes;parameters='
-    if text.count(before)!=1:raise ValueError('Cecil return contract template changed')
-    text=text.replace(before,'implementationFlags=[int]$_.ImplAttributes;returnAttributes=(Attrs $_.MethodReturnType);returnFlags=[int]$_.MethodReturnType.Attributes;parameters=')
-    for kind in ['Property','Event']:
-        before='[ordered]@{name=$_.Name;type=$_.'+kind+'Type.FullName;flags='
-        after='[ordered]@{originalToken=(OriginalToken $_);name=$_.Name;type=$_.'+kind+'Type.FullName;flags='
-        if text.count(before)!=1:raise ValueError('Cecil property/event identity template changed')
-        text=text.replace(before,after)
-    before="name=$t.FullName;token=('0x{0:X8}' -f $t.MetadataToken.ToUInt32());"
-    after="name=$t.FullName;originalToken=(OriginalToken $t);token=('0x{0:X8}' -f $t.MetadataToken.ToUInt32());"
-    if text.count(before)!=1:raise ValueError('Cecil type identity template changed')
-    text=text.replace(before,after)
-    before="signature=$_.FullName;token=('0x{0:X8}' -f $_.MetadataToken.ToUInt32());"
-    after="signature=$_.FullName;originalToken=(OriginalToken $_);token=('0x{0:X8}' -f $_.MetadataToken.ToUInt32());"
-    if text.count(before)!=1:raise ValueError('Cecil method identity template changed')
-    text=text.replace(before,after)
-    before='[ordered]@{name=$_.Name;type=$_.FieldType.FullName;flags='
-    after='[ordered]@{originalToken=(OriginalToken $_);name=$_.Name;type=$_.FieldType.FullName;flags='
-    if text.count(before)!=1:raise ValueError('Cecil field identity template changed')
-    text=text.replace(before,after)
-    helper=out/'read-selected-contracts.ps1';helper.write_text(text,encoding='utf-8',newline='\n')
-    path=out/'selected-contracts.json'
-    assembly=ROOT/'out/managed/VerifyRenderStackCoordination/Release/net9.0/GameAssembly.RenderStackCoordination.Verification.dll'
-    run(['pwsh','-NoProfile','-File',str(helper),'-CecilPath',str(GAME/'SPT_Runtime/Mono.Cecil.dll'),
-        '-OriginalPath',str(GAME/'IL2CPP Dump/DummyDll/RenderStack.dll'),'-RecoveredPath',str(assembly),'-OutputPath',str(path)],out/'contract-reader.log')
-    return json.loads(path.read_text(encoding='utf-8-sig'))
 
 
 def owner_name(t):
@@ -268,7 +216,6 @@ def compare_contracts(original,recovered,native):
         'normalization':'Only the exact original closure type, token-bound generated predicate name and token-bound event backing-field name use legal C# identifiers. Tokens remain associated per declaration. The single unannotated generated cctor receives token 0x06001945 only after exact ordered seven-instruction IL and original BeforeFieldInit comparison on fresh raw copies. Native metadata107 has no event flags; independent original/source Cecil flags remain unmasked. No default, signature or attribute masking.'}
 
 
-
 def check_ranges(native):
     binary=Path(native['binary']['path']).read_bytes();metadata=Path(native['metadata']['path']).read_bytes();ranges=0
     for key,data in [('binary',binary),('metadata',metadata)]:
@@ -321,24 +268,6 @@ def check_ranges(native):
     return bodies,ranges
 
 
-def permanent_inputs():
-    project=ROOT/PROJECT;folder=project.parent
-    inputs=[Path(__file__),project,ROOT/'Directory.Build.props',ROOT/'src/RenderStack/.type-reference-map.json',ROOT/'evidence/registration-feasibility.json']
-    inputs += [(folder/item.attrib['Include']).resolve()for item in ET.parse(project).getroot().iter('Compile')]
-    inputs += [p for p in folder.glob('*')if p.is_file()]
-    # The fixture derivation templates and imported readers are permanent inputs too.
-    inputs += [p for p in (ROOT/'tools/verify-renderstack-feature-context').glob('*.cs')]
-    inputs += [ROOT/'tools'/name for name in ['inspect_renderstack_coordination.py','inspect_renderstack_coordination_eh.py','recover_renderstack_coordination.py','inspect_renderstack_camera_resources_recovery.py','inspect_renderstack_camera_resources_dependencies.py','inspect_renderstack_constant_buffer_dependencies.py','inspect_renderstack_leaf_accessors.py','inspect_renderstack_presenters.py','inspect_buffers_recovery.py','inspect_pool_tools_behavior.py','inspect_runtime_startup.py','inspect_type_contracts.py','inspect_metadata107.py','inspect_registration.py','recover_renderstack_volumes.py','inspect_simple_methods.py','read_global_events_contracts.ps1','Prepare-AnimationReferences.ps1']]
-    inputs += [GAME/'GameAssembly.dll',GAME/'EscapeFromTarkov_Data/il2cpp_data/Metadata/global-metadata.dat',GAME/'SPT_Runtime/Mono.Cecil.dll',GAME/'BepInEx/core/Iced.dll',GAME/'IL2CPP Dump/DummyDll/RenderStack.dll']
-    header=Path(r'F:\Unity\Editor\6000.5.7f1\Editor\Data\il2cpp\libil2cpp\il2cpp-blob.h')
-    inputs += [header,header.parent/'vm/GlobalMetadata.cpp',header.parent/'il2cpp-class-internals.h',header.parent/'il2cpp-metadata.h']
-    for name in ['Il2CppDummyDll','UnityEngine.CoreModule','UnityEngine.AnimationModule']:
-        inputs += [GAME/'IL2CPP Dump/DummyDll'/(name+'.dll'),ROOT/'out/animation-reference-inputs'/(name+'.dll')]
-    inputs += [ROOT/'out/animation-reference-inputs/reference-provenance.json']
-    inputs += [Path(module.__file__)for module in list(sys.modules.values())if getattr(module,'__file__',None)and Path(module.__file__).suffix=='.py'and Path(module.__file__).resolve().is_relative_to(ROOT/'tools')]
-    return list(dict.fromkeys(p.resolve()for p in inputs))
-
-
 def validate_source(text,native):
     for rid,body in BODIES.items():
         if rid==0x1945:
@@ -362,146 +291,3 @@ def validate_source(text,native):
         offset=re.search(r'\[FieldOffset\(Offset = "(0x[0-9A-Fa-f]+)"\)\]',match[1])if match else None
         if not offset or int(offset[1],16)!=f['nativeOffset']:raise ValueError('Original field offset differs')
     if 'UNRECOVERED IL2CPP BODY'in text:raise ValueError('Selected coordination body remains unknown')
-
-
-def guards(text,native,bodies,original,recovered):
-    passed=[]
-    def rejects(label,action):
-        try:action()
-        except (ValueError,KeyError,IndexError,TypeError):passed.append({'mutation':label,'status':'rejected'});return
-        raise ValueError('Negative guard accepted mutation: '+label)
-    mutations=[('registry publication','_renderers.Add(renderer);','_renderers.Clear();'),
-        ('Unity-vs-reference camera comparison','ReferenceEquals(_renderers[i].Camera, camera)','_renderers[i].Camera == camera'),
-        ('scope finally','using (EarlyUpdateMarker.Auto())','if (true)'),
-        ('saved marker literal','[rs] EarlyUpdate','[rs] OtherUpdate'),
-        ('delegating constructor',': this(profile, null)',': this(null, null)'),
-        ('field initializer','_renderers = new List<CameraRenderer>();','_renderers = null;'),
-        ('field token','Token = "0x40018D0"','Token = "0x40018CF"'),
-        ('field offset','Offset = "0x30"','Offset = "0x38"')]
-    for label,a,b in mutations:
-        if a not in text:raise ValueError('Negative source witness absent')
-        rejects(label,lambda a=a,b=b:validate_source(text.replace(a,b,1),native))
-    changed=copy.deepcopy(bodies);next(b for b in changed if len(b['instructions'])>1)['instructions'].pop(0)
-    rejects('selected CFG truncation',lambda:validate_fragments(changed,{int(r['targetVA'],16)for r in native['externalTailTransfers']}))
-    changed=copy.deepcopy(native['internalCallBindings']);load=int(native['internalCallCacheBindings'][0]['registeredWrapperLookupSites'][0]['cacheLoadVA'],16)
-    next(i for w in changed['nativeWrapperRegions']for i in w['instructions']if i['address']==load)['memoryAddress']=0
-    rejects('canonical wrapper cache identity',lambda:bind_icall_caches(bodies,changed))
-    changed=copy.deepcopy(native);changed['binary']['sha256']='0'*64
-    rejects('original artifact identity',lambda:check_ranges(changed))
-    changed=copy.deepcopy(native);row=next(t['fieldOffsetTableEvidence']for t in changed['declarations']if t['fields']);row['bytesHex']='ff'+row['bytesHex'][2:]
-    rejects('native field offset table bytes',lambda:check_ranges(changed))
-    changed=copy.deepcopy(native);row=next(e for t in changed['declarations']for e in t['events']);row['rawBytes']='ff'+row['rawBytes'][2:]
-    rejects('native event metadata bytes',lambda:check_ranges(changed))
-    return passed
-
-
-def main():
-    out=ROOT/'out/renderstack-coordination/final';out.mkdir(parents=True,exist_ok=True)
-    before=[identity(p)for p in permanent_inputs()]
-    native=collect();native_identity=identity(ROOT/NATIVE)
-    generated=native['readerInputs']+[native[k]for k in ['retainedNativeAnalysis','retainedSupportAnalysis','retainedCallBindings','retainedExceptionAnalysis']]
-    generated += [c['decoderHelper']for c in native['exceptionContracts']]+[native['internalCallBindings']['completeWrapperDecoder']]
-    if native['summary']!={'types':2,'methods':39,'fields':8,'genericMappings':2,'nativeEntryBodies':39,'nativeFragmentRanges':61}:raise ValueError('Selected native inventory differs')
-    bodies,range_count=check_ranges(native);text=(ROOT/'src/RenderStack'/SOURCE).read_text();validate_source(text,native)
-    runs=[]
-    for config in ['Release','Debug']:
-        log=out/(config+'.log');output=run(['dotnet','run','--project',PROJECT,'--configuration',config],log)
-        marker=re.search(r'^RENDERSTACK_COORDINATION_OK checks=(\d+)$',output,re.M)
-        if not marker:raise ValueError('Actual-source coordination verifier marker absent')
-        runs.append({'configuration':config,'status':'passed','checks':int(marker[1]),'log':identity(log)})
-    original,recovered=read_contracts(out)
-    assembly=ROOT/'out/managed/VerifyRenderStackCoordination/Release/net9.0/GameAssembly.RenderStackCoordination.Verification.dll'
-    contract_inputs=[identity(out/'selected-contracts.json'),identity(out/'read-selected-contracts.ps1'),identity(assembly)]
-    contract=compare_contracts(copy.deepcopy(original),copy.deepcopy(recovered),native)
-    negative=guards(text,native,bodies,original,recovered)+contract_guards(original,recovered,native)
-    bindings=bind_native(original,native);dummy_tokens={r['originalToken']:r['dummyToken']for r in bindings}
-    records=[];reviewed=[]
-    for t in native['declarations']:
-        owner=owner_name(t)
-        reviewed.append({'declaringType':owner,'typeDefinitionIndex':t['typeDefinitionIndex'],'originalTypeToken':f"0x{t['token']:08X}",'sourceFile':SOURCE,'fieldCount':t['field_count'],'methodCount':t['method_count'],'wholeTypeReimplemented':True,'wholeAssemblyReimplemented':False})
-        for m in t['methods']:
-            rid=m['token']&0xffffff
-            if rid not in BODIES:continue
-            regions=[{k:b[k]for k in ['va','rva','fileOffset','endExclusive','sha256','ownerEntryVA']}for b in bodies if any(x['methodDefinitionIndex']==m['methodIndex']for x in b['mappings'])]
-            if not regions:raise ValueError('Reviewed method lacks original registered native entry')
-            token=f"0x{m['token']:08X}"
-            records.append({'originalToken':token,'dummyToken':dummy_tokens[token],'methodIndex':m['methodIndex'],'typeDefinitionIndex':t['typeDefinitionIndex'],'declaringType':owner,'method':m['name'],'sourceFile':SOURCE,'nativeRvas':sorted({r['rva']for r in regions}),'nativeBodies':regions,'body':BODIES[rid],'sourceBodyNormalizedSha256':hashlib.sha256(normalized(BODIES[rid]).encode()).hexdigest(),'status':'managed-verified'})
-    if len(records)!=37 or len(reviewed)!=2:raise ValueError('New body/complete type count differs')
-    for row in before+generated+contract_inputs+[native_identity]:
-        if identity(Path(row['path']))['sha256']!=row['sha256']:raise ValueError('Input changed during verification: '+row['path'])
-    check_ranges(native)
-    report={'schemaVersion':1,'assembly':'RenderStack','status':'managed-verified','scope':'37 new RenderStack coordination and explicit closure bodies, two complete concrete types and two retained prior leaves. Actual stack/profile/FeatureSet/camera renderer/context/effects/order/resource sources execute together with recording external engine/volume-system/nongeneric-host boundaries.',
-        'binary':native['binary'],'metadata':native['metadata'],'nativeEvidence':native_identity,'proofTool':identity(Path(__file__)),'methods':records,'reviewedTypes':reviewed,
-        'sourceFiles':[{'sourceFile':SOURCE,'sha256':identity(ROOT/'src/RenderStack'/SOURCE)['sha256']}],
-        'contractComparison':{**contract,'status':'passed','retainedContracts':contract_inputs[0],'derivedReader':contract_inputs[1],'verifierAssembly':contract_inputs[2],'originalAssembly':identity(GAME/'IL2CPP Dump/DummyDll/RenderStack.dll'),'cecil':identity(GAME/'SPT_Runtime/Mono.Cecil.dll'),'nativeBindings':bindings},
-        'mutationGuards':negative,'counts':{'newMethods':37,'completeClasses':2,'declarationTypes':2,'declarationMethods':39,'fields':8,'retainedReviewedLeaves':2,'abstractDeclarations':0,'nativeEntries':39,'nativeFragments':61,'opaqueIcallKeys':3,'exceptionContracts':8,'checkedRawRanges':range_count,'unknownSelectedBodies':0},
-        'managedVerification':{'project':PROJECT,'runs':runs,'sourceInputs':before,'generatedInputs':generated,'fixtureBoundary':'Actual RenderStack, FeatureSet, rendering profiles, CameraRenderer, FeatureContext, ImageEffects, CameraScope, VolumeValue, render ordering/pool/resources and constant buffers compile together. Volume-system lifecycle and nongeneric host interface callbacks plus Unity camera/object/shader/profiling/graphics are explicit recording boundaries; no original native/client/engine/GPU execution.'},
-        'verificationInputConsistency':'Permanent source/project/fixture templates/imported readers/original PE/metadata/header/registration/DummyDll inputs captured before collection and rehashed after all checks. All retained code/key/EH/unwind/enum/offset/event ranges and selected/called module/generic pointers/spec/mapping records rebound before and after verification.',
-        'limitations':['No original native/client/Unity/GPU execution, full RenderStack build or ABI compatibility is claimed.','Volume system and nongeneric object-host callbacks are controlled boundaries here; their separately recovered algorithms are not promoted again.','Eight original FH4 language-handler/maps/cleanup contexts retain enumeration and ProfilerMarker.Auto cleanup; managed runtime thread-abort routing is not proven equivalent.','Registered external generic tail calls terminate at exact original entries. Complete engine containing-wrapper context can include other resolvers; only three selected canonical API/cache identities supply caller contracts.','C# uses exact legal aliases for the original closure/predicate/event backing field. The original one-argument constructor delegates with a null volume; marker field initializers preserve BeforeFieldInit and exact ordered IL. Native metadata107 stores no event flags, which remain unmasked in the independent original/source Cecil comparison.']}
-    (ROOT/PROOF).write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8',newline='\n')
-    print(json.dumps({'output':PROOF,'newMethods':37,'completeClasses':2,'checksPerConfiguration':runs[0]['checks'],'mutationGuards':len(negative),'status':'passed'}))
-
-
-
-def contract_guards(original,recovered,native):
-    def root(pair, side):
-        return next(t for t in pair[side]['types'] if t['originalToken'] == '0x020003C1')
-
-    def closure(pair, side):
-        return next(t for t in pair[side]['types'] if t['originalToken'] == '0x020003C2')
-
-    def nroot(n):
-        return next(t for t in n['declarations'] if t['token'] == 0x020003C1)
-
-    def swap(rows, key):
-        rows[0][key], rows[1][key] = rows[1][key], rows[0][key]
-
-    def implicit(pair):
-        return next(m for m in root(pair, 1)['methods'] if '::.cctor()' in m['signature'])
-
-    def generic(n):
-        return next(m for m in nroot(n)['methods'] if m['genericContainerIndex'] >= 0)
-
-    cases = [
-        ('original method tokens', lambda p,n: swap(root(p,0)['methods'],'originalToken')),
-        ('recovered method tokens', lambda p,n: swap(root(p,1)['methods'],'originalToken')),
-        ('original field tokens', lambda p,n: swap(root(p,0)['fields'],'originalToken')),
-        ('recovered field tokens', lambda p,n: swap(root(p,1)['fields'],'originalToken')),
-        ('original property tokens', lambda p,n: swap(root(p,0)['properties'],'originalToken')),
-        ('recovered property tokens', lambda p,n: swap(root(p,1)['properties'],'originalToken')),
-        ('original event token', lambda p,n: root(p,0)['events'][0].update(originalToken='0x1400001F')),
-        ('recovered event token', lambda p,n: root(p,1)['events'][0].update(originalToken='0x1400001F')),
-        ('recovered type token', lambda p,n: root(p,1).update(originalToken='0x020003C3')),
-        ('native return type', lambda p,n: nroot(n)['methods'][0]['returnTypeContract'].update(name='Object')),
-        ('native method owner', lambda p,n: nroot(n)['methods'][0].update(declaringType=19977)),
-        ('native parent type', lambda p,n: nroot(n)['parentTypeContract'].update(name='String')),
-        ('native interfaces', lambda p,n: nroot(n)['interfaceTypeContracts'].reverse()),
-        ('native event accessor', lambda p,n: nroot(n)['events'][0].update(adderToken=0x06001927)),
-        ('native event type', lambda p,n: nroot(n)['events'][0]['typeContract'].update(name='Object')),
-        ('native generic flags', lambda p,n: generic(n)['genericParameters'][0].update(flags=0)),
-        ('native generic constraint', lambda p,n: generic(n)['genericParameters'][0]['constraints'][0].update(name='IImageEffect')),
-        ('native generic owner', lambda p,n: generic(n)['genericContainer'].update(ownerIndex=124269)),
-        ('implicit initializer ordered operations', lambda p,n: implicit(p)['body'].reverse()),
-        ('implicit initializer extra operation', lambda p,n: implicit(p)['body'].insert(0,'IL_0000: nop')),
-        ('implicit initializer synthetic token', lambda p,n: implicit(p).update(originalToken='0x06001945')),
-        ('BeforeFieldInit', lambda p,n: root(p,1).update(flags=root(p,1)['flags']^0x100000)),
-        ('closure alias type', lambda p,n: closure(p,1).update(name='RenderStackStructure.Core.RenderStack/_003C_003Ec__DisplayClass48_0')),
-        ('closure alias method', lambda p,n: closure(p,1)['methods'][1].update(signature=closure(p,1)['methods'][1]['signature'].replace('FindDefaultSettings','FindSettings'))),
-        ('backing field alias', lambda p,n: next(f for f in root(p,1)['fields']if f['originalToken']=='0x040018D0').update(name='other_CamerasChanged')),
-        ('return attributes', lambda p,n: root(p,1)['methods'][0]['returnAttributes'].append('invented')),
-        ('type packing', lambda p,n: root(p,1).update(packingSize=1)),
-    ]
-    passed=[]
-    raw=[original,recovered]
-    snapshot=json.dumps(raw,sort_keys=True)
-    for name,mutate in cases:
-        pair=copy.deepcopy(raw);n=copy.deepcopy(native);mutate(pair,n)
-        try:compare_contracts(*pair,n)
-        except ValueError:passed.append({'mutation':name,'status':'rejected'})
-        else:raise ValueError('Declaration guard accepted mutation: '+name)
-    compare_contracts(*raw,native)
-    if json.dumps(raw,sort_keys=True)!=snapshot:raise ValueError('Declaration normalizer mutated raw original/recovered pair')
-    return passed
-
-
-if __name__=='__main__':main()

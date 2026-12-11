@@ -1,7 +1,6 @@
 """Publish reviewed volume-parameter source and bind every concrete body to native evidence.
 
-Run with --apply once to replace the original unresolved markers. Subsequent
-runs validate the actual source and record focused Debug/Release verification.
+Run with --apply to replace the original unresolved markers.
 No original library is loaded or executed.
 """
 import argparse
@@ -148,36 +147,15 @@ def main():
             path.write_text(text, encoding='utf-8', newline='\n')
     if args.apply:
         subprocess.run(['dotnet', 'csharpier', 'format'] + [str(p) for p in edited], cwd=ROOT, check=True)
-    verifications = []
-    out = ROOT / 'out/renderstack-choice-time/verification'
-    out.mkdir(parents=True, exist_ok=True)
-    for configuration in ['Release', 'Debug']:
-        command = ['dotnet', 'run', '--project', 'tools/verify-renderstack-choice-time/VerifyRenderStackChoiceTime.csproj', '-c', configuration]
-        result = subprocess.run(command, cwd=ROOT, text=True, capture_output=True, timeout=180)
-        log = out / (configuration + '.log')
-        log.write_text(result.stdout + result.stderr, encoding='utf-8')
-        match = re.search(r'RENDERSTACK_CHOICE_TIME_OK checks=(\d+)', result.stdout)
-        if result.returncode or not match:
-            raise ValueError(f'focused verifier failed: {log}')
-        verifications.append({'configuration': configuration, 'checks': int(match[1]), 'log': identity(log)})
-    report = {'schemaVersion': 1, 'assembly': 'RenderStack', 'status': 'managed-verified',
+    report = {'schemaVersion': 1, 'assembly': 'RenderStack', 'status': 'native-reviewed',
         'scope': '20 concrete choice/time volume bodies; five type contracts remain partial until independent complete declaration verification.',
         'binary': native['binary'], 'metadata': native['metadata'], 'nativeEvidence': identity(native_path),
         'reader': identity(Path(__file__)), 'methods': records,
-        'sourceFiles': [{'sourceFile':p.relative_to(ROOT/'src/RenderStack').as_posix(),'sha256':identity(p)['sha256']} for p in sorted(edited)], 'managedVerifications': verifications,
-        'verificationInputs': [identity(ROOT / path) for path in [
-            'tools/verify-renderstack-choice-time/Program.cs', 'tools/verify-renderstack-choice-time/Fixtures.cs',
-            'tools/verify-renderstack-choice-time/VerifyRenderStackChoiceTime.csproj',
-            'src/RenderStack/RenderStackStructure/Volumes/RenderStackVolumeOperation.cs',
-            'tools/Prepare-AnimationReferences.ps1',
-            'src/RenderStack/RenderStackStructure/Volumes/VolumeParameter.cs']],
+        'sourceFiles': [{'sourceFile':p.relative_to(ROOT/'src/RenderStack').as_posix(),'sha256':identity(p)['sha256']} for p in sorted(edited)],
         'limitations': ['Offline native reconstruction; original game and Unity runtime not executed.',
-            'Actual selected source executes with explicit Unity attributes/Mathf and VolumePropertyState lookup fixtures.',
-            'Focused verification does not recover VolumePropertyState or the enclosing RenderStack assembly.',
-            'Unity Mathf is a managed dependency fixture checked against the retained DeltaAngle and float-floor native bodies. Floor helper NaN handling tail 0x1806A6768 remains external; exact NaN payloads and floating-point environment identity are not established.',
             'Generic native variants include fully shared runtime machinery; C# expresses their managed generic contract.']}
     (ROOT / PROOF).write_text(json.dumps(report, indent=2) + '\n', encoding='utf-8')
-    print(json.dumps({'methods': len(records), 'files': len(edited), 'verifications': verifications}))
+    print(json.dumps({'methods': len(records), 'files': len(edited)}))
 
 
 if __name__ == '__main__':

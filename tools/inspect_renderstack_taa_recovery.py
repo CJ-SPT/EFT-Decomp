@@ -1,4 +1,4 @@
-"""Rebind TAA/jitter native evidence and actual source with strict declarations."""
+"""Static recovery data and helpers for RenderStack taa."""
 import ast
 import copy
 import hashlib
@@ -8,13 +8,12 @@ import re
 import struct
 import subprocess
 from inspect_buffers_recovery import identity
-from inspect_renderstack_taa import collect,validate_fragments,bind_icall_caches,CANONICAL_ICALLS
+from inspect_renderstack_taa import validate_fragments, bind_icall_caches, CANONICAL_ICALLS
 from inspect_renderstack_leaf_accessors import source_fields
-from recover_renderstack_taa import BODIES,SOURCES,INITIALIZERS,SETTINGS,NATIVE,PROOF
-from recover_renderstack_volumes import member_body,normalized
+from recover_renderstack_taa import BODIES, INITIALIZERS, SETTINGS, NATIVE, PROOF
+from recover_renderstack_volumes import member_body, normalized
 ROOT=Path(__file__).resolve().parents[1]
 GAME=ROOT.parent.parent
-PROJECT='tools/verify-renderstack-taa/VerifyRenderStackTaa.csproj'
 DEPENDENCIES=['RenderStackStructure/IAntialiasing.cs','RenderStackStructure/AntialiasingSettings.cs','RenderStackStructure/Utils/TargetPool.cs']
 FIELD_ALIASES={'0x04001835':('<Jitter>k__BackingField','Jitter__BackingField'),'0x04001836':('<JitterPixelSpace>k__BackingField','JitterPixelSpace__BackingField')}
 
@@ -31,6 +30,7 @@ def run(command,log):
     if result.returncode:raise ValueError('Verification failed: '+str(log)+'\n'+result.stdout+result.stderr)
     return result.stdout
 
+
 def readers(paths):
     pending=list(paths);found=set()
     while pending:
@@ -44,6 +44,7 @@ def readers(paths):
                 if candidate.is_file()and candidate.resolve()not in found:pending.append(candidate)
     return sorted(found)
 
+
 def type_name(contract):
     if contract['kind']=='GENERICINST':name=type_name(contract['definition'])+'<'+','.join(type_name(t)for t in contract['arguments'])+'>'
     elif contract['kind']=='SZARRAY':name=type_name(contract['element'])+'[]'
@@ -51,44 +52,6 @@ def type_name(contract):
     elif 'name'in contract:name=(contract.get('namespace','')+'.'if contract.get('namespace')else '')+contract['name']
     else:raise ValueError('Unbound selected native type '+str(contract))
     return name+('&'if contract.get('byref')else '')
-
-def contracts(out,native):
-    template=ROOT/'tools/read_global_events_contracts.ps1';script=template.read_text(encoding='utf-8-sig')
-    prefix=r'''function OriginalToken($value) {
-    $tokens=@($value.CustomAttributes | Where-Object {$_.AttributeType.FullName -eq 'Il2CppDummyDll.TokenAttribute'} | ForEach-Object {
-        $_.Fields | Where-Object Name -eq 'Token' | ForEach-Object {$_.Argument.Value}
-    })
-    if($tokens.Count -eq 0) {return $null}
-    if($tokens.Count -ne 1) {throw 'Original TokenAttribute absent or ambiguous'}
-    return ('0x{0:X8}' -f [Convert]::ToUInt32($tokens[0],16))
-}
-'''
-    script=script.replace('function Attrs($value) {',prefix+'function Attrs($value) {')
-    old='types=@($assembly.MainModule.GetTypes() | ForEach-Object {'
-    new="types=@($assembly.MainModule.GetTypes() | Where-Object { $_.FullName -in @('RenderStackStructure.TAA.JitterMath','RenderStackStructure.TAA.TemporalAntialiasing','RenderStackStructure.TAA.TemporalAntialiasing/Pass','RenderStackStructure.TAA.TemporalAntialiasingSettings') } | ForEach-Object {"
-    if script.count(old)!=1:raise ValueError('Contract selection template changed')
-    script=script.replace(old,new)
-    for old,new in [
-        ("name=$t.FullName;token=", "name=$t.FullName;originalToken=(OriginalToken $t);token="),
-        ("parent=$t.BaseType.FullName;interfaces=", "packingSize=[int]$t.PackingSize;classSize=[int]$t.ClassSize;parent=$t.BaseType.FullName;interfaces="),
-        ("implementationFlags=[int]$_.ImplAttributes;parameters=", "implementationFlags=[int]$_.ImplAttributes;overrides=@($_.Overrides | ForEach-Object FullName);returnFlags=[int]$_.MethodReturnType.Attributes;returnAttributes=(Attrs $_.MethodReturnType);parameters="),
-        ("signature=$_.FullName;token=", "signature=$_.FullName;originalToken=(OriginalToken $_);token="),
-        ("[ordered]@{name=$_.Name;type=$_.FieldType.FullName;flags=", "[ordered]@{originalToken=(OriginalToken $_);name=$_.Name;type=$_.FieldType.FullName;flags="),
-        ("[ordered]@{name=$_.Name;type=$_.PropertyType.FullName;flags=", "[ordered]@{originalToken=(OriginalToken $_);name=$_.Name;type=$_.PropertyType.FullName;flags="),
-        ("[ordered]@{name=$_.Name;type=$_.EventType.FullName;flags=", "[ordered]@{originalToken=(OriginalToken $_);name=$_.Name;type=$_.EventType.FullName;flags=")]:
-        if script.count(old)!=1:raise ValueError('Contract annotation template changed')
-        script=script.replace(old,new)
-    helper=out/'read-contracts.ps1';helper.write_text(script,encoding='utf-8',newline='\n');target=out/'contracts.json'
-    assembly=ROOT/'out/managed/VerifyRenderStackTaa/Release/net9.0/GameAssembly.RenderStackTaa.Verification.dll'
-    assembly_id=identity(assembly);helper_id=identity(helper)
-    run(['pwsh','-NoProfile','-File',str(helper),'-CecilPath',str(GAME/'SPT_Runtime/Mono.Cecil.dll'),
-        '-OriginalPath',str(GAME/'IL2CPP Dump/DummyDll/RenderStack.dll'),'-RecoveredPath',str(assembly),'-OutputPath',str(target)],out/'contracts.log')
-    target_id=identity(target);original,recovered=json.loads(target.read_text(encoding='utf-8-sig'));counts=compare_contracts(original,recovered,native)
-    for row in [assembly_id,helper_id,target_id]:
-        if identity(Path(row['path']))['sha256']!=row['sha256']:raise ValueError('Cecil inspection input/output changed: '+row['path'])
-    return original,recovered,{'status':'passed',**counts,'retainedContracts':target_id,'derivedReader':helper_id,'readerTemplate':identity(template),
-        'originalAssembly':identity(GAME/'IL2CPP Dump/DummyDll/RenderStack.dll'),'verifierAssembly':assembly_id,'cecil':identity(GAME/'SPT_Runtime/Mono.Cecil.dll'),
-        'exactFieldIdentifierAliases':FIELD_ALIASES,'scope':'Complete original native/Cecil/source logical identities, names/signatures, type/member/parameter/return flags, attributes/defaults, properties/interfaces and field layouts. Only two original backing-field legal aliases, the implicit cctor token and compiler enum value field are narrowly normalized after independent native/IL guards.'}
 
 
 def initializer_guards(record):
@@ -300,64 +263,3 @@ def negatives(original,recovered,native,texts,bodies):
     changed=copy.deepcopy(bodies);changed[0]['instructions'].pop(0);rejects('missing CFG entry',lambda:validate_fragments(changed,{int(r['targetVA'],16)for r in native['externalTailTransfers']}))
     changed=copy.deepcopy(native);raw=bytearray.fromhex(changed['selectedDataConstants'][0]['bytesHex']);raw[0]^=1;changed['selectedDataConstants'][0]['bytesHex']=raw.hex();rejects('raw constant drift',lambda:range_guard(changed))
     return {'status':'passed','guards':passed,'scope':'Independent fresh in-memory copies; original source/native/proof files are never mutated by negative controls.'}
-
-
-def main():
-    out=ROOT/'out/renderstack-taa/final';out.mkdir(exist_ok=True,parents=True)
-    inputs=readers([Path(__file__),ROOT/'tools/inspect_renderstack_taa.py',ROOT/'tools/recover_renderstack_taa.py'])
-    inputs+=[ROOT/PROJECT,ROOT/'Directory.Build.props',ROOT/'tools/read_global_events_contracts.ps1',ROOT/'tools/Prepare-AnimationReferences.ps1',
-        ROOT/'evidence/registration-feasibility.json',GAME/'GameAssembly.dll',GAME/'EscapeFromTarkov_Data/il2cpp_data/Metadata/global-metadata.dat',
-        GAME/'IL2CPP Dump/DummyDll/RenderStack.dll',GAME/'SPT_Runtime/Mono.Cecil.dll',GAME/'BepInEx/core/Iced.dll']
-    header=Path(r'F:\Unity\Editor\6000.5.7f1\Editor\Data\il2cpp\libil2cpp\il2cpp-blob.h')
-    inputs+=[header,header.parent/'vm/GlobalMetadata.cpp',header.parent/'il2cpp-class-internals.h',header.parent/'il2cpp-metadata.h',header.parent/'vm-utils/BlobReader.cpp',header.parent/'utils/MemoryRead.cpp']
-    inputs+=[ROOT/'src/RenderStack'/path for path in list(SOURCES.values())+DEPENDENCIES]
-    inputs+=[p for p in (ROOT/'tools/verify-renderstack-taa').glob('*')if p.is_file()]
-    for name in ['Il2CppDummyDll','UnityEngine.CoreModule','UnityEngine.AnimationModule']:inputs += [GAME/'IL2CPP Dump/DummyDll'/(name+'.dll'),ROOT/'out/animation-reference-inputs'/(name+'.dll')]
-    inputs+=[ROOT/'out/animation-reference-inputs/reference-provenance.json'];inputs=list(dict.fromkeys(p.resolve()for p in inputs));before=[identity(p)for p in inputs]
-    native=collect();native_id=identity(ROOT/NATIVE)
-    generated=native['readerInputs']+[native[k]for k in ['retainedNativeAnalysis','retainedSupportAnalysis','retainedCallBindings','retainedExceptionAnalysis']]+[native['internalCallBindings']['completeWrapperDecoder']]
-    bodies,support,raw_count=range_guard(native);native_checks=native_contracts(native,bodies)
-    texts={name:(ROOT/'src/RenderStack'/path).read_text()for name,path in SOURCES.items()};validate_source(native,texts)
-    runs=[]
-    for config in ['Release','Debug']:
-        log=out/(config+'.log');output=run(['dotnet','run','--project',PROJECT,'--configuration',config],log);match=re.search(r'^RENDERSTACK_TAA_OK checks=(\d+)$',output,re.M)
-        if not match:raise ValueError('Actual-source TAA behavioral marker absent')
-        runs.append({'configuration':config,'status':'passed','checks':int(match[1]),'log':identity(log)})
-    original,recovered,contract=contracts(out,native);guards=negatives(original,recovered,native,texts,bodies)
-    methods=[]
-    for rid,(name,body)in BODIES.items():
-        token=0x06000000|rid;t=next(t for t in native['declarations']if any(m['token']==token for m in t['methods']));m=next(m for m in t['methods']if m['token']==token)
-        ranges=[{k:b[k]for k in ['va','rva','fileOffset','endExclusive','sha256','ownerEntryVA']}for b in bodies if any(mapping['methodDefinitionIndex']==m['methodIndex']for mapping in b['mappings'])]
-        if not ranges:raise ValueError('Native body/module binding absent')
-        methods.append({'originalToken':f'0x{token:08X}','dummyToken':f'0x{token:08X}','methodIndex':m['methodIndex'],'typeDefinitionIndex':t['typeDefinitionIndex'],
-            'declaringType':t['logicalTypeName'],'method':m['name'],'sourceFile':SOURCES[name],'nativeRvas':sorted({r['rva']for r in ranges}),'nativeBodies':ranges,
-            'body':body,'sourceBodyNormalizedSha256':hashlib.sha256(normalized(body).encode()).hexdigest(),'status':'managed-verified'})
-    if len(methods)!=24:raise ValueError('New TAA body inventory differs')
-    reviewed=[{'declaringType':t['logicalTypeName'],'typeDefinitionIndex':t['typeDefinitionIndex'],'originalTypeToken':f"0x{t['token']:08X}",
-        'sourceFile':SOURCES['TemporalAntialiasing'if t['name']=='Pass'else t['name']],'fieldCount':t['field_count'],'methodCount':t['method_count'],
-        'wholeTypeReimplemented':True,'wholeAssemblyReimplemented':False}for t in native['declarations']]
-    for row in before+generated+[native_id,contract['retainedContracts'],contract['derivedReader'],contract['verifierAssembly']]:
-        if identity(Path(row['path']))['sha256']!=row['sha256']:raise ValueError('TAA proof input changed during checks: '+row['path'])
-    range_guard(native)
-    report={'schemaVersion':1,'assembly':'RenderStack','status':'managed-verified','scope':'24 new TAA/jitter/settings bodies. Three complete classes and original Pass enum; seven prior settings leaf bodies preserved and independently rebound without duplicate promotion.',
-        'binary':native['binary'],'metadata':native['metadata'],'nativeEvidence':native_id,'proofTool':identity(Path(__file__)),'methods':methods,'reviewedTypes':reviewed,
-        'sourceFiles':[{'sourceFile':path,'sha256':identity(ROOT/'src/RenderStack'/path)['sha256']}for path in SOURCES.values()],
-        'counts':{'newMethods':24,'completeTypes':4,'completeClasses':3,'declarationTypes':4,'declarationMethods':31,'fields':36,'retainedPriorLeaves':7,
-            'properties':10,'nativeEntries':31,'nativeFragments':33,'canonicalIcallKeys':26,'languageHandlerEhContexts':0,'unknownSelectedBodies':0},
-        'contractComparison':contract,'nativeContracts':native_checks,'mutationGuards':guards,'currentRawRangesChecked':raw_count,'generatedInputs':generated,
-        'managedVerification':{'project':PROJECT,'runs':runs,'sourceInputs':before,
-            'fixtureBoundary':'Actual JitterMath, TemporalAntialiasing, TemporalAntialiasingSettings, AntialiasingSettings, IAntialiasing and TargetPool compile and execute together. Unity camera/material/command/temporary texture/Shader/SystemInfo/Application, Matrix4x4.Ortho, Vector3 magnitude, Mathf.RoundToInt and FeatureContext are explicit dependency fixtures. RenderStackUtils helper calls are recording boundaries; its implementation is not replaced or promoted. No original native/engine/client/GPU execution.'},
-        'verificationInputConsistency':'All permanent reader-closure scripts, source/project/fixtures/props, original PE/metadata/registration/DummyDLL/Cecil/Iced/header/annotation and reference-preparation inputs are hashed before collection and rechecked after Debug/Release, independent strict contracts, initializer IL and fresh-copy negative controls. Fresh retained/decoder identities and all selected code/key/numeric/default/enum/offset/module/math byte ranges are rebound before and after managed checks.',
-        'representations':{'backingFieldAliases':FIELD_ALIASES,'implicitInitializerToken':'0x06001836','compilerEnumValueFieldToken':'0x0400184B',
-            'enumRuntimeParent':'Metadata107 enum parent stores System.Int32 underlying type; installed GlobalMetadata.cpp runtime parent override supplies System.Enum. Both the underlying value__ field and exact source/original Enum hierarchy are checked.'},
-        'limitations':['No original client/native/engine/GPU execution, complete rendering, external implementation or ABI compatibility claim.',
-            'Unity APIs, FeatureContext and RenderStackUtils are explicit call/argument/failure fixtures. Tests execute actual TAA state, history, jitter and TargetPool algorithms; external allocation, graphics, tags, callbacks, timing and shader operations remain boundaries.',
-            'Matrix4x4.Ortho and Vector3 magnitude are engine math boundaries; fixtures record Ortho operands and return a controlled matrix, and supply selected matching vector magnitude values. Mathf.RoundToInt fixture follows retained float-to-double, midpoint-even and CVTTSD2SI invalid-result contract. Original CRT/FPU mode/rounding/NaN payload behavior is not claimed equivalent.',
-            'The independent rational Halton oracle checks binary-exact base2 values and bounded float rounding error for base3; actual source retains the observed single-precision recurrence and scalar order. Original native functions are never executed.',
-            'Selected native containers have no language-handler EH. Ordinary managed exceptions expose the observed partial-effect order; arbitrary engine reentry/concurrency and native runtime exception machinery remain external.',
-            'Only two listed original compiler backing names use legal source aliases. The cctor is represented by six ordered field initializers to retain BeforeFieldInit; its exact Release IL is guarded. Pass.value__ is the exact compiler enum field, with its original token restored only after matching owner/name/type/flags.']}
-    (ROOT/PROOF).write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8',newline='\n')
-    print(json.dumps({'output':PROOF,'newMethods':24,'completeTypes':4,'checksPerConfiguration':runs[0]['checks'],'mutationGuards':len(guards['guards']),'rawRanges':raw_count,'status':'passed'}))
-
-
-if __name__=='__main__':main()

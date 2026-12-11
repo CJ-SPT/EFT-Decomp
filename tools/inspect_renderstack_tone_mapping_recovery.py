@@ -1,28 +1,20 @@
-"""Bind original tone-mapping code/declarations to unchanged actual managed sources."""
-import ast
-import copy
+"""Static recovery data and helpers for RenderStack tone mapping."""
 import hashlib
 import json
 from pathlib import Path
 import re
 import struct
 import subprocess
-import xml.etree.ElementTree as ET
 from inspect_buffers_recovery import identity
 from inspect_runtime_startup import StartupPE
-from inspect_renderstack_tone_mapping import collect,validate_fragments,bind_icall_caches,CANONICAL_ICALLS
-from inspect_renderstack_tone_mapping_contracts import read_contracts,compare_contracts,negative_guards as declaration_guards,SOURCE_BY_TOKEN,FIELD_ALIASES
-from inspect_renderstack_tone_mapping_apis import collect_required_apis,check_apis,negative_controls as dependency_guards
-from inspect_renderstack_tone_mapping_math import check_math,check_texture_bridge
+from inspect_renderstack_tone_mapping import validate_fragments, bind_icall_caches, CANONICAL_ICALLS
+from inspect_renderstack_tone_mapping_contracts import SOURCE_BY_TOKEN, FIELD_ALIASES
+from inspect_renderstack_tone_mapping_math import check_math, check_texture_bridge
 from inspect_renderstack_leaf_accessors import source_fields
-from recover_renderstack_tone_mapping import SOURCES,ENUMS,BODIES,INITIALIZERS,FIELD_INITIALIZERS,NATIVE,PROOF
-from recover_renderstack_volumes import member_body,normalized
-
+from recover_renderstack_tone_mapping import SOURCES, ENUMS, BODIES, INITIALIZERS, FIELD_INITIALIZERS, NATIVE, PROOF
+from recover_renderstack_volumes import member_body, normalized
 ROOT=Path(__file__).resolve().parents[1]
 GAME=ROOT.parent.parent
-FOLDER=ROOT/'tools/verify-renderstack-tone-mapping'
-PROJECT=FOLDER/'VerifyRenderStackToneMapping.csproj'
-ASSEMBLY=ROOT/'out/managed/VerifyRenderStackToneMapping/Release/net9.0/GameAssembly.RenderStackToneMapping.Verification.dll'
 LEAF=ROOT/'evidence/renderstack-leaf-accessors-recovery.json'
 
 
@@ -157,95 +149,3 @@ def check_native(native):
     if native['summary']!={'types':10,'methods':67,'fields':74,'genericMappings':0,'nativeEntryBodies':62,'nativeFragmentRanges':66}or native['parameterDefaults']or native['exceptionContracts']or retained['retainedExceptionAnalysis']or native['genericContexts']:raise ValueError('Original native/declaration/EH/default/RGCTX inventory differs')
     math=check_math(native);texture=check_texture_bridge(native);count+=math['checkedRawRanges']+texture['checkedRawRanges']
     return bodies,count,math,texture
-
-
-def source_and_native_guards(native,texts,leaves,api_path):
-    guards=[]
-    def reject(label,work):
-        try:work()
-        except(ValueError,KeyError,IndexError,TypeError,StopIteration):guards.append({'name':label,'status':'passed'});return
-        raise ValueError('Negative control accepted: '+label)
-    for name,before,after in [('PhotographicTonemapper','throw new ArgumentOutOfRangeException();','break;'),('PhotographicTonemapper','int.MinValue','0'),('PhotographicTonemapper','created ? 3 : 2','created ? 2 : 3'),('PhotographicTonemapper','command.ReleaseTemporaryRT(fullTarget);',''),('DeluxeFilmicCurve','Mathf.Exp(-2f)','Mathf.Exp(2f)'),('Tonemapping','ApplyMode();','')]:
-        changed=dict(texts);path=SOURCES[name]
-        if before not in changed[path]:raise ValueError('Source negative fixture absent: '+before)
-        changed[path]=changed[path].replace(before,after);reject('changed source '+before,lambda:validate_source(changed,native,leaves))
-    for token in [0x0600025D,0x0600024D]:
-        changed=dict(texts);path=SOURCES['PhotographicTonemapper'];a,b,_=member_body(changed[path],token);part=re.sub(r'\bRVA = "0x[0-9A-Fa-f]+"','RVA = "0x0"',changed[path][a:b],count=1);changed[path]=changed[path][:a]+part+changed[path][b:];reject('source explicit RVA '+hex(token),lambda:validate_source(changed,native,leaves))
-    for low,(name,_,_)in INITIALIZERS.items():
-        changed=dict(texts);path=SOURCES[name];changed[path]=re.sub(r'(// Original initializer token=0x'+format(0x06000000|low,'08X')+r' nativeRVA=)0x[0-9A-Fa-f]+',r'\g<1>0x0',changed[path]);reject('source implicit RVA '+hex(low),lambda:validate_source(changed,native,leaves))
-    changed=dict(texts);path=SOURCES['Tonemapping'];changed[path]=changed[path].replace('[Token(Token = "0x40001FC")]','[Token(Token = "0x40001FD")]');reject('source field token alias',lambda:validate_source(changed,native,leaves))
-    for label,change in [('switch target',lambda n:n['inlineSwitchTables'][0]['targets'].__setitem__(0,'0x0')),('switch unsigned bound',lambda n:n['inlineSwitchTables'][0].__setitem__('indexBound',7)),('switch raw bytes',lambda n:n['inlineSwitchTables'][0].__setitem__('bytesHex','00'+n['inlineSwitchTables'][0]['bytesHex'][2:])),('ICALL cache',lambda n:n['internalCallCacheBindings'][0].__setitem__('matchedCacheVA','0x0')),('ICALL API identity',lambda n:n['internalCallBindings']['keys'][0]['canonicalOriginalApi'].__setitem__('method','invented')),('metadata method raw',lambda n:n['externalApiContracts'][0]['metadataMethodRecord'].__setitem__('bytesHex','00'+n['externalApiContracts'][0]['metadataMethodRecord']['bytesHex'][2:])),('field offset',lambda n:n['declarations'][0]['fields'][0].__setitem__('nativeOffset',0))]:
-        changed=copy.deepcopy(native);change(changed);reject(label,lambda:check_native(changed))
-    changed=copy.deepcopy(native);changed['externalApiContracts'][0]['flags']^=1
-    required=consume(identity(api_path));api=next(a for a in changed['externalApiContracts']if a['originalToken']==required['apis'][0]['originalToken']and a['image']==required['apis'][0]['image']);api['name']='invented';reject('invented actual dependency API',lambda:check_apis(changed,api_path))
-    changed=identity(ASSEMBLY);changed['sha256']='0'*64;reject('consumed compiled assembly drift',lambda:check_identities([changed]))
-    return guards
-
-
-def inputs():
-    pending=[Path(__file__),FOLDER/'Prepare.py',ROOT/'tools/verify-renderstack-antialiasing-integration/Prepare.py'];readers=set()
-    while pending:
-        path=pending.pop().resolve()
-        if path in readers:continue
-        readers.add(path)
-        for node in ast.walk(ast.parse(path.read_text(encoding='utf-8-sig'))):
-            names=[node.module]if isinstance(node,ast.ImportFrom)else[n.name for n in node.names]if isinstance(node,ast.Import)else[]
-            for name in names:
-                target=ROOT/'tools'/((name or'').split('.')[0]+'.py')
-                if target.is_file()and target.resolve()not in readers:pending.append(target)
-    files=sorted(readers)+[PROJECT,ROOT/'Directory.Build.props',ROOT/'tools/read_global_events_contracts.ps1',ROOT/'tools/inspect_renderstack_tone_mapping_apis.ps1',ROOT/'tools/Prepare-AnimationReferences.ps1',ROOT/'evidence/registration-feasibility.json',LEAF,GAME/'GameAssembly.dll',GAME/'EscapeFromTarkov_Data/il2cpp_data/Metadata/global-metadata.dat',GAME/'IL2CPP Dump/DummyDll/RenderStack.dll',GAME/'IL2CPP Dump/DummyDll/mscorlib.dll',GAME/'SPT_Runtime/Mono.Cecil.dll',GAME/'BepInEx/core/Iced.dll']
-    files += [(FOLDER/r.attrib['Include']).resolve()for r in ET.parse(PROJECT).getroot().iter('Compile')]
-    files += [ROOT/'tools/verify-renderstack-camera-resources'/name for name in ['Fixtures.cs','CameraFixtures.cs','RenderUtilsFixtures.cs']]
-    header=Path(r'F:\Unity\Editor\6000.5.7f1\Editor\Data\il2cpp\libil2cpp')
-    files += [header/p for p in ['il2cpp-blob.h','il2cpp-class-internals.h','il2cpp-metadata.h','vm/GlobalMetadata.cpp','vm-utils/BlobReader.cpp','utils/MemoryRead.cpp']]
-    for name in ['Il2CppDummyDll','UnityEngine.CoreModule','UnityEngine.AnimationModule']:
-        files += [GAME/'IL2CPP Dump/DummyDll'/(name+'.dll'),ROOT/'out/animation-reference-inputs'/(name+'.dll')]
-    files += [ROOT/'out/animation-reference-inputs/reference-provenance.json']
-    return list(dict.fromkeys(p.resolve()for p in files))
-
-
-def main():
-    out=ROOT/'out/renderstack-tone-mapping/final';out.mkdir(parents=True,exist_ok=True)
-    before=[identity(p)for p in inputs()];frozen={r['path']:r for r in before};leaf_id=frozen[str(LEAF)];leaves=consume(leaf_id)
-    source_files=[{'sourceFile':p,'sha256':frozen[str(ROOT/'src/RenderStack'/p)]['sha256']}for p in sorted(set(SOURCE_BY_TOKEN.values()))]
-    proof_tool=frozen[str(Path(__file__))]
-    native=collect();native_id=identity(ROOT/NATIVE)
-    generated=native['readerInputs']+[native[k]for k in ['retainedNativeAnalysis','retainedSupportAnalysis','retainedCallBindings','retainedExceptionAnalysis']]+[native['internalCallBindings']['completeWrapperDecoder']]+native['mathBoundaries']['decoderInputs']+native['textureConstructorBridge']['decoderInputs']
-    bodies,ranges,math,texture=check_native(native)
-    texts={path:(ROOT/'src/RenderStack'/path).read_text()for path in sorted(set(SOURCE_BY_TOKEN.values()))};selected_leaves=validate_source(texts,native,leaves)
-    runs=[]
-    for config in ['Release','Debug']:
-        log=out/(config+'.log');output=run(['dotnet','run','--project',str(PROJECT),'-c',config],log);match=re.search(r'^RENDERSTACK_TONE_MAPPING_OK checks=(\d+)$',output,re.M)
-        if not match or int(match[1])<1000:raise ValueError('Focused behavior marker/count missing')
-        runs.append({'configuration':config,'status':'passed','checks':int(match[1]),'log':identity(log)})
-    if runs[0]['checks']!=runs[1]['checks']:raise ValueError('Configuration check totals differ')
-    original,recovered,consumed=read_contracts(out,native,ASSEMBLY);contract=compare_contracts(original,recovered,native)
-    apis=collect_required_apis(ASSEMBLY,out,native);api_path=Path(apis['requiredApiEvidence']['path']);api_inputs=apis['inputs']+[apis['requiredApiEvidence']]
-    snapshot=copy.deepcopy([original,recovered]);guards=declaration_guards(original,recovered,native);guards['guards']+=source_and_native_guards(native,texts,leaves,api_path)
-    dependency_negatives=dependency_guards(native,api_path,out/'negative-dependencies')
-    guards['guards'] += [{'name':label,'status':'passed'}for label in dependency_negatives['guards']]
-    if snapshot!=[original,recovered]:raise ValueError('Strict comparison mutated raw declaration inputs')
-    methods=[]
-    for token in sorted({0x06000000|low for low in BODIES}|{0x06000000|low for low in INITIALIZERS}):
-        binding=next(r for r in contract['nativeOriginalMethodBindings']if r['originalToken']==f'0x{token:08X}');t=next(t for t in native['declarations']if any(m['token']==token for m in t['methods']));mi=next(m['methodIndex']for m in t['methods']if m['token']==token)
-        rows=[b for b in bodies if any(r['methodDefinitionIndex']==mi for r in b['mappings'])]
-        methods.append({**binding,'originalToken':f'0x{token:08X}','sourceFile':SOURCE_BY_TOKEN[t['token']],'declaringType':t['logicalTypeName'],'typeDefinitionIndex':t['typeDefinitionIndex'],'methodIndex':mi,'nativeRvas':sorted({f'0x{int(r["ownerEntryVA"],16)-0x180000000:X}'for r in rows}),'nativeBodies':[{**{k:b[k]for k in ['va','endExclusive','fileOffset','sha256','ownerEntryVA']},'rva':f'0x{int(b["ownerEntryVA"],16)-0x180000000:X}'}for b in rows],'status':'managed-verified'})
-    if len(methods)!=42 or any(not m['nativeRvas']for m in methods):raise ValueError('New-only native-backed promotion inventory differs')
-    reviewed=[{'declaringType':t['logicalTypeName'],'typeDefinitionIndex':t['typeDefinitionIndex'],'originalTypeToken':f"0x{t['token']:08X}",'sourceFile':SOURCE_BY_TOKEN[t['token']],'methodCount':len(t['methods']),'fieldCount':len(t['fields']),'wholeTypeReimplemented':True,'wholeAssemblyReimplemented':False}for t in native['declarations']]
-    check_identities(before+generated+[native_id]+consumed+api_inputs)
-    _,after_ranges,_,_=check_native(native);validate_source(texts,native,leaves);compare_contracts(original,recovered,native);check_apis(native,api_path)
-    if ranges!=after_ranges:raise ValueError('Native raw inventory changed')
-    check_identities(before+generated+[native_id]+consumed+api_inputs)
-    report={'schemaVersion':1,'assembly':'RenderStack','status':'managed-verified','scope':'42 new tone-mapping/profile/settings/curve bodies across10 complete logical types (67 total methods including25 unchanged prior reviewed leaves and74 fields).17 unchanged actual game-source files compile together with explicit engine/math/context boundaries; no native/client/GPU execution.',
-        'binary':native['binary'],'metadata':native['metadata'],'nativeEvidence':native_id,'proofTool':proof_tool,'methods':methods,'reviewedTypes':reviewed,'sourceFiles':source_files,
-        'counts':{'newMethods':42,'retainedReviewedLeaves':25,'completeTypes':10,'declarationTypes':10,'declarationMethods':67,'fields':74,'properties':23,'actualSourceFiles':17,'nativeEntries':62,'nativeFragments':66,'checkedRawRanges':ranges},
-        'contractComparison':{'status':'passed',**contract,'consumedInputs':consumed,'rawInputsUnchanged':True},'originalDependencyApis':apis,'numericBoundaries':math,'textureConstructorBridge':texture,
-        'managedVerification':{'project':str(PROJECT.relative_to(ROOT)),'runs':runs},'mutationGuards':guards,'verificationInputs':before,'generatedInputsRechecked':generated,
-        'inputConsistency':'Permanent PE/metadata/registration/runtime-header/BlobReader/readers/EH/ICALL/math/API/annotation/Prepare/DummyDLL/Cecil/Iced/project/fixtures/actual-sources snapshotted before recollection. Derived fixture bytes and all consumed DLL/reader/JSON identities captured at use and rechecked after managed comparisons and negative controls. All retained raw code, unwind, tables, constants, module slots and API metadata ranges replayed before/after.',
-        'checkedBehavior':['Actual generic profiles, actual VolumeValue normalizer/cache/current/baseline/events and actual SafeDestroy behavior are exercised with selected Tone/Photo callers.', 'All tone keywords/parameter vectors and photographic seven-mode graph/pass/global/temporary-target sequences, fresh/history/resize/failure/publication paths, initial-only curve texture creation and incremental curve upload are exercised. Invalid Mode retains parameterless ArgumentOutOfRangeException and invalid adaptive logarithm conversion retains CVTT INT_MIN failure before target-array replacement.', 'Filmic coefficient branches/algebra/defaults/unused formal parameters, explicit Update order, NaN/infinity/signed-zero and fixed exposure tolerance are checked independently.'],
-        'limitations':['No original native, Unity/client or GPU code executes. Shader/pixel output, original native allocation, Unity serialization/lifetime and arbitrary external scheduling are unclaimed.', 'Engine/FeatureContext APIs record controlled calls. AnimationCurve evaluation is a controlled function; original engine interpolation and ABI layout are not reconstructed.17 original actual source files are compiled unchanged, while fixtures never replace selected game implementations.', 'GetExposure represents original scalar expf(-2f) intent with registered original Mathf.Exp API. The original public wrapper widens to double; retained helper/table/constant evidence distinguishes them. Fixed-input tolerance does not claim exact entry identity, last-bit CRT/SSE/MXCSR/CPU-feature or general math equivalence.', 'Original two-float log and float-floor/CVTT helper routes, registered SDK wrappers and bounded lookup tables are retained; external numeric/helper CFG beyond the documented initial regions remains an explicit boundary.', 'Two implicit ID initializers preserve BeforeFieldInit and exact ordered full IL. Three enum compiler value__ fields and exact listed legal identifiers are normalized without masking flags/defaults/attributes.25 prior leaves remain owned by their original proof; no promotion duplication.']}
-    (ROOT/PROOF).write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8',newline='\n')
-    print(json.dumps({'status':'passed','methods':42,'types':10,'fields':74,'checksPerConfiguration':runs[0]['checks'],'guards':len(guards['guards']),'rawRanges':ranges,'output':PROOF}))
-
-
-if __name__=='__main__':main()

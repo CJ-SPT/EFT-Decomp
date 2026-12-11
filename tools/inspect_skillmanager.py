@@ -1,9 +1,9 @@
 """Collect native and recovery evidence for the recovered SkillManager slice.
 
-Reads the actual recovered source (src/Assembly-CSharp/EFT/SkillManager.cs),
+Reads the selected SkillManager, BaseSkill and Mastering sources,
 binds every ``Reimplemented token=... nativeRVA=...`` body to its original
 Assembly-CSharp member through the generated unrecovered-methods index and
-the Il2CppDumper type index, decodes the exact native ranges with Iced, and
+the Il2CppDumper type index, verifies registration, decodes native ranges with Iced, and
 writes:
 
 - evidence/skillmanager-native.json   (instruction-level native evidence)
@@ -20,15 +20,18 @@ registration. Generation is deterministic for a fixed source/binary pair.
 import hashlib
 import json
 import re
+import struct
+from bisect import bisect_right
 from pathlib import Path
+from textwrap import dedent
 
 from inspect_registration import fingerprint
 from inspect_runtime_startup import StartupPE, decode
 
 ROOT = Path(__file__).resolve().parent.parent
 GAME = ROOT.parent.parent
-SOURCE_REL = "EFT/SkillManager.cs"
-SOURCE = ROOT / "src/Assembly-CSharp" / SOURCE_REL
+SOURCE_ROOT = ROOT / "src/Assembly-CSharp"
+SOURCES = ("EFT/SkillManager.cs", "EFT/BaseSkill.cs", "EFT/Mastering.cs")
 BINARY = GAME / "GameAssembly.dll"
 METADATA = GAME / "EscapeFromTarkov_Data/il2cpp_data/Metadata/global-metadata.dat"
 REGISTRATION = ROOT / "evidence/registration-feasibility.json"
@@ -54,12 +57,15 @@ def read_source_bodies(content):
     """Return {token: (nativeRva, bodyText)} for every recovered body."""
     lines = content.split("\n")
     bodies = {}
+    attributes = list(re.finditer(r'\[Token\(Token = "(0x[\da-fA-F]+)"\)\]', content))
+    offsets = [attribute.start() for attribute in attributes]
     for match in REIMPL.finditer(content):
         token = normalize(match.group("token"))
+        index = bisect_right(offsets, match.start()) - 1
+        if index < 0 or normalize(attributes[index][1]) != token:
+            raise ValueError(f"{token}: recovery marker disagrees with declaration token")
         rva = "0x%X" % int(match.group("rva"), 16)
         start_line = content.count("\n", 0, match.end())
-        line_start = content.rfind("\n", 0, match.start()) + 1
-        indent = re.match(r"[ \t]*", content[line_start:match.start()]).group(0)
         body_lines = []
         depth = 1  # member opening brace precedes the comment
         i = start_line
@@ -72,7 +78,7 @@ def read_source_bodies(content):
             i += 1
         else:
             raise ValueError(f"{token}: unterminated recovered body")
-        stripped = "\n".join(line[len(indent) + 4:] if line.startswith(indent + "    ") else line.lstrip() for line in body_lines[:-1])
+        stripped = dedent("\n".join(body_lines[:-1]))
         if token in bodies:
             raise ValueError(f"{token}: duplicate recovered body")
         bodies[token] = (rva, stripped.rstrip())
@@ -100,6 +106,111 @@ def dump_type_indices():
     return result
 
 
+def native_bindings(pe, registration, bodies):
+    """Check every selected RVA against module slots or concrete generic method specs."""
+    main = next(m for m in registration["anchorModules"] if m["name"] == "Assembly-CSharp.dll")
+    slots = pe.offset(int(main["methodPointers"], 16), main["methodPointerCount"] * 8)
+    meta = registration["metadataRegistrationCandidates"][0]["fields"]
+    generic = registration["codeRegistrationCandidates"][0]["fields"]["genericMethodPointers"]
+    specs = meta["methodSpecs"]
+    table = meta["genericMethodTable"]
+    bindings, shared = {}, {}
+    for token, (rva, _) in bodies.items():
+        index = (int(token, 16) & 0xFFFFFF) - 1
+        if not 0 <= index < main["methodPointerCount"]:
+            raise ValueError(f"Invalid module slot for {token}")
+        va = struct.unpack_from("<Q", pe.data, slots + index * 8)[0]
+        if va:
+            if va != pe.base + int(rva, 16):
+                raise ValueError(f"{token}: native slot does not match {rva}")
+            bindings[token] = {"moduleSlot": index}
+        else:
+            shared[index] = token
+    for pos in range(table["count"]):
+        spec, pointer = struct.unpack_from("<ii", pe.data, table["fileOffset"] + pos * 16)
+        if not 0 <= spec < specs["count"] or not 0 <= pointer < generic["count"]:
+            continue
+        index = struct.unpack_from("<i", pe.data, specs["fileOffset"] + spec * 12)[0]
+        if index not in shared:
+            continue
+        token = shared[index]
+        va = struct.unpack_from("<Q", pe.data, generic["fileOffset"] + pointer * 8)[0]
+        if va == pe.base + int(bodies[token][0], 16):
+            bindings.setdefault(token, {"genericMethodSpecs": []})["genericMethodSpecs"].append(
+                {"spec": spec, "pointer": pointer})
+    if bindings.keys() != bodies.keys():
+        raise ValueError(f"Unbound generic bodies: {bodies.keys() - bindings.keys()}")
+    return bindings
+
+
+def progression_evidence(pe, registration, script, type_indices, decoded):
+    """Resolve the live configuration getter, type tests, warning strings and numeric constants."""
+    meta = registration["metadataRegistrationCandidates"][0]["fields"]
+    names = {e["Address"]: e["Name"] for kind in ("ScriptMetadata", "ScriptMetadataMethod") for e in script[kind]}
+    strings = {e["Address"]: e["Value"] for e in script["ScriptString"]}
+
+    def read(va, fmt="<Q"):
+        return struct.unpack_from(fmt, pe.data, pe.offset(va, struct.calcsize(fmt)))[0]
+
+    def entry(name, index, stride):
+        if not 0 <= index < meta[name]["count"]:
+            raise ValueError(f"Invalid {name} index {index}")
+        return int(meta[name]["pointer"], 16) + index * stride
+
+    def slot(va, tag):
+        value = read(va)
+        if value >> 29 != tag or not value & 1:
+            raise ValueError(f"Unexpected encoded metadata usage at {va:#x}")
+        return (value & 0x1fffffff) >> 1
+
+    def require_reference(rva, target, key="memoryAddress"):
+        if not any(i.get(key) == target for i in decoded[pe.base + rva]):
+            raise ValueError(f"Missing {key} reference from {rva:#x} to {target:#x}")
+
+    getter = 0x187302178
+    spec = slot(getter, 6)
+    method, args, method_args = struct.unpack_from("<iii", pe.data, pe.offset(entry("methodSpecs", spec, 12), 12))
+    inst = read(entry("genericInsts", args, 8))
+    argument = read(read(inst + 8))
+    config_type = read(argument)
+    if (names[getter - pe.base] != "Method$Comfort.Common.Singleton<GlobalConfiguration>.get_Instance()"
+            or read(inst, "<I") != 1 or method_args != -1 or config_type != type_indices["EFT.GlobalConfiguration"]):
+        raise ValueError("GlobalConfiguration singleton getter contract changed")
+    consumers = [0x923250, 0x926490, 0x390D9F0, 0x3586230, 0x923090, 0x923410, 0x923590, 0x923720, 0x923980]
+    for rva in consumers:
+        require_reference(rva, getter)
+    effects = []
+    for rva, va, interface in [(0x9267B0, 0x1872CDFE0, "IBleeding"), (0x926810, 0x1872CDFD8, "IPain"),
+                               (0x926860, 0x1872CDFD0, "IIntoxication")]:
+        require_reference(rva, va)
+        require_reference(rva, 0x180661B80, "nearTarget")
+        index = slot(va, 1)
+        definition = read(read(entry("types", index, 8)))
+        name = "EFT.HealthSystem." + interface
+        if names[va - pe.base] != name + "_TypeInfo" or definition != type_indices[name]:
+            raise ValueError(f"Health predicate type mismatch at {va:#x}")
+        effects.append({"rva": hex(rva), "slotVA": hex(va), "typeIndex": index, "typeDefinitionIndex": definition, "type": name})
+
+    warnings = {}
+    for rva, va in [(0x923410, 0x1872C7BF8), (0x923980, 0x1872C7B78)]:
+        require_reference(rva, va)
+        slot(va, 5)
+        warnings[hex(va)] = strings[va - pe.base]
+    constants = {}
+    for rva, va, fmt in [(0x923090, 0x186A1F308, "<f"), (0x912E80, 0x186A1FB68, "<f"),
+                         (0x923590, 0x186A1F540, "<d"), (0x923590, 0x186A1F5C8, "<d")]:
+        require_reference(rva, va)
+        constants[hex(va)] = read(va, fmt)
+    require_reference(0x913290, 0x180898720, "nearTarget")
+    require_reference(0x923090, 0x1806B7A70, "nearTarget")
+    return {
+        "singleton": {"slotVA": hex(getter), "name": names[getter - pe.base], "methodSpec": spec, "methodIndex": method,
+                      "classInst": args, "argumentTypeDefinitionIndex": config_type, "consumerRVAs": [hex(r) for r in consumers]},
+        "isInstHelper": "0x180661B80", "effects": effects, "warningLiteralsBySlotVA": warnings, "constantsByVA": constants,
+        "approximatelyHelper": "0x180898720", "floatPowerHelper": "0x1806B7A70",
+    }
+
+
 def main():
     registration = json.loads(REGISTRATION.read_text(encoding="utf-8-sig"))
     if fingerprint(BINARY)["sha256"] != registration["binary"]["sha256"]:
@@ -111,10 +222,18 @@ def main():
     by_original = {normalize(row["originalToken"]): row for row in index_rows}
     type_indices = dump_type_indices()
 
-    content = SOURCE.read_bytes().decode("utf-8")
-    bodies = read_source_bodies(content)
-    if not bodies:
-        raise ValueError("no recovered SkillManager bodies found in source")
+    sources = {rel: (SOURCE_ROOT / rel).read_text(encoding="utf-8") for rel in SOURCES}
+    bodies = {}
+    for rel, content in sources.items():
+        recovered = read_source_bodies(content)
+        if not recovered or bodies.keys() & recovered.keys():
+            raise ValueError(f"Empty or overlapping recovery set: {rel}")
+        for token, (rva, _) in recovered.items():
+            row = by_original[token]
+            if row["primarySourcePath"] != rel or row["nativeRva"] and int(row["nativeRva"], 16) != int(rva, 16):
+                raise ValueError(f"Method index disagrees with {rel} at {token}")
+        bodies.update(recovered)
+    bindings = native_bindings(pe, registration, bodies)
 
     # Native ranges: merge contiguous .pdata fragments until the next known
     # method entry (script.json addresses act as barriers).
@@ -127,8 +246,9 @@ def main():
     script_names = {}
     for entry in script.get("ScriptMethod", []):
         name = entry.get("Name", "")
-        if _addr(entry) and "SkillManager" in name:
+        if _addr(entry) and name.startswith(("EFT.SkillManager", "EFT.BaseSkill$$", "EFT.Mastering$$")):
             script_names.setdefault(_addr(entry), []).append(name)
+    boundaries = sorted(barriers | set(pe.starts))
     fragment = {begin: (end, unwind) for begin, end, unwind in pe.ranges}
     wanted_rvas = sorted({int(rva, 16) for rva, _ in bodies.values()})
     ranges = []
@@ -136,11 +256,9 @@ def main():
     for rva in wanted_rvas:
         va = pe.base + rva
         if va not in fragment:
-            # Shared tiny stubs (e.g. the empty-body RET at 0x6C2000) may lack
-            # a .pdata entry; bound them at the next fragment or +0x100.
-            later = [begin for begin in fragment if begin > va]
-            end = min(later) if later else va + 0x100
-            end = min(end, va + 0x100)
+            # Leaf methods without unwind entries stop at the next registered
+            # address. Keep trailing alignment bytes within this bound.
+            end = min(boundaries[bisect_right(boundaries, va)], va + 0x100)
             ranges.append((va, end, va))
             range_by_rva[rva] = va
             continue
@@ -150,6 +268,12 @@ def main():
         ranges.append((va, end, unwind))
         range_by_rva[rva] = va
 
+    helpers = {0x661B80: "isinst", 0x898720: "Approximately", 0x10C3790: "ItemTemplate.get_StringId"}
+    for rva in helpers:
+        region = pe.function(pe.base + rva)
+        if not region or region[0] != pe.base + rva:
+            raise ValueError(f"Missing helper range {rva:#x}")
+        ranges.append(region)
     decoded, _, _helper = decode(pe, ranges, DECODE_ROOT, ICED)
     instructions_by_va = {row["address"]: row["instructions"] for row in decoded}
 
@@ -161,6 +285,8 @@ def main():
         row = by_original.get(token)
         if row is None:
             raise ValueError(f"{token}: absent from unrecovered-methods index")
+        rel = row["primarySourcePath"]
+        content = sources[rel]
         declaring = row["declaringType"]
         dotted = declaring.replace("/", ".")
         # Generic instantiations in dump.cs carry type-parameter lists; the
@@ -187,11 +313,13 @@ def main():
         method_index = (int(token, 16) & 0xFFFFFF) - 1
         method_name = _script_method_name(script_names.get(rva, []), declaring) or _method_name(content, token)
         va = range_by_rva[rva]
+        if not instructions_by_va.get(va):
+            raise ValueError(f"Missing decoded instructions for {token}")
         native_methods.append({
             "originalToken": token,
             "nativeRva": "0x%X" % rva,
             "va": f"0x{va:X}",
-            "instructions": instructions_by_va.get(va, []),
+            "instructions": instructions_by_va[va],
         })
         recovery_methods.append({
             "originalToken": token,
@@ -200,75 +328,66 @@ def main():
             "declaringType": declaring,
             "typeDefinitionIndex": type_index,
             "method": method_name,
-            "sourceFile": SOURCE_REL,
+            "sourceFile": rel,
             "body": body,
             "nativeRva": "0x%X" % rva,
-            "status": "managed-verified",
+            "status": "native-reviewed",
         })
 
     manager_index = next((m["typeDefinitionIndex"] for m in recovery_methods if m["declaringType"] == "EFT.SkillManager"), None)
     if manager_index != 7383:
         raise ValueError(f"EFT.SkillManager TypeDefIndex {manager_index} disagrees with member ledger (7383)")
     native_report = {
-        "schemaVersion": 1,
-        "scope": "Native instruction evidence for the recovered SkillManager slice in src/Assembly-CSharp/EFT/SkillManager.cs. "
-                 "Ranges span merged contiguous .pdata fragments up to the next registered method entry; "
-                 "the shared empty-body address 0x6C2000 retains its full fragment (leading RET plus padding/other tiny bodies).",
+        "schemaVersion": 2,
+        "scope": "Static Iced disassembly of selected module and generic entries. Contiguous .pdata fragments are "
+                 "merged up to registered entries. Leaf ranges can include trailing padding.",
         "binary": fingerprint(BINARY),
         "metadataAtRest": fingerprint(METADATA),
         "registration": fingerprint(REGISTRATION),
         "tool": fingerprint(Path(__file__)),
         "decoder": fingerprint(ICED),
+        "dump": fingerprint(DUMP_CS),
+        "script": fingerprint(SCRIPT_JSON),
+        "bindings": bindings,
+        "progression": progression_evidence(pe, registration, script, type_indices, instructions_by_va),
+        "helpers": [{"rva": hex(r), "name": name, "instructions": instructions_by_va[pe.base + r]} for r, name in helpers.items()],
         "methods": native_methods,
     }
     recovery_report = {
-        "schemaVersion": 1,
+        "schemaVersion": 2,
         "assembly": "Assembly-CSharp",
-        "status": "managed-verified",
-        "scope": f"{len(recovery_methods)} recovered bodies in EFT/SkillManager.cs: the Buff family "
-                 "(FloatBuff/ProbabilityBuff/GainBuff/LossBuff/BooleanBuff, obsolete Buff<T>), the SkillAction family "
-                 "(SkillAction, SkillAction<T>, SkillDependency<T>), SkillManager interface accessors, bonus/perk setters, "
-                 "event accessors, and compiler-generated <>c/display-class lambdas that do not depend on the deferred Settings chain.",
+        "status": "native-reviewed",
+        "scope": f"{len(recovery_methods)} bodies covering buffs, actions, dependencies, health predicates, "
+                 "skill and mastery progression, lookup, configuration, event handling and synchronization.",
         "binary": fingerprint(BINARY),
         "nativeEvidence": None,
         "proofTool": fingerprint(Path(__file__)),
-        "sourceFile": "src/Assembly-CSharp/EFT/SkillManager.cs",
-        "sourceSha256": hashlib.sha256(SOURCE.read_bytes()).hexdigest(),
+        "sources": [fingerprint(SOURCE_ROOT / rel) for rel in SOURCES],
         "managerTypeDefinitionIndex": manager_index,
         "methods": recovery_methods,
-        "verification": {
-            "project": "tools/verify-skillmanager/VerifySkillManager.csproj",
-            "checks": 217,
-            "configurations": ["Release", "Debug"],
-            "note": "Actual selected source compiles unchanged against recording fixtures; recovered bodies execute in the focused harness. "
-                    "Settings-dependent lambdas (DisplayClass140 b__0-b__4, DisplayClass188 b__7, <CreatePractical>b__188_0/_1) and the "
-                    "SkillDependency public constructor are compile-checked only because the Settings getter body remains deferred.",
-        },
+        "reviewNotes": [
+            "The Mastering constructor forwards actions to the BaseSkill constructor before initializing group state.",
+            "The singleton method slot resolves to GlobalConfiguration, whose +0x18 field is SkillsSettings. "
+            "The dependency callback evaluates the condition before refreshing the rate even for nonpositive and NaN results.",
+            "BaseSkill.Level wraps ClampCurrent and virtual slot 6. MagDrillsLevel and insurance use the inlined getter. "
+            "Type.BaseType uses slot 154. Skill lifecycle calls use slots 12 (SetCurrent), 13 (refresh), 14 (level change) and 15 (unsubscribe).",
+            "SetCurrent compares input before clamping. An experience handler can change the level before the silent comparison. "
+            "StartClientMode unsubscribes actions. Terminate also drains manager subscription callbacks first.",
+            "MasterNewWeapon installs the filtered action, then the two notification subscriptions, then adds to the dictionary "
+            "before publishing the creation event. ApplyChanges updates matching skills and groups only.",
+            "Float power and approximation helper identities are cross-checked against inspect_renderstack_ultimate_bloom_dependencies.py "
+            "and inspect_renderstack_color_grading_dependencies.py.",
+        ],
         "deferredBodies": [
-            {"token": "0x0600BE33", "member": "EFT.SkillManager/SkillAction::Factor", "nativeRva": "0x926490",
-             "reason": "Reads SkillProgressRate/WeaponSkillProgressRate through the unresolved global-settings type slot at VA 0x187302178; intermediate holder types are not yet bound."},
-            {"token": "0x0600BDEA", "member": "EFT.SkillManager::get_Settings", "nativeRva": "0x923250",
-             "reason": "Same unresolved settings chain (type slot VA 0x187302178) as SkillAction.Factor."},
-            {"token": "0x0600BE3F", "member": "EFT.SkillManager/SkillDependency`1::.ctor", "nativeRva": "0x390D9F0",
-             "reason": "Public constructor overwrites FactorValue with Settings.SkillProgressRate through the same unresolved chain."},
-            {"token": "0x0600BE46", "member": "EFT.SkillManager/SkillDependency`1/<>c__DisplayClass4_0::<.ctor>b__0", "nativeRva": "0x3586230",
-             "reason": "Handler assigns FactorValue from Settings.SkillProgressRate through the same unresolved chain."},
-            {"token": "0x0600BE51", "member": "EFT.SkillManager/<\u003E\u003Ec::<CreatePhysical>b__140_5", "nativeRva": "0x9267B0",
-             "reason": "castclass target type is held in unresolved class slot VA 0x1872CDFE0."},
-            {"token": "0x0600BE54", "member": "EFT.SkillManager/<\u003E\u003Ec::<CreatePhysical>b__140_9", "nativeRva": "0x926810",
-             "reason": "castclass target type is held in unresolved class slot VA 0x1872CDFD8."},
-            {"token": "0x0600BE55", "member": "EFT.SkillManager/<\u003E\u003Ec::<CreatePhysical>b__140_10", "nativeRva": "0x926860",
-             "reason": "castclass target type is held in unresolved class slot VA 0x1872CDFD0."},
+            {"sourceFile": rel, "token": normalize(token), "nativeRva": rva}
+            for rel, source in sources.items()
+            for token, rva in re.findall(r"UNRECOVERED IL2CPP BODY dummyToken=\w+ token=(\w+) RVA=(\w+)", source)
         ],
         "limitations": [
-            "No original native/client code executes; managed harness results cover the recovered bodies against recording fixtures only.",
-            "MagDrillsLevel calls original protected BaseSkill.ClampCurrent/GetLevelForValue; the verifier fixture exposes recording equivalents. "
-            "The metadata visibility discrepancy is retained as an open fidelity note.",
-            "Settings-chain bodies listed under deferredBodies remain explicit UNRECOVERED markers in source.",
-            "Slice-2 SkillManager bodies (constructors, CreateCombat/CreateMental/CreatePhysical/CreatePractical, weapon-buff getters, "
-            "mastering progression, Init/StartClientMode/Terminate/ApplyChanges and related helpers) remain unrecovered.",
-            "The shipped global-metadata.dat currently differs from the plaintext identity frozen in the registration evidence, "
-            "so type/method indices are bound through the frozen generated indexes and dump.cs TypeDefIndex values instead of a metadata re-read.",
+            "Static inspection only. No game or external library code was executed.",
+            "Only selected registered generic instantiations were disassembled. Shared bodies do not establish every specialization.",
+            "Type and member names come from the local dump and frozen generated indexes. The at-rest metadata differs from the "
+            "original registration snapshot. Method addresses were verified against the matching binary.",
         ],
     }
     OUT_NATIVE.write_text(json.dumps(native_report, indent=1) + "\n", encoding="utf-8")

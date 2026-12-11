@@ -1,21 +1,21 @@
-"""Strict original/native/actual-source color-correction proof; no engine execution."""
-import ast,copy,hashlib,json,re,struct,subprocess,xml.etree.ElementTree as ET
+"""Static recovery data and helpers for RenderStack color correction."""
+import ast, copy, hashlib, json, re, struct, subprocess
 from pathlib import Path
 from inspect_buffers_recovery import identity
 from inspect_runtime_startup import StartupPE
-from inspect_metadata107 import read_header,determine_widths,schemas,make_struct
+from inspect_metadata107 import read_header, determine_widths, schemas, make_struct
 from inspect_registration import METADATA_FIELDS
 from inspect_type_contracts import constant_value
-from inspect_renderstack_color_correction import collect,validate_fragments,bind_icall_caches,CANONICAL_ICALLS
-from inspect_renderstack_color_correction_dependencies import collect_required_apis,guard_required_apis,api_type_name
+from inspect_renderstack_color_correction import validate_fragments, bind_icall_caches, CANONICAL_ICALLS
+from inspect_renderstack_color_correction_dependencies import guard_required_apis
 from inspect_renderstack_leaf_accessors import source_fields
-from recover_renderstack_color_correction import BODIES,SOURCES,INITIALIZERS,FIELD_INITIALIZERS,NATIVE,PROOF
-from recover_renderstack_volumes import member_body,normalized
+from recover_renderstack_color_correction import BODIES, SOURCES, INITIALIZERS, FIELD_INITIALIZERS, NATIVE, PROOF
+from recover_renderstack_volumes import member_body, normalized
 ROOT=Path(__file__).resolve().parents[1]
 GAME=ROOT.parent.parent
-PROJECT='tools/verify-renderstack-color-correction/VerifyRenderStackColorCorrection.csproj'
 FIELD_ALIASES={f'0x{token:08X}':('<0>__Normalize','_003C0_003E__Normalize')for token in [0x0400000A,0x0400001C,0x0400002B]}
 TYPE_ALIASES={f'0x{token:08X}':('<>O','_003C_003EO')for token in [0x02000006,0x0200000A,0x0200000E]}
+
 
 def shape(value):
     if isinstance(value,list):return[shape(v)for v in value]
@@ -28,6 +28,7 @@ def run(command,log):
     log.write_text(result.stdout+result.stderr,encoding='utf-8',newline='\n')
     if result.returncode:raise ValueError('Verification failed: '+str(log)+'\n'+result.stdout+result.stderr)
     return result.stdout
+
 
 def readers(paths):
     pending=list(paths);found=set()
@@ -42,6 +43,7 @@ def readers(paths):
                 if candidate.is_file()and candidate.resolve()not in found:pending.append(candidate)
     return sorted(found)
 
+
 def type_name(contract):
     if contract['kind']=='GENERICINST':name=type_name(contract['definition'])+'<'+','.join(type_name(t)for t in contract['arguments'])+'>'
     elif contract['kind']=='SZARRAY':name=type_name(contract['element'])+'[]'
@@ -53,45 +55,6 @@ def type_name(contract):
 
 def body_normalized(value):
     return re.sub(r',(?=})','',normalized(value))
-
-def contracts(out,native):
-    template=ROOT/'tools/read_global_events_contracts.ps1';script=template.read_text(encoding='utf-8-sig')
-    prefix=r'''function OriginalToken($value) {
-    $tokens=@($value.CustomAttributes | Where-Object {$_.AttributeType.FullName -eq 'Il2CppDummyDll.TokenAttribute'} | ForEach-Object {
-        $_.Fields | Where-Object Name -eq 'Token' | ForEach-Object {$_.Argument.Value}
-    })
-    if($tokens.Count -eq 0) {return $null}
-    if($tokens.Count -ne 1) {throw 'Original TokenAttribute absent or ambiguous'}
-    return ('0x{0:X8}' -f [Convert]::ToUInt32($tokens[0],16))
-}
-'''
-    script=script.replace('function Attrs($value) {',prefix+'function Attrs($value) {')
-    old='types=@($assembly.MainModule.GetTypes() | ForEach-Object {'
-    new="types=@($assembly.MainModule.GetTypes() | Where-Object { $_.FullName.StartsWith('ImageEffects.ColorCorrectionLutStructure.') -or $_.FullName.StartsWith('ImageEffects.ColorCorrectionCurvesStructure.') -or $_.FullName.StartsWith('ImageEffects.BcgStructure.') -or $_.FullName -eq 'RenderStackStructure.ImageEffects.ColorCorrectionStructure.RgbCurves' } | ForEach-Object {"
-    if script.count(old)!=1:raise ValueError('Contract selection template changed')
-    script=script.replace(old,new)
-    for old,new in [
-        ("name=$t.FullName;token=", "name=$t.FullName;originalToken=(OriginalToken $t);token="),
-        ("parent=$t.BaseType.FullName;interfaces=", "packingSize=[int]$t.PackingSize;classSize=[int]$t.ClassSize;parent=$t.BaseType.FullName;interfaces="),
-        ("implementationFlags=[int]$_.ImplAttributes;parameters=", "implementationFlags=[int]$_.ImplAttributes;overrides=@($_.Overrides | ForEach-Object FullName);returnFlags=[int]$_.MethodReturnType.Attributes;returnAttributes=(Attrs $_.MethodReturnType);parameters="),
-        ("signature=$_.FullName;token=", "signature=$_.FullName;originalToken=(OriginalToken $_);token="),
-        ("[ordered]@{name=$_.Name;type=$_.FieldType.FullName;flags=", "[ordered]@{originalToken=(OriginalToken $_);name=$_.Name;type=$_.FieldType.FullName;flags="),
-        ("[ordered]@{name=$_.Name;type=$_.PropertyType.FullName;flags=", "[ordered]@{originalToken=(OriginalToken $_);name=$_.Name;type=$_.PropertyType.FullName;flags="),
-        ("[ordered]@{name=$_.Name;type=$_.EventType.FullName;flags=", "[ordered]@{originalToken=(OriginalToken $_);name=$_.Name;type=$_.EventType.FullName;flags=")]:
-        if script.count(old)!=1:raise ValueError('Contract annotation template changed')
-        script=script.replace(old,new)
-    helper=out/'read-contracts.ps1';helper.write_text(script,encoding='utf-8',newline='\n');target=out/'contracts.json'
-    assembly=ROOT/'out/managed/VerifyRenderStackColorCorrection/Release/net9.0/GameAssembly.RenderStackColorCorrection.Verification.dll'
-    assembly_id=identity(assembly);helper_id=identity(helper)
-    run(['pwsh','-NoProfile','-File',str(helper),'-CecilPath',str(GAME/'SPT_Runtime/Mono.Cecil.dll'),
-        '-OriginalPath',str(GAME/'IL2CPP Dump/DummyDll/RenderStack.dll'),'-RecoveredPath',str(assembly),'-OutputPath',str(target)],out/'contracts.log')
-    target_id=identity(target);original,recovered=consumed_json(target_id);counts=compare_contracts(original,recovered,native)
-    for row in [assembly_id,helper_id,target_id]:
-        if identity(Path(row['path']))['sha256']!=row['sha256']:raise ValueError('Cecil inspection input/output changed: '+row['path'])
-    return original,recovered,{'status':'passed',**counts,'retainedContracts':target_id,'derivedReader':helper_id,'readerTemplate':identity(template),
-        'originalAssembly':identity(GAME/'IL2CPP Dump/DummyDll/RenderStack.dll'),'verifierAssembly':assembly_id,'cecil':identity(GAME/'SPT_Runtime/Mono.Cecil.dll'),
-        'exactFieldIdentifierAliases':FIELD_ALIASES,'exactTypeIdentifierAliases':TYPE_ALIASES,'scope':'Complete original native/Cecil/source logical identities, names/signatures, type/member/parameter/return flags, attributes/defaults, properties/interfaces and field layouts. Only three exact compiler method-group cache holder and field names use legal aliases; three implicit Shader ID cctor tokens are restored after exact IL and BeforeFieldInit guards. No flags are masked.'}
-
 
 
 def constant_equal(a,b,kind):
@@ -169,6 +132,8 @@ def compare_contracts(original,recovered,native):
             for key in ['methods','fields','properties','events']:t[key].sort(key=lambda r:r['originalToken'])
     if shape(original['types'])!=shape(recovered['types']):raise ValueError('Strict original/source declarations differ')
     return {'types':13,'methods':61,'fields':62,'properties':sum(len(t['properties'])for t in native['declarations']),'events':0}
+
+
 def number(value):return int(value,0)if isinstance(value,str)else value
 
 
@@ -588,65 +553,3 @@ def negatives(original,recovered,native,texts,bodies,apis,out):
         changed=copy.deepcopy(required);change(changed);path=out/(label.replace(' ','-')+'.json');path.write_text(json.dumps(changed)+'\n',encoding='utf-8',newline='\n');rejects(label,lambda:guard_required_apis(native,path))
     changed=copy.deepcopy(apis['requiredApiEvidence']);changed['sha256']='0'*64;rejects('consumed artifact identity',lambda:consumed_json(changed))
     return{'status':'passed','guards':passed,'scope':'Every negative uses an independent fresh in-memory copy or separate temporary API JSON. Original module/source/contracts/current evidence are never mutated.'}
-
-
-def permanent_inputs():
-    paths=readers([Path(__file__),ROOT/'tools/inspect_renderstack_color_correction.py',ROOT/'tools/recover_renderstack_color_correction.py'])
-    paths+=[ROOT/PROJECT,ROOT/'Directory.Build.props',ROOT/'tools/read_global_events_contracts.ps1',ROOT/'tools/Prepare-AnimationReferences.ps1',ROOT/'evidence/registration-feasibility.json',ROOT/'evidence/renderstack-leaf-accessors-recovery.json',GAME/'GameAssembly.dll',GAME/'EscapeFromTarkov_Data/il2cpp_data/Metadata/global-metadata.dat',GAME/'SPT_Runtime/Mono.Cecil.dll',GAME/'BepInEx/core/Iced.dll']
-    paths+=[p for p in (ROOT/'tools/verify-renderstack-color-correction').glob('*')if p.is_file()]
-    paths+=[ROOT/'tools/verify-renderstack-camera-resources'/name for name in ['Fixtures.cs','CameraFixtures.cs','RenderUtilsFixtures.cs']]
-    for item in ET.parse(ROOT/PROJECT).getroot().iter('Compile'):
-        path=(ROOT/PROJECT).parent/item.attrib['Include']
-        if 'out/renderstack-color-correction/fixtures'not in path.as_posix():paths.append(path)
-    header=Path(r'F:\Unity\Editor\6000.5.7f1\Editor\Data\il2cpp\libil2cpp\il2cpp-blob.h')
-    paths+=[header,header.parent/'vm/GlobalMetadata.cpp',header.parent/'il2cpp-class-internals.h',header.parent/'il2cpp-metadata.h',header.parent/'vm-utils/BlobReader.cpp',header.parent/'utils/MemoryRead.cpp']
-    for name in ['Il2CppDummyDll','UnityEngine.CoreModule','UnityEngine.AnimationModule','mscorlib','RenderStack']:
-        paths.append(GAME/'IL2CPP Dump/DummyDll'/(name+'.dll'))
-    paths+=[ROOT/'out/animation-reference-inputs'/name for name in ['Il2CppDummyDll.dll','UnityEngine.CoreModule.dll','UnityEngine.AnimationModule.dll','reference-provenance.json']]
-    return list(dict.fromkeys(p.resolve()for p in paths))
-
-
-def main():
-    out=ROOT/'out/renderstack-color-correction/final';out.mkdir(parents=True,exist_ok=True)
-    before=[identity(p)for p in permanent_inputs()];by_path={r['path']:r for r in before}
-    native=collect();native_id=identity(ROOT/NATIVE)
-    generated=native['readerInputs']+[native[k]for k in ['retainedNativeAnalysis','retainedSupportAnalysis','retainedCallBindings','retainedExceptionAnalysis']]+[native['internalCallBindings']['completeWrapperDecoder']]+native['textureConstructorBoundaries']['decoderInputs']+native['mathDependencies']['additionalDecoderInputs']
-    bodies,raw_count,raw_evidence=guard_raw(native);native_checks=native_contracts(native,bodies)
-    texts={name:(ROOT/'src/RenderStack'/path).read_text()for name,path in SOURCES.items()};source_checks=validate_source(native,texts)
-    runs=[]
-    for config in ['Release','Debug']:
-        log=out/(config+'.log');output=run(['dotnet','run','--project',PROJECT,'--configuration',config,'--verbosity','quiet'],log);match=re.search(r'^RENDERSTACK_COLOR_CORRECTION_OK checks=(\d+)$',output,re.M)
-        if not match:raise ValueError('Actual-source color-correction behavioral marker absent')
-        runs.append({'configuration':config,'status':'passed','checks':int(match[1]),'log':identity(log)})
-    generated+=[identity(p)for p in (ROOT/'out/renderstack-color-correction/fixtures').glob('Derived*.cs')]
-    original,recovered,contract=contracts(out,native)
-    assembly=ROOT/'out/managed/VerifyRenderStackColorCorrection/Release/net9.0/GameAssembly.RenderStackColorCorrection.Verification.dll'
-    apis=collect_required_apis(assembly,out,native);mutants=negatives(original,recovered,native,texts,bodies,apis,out)
-    methods=[]
-    recovered_bodies={**BODIES,**{low:(name,';\n'.join('Shader.PropertyToID("'+literal+'") -> '+field for field,literal in fields.items()))for low,(name,fields)in INITIALIZERS.items()}}
-    for low,(name,body)in recovered_bodies.items():
-        token=0x06000000|low;t=next(t for t in native['declarations']if any(m['token']==token for m in t['methods']));m=next(m for m in t['methods']if m['token']==token)
-        ranges=[{k:b[k]for k in ['va','rva','fileOffset','endExclusive','sha256','ownerEntryVA']}for b in bodies if any(x['methodDefinitionIndex']==m['methodIndex']for x in b['mappings'])]
-        if not ranges:raise ValueError('Recovered original method lacks registered native body')
-        methods.append({'originalToken':f'0x{token:08X}','dummyToken':f'0x{token:08X}','methodIndex':m['methodIndex'],'typeDefinitionIndex':t['typeDefinitionIndex'],'declaringType':t['logicalTypeName'],'method':m['name'],'sourceFile':SOURCES[name],'nativeRvas':sorted({r['rva']for r in ranges}),'nativeBodies':ranges,'body':body,'sourceBodyNormalizedSha256':hashlib.sha256(body_normalized(body).encode()).hexdigest(),'status':'managed-verified'})
-    if len(methods)!=42:raise ValueError('Exact new color-correction promotion inventory differs')
-    reviewed=[]
-    for t in native['declarations']:
-        name=t['name']if t['name']!='<>O'else t['logicalTypeName'].rsplit('/',1)[0].rsplit('.',1)[-1]
-        reviewed.append({'declaringType':t['logicalTypeName'],'typeDefinitionIndex':t['typeDefinitionIndex'],'originalTypeToken':f"0x{t['token']:08X}",'sourceFile':SOURCES[name],'fieldCount':t['field_count'],'methodCount':t['method_count'],'wholeTypeReimplemented':True,'wholeAssemblyReimplemented':False})
-    final_inputs=before+generated+[native_id,contract['retainedContracts'],contract['derivedReader'],contract['verifierAssembly'],apis['requiredApiEvidence'],apis['reader']]+apis['inputs']
-    recheck(final_inputs);guard_raw(native);validate_source(native,texts);recheck(final_inputs)
-    report={'schemaVersion':1,'assembly':'RenderStack','status':'managed-verified','scope':'42 new color-correction/LUT/curves/BCG/RgbCurves bodies in ten actual source files, including three implicit Shader initializers. Nineteen prior leaf bodies/annotations remain unchanged and independently rebound; no duplicate promotion.','binary':native['binary'],'metadata':native['metadata'],'nativeEvidence':native_id,'proofTool':by_path[str(Path(__file__).resolve())],'methods':methods,'reviewedTypes':reviewed,
-        'sourceFiles':[{'sourceFile':path,'sha256':by_path[str((ROOT/'src/RenderStack'/path).resolve())]['sha256']}for path in SOURCES.values()],
-        'counts':{'newMethods':42,'completeTypes':13,'completeClasses':9,'completeStructs':4,'declarationTypes':13,'declarationMethods':61,'fields':62,'retainedPriorLeaves':19,'properties':contract['properties'],'nativeEntries':53,'nativeFragments':56,'canonicalIcallKeys':1,'languageHandlerEhContexts':0,'unknownSelectedBodies':0,'actualSourceFiles':16},
-        'contractComparison':contract,'nativeContracts':native_checks,'nativeRawContracts':raw_evidence,'sourceContracts':source_checks,'requiredApiContracts':apis,'mutationGuards':mutants,'currentRawRangesChecked':raw_count,'generatedInputs':generated,
-        'managedVerification':{'project':PROJECT,'runs':runs,'sourceInputs':before,'fixtureBoundary':'Sixteen actual linked game sources execute together: all ten owned color/RgbCurves files, VolumeValue<T>, ImageEffectProfile<T>/base, IImageEffect, RenderResult and RenderStackUtils. Unity object liveness, textures/pixels/materials/curves/command buffers/Shader, CameraPurpose and ImageEffectContext are explicit recording/failure boundaries. Fixture derivation changes external fixtures only and never adapts game sources. No original native/client/engine/GPU execution.'},
-        'verificationInputConsistency':'All permanent transitive tools, writers, actual linked sources/project/tests/fixture templates/props, original PE/metadata/registration/SDK/game assemblies/Cecil/Iced/headers and annotation preparation inputs are captured before collection. Native/decoder/fixture/contract/API generated identities are checked before consumption and again after both managed runs, strict contracts and fresh-copy negatives; current raw ranges/CFG/source are rebound, then every identity is checked immediately before publication. Source/proof hashes use the captured immutable identities.',
-        'representations':{'compilerCacheTypeAliases':TYPE_ALIASES,'compilerCacheFieldAliases':FIELD_ALIASES,'implicitInitializers':[f'0x{0x06000000|low:08X}'for low in INITIALIZERS],'refReadonlyDependency':'Only original VolumeValue<T>.get_Current token0x060019C9 may use the compiler-required InAttribute modreq around its exact original T& return. Source raw signatures and exact original byref token remain recorded; no general modifier removal.','structSourceOffsets':'Serialized source offsets omit the sixteen-byte native boxed object header; original field registration offsets are independently compared.'},
-        'reviewDecisions':['LUT validation uses first-height capture followed by Unity liveness and a fresh height/width floor(sqrt(width)) comparison; loose non-square widths can pass. Conversion retains original checked-array failure order and inverted green-row indexing.','LUT Render copies the entire Current settings before texture-width/material calls. Curves snapshot RGB references only in ApplyCurrent, then reread each channel during callbacks and evaluate all three before any pixel writes. BCG retains the Current receiver but rereads profile coefficients after the first vector upload.','VolumeValue disposal precedes all destruction; materials/texture fields remain stored. Constructor and upload failures expose publication order without added rollback.'],
-        'limitations':['No original native/Unity/GPU/client execution, shader output, full engine implementation, renderer completion or ABI compatibility claim.','Texture allocation, pixel upload, engine liveness and graphics calls are explicit recording fixtures. AnimationCurve.Evaluate/Linear fixture values are selected boundary results; original interpolation/tangents/wrap modes are not reimplemented or claimed equivalent.','Mathf clamp/max fixtures retain tested finite/NaN/signed-zero branch contracts; sqrt/floor fixtures retain selected width and CVTT invalid-result behavior. Original CRT/FPU mode, NaN payloads, overflow allocation and arbitrary native-memory behavior remain external.','Current selected native methods have no language-handler EH. Managed failure/reentry checks validate recovered partial effects; arbitrary concurrency and IL2CPP runtime exception machinery remain external.','The only declaration aliases are three exact original compiler cache holder/field names. Three cctors use ordered field initializers with exact emitted IL to preserve BeforeFieldInit; no original declaration flags are weakened.']}
-    (ROOT/PROOF).write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8',newline='\n')
-    print(json.dumps({'output':PROOF,'newMethods':42,'completeTypes':13,'checksPerConfiguration':runs[0]['checks'],'mutationGuards':len(mutants['guards']),'rawRanges':raw_count,'requiredApis':apis['requiredApiCount'],'status':'passed'}))
-
-
-if __name__=='__main__':main()

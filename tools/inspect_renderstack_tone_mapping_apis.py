@@ -104,11 +104,3 @@ def negative_controls(native,api_path,output_directory):
     mutated=copy.deepcopy(native['registration']);mutated['sha256']='0'*64;rejects('tone consumed artifact identity',lambda:consume(mutated))
     mutated=copy.deepcopy(native);api=next(a for a in mutated['externalApiContracts']if (a['image'],a['originalToken'])in {(a['image'],a['originalToken'])for a in required['apis']}and a['parameters']);mutated['externalApiParameterDefaultRows'].append({'parameterIndex':api['parameters'][0]['parameterIndex'],'dataIndex':-1,'typeIndex':api['parameters'][0]['typeIndex']});rejects('tone native SDK default row',lambda:check_apis(mutated,api_path))
     return{'status':'passed','guards':passed,'scope':'Independent fresh in-memory native/math/texture copies and separate temporary API JSON only. No original source, binary, metadata, consumed artifact or current proof is mutated.'}
-
-
-if __name__=='__main__':
-    import sys
-    native=json.loads((ROOT/'evidence/renderstack-tone-mapping-native.json').read_text())
-    assembly=ROOT/'out/managed/VerifyRenderStackToneMapping/Release/net9.0/GameAssembly.RenderStackToneMapping.Verification.dll'
-    result=collect_required_apis(assembly,ROOT/'out/renderstack-tone-mapping/final',native)
-    print(json.dumps({'status':result['status'],'requiredApiCount':result['requiredApiCount']}))

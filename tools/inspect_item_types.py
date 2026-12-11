@@ -1,18 +1,11 @@
-"""Recover inventory template/component contracts and bounded managed behavior.
-
-Only original metadata/native bytes are inspected. The reconstructed managed
-libraries and verifier are built; the game, Unity editor and original methods
-are never executed by this tool.
-"""
+"""Collect original declarations and native disassembly for inventory item types."""
 from __future__ import annotations
 
 import hashlib
 import json
 from pathlib import Path
 import re
-import shutil
 import struct
-import subprocess
 
 from inspect_assembly_graph import assembly_identity, generic_parameters, describe_type
 from inspect_registration import fingerprint
@@ -22,42 +15,6 @@ from inspect_type_contracts import Contracts
 
 NAMES = ("ItemTemplate.Types", "ItemComponent.Types")
 REVIEWED_BINARY = "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3"
-
-CECIL = r'''
-param([string]$CecilPath,[string]$DummyDirectory,[string]$ManagedDirectory,[string]$OutputPath)
-$ErrorActionPreference = 'Stop'
-Add-Type -LiteralPath $CecilPath
-$result = foreach($name in @('ItemTemplate.Types','ItemComponent.Types')) {
-    foreach($source in @('original-dummy','reconstructed-managed')) {
-        $directory = if($source -eq 'original-dummy'){$DummyDirectory}else{$ManagedDirectory}
-        $a = [Mono.Cecil.AssemblyDefinition]::ReadAssembly((Join-Path $directory ($name+'.dll')))
-        try {
-            [pscustomobject]@{
-                name=$name; source=$source; identity=$a.Name.FullName
-                references=@($a.MainModule.AssemblyReferences | ForEach-Object FullName)
-                types=@($a.MainModule.GetTypes() | ForEach-Object {
-                    $t=$_
-                    [pscustomobject]@{
-                        name=$t.FullName; flags=[int]$t.Attributes
-                        parent=$t.BaseType.FullName
-                        interfaces=@($t.Interfaces | ForEach-Object {$_.InterfaceType.FullName})
-                        genericParameters=@($t.GenericParameters | ForEach-Object {
-                            [pscustomobject]@{name=$_.Name;flags=[int]$_.Attributes;constraints=@($_.Constraints | ForEach-Object {$_.ConstraintType.FullName})}
-                        })
-                        fields=@($t.Fields | ForEach-Object {[pscustomobject]@{name=$_.Name;type=$_.FieldType.FullName;flags=[int]$_.Attributes}})
-                        properties=@($t.Properties | ForEach-Object {[pscustomobject]@{name=$_.Name;type=$_.PropertyType.FullName;get=$_.GetMethod.FullName;set=$_.SetMethod.FullName}})
-                        methods=@($t.Methods | ForEach-Object {
-                            [pscustomobject]@{signature=$_.FullName;flags=[int]$_.Attributes;implementationFlags=[int]$_.ImplAttributes;body=@($_.Body.Instructions | ForEach-Object ToString)}
-                        })
-                    }
-                })
-            }
-        }finally{$a.Dispose()}
-    }
-}
-$result | ConvertTo-Json -Depth 18 | Set-Content -LiteralPath $OutputPath -Encoding utf8
-'''
-
 
 def bounded_contracts(inspected, registration, names):
     """Decode these images without assuming every generic mapping has a body.
@@ -162,89 +119,15 @@ def main():
         bodies.append({"va":f"0x{begin:X}","rva":f"0x{begin-pe.base:X}","endExclusive":f"0x{end:X}",
                        "fileOffset":offset,"bytes":len(data),"bytesHex":data.hex(),"sha256":hashlib.sha256(data).hexdigest()})
 
-    verification = subprocess.run(["dotnet","run","--project",str(root/"tools/verify-item-types/VerifyItemTypes.csproj"),"--configuration","Release"],
-                                  capture_output=True,text=True,timeout=60)
-    log=out/"managed-verification.log"
-    log.write_text(verification.stdout+verification.stderr,encoding="utf-8")
-    marker=re.search(r"^ITEM_TYPES_MANAGED_OK checks=(\d+)$",verification.stdout,re.M)
-    if verification.returncode or not marker:
-        raise ValueError("inventory managed checks failed")
-    snapshots=out/"managed"
-    snapshots.mkdir(exist_ok=True)
-    for name in NAMES:
-        shutil.copy2(root/f"out/managed/{name}/Release/netstandard2.1/{name}.dll",snapshots/f"{name}.dll")
-    cecil_helper=out/"read-contracts.ps1"
-    cecil_helper.write_text(CECIL,encoding="utf-8")
-    cecil=game/"SPT_Runtime/Mono.Cecil.dll"
-    contract_path=out/"managed-contracts.json"
-    read=subprocess.run([shutil.which("pwsh"),"-NoProfile","-File",str(cecil_helper),"-CecilPath",str(cecil),
-                         "-DummyDirectory",str(game/"IL2CPP Dump/DummyDll"),"-ManagedDirectory",str(snapshots),
-                         "-OutputPath",str(contract_path)],capture_output=True,text=True,timeout=30)
-    if read.returncode:raise ValueError(read.stderr)
-    records=json.loads(contract_path.read_text(encoding="utf-8-sig"))
-    comparison=[]
-    for name in NAMES:
-        original=next(r for r in records if r["name"]==name and r["source"]=="original-dummy")
-        recovered=next(r for r in records if r["name"]==name and r["source"]=="reconstructed-managed")
-        def structural(record):
-            result=json.loads(json.dumps(record["types"]))
-            for row in result:
-                for method in row["methods"]:method.pop("body")
-            return result
-        if structural(original)!=structural(recovered):
-            raise ValueError(f"compiled declaration contract differs from reference for {name}; inspect {contract_path}")
-        comparison.append({"assembly":name,"typeDefinitions":len(original["types"]),
-            "methodDefinitions":sum(len(t["methods"]) for t in original["types"]),
-            "typeFlagsParentsInterfacesGenericConstraintsFieldsPropertiesAndMethodSignatures":"matched"})
-
-    source_files=[]
-    for name in NAMES:
-        source_root=root/"src"/name
-        if not (source_root/f"{name}.csproj").exists():source_root=root/"managed"/name
-        source_files.extend(sorted(source_root.rglob("*.cs")))
-        source_files.append(source_root/f"{name}.csproj")
-    source_files.extend([root/"Directory.Build.props",root/"tools/verify-item-types/VerifyItemTypes.csproj",root/"tools/verify-item-types/Program.cs"])
-    report={"schemaVersion":1,"recordedClientDate":"2026-12-08","timeZone":"America/New_York",
-        "scope":"Managed inventory component/template code recovery for human readers and mod authors; no game build or runtime qualification.",
-        "evidenceKind":"Ordinary offline metadata/native/Cecil inspection and reconstructed managed execution; not REA Evidence.",
-        "nativeBinary":fingerprint(binary),"metadata":fingerprint(metadata),"registration":fingerprint(registration_path),
-        "readerInputs":[fingerprint(Path(__file__)),fingerprint(Path(__file__).with_name("inspect_assembly_graph.py")),
-            fingerprint(Path(__file__).with_name("inspect_type_contracts.py")),fingerprint(Path(__file__).with_name("inspect_metadata107.py")),
-            fingerprint(Path(__file__).with_name("inspect_registration.py")),fingerprint(Path(__file__).with_name("inspect_runtime_startup.py")),
-            fingerprint(kind_header),fingerprint(iced),fingerprint(cecil)],
-        "originalAssemblies":selected,"nativeBodies":bodies,
-        "behaviorRecovery":[
-            {"member":"EFT.InventoryLogic.ReadonlyItemComponent<TItemTemplate>.Serialized.get","originalMethodIndex":getter["methodIndex"],
-             "originalToken":f"0x{getter['token']:08X}","source":"return true;","nativeBytes":"B001C3",
-             "basis":"MOV AL,1; RET. The reference and fully shared generic registrations select this same body.","status":"managed-verified"},
-            {"member":"EFT.InventoryLogic.ReadonlyItemComponent<TItemTemplate>..ctor(TItemTemplate template)",
-             "originalMethodIndex":constructor["methodIndex"],"originalToken":f"0x{constructor['token']:08X}","source":"Template = template;",
-             "basis":"Reference specialization stores RDX at object+0x10 and performs an optional GC write barrier. Fully shared specialization obtains the generic argument size, copies its representation and assigns the declared field through the generic field helper.",
-             "consequences":["Null reference templates are retained without validation.","Reference templates preserve object identity.",
-                 "Interface-only generic constraint admits struct templates; they are copied by value.","The getter returns true independently of template value."],"status":"managed-verified"}],
-        "managedVerification":{"status":"passed","command":"dotnet run --project tools/verify-item-types/VerifyItemTypes.csproj --configuration Release",
-            "exitCode":verification.returncode,"checks":int(marker.group(1)),"log":fingerprint(log),"compiledDeclarationComparison":comparison,
-            "snapshots":[fingerprint(snapshots/f"{name}.dll") for name in NAMES],
-            "checksCovered":["reference identity and mutation visibility","null reference template accepted","struct/default struct copying with embedded reference", "true getter via both item interfaces", "unsealed class/non-overridable original getter", "public readonly field", "exact invariant interface-only generic constraints", "invalid generic argument rejected", "empty template marker and interface inheritance/property signatures", "typed/nongeneric container downstream implementation"],
-            "fixtureBoundary":"Toggle/relative/container implementations exist only inside the verifier as interface-usage fixtures; they are not recovered game bodies.",
-            "frameworkSubstitution":"Original core references are mscorlib. Managed projects use netstandard2.1, with ItemComponent.Types referencing the reconstructed ItemTemplate.Types project. Core framework implementations remain dependencies."},
-        "coverage":[{"assembly":"ItemTemplate.Types","originalTypes":4,"originalMethods":2,"authoredInterfaces":1,"authoredConcreteMethods":0,
-                     "compilerTypes":2,"compilerConstructors":2,"generatedModule":True,"unrecoveredConcreteBodies":0},
-                    {"assembly":"ItemComponent.Types","originalTypes":10,"originalMethods":11,"authoredInterfaces":6,"authoredClasses":1,
-                     "abstractInterfaceMethods":7,"authoredConcreteMethods":2,"compilerTypes":2,"compilerConstructors":2,
-                     "generatedModule":True,"unrecoveredConcreteBodies":0}],
-        "sourceInputs":[fingerprint(p) for p in source_files],
-        "retainedDetails":{"nativeInstructions":fingerprint(details),"decoderHelper":fingerprint(helper),
-                           "originalAndManagedContracts":fingerprint(contract_path),"contractReader":fingerprint(cecil_helper)},
-        "executionBoundary":{"originalGameExecuted":False,"originalNativeMethodsCalled":False,"unityEditorLaunched":False,
-                             "nativeGameBuildRun":False,"reconstructedManagedSourceExecuted":True,"originalInputsModified":False},
-        "limitations":["Native control flow is inspected, not executed. Managed tests validate reconstructed source behavior against the stated native interpretation.",
-                       "Compiler-owned module/embedded/ref-safety patterns are emitted by C# 11; their original physical source files remain unknown.",
-                       "Generic definition native-size placeholders are not closed-instance layout promises.",
-                       "The scope is these two original assemblies; implementations of their interfaces elsewhere in the client remain separate recovery work."]}
-    destination=root/"evidence/item-types-recovery.json"
-    destination.write_text(json.dumps(report,indent=2)+"\n",encoding="utf-8")
-    print(json.dumps({"output":str(destination),"managedChecks":int(marker.group(1)),"declarationComparisons":comparison},indent=2))
+    report = {
+        "declarations": selected,
+        "bodies": bodies,
+        "disassembly": decoded,
+    }
+    destination = out / "native-selection.json"
+    destination.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+    print(destination)
 
 
-if __name__=="__main__":main()
+if __name__ == "__main__":
+    main()

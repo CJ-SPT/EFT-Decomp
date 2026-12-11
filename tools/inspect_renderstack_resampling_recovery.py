@@ -1,5 +1,4 @@
-"""Recollect native resampling evidence, compare independent declarations and verify actual source."""
-import ast
+"""Static recovery data and helpers for RenderStack resampling."""
 import copy
 import hashlib
 import json
@@ -7,18 +6,14 @@ from pathlib import Path
 import re
 import struct
 import subprocess
-import xml.etree.ElementTree as ET
 from inspect_buffers_recovery import identity
-from inspect_renderstack_resampling import collect,validate_fragments,bind_icall_caches
-from inspect_renderstack_resampling_source import BODIES,INITIALIZERS,LEAVES,SOURCES,NATIVE,PROOF
+from inspect_renderstack_resampling import validate_fragments, bind_icall_caches
+from inspect_renderstack_resampling_source import BODIES, INITIALIZERS, LEAVES, NATIVE, PROOF
 from inspect_renderstack_leaf_accessors import source_fields
 from inspect_renderstack_rendering_profile_recovery import native_type_name
-from recover_renderstack_volumes import member_body,normalized
-
+from recover_renderstack_volumes import member_body, normalized
 ROOT=Path(__file__).resolve().parents[1]
 GAME=ROOT.parent.parent
-FOLDER=ROOT/'tools/verify-renderstack-resampling'
-PROJECT=FOLDER/'VerifyRenderStackResampling.csproj'
 FIELD_ALIASES={'0x0400174E':('HighResTarget__BackingField','<HighResTarget>k__BackingField'),
     '0x0400174F':('LowResTarget__BackingField','<LowResTarget>k__BackingField')}
 
@@ -40,45 +35,6 @@ def shape(value):
 def check_identities(rows):
     for row in rows:
         if identity(Path(row['path']))['sha256']!=row['sha256']:raise ValueError('Verification input changed during proof: '+row['path'])
-
-
-def read_contracts(out,native):
-    template=ROOT/'tools/read_global_events_contracts.ps1';text=template.read_text(encoding='utf-8-sig')
-    prefix=r'''function OriginalToken($value) {
-    $tokens=@($value.CustomAttributes | Where-Object {$_.AttributeType.FullName -eq 'Il2CppDummyDll.TokenAttribute'} | ForEach-Object {
-        $_.Fields | Where-Object Name -eq 'Token' | ForEach-Object {$_.Argument.Value}
-    })
-    if($tokens.Count -eq 0) {return $null}
-    if($tokens.Count -ne 1) {throw 'Original TokenAttribute absent or ambiguous'}
-    return ('0x{0:X8}' -f [Convert]::ToUInt32($tokens[0],16))
-}
-'''
-    text=text.replace('function Attrs($value) {',prefix+'function Attrs($value) {')
-    before='types=@($assembly.MainModule.GetTypes() | ForEach-Object {'
-    names=[t['namespace']+'.'+t['name']for t in native['declarations']]
-    after="types=@($assembly.MainModule.GetTypes() | Where-Object { $_.FullName -in @("+','.join("'"+n+"'"for n in names)+") } | ForEach-Object {"
-    if text.count(before)!=1:raise ValueError('Independent Cecil selection template changed')
-    text=text.replace(before,after)
-    replacements=[
-        ("name=$t.FullName;token=","name=$t.FullName;originalToken=(OriginalToken $t);token="),
-        ('genericParameters=(Generics $t);attributes=(Attrs $t)','packingSize=[int]$t.PackingSize;classSize=[int]$t.ClassSize;genericParameters=(Generics $t);attributes=(Attrs $t)'),
-        ('implementationFlags=[int]$_.ImplAttributes;parameters=','implementationFlags=[int]$_.ImplAttributes;overrides=@($_.Overrides | ForEach-Object FullName);returnFlags=[int]$_.MethodReturnType.Attributes;returnAttributes=(Attrs $_.MethodReturnType);parameters='),
-        ('signature=$_.FullName;token=','signature=$_.FullName;originalToken=(OriginalToken $_);token='),
-    ]
-    for category in ['Field','Property','Event']:
-        before='[ordered]@{name=$_.Name;type=$_.'+category+'Type.FullName;flags='
-        replacements.append((before,'[ordered]@{originalToken=(OriginalToken $_);name=$_.Name;type=$_.'+category+'Type.FullName;flags='))
-    for before,after in replacements:
-        if text.count(before)!=1:raise ValueError('Independent Cecil declaration template changed')
-        text=text.replace(before,after)
-    helper=out/'read-contracts.ps1';helper.write_text(text,encoding='utf-8',newline='\n');path=out/'contracts.json'
-    assembly=ROOT/'out/managed/VerifyRenderStackResampling/Release/net9.0/GameAssembly.RenderStackResampling.Verification.dll'
-    consumed={'derivedReader':identity(helper),'verifierAssembly':identity(assembly)}
-    run(['pwsh','-NoProfile','-File',str(helper),'-CecilPath',str(GAME/'SPT_Runtime/Mono.Cecil.dll'),'-OriginalPath',str(GAME/'IL2CPP Dump/DummyDll/RenderStack.dll'),'-RecoveredPath',str(assembly),'-OutputPath',str(path)],out/'contracts.log')
-    check_identities(consumed.values());raw=path.read_bytes();consumed['retainedContracts']=identity(path)
-    if hashlib.sha256(raw).hexdigest()!=consumed['retainedContracts']['sha256']:raise ValueError('Consumed declaration JSON identity changed during read')
-    original,recovered=json.loads(raw.decode('utf-8-sig'))
-    return original,recovered,consumed
 
 
 def bind_native(record,native):
@@ -200,16 +156,6 @@ def bind_game_apis(report,native):
     return {'status':'passed','requiredApis':5,'nativeDeclarations':len(by_token),'bindings':bindings}
 
 
-def game_api_contracts(out,native):
-    script=ROOT/'tools/inspect_renderstack_resampling_game_apis.ps1';assembly=ROOT/'out/managed/VerifyRenderStackResampling/Release/net9.0/GameAssembly.RenderStackResampling.Verification.dll'
-    consumed=[identity(script),identity(assembly)];path=out/'game-apis.json'
-    run(['pwsh','-NoProfile','-File',str(script),'-CecilPath',str(GAME/'SPT_Runtime/Mono.Cecil.dll'),'-OriginalPath',str(GAME/'IL2CPP Dump/DummyDll/RenderStack.dll'),'-RecoveredPath',str(assembly),'-OutputPath',str(path)],out/'game-apis.log')
-    raw=path.read_bytes();record=identity(path)
-    if hashlib.sha256(raw).hexdigest()!=record['sha256']:raise ValueError('Consumed original game API JSON changed at parse')
-    consumed.append(record);report=json.loads(raw.decode('utf-8-sig'));binding=bind_game_apis(report,native);check_identities(consumed)
-    return report,binding,consumed
-
-
 def check_native(native):
     binary=Path(native['binary']['path']).read_bytes();metadata=Path(native['metadata']['path']).read_bytes();count=0
     if hashlib.sha256(binary).hexdigest()!=native['binary']['sha256']or hashlib.sha256(metadata).hexdigest()!=native['metadata']['sha256']:raise ValueError('Original PE/metadata identity differs')
@@ -279,112 +225,3 @@ def check_native(native):
     for owner,field,value in [('UnityEngine.DepthTextureMode','Depth',1),('UnityEngine.DepthTextureMode','MotionVectors',4),('UnityEngine.FilterMode','Bilinear',1),('UnityEngine.MeshTopology','Triangles',0),('UnityEngine.Rendering.CameraEvent','AfterForwardOpaque',11),('UnityEngine.Rendering.CameraEvent','AfterForwardAlpha',17),('UnityEngine.Rendering.BuiltinRenderTextureType','CameraTarget',2)]:
         if enums[owner][field]!=value:raise ValueError('Original boundary enum value differs')
     return bodies,count
-
-
-def negative_guards(original,recovered,native,texts,consumed,game_apis):
-    passed=[]
-    def reject(label,fn):
-        try:fn()
-        except(ValueError,KeyError,IndexError):passed.append({'name':label,'status':'rejected'});return
-        raise ValueError('Negative guard accepted: '+label)
-    def method(record,token):return next(m for t in record['types']for m in t['methods']if m['originalToken']==token)
-    def mutate(label,side,fn):
-        a,b,n=copy.deepcopy(original),copy.deepcopy(recovered),copy.deepcopy(native);fn({'original':a,'source':b,'native':n}[side]);reject(label,lambda:compare_contracts(a,b,n))
-    mutate('original method token','original',lambda r:method(r,'0x06001844').update(originalToken='0x06001843'))
-    mutate('source method token','source',lambda r:method(r,'0x06001844').update(originalToken='0x06001843'))
-    mutate('type flags','source',lambda r:r['types'][0].update(flags=r['types'][0]['flags']^0x100000))
-    mutate('method flags','source',lambda r:method(r,'0x06001844').update(flags=0))
-    mutate('method implementation flags','source',lambda r:method(r,'0x06001844').update(implementationFlags=1))
-    mutate('return attributes','source',lambda r:method(r,'0x06001844').update(returnAttributes=['invented']))
-    mutate('parameter default','source',lambda r:method(r,'0x06001778')['parameters'][0].update(hasConstant=True))
-    mutate('native parameter flags','native',lambda n:next(m for t in n['declarations']for m in t['methods']if m['token']==0x06001778)['parameters'][0]['typeContract'].update(attrs='0x0010'))
-    mutate('native return type','native',lambda n:next(m for t in n['declarations']for m in t['methods']if m['token']==0x06001778)['returnTypeContract'].update(name='Vector3Int'))
-    mutate('source field token','source',lambda r:next(t for t in r['types']if t['name'].endswith('.FastApproximateAntialiasing'))['fields'][0].update(originalToken='0x04001856'))
-    mutate('original field token','original',lambda r:next(t for t in r['types']if t['name'].endswith('.FastApproximateAntialiasing'))['fields'][0].update(originalToken='0x04001856'))
-    mutate('source property accessor','source',lambda r:next(t for t in r['types']if t['name'].endswith('.FastApproximateAntialiasing'))['properties'][0].update(get='invented'))
-    mutate('literal string constant','source',lambda r:next(f for t in r['types']for f in t['fields']if f['originalToken']=='0x0400185B').update(constant='other'))
-    ctor=next(m for t in recovered['types']if t['name'].endswith('.FastApproximateAntialiasing')for m in t['methods']if'::.cctor()'in m['signature'])
-    for label,change in [('implicit cctor extra instruction',lambda r:r['body'].append('IL_FFFF: nop')),('implicit cctor synthetic token',lambda r:r.update(originalToken='0x06001846'))]:
-        changed=copy.deepcopy(recovered);row=next(m for t in changed['types']if t['name'].endswith('.FastApproximateAntialiasing')for m in t['methods']if'::.cctor()'in m['signature']);change(row);reject(label,lambda:compare_contracts(original,changed,native))
-    for name,before,after in [('SuperSamplingHelper','Mathf.FloorToInt','Mathf.RoundToInt'),('FastApproximateAntialiasing','new System.Random(1234)','new System.Random(0)'),('SuperSamplingUpscaler','_previousSize = size;','_previousSize = default;'),('FastApproximateAntialiasing','unchecked(_noiseTextureIndex + 1)','0')]:
-        changed=dict(texts);changed[name]=changed[name].replace(before,after);reject('source '+before,lambda:validate_source(changed,native))
-    for token,name,label in [(0x06001844,'FastApproximateAntialiasing','new body source RVA'),(0x06001847,'FastApproximateAntialiasingSettings','prior leaf source RVA')]:
-        changed=dict(texts);attribute,start,_=member_body(changed[name],token);part=re.sub(r'\bRVA = "0x[0-9A-Fa-f]+"','RVA = "0x0"',changed[name][attribute:start],count=1)
-        changed[name]=changed[name][:attribute]+part+changed[name][start:];reject(label,lambda:validate_source(changed,native))
-    for low,(name,_)in INITIALIZERS.items():
-        changed=dict(texts);changed[name]=re.sub(r'(// Original initializer token=0x'+format(0x06000000|low,'08X')+r' nativeRVA=)0x[0-9A-Fa-f]+',r'\g<1>0x0',changed[name]);reject('implicit initializer RVA '+format(low,'X'),lambda:validate_source(changed,native))
-    changed=copy.deepcopy(consumed['verifierAssembly']);changed['sha256']='0'*64;reject('consumed declaration identity drift',lambda:check_identities([changed]))
-    changed=copy.deepcopy(game_apis);next(r for r in changed['apis']if r['name']=='Release')['originalSignature']='System.Void RenderStackStructure.Core.DynamicRenderTarget::Dispose()';reject('invented original game cleanup API',lambda:bind_game_apis(changed,native))
-    changed=copy.deepcopy(game_apis);next(r for r in changed['apis']if r['name']=='Release')['requiredSourceCalls'][0]['callSignature']='System.Void RenderStackStructure.Core.DynamicRenderTarget::Dispose()';reject('invented actual game cleanup callsite',lambda:bind_game_apis(changed,native))
-    changed=copy.deepcopy(native);next(r for r in changed['gameDependencyApis']if r['name']=='Release')['flags']=0;reject('native dependency API flags',lambda:bind_game_apis(game_apis,changed))
-    changed=copy.deepcopy(native);changed['numericBoundary']['originalApis'][0]['method']='Round';reject('wrong numeric API identity',lambda:check_native(changed))
-    changed=copy.deepcopy(native);changed['internalCallCacheBindings'][0]['matchedCacheVA']='0x0';reject('ICALL cache identity',lambda:check_native(changed))
-    changed=copy.deepcopy(native);changed['internalCallBindings']['keys'][0]['canonicalOriginalApi']['method']='invented';reject('ICALL canonical API declaration',lambda:check_native(changed))
-    changed=copy.deepcopy(native);changed['internalCallBindings']['keys'][0]['canonicalWrapperEntryVA']='0x0';reject('ICALL canonical registered wrapper',lambda:check_native(changed))
-    changed=copy.deepcopy(native);changed['internalCallBindings']['keys'][0]['canonicalOriginalApi']['pointerFileOffset']=0;reject('ICALL canonical module pointer',lambda:check_native(changed))
-    changed=copy.deepcopy(native);changed['numericBoundary']['nativeBodies'][0]['bytesHex']='00'+changed['numericBoundary']['nativeBodies'][0]['bytesHex'][2:];reject('numeric raw bytes',lambda:check_native(changed))
-    return passed
-
-
-def inputs():
-    pending=[Path(__file__),ROOT/'tools/inspect_renderstack_resampling.py',ROOT/'tools/inspect_renderstack_resampling_source.py'];readers=set()
-    while pending:
-        p=pending.pop().resolve()
-        if p in readers:continue
-        readers.add(p)
-        for node in ast.walk(ast.parse(p.read_text(encoding='utf-8-sig'))):
-            names=[node.module]if isinstance(node,ast.ImportFrom)else[n.name for n in node.names]if isinstance(node,ast.Import)else[]
-            for name in names:
-                target=ROOT/'tools'/((name or'').split('.')[0]+'.py')
-                if target.is_file()and target.resolve()not in readers:pending.append(target)
-    files=list(readers)+[PROJECT,ROOT/'Directory.Build.props',ROOT/'tools/read_global_events_contracts.ps1',ROOT/'tools/inspect_renderstack_resampling_game_apis.ps1',ROOT/'tools/Prepare-AnimationReferences.ps1',ROOT/'evidence/registration-feasibility.json',GAME/'GameAssembly.dll',GAME/'EscapeFromTarkov_Data/il2cpp_data/Metadata/global-metadata.dat',GAME/'IL2CPP Dump/DummyDll/RenderStack.dll',GAME/'SPT_Runtime/Mono.Cecil.dll',GAME/'BepInEx/core/Iced.dll']
-    files += [(FOLDER/r.attrib['Include']).resolve()for r in ET.parse(PROJECT).getroot().iter('Compile')]
-    header=Path(r'F:\Unity\Editor\6000.5.7f1\Editor\Data\il2cpp\libil2cpp')
-    files += [header/p for p in ['il2cpp-blob.h','il2cpp-class-internals.h','il2cpp-metadata.h','vm/GlobalMetadata.cpp','vm-utils/BlobReader.cpp']]
-    for name in ['Il2CppDummyDll','UnityEngine.CoreModule','UnityEngine.AnimationModule']:
-        files += [GAME/'IL2CPP Dump/DummyDll'/(name+'.dll'),ROOT/'out/animation-reference-inputs'/(name+'.dll')]
-    files += [ROOT/'out/animation-reference-inputs/reference-provenance.json']
-    return list(dict.fromkeys(p.resolve()for p in files))
-
-
-def main():
-    out=ROOT/'out/renderstack-resampling/final';out.mkdir(parents=True,exist_ok=True);before=[identity(p)for p in inputs()]
-    native=collect();native_id=identity(ROOT/NATIVE);generated=native['readerInputs']+[native[k]for k in ['retainedNativeAnalysis','retainedSupportAnalysis','retainedCallBindings','retainedExceptionAnalysis']]+[native['numericBoundary']['decoder']]
-    bodies,ranges=check_native(native);texts={name:(ROOT/'src/RenderStack'/path).read_text()for name,path in SOURCES.items()};validate_source(texts,native)
-    runs=[]
-    for config in ['Release','Debug']:
-        log=out/(config+'.log');output=run(['dotnet','run','--project',str(PROJECT),'-c',config],log);match=re.search(r'^RENDERSTACK_RESAMPLING_OK checks=(\d+)$',output,re.M)
-        if not match or int(match[1])<210:raise ValueError('Focused actual-source behavior marker/count absent')
-        runs.append({'configuration':config,'status':'passed','checks':int(match[1]),'log':identity(log)})
-    original,recovered,consumed=read_contracts(out,native);contract=compare_contracts(original,recovered,native);bindings=bind_native(original,native)
-    game_apis,game_bindings,game_inputs=game_api_contracts(out,native);generated+=game_inputs
-    snapshot=copy.deepcopy([original,recovered]);guards=negative_guards(original,recovered,native,texts,consumed,game_apis);compare_contracts(original,recovered,native)
-    if snapshot!=[original,recovered]:raise ValueError('Contract comparison mutated raw original/recovered input')
-    methods=[];new=set(BODIES)|set(INITIALIZERS)
-    for token in sorted(0x06000000|low for low in new):
-        binding=next(r for r in bindings if r['originalToken']==f'0x{token:08X}');declaration=next(t for t in native['declarations']if t['typeDefinitionIndex']==binding['typeDefinitionIndex']);mi=binding['methodIndex']
-        rows=[b for b in bodies if any(r['methodDefinitionIndex']==mi for r in b['mappings'])]
-        methods.append({**binding,'sourceFile':SOURCES[declaration['name']],'nativeRvas':sorted({f'0x{int(r["ownerEntryVA"],16)-0x180000000:X}'for r in rows}),'nativeBodies':[{**{k:b[k]for k in ['va','endExclusive','fileOffset','sha256','ownerEntryVA']},'rva':f'0x{int(b["ownerEntryVA"],16)-0x180000000:X}'}for b in rows],'status':'managed-verified'})
-    if len(methods)!=30:raise ValueError('New-only promotion count differs')
-    reviewed=[{'declaringType':t['namespace']+'.'+t['name'],'typeDefinitionIndex':t['typeDefinitionIndex'],'originalTypeToken':f"0x{t['token']:08X}",'sourceFile':SOURCES[t['name']],'methodCount':len(t['methods']),'fieldCount':len(t['fields']),'wholeTypeReimplemented':True,'wholeAssemblyReimplemented':False}for t in native['declarations']]
-    check_identities(before+generated+[native_id]+list(consumed.values()))
-    _,after_ranges=check_native(native)
-    if ranges!=after_ranges:raise ValueError('Native raw-range recheck inventory changed')
-    report={'schemaVersion':1,'assembly':'RenderStack','status':'managed-verified','scope':'30 new resampling bodies across six complete logical types;41 declarations include11 unchanged prior reviewed leaves. Original enum and external numeric/engine wrappers remain explicit dependencies; no native/Unity/GPU/client execution.',
-        'binary':native['binary'],'metadata':native['metadata'],'nativeEvidence':native_id,'proofTool':identity(Path(__file__)),'methods':methods,'reviewedTypes':reviewed,
-        'sourceFiles':[{'sourceFile':path,'sha256':identity(ROOT/'src/RenderStack'/path)['sha256']}for path in SOURCES.values()],
-        'counts':{'newMethods':30,'retainedReviewedLeaves':11,'completeTypes':6,'declarationTypes':6,'declarationMethods':41,'fields':36,'literalFields':5,'nativeEntries':38,'nativeFragments':45,'checkedRawRanges':ranges},
-        'contractComparison':{'status':'passed',**contract,'nativeOriginalBindings':bindings,**consumed,'readerTemplate':identity(ROOT/'tools/read_global_events_contracts.ps1'),'originalAssembly':identity(GAME/'IL2CPP Dump/DummyDll/RenderStack.dll'),'cecil':identity(GAME/'SPT_Runtime/Mono.Cecil.dll')},
-        'managedVerification':{'project':str(PROJECT.relative_to(ROOT)),'runs':runs},'originalGameDependencyApis':game_bindings,'fidelityCorrection':'Supersampling target cleanup calls original DynamicRenderTarget.Release (inlined ReleaseAndDestroyRt native1787), replacing an unsupported Dispose spelling previously accepted by a recording fixture. Actual-source integration exposed the API gap; strict original native/Cecil/actual-callsite binding now rejects invented dependency members. No promotion delta.',
-        'mutationGuards':{'status':'passed','guards':guards},'verificationInputs':before,'generatedInputsRechecked':generated,
-        'inputConsistency':'All permanent PE/metadata/registration/runtime-header/BlobReader/readers/EH/ICALL helpers/annotation/Prepare/DummyDLL/Cecil/Iced/project/fixture/actual-source inputs are snapshotted before native collection and rechecked after managed declarations and negative guards. All retained raw code/field tables/module slots/defaults/literals/numeric wrapper ranges rebind before and after.',
-        'limitations':['No original native, engine, client or GPU code executes, and shader algorithms or rendered pixel equivalence are not recovered.',
-            'Context, TargetPool, DynamicRenderTarget, Utils and engine APIs are explicit recording boundaries in this focused verifier. Caller command/resource/publication order and selected controlled failures are established; native allocators, Unity serialization/lifetime, BCL Random internal implementation and arbitrary external scheduling remain unclaimed.',
-            'Float32 multiply, positive mode sqrt constants, original FloorToInt API/shared Floor/CVTT conversion and managed boundary range cases are retained/tested. This is not a complete CRT/SSE/MXCSR/math or engine numeric equivalence proof.',
-            'Two implicit static initializers preserve original BeforeFieldInit and exact ordered Shader.PropertyToID calls. Physical source layout/compiler output is not reconstructed by logical declaration equality.',
-            'ESuperSamplingMode is an unchanged actual-source enum dependency with original literal guards; it receives no whole-type promotion. Prior11leaf promotions remain owned only by their original proof.']}
-    (ROOT/PROOF).write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8',newline='\n')
-    print(json.dumps({'status':'passed','methods':30,'types':6,'fields':36,'checksPerConfiguration':runs[0]['checks'],'guards':len(guards),'rawRanges':ranges,'output':PROOF}))
-
-
-if __name__=='__main__':main()

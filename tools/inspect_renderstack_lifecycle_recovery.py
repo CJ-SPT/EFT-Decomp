@@ -1,4 +1,4 @@
-"""Rebind lifecycle native declarations, retained EH and actual managed behavior."""
+"""Static recovery data and helpers for RenderStack lifecycle."""
 import ast
 import copy
 import hashlib
@@ -8,13 +8,12 @@ import re
 import struct
 import subprocess
 from inspect_buffers_recovery import identity
-from inspect_renderstack_lifecycle import collect, validate_fragments, bind_icall_caches
+from inspect_renderstack_lifecycle import validate_fragments, bind_icall_caches
 from inspect_renderstack_leaf_accessors import source_fields
-from recover_renderstack_lifecycle import BODIES, SOURCES, NATIVE, PROOF
+from recover_renderstack_lifecycle import BODIES, NATIVE, PROOF
 from recover_renderstack_volumes import member_body, normalized
 ROOT=Path(__file__).resolve().parents[1]
 GAME=ROOT.parent.parent
-PROJECT='tools/verify-renderstack-lifecycle/VerifyRenderStackLifecycle.csproj'
 DEPENDENCIES=['RenderStackStructure/Core/EmptyPresenter.cs','RenderStackStructure/Core/IPresenter.cs','RenderStackStructure/Data/CameraInfo.cs','RenderStackStructure/Data/CameraType.cs']
 FIELD_ALIASES={'0x040018D6':('Changed','m_Changed')}
 
@@ -31,6 +30,7 @@ def run(command,log):
     if result.returncode:raise ValueError('Verification failed: '+str(log)+'\n'+result.stdout+result.stderr)
     return result.stdout
 
+
 def readers(paths):
     pending=list(paths);found=set()
     while pending:
@@ -44,6 +44,7 @@ def readers(paths):
                 if candidate.is_file()and candidate.resolve()not in found:pending.append(candidate)
     return sorted(found)
 
+
 def type_name(contract):
     if contract['kind']=='GENERICINST':name=type_name(contract['definition'])+'<'+','.join(type_name(t)for t in contract['arguments'])+'>'
     elif contract['kind']=='SZARRAY':name=type_name(contract['element'])+'[]'
@@ -51,41 +52,6 @@ def type_name(contract):
     elif 'name'in contract:name=(contract.get('namespace','')+'.'if contract.get('namespace')else '')+contract['name']
     else:raise ValueError('Unbound selected native type '+str(contract))
     return name+('&'if contract.get('byref')else '')
-
-def contracts(out,native):
-    template=ROOT/'tools/read_global_events_contracts.ps1';script=template.read_text(encoding='utf-8-sig')
-    prefix=r'''function OriginalToken($value) {
-    $tokens=@($value.CustomAttributes | Where-Object {$_.AttributeType.FullName -eq 'Il2CppDummyDll.TokenAttribute'} | ForEach-Object {
-        $_.Fields | Where-Object Name -eq 'Token' | ForEach-Object {$_.Argument.Value}
-    })
-    if($tokens.Count -ne 1) {throw 'Original TokenAttribute absent or ambiguous'}
-    return ('0x{0:X8}' -f [Convert]::ToUInt32($tokens[0],16))
-}
-'''
-    script=script.replace('function Attrs($value) {',prefix+'function Attrs($value) {')
-    old='types=@($assembly.MainModule.GetTypes() | ForEach-Object {'
-    new="types=@($assembly.MainModule.GetTypes() | Where-Object { $_.FullName -in @('RenderStackStructure.Core.RenderStackInstance','RenderStackStructure.Core.RenderStackBehavior','RenderStackStructure.Core.RenderStackSetup') } | ForEach-Object {"
-    if script.count(old)!=1:raise ValueError('Contract selection template changed')
-    script=script.replace(old,new)
-    for old,new in [
-        ("name=$t.FullName;token=", "name=$t.FullName;originalToken=(OriginalToken $t);token="),
-        ("parent=$t.BaseType.FullName;interfaces=", "packingSize=[int]$t.PackingSize;classSize=[int]$t.ClassSize;parent=$t.BaseType.FullName;interfaces="),
-        ("implementationFlags=[int]$_.ImplAttributes;parameters=", "implementationFlags=[int]$_.ImplAttributes;overrides=@($_.Overrides | ForEach-Object FullName);returnFlags=[int]$_.MethodReturnType.Attributes;returnAttributes=(Attrs $_.MethodReturnType);parameters="),
-        ("signature=$_.FullName;token=", "signature=$_.FullName;originalToken=(OriginalToken $_);token="),
-        ("[ordered]@{name=$_.Name;type=$_.FieldType.FullName;flags=", "[ordered]@{originalToken=(OriginalToken $_);name=$_.Name;type=$_.FieldType.FullName;flags="),
-        ("[ordered]@{name=$_.Name;type=$_.PropertyType.FullName;flags=", "[ordered]@{originalToken=(OriginalToken $_);name=$_.Name;type=$_.PropertyType.FullName;flags="),
-        ("[ordered]@{name=$_.Name;type=$_.EventType.FullName;flags=", "[ordered]@{originalToken=(OriginalToken $_);name=$_.Name;type=$_.EventType.FullName;flags=")]:
-        if script.count(old)!=1:raise ValueError('Contract annotation template changed')
-        script=script.replace(old,new)
-    helper=out/'read-contracts.ps1';helper.write_text(script,encoding='utf-8',newline='\n');target=out/'contracts.json'
-    assembly=ROOT/'out/managed/VerifyRenderStackLifecycle/Release/net9.0/GameAssembly.RenderStackLifecycle.Verification.dll'
-    run(['pwsh','-NoProfile','-File',str(helper),'-CecilPath',str(GAME/'SPT_Runtime/Mono.Cecil.dll'),
-        '-OriginalPath',str(GAME/'IL2CPP Dump/DummyDll/RenderStack.dll'),'-RecoveredPath',str(assembly),'-OutputPath',str(target)],out/'contracts.log')
-    original,recovered=json.loads(target.read_text(encoding='utf-8-sig'));counts=compare_contracts(original,recovered,native)
-    return original,recovered,{'status':'passed',**counts,'retainedContracts':identity(target),'derivedReader':identity(helper),'readerTemplate':identity(template),
-        'originalAssembly':identity(GAME/'IL2CPP Dump/DummyDll/RenderStack.dll'),'verifierAssembly':identity(assembly),'cecil':identity(GAME/'SPT_Runtime/Mono.Cecil.dll'),
-        'exactFieldIdentifierAliases':FIELD_ALIASES,
-        'scope':'Exact original type/method/field/property/event tokens bind native metadata owners, signatures, flags, generic constraints and field offsets. Only original compiler-generated Changed backing field0x040018D6 uses retained legal source name m_Changed to avoid collision with its event; its token, owner, type, flags, offset and CompilerGenerated blob stay exact. No parameter flag repairs or declaration weakening. All other nonnavigation attributes retain exact constructor/blob values. Physical compiler tokens and body IL are excluded from declaration equality.'}
 
 
 def range_guard(native):
@@ -311,64 +277,3 @@ def negatives(original,recovered,native,texts,bodies):
     rejects('missing reachable CFG instruction',lambda:validate_fragments(changed,{int(r['targetVA'],16)for r in native['externalTailTransfers']}))
     changed=copy.deepcopy(native);changed['ehNativeBodies'][0]['bytesHex']='00'+changed['ehNativeBodies'][0]['bytesHex'][2:];rejects('raw native range byte drift',lambda:range_guard(changed))
     return {'status':'passed','guards':passed,'scope':'Independent fresh in-memory copies; no source, native file or retained file mutation.'}
-
-
-def main():
-    out=ROOT/'out/renderstack-lifecycle/final';out.mkdir(parents=True,exist_ok=True)
-    inputs=readers([Path(__file__),ROOT/'tools/inspect_renderstack_lifecycle.py',ROOT/'tools/recover_renderstack_lifecycle.py'])
-    inputs+=[ROOT/PROJECT,ROOT/'Directory.Build.props',ROOT/'tools/read_global_events_contracts.ps1',ROOT/'tools/Prepare-AnimationReferences.ps1',
-        ROOT/'evidence/registration-feasibility.json',GAME/'GameAssembly.dll',GAME/'EscapeFromTarkov_Data/il2cpp_data/Metadata/global-metadata.dat',
-        GAME/'IL2CPP Dump/DummyDll/RenderStack.dll',GAME/'SPT_Runtime/Mono.Cecil.dll',GAME/'BepInEx/core/Iced.dll']
-    header=Path(r'F:\Unity\Editor\6000.5.7f1\Editor\Data\il2cpp\libil2cpp\il2cpp-blob.h')
-    inputs+=[header,header.parent/'vm/GlobalMetadata.cpp',header.parent/'vm/Runtime.cpp',header.parent/'il2cpp-class-internals.h',header.parent/'il2cpp-metadata.h']
-    inputs+=[ROOT/'src/RenderStack'/name for name in list(SOURCES.values())+DEPENDENCIES]
-    inputs+=[p for p in (ROOT/'tools/verify-renderstack-lifecycle').glob('*')if p.is_file()]
-    for name in ['Il2CppDummyDll','UnityEngine.CoreModule','UnityEngine.AnimationModule']:
-        inputs += [GAME/'IL2CPP Dump/DummyDll'/(name+'.dll'),ROOT/'out/animation-reference-inputs'/(name+'.dll')]
-    inputs+=[ROOT/'out/animation-reference-inputs/reference-provenance.json'];inputs=list(dict.fromkeys(p.resolve()for p in inputs));before=[identity(p)for p in inputs]
-    native=collect();native_id=identity(ROOT/NATIVE)
-    generated=native['readerInputs']+[native['retainedNativeAnalysis'],native['retainedSupportAnalysis'],native['retainedCallBindings']]
-    generated+=[r['decoderHelper']for r in native['ehRecords']]+[r['decoder']for r in native['noNormalReturnHelpers']]
-    bodies,support,raw_count=range_guard(native);native_checks=native_contracts(native,bodies)
-    texts={name:(ROOT/'src/RenderStack'/path).read_text()for name,path in SOURCES.items()};validate_source(native,texts)
-    runs=[]
-    for config in ['Release','Debug']:
-        log=out/(config+'.log');output=run(['dotnet','run','--project',PROJECT,'--configuration',config],log);match=re.search(r'^RENDERSTACK_LIFECYCLE_OK checks=(\d+)$',output,re.M)
-        if not match:raise ValueError('Actual-source lifecycle marker absent')
-        runs.append({'configuration':config,'status':'passed','checks':int(match[1]),'log':identity(log)})
-    original,recovered,contract=contracts(out,native);guards=negatives(original,recovered,native,texts,bodies)
-    methods=[]
-    for rid,(name,body)in BODIES.items():
-        token=0x06000000|rid;declaration=next(t for t in native['declarations']if any(m['token']==token for m in t['methods']));m=next(m for m in declaration['methods']if m['token']==token)
-        ranges=[{k:b[k]for k in ['va','rva','fileOffset','endExclusive','sha256','ownerEntryVA']}for b in bodies if any(mapping['methodDefinitionIndex']==m['methodIndex']for mapping in b['mappings'])]
-        if not ranges:raise ValueError('Native module/generic body binding absent')
-        methods.append({'originalToken':f'0x{token:08X}','dummyToken':f'0x{token:08X}','methodIndex':m['methodIndex'],'typeDefinitionIndex':declaration['typeDefinitionIndex'],
-            'declaringType':declaration['logicalTypeName'],'method':m['name'],'sourceFile':SOURCES[name],'nativeRvas':sorted({r['rva']for r in ranges}),'nativeBodies':ranges,
-            'body':body,'sourceBodyNormalizedSha256':hashlib.sha256(normalized(body).encode()).hexdigest(),'status':'managed-verified'})
-    if len(methods)!=33:raise ValueError('Recovery body count differs')
-    reviewed=[{'declaringType':t['logicalTypeName'],'typeDefinitionIndex':t['typeDefinitionIndex'],'originalTypeToken':f"0x{t['token']:08X}",'sourceFile':SOURCES[t['name']],
-        'fieldCount':t['field_count'],'methodCount':t['method_count'],'wholeTypeReimplemented':True,'wholeAssemblyReimplemented':False}for t in native['declarations']if t['token']in {0x020003C3,0x020003C4}]
-    for row in before+generated+[native_id,contract['retainedContracts'],contract['derivedReader'],contract['verifierAssembly']]:
-        if identity(Path(row['path']))['sha256']!=row['sha256']:raise ValueError('Input changed during lifecycle verification: '+row['path'])
-    range_guard(native)
-    report={'schemaVersion':1,'assembly':'RenderStack','status':'managed-verified',
-        'scope':'33 new instance/behavior/setup lifecycle bodies. Two complete concrete types; Setup prior Profile leaf and two abstract declarations preserved independently. No abstract/interface body promotion.',
-        'binary':native['binary'],'metadata':native['metadata'],'nativeEvidence':native_id,'proofTool':identity(Path(__file__)),
-        'methods':methods,'sourceFiles':[{'sourceFile':name,'sha256':identity(ROOT/'src/RenderStack'/name)['sha256']}for name in SOURCES.values()],
-        'reviewedTypes':reviewed,'counts':{'newMethods':33,'completeTypes':2,'declarationTypes':3,'declarationMethods':36,'fields':6,'properties':4,'events':1,
-            'genericRegistrations':4,'nativeEntries':33,'nativeFragments':58,'fh4Methods':3,'unknownSelectedConcreteBodies':0},
-        'contractComparison':contract,'nativeContracts':native_checks,'mutationGuards':guards,'currentRawRangesChecked':raw_count,'generatedInputs':generated,
-        'managedVerification':{'project':PROJECT,'runs':runs,'sourceInputs':before,
-            'fixtureBoundary':'Actual Instance, Behavior, Setup, EmptyPresenter, CameraInfo, CameraType and IPresenter sources execute. Root RenderStack/CameraRenderer and feature/effect identities, volume Register/Update, Unity scene enumeration, object liveness/base types and Debug.LogException are explicit recording/failure boundaries. No original native, engine, client or GPU code executes.'},
-        'verificationInputConsistency':'All permanent Python reader closure, sources/fixtures/project/props, original PE/metadata/registration/DummyDLL/Cecil/Iced/headers, annotation and contract/reference preparation inputs are hashed before collection and rechecked after Debug/Release, independent declarations and negative controls. Fresh decoder/retained analysis and original native/FH4/field/module/generic/usage/literal/enum/ICALL byte ranges are rebound before and after checks.',
-        'limitations':['No original native/client/GPU/engine execution or whole-runtime compatibility claim.',
-            'Root stack rendering, camera lookup/settings internals, volume algorithms and Unity scene discovery/logging/liveness remain explicit recording fixture boundaries; independent focused proofs recover other slices. This verifier establishes the lifecycle caller ordering, argument identities, publication and selected failure effects.',
-            'Managed exception catch/rethrow/finally follows original FH4 normal managed paths. IL2CPP native-thread-abort and foreign native exception machinery remain runtime boundaries; stack-holder and cleanup primitives are retained without executing them.',
-            'Actual host .NET delegate/Interlocked operations test observed reference-identity compare/exchange loops; arbitrary native/runtime scheduling and allocation failures are not equated.',
-            'The original compiler-generated event field Changed uses the prior legal source alias m_Changed, bound narrowly by token0x040018D6; every other declaration identifier, flag, default and attribute remains exact.',
-            'Setup remains abstract and its two abstract methods are retained. Whole-type claims cover Instance and Behavior only; its old Profile leaf is not duplicated among new promotions.']}
-    (ROOT/PROOF).write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8',newline='\n')
-    print(json.dumps({'output':PROOF,'newMethods':33,'completeTypes':2,'checksPerConfiguration':runs[0]['checks'],'mutationGuards':len(guards['guards']),'rawRanges':raw_count,'status':'passed'}))
-
-
-if __name__=='__main__':main()

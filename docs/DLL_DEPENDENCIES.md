@@ -23,6 +23,4 @@ An interop proxy can expose a different managed API and forwarding behavior. A s
 
 The **DLL references** solution folder links original dependency artifacts for inspection. It contains files, not generated source projects. Public upstream source links may help explain a dependency, while its active project dependency remains a DLL reference.
 
-The isolated RenderStack zone-geometry verifier uses existing Unity 6000.5.7f1 editor CoreModule and MathematicsModule implementations for pure managed math. `pwsh tools/verify_renderstack_math_references.ps1` rebuilds the Release verifier without executing it, checks the required types, members and value layouts against the matching client API DLLs, and records both sets of hashes. The workspace audit rebuilds and replays that comparison for this verifier only and rejects game projects that reach it through project dependencies. It does not authorize substituting those DLLs into game source projects or claim complete engine behavior equivalence. Refresh the proof after changing the verifier or its dependency inputs.
-
 The scope file includes provisional game support libraries whose ownership is not established. Its exceptions explain these choices and vendor forks. Refine those decisions from artifact evidence without renaming an original assembly or silently replacing a client-specific API.

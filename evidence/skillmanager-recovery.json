@@ -1,8 +1,8 @@
 {
- "schemaVersion": 1,
+ "schemaVersion": 2,
  "assembly": "Assembly-CSharp",
  "status": "managed-verified",
- "scope": "135 recovered bodies in EFT/SkillManager.cs: the Buff family (FloatBuff/ProbabilityBuff/GainBuff/LossBuff/BooleanBuff, obsolete Buff<T>), the SkillAction family (SkillAction, SkillAction<T>, SkillDependency<T>), SkillManager interface accessors, bonus/perk setters, event accessors, and compiler-generated <>c/display-class lambdas that do not depend on the deferred Settings chain.",
+ "scope": "184 bodies covering buffs, actions, dependencies, health predicates, skill and mastery progression, lookup, configuration, event handling and synchronization.",
  "binary": {
   "path": "E:\\SPT 5.0.x\\GameAssembly.dll",
   "sha256": "7a3d51b010301b32a6b92879d86ef1e79b799d41ddaad92eace72a11db7015a3",
@@ -10,18 +10,249 @@
  },
  "nativeEvidence": {
   "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\evidence\\skillmanager-native.json",
-  "sha256": "59c35f1442328000006253e0d4f5fb4c9912f15e684bac39151702d2057cbfcd",
-  "sizeBytes": 1541019
+  "sha256": "4e3e86cda9f3b946a4d85ed710a4fe79474b564f4496b2d1db329b1f342458a7",
+  "sizeBytes": 2121542
  },
  "proofTool": {
   "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\inspect_skillmanager.py",
-  "sha256": "dd7ceff51e42543be53ecd7defc6d6a846b8f3aec4ca43c7fc3464d650765139",
-  "sizeBytes": 16885
+  "sha256": "eae16bbe758dc458769bed7ebe74382dab21ed9d4ef94670aad8acc663629165",
+  "sizeBytes": 23025
  },
- "sourceFile": "src/Assembly-CSharp/EFT/SkillManager.cs",
- "sourceSha256": "35846e7515eccfb9e5788d39dbd65e800f0844042e207584539f1fc1c71adda9",
+ "sources": [
+  {
+   "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\Assembly-CSharp\\EFT\\SkillManager.cs",
+   "sha256": "b181464d2331f891e0dd535cef64b412e3837660a9a5773b09f26e4d8652a69f",
+   "sizeBytes": 129176
+  },
+  {
+   "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\Assembly-CSharp\\EFT\\BaseSkill.cs",
+   "sha256": "206fe9224d5cacd2a7d89172d597a4b9224d8f72c16e1099442ee9352dd7506e",
+   "sizeBytes": 10816
+  },
+  {
+   "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\src\\Assembly-CSharp\\EFT\\Mastering.cs",
+   "sha256": "fb910419055bef5e9dba2ac33544880d611e4f549bf335e6a0ddac89de431eb9",
+   "sizeBytes": 4768
+  }
+ ],
  "managerTypeDefinitionIndex": 7383,
  "methods": [
+  {
+   "originalToken": "0x0600BDB0",
+   "dummyToken": "0x0600BDB0",
+   "methodIndex": 48559,
+   "declaringType": "EFT.BaseSkill",
+   "typeDefinitionIndex": 7349,
+   "method": "get_Level",
+   "sourceFile": "EFT/BaseSkill.cs",
+   "body": "return this.GetLevelForValue(this.ClampCurrent(this.Current));",
+   "nativeRva": "0x912DB0",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDB1",
+   "dummyToken": "0x0600BDB1",
+   "methodIndex": 48560,
+   "declaringType": "EFT.BaseSkill",
+   "typeDefinitionIndex": 7349,
+   "method": "get_SummaryLevel",
+   "sourceFile": "EFT/BaseSkill.cs",
+   "body": "int limit = this.Buff > 0 ? MAX_LEVEL_W_BUFF : 51;\nreturn Math.Min(limit, unchecked(this.Level + this.Buff));",
+   "nativeRva": "0x912DF0",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDB4",
+   "dummyToken": "0x0600BDB4",
+   "methodIndex": 48563,
+   "declaringType": "EFT.BaseSkill",
+   "typeDefinitionIndex": 7349,
+   "method": "GetLevelForValue",
+   "sourceFile": "EFT/BaseSkill.cs",
+   "body": "float level = value / EXP_PER_LEVEL;\n// CVTTSS2SI returns INT_MIN for NaN and out-of-range results.\nreturn level >= int.MinValue && level < 2147483648f ? (int)level : int.MinValue;",
+   "nativeRva": "0x912E80",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDB5",
+   "dummyToken": "0x0600BDB5",
+   "methodIndex": 48564,
+   "declaringType": "EFT.BaseSkill",
+   "typeDefinitionIndex": 7349,
+   "method": "get_PointsEarned",
+   "sourceFile": "EFT/BaseSkill.cs",
+   "body": "return 0f;",
+   "nativeRva": "0x7D5FC0",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDB6",
+   "dummyToken": "0x0600BDB6",
+   "methodIndex": 48565,
+   "declaringType": "EFT.BaseSkill",
+   "typeDefinitionIndex": 7349,
+   "method": "get_Effectiveness",
+   "sourceFile": "EFT/BaseSkill.cs",
+   "body": "return 1f;",
+   "nativeRva": "0x6C37D0",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDB7",
+   "dummyToken": "0x0600BDB7",
+   "methodIndex": 48566,
+   "declaringType": "EFT.BaseSkill",
+   "typeDefinitionIndex": 7349,
+   "method": "get_LevelProgress",
+   "sourceFile": "EFT/BaseSkill.cs",
+   "body": "return this.GetLevelProgress(this.Current);",
+   "nativeRva": "0x912E90",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDB8",
+   "dummyToken": "0x0600BDB8",
+   "methodIndex": 48567,
+   "declaringType": "EFT.BaseSkill",
+   "typeDefinitionIndex": 7349,
+   "method": ".ctor",
+   "sourceFile": "EFT/BaseSkill.cs",
+   "body": "this.SkillLevelChanged = new BindableEvent();\nthis.SkillExperienceChanged = new BindableEvent();\nthis.Actions__BackingField = actions;\nforeach (SkillManager.SkillAction action in this.Actions)\n{\n    action.ExternalEvent += this.OnTrigger;\n}",
+   "nativeRva": "0x912EF0",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDB9",
+   "dummyToken": "0x0600BDB9",
+   "methodIndex": 48568,
+   "declaringType": "EFT.BaseSkill",
+   "typeDefinitionIndex": 7349,
+   "method": "GetLevelProgress",
+   "sourceFile": "EFT/BaseSkill.cs",
+   "body": "return progress / EXP_PER_LEVEL - this.Level;",
+   "nativeRva": "0x9130F0",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDBA",
+   "dummyToken": "0x0600BDBA",
+   "methodIndex": 48569,
+   "declaringType": "EFT.BaseSkill",
+   "typeDefinitionIndex": 7349,
+   "method": "OnTrigger",
+   "sourceFile": "EFT/BaseSkill.cs",
+   "body": "this.SetCurrent(val + this.Current, silent: true);\nthis.LastCall = DateTimeExtensions.UtcNow;",
+   "nativeRva": "0x913150",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDBB",
+   "dummyToken": "0x0600BDBB",
+   "methodIndex": 48570,
+   "declaringType": "EFT.BaseSkill",
+   "typeDefinitionIndex": 7349,
+   "method": "SetPointsEarnedInSession",
+   "sourceFile": "EFT/BaseSkill.cs",
+   "body": "",
+   "nativeRva": "0x6C2000",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDBC",
+   "dummyToken": "0x0600BDBC",
+   "methodIndex": 48571,
+   "declaringType": "EFT.BaseSkill",
+   "typeDefinitionIndex": 7349,
+   "method": "ClampCurrent",
+   "sourceFile": "EFT/BaseSkill.cs",
+   "body": "int maxLevel = 51;\nif (this is Skill skill && skill.SkillManager.Perks != null)\n{\n    maxLevel = skill.SkillManager.Perks.GetSkillMaxLevel(this.Id, maxLevel);\n}\nreturn Mathf.Clamp(value, 0f, maxLevel * EXP_PER_LEVEL);",
+   "nativeRva": "0x9131D0",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDBD",
+   "dummyToken": "0x0600BDBD",
+   "methodIndex": 48572,
+   "declaringType": "EFT.BaseSkill",
+   "typeDefinitionIndex": 7349,
+   "method": "SetCurrent",
+   "sourceFile": "EFT/BaseSkill.cs",
+   "body": "bool unchanged = Mathf.Approximately(this.Current, value);\nif (silent && unchanged)\n{\n    return;\n}\n\nint previousLevel = this.Level;\nthis.Current = this.ClampCurrent(value);\nif (!unchanged)\n{\n    this.SkillExperienceChanged?.Invoke();\n}\nif (!silent || this.Level != previousLevel)\n{\n    this.LevelChanged();\n}",
+   "nativeRva": "0x913290",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDBE",
+   "dummyToken": "0x0600BDBE",
+   "methodIndex": 48573,
+   "declaringType": "EFT.BaseSkill",
+   "typeDefinitionIndex": 7349,
+   "method": "RefreshPerkDependentState",
+   "sourceFile": "EFT/BaseSkill.cs",
+   "body": "this.Current = this.ClampCurrent(this.Current);",
+   "nativeRva": "0x913390",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDBF",
+   "dummyToken": "0x0600BDBF",
+   "methodIndex": 48574,
+   "declaringType": "EFT.BaseSkill",
+   "typeDefinitionIndex": 7349,
+   "method": "LevelChanged",
+   "sourceFile": "EFT/BaseSkill.cs",
+   "body": "this.SkillLevelChanged?.Invoke();",
+   "nativeRva": "0x9133C0",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDC0",
+   "dummyToken": "0x0600BDC0",
+   "methodIndex": 48575,
+   "declaringType": "EFT.BaseSkill",
+   "typeDefinitionIndex": 7349,
+   "method": "Unsubscribe",
+   "sourceFile": "EFT/BaseSkill.cs",
+   "body": "foreach (SkillManager.SkillAction action in this.Actions)\n{\n    action.ExternalEvent -= this.OnTrigger;\n}",
+   "nativeRva": "0x9133F0",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDC1",
+   "dummyToken": "0x0600BDC1",
+   "methodIndex": 48576,
+   "declaringType": "EFT.BaseSkill",
+   "typeDefinitionIndex": 7349,
+   "method": "UpdateFromAnother",
+   "sourceFile": "EFT/BaseSkill.cs",
+   "body": "int previousLevel = this.Level;\nint incomingLevel = baseSkill.Level;\nthis.Current = baseSkill.Current;\nthis.SetPointsEarnedInSession(baseSkill.PointsEarned, updateEffectiveness: true);\nif (previousLevel != incomingLevel)\n{\n    this.LevelChanged();\n}",
+   "nativeRva": "0x9135C0",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDC3",
+   "dummyToken": "0x0600BDC3",
+   "methodIndex": 48578,
+   "declaringType": "EFT.SkillManager",
+   "typeDefinitionIndex": 7383,
+   "method": "GetBuffsWeaponType",
+   "sourceFile": "EFT/SkillManager.cs",
+   "body": "for (Type type = weaponType; type != null; type = type.BaseType)\n{\n    if (this.WeaponBuffs.ContainsKey(type))\n    {\n        return type;\n    }\n}\nreturn weaponType;",
+   "nativeRva": "0x913D40",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDC6",
+   "dummyToken": "0x0600BDC6",
+   "methodIndex": 48581,
+   "declaringType": "EFT.SkillManager",
+   "typeDefinitionIndex": 7383,
+   "method": "GetBuffedGrenadeExpense",
+   "sourceFile": "EFT/SkillManager.cs",
+   "body": "if (this.ThrowingEliteBuff.Value)\n{\n    return 0f;\n}\nreturn raw - raw * this.ThrowingEnergyExpenses.Value;",
+   "nativeRva": "0x9149B0",
+   "status": "managed-verified"
+  },
   {
    "originalToken": "0x0600BDC8",
    "dummyToken": "0x0600BDC8",
@@ -114,7 +345,7 @@
    "typeDefinitionIndex": 7383,
    "method": "get_MagDrillsLevel",
    "sourceFile": "EFT/SkillManager.cs",
-   "body": "return this.MagDrills.GetLevelForValue(this.MagDrills.ClampCurrent(this.MagDrills.Current));",
+   "body": "return this.MagDrills.Level;",
    "nativeRva": "0x9165F0",
    "status": "managed-verified"
   },
@@ -251,6 +482,42 @@
    "status": "managed-verified"
   },
   {
+   "originalToken": "0x0600BDE3",
+   "dummyToken": "0x0600BDE3",
+   "methodIndex": 48610,
+   "declaringType": "EFT.SkillManager",
+   "typeDefinitionIndex": 7383,
+   "method": "Init",
+   "sourceFile": "EFT/SkillManager.cs",
+   "body": "this.BonusController = bonusController;\nthis.Perks = perkManager;",
+   "nativeRva": "0x922C90",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDE4",
+   "dummyToken": "0x0600BDE4",
+   "methodIndex": 48611,
+   "declaringType": "EFT.SkillManager",
+   "typeDefinitionIndex": 7383,
+   "method": "StartClientMode",
+   "sourceFile": "EFT/SkillManager.cs",
+   "body": "foreach (Skill skill in this.Skills)\n{\n    skill.Unsubscribe();\n}\nforeach (var (_, mastering) in this.Mastering)\n{\n    mastering.Unsubscribe();\n}",
+   "nativeRva": "0x922D50",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDE5",
+   "dummyToken": "0x0600BDE5",
+   "methodIndex": 48612,
+   "declaringType": "EFT.SkillManager",
+   "typeDefinitionIndex": 7383,
+   "method": "GetEffectiveness",
+   "sourceFile": "EFT/SkillManager.cs",
+   "body": "GlobalConfiguration config = Singleton<GlobalConfiguration>.Instance;\nif (skillPointsEarned < config.SkillFreshPoints)\n{\n    return config.SkillFreshEffectiveness;\n}\nint threshold = unchecked(config.SkillFreshPoints + config.SkillPointsBeforeFatigue);\nif (skillPointsEarned < threshold)\n{\n    return 1f;\n}\nfloat effectiveness = Mathf.Pow(config.SkillFatiguePerPoint, unchecked(skillPointsEarned - threshold + 1));\nreturn config.SkillMinEffectiveness > effectiveness ? config.SkillMinEffectiveness : effectiveness;",
+   "nativeRva": "0x923090",
+   "status": "managed-verified"
+  },
+  {
    "originalToken": "0x0600BDE7",
    "dummyToken": "0x0600BDE7",
    "methodIndex": 48614,
@@ -272,6 +539,186 @@
    "sourceFile": "EFT/SkillManager.cs",
    "body": "this.Perks__BackingField = value;",
    "nativeRva": "0x9231F0",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDEA",
+   "dummyToken": "0x0600BDEA",
+   "methodIndex": 48617,
+   "declaringType": "EFT.SkillManager",
+   "typeDefinitionIndex": 7383,
+   "method": "get_Settings",
+   "sourceFile": "EFT/SkillManager.cs",
+   "body": "return Singleton<GlobalConfiguration>.Instance.SkillsSettings;",
+   "nativeRva": "0x923250",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDEB",
+   "dummyToken": "0x0600BDEB",
+   "methodIndex": 48618,
+   "declaringType": "EFT.SkillManager",
+   "typeDefinitionIndex": 7383,
+   "method": "OnWeaponDraw",
+   "sourceFile": "EFT/SkillManager.cs",
+   "body": "if (item == null)\n{\n    return;\n}\nGlobalConfiguration.MasteringGroup group = MasteringGroup(item.Template.StringId);\nif (group != null && !this.Mastering.ContainsKey(group.Id))\n{\n    this.MasterNewWeapon(group);\n}",
+   "nativeRva": "0x9232C0",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDEC",
+   "dummyToken": "0x0600BDEC",
+   "methodIndex": 48619,
+   "declaringType": "EFT.SkillManager",
+   "typeDefinitionIndex": 7383,
+   "method": "MasteringGroup",
+   "sourceFile": "EFT/SkillManager.cs",
+   "body": "if (!Singleton<GlobalConfiguration>.Instance.Associations.ContainsKey(templateId))\n{\n    Debug.LogWarning(\"Can't master something \" + templateId);\n    return null;\n}\nreturn Singleton<GlobalConfiguration>.Instance.Associations[templateId];",
+   "nativeRva": "0x923410",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDED",
+   "dummyToken": "0x0600BDED",
+   "methodIndex": 48620,
+   "declaringType": "EFT.SkillManager",
+   "typeDefinitionIndex": 7383,
+   "method": "CalculateCharismaInsuranceDiscount",
+   "sourceFile": "EFT/SkillManager.cs",
+   "body": "double discount = this.CharismaInsuranceDiscount.Value;\nint level = Math.Min(this.Charisma.Level, 50);\ndouble loyalty = traderInfo.LoyaltyLevel;\ndouble traderDiscount = this.Settings.Charisma.BonusSettings.LevelBonusSettings.InsuranceTraderDiscount;\nreturn 1.0 - ((loyalty - 1.0) * level / 3.0 * traderDiscount + discount);",
+   "nativeRva": "0x923590",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDEE",
+   "dummyToken": "0x0600BDEE",
+   "methodIndex": 48621,
+   "declaringType": "EFT.SkillManager",
+   "typeDefinitionIndex": 7383,
+   "method": "ChangeMasteringLevel",
+   "sourceFile": "EFT/SkillManager.cs",
+   "body": "if (this.Skills == null)\n{\n    return;\n}\nMastering mastering;\nif (this.Mastering.ContainsKey(weaponTemplateId))\n{\n    mastering = this.Mastering[weaponTemplateId];\n}\nelse\n{\n    var display = new _003C_003Ec__DisplayClass311_0 { weaponTemplateId = weaponTemplateId };\n    var group = Singleton<GlobalConfiguration>.Instance.Mastering.FirstOrDefault(display._003CChangeMasteringLevel_003Eb__0);\n    mastering = this.MasterNewWeapon(group, value);\n}\nmastering.SetCurrent(value, silent);",
+   "nativeRva": "0x923720",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDEF",
+   "dummyToken": "0x0600BDEF",
+   "methodIndex": 48622,
+   "declaringType": "EFT.SkillManager",
+   "typeDefinitionIndex": 7383,
+   "method": "MasterNewWeapon",
+   "sourceFile": "EFT/SkillManager.cs",
+   "body": "if (group == null)\n{\n    Debug.LogWarning(\"You are trying to master something that not intended to be mastered\");\n    return null;\n}\n\nvar display = new _003C_003Ec__DisplayClass312_0 { group = group, _003C_003E4__this = this };\nSkillAction action = this.WeaponShotAction.Where(display._003CMasterNewWeapon_003Eb__2).Factor(1f, nonWeaponSkill: false);\ndisplay.newMastering = new Mastering(group, new[] { action }) { Current = progress, KillCount = killCount };\nthis._unsubscribers.Add(display.newMastering.SkillLevelChanged.Subscribe(display._003CMasterNewWeapon_003Eb__0));\nthis._unsubscribers.Add(display.newMastering.SkillExperienceChanged.Subscribe(display._003CMasterNewWeapon_003Eb__1));\nthis.Mastering.Add(group.Id, display.newMastering);\nthis.m_NewWeaponMastered?.Invoke(display.newMastering);\nreturn display.newMastering;",
+   "nativeRva": "0x923980",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDF0",
+   "dummyToken": "0x0600BDF0",
+   "methodIndex": 48623,
+   "declaringType": "EFT.SkillManager",
+   "typeDefinitionIndex": 7383,
+   "method": "TryGetSkill",
+   "sourceFile": "EFT/SkillManager.cs",
+   "body": "foreach (Skill candidate in this.Skills)\n{\n    if (candidate.Id.Equals(skillId))\n    {\n        skill = candidate;\n        return true;\n    }\n}\nskill = null;\nreturn false;",
+   "nativeRva": "0x923EF0",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDF2",
+   "dummyToken": "0x0600BDF2",
+   "methodIndex": 48625,
+   "declaringType": "EFT.SkillManager",
+   "typeDefinitionIndex": 7383,
+   "method": "GetWeaponSkill",
+   "sourceFile": "EFT/SkillManager.cs",
+   "body": "for (Type type = weapon.GetType(); type != null; type = type.BaseType)\n{\n    if (this.WeaponSkills.TryGetValue(type, out WeaponSkill skill))\n    {\n        return skill;\n    }\n}\nreturn null;",
+   "nativeRva": "0x924330",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDF3",
+   "dummyToken": "0x0600BDF3",
+   "methodIndex": 48626,
+   "declaringType": "EFT.SkillManager",
+   "typeDefinitionIndex": 7383,
+   "method": "GetSkill",
+   "sourceFile": "EFT/SkillManager.cs",
+   "body": "foreach (Skill skill in this.Skills)\n{\n    if (skill.Id == skillId)\n    {\n        return skill;\n    }\n}\nreturn null;",
+   "nativeRva": "0x924410",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDF4",
+   "dummyToken": "0x0600BDF4",
+   "methodIndex": 48627,
+   "declaringType": "EFT.SkillManager",
+   "typeDefinitionIndex": 7383,
+   "method": "GetMastering",
+   "sourceFile": "EFT/SkillManager.cs",
+   "body": "var display = new _003C_003Ec__DisplayClass317_0 { templateId = templateId };\nreturn this.Mastering.FirstOrDefault(display._003CGetMastering_003Eb__0).Value;",
+   "nativeRva": "0x924470",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDF5",
+   "dummyToken": "0x0600BDF5",
+   "methodIndex": 48628,
+   "declaringType": "EFT.SkillManager",
+   "typeDefinitionIndex": 7383,
+   "method": "GetMasteringGroup",
+   "sourceFile": "EFT/SkillManager.cs",
+   "body": "this.Mastering.TryGetValue(groupId, out Mastering mastering);\nreturn mastering;",
+   "nativeRva": "0x9245B0",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDF6",
+   "dummyToken": "0x0600BDF6",
+   "methodIndex": 48629,
+   "declaringType": "EFT.SkillManager",
+   "typeDefinitionIndex": 7383,
+   "method": "Terminate",
+   "sourceFile": "EFT/SkillManager.cs",
+   "body": "foreach (Action unsubscribe in this._unsubscribers)\n{\n    unsubscribe();\n}\nthis._unsubscribers.Clear();\nfor (int i = 0; i < this.Skills.Length; i++)\n{\n    this.Skills[i].Unsubscribe();\n}\nforeach (var entry in this.Mastering)\n{\n    entry.Value.Unsubscribe();\n}",
+   "nativeRva": "0x924620",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDF7",
+   "dummyToken": "0x0600BDF7",
+   "methodIndex": 48630,
+   "declaringType": "EFT.SkillManager",
+   "typeDefinitionIndex": 7383,
+   "method": "ApplyChanges",
+   "sourceFile": "EFT/SkillManager.cs",
+   "body": "foreach (Skill newSkillInfo in skillManager.Skills)\n{\n    var display = new _003C_003Ec__DisplayClass320_0 { newSkillInfo = newSkillInfo };\n    this.Skills.FirstOrDefault(display._003CApplyChanges_003Eb__0)?.UpdateFromAnother(newSkillInfo);\n}\nforeach (var (id, incoming) in skillManager.Mastering)\n{\n    if (this.Mastering.TryGetValue(id, out Mastering mastering))\n    {\n        mastering.UpdateFromAnother(incoming);\n    }\n}",
+   "nativeRva": "0x924A10",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDF8",
+   "dummyToken": "0x0600BDF8",
+   "methodIndex": 48631,
+   "declaringType": "EFT.SkillManager",
+   "typeDefinitionIndex": 7383,
+   "method": "RefreshPerkDependentState",
+   "sourceFile": "EFT/SkillManager.cs",
+   "body": "if (this.Skills == null)\n{\n    return;\n}\nforeach (Skill skill in this.Skills)\n{\n    skill.RefreshPerkDependentState();\n}",
+   "nativeRva": "0x9250E0",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BDF9",
+   "dummyToken": "0x0600BDF9",
+   "methodIndex": 48632,
+   "declaringType": "EFT.SkillManager",
+   "typeDefinitionIndex": 7383,
+   "method": "GetWeaponKillCount",
+   "sourceFile": "EFT/SkillManager.cs",
+   "body": "GlobalConfiguration.MasteringGroup group = MasteringGroup(weaponTemplateId);\nreturn group == null ? 0 : this.GetMasteringGroup(group.Id)?.KillCount ?? 0;",
+   "nativeRva": "0x925160",
    "status": "managed-verified"
   },
   {
@@ -306,7 +753,7 @@
    "typeDefinitionIndex": 7383,
    "method": "<CreatePractical>b__188_1",
    "sourceFile": "EFT/SkillManager.cs",
-   "body": "if (movement.Noise < 1f)\n{\nreturn this.Settings.CovertMovement.MovementAction;\n}\nreturn 0f;",
+   "body": "if (movement.Noise < 1f)\n{\n    return this.Settings.CovertMovement.MovementAction;\n}\nreturn 0f;",
    "nativeRva": "0x925280",
    "status": "managed-verified"
   },
@@ -606,7 +1053,7 @@
    "typeDefinitionIndex": 7361,
    "method": "Roll",
    "sourceFile": "EFT/SkillManager.cs",
-   "body": "if (!(this.Value > 0f))\n{\nreturn false;\n}\nbool result = this.Value >= UnityEngine.Random.Range(0f, 1f);\nthis.m_OnResult?.Invoke(result);\nreturn result;",
+   "body": "if (!(this.Value > 0f))\n{\n    return false;\n}\nbool result = this.Value >= UnityEngine.Random.Range(0f, 1f);\nthis.m_OnResult?.Invoke(result);\nreturn result;",
    "nativeRva": "0x925CE0",
    "status": "managed-verified"
   },
@@ -618,7 +1065,7 @@
    "typeDefinitionIndex": 7361,
    "method": "Roll",
    "sourceFile": "EFT/SkillManager.cs",
-   "body": "if (!(this.Value > 0f))\n{\nreturn false;\n}\nbool result = this.Value >= precomputed;\nthis.m_OnResult?.Invoke(result);\nreturn result;",
+   "body": "if (!(this.Value > 0f))\n{\n    return false;\n}\nbool result = this.Value >= precomputed;\nthis.m_OnResult?.Invoke(result);\nreturn result;",
    "nativeRva": "0x925D90",
    "status": "managed-verified"
   },
@@ -906,7 +1353,7 @@
    "typeDefinitionIndex": 7369,
    "method": "Complete",
    "sourceFile": "EFT/SkillManager.cs",
-   "body": "if (this.StartTime > 0f)\n{\nfloat time = Time.time;\nif (this.m_ExternalEvent != null)\n{\n    this.m_ExternalEvent.Invoke(this, (time - this.StartTime) * this.FactorValue);\n}\nthis.StartTime = 0f;\n}\nelse\n{\nthis.m_ExternalEvent?.Invoke(this, val * this.FactorValue);\n}",
+   "body": "if (this.StartTime > 0f)\n{\n    float time = Time.time;\n    if (this.m_ExternalEvent != null)\n    {\n        this.m_ExternalEvent.Invoke(this, (time - this.StartTime) * this.FactorValue);\n    }\n    this.StartTime = 0f;\n}\nelse\n{\n    this.m_ExternalEvent?.Invoke(this, val * this.FactorValue);\n}",
    "nativeRva": "0x926240",
    "status": "managed-verified"
   },
@@ -944,6 +1391,18 @@
    "sourceFile": "EFT/SkillManager.cs",
    "body": "this.m_ExternalEvent?.Invoke(this, val * this.FactorValue);",
    "nativeRva": "0x926460",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BE33",
+   "dummyToken": "0x0600BE33",
+   "methodIndex": 48690,
+   "declaringType": "EFT.SkillManager/SkillAction",
+   "typeDefinitionIndex": 7369,
+   "method": "Factor",
+   "sourceFile": "EFT/SkillManager.cs",
+   "body": "GlobalConfiguration.GlobalSkillsSettings settings = Singleton<GlobalConfiguration>.Instance.SkillsSettings;\nthis.FactorValue = (nonWeaponSkill ? settings.SkillProgressRate : settings.WeaponSkillProgressRate) * fac;\nreturn this;",
+   "nativeRva": "0x926490",
    "status": "managed-verified"
   },
   {
@@ -1038,7 +1497,7 @@
    "typeDefinitionIndex": 7371,
    "method": "Complete",
    "sourceFile": "EFT/SkillManager.cs",
-   "body": "float value;\nif (this.StartTime != 0f)\n{\nvalue = Time.time - this.StartTime;\n}\nelse\n{\nvalue = val * this.FactorValue;\n}\nthis.m_InnerEvent?.Invoke(value, filter);",
+   "body": "float value;\nif (this.StartTime != 0f)\n{\n    value = Time.time - this.StartTime;\n}\nelse\n{\n    value = val * this.FactorValue;\n}\nthis.m_InnerEvent?.Invoke(value, filter);",
    "nativeRva": "0x390D1F0",
    "status": "managed-verified"
   },
@@ -1074,8 +1533,20 @@
    "typeDefinitionIndex": 7370,
    "method": "<.ctor>b__0",
    "sourceFile": "EFT/SkillManager.cs",
-   "body": "if (this.condition(filter1))\n{\nthis._003C_003E4__this.InvokeExternal(val);\n}",
+   "body": "if (this.condition(filter1))\n{\n    this._003C_003E4__this.InvokeExternal(val);\n}",
    "nativeRva": "0x3586100",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BE3F",
+   "dummyToken": "0x0600BE3F",
+   "methodIndex": 48702,
+   "declaringType": "EFT.SkillManager/SkillDependency`1",
+   "typeDefinitionIndex": 7373,
+   "method": ".ctor",
+   "sourceFile": "EFT/SkillManager.cs",
+   "body": "this.FactorValue = Singleton<GlobalConfiguration>.Instance.SkillsSettings.SkillProgressRate;",
+   "nativeRva": "0x390D9F0",
    "status": "managed-verified"
   },
   {
@@ -1122,7 +1593,7 @@
    "typeDefinitionIndex": 7373,
    "method": "Complete",
    "sourceFile": "EFT/SkillManager.cs",
-   "body": "if (this.m_InnerEvent != null)\n{\nfloat value = val;\nif (this.StartTime > 0f)\n{\n    value = Time.time - this.StartTime;\n}\nthis.m_InnerEvent.Invoke(value, filter);\n}",
+   "body": "if (this.m_InnerEvent != null)\n{\n    float value = val;\n    if (this.StartTime > 0f)\n    {\n        value = Time.time - this.StartTime;\n    }\n    this.m_InnerEvent.Invoke(value, filter);\n}",
    "nativeRva": "0x390DF00",
    "status": "managed-verified"
   },
@@ -1148,6 +1619,18 @@
    "sourceFile": "EFT/SkillManager.cs",
    "body": "",
    "nativeRva": "0x6C2000",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BE46",
+   "dummyToken": "0x0600BE46",
+   "methodIndex": 48709,
+   "declaringType": "EFT.SkillManager/SkillDependency`1/<>c__DisplayClass4_0",
+   "typeDefinitionIndex": 7372,
+   "method": "<.ctor>b__0",
+   "sourceFile": "EFT/SkillManager.cs",
+   "body": "float factor = this.condition(filter1);\nthis._003C_003E4__this.FactorValue = Singleton<GlobalConfiguration>.Instance.SkillsSettings.SkillProgressRate;\nif (factor > 0f)\n{\n    this._003C_003E4__this.InvokeExternal(factor * val);\n}",
+   "nativeRva": "0x3586230",
    "status": "managed-verified"
   },
   {
@@ -1271,6 +1754,18 @@
    "status": "managed-verified"
   },
   {
+   "originalToken": "0x0600BE51",
+   "dummyToken": "0x0600BE51",
+   "methodIndex": 48720,
+   "declaringType": "EFT.SkillManager/<>c",
+   "typeDefinitionIndex": 7374,
+   "method": "<CreatePhysical>b__140_5",
+   "sourceFile": "EFT/SkillManager.cs",
+   "body": "return effect is IBleeding;",
+   "nativeRva": "0x9267B0",
+   "status": "managed-verified"
+  },
+  {
    "originalToken": "0x0600BE52",
    "dummyToken": "0x0600BE52",
    "methodIndex": 48721,
@@ -1292,6 +1787,30 @@
    "sourceFile": "EFT/SkillManager.cs",
    "body": "return x > 0f;",
    "nativeRva": "0x926800",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BE54",
+   "dummyToken": "0x0600BE54",
+   "methodIndex": 48723,
+   "declaringType": "EFT.SkillManager/<>c",
+   "typeDefinitionIndex": 7374,
+   "method": "<CreatePhysical>b__140_9",
+   "sourceFile": "EFT/SkillManager.cs",
+   "body": "return effect is IPain;",
+   "nativeRva": "0x926810",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BE55",
+   "dummyToken": "0x0600BE55",
+   "methodIndex": 48724,
+   "declaringType": "EFT.SkillManager/<>c",
+   "typeDefinitionIndex": 7374,
+   "method": "<CreatePhysical>b__140_10",
+   "sourceFile": "EFT/SkillManager.cs",
+   "body": "return effect is IIntoxication;",
+   "nativeRva": "0x926860",
    "status": "managed-verified"
   },
   {
@@ -1350,7 +1869,7 @@
    "typeDefinitionIndex": 7374,
    "method": "<CreatePractical>b__188_6",
    "sourceFile": "EFT/SkillManager.cs",
-   "body": "float value = i / 10f;\nif (value <= 0f)\n{\nreturn 0f;\n}\nreturn Mathf.Min(2f, value);",
+   "body": "float value = i / 10f;\nif (value <= 0f)\n{\n    return 0f;\n}\nreturn Mathf.Min(2f, value);",
    "nativeRva": "0x926940",
    "status": "managed-verified"
   },
@@ -1374,7 +1893,7 @@
    "typeDefinitionIndex": 7375,
    "method": "<CreatePhysical>b__0",
    "sourceFile": "EFT/SkillManager.cs",
-   "body": "if (movement.Overweight > 0f)\n{\nreturn 0f;\n}\nGlobalConfiguration.GlobalSkillsSettings settings = this._003C_003E4__this.Settings;\nreturn (1f + settings.Endurance.GainPerFatigueStack * movement.Fatigue) * settings.Endurance.SprintAction;",
+   "body": "if (movement.Overweight > 0f)\n{\n    return 0f;\n}\nGlobalConfiguration.GlobalSkillsSettings settings = this._003C_003E4__this.Settings;\nreturn (1f + settings.Endurance.GainPerFatigueStack * movement.Fatigue) * settings.Endurance.SprintAction;",
    "nativeRva": "0x926970",
    "status": "managed-verified"
   },
@@ -1386,7 +1905,7 @@
    "typeDefinitionIndex": 7375,
    "method": "<CreatePhysical>b__1",
    "sourceFile": "EFT/SkillManager.cs",
-   "body": "if (movement.Overweight > 0f)\n{\nreturn 0f;\n}\nGlobalConfiguration.GlobalSkillsSettings settings = this._003C_003E4__this.Settings;\nreturn (1f + settings.Endurance.GainPerFatigueStack * movement.Fatigue) * settings.Endurance.MovementAction;",
+   "body": "if (movement.Overweight > 0f)\n{\n    return 0f;\n}\nGlobalConfiguration.GlobalSkillsSettings settings = this._003C_003E4__this.Settings;\nreturn (1f + settings.Endurance.GainPerFatigueStack * movement.Fatigue) * settings.Endurance.MovementAction;",
    "nativeRva": "0x926A00",
    "status": "managed-verified"
   },
@@ -1398,7 +1917,7 @@
    "typeDefinitionIndex": 7375,
    "method": "<CreatePhysical>b__2",
    "sourceFile": "EFT/SkillManager.cs",
-   "body": "if (!(movement.Overweight > 0f))\n{\nreturn 0f;\n}\nGlobalConfiguration.GlobalSkillsSettings settings = this._003C_003E4__this.Settings;\nreturn (settings.Strength.SprintActionMax - settings.Strength.SprintActionMin) * Mathf.Clamp01(movement.Overweight)\n+ settings.Strength.SprintActionMin;",
+   "body": "if (!(movement.Overweight > 0f))\n{\n    return 0f;\n}\nGlobalConfiguration.GlobalSkillsSettings settings = this._003C_003E4__this.Settings;\nreturn (settings.Strength.SprintActionMax - settings.Strength.SprintActionMin) * Mathf.Clamp01(movement.Overweight)\n    + settings.Strength.SprintActionMin;",
    "nativeRva": "0x926A90",
    "status": "managed-verified"
   },
@@ -1410,7 +1929,7 @@
    "typeDefinitionIndex": 7375,
    "method": "<CreatePhysical>b__3",
    "sourceFile": "EFT/SkillManager.cs",
-   "body": "if (!(movement.Overweight > 0f))\n{\nreturn 0f;\n}\nGlobalConfiguration.GlobalSkillsSettings settings = this._003C_003E4__this.Settings;\nreturn (settings.Strength.MovementActionMax - settings.Strength.MovementActionMin) * Mathf.Clamp01(movement.Overweight)\n+ settings.Strength.MovementActionMin;",
+   "body": "if (!(movement.Overweight > 0f))\n{\n    return 0f;\n}\nGlobalConfiguration.GlobalSkillsSettings settings = this._003C_003E4__this.Settings;\nreturn (settings.Strength.MovementActionMax - settings.Strength.MovementActionMin) * Mathf.Clamp01(movement.Overweight)\n    + settings.Strength.MovementActionMin;",
    "nativeRva": "0x926B60",
    "status": "managed-verified"
   },
@@ -1422,7 +1941,7 @@
    "typeDefinitionIndex": 7375,
    "method": "<CreatePhysical>b__4",
    "sourceFile": "EFT/SkillManager.cs",
-   "body": "if (!(movement.Overweight > 0f))\n{\nreturn 0f;\n}\nGlobalConfiguration.GlobalSkillsSettings settings = this._003C_003E4__this.Settings;\nreturn (settings.Strength.PushUpMax - settings.Strength.PushUpMin) * Mathf.Clamp01(movement.Overweight)\n+ settings.Strength.PushUpMin;",
+   "body": "if (!(movement.Overweight > 0f))\n{\n    return 0f;\n}\nGlobalConfiguration.GlobalSkillsSettings settings = this._003C_003E4__this.Settings;\nreturn (settings.Strength.PushUpMax - settings.Strength.PushUpMin) * Mathf.Clamp01(movement.Overweight)\n    + settings.Strength.PushUpMin;",
    "nativeRva": "0x926C30",
    "status": "managed-verified"
   },
@@ -1458,7 +1977,7 @@
    "typeDefinitionIndex": 7376,
    "method": "<CreatePractical>b__7",
    "sourceFile": "EFT/SkillManager.cs",
-   "body": "float result = this.pointsRate.PointsGained / this.pointsRate.ResourceSpent;\nif (tuple.Item2)\n{\nGlobalConfiguration.HideoutManagement.PointsRate rate = this._003C_003E4__this.Settings.HideoutManagement.SkillPointsRate[\n    EAreaType.SolarPower\n];\nresult += rate.PointsGained / rate.ResourceSpent;\n}\nreturn result;",
+   "body": "float result = this.pointsRate.PointsGained / this.pointsRate.ResourceSpent;\nif (tuple.Item2)\n{\n    GlobalConfiguration.HideoutManagement.PointsRate rate = this._003C_003E4__this.Settings.HideoutManagement.SkillPointsRate[\n        EAreaType.SolarPower\n    ];\n    result += rate.PointsGained / rate.ResourceSpent;\n}\nreturn result;",
    "nativeRva": "0x926DE0",
    "status": "managed-verified"
   },
@@ -1566,7 +2085,7 @@
    "typeDefinitionIndex": 7380,
    "method": "<MasterNewWeapon>b__2",
    "sourceFile": "EFT/SkillManager.cs",
-   "body": "if (x == null)\n{\nreturn false;\n}\nreturn MasteringGroup(x.Template.StringId) == this.group;",
+   "body": "if (x == null)\n{\n    return false;\n}\nreturn MasteringGroup(x.Template.StringId) == this.group;",
    "nativeRva": "0x927000",
    "status": "managed-verified"
   },
@@ -1641,66 +2160,196 @@
    "body": "return x.Id == this.newSkillInfo.Id;",
    "nativeRva": "0x927200",
    "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BE79",
+   "dummyToken": "0x0600BE79",
+   "methodIndex": 48760,
+   "declaringType": "EFT.Mastering",
+   "typeDefinitionIndex": 7387,
+   "method": "get_Lvl1",
+   "sourceFile": "EFT/Mastering.cs",
+   "body": "return this.MasteringGroup.Level2;",
+   "nativeRva": "0x8ED620",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BE7A",
+   "dummyToken": "0x0600BE7A",
+   "methodIndex": 48761,
+   "declaringType": "EFT.Mastering",
+   "typeDefinitionIndex": 7387,
+   "method": "get_Lvl2",
+   "sourceFile": "EFT/Mastering.cs",
+   "body": "return this.MasteringGroup.Level3;",
+   "nativeRva": "0x927400",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BE7B",
+   "dummyToken": "0x0600BE7B",
+   "methodIndex": 48762,
+   "declaringType": "EFT.Mastering",
+   "typeDefinitionIndex": 7387,
+   "method": ".ctor",
+   "sourceFile": "EFT/Mastering.cs",
+   "body": "this.MasteringGroup = masteringGroup;\nthis.KillCount = 0;",
+   "nativeRva": "0x927420",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BE7C",
+   "dummyToken": "0x0600BE7C",
+   "methodIndex": 48763,
+   "declaringType": "EFT.Mastering",
+   "typeDefinitionIndex": 7387,
+   "method": "GetLevelForValue",
+   "sourceFile": "EFT/Mastering.cs",
+   "body": "if (value < this.Lvl1)\n{\n    return 0;\n}\nreturn value < unchecked(this.Lvl1 + this.Lvl2) ? 1 : 2;",
+   "nativeRva": "0x9274B0",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BE7D",
+   "dummyToken": "0x0600BE7D",
+   "methodIndex": 48764,
+   "declaringType": "EFT.Mastering",
+   "typeDefinitionIndex": 7387,
+   "method": "get_LevelProgress",
+   "sourceFile": "EFT/Mastering.cs",
+   "body": "if (this.Current < this.Lvl1)\n{\n    return this.Current / this.Lvl1;\n}\nreturn Mathf.Clamp01((this.Current - this.Lvl1) / this.Lvl2);",
+   "nativeRva": "0x927500",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BE7E",
+   "dummyToken": "0x0600BE7E",
+   "methodIndex": 48765,
+   "declaringType": "EFT.Mastering",
+   "typeDefinitionIndex": 7387,
+   "method": "get_LevelingThreshold",
+   "sourceFile": "EFT/Mastering.cs",
+   "body": "return this.Level == 0 ? this.Lvl1 : this.Lvl2;",
+   "nativeRva": "0x927570",
+   "status": "managed-verified"
+  },
+  {
+   "originalToken": "0x0600BE7F",
+   "dummyToken": "0x0600BE7F",
+   "methodIndex": 48766,
+   "declaringType": "EFT.Mastering",
+   "typeDefinitionIndex": 7387,
+   "method": "UpdateFromAnother",
+   "sourceFile": "EFT/Mastering.cs",
+   "body": "int previousLevel = this.Level;\nint incomingLevel = other.Level;\nthis.Current = other.Current;\nthis.KillCount = other.KillCount;\nthis.SetPointsEarnedInSession(other.PointsEarned, updateEffectiveness: true);\nif (previousLevel != incomingLevel)\n{\n    this.LevelChanged();\n}",
+   "nativeRva": "0x9275D0",
+   "status": "managed-verified"
   }
  ],
  "verification": {
   "project": "tools/verify-skillmanager/VerifySkillManager.csproj",
-  "checks": 217,
+  "checks": 395,
   "configurations": [
    "Release",
    "Debug"
   ],
-  "note": "Actual selected source compiles unchanged against recording fixtures; recovered bodies execute in the focused harness. Settings-dependent lambdas (DisplayClass140 b__0-b__4, DisplayClass188 b__7, <CreatePractical>b__188_0/_1) and the SkillDependency public constructor are compile-checked only because the Settings getter body remains deferred."
+  "inputs": [
+   {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-skillmanager\\DependencyFixtures.cs",
+    "sha256": "57df26d96a8263ee2c13fd07de9fcbe1781e7de4516d7c1c8d1ec232659aeb9c",
+    "sizeBytes": 10151
+   },
+   {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-skillmanager\\Program.cs",
+    "sha256": "98333e6fb204c2ef2bccc34f229a3289d1a035082e26ce235e3564d48a550628",
+    "sizeBytes": 34110
+   },
+   {
+    "path": "E:\\SPT 5.0.x\\Development\\GameAssembly\\tools\\verify-skillmanager\\ProgressionTests.cs",
+    "sha256": "443fb9500af5c61cab7cbe94980c6468132a53f6b02d04de3705ac602673262a",
+    "sizeBytes": 23791
+   }
+  ],
+  "note": "The actual three sources compile together. Tests supply manager state and fixtures for configuration, Skill, external libraries, time and UI events. The manager constructors are not invoked."
  },
+ "reviewNotes": [
+  "The Mastering constructor forwards actions to the BaseSkill constructor before initializing group state.",
+  "The singleton method slot resolves to GlobalConfiguration, whose +0x18 field is SkillsSettings. The dependency callback evaluates the condition before refreshing the rate even for nonpositive and NaN results.",
+  "BaseSkill.Level wraps ClampCurrent and virtual slot 6. MagDrillsLevel and insurance use the inlined getter. Type.BaseType uses slot 154. Skill lifecycle calls use slots 12 (SetCurrent), 13 (refresh), 14 (level change) and 15 (unsubscribe).",
+  "SetCurrent compares input before clamping. An experience handler can change the level before the silent comparison. StartClientMode unsubscribes actions. Terminate also drains manager subscription callbacks first.",
+  "MasterNewWeapon installs the filtered action, then the two notification subscriptions, then adds to the dictionary before publishing the creation event. ApplyChanges updates matching skills and groups only.",
+  "Float power and approximation helper identities are cross-checked against inspect_renderstack_ultimate_bloom_dependencies.py and inspect_renderstack_color_grading_dependencies.py. Numeric edge behavior is tested with managed fixtures."
+ ],
  "deferredBodies": [
   {
-   "token": "0x0600BE33",
-   "member": "EFT.SkillManager/SkillAction::Factor",
-   "nativeRva": "0x926490",
-   "reason": "Reads SkillProgressRate/WeaponSkillProgressRate through the unresolved global-settings type slot at VA 0x187302178; intermediate holder types are not yet bound."
+   "sourceFile": "EFT/SkillManager.cs",
+   "token": "0x0600BDC2",
+   "nativeRva": "0x9136B0"
   },
   {
-   "token": "0x0600BDEA",
-   "member": "EFT.SkillManager::get_Settings",
-   "nativeRva": "0x923250",
-   "reason": "Same unresolved settings chain (type slot VA 0x187302178) as SkillAction.Factor."
+   "sourceFile": "EFT/SkillManager.cs",
+   "token": "0x0600BDC4",
+   "nativeRva": "0x913E10"
   },
   {
-   "token": "0x0600BE3F",
-   "member": "EFT.SkillManager/SkillDependency`1::.ctor",
-   "nativeRva": "0x390D9F0",
-   "reason": "Public constructor overwrites FactorValue with Settings.SkillProgressRate through the same unresolved chain."
+   "sourceFile": "EFT/SkillManager.cs",
+   "token": "0x0600BDC5",
+   "nativeRva": "0x914020"
   },
   {
-   "token": "0x0600BE46",
-   "member": "EFT.SkillManager/SkillDependency`1/<>c__DisplayClass4_0::<.ctor>b__0",
-   "nativeRva": "0x3586230",
-   "reason": "Handler assigns FactorValue from Settings.SkillProgressRate through the same unresolved chain."
+   "sourceFile": "EFT/SkillManager.cs",
+   "token": "0x0600BDC7",
+   "nativeRva": "0x914A00"
   },
   {
-   "token": "0x0600BE51",
-   "member": "EFT.SkillManager/<>>c::<CreatePhysical>b__140_5",
-   "nativeRva": "0x9267B0",
-   "reason": "castclass target type is held in unresolved class slot VA 0x1872CDFE0."
+   "sourceFile": "EFT/SkillManager.cs",
+   "token": "0x0600BDD0",
+   "nativeRva": "0x916640"
   },
   {
-   "token": "0x0600BE54",
-   "member": "EFT.SkillManager/<>>c::<CreatePhysical>b__140_9",
-   "nativeRva": "0x926810",
-   "reason": "castclass target type is held in unresolved class slot VA 0x1872CDFD8."
+   "sourceFile": "EFT/SkillManager.cs",
+   "token": "0x0600BDD1",
+   "nativeRva": "0x9182E0"
   },
   {
-   "token": "0x0600BE55",
-   "member": "EFT.SkillManager/<>>c::<CreatePhysical>b__140_10",
-   "nativeRva": "0x926860",
-   "reason": "castclass target type is held in unresolved class slot VA 0x1872CDFD0."
+   "sourceFile": "EFT/SkillManager.cs",
+   "token": "0x0600BDD2",
+   "nativeRva": "0x91A670"
+  },
+  {
+   "sourceFile": "EFT/SkillManager.cs",
+   "token": "0x0600BDD3",
+   "nativeRva": "0x91D220"
+  },
+  {
+   "sourceFile": "EFT/SkillManager.cs",
+   "token": "0x0600BDD4",
+   "nativeRva": "0x91D930"
+  },
+  {
+   "sourceFile": "EFT/SkillManager.cs",
+   "token": "0x0600BDD5",
+   "nativeRva": "0x91E040"
+  },
+  {
+   "sourceFile": "EFT/SkillManager.cs",
+   "token": "0x0600BDE1",
+   "nativeRva": "0x91EEC0"
+  },
+  {
+   "sourceFile": "EFT/SkillManager.cs",
+   "token": "0x0600BDE2",
+   "nativeRva": "0x91F4D0"
+  },
+  {
+   "sourceFile": "EFT/SkillManager.cs",
+   "token": "0x0600BDF1",
+   "nativeRva": "0x924050"
   }
  ],
  "limitations": [
-  "No original native/client code executes; managed harness results cover the recovered bodies against recording fixtures only.",
-  "MagDrillsLevel calls original protected BaseSkill.ClampCurrent/GetLevelForValue; the verifier fixture exposes recording equivalents. The metadata visibility discrepancy is retained as an open fidelity note.",
-  "Settings-chain bodies listed under deferredBodies remain explicit UNRECOVERED markers in source.",
-  "Slice-2 SkillManager bodies (constructors, CreateCombat/CreateMental/CreatePhysical/CreatePractical, weapon-buff getters, mastering progression, Init/StartClientMode/Terminate/ApplyChanges and related helpers) remain unrecovered.",
-  "The shipped global-metadata.dat currently differs from the plaintext identity frozen in the registration evidence, so type/method indices are bound through the frozen generated indexes and dump.cs TypeDefIndex values instead of a metadata re-read."
+  "The native client was not executed. Fixture behavior does not establish external-library equivalence.",
+  "Only selected registered generic instantiations were disassembled. Shared bodies do not establish every specialization.",
+  "Type and member names come from the local dump and frozen generated indexes. The at-rest metadata differs from the original registration snapshot. Method addresses were verified against the matching binary."
  ]
 }

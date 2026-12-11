@@ -1,4 +1,4 @@
-"""Rebind original image-effect/native identities and verify the actual C# source."""
+"""Static recovery data and helpers for RenderStack image effects."""
 import copy
 import hashlib
 import json
@@ -6,17 +6,14 @@ from pathlib import Path
 import re
 import struct
 import subprocess
-
 from inspect_buffers_recovery import identity
 from inspect_renderstack_leaf_accessors import source_fields
-from inspect_renderstack_image_effects import collect, validate_fragments, bind_icall_caches
+from inspect_renderstack_image_effects import validate_fragments, bind_icall_caches
 from inspect_renderstack_image_effects_eh import validate_fragments as validate_eh
-from inspect_renderstack_image_effects_source import BODIES, INITIALIZERS, SOURCES, NATIVE, PROOF
+from inspect_renderstack_image_effects_source import BODIES, INITIALIZERS, NATIVE, PROOF
 from recover_renderstack_volumes import member_body, normalized
-
 ROOT = Path(__file__).resolve().parents[1]
 GAME = ROOT.parent.parent
-PROJECT = 'tools/verify-renderstack-image-effects/VerifyRenderStackImageEffects.csproj'
 LEAVES = {0x18BB: ('ImageEffectContext', 'return this.CommandBuffer__BackingField;'),
     0x18BE: ('ImageEffectContext', 'return this.Source__BackingField;'),
     0x18C0: ('ImageEffectContext', 'return this.Destination__BackingField;'),
@@ -157,52 +154,6 @@ def compare_contracts(original, recovered, native):
             t['methods'].sort(key=lambda m: m['signature'])
     if shape(original['types']) != shape(recovered['types']):
         raise ValueError('independent original/source declaration contracts differ')
-
-
-def contracts(out, native):
-    template = ROOT / 'tools/read_global_events_contracts.ps1'
-    text = template.read_text(encoding='utf-8-sig')
-    types = [t['namespace'] + '.' + t['name'] for t in native['declarations']]
-    before = 'types=@($assembly.MainModule.GetTypes() | ForEach-Object {'
-    after = "types=@($assembly.MainModule.GetTypes() | Where-Object { $_.FullName -in @(" + ','.join("'" + n + "'" for n in types) + ') } | ForEach-Object {'
-    if text.count(before) != 1:
-        raise ValueError('Cecil type selection template differs')
-    text = text.replace(before, after)
-    annotation = "($_.CustomAttributes | Where-Object { $_.AttributeType.FullName -eq 'Il2CppDummyDll.TokenAttribute' } | ForEach-Object { $_.Fields | Where-Object Name -eq 'Token' | ForEach-Object { $_.Argument.Value } })"
-    before = "signature=$_.FullName;token=('0x{0:X8}' -f $_.MetadataToken.ToUInt32());"
-    if text.count(before) != 1:
-        raise ValueError('Cecil method template differs')
-    text = text.replace(before, 'signature=$_.FullName;annotationToken=' + annotation + ";token=('0x{0:X8}' -f $_.MetadataToken.ToUInt32());")
-    before = "name=$t.FullName;token=('0x{0:X8}' -f $t.MetadataToken.ToUInt32());"
-    if text.count(before) != 1:
-        raise ValueError('Cecil type annotation template differs')
-    text = text.replace(before, 'name=$t.FullName;annotationToken=' + annotation.replace('$_.CustomAttributes', '$t.CustomAttributes') + ";token=('0x{0:X8}' -f $t.MetadataToken.ToUInt32());")
-    for category in ['Field', 'Property']:
-        before = '[ordered]@{name=$_.Name;type=$_.' + category + 'Type.FullName;flags='
-        if text.count(before) != 1:
-            raise ValueError('Cecil field/property annotation template differs')
-        text = text.replace(before, '[ordered]@{annotationToken=' + annotation + ';name=$_.Name;type=$_.' + category + 'Type.FullName;flags=')
-    before = 'implementationFlags=[int]$_.ImplAttributes;parameters='
-    if text.count(before) != 1:
-        raise ValueError('Cecil method return contract template differs')
-    text = text.replace(before, 'implementationFlags=[int]$_.ImplAttributes;returnFlags=[int]$_.MethodReturnType.Attributes;returnAttributes=(Attrs $_.MethodReturnType);parameters=')
-    helper = out / 'read-contracts.ps1'
-    helper.write_text(text, encoding='utf-8', newline='\n')
-    retained = out / 'contracts.json'
-    assembly = ROOT / 'out/managed/VerifyRenderStackImageEffects/Release/net9.0/GameAssembly.RenderStackImageEffects.Verification.dll'
-    run(['pwsh', '-NoProfile', '-File', str(helper), '-CecilPath', str(GAME / 'SPT_Runtime/Mono.Cecil.dll'),
-        '-OriginalPath', str(GAME / 'IL2CPP Dump/DummyDll/RenderStack.dll'), '-RecoveredPath', str(assembly), '-OutputPath', str(retained)], out / 'contracts.log')
-    original, recovered = json.loads(retained.read_text(encoding='utf-8-sig'))
-    untouched = copy.deepcopy(original)
-    compare_contracts(original, recovered, native)
-    if len(original['types']) != 4 or sum(len(t['methods']) for t in original['types']) != 28 or sum(len(t['fields']) for t in original['types']) != 14:
-        raise ValueError('independent logical declaration counts differ')
-    return untouched, recovered, {'status': 'passed', 'types': 4, 'methods': 28, 'fields': 14,
-        'retainedContracts': identity(retained), 'derivedReader': identity(helper), 'template': identity(template),
-        'originalAssembly': identity(GAME / 'IL2CPP Dump/DummyDll/RenderStack.dll'), 'cecil': identity(GAME / 'SPT_Runtime/Mono.Cecil.dll'),
-        'verifierAssembly': identity(assembly), 'exactFieldNameAliases': ALIASES,
-        'scope': 'Independent complete logical type/base/interface/field/property/method contracts, return/parameter flags and attributes, defaults and constraints. Original per-declaration type/method/field/property TokenAttributes are bound to complete native owner/name/type/signature/flags/accessor identities; physical compiler tokens and method IL are excluded from shape. Every comparison uses fresh raw original/recovered copies and always checks exact ordered implicit-cctor IL.',
-        'normalization': 'Only four exact illegal compiler backing-field identifier representations are mapped. Only ProfilerMarkers .cctor may omit its original method TokenAttribute after exact owner/signature/BeforeFieldInit and generated IL checks. No flag/default/attribute omission or masking.'}
 
 
 def validate_source(texts, native):
@@ -375,89 +326,3 @@ def mutations(texts, native, pe, bodies, original, recovered):
     changed['virtualApiBindings'][0]['method'] = 'get_Name'
     reject('FullName versus inherited Name virtual slot', lambda: check_native(changed))
     return {'status': 'passed', 'guards': passed}
-
-
-def main():
-    out = ROOT / 'out/renderstack-image-effects/final'
-    out.mkdir(parents=True, exist_ok=True)
-    header = Path(r'F:\Unity\Editor\6000.5.7f1\Editor\Data\il2cpp\libil2cpp\il2cpp-blob.h')
-    names = ['inspect_renderstack_image_effects.py', 'inspect_renderstack_image_effects_eh.py', 'inspect_renderstack_image_effects_source.py',
-        'inspect_buffers_recovery.py', 'inspect_pool_tools_behavior.py', 'inspect_runtime_startup.py', 'inspect_type_contracts.py',
-        'inspect_metadata107.py', 'inspect_registration.py', 'inspect_renderstack_constant_buffer_dependencies.py',
-        'inspect_renderstack_leaf_accessors.py', 'inspect_simple_methods.py', 'recover_renderstack_volumes.py',
-        'read_global_events_contracts.ps1', 'Prepare-AnimationReferences.ps1']
-    inputs = [Path(__file__), ROOT / 'Directory.Build.props', ROOT / 'src/RenderStack/.type-reference-map.json', ROOT / 'evidence/registration-feasibility.json',
-        GAME / 'GameAssembly.dll', GAME / 'EscapeFromTarkov_Data/il2cpp_data/Metadata/global-metadata.dat', GAME / 'IL2CPP Dump/DummyDll/RenderStack.dll',
-        GAME / 'SPT_Runtime/Mono.Cecil.dll', GAME / 'BepInEx/core/Iced.dll', header, header.parent / 'vm/GlobalMetadata.cpp',
-        header.parent / 'il2cpp-class-internals.h', header.parent / 'il2cpp-metadata.h']
-    inputs += [ROOT / 'tools' / name for name in names]
-    inputs += [ROOT / 'src/RenderStack' / path for path in list(SOURCES.values()) + ['RenderStackStructure/Core/RenderResult.cs']]
-    inputs += [p for p in (ROOT / 'tools/verify-renderstack-image-effects').glob('*') if p.is_file()]
-    inputs += [GAME / 'IL2CPP Dump/DummyDll' / (name + '.dll') for name in ['Il2CppDummyDll', 'UnityEngine.CoreModule', 'UnityEngine.AnimationModule']]
-    inputs += [ROOT / 'out/animation-reference-inputs' / (name + '.dll') for name in ['Il2CppDummyDll', 'UnityEngine.CoreModule', 'UnityEngine.AnimationModule']]
-    inputs += [ROOT / 'out/animation-reference-inputs/reference-provenance.json']
-    before = [identity(p) for p in dict.fromkeys(p.resolve() for p in inputs)]
-    native = collect()
-    native_identity = identity(ROOT / NATIVE)
-    if native['summary'] != {'types': 4, 'methods': 28, 'fields': 14, 'genericMappings': 0, 'nativeEntryBodies': 24, 'nativeFragmentRanges': 31}:
-        raise ValueError('original declaration/native range inventory differs')
-    generated = [identity(Path(native[k]['path'])) for k in ['retainedNativeAnalysis', 'retainedSupportAnalysis', 'retainedCallBindings']] + native['readerInputs']
-    generated += [record['decoderHelper'] for record in native['exceptionHandling']]
-    pe, bodies = check_native(native)
-    texts = {name: (ROOT / 'src/RenderStack' / path).read_text() for name, path in SOURCES.items()}
-    validate_source(texts, native)
-    runs = []
-    for config in ['Release', 'Debug']:
-        log = out / (config + '.log')
-        result = run(['dotnet', 'run', '--project', PROJECT, '-c', config], log)
-        match = re.search(r'^RENDERSTACK_IMAGE_EFFECTS_OK checks=(\d+)$', result, re.M)
-        if not match:
-            raise ValueError('actual source verification marker missing')
-        runs.append({'configuration': config, 'checks': int(match[1]), 'status': 'passed', 'log': identity(log)})
-    original, recovered, contract = contracts(out, native)
-    guards = mutations(texts, native, pe, bodies, original, recovered)
-    methods = []
-    for t in native['declarations']:
-        for m in t['methods']:
-            rid = m['token'] & 0xffffff
-            if rid not in BODIES and rid != 0x1293:
-                continue
-            ranges = [{k: b[k] for k in ['va', 'rva', 'fileOffset', 'endExclusive', 'sha256', 'ownerEntryVA']} for b in bodies if any(x['methodDefinitionIndex'] == m['methodIndex'] for x in b['mappings'])]
-            if not ranges:
-                raise ValueError('original selected body has no native entry')
-            token = f"0x{m['token']:08X}"
-            methods.append({'originalToken': token, 'dummyToken': token, 'typeDefinitionIndex': t['typeDefinitionIndex'], 'methodIndex': m['methodIndex'],
-                'declaringType': t['namespace'] + '.' + t['name'], 'method': m['name'], 'sourceFile': SOURCES[t['name']],
-                'nativeRvas': sorted({b['rva'] for b in ranges}), 'nativeBodies': ranges, 'status': 'managed-verified',
-                'sourceRepresentation': 'Original attributed body.' if rid != 0x1293 else 'Exact implicit static dictionary initializer preserves original BeforeFieldInit; generated IL independently checked.'})
-    if len(methods) != 20:
-        raise ValueError('new method count differs')
-    for row in before + generated + [native_identity, contract['retainedContracts'], contract['derivedReader'], contract['verifierAssembly']]:
-        if identity(Path(row['path']))['sha256'] != row['sha256']:
-            raise ValueError('permanent/generated input changed during verification: ' + row['path'])
-    check_native(native)
-    report = {'schemaVersion': 1, 'assembly': 'RenderStack', 'status': 'managed-verified',
-        'scope': '20 new native-backed image-effect/context/profiler/default-interface bodies, four retained leaves, three complete concrete types and independent full logical contracts for four selected types. No native/client/GPU execution.',
-        'binary': native['binary'], 'metadata': native['metadata'], 'nativeEvidence': native_identity, 'proofTool': identity(Path(__file__)),
-        'methods': methods, 'sourceFiles': [{'sourceFile': path, 'sha256': identity(ROOT / 'src/RenderStack' / path)['sha256']} for path in SOURCES.values()],
-        'reviewedTypes': [{'declaringType': t['namespace'] + '.' + t['name'], 'typeDefinitionIndex': t['typeDefinitionIndex'], 'originalTypeToken': f"0x{t['token']:08X}",
-            'sourceFile': SOURCES[t['name']], 'fieldCount': t['field_count'], 'methodCount': t['method_count'], 'wholeTypeReimplemented': True, 'wholeAssemblyReimplemented': False} for t in native['declarations'] if t['name'] != 'IImageEffect'],
-        'counts': {'newMethods': 20, 'priorReviewedLeaves': 4, 'abstractDeclarations': 4, 'completeTypes': 3, 'logicalMethods': 28, 'fields': 14, 'nativeEntryBodies': 24, 'nativeFragments': 31, 'ehClosures': 4, 'icallKeys': 3},
-        'contractComparison': contract, 'mutationGuards': guards, 'managedVerification': {'project': PROJECT, 'runs': runs, 'sourceInputs': before,
-            'fixtureBoundary': 'Actual ImageEffects, ImageEffectContext, ProfilerMarkers, IImageEffect and RenderResult sources execute. FeatureContext/TargetPool/InjectionPoint and RenderStackUtils lifetime ref callback remain explicit recording boundaries. Engine camera/texture/descriptor/command-buffer/profiler methods record ordered calls and injectable failures; no rendering occurs.'},
-        'generatedInputsRechecked': generated,
-        'inputConsistency': 'All permanent source/project/fixture/publisher/reader/header/PE/metadata/registration/original DummyDLL/Cecil/Iced/Prepare/annotation inputs are snapshotted before native collection and rehashed after managed/contract/negative controls. Every retained native body/helper/wrapper/cache key and FH4 metadata/funclet range and original module slot is rebound before and after verification.',
-        'reviewDecisions': ['Render snapshots both texture fields before Clear; preliminary enabled enumeration short-circuits, then render enumeration rechecks enabled. Only numeric Skip1 avoids swapping; other values swap. Sample end is after callback rather than finally; exception cleanup is enumerator-only.',
-            'Both old textures are released before descriptor lookup; replacement1 then replacement2 publish after each name setter. Both publish before first Create; Create false results are ignored. Notify obtains its size from a second descriptor after complete recreation.',
-            'Get uses requestedType.IsAssignableFrom(effect.GetType()) in an index loop and caches first result including null with Add. Add appends before clearing the type cache. Profiler marker cache uses Type.FullName and Type keys and Add after marker construction, preserving duplicate/reentrant failure.',
-            'Original FH4 catches retain native Il2CppExceptionWrapper and native thread-abort routing plus exact list-enumerator cleanup. Managed foreach supplies observed enumeration cleanup; no sample balancing or resource rollback is invented.'],
-        'limitations': ['No original native, Unity, profiler backend, renderer, client or GPU code executes; engine validation/device/lifetime/ABI equivalence is not established.',
-            'FeatureContext integration is a separate maintained check once sibling source is stable; the focused context fixture establishes caller boundary/order, not context implementation.',
-            'Original AOT collection/comparer internals, arbitrary concurrent mutation, host exception formatting and native thread-abort routing are not claimed equivalent to host .NET implementations.',
-            'Shader/effect-specific implementations and full renderer orchestration remain outside this slice.']}
-    (ROOT / PROOF).write_text(json.dumps(report, indent=2) + '\n', encoding='utf-8', newline='\n')
-    print(json.dumps({'output': PROOF, 'newMethods': len(methods), 'checks': runs[0]['checks'], 'guards': len(guards['guards']), 'status': 'passed'}))
-
-
-if __name__ == '__main__':
-    main()

@@ -1,23 +1,20 @@
-"""Native-backed full color-grading closure proof, static originals only."""
-import ast,copy,hashlib,json,re,struct,subprocess,sys,xml.etree.ElementTree as ET
+"""Static recovery data and helpers for RenderStack color grading."""
+import ast, copy, hashlib, json, re, struct, subprocess
 from pathlib import Path
 from inspect_buffers_recovery import identity
 from inspect_runtime_startup import StartupPE
-from inspect_metadata107 import read_header,determine_widths,schemas,make_struct
+from inspect_metadata107 import read_header, determine_widths, schemas, make_struct
 from inspect_registration import METADATA_FIELDS
-from inspect_type_contracts import constant_value as scalar_constant_value
-from inspect_renderstack_color_grading import collect,validate_fragments,bind_icall_caches,CANONICAL_ICALLS,constant_value
-from inspect_renderstack_color_grading_apis import collect_required_apis,check_apis
-from inspect_renderstack_color_grading_contracts import read_contracts,compare_contracts,negative_guards as declaration_guards
+from inspect_renderstack_color_grading import validate_fragments, bind_icall_caches, CANONICAL_ICALLS, constant_value
+from inspect_renderstack_color_grading_apis import check_apis
 from inspect_renderstack_registered_types import guard_registered_types
-from inspect_renderstack_leaf_accessors import source_fields
-from recover_renderstack_color_grading import BODIES,SOURCES,INITIALIZERS,FIELD_INITIALIZERS,NATIVE,PROOF
-from recover_renderstack_volumes import member_body,normalized
+from recover_renderstack_color_grading import BODIES, SOURCES, INITIALIZERS, FIELD_INITIALIZERS, NATIVE, PROOF
+from recover_renderstack_volumes import member_body, normalized
 ROOT=Path(__file__).resolve().parents[1]
 GAME=ROOT.parent.parent
-PROJECT='tools/verify-renderstack-color-grading/VerifyRenderStackColorGrading.csproj'
 FIELD_ALIASES={'0x04000597':('<0>__Normalize','_003C0_003E__Normalize')}
 TYPE_ALIASES={'0x020000B2':('<>O','_003C_003EO')}
+
 
 def shape(value):
     if isinstance(value,list):return[shape(v)for v in value]
@@ -30,6 +27,7 @@ def run(command,log):
     log.write_text(result.stdout+result.stderr,encoding='utf-8',newline='\n')
     if result.returncode:raise ValueError('Verification failed: '+str(log)+'\n'+result.stdout+result.stderr)
     return result.stdout
+
 
 def readers(paths):
     pending=list(paths);found=set()
@@ -44,6 +42,7 @@ def readers(paths):
                 if candidate.is_file()and candidate.resolve()not in found:pending.append(candidate)
     return sorted(found)
 
+
 def type_name(contract):
     if contract['kind']=='GENERICINST':name=type_name(contract['definition'])+'<'+','.join(type_name(t)for t in contract['arguments'])+'>'
     elif contract['kind']=='SZARRAY':name=type_name(contract['element'])+'[]'
@@ -55,6 +54,7 @@ def type_name(contract):
 
 def body_normalized(value):
     return re.sub(r',(?=})','',normalized(value))
+
 
 def number(value):return int(value,0)if isinstance(value,str)else value
 
@@ -486,56 +486,3 @@ def extra_guards(original,recovered,native,texts,bodies,api_path,out):
         changed=copy.deepcopy(required);change(changed);path=out/(label.replace(' ','-')+'.json');path.write_text(json.dumps(changed)+'\n',encoding='utf-8',newline='\n');rejects(label,lambda:check_apis(native,path))
     record=identity(api_path);record['sha256']='0'*64;rejects('consumed identity',lambda:consumed_json(record))
     return passed
-
-
-def permanent_inputs():
-    paths=readers([Path(__file__),ROOT/'tools/inspect_renderstack_color_grading.py',ROOT/'tools/recover_renderstack_color_grading.py'])
-    paths+=[ROOT/PROJECT,ROOT/'Directory.Build.props',ROOT/'tools/read_global_events_contracts.ps1',ROOT/'tools/inspect_renderstack_color_grading_apis.ps1',ROOT/'tools/Prepare-AnimationReferences.ps1',ROOT/'evidence/registration-feasibility.json',ROOT/'evidence/renderstack-leaf-accessors-recovery.json',ROOT/'src/RenderStack/.type-reference-map.json',GAME/'GameAssembly.dll',GAME/'EscapeFromTarkov_Data/il2cpp_data/Metadata/global-metadata.dat',GAME/'SPT_Runtime/Mono.Cecil.dll',GAME/'BepInEx/core/Iced.dll']
-    paths+=[p for p in (ROOT/'tools/verify-renderstack-color-grading').glob('*')if p.is_file()]
-    paths+=[ROOT/'tools/verify-renderstack-camera-resources'/name for name in ['Fixtures.cs','CameraFixtures.cs','RenderUtilsFixtures.cs']]+[ROOT/'tools/verify-renderstack-color-correction/Fixtures.cs']
-    for item in ET.parse(ROOT/PROJECT).getroot().iter('Compile'):paths.append((ROOT/PROJECT).parent/item.attrib['Include'])
-    header=Path(r'F:\Unity\Editor\6000.5.7f1\Editor\Data\il2cpp\libil2cpp\il2cpp-blob.h')
-    paths+=[header,header.parent/'vm/GlobalMetadata.cpp',header.parent/'il2cpp-class-internals.h',header.parent/'il2cpp-metadata.h',header.parent/'vm-utils/BlobReader.cpp',header.parent/'utils/MemoryRead.cpp']
-    for name in ['Il2CppDummyDll','UnityEngine.CoreModule','UnityEngine.AnimationModule','mscorlib','RenderStack']:paths.append(GAME/'IL2CPP Dump/DummyDll'/(name+'.dll'))
-    paths+=[ROOT/'out/animation-reference-inputs'/name for name in ['Il2CppDummyDll.dll','UnityEngine.CoreModule.dll','UnityEngine.AnimationModule.dll','reference-provenance.json']]
-    return sorted(set(p.resolve()for p in paths))
-
-
-def main():
-    out=ROOT/'out/renderstack-color-grading/final';out.mkdir(parents=True,exist_ok=True)
-    before=[identity(p)for p in permanent_inputs()];captured={r['path']:r for r in before}
-    native=collect();native_id=identity(ROOT/NATIVE)
-    generated=native['readerInputs']+[native[k]for k in ['retainedNativeAnalysis','retainedSupportAnalysis','retainedCallBindings','retainedExceptionAnalysis']]+[native['internalCallBindings']['completeWrapperDecoder']]+native['mathDependencies']['decoderInputs']+native['textureConstructorBoundaries']['decoderInputs']
-    bodies,raw_count,raw_evidence=guard_raw(native);types=guard_registered_types(native);native_checks=native_contracts(native,bodies)
-    texts={name:(ROOT/'src/RenderStack'/path).read_text()for name,path in SOURCES.items()};source=validate_source(native,texts);runs=[]
-    for config in ['Release','Debug']:
-        log=out/(config+'.log');output=run(['dotnet','run','--project',PROJECT,'-c',config,'--verbosity','quiet'],log);match=re.search(r'^RENDERSTACK_COLOR_GRADING_OK checks=(\d+)$',output,re.M)
-        if not match:raise ValueError('Focused actual-source behavioral marker absent')
-        runs.append({'configuration':config,'status':'passed','checks':int(match[1]),'log':identity(log)})
-    assembly=ROOT/'out/managed/VerifyRenderStackColorGrading/Release/net9.0/GameAssembly.RenderStackColorGrading.Verification.dll'
-    original,recovered,contract_inputs=read_contracts(out,native,assembly);contract=compare_contracts(original,recovered,native)
-    apis=collect_required_apis(assembly,out,native);guards=declaration_guards(original,recovered,native);guards['guards']+=extra_guards(original,recovered,native,texts,bodies,Path(apis['requiredApiEvidence']['path']),out)
-    methods=[]
-    for token in sorted({0x06000000|low for low in BODIES}|{0x06000000|low for low in INITIALIZERS}):
-        binding=next(m for m in contract['nativeOriginalMethodBindings']if m['originalToken']==f'0x{token:08X}');t=next(t for t in native['declarations']if any(m['token']==token for m in t['methods']));m=next(m for m in t['methods']if m['token']==token)
-        name=t['name'];ranges=[b for b in bodies if any(r['methodDefinitionIndex']==m['methodIndex']for r in b['mappings'])]
-        if not ranges:raise ValueError('New original method lacks a registered native body')
-        methods.append({**binding,'method':m['name'],'sourceFile':SOURCES[name],'nativeRvas':sorted({f'0x{int(b["ownerEntryVA"],16)-0x180000000:X}'for b in ranges}),'nativeBodies':[{k:b[k]for k in ['va','rva','ownerEntryVA','endExclusive','fileOffset','sha256']}for b in ranges],'status':'managed-verified'})
-    if len(methods)!=36:raise ValueError('Exact new-only36 body inventory differs')
-    reviewed=[]
-    for t in native['declarations']:
-        name='ColorCorrection'if t['name']=='<>O'else t['name'];reviewed.append({'declaringType':t['logicalTypeName'],'typeDefinitionIndex':t['typeDefinitionIndex'],'originalTypeToken':f"0x{t['token']:08X}",'sourceFile':SOURCES[name],'fieldCount':t['field_count'],'methodCount':t['method_count'],'wholeTypeReimplemented':True,'wholeAssemblyReimplemented':False})
-    final_inputs=before+generated+[native_id]+contract_inputs+apis['inputs']+[apis['requiredApiEvidence']]
-    recheck(final_inputs);guard_raw(native);guard_registered_types(native);validate_source(native,texts);compare_contracts(original,recovered,native);check_apis(native,Path(apis['requiredApiEvidence']['path']));recheck(final_inputs)
-    report={'schemaVersion':1,'assembly':'RenderStack','status':'managed-verified','scope':'Full remaining color-grading family closure:36 new bodies,15 unchanged prior leaves,8 complete logical types in7 source files. Frozen RgbCurves is linked actual dependency only and never repromoted.','binary':native['binary'],'metadata':native['metadata'],'nativeEvidence':native_id,'proofTool':captured[str(Path(__file__).resolve())],'methods':methods,'reviewedTypes':reviewed,'sourceFiles':[{'sourceFile':path,'sha256':captured[str((ROOT/'src/RenderStack'/path).resolve())]['sha256']}for path in SOURCES.values()],
-        'counts':{'newMethods':36,'completeTypes':8,'declarationTypes':8,'declarationMethods':51,'fields':82,'properties':23,'retainedPriorLeaves':15,'nativeEntries':51,'nativeFragments':53,'actualSourceFiles':14,'languageHandlerEhContexts':0,'unknownSelectedBodies':0},
-        'contractComparison':{'status':'passed',**contract,'consumedInputs':contract_inputs},'registeredTypes':types,'nativeContracts':native_checks,'nativeRawContracts':raw_evidence,'sourceContracts':source,'requiredApiContracts':apis,'mutationGuards':guards,'currentRawRangesChecked':raw_count+types['checkedRawRanges'],'generatedInputs':generated,
-        'managedVerification':{'project':PROJECT,'runs':runs,'sourceInputs':before,'fixtureBoundary':'Fourteen actual game files execute together:seven selected, frozen RgbCurves, actual VolumeValue<T>, generic profile/base, IImageEffect/RenderResult and full RenderStackUtils. External Unity object/material/propertyblock/texture/curve/command/math and ImageEffectContext/CameraPurpose are explicit recording/value/failure boundaries. Fixture preparation only derives external fixtures and never adapts game source.'},
-        'verificationInputConsistency':'All transitive tools/writer/contract/API/descriptor readers, actual source/project/tests/fixture templates/generated external fixtures/props, original PE/metadata/registration/SDK/game/DummyDLL/Cecil/Iced/runtime headers and annotation preparation inputs are hashed before collection. Every consumed DLL/reader/JSON is byte-bound before parsing and all identities are checked after managed and negative tests, then again immediately after final raw/type/source/Cecil/API replay. Publication source/proof hashes use pre-captured immutable rows. Mutable unrecovered ledgers are never hashed.',
-        'reviewDecisions':['Current settings copy precedes propertyblock.Clear and mode dispatch; invalid modes throw parameterless ArgumentOutOfRangeException after Clear. All three wheel vectors upload whenever grading is nonneutral, including UseWheels=false.','Dirty flags clear at observed points: currentDirty before Current access, curvesDirty only after successful Apply(false,false). Curve values remain unclamped; each sample captures its array before callbacks while green/blue and the next sample reread live fields. Upload captures texture/array before width/height; Apply rereads the texture field.','LUT liveness validation precedes all normalization writes. Settings use raw LUT/RGB identities, scalar/Color typed NaN equality and exact component-wise Vector4.Equals semantics. Curve hashing uses initial-length seed, live loop length, unchecked multiply31 and original float hash canonicalization.','Three distinct Linear profile curves and all defaults publish before generic/base construction. Value/current subscription precedes material allocation; material publication precedes propertyblock construction. Dispose clears value events, destroys material then current texture and finally clears only pixel storage.'],
-        'limitations':['No original native/client/engine/GPU code executes; no shader output, complete Unity implementation, native ABI or arbitrary concurrency claim.','AnimationCurve interpolation, engine allocation/graphics/liveness and frame context are explicit controlled boundaries. Host CLR float equality/hash behavior is tested against original scalar/bit contracts for selected values, not claimed equivalent to the entire original CLR.','Numeric fixtures retain selected scalar clamp/max/Approximately and vector/color comparison contracts. Approximately uses the explicitly selected nonflush subnormal floor; original FP/MXCSR mode, dynamic Mathf initialization, signaling-NaN payloads and full SDK runtime equivalence remain unclaimed. Original numeric wrappers/class-init/field/table context is retained separately.','Selected original methods have no language-handler EH. Meaningful failure/reentry tests preserve observed partial effects without inventing cleanup; external runtime exception and initialization machinery remain boundaries.','Only one compiler cache type/field alias, one implicit12-ID initializer and the enum value__ token use documented narrow representation exceptions. All original method/type/field flags/defaults/attributes remain exact.']}
-    (ROOT/PROOF).write_text(json.dumps(report,indent=2)+'\n',encoding='utf-8',newline='\n')
-    print(json.dumps({'status':'passed','newMethods':36,'completeTypes':8,'checksPerConfiguration':runs[0]['checks'],'negativeGuards':len(guards['guards']),'rawRanges':report['currentRawRangesChecked'],'requiredApis':apis['requiredApiCount'],'fieldApis':len(apis['fieldBindings']),'output':PROOF}))
-
-
-if __name__=='__main__':main()

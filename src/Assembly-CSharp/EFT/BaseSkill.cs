@@ -1,11 +1,12 @@
-// MIXED GAME SOURCE. Reviewed native leaf bodies and explicit unresolved members.
-// Evidence: evidence/leaf-accessors-recovery.json.
+// Reviewed managed method bodies. Original declarations are retained for navigation.
+// Evidence: evidence/leaf-accessors-recovery.json; evidence/skillmanager-recovery.json.
 // Original Token/Address/FieldOffset attributes are retained for navigation.
 
 using System;
 using System.Runtime.CompilerServices;
 using Diz.Binding;
 using Il2CppDummyDll;
+using UnityEngine;
 
 namespace EFT;
 
@@ -92,7 +93,12 @@ public abstract class BaseSkill
     {
         [Token(Token = "0x600BDB0")]
         [Address(RVA = "0x912DB0", Offset = "0x9117B0", VA = "0x180912DB0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDB0 token=0x600BDB0 RVA=0x912DB0"); }
+        get
+        {
+            // Reimplemented token=0x0600BDB0 nativeRVA=0x912DB0.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return this.GetLevelForValue(this.ClampCurrent(this.Current));
+        }
     }
 
     [Token(Token = "0x17001C71")]
@@ -100,7 +106,13 @@ public abstract class BaseSkill
     {
         [Token(Token = "0x600BDB1")]
         [Address(RVA = "0x912DF0", Offset = "0x9117F0", VA = "0x180912DF0")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDB1 token=0x600BDB1 RVA=0x912DF0"); }
+        get
+        {
+            // Reimplemented token=0x0600BDB1 nativeRVA=0x912DF0.
+            // Evidence: evidence/skillmanager-recovery.json.
+            int limit = this.Buff > 0 ? MAX_LEVEL_W_BUFF : 51;
+            return Math.Min(limit, unchecked(this.Level + this.Buff));
+        }
     }
 
     [Token(Token = "0x17001C72")]
@@ -129,7 +141,12 @@ public abstract class BaseSkill
     {
         [Token(Token = "0x600BDB5")]
         [Address(RVA = "0x7D5FC0", Offset = "0x7D49C0", VA = "0x1807D5FC0", Slot = "7")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDB5 token=0x600BDB5 RVA=0x7D5FC0"); }
+        get
+        {
+            // Reimplemented token=0x0600BDB5 nativeRVA=0x7D5FC0.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return 0f;
+        }
     }
 
     [Token(Token = "0x17001C74")]
@@ -137,7 +154,12 @@ public abstract class BaseSkill
     {
         [Token(Token = "0x600BDB6")]
         [Address(RVA = "0x6C37D0", Offset = "0x6C21D0", VA = "0x1806C37D0", Slot = "8")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDB6 token=0x600BDB6 RVA=0x6C37D0"); }
+        get
+        {
+            // Reimplemented token=0x0600BDB6 nativeRVA=0x6C37D0.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return 1f;
+        }
     }
 
     [Token(Token = "0x17001C75")]
@@ -145,83 +167,148 @@ public abstract class BaseSkill
     {
         [Token(Token = "0x600BDB7")]
         [Address(RVA = "0x912E90", Offset = "0x911890", VA = "0x180912E90", Slot = "9")]
-        get { throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDB7 token=0x600BDB7 RVA=0x912E90"); }
+        get
+        {
+            // Reimplemented token=0x0600BDB7 nativeRVA=0x912E90.
+            // Evidence: evidence/skillmanager-recovery.json.
+            return this.GetLevelProgress(this.Current);
+        }
     }
 
     [Token(Token = "0x600BDB4")]
     [Address(RVA = "0x912E80", Offset = "0x911880", VA = "0x180912E80", Slot = "6")]
     protected virtual int GetLevelForValue(float value)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDB4 token=0x600BDB4 RVA=0x912E80");
+        // Reimplemented token=0x0600BDB4 nativeRVA=0x912E80.
+        // Evidence: evidence/skillmanager-recovery.json.
+        float level = value / EXP_PER_LEVEL;
+        // CVTTSS2SI returns INT_MIN for NaN and out-of-range results.
+        return level >= int.MinValue && level < 2147483648f ? (int)level : int.MinValue;
     }
 
     [Token(Token = "0x600BDB8")]
     [Address(RVA = "0x912EF0", Offset = "0x9118F0", VA = "0x180912EF0")]
     protected BaseSkill(SkillManager.SkillAction[] actions)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDB8 token=0x600BDB8 RVA=0x912EF0");
+        // Reimplemented token=0x0600BDB8 nativeRVA=0x912EF0.
+        // Evidence: evidence/skillmanager-recovery.json.
+        this.SkillLevelChanged = new BindableEvent();
+        this.SkillExperienceChanged = new BindableEvent();
+        this.Actions__BackingField = actions;
+        foreach (SkillManager.SkillAction action in this.Actions)
+        {
+            action.ExternalEvent += this.OnTrigger;
+        }
     }
 
     [Token(Token = "0x600BDB9")]
     [Address(RVA = "0x9130F0", Offset = "0x911AF0", VA = "0x1809130F0")]
     protected float GetLevelProgress(float progress)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDB9 token=0x600BDB9 RVA=0x9130F0");
+        // Reimplemented token=0x0600BDB9 nativeRVA=0x9130F0.
+        // Evidence: evidence/skillmanager-recovery.json.
+        return progress / EXP_PER_LEVEL - this.Level;
     }
 
     [Token(Token = "0x600BDBA")]
     [Address(RVA = "0x913150", Offset = "0x911B50", VA = "0x180913150", Slot = "10")]
     protected virtual void OnTrigger(SkillManager.SkillAction skillAction, float val)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDBA token=0x600BDBA RVA=0x913150");
+        // Reimplemented token=0x0600BDBA nativeRVA=0x913150.
+        // Evidence: evidence/skillmanager-recovery.json.
+        this.SetCurrent(val + this.Current, silent: true);
+        this.LastCall = DateTimeExtensions.UtcNow;
     }
 
     [Token(Token = "0x600BDBB")]
     [Address(RVA = "0x6C2000", Offset = "0x6C0A00", VA = "0x1806C2000", Slot = "11")]
     public virtual void SetPointsEarnedInSession(float fatigue, bool updateEffectiveness = true)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDBB token=0x600BDBB RVA=0x6C2000");
+        // Reimplemented token=0x0600BDBB nativeRVA=0x6C2000.
+        // Evidence: evidence/skillmanager-recovery.json.
     }
 
     [Token(Token = "0x600BDBC")]
     [Address(RVA = "0x9131D0", Offset = "0x911BD0", VA = "0x1809131D0")]
     protected float ClampCurrent(float value)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDBC token=0x600BDBC RVA=0x9131D0");
+        // Reimplemented token=0x0600BDBC nativeRVA=0x9131D0.
+        // Evidence: evidence/skillmanager-recovery.json.
+        int maxLevel = 51;
+        if (this is Skill skill && skill.SkillManager.Perks != null)
+        {
+            maxLevel = skill.SkillManager.Perks.GetSkillMaxLevel(this.Id, maxLevel);
+        }
+        return Mathf.Clamp(value, 0f, maxLevel * EXP_PER_LEVEL);
     }
 
     [Token(Token = "0x600BDBD")]
     [Address(RVA = "0x913290", Offset = "0x911C90", VA = "0x180913290", Slot = "12")]
     public virtual void SetCurrent(float value, bool silent = false)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDBD token=0x600BDBD RVA=0x913290");
+        // Reimplemented token=0x0600BDBD nativeRVA=0x913290.
+        // Evidence: evidence/skillmanager-recovery.json.
+        bool unchanged = Mathf.Approximately(this.Current, value);
+        if (silent && unchanged)
+        {
+            return;
+        }
+
+        int previousLevel = this.Level;
+        this.Current = this.ClampCurrent(value);
+        if (!unchanged)
+        {
+            this.SkillExperienceChanged?.Invoke();
+        }
+        if (!silent || this.Level != previousLevel)
+        {
+            this.LevelChanged();
+        }
     }
 
     [Token(Token = "0x600BDBE")]
     [Address(RVA = "0x913390", Offset = "0x911D90", VA = "0x180913390", Slot = "13")]
     public virtual void RefreshPerkDependentState()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDBE token=0x600BDBE RVA=0x913390");
+        // Reimplemented token=0x0600BDBE nativeRVA=0x913390.
+        // Evidence: evidence/skillmanager-recovery.json.
+        this.Current = this.ClampCurrent(this.Current);
     }
 
     [Token(Token = "0x600BDBF")]
     [Address(RVA = "0x9133C0", Offset = "0x911DC0", VA = "0x1809133C0", Slot = "14")]
     protected virtual void LevelChanged()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDBF token=0x600BDBF RVA=0x9133C0");
+        // Reimplemented token=0x0600BDBF nativeRVA=0x9133C0.
+        // Evidence: evidence/skillmanager-recovery.json.
+        this.SkillLevelChanged?.Invoke();
     }
 
     [Token(Token = "0x600BDC0")]
     [Address(RVA = "0x9133F0", Offset = "0x911DF0", VA = "0x1809133F0", Slot = "15")]
     public virtual void Unsubscribe()
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDC0 token=0x600BDC0 RVA=0x9133F0");
+        // Reimplemented token=0x0600BDC0 nativeRVA=0x9133F0.
+        // Evidence: evidence/skillmanager-recovery.json.
+        foreach (SkillManager.SkillAction action in this.Actions)
+        {
+            action.ExternalEvent -= this.OnTrigger;
+        }
     }
 
     [Token(Token = "0x600BDC1")]
     [Address(RVA = "0x9135C0", Offset = "0x911FC0", VA = "0x1809135C0")]
     public void UpdateFromAnother(BaseSkill baseSkill)
     {
-        throw new NotImplementedException("UNRECOVERED IL2CPP BODY dummyToken=0x0600BDC1 token=0x600BDC1 RVA=0x9135C0");
+        // Reimplemented token=0x0600BDC1 nativeRVA=0x9135C0.
+        // Evidence: evidence/skillmanager-recovery.json.
+        int previousLevel = this.Level;
+        int incomingLevel = baseSkill.Level;
+        this.Current = baseSkill.Current;
+        this.SetPointsEarnedInSession(baseSkill.PointsEarned, updateEffectiveness: true);
+        if (previousLevel != incomingLevel)
+        {
+            this.LevelChanged();
+        }
     }
 }

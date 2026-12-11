@@ -2,7 +2,6 @@
 
 Only concrete members explicitly listed in managed-verified, artifact-bound
 proofs are promoted. Whole-type and whole-assembly completion are not inferred.
-Run after the slice verifiers, then run check_source_workspace.py independently.
 """
 from __future__ import annotations
 
@@ -13,7 +12,7 @@ import hashlib
 import json
 from pathlib import Path
 
-from check_source_workspace import bounded_file, inspect_method_states, marker_views, normalized_token
+from source_method_states import bounded_file, inspect_method_states, marker_views, normalized_token
 
 ROOT = Path(__file__).resolve().parent.parent
 ASSEMBLY = "RenderStack"
