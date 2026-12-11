@@ -441210,6 +441210,487 @@
       "image": "Assembly-CSharp.dll",
       "declaringType": "EFT.SkillManager",
       "declaringTypeDefinitionIndex": 7383,
+      "signature": "GetWeaponInfo",
+      "methodIndex": 48577,
+      "originalMethodToken": "0x0600BDC2",
+      "declarationDummyToken": "0x0600BDC2",
+      "originalNativeRva": "0x9136B0",
+      "status": "native-reviewed",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/SkillManager.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "Type weaponType = this.GetBuffsWeaponType(weapon.GetType());\nfloat recoilControl = this.RecoilControlImprove.Value;\nfloat reload = 0f;\nfloat swap = 0f;\nfloat recoil = 0f;\nfloat ergonomics = 0f;\nbool maxed = false;\nfloat doubleActionRecoil = 0f;\nfloat mountingErgonomics = 0f;\nfloat bipodErgonomics = 0f;\n\nif (!this.WeaponBuffs.ContainsKey(weaponType))\n{\n    Debug.Log(weaponType + \"<color=yellow> has no buffs</color>\");\n}\nelse\n{\n    Dictionary<EBuffId, FloatBuff> buffs = this.WeaponBuffs[weaponType];\n    reload = buffs[EBuffId.WeaponReloadBuff].Value + this.BotReloadSpeed.Value;\n    swap = buffs[EBuffId.WeaponSwapBuff].Value;\n    recoil = buffs[EBuffId.WeaponRecoilBuff].Value;\n    ergonomics = buffs[EBuffId.WeaponErgonomicsBuff].Value;\n    maxed = buffs[EBuffId.WeaponDoubleMastering].Value > 1f;\n    doubleActionRecoil = buffs[EBuffId.WeaponDoubleActionRecoilReduceBuff].Value;\n    mountingErgonomics = buffs[EBuffId.MountingErgonomicsGainPerLevel].Value;\n    bipodErgonomics = buffs[EBuffId.BipodErgonomicsGainPerLevel].Value;\n}\n\nbool drawElite = this.WeaponBoolenBuffs.ContainsKey(weaponType) && this.WeaponBoolenBuffs[weaponType][EBuffId.DrawElite].Value;\nint masteringLevel = this.GetMastering(weapon.Template.StringId)?.Level ?? 0;\nreturn new WeaponBuffsInfo\n{\n    DeltaErgonomics = ergonomics,\n    ReloadSpeed = 1f + reload,\n    RecoilSupression = new Vector2(recoil, recoilControl),\n    SwapSpeed = 1f + swap,\n    FixSpeed = 1f + this.TroubleFixing.Value,\n    Maxed = maxed,\n    AimMovementSpeed = masteringLevel * 0.05f,\n    AimSpeed = this.DrawSpeed.Value,\n    StiffDraw = drawElite | this.DrawElite.Value,\n    DoubleActionRecoilReduce = doubleActionRecoil,\n    MountingBonusErgo = mountingErgonomics,\n    BipodBonusErgo = bipodErgonomics,\n};",
+      "fieldToken": null,
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/skillmanager-completion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": false,
+        "managedVerified": false,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Static disassembly and metadata only."
+      },
+      "bodyEvidence": {
+        "report": "evidence/skillmanager-completion.json",
+        "originalToken": "0x0600BDC2"
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.SkillManager",
+      "declaringTypeDefinitionIndex": 7383,
+      "signature": "GetGrenadeInfo",
+      "methodIndex": 48579,
+      "originalMethodToken": "0x0600BDC4",
+      "declarationDummyToken": "0x0600BDC4",
+      "originalNativeRva": "0x913E10",
+      "status": "native-reviewed",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/SkillManager.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "// The type lookup runs even though the animator speed only uses the throwing skill.\nType grenadeType = grenade.GetType();\nif (typeof(Grenade).IsAssignableFrom(grenadeType))\n{\n    grenadeType = typeof(Grenade);\n}\n\nobject speedBuff = this.Throwing.Buffs[3].ValueObj;\nfloat maxSpeed = this.Settings.Throwing.MaxThrowSpeed;\nfloat bonus = Mathf.Min(Mathf.Min((float)speedBuff, maxSpeed), 2f);\nreturn new GrenadeBuffsInfo { GrenadeAnimatorSpeed = isAI ? 1f + bonus : 1f };",
+      "fieldToken": null,
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/skillmanager-completion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": false,
+        "managedVerified": false,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Static disassembly and metadata only."
+      },
+      "bodyEvidence": {
+        "report": "evidence/skillmanager-completion.json",
+        "originalToken": "0x0600BDC4"
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.SkillManager",
+      "declaringTypeDefinitionIndex": 7383,
+      "signature": "GetWeaponBuffs",
+      "methodIndex": 48580,
+      "originalMethodToken": "0x0600BDC5",
+      "declarationDummyToken": "0x0600BDC5",
+      "originalNativeRva": "0x914020",
+      "status": "native-reviewed",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/SkillManager.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "FloatBuff reload = new FloatBuff { Id = EBuffId.WeaponReloadBuff }.PerLevel(0.004f);\nFloatBuff swap = new FloatBuff { Id = EBuffId.WeaponSwapBuff }.PerLevel(0.008f);\nFloatBuff recoil = new FloatBuff { Id = EBuffId.WeaponRecoilBuff }.PerLevel(this.Settings.WeaponSkillRecoilBonusPerLevel);\nFloatBuff ergonomics = new FloatBuff { Id = EBuffId.WeaponErgonomicsBuff }.PerLevel(0.002f);\nFloatBuff doubleActionRecoil = new FloatBuff { Id = EBuffId.WeaponDoubleActionRecoilReduceBuff, HidenForPlayers = true }.PerLevel(0.01f);\nFloatBuff doubleMastering = new FloatBuff { Id = EBuffId.WeaponDoubleMastering, BuffType = EBuffType.Elite }\n    .Custom(_003C_003Ec._003C_003E9__73_0 ??= _003C_003Ec._003C_003E9._003CGetWeaponBuffs_003Eb__73_0)\n    .Elite(2f)\n    .Default(1f);\nvar drawElite = new BooleanBuff { Id = EBuffId.DrawElite, BuffType = EBuffType.Elite };\nFloatBuff mounting = new FloatBuff { Id = EBuffId.MountingErgonomicsGainPerLevel, HidenForPlayers = true }.PerLevel(this.Settings.MountingErgonomicsBonusPerLevel);\nFloatBuff bipod = new FloatBuff { Id = EBuffId.BipodErgonomicsGainPerLevel, HidenForPlayers = true }.PerLevel(this.Settings.BipodErgonomicsBonusPerLevel);\n\nthis.WeaponBoolenBuffs.Add(ofType, new Dictionary<EBuffId, BooleanBuff> { { EBuffId.DrawElite, drawElite } });\nthis.WeaponBuffs.Add(\n    ofType,\n    new Dictionary<EBuffId, FloatBuff>\n    {\n        { EBuffId.WeaponReloadBuff, reload },\n        { EBuffId.WeaponSwapBuff, swap },\n        { EBuffId.WeaponRecoilBuff, recoil },\n        { EBuffId.WeaponErgonomicsBuff, ergonomics },\n        { EBuffId.WeaponDoubleMastering, doubleMastering },\n        { EBuffId.WeaponDoubleActionRecoilReduceBuff, doubleActionRecoil },\n        { EBuffId.MountingErgonomicsGainPerLevel, mounting },\n        { EBuffId.BipodErgonomicsGainPerLevel, bipod },\n    }\n);\nreturn new Buff[] { reload, swap, recoil, doubleMastering, doubleActionRecoil, ergonomics, drawElite, mounting, bipod };",
+      "fieldToken": null,
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/skillmanager-completion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": false,
+        "managedVerified": false,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Static disassembly and metadata only."
+      },
+      "bodyEvidence": {
+        "report": "evidence/skillmanager-completion.json",
+        "originalToken": "0x0600BDC5"
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.SkillManager",
+      "declaringTypeDefinitionIndex": 7383,
+      "signature": "CreateCombat",
+      "methodIndex": 48582,
+      "originalMethodToken": "0x0600BDC7",
+      "declarationDummyToken": "0x0600BDC7",
+      "originalNativeRva": "0x914A00",
+      "status": "native-reviewed",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/SkillManager.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "float[][] factors =\n{\n    this.Settings.Pistol.ArrayValues(),\n    this.Settings.Shotgun.ArrayValues(),\n    this.Settings.Assault.ArrayValues(),\n    this.Settings.Sniper.ArrayValues(),\n    this.Settings.DMR.ArrayValues(),\n    this.Settings.Revolver.ArrayValues(),\n};\n\nthis.Pistol = new WeaponSkill(this, ESkillId.Pistol, typeof(InventoryLogic.Pistol), factors[0]);\nthis.Revolver = new WeaponSkill(this, ESkillId.Revolver, typeof(InventoryLogic.Revolver), factors[5]);\nthis.SMG = new WeaponSkill(this, ESkillId.SMG, typeof(Smg), factors[2]);\nthis.Assault = new WeaponSkill(this, ESkillId.Assault, typeof(BaseAssault), factors[2]);\nthis.Shotgun = new WeaponSkill(this, ESkillId.Shotgun, typeof(InventoryLogic.Shotgun), factors[1]);\nthis.Sniper = new WeaponSkill(this, ESkillId.Sniper, typeof(SniperRifle), factors[3]);\nthis.LMG = new WeaponSkill(this, ESkillId.LMG, typeof(MachineGun), factors[2]);\n// The native type arguments for HMG and AttachedLauncher are System.Int32 and System.Single.\nthis.HMG = new WeaponSkill(this, ESkillId.HMG, typeof(int), factors[2]);\nthis.Launcher = new WeaponSkill(this, ESkillId.Launcher, typeof(InventoryLogic.Launcher), factors[0]);\nthis.AttachedLauncher = new WeaponSkill(this, ESkillId.AttachedLauncher, typeof(float), factors[0]);\nthis.Melee = new WeaponSkill(this, ESkillId.Melee, typeof(Knife), factors[0]);\nthis.DMR = new WeaponSkill(this, ESkillId.DMR, typeof(MarksmanRifle), factors[4]);\n\nthis.Throwing = new Skill(\n    this,\n    ESkillId.Throwing,\n    ESkillClass.Combat,\n    new[] { this.ThrowAction.Factor(this.Settings.Throwing.ThrowAction) },\n    new Buff[]\n    {\n        this.ThrowingStrengthBuff.PerLevel(0.005f),\n        this.ThrowingEnergyExpenses.PerLevel(0.01f),\n        this.ThrowingEliteBuff,\n        this.ThrowingSpeedBuff.PerLevel(this.Settings.Throwing.AdditiveThrowSpeedPerLevel),\n    }\n);\nthis.RecoilControl = new Skill(\n    this,\n    ESkillId.RecoilControl,\n    ESkillClass.Combat,\n    Array.Empty<SkillAction>(),\n    new Buff[] { this.RecoilControlImprove.PerLevel(this.Settings.RecoilControl.RecoilBonusPerLevel) }\n);\nthis.AimDrills = new Skill(\n    this,\n    ESkillId.AimDrills,\n    ESkillClass.Combat,\n    new[] { this.WeaponShotAction.Where(this._003CCreateCombat_003Eb__110_0).Factor(this.Settings.AimDrills.WeaponShotAction) },\n    new Buff[] { this.DrawSpeed.Max(0.5f), this.DrawElite, this.DrawTremor, this.AimingVolumeReduction.Max(0.5f) }\n);\nthis.TroubleShooting = new Skill(\n    this,\n    ESkillId.TroubleShooting,\n    ESkillClass.Combat,\n    new[] { this.WeaponFixAction.Factor(this.Settings.TroubleShooting.SkillPointsPerMalfFix) },\n    new Buff[]\n    {\n        this.TroubleFixing.PerLevel(this.Settings.TroubleShooting.MalfRepairSpeedBonusPerLevel),\n        this.TroubleFixingExamineMalfElite,\n        this.TroubleFixingDurElite,\n        this.TroubleFixingMagElite,\n        this.TroubleFixingAmmoElite,\n    }\n);",
+      "fieldToken": null,
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/skillmanager-completion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": false,
+        "managedVerified": false,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Static disassembly and metadata only."
+      },
+      "bodyEvidence": {
+        "report": "evidence/skillmanager-completion.json",
+        "originalToken": "0x0600BDC7"
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.SkillManager",
+      "declaringTypeDefinitionIndex": 7383,
+      "signature": "CreateMental",
+      "methodIndex": 48591,
+      "originalMethodToken": "0x0600BDD0",
+      "declarationDummyToken": "0x0600BDD0",
+      "originalNativeRva": "0x916640",
+      "status": "native-reviewed",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/SkillManager.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "this.Perception = new Skill(\n    this,\n    ESkillId.Perception,\n    ESkillClass.Mental,\n    new SkillAction[] { this.OnlineAction.Factor(2.5f), this.UniqueLoot.Factor(0.334f) },\n    new Buff[] { this.PerceptionLootDot.PerLevel(0.02f), this.PerceptionEliteNoIdea }\n);\n\nvar intellectActions = new List<SkillAction>\n{\n    this.ExamineAction.Factor(this.Settings.Intellect.ExamineAction),\n    this.SkillProgress\n        .Where(_003C_003Ec._003C_003E9__133_5 ??= _003C_003Ec._003C_003E9._003CCreateMental_003Eb__133_5)\n        .Factor(this.Settings.Intellect.SkillProgress),\n    this.RepairAction.Factor(this.Settings.Intellect.RepairAction),\n};\nGlobalConfiguration.Crafting crafting = this.Settings.Crafting;\nif (crafting.CraftingPointsToIntelligence > 0f)\n{\n    SkillAction craftingProgress = this.SkillProgress\n        .Where(_003C_003Ec._003C_003E9__133_6 ??= _003C_003Ec._003C_003E9._003CCreateMental_003Eb__133_6)\n        .Factor(1f / crafting.CraftingPointsToIntelligence);\n    craftingProgress.SimpleCalculation = true;\n    intellectActions.Add(craftingProgress);\n}\nthis.Intellect = new Skill(\n    this,\n    ESkillId.Intellect,\n    ESkillClass.Mental,\n    intellectActions.ToArray(),\n    new Buff[]\n    {\n        this.IntellectEliteAmmoCounter,\n        this.IntellectEliteContainerScope,\n        this.IntellectEliteNaturalLearner,\n        this.IntellectLearningSpeed.PerLevel(0.02f),\n        this.IntellectWeaponMaintance.PerLevel(0.02f),\n        this.IntellectRepairPointsCostReduction.PerLevel(this.Settings.Intellect.RepairPointsCostReduction),\n    }\n);\n\nthis.Attention = new Skill(\n    this,\n    ESkillId.Attention,\n    ESkillClass.Mental,\n    new SkillAction[]\n    {\n        this.ExamineWithInstruction.Factor(this.Settings.Attention.ExamineWithInstruction),\n        this.FindAction\n            .Where(_003C_003Ec._003C_003E9__133_0 ??= _003C_003Ec._003C_003E9._003CCreateMental_003Eb__133_0)\n            .Factor(this.Settings.Attention.FindActionTrue),\n        this.FindAction\n            .Where(_003C_003Ec._003C_003E9__133_1 ??= _003C_003Ec._003C_003E9._003CCreateMental_003Eb__133_1)\n            .Factor(this.Settings.Attention.FindActionFalse),\n    },\n    new Buff[]\n    {\n        this.AttentionEliteExtraLootExp,\n        this.AttentionEliteLuckySearch.Elite(0.5f).PerLevel(0f),\n        this.AttentionLootSpeed.PerLevel(0.02f),\n        this.AttentionExamine.PerLevel(0.02f),\n    }\n);\n\nthis.Charisma = new Skill(\n    this,\n    ESkillId.Charisma,\n    ESkillClass.Mental,\n    new SkillAction[]\n    {\n        this.SkillProgress\n            .Where(_003C_003Ec._003C_003E9__133_2 ??= _003C_003Ec._003C_003E9._003CCreateMental_003Eb__133_2)\n            .Factor(this.Settings.Charisma.SkillProgressInt),\n        this.SkillProgress\n            .Where(_003C_003Ec._003C_003E9__133_3 ??= _003C_003Ec._003C_003E9._003CCreateMental_003Eb__133_3)\n            .Factor(this.Settings.Charisma.SkillProgressAtn),\n        this.SkillProgress\n            .Where(_003C_003Ec._003C_003E9__133_4 ??= _003C_003Ec._003C_003E9._003CCreateMental_003Eb__133_4)\n            .Factor(this.Settings.Charisma.SkillProgressPer),\n    },\n    new Buff[]\n    {\n        this.CharismaDailyQuestsRerollDiscount.PerLevel(this.Settings.Charisma.BonusSettings.LevelBonusSettings.RepeatableQuestChangeDiscount),\n        this.CharismaHealingDiscount.PerLevel(this.Settings.Charisma.BonusSettings.LevelBonusSettings.HealthRestoreDiscount),\n        this.CharismaInsuranceDiscount.PerLevel(this.Settings.Charisma.BonusSettings.LevelBonusSettings.InsuranceDiscount),\n        this.CharismaExfiltrationDiscount.PerLevel(this.Settings.Charisma.BonusSettings.LevelBonusSettings.PaidExitDiscount),\n        this.CharismaEliteScavCaseDiscount.Elite(this.Settings.Charisma.BonusSettings.EliteBonusSettings.ScavCaseDiscount),\n        this.CharismaEliteFenceRepPenaltyReduction.Elite(this.Settings.Charisma.BonusSettings.EliteBonusSettings.FenceStandingLossDiscount),\n        this.CharismaEliteAdditionalDailyQuests.Elite(this.Settings.Charisma.BonusSettings.EliteBonusSettings.RepeatableQuestExtraCount),\n    }\n);",
+      "fieldToken": null,
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/skillmanager-completion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": false,
+        "managedVerified": false,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Static disassembly and metadata only."
+      },
+      "bodyEvidence": {
+        "report": "evidence/skillmanager-completion.json",
+        "originalToken": "0x0600BDD0"
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.SkillManager",
+      "declaringTypeDefinitionIndex": 7383,
+      "signature": "CreatePhysical",
+      "methodIndex": 48592,
+      "originalMethodToken": "0x0600BDD1",
+      "declarationDummyToken": "0x0600BDD1",
+      "originalNativeRva": "0x9182E0",
+      "status": "native-reviewed",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/SkillManager.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "var display = new _003C_003Ec__DisplayClass140_0 { _003C_003E4__this = this };\nthis.Endurance = new Skill(\n    this,\n    ESkillId.Endurance,\n    ESkillClass.Physical,\n    new SkillAction[]\n    {\n        this.SprintAction.Factor(display._003CCreatePhysical_003Eb__0),\n        this.MovementAction.Factor(display._003CCreatePhysical_003Eb__1),\n    },\n    new Buff[]\n    {\n        this.EnduranceBuffEnduranceInc.Max(0.5f).Elite(0.7f),\n        this.EnduranceHands.PerLevel(0f).Elite(0.5f),\n        this.EnduranceBuffJumpCostRed.Max(0.3f),\n        this.EnduranceBuffBreathTimeInc.Max(1f),\n        this.EnduranceBuffRestoration.Max(0.5f).Elite(0.75f),\n        this.EnduranceBreathElite.PerLevel(0f).Elite(1f),\n    }\n);\n\nthis.Strength = new Skill(\n    this,\n    ESkillId.Strength,\n    ESkillClass.Physical,\n    new SkillAction[]\n    {\n        this.SprintAction.Factor(display._003CCreatePhysical_003Eb__2),\n        this.MovementAction.Factor(display._003CCreatePhysical_003Eb__3),\n        this.PushUp.Factor(display._003CCreatePhysical_003Eb__4),\n        this.FistfightAction.Factor(0.2f),\n        this.ThrowAction.Factor(0.2f),\n    },\n    new Buff[]\n    {\n        this.StrengthBuffJumpHeightInc.Max(0.2f),\n        this.StrengthBuffLiftWeightInc.Max(0.3f),\n        this.StrengthBuffMeleePowerInc.Max(0.3f),\n        this.StrengthBuffSprintSpeedInc.Max(0.2f),\n        this.StrengthBuffThrowDistanceInc.Max(0.2f),\n        this.StrengthBuffAimFatigue.Max(0.2f),\n        this.StrengthBuffElite,\n        this.StrengthBuffMeleeCrits.PerLevel(0f).Elite(0.5f),\n    }\n);\n\nthis.Vitality = new Skill(\n    this,\n    ESkillId.Vitality,\n    ESkillClass.Physical,\n    new SkillAction[]\n    {\n        this.DamageTakenAction.Factor(this.Settings.Vitality.DamageTakenAction),\n        this.HealthNegativeEffect\n            .Where(_003C_003Ec._003C_003E9__140_5 ??= _003C_003Ec._003C_003E9._003CCreatePhysical_003Eb__140_5)\n            .Factor(this.Settings.Vitality.HealthNegativeEffect),\n    },\n    new Buff[]\n    {\n        this.VitalityBuffBleedChanceRed.PerLevel(0.012f),\n        this.VitalityBuffSurviobilityInc.PerLevel(0.004f),\n        this.VitalityBuffRegeneration,\n        this.VitalityBuffBleedStop,\n    }\n);\n\ndisplay.skillsRelatedToHealth = new[] { ESkillId.Strength, ESkillId.Endurance, ESkillId.Vitality };\nthis.Health = new Skill(\n    this,\n    ESkillId.Health,\n    ESkillClass.Physical,\n    new SkillAction[] { this.SkillProgress.Where(display._003CCreatePhysical_003Eb__6).Factor(this.Settings.Health.SkillProgress) },\n    new Buff[]\n    {\n        this.HealthBreakChanceRed.PerLevel(0.012f),\n        this.HealthEnergy.PerLevel(0.006f),\n        this.HealthHydration.PerLevel(0.006f),\n        this.HealthEliteAbsorbDamage,\n    }\n);\n\nSkillAction hydration = this.HydrationChanged.Where(_003C_003Ec._003C_003E9__140_7 ??= _003C_003Ec._003C_003E9._003CCreatePhysical_003Eb__140_7);\nSkillAction energy = this.EnergyChanged.Where(_003C_003Ec._003C_003E9__140_8 ??= _003C_003Ec._003C_003E9._003CCreatePhysical_003Eb__140_8);\nthis.Metabolism = new Skill(\n    this,\n    ESkillId.Metabolism,\n    ESkillClass.Physical,\n    new SkillAction[]\n    {\n        hydration.Factor(this.Settings.Metabolism.HydrationRecoveryRate),\n        energy.Factor(this.Settings.Metabolism.EnergyRecoveryRate),\n    },\n    new Buff[]\n    {\n        this.MetabolismEliteBuffNoDyhydration,\n        this.MetabolismRatioPlus.PerLevel(0.01f),\n        this.MetabolismMiscDebuffTime.PerLevel(0.01f),\n    }\n);\n\nthis.StressResistance = new Skill(\n    this,\n    ESkillId.StressResistance,\n    ESkillClass.Physical,\n    new SkillAction[]\n    {\n        this.HealthNegativeEffect\n            .Where(_003C_003Ec._003C_003E9__140_9 ??= _003C_003Ec._003C_003E9._003CCreatePhysical_003Eb__140_9)\n            .Factor(this.Settings.StressResistance.HealthNegativeEffect),\n        this.LowHPDuration.Factor(this.Settings.StressResistance.LowHPDuration),\n    },\n    new Buff[] { this.StressPain.PerLevel(0.01f), this.StressTremor.PerLevel(0.012f), this.StressBerserk }\n);\n\nthis.Immunity = new Skill(\n    this,\n    ESkillId.Immunity,\n    ESkillClass.Physical,\n    new SkillAction[]\n    {\n        this.HealthNegativeEffect\n            .Where(_003C_003Ec._003C_003E9__140_10 ??= _003C_003Ec._003C_003E9._003CCreatePhysical_003Eb__140_10)\n            .Factor(this.Settings.Immunity.HealthNegativeEffect),\n        this.StimulatorNegativeBuff.Factor(this.Settings.Immunity.StimulatorNegativeBuff),\n    },\n    new Buff[]\n    {\n        this.ImmunityMiscEffects.PerLevel(0.01f),\n        this.ImmunityPoisonBuff.PerLevel(0.01f),\n        this.ImmunityPainKiller.PerLevel(0.006f),\n        this.ImmunityAvoidPoisonChance.Default(0f).Elite(0.9f),\n        this.ImmunityAvoidMiscEffectsChance.Default(0f).Elite(0.9f),\n    }\n);",
+      "fieldToken": null,
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/skillmanager-completion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": false,
+        "managedVerified": false,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Static disassembly and metadata only."
+      },
+      "bodyEvidence": {
+        "report": "evidence/skillmanager-completion.json",
+        "originalToken": "0x0600BDD1"
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.SkillManager",
+      "declaringTypeDefinitionIndex": 7383,
+      "signature": "CreatePractical",
+      "methodIndex": 48593,
+      "originalMethodToken": "0x0600BDD2",
+      "declarationDummyToken": "0x0600BDD2",
+      "originalNativeRva": "0x91A670",
+      "status": "native-reviewed",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/SkillManager.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "SkillAction craftTimer = this.HideoutCraftTimerAction.Factor(this._003CCreatePractical_003Eb__188_0);\nGlobalConfiguration.Crafting crafting = this.Settings.Crafting;\nthis.Crafting = new ClientAuthorizedSkill(\n    this,\n    ESkillId.Crafting,\n    ESkillClass.Practical,\n    new SkillAction[] { craftTimer, this.UniqueCrafting.Factor(crafting.PointsPerUniqueCraftCycle / crafting.UniqueCraftsPerCycle) },\n    new Buff[]\n    {\n        this.SingleCraftTimeReduce.PerLevel(this.Settings.Crafting.CraftTimeReductionPerLevel / 100f),\n        this.ContinueCraftTimeReduce.PerLevel(this.Settings.Crafting.ProductionTimeReductionPerLevel / 100f),\n        this.EliteCrafting,\n    }\n);\n\nvar hideoutActions = new List<SkillAction>\n{\n    this.HideoutCompleteCraftAction.Factor(this.Settings.HideoutManagement.SkillPointsPerCraft),\n    this.HideoutZoneUpgradeAction.Factor(this.Settings.HideoutManagement.SkillPointsPerAreaUpgrade),\n};\nforeach (var (area, pointsRate) in this.Settings.HideoutManagement.SkillPointsRate)\n{\n    var display = new _003C_003Ec__DisplayClass188_0 { _003C_003E4__this = this, pointsRate = pointsRate };\n    var consumption = new SkillDependency<(float, bool)>();\n    // Factor subscribes a derived action. Both collections retain the original dependency.\n    consumption.Factor(display._003CCreatePractical_003Eb__7);\n    this.ConsumptionActions.Add(area, consumption);\n    hideoutActions.Add(consumption);\n}\nthis.HideoutManagement = new ClientAuthorizedSkill(\n    this,\n    ESkillId.HideoutManagement,\n    ESkillClass.Practical,\n    hideoutActions.ToArray(),\n    new Buff[]\n    {\n        this.HideoutExtraSlots,\n        this.ZoneBonusBoost.PerLevel((float)this.Settings.HideoutManagement.SkillBoostPercent),\n        this.HideoutResourceConsumption.PerLevel(this.Settings.HideoutManagement.ConsumptionReductionPerLevel / 100f),\n    }\n);\n\nthis.CovertMovement = new Skill(\n    this,\n    ESkillId.CovertMovement,\n    ESkillClass.Practical,\n    new SkillAction[] { this.MovementAction.Factor(this._003CCreatePractical_003Eb__188_1) },\n    new Buff[]\n    {\n        this.CovertMovementSoftSurfaceReduction.PerLevel(0.012f),\n        this.CovertMovementHardSurfaceReduction.PerLevel(0.006f).Elite(0.6f),\n        this.CovertMovementElite,\n        this.CovertMovementSpeed.Custom(_003C_003Ec._003C_003E9__188_2 ??= _003C_003Ec._003C_003E9._003CCreatePractical_003Eb__188_2),\n        this.CovertMovementEquipment.PerLevel(0.012f),\n    }\n);\n\nthis.Surgery = new Skill(\n    this,\n    ESkillId.Surgery,\n    ESkillClass.Practical,\n    new SkillAction[]\n    {\n        this.SurgeryAction.Factor(this.Settings.Surgery.SurgeryAction),\n        this.SkillProgress\n            .Where(_003C_003Ec._003C_003E9__188_3 ??= _003C_003Ec._003C_003E9._003CCreatePractical_003Eb__188_3)\n            .Factor(this.Settings.Surgery.SkillProgress),\n    },\n    new Buff[] { this.SurgerySpeed.Max(0.2f).Elite(0.4f), this.SurgeryReducePenalty.PerLevel(0.01f).Elite(1f) }\n);\n\nthis.Search = new Skill(\n    this,\n    ESkillId.Search,\n    ESkillClass.Practical,\n    new SkillAction[]\n    {\n        this.SearchAction.Factor(this.Settings.Search.SearchAction),\n        this.FindAction\n            .Where(_003C_003Ec._003C_003E9__188_4 ??= _003C_003Ec._003C_003E9._003CCreatePractical_003Eb__188_4)\n            .Factor(this.Settings.Search.FindAction),\n    },\n    new Buff[] { this.SearchDouble, this.SearchBuffSpeed.PerLevel(0.01f) }\n);\n\nthis.Sniping = new Skill(\n    this,\n    ESkillId.Sniping,\n    ESkillClass.Practical,\n    new SkillAction[]\n    {\n        this.KillAction\n            .Where(_003C_003Ec._003C_003E9__188_5 ??= _003C_003Ec._003C_003E9._003CCreatePractical_003Eb__188_5)\n            .Factor(1f),\n    },\n    Array.Empty<Buff>()\n);\nthis.ProneMovement = new Skill(this, ESkillId.ProneMovement, ESkillClass.Practical, Array.Empty<SkillAction>(), Array.Empty<Buff>());\n\nthis.LightVests = new Skill(\n    this,\n    ESkillId.LightVests,\n    ESkillClass.Practical,\n    new SkillAction[] { this.LightArmorDamageTakenAction.Factor(0.05f) },\n    new Buff[]\n    {\n        this.LightVestMoveSpeedPenaltyReduction.PerLevel(this.Settings.LightVests.MoveSpeedPenaltyReductionLVestsReducePerLevel),\n        this.LightVestMeleeWeaponDamageReduction.PerLevel(this.Settings.LightVests.MeleeDamageLVestsReducePerLevel),\n        this.LightVestRepairDegradationReduction.PerLevel(this.Settings.LightVests.WearAmountRepairLVestsReducePerLevel),\n        this.LightVestBleedingProtection,\n        this.LightVestDeteriorationChanceOnRepairReduce,\n    }\n);\nthis.HeavyVests = new Skill(\n    this,\n    ESkillId.HeavyVests,\n    ESkillClass.Practical,\n    new SkillAction[] { this.HeavyArmorDamageTakenAction.Factor(0.025f) },\n    new Buff[]\n    {\n        this.HeavyVestMoveSpeedPenaltyReduction.PerLevel(this.Settings.HeavyVests.MoveSpeedPenaltyReductionHVestsReducePerLevel),\n        this.HeavyVestBluntThroughputDamageReduction.PerLevel(this.Settings.HeavyVests.BluntThroughputDamageHVestsReducePerLevel),\n        this.HeavyVestRepairDegradationReduction.PerLevel(this.Settings.HeavyVests.WearAmountRepairHVestsReducePerLevel),\n        this.HeavyVestNoBodyDamageDeflectChance,\n        this.HeavyVestDeteriorationChanceOnRepairReduce,\n    }\n);\n\nthis.WeaponModding = new Skill(this, ESkillId.WeaponModding, ESkillClass.Practical, Array.Empty<SkillAction>(), Array.Empty<Buff>());\nthis.AdvancedModding = new Skill(this, ESkillId.AdvancedModding, ESkillClass.Practical, Array.Empty<SkillAction>(), Array.Empty<Buff>());\nthis.Lockpicking = new Skill(this, ESkillId.Lockpicking, ESkillClass.Practical, Array.Empty<SkillAction>(), Array.Empty<Buff>());\nthis.WeaponTreatment = new ClientAuthorizedSkill(\n    this,\n    ESkillId.WeaponTreatment,\n    ESkillClass.Practical,\n    new SkillAction[] { this.WeaponRepairedAction.Factor(this.Settings.WeaponTreatment.SkillPointsPerRepair) },\n    new Buff[]\n    {\n        this.WeaponDurabilityLosOnShotReduce.PerLevel(this.Settings.WeaponTreatment.DurabilityLossReducePerLevel),\n        this.WearAmountRepairGunsReducePerLevel.PerLevel(this.Settings.WeaponTreatment.WearAmountRepairGunsReducePerLevel),\n        this.WearChanceRepairGunsReduceEliteLevel,\n    }\n);\n\nthis.MagDrills = new Skill(\n    this,\n    ESkillId.MagDrills,\n    ESkillClass.Practical,\n    new SkillAction[]\n    {\n        this.RaidLoadedAmmoAction.Factor(this.Settings.MagDrills.RaidLoadedAmmoAction),\n        this.RaidUnloadedAmmoAction.Factor(this.Settings.MagDrills.RaidUnloadedAmmoAction),\n        this.MagazineCheckAction.Factor(this.Settings.MagDrills.MagazineCheckAction),\n    },\n    new Buff[]\n    {\n        this.MagDrillsLoadSpeed.PerLevel(0.6f),\n        this.MagDrillsUnloadSpeed.PerLevel(0.6f),\n        this.MagDrillsInventoryCheckSpeed.PerLevel(0.8f),\n        this.MagDrillsInventoryCheckAccuracy.Custom(_003C_003Ec._003C_003E9__188_6 ??= _003C_003Ec._003C_003E9._003CCreatePractical_003Eb__188_6),\n        this.MagDrillsInstantCheck,\n        this.MagDrillsLoadProgression,\n    }\n);\nthis.Freetrading = new Skill(this, ESkillId.Freetrading, ESkillClass.Practical, Array.Empty<SkillAction>(), Array.Empty<Buff>());\nthis.Barter = new Skill(this, ESkillId.Barter, ESkillClass.Practical, Array.Empty<SkillAction>(), Array.Empty<Buff>());",
+      "fieldToken": null,
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/skillmanager-completion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": false,
+        "managedVerified": false,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Static disassembly and metadata only."
+      },
+      "bodyEvidence": {
+        "report": "evidence/skillmanager-completion.json",
+        "originalToken": "0x0600BDD2"
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.SkillManager",
+      "declaringTypeDefinitionIndex": 7383,
+      "signature": "GetBearSpecial",
+      "methodIndex": 48594,
+      "originalMethodToken": "0x0600BDD3",
+      "declarationDummyToken": "0x0600BDD3",
+      "originalNativeRva": "0x91D220",
+      "status": "native-reviewed",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/SkillManager.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "this.BearAssaultoperations = new Skill(this, ESkillId.BearAssaultoperations, ESkillClass.Special, Array.Empty<SkillAction>(), Array.Empty<Buff>());\nthis.BearAuthority = new Skill(this, ESkillId.BearAuthority, ESkillClass.Special, Array.Empty<SkillAction>(), Array.Empty<Buff>());\nthis.BearAksystems = new Skill(this, ESkillId.BearAksystems, ESkillClass.Special, Array.Empty<SkillAction>(), Array.Empty<Buff>());\nthis.BearHeavycaliber = new Skill(this, ESkillId.BearHeavycaliber, ESkillClass.Special, Array.Empty<SkillAction>(), Array.Empty<Buff>());\nthis.BearRawpower = new Skill(this, ESkillId.BearRawpower, ESkillClass.Special, Array.Empty<SkillAction>(), Array.Empty<Buff>());\nreturn new[] { this.BearAssaultoperations, this.BearAuthority, this.BearAksystems, this.BearHeavycaliber, this.BearRawpower };",
+      "fieldToken": null,
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/skillmanager-completion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": false,
+        "managedVerified": false,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Static disassembly and metadata only."
+      },
+      "bodyEvidence": {
+        "report": "evidence/skillmanager-completion.json",
+        "originalToken": "0x0600BDD3"
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.SkillManager",
+      "declaringTypeDefinitionIndex": 7383,
+      "signature": "GetUsecSpecial",
+      "methodIndex": 48595,
+      "originalMethodToken": "0x0600BDD4",
+      "declarationDummyToken": "0x0600BDD4",
+      "originalNativeRva": "0x91D930",
+      "status": "native-reviewed",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/SkillManager.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "this.UsecArsystems = new Skill(this, ESkillId.UsecArsystems, ESkillClass.Special, Array.Empty<SkillAction>(), Array.Empty<Buff>());\nthis.UsecDeepweaponmodding = new Skill(this, ESkillId.UsecDeepweaponmodding, ESkillClass.Special, Array.Empty<SkillAction>(), Array.Empty<Buff>());\nthis.UsecLongrangeoptics = new Skill(this, ESkillId.UsecLongrangeoptics, ESkillClass.Special, Array.Empty<SkillAction>(), Array.Empty<Buff>());\nthis.UsecNegotiations = new Skill(this, ESkillId.UsecNegotiations, ESkillClass.Special, Array.Empty<SkillAction>(), Array.Empty<Buff>());\nthis.UsecTactics = new Skill(this, ESkillId.UsecTactics, ESkillClass.Special, Array.Empty<SkillAction>(), Array.Empty<Buff>());\nreturn new[] { this.UsecArsystems, this.UsecDeepweaponmodding, this.UsecLongrangeoptics, this.UsecNegotiations, this.UsecTactics };",
+      "fieldToken": null,
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/skillmanager-completion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": false,
+        "managedVerified": false,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Static disassembly and metadata only."
+      },
+      "bodyEvidence": {
+        "report": "evidence/skillmanager-completion.json",
+        "originalToken": "0x0600BDD4"
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.SkillManager",
+      "declaringTypeDefinitionIndex": 7383,
+      "signature": "BotSkillset",
+      "methodIndex": 48596,
+      "originalMethodToken": "0x0600BDD5",
+      "declarationDummyToken": "0x0600BDD5",
+      "originalNativeRva": "0x91E040",
+      "status": "native-reviewed",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/SkillManager.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "this.BotReload = new Skill(this, ESkillId.BotReload, ESkillClass.Special, Array.Empty<SkillAction>(), new Buff[] { this.BotReloadSpeed.PerLevel(0.1f) });\nthis.BotSoundGoef = new Skill(this, ESkillId.BotSound, ESkillClass.Special, Array.Empty<SkillAction>(), new Buff[] { this.BotSoundCoef.PerLevel(0.02f) });",
+      "fieldToken": null,
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/skillmanager-completion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": false,
+        "managedVerified": false,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Static disassembly and metadata only."
+      },
+      "bodyEvidence": {
+        "report": "evidence/skillmanager-completion.json",
+        "originalToken": "0x0600BDD5"
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.SkillManager",
+      "declaringTypeDefinitionIndex": 7383,
+      "signature": ".ctor",
+      "methodIndex": 48608,
+      "originalMethodToken": "0x0600BDE1",
+      "declarationDummyToken": "0x0600BDE1",
+      "originalNativeRva": "0x91EEC0",
+      "status": "native-reviewed",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/SkillManager.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "foreach (SkillsDescriptor.SkillInfoDescriptor info in descriptor.Common.EmptyIfNull())\n{\n    this.GetSkill(info.Id)?.UpdateFromInfo(info);\n}\n\nGlobalConfiguration.MasteringGroup[] groups = Singleton<GlobalConfiguration>.Instance.Mastering;\nforeach (SkillsDescriptor.MasteringInfoDescriptor mastering in descriptor.Mastering.EmptyIfNull())\n{\n    var display = new _003C_003Ec__DisplayClass245_0 { mastering = mastering };\n    GlobalConfiguration.MasteringGroup group = groups.FirstOrDefault(display._003C_002Ector_003Eb__0);\n    this.MasterNewWeapon(group, mastering.Progress, mastering.KillCount);\n}",
+      "fieldToken": null,
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/skillmanager-completion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": false,
+        "managedVerified": false,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Static disassembly and metadata only."
+      },
+      "bodyEvidence": {
+        "report": "evidence/skillmanager-completion.json",
+        "originalToken": "0x0600BDE1"
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.SkillManager",
+      "declaringTypeDefinitionIndex": 7383,
+      "signature": ".ctor",
+      "methodIndex": 48609,
+      "originalMethodToken": "0x0600BDE2",
+      "declarationDummyToken": "0x0600BDE2",
+      "originalNativeRva": "0x91F4D0",
+      "status": "native-reviewed",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/SkillManager.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "this.WeaponBuffs = new Dictionary<Type, Dictionary<EBuffId, FloatBuff>>();\nthis.WeaponBoolenBuffs = new Dictionary<Type, Dictionary<EBuffId, BooleanBuff>>();\n\nthis.EnduranceBuffEnduranceInc = new FloatBuff { Id = EBuffId.EnduranceBuffEnduranceInc, BuffType = EBuffType.Switching };\nthis.EnduranceHands = new FloatBuff { Id = EBuffId.EnduranceHands, BuffType = EBuffType.Elite };\nthis.EnduranceBuffJumpCostRed = new FloatBuff { Id = EBuffId.EnduranceBuffJumpCostRed };\nthis.EnduranceBuffBreathTimeInc = new FloatBuff { Id = EBuffId.EnduranceBuffBreathTimeInc };\nthis.EnduranceBuffRestoration = new FloatBuff { Id = EBuffId.EnduranceBuffRestorationTimeRed, BuffType = EBuffType.Plebian };\nthis.EnduranceBreathElite = new FloatBuff { Id = EBuffId.EnduranceBreathElite, BuffType = EBuffType.Elite };\n\nthis.StrengthBuffLiftWeightInc = new FloatBuff { Id = EBuffId.StrengthBuffLiftWeightInc };\nthis.StrengthBuffSprintSpeedInc = new FloatBuff { Id = EBuffId.StrengthBuffSprintSpeedInc };\nthis.StrengthBuffJumpHeightInc = new FloatBuff { Id = EBuffId.StrengthBuffJumpHeightInc };\nthis.StrengthBuffAimFatigue = new FloatBuff { Id = EBuffId.StrengthBuffAim };\nthis.StrengthBuffThrowDistanceInc = new FloatBuff { Id = EBuffId.StrengthBuffThrowDistanceInc };\nthis.StrengthBuffMeleePowerInc = new FloatBuff { Id = EBuffId.StrengthBuffMeleePowerInc };\nthis.StrengthBuffElite = new BooleanBuff { Id = EBuffId.StrengthBuffElite, BuffType = EBuffType.Elite };\nthis.StrengthBuffMeleeCrits = new FloatBuff { Id = EBuffId.StrengthBuffMeleeCrits, BuffType = EBuffType.Elite };\n\nthis.VitalityBuffBleedChanceRed = new FloatBuff { Id = EBuffId.VitalityBuffBleedChanceRed };\nthis.VitalityBuffSurviobilityInc = new FloatBuff { Id = EBuffId.VitalityBuffSurviobilityInc };\nthis.VitalityBuffRegeneration = new BooleanBuff { Id = EBuffId.VitalityBuffRegeneration, BuffType = EBuffType.Elite };\nthis.VitalityBuffBleedStop = new BooleanBuff { Id = EBuffId.VitalityBuffBleedStop, BuffType = EBuffType.Elite };\n\nthis.HealthBreakChanceRed = new FloatBuff { Id = EBuffId.HealthBreakChanceRed };\nthis.HealthOfflineRegenerationInc = new FloatBuff { Id = EBuffId.HealthOfflineRegenerationInc };\nthis.HealthEnergy = new FloatBuff { Id = EBuffId.HealthEnergy };\nthis.HealthHydration = new FloatBuff { Id = EBuffId.HealthHydration };\nthis.HealthEliteAbsorbDamage = new BooleanBuff { Id = EBuffId.HealthEliteAbsorbDamage, BuffType = EBuffType.Elite };\nthis.HealthElitePosion = new FloatBuff { Id = EBuffId.HealthElitePosion, BuffType = EBuffType.Elite };\n\nthis.StressPain = new FloatBuff { Id = EBuffId.StressPainChance };\nthis.StressTremor = new FloatBuff { Id = EBuffId.StressTremor };\nthis.StressBerserk = new BooleanBuff { Id = EBuffId.StressBerserk, BuffType = EBuffType.Elite };\n\nthis.MetabolismRatioPlus = new GainBuff { Id = EBuffId.MetabolismRatioPlus };\nthis.MetabolismPoisonTime = new FloatBuff { Id = EBuffId.MetabolismPoisonTime };\nthis.MetabolismMiscDebuffTime = new LossBuff { Id = EBuffId.MetabolismMiscDebuffTime };\nthis.MetabolismEliteBuffNoDyhydration = new BooleanBuff { Id = EBuffId.MetabolismEliteBuffNoDyhydration, BuffType = EBuffType.Elite };\n\nthis.PerceptionHearing = new FloatBuff { Id = EBuffId.PerceptionHearing };\nthis.PerceptionLootDot = new FloatBuff { Id = EBuffId.PerceptionLootDot };\nthis.PerceptionEliteNoIdea = new BooleanBuff { Id = EBuffId.PerceptionmEliteNoIdea, BuffType = EBuffType.Elite };\n\nthis.IntellectLearningSpeed = new FloatBuff { Id = EBuffId.IntellectLearningSpeed };\nthis.IntellectWeaponMaintance = new FloatBuff { Id = EBuffId.IntellectWeaponMaintance };\nthis.IntellectEliteNaturalLearner = new BooleanBuff { Id = EBuffId.IntellectEliteNaturalLearner, BuffType = EBuffType.Elite };\nthis.IntellectEliteAmmoCounter = new BooleanBuff { Id = EBuffId.IntellectEliteAmmoCounter, BuffType = EBuffType.Elite };\nthis.IntellectEliteContainerScope = new BooleanBuff { Id = EBuffId.IntellectEliteContainerScope, BuffType = EBuffType.Elite };\nthis.IntellectRepairPointsCostReduction = new FloatBuff { Id = EBuffId.IntellectRepairPointsCostReduction };\n\nthis.AttentionLootSpeed = new FloatBuff { Id = EBuffId.AttentionLootSpeed };\nthis.AttentionExamine = new FloatBuff { Id = EBuffId.AttentionRareLoot };\nthis.AttentionEliteLuckySearch = new FloatBuff { Id = EBuffId.AttentionEliteLuckySearch, BuffType = EBuffType.Elite };\nthis.AttentionEliteExtraLootExp = new BooleanBuff { Id = EBuffId.AttentionEliteExtraLootExp, BuffType = EBuffType.Elite };\n\nthis.MagDrillsLoadSpeed = new FloatBuff { Id = EBuffId.MagDrillsLoadSpeed };\nthis.MagDrillsUnloadSpeed = new FloatBuff { Id = EBuffId.MagDrillsUnloadSpeed };\nthis.MagDrillsInventoryCheckSpeed = new FloatBuff { Id = EBuffId.MagDrillsInventoryCheckSpeed };\nthis.MagDrillsInventoryCheckAccuracy = new FloatBuff { Id = EBuffId.MagDrillsInventoryCheckAccuracy };\nthis.MagDrillsInstantCheck = new BooleanBuff { Id = EBuffId.MagDrillsInstantCheck, BuffType = EBuffType.Elite };\nthis.MagDrillsLoadProgression = new BooleanBuff { Id = EBuffId.MagDrillsLoadProgression, BuffType = EBuffType.Elite };\n\nthis.CharismaBuff1 = new FloatBuff { Id = EBuffId.CharismaBuff1 };\nthis.CharismaBuff2 = new FloatBuff { Id = EBuffId.CharismaBuff2 };\nthis.CharismaDailyQuestsRerollDiscount = new FloatBuff { Id = EBuffId.CharismaDailyQuestsRerollDiscount };\nthis.CharismaHealingDiscount = new FloatBuff { Id = EBuffId.CharismaHealingDiscount };\nthis.CharismaInsuranceDiscount = new FloatBuff { Id = EBuffId.CharismaInsuranceDiscount };\nthis.CharismaExfiltrationDiscount = new FloatBuff { Id = EBuffId.CharismaExfiltrationDiscount };\nthis.CharismaEliteScavCaseDiscount = new FloatBuff { Id = EBuffId.CharismaScavCaseDiscount, BuffType = EBuffType.Elite };\nthis.CharismaEliteFenceRepPenaltyReduction = new FloatBuff { Id = EBuffId.CharismaFenceRepPenaltyReduction, BuffType = EBuffType.Elite };\nthis.CharismaEliteAdditionalDailyQuests = new FloatBuff { Id = EBuffId.CharismaAdditionalDailyQuests, BuffType = EBuffType.Elite };\nthis.CharismaEliteBuff1 = new BooleanBuff { Id = EBuffId.CharismaEliteBuff1, BuffType = EBuffType.Elite };\nthis.CharismaEliteBuff2 = new FloatBuff { Id = EBuffId.CharismaEliteBuff2, BuffType = EBuffType.Elite };\n\nthis.ImmunityMiscEffects = new LossBuff { Id = EBuffId.ImmunityMiscEffects };\nthis.ImmunityPoisonBuff = new LossBuff { Id = EBuffId.ImmunityPoisonBuff };\nthis.ImmunityPainKiller = new GainBuff { Id = EBuffId.ImmunityPainKiller };\nthis.ImmunityAvoidPoisonChance = new ProbabilityBuff { Id = EBuffId.ImmunityPoisonChance, BuffType = EBuffType.Elite };\nthis.ImmunityAvoidMiscEffectsChance = new ProbabilityBuff { Id = EBuffId.ImmunityMiscEffectsChance, BuffType = EBuffType.Elite };\n\nthis.AimMasterSpeed = new FloatBuff { Id = EBuffId.AimMasterSpeed };\nthis.AimMasterWiggle = new FloatBuff { Id = EBuffId.AimMasterWiggle };\nthis.AimMasterElite = new BooleanBuff { BuffType = EBuffType.Elite, Id = EBuffId.AimMasterElite };\nthis.RecoilControlImprove = new FloatBuff { Id = EBuffId.RecoilControlImprove };\nthis.RecoilControlElite = new FloatBuff { Id = EBuffId.RecoilControlElite, BuffType = EBuffType.Elite };\n\nthis.TroubleFixing = new FloatBuff { Id = EBuffId.TroubleFixing };\nthis.TroubleFixingDurElite = new BooleanBuff { Id = EBuffId.TroubleFixingDurElite, BuffType = EBuffType.Elite };\nthis.TroubleFixingMagElite = new BooleanBuff { Id = EBuffId.TroubleFixingMagElite, BuffType = EBuffType.Elite };\nthis.TroubleFixingAmmoElite = new BooleanBuff { Id = EBuffId.TroubleFixingAmmoElite, BuffType = EBuffType.Elite };\nthis.TroubleFixingExamineMalfElite = new BooleanBuff { Id = EBuffId.TroubleFixingExamineMalfElite, BuffType = EBuffType.Elite };\n\nthis.ThrowingStrengthBuff = new FloatBuff { Id = EBuffId.ThrowingStrengthBuff };\nthis.ThrowingEnergyExpenses = new FloatBuff { Id = EBuffId.ThrowingEnergyExpenses };\nthis.ThrowingSpeedBuff = new FloatBuff { Id = EBuffId.ThrowingSpeedBuff };\nthis.ThrowingEliteBuff = new BooleanBuff { BuffType = EBuffType.Elite, Id = EBuffId.ThrowingWeaponsBuffElite };\n\nthis.DrawSpeed = new FloatBuff { Id = EBuffId.DrawSpeed };\nthis.AimingVolumeReduction = new FloatBuff { Id = EBuffId.DrawSound };\nthis.DrawElite = new BooleanBuff { Id = EBuffId.DrawElite, BuffType = EBuffType.Elite };\nthis.DrawTremor = new BooleanBuff { Id = EBuffId.DrawTremor, BuffType = EBuffType.Elite };\n\nthis.CovertMovementSoftSurfaceReduction = new FloatBuff { Id = EBuffId.CovertMovementSoundVolume };\nthis.CovertMovementEquipment = new FloatBuff { Id = EBuffId.CovertMovementEquipment };\nthis.CovertMovementSpeed = new FloatBuff { Id = EBuffId.CovertMovementSpeed };\nthis.CovertMovementElite = new BooleanBuff { Id = EBuffId.CovertMovementElite, BuffType = EBuffType.Elite };\nthis.CovertMovementHardSurfaceReduction = new FloatBuff { Id = EBuffId.CovertMovementLoud, BuffType = EBuffType.Plebian };\n\nthis.ProneMovementSpeed = new FloatBuff { Id = EBuffId.ProneMovementSpeed };\nthis.ProneMovementVolume = new FloatBuff { BuffType = EBuffType.Switching, Id = EBuffId.ProneMovementVolume };\nthis.ProneMovementEliteSprint = new BooleanBuff { BuffType = EBuffType.Elite, Id = EBuffId.ProneMovementElite };\n\nthis.SearchBuffSpeed = new FloatBuff { BuffType = EBuffType.Plebian, Id = EBuffId.SearchSpeed };\nthis.SearchDouble = new BooleanBuff { BuffType = EBuffType.Elite, Id = EBuffId.SearchDouble };\nthis.SurgeryReducePenalty = new FloatBuff { BuffType = EBuffType.Switching, Id = EBuffId.SurgeryReducePenalty };\nthis.SurgerySpeed = new FloatBuff { BuffType = EBuffType.Switching, Id = EBuffId.SurgerySpeed };\n\nthis.HideoutResourceConsumption = new FloatBuff { Id = EBuffId.HideoutResourceConsumption };\nthis.ZoneBonusBoost = new FloatBuff { Id = EBuffId.HideoutZoneBonusBoost };\nthis.HideoutExtraSlots = new BooleanBuff { BuffType = EBuffType.Elite, Id = EBuffId.HideoutExtraSlots };\nthis.SingleCraftTimeReduce = new FloatBuff { Id = EBuffId.CraftingSingleTimeReduce };\nthis.ContinueCraftTimeReduce = new FloatBuff { Id = EBuffId.CraftingContinueTimeReduce };\nthis.EliteCrafting = new BooleanBuff { BuffType = EBuffType.Elite, Id = EBuffId.CraftingElite };\n\nthis.WeaponDurabilityLosOnShotReduce = new FloatBuff { Id = EBuffId.WeaponDurabilityLossOnShotReduce };\nthis.WearAmountRepairGunsReducePerLevel = new FloatBuff { Id = EBuffId.WearAmountRepairGunsReducePerLevel };\nthis.WearChanceRepairGunsReduceEliteLevel = new BooleanBuff { BuffType = EBuffType.Elite, Id = EBuffId.WearChanceRepairGunsReduceEliteLevel };\n\nthis.LightVestMoveSpeedPenaltyReduction = new FloatBuff { Id = EBuffId.LightVestMoveSpeedPenaltyReduction };\nthis.LightVestMeleeWeaponDamageReduction = new FloatBuff { Id = EBuffId.LightVestMeleeWeaponDamageReduction };\nthis.LightVestRepairDegradationReduction = new FloatBuff { Id = EBuffId.LightVestRepairDegradationReduction };\nthis.LightVestBleedingProtection = new BooleanBuff { BuffType = EBuffType.Elite, Id = EBuffId.LightVestBleedingProtection };\nthis.LightVestDeteriorationChanceOnRepairReduce = new BooleanBuff { BuffType = EBuffType.Elite, Id = EBuffId.LightVestDeteriorationChanceOnRepairReduce };\n\nthis.HeavyVestMoveSpeedPenaltyReduction = new FloatBuff { Id = EBuffId.HeavyVestMoveSpeedPenaltyReduction };\nthis.HeavyVestBluntThroughputDamageReduction = new FloatBuff { Id = EBuffId.HeavyVestBluntThroughputDamageReduction };\nthis.HeavyVestRepairDegradationReduction = new FloatBuff { Id = EBuffId.HeavyVestRepairDegradationReduction };\nthis.HeavyVestNoBodyDamageDeflectChance = new BooleanBuff { BuffType = EBuffType.Elite, Id = EBuffId.HeavyVestNoBodyDamageDeflectChance };\nthis.HeavyVestDeteriorationChanceOnRepairReduce = new BooleanBuff { BuffType = EBuffType.Elite, Id = EBuffId.HeavyVestDeteriorationChanceOnRepairReduce };\n\nthis.BotReloadSpeed = new FloatBuff();\nthis.BotSoundCoef = new FloatBuff();\n\nthis._unsubscribers = new List<Action>();\nthis.Mastering = new Dictionary<string, Mastering>();\nthis.WeaponSkills = new Dictionary<Type, WeaponSkill>();\n\nthis.NoExpenseAimSkillTimer = new Player.BetterValueBlender();\nthis.FastAimTimer = new Player.BetterValueBlender();\n\nthis.SprintAction = new SkillDependency<MovementParams>();\nthis.PushUp = new SkillDependency<MovementParams>();\nthis.ProneAction = new SkillAction();\nthis.MovementAction = new SkillDependency<MovementParams>();\nthis.JumpAction = new SkillAction<float>();\n\nthis.WeaponReloadAction = new SkillAction<Item>();\nthis.WeaponShotAction = new SkillAction<Item>();\nthis.WeaponChamberAction = new SkillAction<Item>();\nthis.WeaponFixAction = new SkillAction();\nthis.WeaponDrawAction = new SkillAction();\nthis.WeaponAimAction = new SkillAction();\nthis.ShotAfterAim = new SkillAction<float>();\nthis.RecoilAction = new SkillAction();\nthis.FistfightAction = new SkillAction();\nthis.ThrowAction = new SkillAction();\n\nthis.HoldBreathAction = new SkillAction();\nthis.DamageTakenAction = new SkillAction();\nthis.HealthNegativeEffect = new SkillAction<IHealthEffect>();\nthis.LowHPDuration = new SkillAction();\nthis.OnlineAction = new SkillAction();\n\nthis.UniqueLoot = new SkillAction();\nthis.ExamineAction = new SkillAction();\nthis.ExamineWithInstruction = new SkillAction();\nthis.LockpickAction = new SkillAction<bool>();\nthis.RepairAction = new SkillAction();\nthis.FindAction = new SkillAction<bool>();\nthis.TradeAction = new SkillAction<int>();\nthis.SearchAction = new SkillAction();\nthis.RaidLoadedAmmoAction = new SkillAction();\nthis.RaidUnloadedAmmoAction = new SkillAction();\nthis.MagazineCheckAction = new SkillAction();\n\nthis.AnySkillUp = new SkillAction<Skill>();\nthis.SkillProgress = new SkillAction<Skill>();\nthis.HydrationChanged = new SkillAction<float>();\nthis.EnergyChanged = new SkillAction<float>();\nthis.KillAction = new SkillAction<ShotParams>();\nthis.SurgeryAction = new SkillAction();\n\nthis.HideoutCraftTimerAction = new SkillDependency<float>();\nthis.HideoutCompleteCraftAction = new SkillAction();\nthis.HideoutZoneUpgradeAction = new SkillAction<float>();\nthis.UniqueCrafting = new SkillAction();\nthis.StimulatorNegativeBuff = new SkillAction();\nthis.Exhaustion = new SkillAction();\nthis.Dehydration = new SkillAction();\nthis.WeaponRepairedAction = new SkillAction();\nthis.LightArmorDamageTakenAction = new SkillAction();\nthis.HeavyArmorDamageTakenAction = new SkillAction();\nthis.ConsumptionActions = new Dictionary<EAreaType, SkillDependency<(float, bool)>>();\n\nthis.CreatePhysical();\nthis.CreateMental();\nthis.CreatePractical();\nthis.CreateCombat();\nthis.BotSkillset();\n\nthis.DisplayList = new Skill[]\n{\n    this.Endurance,\n    this.Strength,\n    this.Vitality,\n    this.Health,\n    this.StressResistance,\n    this.Metabolism,\n    this.Immunity,\n    this.Perception,\n    this.Intellect,\n    this.Attention,\n    this.Charisma,\n    this.Pistol,\n    this.Revolver,\n    this.SMG,\n    this.Assault,\n    this.Shotgun,\n    this.Sniper,\n    this.LMG,\n    this.HMG,\n    this.Launcher,\n    this.AttachedLauncher,\n    this.Throwing,\n    this.Melee,\n    this.DMR,\n    this.AimDrills,\n    this.TroubleShooting,\n    this.Surgery,\n    this.CovertMovement,\n    this.Search,\n    this.MagDrills,\n    this.LightVests,\n    this.HeavyVests,\n    this.WeaponTreatment,\n    this.Crafting,\n    this.HideoutManagement,\n};\nthis.Skills = new[] { this.BotReload, this.BotSoundGoef }.Concat(this.DisplayList).ToArray();\n\nforeach (Skill skill in this.Skills)\n{\n    var display = new _003C_003Ec__DisplayClass246_0 { _003C_003E4__this = this, skill = skill };\n    this._unsubscribers.Add(skill.SkillLevelChanged.Subscribe(display._003C_002Ector_003Eb__0));\n    this._unsubscribers.Add(skill.SkillExperienceChanged.Subscribe(display._003C_002Ector_003Eb__1));\n}\nthis.CreateWeaponSkillsDict();",
+      "fieldToken": null,
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/skillmanager-completion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": false,
+        "managedVerified": false,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Static disassembly and metadata only."
+      },
+      "bodyEvidence": {
+        "report": "evidence/skillmanager-completion.json",
+        "originalToken": "0x0600BDE2"
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.SkillManager",
+      "declaringTypeDefinitionIndex": 7383,
+      "signature": "CreateWeaponSkillsDict",
+      "methodIndex": 48624,
+      "originalMethodToken": "0x0600BDF1",
+      "declarationDummyToken": "0x0600BDF1",
+      "originalNativeRva": "0x924050",
+      "status": "native-reviewed",
+      "implementationKind": "reviewed-concrete-method",
+      "source": "src/Assembly-CSharp/EFT/SkillManager.cs",
+      "sourceProject": "src/Assembly-CSharp/Assembly-CSharp.csproj",
+      "managedBody": "foreach (Skill skill in this.Skills)\n{\n    if (skill is not WeaponSkill weaponSkill)\n    {\n        continue;\n    }\n\n    Type type = weaponSkill.Id switch\n    {\n        ESkillId.Pistol => typeof(InventoryLogic.Pistol),\n        ESkillId.Revolver => typeof(InventoryLogic.Revolver),\n        ESkillId.SMG => typeof(Smg),\n        ESkillId.Assault => typeof(AssaultRifle),\n        ESkillId.Shotgun => typeof(InventoryLogic.Shotgun),\n        ESkillId.Sniper => typeof(SniperRifle),\n        ESkillId.LMG => typeof(MachineGun),\n        ESkillId.DMR => typeof(MarksmanRifle),\n        _ => null,\n    };\n    if (type != null)\n    {\n        this.WeaponSkills.Add(type, weaponSkill);\n    }\n}",
+      "fieldToken": null,
+      "coverage": "partial-method-only",
+      "wholeDeclaringTypeReimplemented": false,
+      "wholeAssemblyReimplemented": false,
+      "evidence": [
+        "evidence/skillmanager-completion.json"
+      ],
+      "verification": {
+        "nativeReviewed": true,
+        "implemented": true,
+        "bodyRequired": true,
+        "declarationVerified": false,
+        "managedVerified": false,
+        "il2cppVerified": false,
+        "clientVerified": false,
+        "originalNativeExecuted": false,
+        "verificationScope": "Static disassembly and metadata only."
+      },
+      "bodyEvidence": {
+        "report": "evidence/skillmanager-completion.json",
+        "originalToken": "0x0600BDF1"
+      }
+    },
+    {
+      "image": "Assembly-CSharp.dll",
+      "declaringType": "EFT.SkillManager",
+      "declaringTypeDefinitionIndex": 7383,
       "signature": "GetBuffsWeaponType",
       "methodIndex": 48578,
       "originalMethodToken": "0x0600BDC3",
@@ -442731,19 +443212,19 @@
     "authoredSourceTypeDefinitions": 263,
     "compilerGeneratedNamedTypeDefinitions": 20,
     "compilerModuleDefinitions": 9,
-    "coveredOriginalMethodDefinitions": 11301,
+    "coveredOriginalMethodDefinitions": 11314,
     "compilerGeneratedConstructorDefinitions": 20,
     "coveredOriginalFields": 1637,
     "frameworkDependenciesReimplemented": false,
     "wholeGameImplementationComplete": false,
-    "coveredConcreteMethodDefinitions": 11213,
+    "coveredConcreteMethodDefinitions": 11226,
     "coveredAbstractMethodDefinitions": 88,
     "authoredAbstractInterfaceMethodDefinitions": 88,
     "fullyReviewedAssemblyMethodDefinitions": 210,
     "fullyReviewedAssemblyConcreteMethodDefinitions": 122,
     "partiallyReviewedAssemblies": 2,
     "partialTypeDefinitionsWithReviewedMethods": 2413,
-    "partialReviewedConcreteMethodDefinitions": 11091,
+    "partialReviewedConcreteMethodDefinitions": 11104,
     "externalDllDependencies": 118,
     "externalDllImplementationsReconstructed": 0,
     "selectedGameSourceAssemblies": 39,
@@ -442753,14 +443234,14 @@
     "allMetadataImagesWithoutReviewedSourceMembers": 146,
     "sourceMetadataMethodDefinitions": 115600,
     "externalDllMetadataMethodDefinitions": 98384,
-    "reviewedConcreteMethodsInMixedAssemblies": 11091,
-    "partialMainMethodDefinitions": 8054,
+    "reviewedConcreteMethodsInMixedAssemblies": 11104,
+    "partialMainMethodDefinitions": 8067,
     "fullyReviewedMixedTypeDefinitions": 220,
     "fullyReviewedMixedTypeFields": 1301,
     "allFullyReviewedOriginalTypeDefinitions": 292,
     "compilerGeneratedClosureMethodDefinitions": 3,
     "authoredConcreteMethodsInFullyReviewedAssemblies": 99,
-    "remainingExplicitUnrecoveredSourceMethods": 98407,
+    "remainingExplicitUnrecoveredSourceMethods": 98394,
     "preservedUnreviewedSourceDeclarations": 5892
   },
   "sourceCoverageInputs": [
@@ -443153,6 +443634,11 @@
       "path": "evidence/skillmanager-recovery.json",
       "sha256": "1304ee1720fa3b7fd2d87dc31946266ab29d0b5e1cbe19cf1cc604489f1c15ee",
       "sizeBytes": 89749
+    },
+    {
+      "path": "evidence/skillmanager-completion.json",
+      "sha256": "a2aec4e5778e5a966d92d4ac7d4f643bb4dd24b7c23232086cc78209f2e70856",
+      "sizeBytes": 23740
     }
   ],
   "sourcePathPolicy": "Current source paths use src/<original assembly>/. Historical native proof input/snapshot records retain their original locations and hashes.",
@@ -453386,7 +453872,7 @@
       "declaringType": "EFT.SkillManager",
       "declaringTypeDefinitionIndex": 7383,
       "source": "src/Assembly-CSharp/EFT/SkillManager.cs",
-      "reviewedMethodBodies": 46,
+      "reviewedMethodBodies": 59,
       "wholeTypeReimplemented": false
     },
     {
@@ -462470,10 +462956,10 @@
       "status": "partially-managed-verified",
       "originalTypeDefinitions": 17192,
       "originalMethodDefinitions": 104006,
-      "reviewedConcreteMethodBodies": 8054,
+      "reviewedConcreteMethodBodies": 8067,
       "affectedPartialTypes": 2111,
       "fullyRecoveredTypes": 0,
-      "remainingExplicitUnrecoveredBodies": 91006,
+      "remainingExplicitUnrecoveredBodies": 90993,
       "preservedDeclarationMethods": 4946,
       "wholeAssemblyImplementationComplete": false,
       "wholeAssemblyClientVerified": false,
@@ -462482,7 +462968,8 @@
         "evidence/inventory-methods-promotion.json",
         "evidence/intvec2-promotion.json",
         "evidence/leaf-accessors-recovery.json",
-        "evidence/skillmanager-recovery.json"
+        "evidence/skillmanager-recovery.json",
+        "evidence/skillmanager-completion.json"
       ]
     },
     {
@@ -466301,13 +466788,13 @@
     "sizeBytes": 19341
   },
   "batchProofs": {
-    "mainReviewedBodies": 8054,
+    "mainReviewedBodies": 8067,
     "mainOriginalMethods": 104006,
-    "mainRemainingUnknownBodies": 91006,
+    "mainRemainingUnknownBodies": 90993,
     "mainPreservedDeclarations": 4946,
     "sourceMethodPartition": {
-      "reviewed": 11301,
-      "explicitUnknown": 98407,
+      "reviewed": 11314,
+      "explicitUnknown": 98394,
       "preservedUnreviewedDeclarations": 5892,
       "total": 115600
     },
